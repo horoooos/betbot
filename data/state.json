@@ -1566,7 +1566,7 @@
  "value_day": "2026-11-28",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-11-28",
- "site_stamp": "1602|10017|2026-11-28 19|6|c52b4d14e16a31bc",
+ "site_stamp": "1602|10021|2026-11-28 19|6|9c839e2e475fd6fe",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1737,7 +1737,7 @@
  "push_watch": {},
  "news_video": true,
  "vk_last": 5728,
- "dz_last": 10017,
+ "dz_last": 10021,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "now",
  "vk_mode": "photo",
@@ -3148,15 +3148,15 @@
   "model": {
    "weight": 0.0,
    "status": "baseline_better",
-   "settled_matches": 202,
+   "settled_matches": 204,
    "required_matches": 100,
-   "trained_at": "2026-11-28T16:57:17.934811+00:00",
+   "trained_at": "2026-11-28T16:59:18.598202+00:00",
    "candidate_weight": 0.0,
    "train_matches": 159,
-   "validation_matches": 43,
+   "validation_matches": 45,
    "validation_from": "2026-11-26T00:00:00+00:00",
-   "validation_logloss": 3.0006677582592576,
-   "validation_baseline_logloss": 3.0006677582592576
+   "validation_logloss": 2.971739414716578,
+   "validation_baseline_logloss": 2.971739414716578
   },
   "sport_models": {
    "hockey": {
@@ -3218,7 +3218,7 @@
   "quote_matches": 194
  },
  "vk_rss_audit": {
-  "last_poll": "2026-11-28T19:57:17.934811+03:00",
+  "last_poll": "2026-11-28T19:59:18.598202+03:00",
   "cursor": "514",
   "posts": [
    {
@@ -4172,7 +4172,7 @@
    "401880130": "post",
    "401880127": "post",
    "401880126": "in",
-   "401880125": "in",
+   "401880125": "post",
    "401880730": "post",
    "401880729": "post",
    "401880727": "post",
@@ -4181,7 +4181,7 @@
    "401880722": "post",
    "401880721": "post",
    "401880720": "post",
-   "401880719": "in",
+   "401880719": "post",
    "401881251": "post",
    "401881250": "post",
    "401881248": "post",
@@ -4192,7 +4192,7 @@
    "401881243": "post",
    "401881242": "post",
    "401881241": "post",
-   "401878929": "in",
+   "401878929": "post",
    "401896807": "post",
    "401896723": "post",
    "401878332": "post",
@@ -10410,23 +10410,24 @@
    "estimated": true
   },
   "football|E0|401878752": {
-   "reason": "no_qualified_real_market",
-   "checked_at": "2026-11-28T16:49:39.441246+00:00",
+   "reason": "published",
+   "checked_at": "2026-11-28T16:59:50.036870+00:00",
    "kickoff": "2026-11-28T20:30:00+03:00",
    "sport": "football",
    "id": "401878752",
    "home": "Ипсвич Таун",
    "away": "Астон Вилла",
-   "priced_markets": 6,
-   "market": "Обе забьют — да",
-   "probability": 0.6244,
-   "odds": 1.49,
-   "edge": -0.06964,
-   "estimated": true
+   "market": "П2",
+   "strategy": "external_trial",
+   "source_count": 30,
+   "probability": 0.482,
+   "odds": 1.96,
+   "edge": -0.05528,
+   "estimated": false
   },
   "football|SP1|401882793": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-11-28T16:49:40.072235+00:00",
+   "checked_at": "2026-11-28T16:59:50.680862+00:00",
    "kickoff": "2026-11-28T20:30:00+03:00",
    "sport": "football",
    "id": "401882793",
@@ -10441,7 +10442,7 @@
   },
   "football|SP2|401883104": {
    "reason": "edge_below_minimum",
-   "checked_at": "2026-11-28T16:49:40.404120+00:00",
+   "checked_at": "2026-11-28T16:59:51.015536+00:00",
    "kickoff": "2026-11-28T20:30:00+03:00",
    "sport": "football",
    "id": "401883104",
@@ -10456,7 +10457,7 @@
   },
   "football|D1|401884726": {
    "reason": "edge_below_minimum",
-   "checked_at": "2026-11-28T16:49:40.734196+00:00",
+   "checked_at": "2026-11-28T16:59:51.355824+00:00",
    "kickoff": "2026-11-28T20:30:00+03:00",
    "sport": "football",
    "id": "401884726",
@@ -10471,7 +10472,7 @@
   },
   "football|USA|401933737": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-11-28T16:49:41.013256+00:00",
+   "checked_at": "2026-11-28T16:59:51.685402+00:00",
    "kickoff": "2026-11-28T20:30:00+03:00",
    "sport": "football",
    "id": "401933737",
@@ -10486,7 +10487,7 @@
   },
   "football|KSA|401900876": {
    "reason": "edge_below_minimum",
-   "checked_at": "2026-11-28T16:49:41.344205+00:00",
+   "checked_at": "2026-11-28T16:59:52.015337+00:00",
    "kickoff": "2026-11-28T20:30:00+03:00",
    "sport": "football",
    "id": "401900876",
@@ -10528,6 +10529,36 @@
    "odds": 1.56,
    "edge": -0.06774,
    "estimated": true
+  },
+  "football|P1|401885393": {
+   "reason": "no_qualified_real_market",
+   "checked_at": "2026-11-28T16:59:52.357177+00:00",
+   "kickoff": "2026-11-28T21:00:00+03:00",
+   "sport": "football",
+   "id": "401885393",
+   "home": "Академику де Визеу",
+   "away": "Alverca",
+   "priced_markets": 5,
+   "market": "1X",
+   "probability": 0.6584,
+   "odds": 1.41,
+   "edge": -0.07166,
+   "estimated": true
+  },
+  "football|G1|401896808": {
+   "reason": "edge_below_minimum",
+   "checked_at": "2026-11-28T16:59:52.685750+00:00",
+   "kickoff": "2026-11-28T21:00:00+03:00",
+   "sport": "football",
+   "id": "401896808",
+   "home": "Kifisia",
+   "away": "Каламата",
+   "priced_markets": 6,
+   "market": "П1",
+   "probability": 0.5089,
+   "odds": 1.79,
+   "edge": -0.08907,
+   "estimated": false
   }
  },
  "source_trial": {
@@ -25534,6 +25565,301 @@
        "published_at": "2026-11-28T15:28:00+00:00",
        "observed_at": "2026-11-28T15:30:58.594277+00:00",
        "odds": 1.68,
+       "price_kind": "author_recorded"
+      }
+     ]
+    }
+   },
+   "football|E0|401878752": {
+    "status": "open",
+    "id": "401878752",
+    "sport": "football",
+    "div": "E0",
+    "kickoff": "2026-11-28T20:30:00+03:00",
+    "published_at": "2026-11-28T16:59:46.309795+00:00",
+    "msg_id": 10018,
+    "tip": {
+     "key": "A",
+     "label": "П2",
+     "p": 0.482,
+     "odds": 1.96,
+     "est": false,
+     "stake": 0.5,
+     "strategy": "external_trial",
+     "selection_mode": "external_fallback",
+     "trial_expires_at": null,
+     "probability_origin": "baseline_model",
+     "model_edge": -0.05522,
+     "source_count": 30,
+     "source_refs": [
+      {
+       "author": "/predictors/alan-sirer",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/28-11-2026-ipswich-town-aston-villa",
+       "published_at": "2026-11-27T13:01:00+00:00",
+       "observed_at": "2026-11-27T20:19:48.415583+00:00",
+       "odds": 1.99,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/anatoliy-shmelev",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/28-11-2026-ipswich-town-aston-villa",
+       "published_at": "2026-11-27T14:38:00+00:00",
+       "observed_at": "2026-11-27T14:44:40.416189+00:00",
+       "odds": 1.99,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/roberto-baggio-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/28-11-2026-ipswich-town-aston-villa",
+       "published_at": "2026-11-27T16:46:00+00:00",
+       "observed_at": "2026-11-27T16:50:40.075253+00:00",
+       "odds": 1.99,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/yan-oblak",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/28-11-2026-ipswich-town-aston-villa",
+       "published_at": "2026-11-27T17:30:00+00:00",
+       "observed_at": "2026-11-27T17:32:40.568811+00:00",
+       "odds": 1.99,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/maks-volman",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/28-11-2026-ipswich-town-aston-villa",
+       "published_at": "2026-11-27T17:43:00+00:00",
+       "observed_at": "2026-11-27T20:19:48.415583+00:00",
+       "odds": 1.99,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/ruslan-babaev-5",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/28-11-2026-ipswich-town-aston-villa",
+       "published_at": "2026-11-27T18:12:00+00:00",
+       "observed_at": "2026-11-27T18:14:41.583829+00:00",
+       "odds": 1.99,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/misa-steskin",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/28-11-2026-ipswich-town-aston-villa",
+       "published_at": "2026-11-27T19:01:00+00:00",
+       "observed_at": "2026-11-27T20:19:48.415583+00:00",
+       "odds": 1.99,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/leonid-zemliakov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/28-11-2026-ipswich-town-aston-villa",
+       "published_at": "2026-11-27T19:35:00+00:00",
+       "observed_at": "2026-11-27T19:37:47.920906+00:00",
+       "odds": 1.99,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/andrey-elisey-2",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/28-11-2026-ipswich-town-aston-villa",
+       "published_at": "2026-11-27T20:03:00+00:00",
+       "observed_at": "2026-11-27T20:19:48.415583+00:00",
+       "odds": 1.99,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/luciferik",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/28-11-2026-ipswich-town-aston-villa",
+       "published_at": "2026-11-27T20:11:00+00:00",
+       "observed_at": "2026-11-27T20:19:48.415583+00:00",
+       "odds": 1.99,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/maksim-builov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/28-11-2026-ipswich-town-aston-villa",
+       "published_at": "2026-11-27T20:46:00+00:00",
+       "observed_at": "2026-11-27T23:08:36.084584+00:00",
+       "odds": 1.99,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksandr-shirshov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/28-11-2026-ipswich-town-aston-villa",
+       "published_at": "2026-11-27T22:02:00+00:00",
+       "observed_at": "2026-11-27T22:04:36.100319+00:00",
+       "odds": 1.99,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/ilya-novogorodtsev-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/28-11-2026-ipswich-town-aston-villa",
+       "published_at": "2026-11-27T23:04:00+00:00",
+       "observed_at": "2026-11-27T23:08:36.084584+00:00",
+       "odds": 1.99,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/vladimir-tyumenev-2",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/28-11-2026-ipswich-town-aston-villa",
+       "published_at": "2026-11-27T23:26:00+00:00",
+       "observed_at": "2026-11-27T23:30:35.617576+00:00",
+       "odds": 1.99,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/alex-sandra",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/28-11-2026-ipswich-town-aston-villa",
+       "published_at": "2026-11-28T00:23:00+00:00",
+       "observed_at": "2026-11-28T00:30:55.105567+00:00",
+       "odds": 1.99,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/nikolas-lr",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/28-11-2026-ipswich-town-aston-villa",
+       "published_at": "2026-11-28T00:44:00+00:00",
+       "observed_at": "2026-11-28T00:52:55.145811+00:00",
+       "odds": 1.99,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/vitaliy-zakharov-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/28-11-2026-ipswich-town-aston-villa",
+       "published_at": "2026-11-28T00:46:00+00:00",
+       "observed_at": "2026-11-28T00:52:55.145811+00:00",
+       "odds": 1.99,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/olga-64",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/28-11-2026-ipswich-town-aston-villa",
+       "published_at": "2026-11-28T02:20:00+00:00",
+       "observed_at": "2026-11-28T02:20:54.785458+00:00",
+       "odds": 1.99,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/igor-batalov-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/28-11-2026-ipswich-town-aston-villa",
+       "published_at": "2026-11-28T05:20:00+00:00",
+       "observed_at": "2026-11-28T05:25:08.078132+00:00",
+       "odds": 1.99,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/maksim-cernov-3",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/28-11-2026-ipswich-town-aston-villa",
+       "published_at": "2026-11-28T05:21:00+00:00",
+       "observed_at": "2026-11-28T05:25:08.078132+00:00",
+       "odds": 1.99,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/dufoz-2",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/28-11-2026-ipswich-town-aston-villa",
+       "published_at": "2026-11-28T05:42:00+00:00",
+       "observed_at": "2026-11-28T05:46:35.144040+00:00",
+       "odds": 1.99,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/oleg-alfimov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/28-11-2026-ipswich-town-aston-villa",
+       "published_at": "2026-11-28T07:11:00+00:00",
+       "observed_at": "2026-11-28T07:12:35.053600+00:00",
+       "odds": 1.99,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/d-m-i-t-r-i-i-r",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/28-11-2026-ipswich-town-aston-villa",
+       "published_at": "2026-11-28T09:12:00+00:00",
+       "observed_at": "2026-11-28T09:16:58.920155+00:00",
+       "odds": 2.03,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/superman-vanda",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/28-11-2026-ipswich-town-aston-villa",
+       "published_at": "2026-11-28T09:34:00+00:00",
+       "observed_at": "2026-11-28T09:38:58.498486+00:00",
+       "odds": 2.03,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/kolkin-syn",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/28-11-2026-ipswich-town-aston-villa",
+       "published_at": "2026-11-28T09:54:00+00:00",
+       "observed_at": "2026-11-28T09:58:58.724494+00:00",
+       "odds": 2.03,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/ruslan-siraziev-5",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/28-11-2026-ipswich-town-aston-villa",
+       "published_at": "2026-11-28T10:37:00+00:00",
+       "observed_at": "2026-11-28T10:40:58.378108+00:00",
+       "odds": 2.03,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/tamara-saprykina",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/28-11-2026-ipswich-town-aston-villa",
+       "published_at": "2026-11-28T11:40:00+00:00",
+       "observed_at": "2026-11-28T11:44:56.270403+00:00",
+       "odds": 2.03,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/mesok-lenivyi",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/28-11-2026-ipswich-town-aston-villa",
+       "published_at": "2026-11-28T14:47:00+00:00",
+       "observed_at": "2026-11-28T14:48:59.066572+00:00",
+       "odds": 2.03,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/netrebin-igor",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/28-11-2026-ipswich-town-aston-villa",
+       "published_at": "2026-11-28T16:03:00+00:00",
+       "observed_at": "2026-11-28T16:11:08.340213+00:00",
+       "odds": 2.03,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/misel-kostyl",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/28-11-2026-ipswich-town-aston-villa",
+       "published_at": "2026-11-28T16:26:00+00:00",
+       "observed_at": "2026-11-28T16:31:13.834694+00:00",
+       "odds": 2.03,
        "price_kind": "author_recorded"
       }
      ]
