@@ -3148,15 +3148,15 @@
   "model": {
    "weight": 0.0,
    "status": "baseline_better",
-   "settled_matches": 200,
+   "settled_matches": 202,
    "required_matches": 100,
-   "trained_at": "2026-11-28T16:55:18.543393+00:00",
+   "trained_at": "2026-11-28T16:57:17.934811+00:00",
    "candidate_weight": 0.0,
    "train_matches": 159,
-   "validation_matches": 41,
+   "validation_matches": 43,
    "validation_from": "2026-11-26T00:00:00+00:00",
-   "validation_logloss": 2.974728273330119,
-   "validation_baseline_logloss": 2.974728273330119
+   "validation_logloss": 3.0006677582592576,
+   "validation_baseline_logloss": 3.0006677582592576
   },
   "sport_models": {
    "hockey": {
@@ -3218,7 +3218,7 @@
   "quote_matches": 194
  },
  "vk_rss_audit": {
-  "last_poll": "2026-11-28T19:55:18.543393+03:00",
+  "last_poll": "2026-11-28T19:57:17.934811+03:00",
   "cursor": "514",
   "posts": [
    {
@@ -4166,11 +4166,11 @@
    "401884719": "post",
    "401879227": "post",
    "401879226": "post",
-   "401880136": "in",
-   "401880134": "in",
+   "401880136": "post",
+   "401880134": "post",
    "401880132": "post",
    "401880130": "post",
-   "401880127": "in",
+   "401880127": "post",
    "401880126": "in",
    "401880125": "in",
    "401880730": "post",
@@ -4180,14 +4180,14 @@
    "401880723": "post",
    "401880722": "post",
    "401880721": "post",
-   "401880720": "in",
+   "401880720": "post",
    "401880719": "in",
    "401881251": "post",
-   "401881250": "in",
+   "401881250": "post",
    "401881248": "post",
    "401881247": "post",
    "401881246": "post",
-   "401881245": "in",
+   "401881245": "post",
    "401881244": "post",
    "401881243": "post",
    "401881242": "post",
@@ -24933,7 +24933,7 @@
     "profit_pct": 0.235
    },
    "football|E0|401879226": {
-    "status": "open",
+    "status": "settled",
     "id": "401879226",
     "sport": "football",
     "div": "E0",
@@ -25207,7 +25207,10 @@
        "price_kind": "author_recorded"
       }
      ]
-    }
+    },
+    "settled_at": "2026-11-28T16:57:17.934811+00:00",
+    "hit": false,
+    "profit_pct": -0.5
    },
    "football|SP1|401882790": {
     "status": "open",
