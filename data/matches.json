@@ -33282,12 +33282,1004 @@
   "retry_at": 1795876258.324887
  },
  "401882790": {
-  "status": "waiting_data",
-  "kickoff": "2026-11-28T18:15:00+03:00",
-  "sport": "football",
+  "id": "401882790",
   "div": "SP1",
-  "reason": "edge_below_minimum",
-  "retry_at": 1795875898.552616
+  "slug": "esp.1",
+  "kickoff": "2026-11-28T18:15:00+03:00",
+  "state": "pre",
+  "completed": false,
+  "status": "reviewed",
+  "detail": "Scheduled",
+  "home": {
+   "id": "99",
+   "name": "Málaga",
+   "short": "Málaga",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
+   "color": "b9e8f0",
+   "alt": "D19CA4",
+   "form": "LLLWD",
+   "score": "0",
+   "ru": "Малага"
+  },
+  "away": {
+   "id": "93",
+   "name": "Athletic Club",
+   "short": "Athletic",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
+   "color": "C8142F",
+   "alt": "000000",
+   "form": "LDWWW",
+   "score": "0",
+   "ru": "Атлетик"
+  },
+  "odds": {
+   "H": 4.9,
+   "D": 3.85,
+   "A": 1.714,
+   "line": 2.5,
+   "over": 1.833,
+   "under": 1.952,
+   "spread_h": [
+    0.5,
+    2.1
+   ],
+   "spread_a": [
+    -0.5,
+    1.667
+   ]
+  },
+  "venue": "La Rosaleda",
+  "clock": "0'",
+  "goals": [],
+  "open": {
+   "A": 0.5566
+  },
+  "top": false,
+  "lam": [
+   0.9934009268966766,
+   1.7607890848551877
+  ],
+  "probs": {
+   "H": 0.20283464220766514,
+   "D": 0.2520990898693717,
+   "A": 0.545066267922963,
+   "1X": 0.45493373207703636,
+   "12": 0.7479009101306288,
+   "X2": 0.7971653577923352,
+   "BTTS_Y": 0.5303442655241223,
+   "BTTS_N": 0.46965573447587805,
+   "O15": 0.7699138124714207,
+   "U15": 0.23008618752858012,
+   "O25": 0.5195543309030499,
+   "U25": 0.4804456690969506,
+   "O35": 0.29788682765059327,
+   "U35": 0.7021131723494063,
+   "H_O05": 0.6296848642098576,
+   "H_O15": 0.26181346507206,
+   "A_O05": 0.8280904039078396,
+   "A_O15": 0.5253938635268983,
+   "H-1.5": 0.074500396557791,
+   "A+1.5": 0.9254996034422094,
+   "A-1.5": 0.3107141195808348,
+   "H+1.5": 0.6892858804191662,
+   "H-2.5": 0.020266768331348665,
+   "A-2.5": 0.14032799986293587,
+   "H+2.5": 0.859672000137065,
+   "A+2.5": 0.9797332316686517,
+   "O45": 0.14525822180362175,
+   "U45": 0.8547417781963782,
+   "H_O25": 0.07909157063092813,
+   "A_O25": 0.2589014813638035,
+   "H&O15": 0.14850229055395697,
+   "A&O15": 0.4418814294545171,
+   "H&BTTS": 0.10349404352192995,
+   "A&BTTS": 0.24732012953924595,
+   "1X&U35": 0.34428540634500676,
+   "X2&U35": 0.5506584352208613,
+   "BTTS&O25": 0.41008259371408545,
+   "HT_H": 0.18333314847729237,
+   "HT_D": 0.4179851152331981,
+   "HT_A": 0.39868173628950937,
+   "HT_O05": 0.7022327123485638,
+   "HT_U05": 0.2977672876514361,
+   "HT_O15": 0.35976402473456826,
+   "HT_U15": 0.6402359752654315
+  },
+  "scores": [
+   [
+    "1:1",
+    0.12026167181003598
+   ],
+   [
+    "0:1",
+    0.10318483846844612
+   ],
+   [
+    "0:2",
+    0.09868616268776494
+   ]
+  ],
+  "main": {
+   "key": "A",
+   "label": "П2",
+   "p": 0.5451,
+   "odds": 1.72,
+   "est": false,
+   "stake": 0.5,
+   "strategy": "external_trial",
+   "selection_mode": "external_fallback",
+   "trial_expires_at": null,
+   "probability_origin": "baseline_model",
+   "model_edge": -0.06249,
+   "source_count": 15,
+   "source_refs": [
+    {
+     "author": "/predictors/aleksandr-litenkov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/28-11-2026-malaga-cf-athletic-bilbao",
+     "published_at": "2026-11-27T10:30:00+00:00",
+     "observed_at": "2026-11-27T10:32:14.161852+00:00",
+     "odds": 1.73,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/konstantin-dmitriev-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/28-11-2026-malaga-cf-athletic-bilbao",
+     "published_at": "2026-11-27T20:35:00+00:00",
+     "observed_at": "2026-11-27T20:39:48.814970+00:00",
+     "odds": 1.73,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/maksim-builov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/28-11-2026-malaga-cf-athletic-bilbao",
+     "published_at": "2026-11-27T20:43:00+00:00",
+     "observed_at": "2026-11-28T01:14:55.322025+00:00",
+     "odds": 1.73,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/valar-doxaeris",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/28-11-2026-malaga-cf-athletic-bilbao",
+     "published_at": "2026-11-27T21:41:00+00:00",
+     "observed_at": "2026-11-27T21:42:35.648370+00:00",
+     "odds": 1.73,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/evan-gurishin",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/28-11-2026-malaga-cf-athletic-bilbao",
+     "published_at": "2026-11-27T23:23:00+00:00",
+     "observed_at": "2026-11-27T23:30:35.617576+00:00",
+     "odds": 1.73,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/vadim-fairuzov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/28-11-2026-malaga-cf-athletic-bilbao",
+     "published_at": "2026-11-28T02:56:00+00:00",
+     "observed_at": "2026-11-28T03:00:55.351346+00:00",
+     "odds": 1.73,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/radel-garayshin",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/28-11-2026-malaga-cf-athletic-bilbao",
+     "published_at": "2026-11-28T06:22:00+00:00",
+     "observed_at": "2026-11-28T06:28:35.124949+00:00",
+     "odds": 1.73,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/aleksandr-kravcenko-3",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/28-11-2026-malaga-cf-athletic-bilbao",
+     "published_at": "2026-11-28T07:51:00+00:00",
+     "observed_at": "2026-11-28T07:54:35.182339+00:00",
+     "odds": 1.73,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/lalo-salamanca-2",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/28-11-2026-malaga-cf-athletic-bilbao",
+     "published_at": "2026-11-28T08:35:00+00:00",
+     "observed_at": "2026-11-28T08:36:37.225306+00:00",
+     "odds": 1.73,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/maksim-503",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/28-11-2026-malaga-cf-athletic-bilbao",
+     "published_at": "2026-11-28T08:50:00+00:00",
+     "observed_at": "2026-11-28T08:56:37.963874+00:00",
+     "odds": 1.73,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/syao-yan",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/28-11-2026-malaga-cf-athletic-bilbao",
+     "published_at": "2026-11-28T09:33:00+00:00",
+     "observed_at": "2026-11-28T09:38:58.498486+00:00",
+     "odds": 1.73,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/qwez1920",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/28-11-2026-malaga-cf-athletic-bilbao",
+     "published_at": "2026-11-28T12:06:00+00:00",
+     "observed_at": "2026-11-28T12:06:56.401636+00:00",
+     "odds": 1.73,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/ramil-usungaliev-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/28-11-2026-malaga-cf-athletic-bilbao",
+     "published_at": "2026-11-28T12:21:00+00:00",
+     "observed_at": "2026-11-28T12:26:57.998094+00:00",
+     "odds": 1.73,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/maksim-547",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/28-11-2026-malaga-cf-athletic-bilbao",
+     "published_at": "2026-11-28T12:41:00+00:00",
+     "observed_at": "2026-11-28T12:46:58.031006+00:00",
+     "odds": 1.73,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/matvey-zhuravlev",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/28-11-2026-malaga-cf-athletic-bilbao",
+     "published_at": "2026-11-28T13:02:00+00:00",
+     "observed_at": "2026-11-28T13:06:58.071620+00:00",
+     "odds": 1.73,
+     "price_kind": "author_recorded"
+    }
+   ]
+  },
+  "bold": {},
+  "value": null,
+  "odds_src": "среднее по букмекерам",
+  "model_w": 0.0,
+  "learned_n": 1599,
+  "stavka_signal": {
+   "status": "baseline_better",
+   "weight": 0.0,
+   "authors": 27,
+   "votes": {
+    "A": 14.974620949528006,
+    "H": 2.042644695809784,
+    "D": 2.960139949135024,
+    "U25": 4.936066042934231,
+    "O25": 2.0
+   },
+   "source": "https://stavka.tv",
+   "snapshot": "SP1|401882790"
+  },
+  "research": {
+   "articles": [
+    {
+     "id": "8934855a2a689b873d12cbdf",
+     "kind": "context",
+     "provider": "livesport",
+     "source": "https://www.livesport.ru/tips/football/2026/11/28/malaga-athbilbao/",
+     "sport": "football",
+     "div": "SP1",
+     "event_id": "401882790",
+     "kickoff": "2026-11-28T15:15:00+00:00",
+     "published_at": "2026-11-27T14:15:00+00:00",
+     "observed_at": "2026-11-27T14:47:02.590743+00:00",
+     "tables": [
+      [
+       [
+        "",
+        "Букмекер",
+        "1",
+        "x",
+        "2",
+        "Новым игрокам",
+        ""
+       ],
+       [
+        "",
+        "",
+        "4.60",
+        "3.85",
+        "1.74",
+        "Фрибет",
+        "30 000 ₽"
+       ],
+       [
+        "",
+        "",
+        "4.60",
+        "3.85",
+        "1.75",
+        "Фрибет всем",
+        "10 000 ₽"
+       ],
+       [
+        "",
+        "",
+        "4.80",
+        "3.85",
+        "1.73",
+        "Фрибет",
+        "1000 ₽"
+       ]
+      ]
+     ]
+    },
+    {
+     "id": "eee6cf0dd8b16ec56668faee",
+     "kind": "context",
+     "provider": "vseprosport",
+     "source": "https://www.vseprosport.ru/news/2026/11/27/malaga-atletik-bilbao-prognoz-kf-2-25-i-stavki-na-match-chempionata-ispanii-28-nojabrja-2026-goda",
+     "sport": "football",
+     "div": "SP1",
+     "event_id": "401882790",
+     "kickoff": "2026-11-28T15:15:00+00:00",
+     "published_at": "2026-11-27T12:00:55+00:00",
+     "observed_at": "2026-11-27T21:31:05.020862+00:00",
+     "tables": []
+    }
+   ],
+   "dossier": {
+    "observed_at": "2026-11-28T14:27:17.176078+00:00",
+    "kickoff": "2026-11-28T15:15:00+00:00",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/summary?event=401882790",
+    "status": "available",
+    "facts": {
+     "table": {
+      "83": {
+       "rank": "1",
+       "gp": "13",
+       "w": "12",
+       "d": "0",
+       "l": "1",
+       "gd": "+36",
+       "pts": "36",
+       "of": 20,
+       "raw": {
+        "GP": "13",
+        "L": "1",
+        "GD": "+36",
+        "P": "36",
+        "D": "0",
+        "W": "12",
+        "R": "1",
+        "Total": "12-0-1"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "86": {
+       "rank": "2",
+       "gp": "13",
+       "w": "11",
+       "d": "0",
+       "l": "2",
+       "gd": "+22",
+       "pts": "33",
+       "of": 20,
+       "raw": {
+        "GP": "13",
+        "L": "2",
+        "GD": "+22",
+        "P": "33",
+        "D": "0",
+        "W": "11",
+        "R": "2",
+        "Total": "11-0-2"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "1068": {
+       "rank": "3",
+       "gp": "13",
+       "w": "10",
+       "d": "1",
+       "l": "2",
+       "gd": "+16",
+       "pts": "31",
+       "of": 20,
+       "raw": {
+        "GP": "13",
+        "L": "2",
+        "GD": "+16",
+        "P": "31",
+        "D": "1",
+        "W": "10",
+        "R": "3",
+        "Total": "10-1-2"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "244": {
+       "rank": "4",
+       "gp": "13",
+       "w": "8",
+       "d": "3",
+       "l": "2",
+       "gd": "+5",
+       "pts": "27",
+       "of": 20,
+       "raw": {
+        "GP": "13",
+        "L": "2",
+        "GD": "+5",
+        "P": "27",
+        "D": "3",
+        "W": "8",
+        "R": "4",
+        "Total": "8-3-2"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "89": {
+       "rank": "5",
+       "gp": "13",
+       "w": "7",
+       "d": "1",
+       "l": "5",
+       "gd": "0",
+       "pts": "22",
+       "of": 20,
+       "raw": {
+        "GP": "13",
+        "L": "5",
+        "GD": "0",
+        "P": "22",
+        "D": "1",
+        "W": "7",
+        "R": "5",
+        "Total": "7-1-5"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "87": {
+       "rank": "6",
+       "gp": "14",
+       "w": "6",
+       "d": "2",
+       "l": "6",
+       "gd": "-10",
+       "pts": "20",
+       "of": 20,
+       "raw": {
+        "GP": "14",
+        "L": "6",
+        "GD": "-10",
+        "P": "20",
+        "D": "2",
+        "W": "6",
+        "R": "6",
+        "Total": "6-2-6"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "243": {
+       "rank": "7",
+       "gp": "13",
+       "w": "5",
+       "d": "4",
+       "l": "4",
+       "gd": "-2",
+       "pts": "19",
+       "of": 20,
+       "raw": {
+        "GP": "13",
+        "L": "4",
+        "GD": "-2",
+        "P": "19",
+        "D": "4",
+        "W": "5",
+        "R": "7",
+        "Total": "5-4-4"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "93": {
+       "rank": "8",
+       "gp": "12",
+       "w": "4",
+       "d": "4",
+       "l": "4",
+       "gd": "+3",
+       "pts": "16",
+       "of": 20,
+       "raw": {
+        "GP": "12",
+        "L": "4",
+        "GD": "+3",
+        "P": "16",
+        "D": "4",
+        "W": "4",
+        "R": "8",
+        "Total": "4-4-4"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "96": {
+       "rank": "9",
+       "gp": "13",
+       "w": "4",
+       "d": "4",
+       "l": "5",
+       "gd": "0",
+       "pts": "16",
+       "of": 20,
+       "raw": {
+        "GP": "13",
+        "L": "5",
+        "GD": "0",
+        "P": "16",
+        "D": "4",
+        "W": "4",
+        "R": "9",
+        "Total": "4-4-5"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "102": {
+       "rank": "10",
+       "gp": "13",
+       "w": "4",
+       "d": "3",
+       "l": "6",
+       "gd": "+1",
+       "pts": "15",
+       "of": 20,
+       "raw": {
+        "GP": "13",
+        "L": "6",
+        "GD": "+1",
+        "P": "15",
+        "D": "3",
+        "W": "4",
+        "R": "10",
+        "Total": "4-3-6"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "88": {
+       "rank": "11",
+       "gp": "13",
+       "w": "4",
+       "d": "3",
+       "l": "6",
+       "gd": "0",
+       "pts": "15",
+       "of": 20,
+       "raw": {
+        "GP": "13",
+        "L": "6",
+        "GD": "0",
+        "P": "15",
+        "D": "3",
+        "W": "4",
+        "R": "11",
+        "Total": "4-3-6"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "90": {
+       "rank": "12",
+       "gp": "13",
+       "w": "3",
+       "d": "6",
+       "l": "4",
+       "gd": "-1",
+       "pts": "15",
+       "of": 20,
+       "raw": {
+        "GP": "13",
+        "L": "4",
+        "GD": "-1",
+        "P": "15",
+        "D": "6",
+        "W": "3",
+        "R": "12",
+        "Total": "3-6-4"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "97": {
+       "rank": "13",
+       "gp": "13",
+       "w": "4",
+       "d": "3",
+       "l": "6",
+       "gd": "-10",
+       "pts": "15",
+       "of": 20,
+       "raw": {
+        "GP": "13",
+        "L": "6",
+        "GD": "-10",
+        "P": "15",
+        "D": "3",
+        "W": "4",
+        "R": "13",
+        "Total": "4-3-6"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "85": {
+       "rank": "14",
+       "gp": "13",
+       "w": "2",
+       "d": "7",
+       "l": "4",
+       "gd": "-1",
+       "pts": "13",
+       "of": 20,
+       "raw": {
+        "GP": "13",
+        "L": "4",
+        "GD": "-1",
+        "P": "13",
+        "D": "7",
+        "W": "2",
+        "R": "14",
+        "Total": "2-7-4"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "1538": {
+       "rank": "15",
+       "gp": "14",
+       "w": "2",
+       "d": "6",
+       "l": "6",
+       "gd": "-7",
+       "pts": "12",
+       "of": 20,
+       "raw": {
+        "GP": "14",
+        "L": "6",
+        "GD": "-7",
+        "P": "12",
+        "D": "6",
+        "W": "2",
+        "R": "15",
+        "Total": "2-6-6"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "101": {
+       "rank": "16",
+       "gp": "12",
+       "w": "3",
+       "d": "3",
+       "l": "6",
+       "gd": "-7",
+       "pts": "12",
+       "of": 20,
+       "raw": {
+        "GP": "12",
+        "L": "6",
+        "GD": "-7",
+        "P": "12",
+        "D": "3",
+        "W": "3",
+        "R": "16",
+        "Total": "3-3-6"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "94": {
+       "rank": "17",
+       "gp": "13",
+       "w": "3",
+       "d": "3",
+       "l": "7",
+       "gd": "-11",
+       "pts": "12",
+       "of": 20,
+       "raw": {
+        "GP": "13",
+        "L": "7",
+        "GD": "-11",
+        "P": "12",
+        "D": "3",
+        "W": "3",
+        "R": "17",
+        "Total": "3-3-7"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "2922": {
+       "rank": "18",
+       "gp": "13",
+       "w": "3",
+       "d": "3",
+       "l": "7",
+       "gd": "-13",
+       "pts": "12",
+       "of": 20,
+       "raw": {
+        "GP": "13",
+        "L": "7",
+        "GD": "-13",
+        "P": "12",
+        "D": "3",
+        "W": "3",
+        "R": "18",
+        "Total": "3-3-7"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "3751": {
+       "rank": "19",
+       "gp": "13",
+       "w": "2",
+       "d": "5",
+       "l": "6",
+       "gd": "-6",
+       "pts": "11",
+       "of": 20,
+       "raw": {
+        "GP": "13",
+        "L": "6",
+        "GD": "-6",
+        "P": "11",
+        "D": "5",
+        "W": "2",
+        "R": "19",
+        "Total": "2-5-6"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "99": {
+       "rank": "20",
+       "gp": "13",
+       "w": "0",
+       "d": "5",
+       "l": "8",
+       "gd": "-15",
+       "pts": "5",
+       "of": 20,
+       "raw": {
+        "GP": "13",
+        "L": "8",
+        "GD": "-15",
+        "P": "5",
+        "D": "5",
+        "W": "0",
+        "R": "20",
+        "Total": "0-5-8"
+       },
+       "group": "Spanish LALIGA Standings"
+      }
+     },
+     "last5": {
+      "99": [
+       {
+        "res": "D",
+        "gf": 1,
+        "ga": 1,
+        "opp": "Alavés",
+        "home": false,
+        "date": "2026-10-23"
+       },
+       {
+        "res": "W",
+        "gf": 3,
+        "ga": 0,
+        "opp": "Sporting de Alcázar",
+        "home": false,
+        "date": "2026-10-27"
+       },
+       {
+        "res": "L",
+        "gf": 1,
+        "ga": 2,
+        "opp": "Real Betis",
+        "home": false,
+        "date": "2026-10-31"
+       },
+       {
+        "res": "L",
+        "gf": 1,
+        "ga": 2,
+        "opp": "Racing Santander",
+        "home": true,
+        "date": "2026-11-07"
+       },
+       {
+        "res": "L",
+        "gf": 0,
+        "ga": 1,
+        "opp": "Osasuna",
+        "home": false,
+        "date": "2026-11-22"
+       }
+      ],
+      "93": [
+       {
+        "res": "W",
+        "gf": 4,
+        "ga": 0,
+        "opp": "Getafe",
+        "home": true,
+        "date": "2026-10-25"
+       },
+       {
+        "res": "W",
+        "gf": 6,
+        "ga": 1,
+        "opp": "AE Prat",
+        "home": false,
+        "date": "2026-10-29"
+       },
+       {
+        "res": "W",
+        "gf": 2,
+        "ga": 1,
+        "opp": "Real Sociedad",
+        "home": true,
+        "date": "2026-11-01"
+       },
+       {
+        "res": "D",
+        "gf": 1,
+        "ga": 1,
+        "opp": "Osasuna",
+        "home": false,
+        "date": "2026-11-07"
+       },
+       {
+        "res": "L",
+        "gf": 0,
+        "ga": 1,
+        "opp": "Espanyol",
+        "home": true,
+        "date": "2026-11-20"
+       }
+      ]
+     },
+     "h2h": [
+      {
+       "date": "2018-02-25",
+       "home_id": "93",
+       "hs": "2",
+       "as": "1"
+      },
+      {
+       "date": "2017-09-23",
+       "home_id": "99",
+       "hs": "3",
+       "as": "3"
+      },
+      {
+       "date": "2017-03-05",
+       "home_id": "93",
+       "hs": "1",
+       "as": "0"
+      },
+      {
+       "date": "2016-10-02",
+       "home_id": "99",
+       "hs": "2",
+       "as": "1"
+      },
+      {
+       "date": "2016-04-17",
+       "home_id": "99",
+       "hs": "0",
+       "as": "1"
+      }
+     ],
+     "lineups": {
+      "99": {
+       "formation": "4-4-2",
+       "starters": [
+        "Alfonso Herrero",
+        "Ángel Recio",
+        "Diego Murillo",
+        "José Salinas",
+        "Carlos Puga",
+        "Daniel Lorenzo",
+        "Izan Merino",
+        "Joaquín Muñoz",
+        "David Larrubia",
+        "Adrián Niño",
+        "Jens Cajuste"
+       ]
+      },
+      "93": {
+       "formation": "4-2-3-1",
+       "starters": [
+        "Unai Simón",
+        "Hugo Rincón",
+        "Aymeric Laporte",
+        "Yuri Berchiche",
+        "Aitor Paredes",
+        "Álex Berenguer",
+        "Oihan Sancet",
+        "Beñat Gerenabarrena",
+        "Nico Williams",
+        "Iñigo Ruiz de Galarreta",
+        "Iñaki Williams"
+       ]
+      }
+     },
+     "leaders": {
+      "99": [
+       [
+        "Goals",
+        "Adrián Niño",
+        "Matches: 9, Goals: 5"
+       ],
+       [
+        "Assists",
+        "Pablo Martínez",
+        "Matches: 9, Assists: 2"
+       ],
+       [
+        "Total Shots",
+        "Chupete",
+        "25"
+       ]
+      ],
+      "93": [
+       [
+        "Goals",
+        "Álex Berenguer",
+        "Matches: 13, Goals: 4"
+       ],
+       [
+        "Assists",
+        "Álex Berenguer",
+        "Matches: 13, Assists: 4"
+       ],
+       [
+        "Total Shots",
+        "Iñaki Williams",
+        "28"
+       ]
+      ]
+     },
+     "venue": "La Rosaleda",
+     "city": "Malaga"
+    }
+   }
+  },
+  "extra": {
+   "corners": {
+    "home": 4.097626201923077,
+    "away": 7.093209134615385,
+    "total": 11.190835336538463,
+    "lines": {
+     "8.5": 0.7845199342742646,
+     "9.5": 0.6798356514156101,
+     "10.5": 0.562685194236128
+    }
+   },
+   "cards": {
+    "total": 4.142307692307693,
+    "lines": {
+     "3.5": 0.5938265102097706,
+     "4.5": 0.3989422313057205,
+     "5.5": 0.23748810178290325
+    }
+   }
+  },
+  "msg_id": 9975,
+  "btn": 2
  },
  "401882297": {
   "status": "waiting_data",
@@ -33295,7 +34287,7 @@
   "sport": "football",
   "div": "SP2",
   "reason": "edge_below_minimum",
-  "retry_at": 1795875898.552616
+  "retry_at": 1795876618.704459
  },
  "401882296": {
   "status": "waiting_data",
@@ -33303,6 +34295,6 @@
   "sport": "football",
   "div": "SP2",
   "reason": "edge_below_minimum",
-  "retry_at": 1795875898.552616
+  "retry_at": 1795876618.704459
  }
 }
