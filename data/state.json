@@ -3036,7 +3036,7 @@
   "external_sources": {
    "providers": {
     "legalbet": {
-     "at": "2026-11-28T15:00:58.585706+00:00",
+     "at": "2026-11-28T15:30:58.594277+00:00",
      "status": "ok",
      "discovered": 1,
      "pages": 1,
@@ -3047,29 +3047,27 @@
      "contexts": 1
     },
     "livesport": {
-     "at": "2026-11-28T15:00:58.585706+00:00",
+     "at": "2026-11-28T15:30:58.594277+00:00",
      "status": "ok",
-     "discovered": 25,
+     "discovered": 27,
      "pages": 6,
      "opinions": 10,
      "mapped": 5,
      "articles_available": 46,
-     "next_offset": 23,
+     "next_offset": 29,
      "contexts": 6
     },
     "metaratings": {
-     "at": "2026-11-28T15:00:58.585706+00:00",
-     "status": "ok",
-     "discovered": 15,
-     "pages": 6,
-     "opinions": 24,
-     "mapped": 2,
-     "articles_available": 42,
-     "next_offset": 14,
-     "contexts": 6
+     "at": "2026-11-28T15:30:58.594277+00:00",
+     "status": "unavailable",
+     "discovered": 0,
+     "pages": 0,
+     "opinions": 0,
+     "mapped": 0,
+     "error": "ConnectTimeout"
     },
     "rb": {
-     "at": "2026-11-28T15:00:58.585706+00:00",
+     "at": "2026-11-28T15:30:58.594277+00:00",
      "status": "ok",
      "discovered": 2,
      "pages": 2,
@@ -3080,18 +3078,20 @@
      "contexts": 1
     },
     "vseprosport": {
-     "at": "2026-11-28T15:00:58.585706+00:00",
-     "status": "unavailable",
-     "discovered": 0,
-     "pages": 0,
+     "at": "2026-11-28T15:30:58.594277+00:00",
+     "status": "ok",
+     "discovered": 5,
+     "pages": 5,
      "opinions": 0,
      "mapped": 0,
-     "error": "ConnectionError"
+     "articles_available": 8,
+     "next_offset": 5,
+     "contexts": 5
     }
    },
-   "opinions": 88,
+   "opinions": 90,
    "snapshots": 0,
-   "contexts": 242,
+   "contexts": 246,
    "model": {
     "weight": 0.0,
     "status": "collecting",
@@ -3188,10 +3188,10 @@
    }
   },
   "source": {
-   "last_success": "2026-11-28T15:10:58.388596+00:00",
+   "last_success": "2026-11-28T15:30:58.594277+00:00",
    "parsed": 337,
-   "added": 67,
-   "discovered_matches": 37,
+   "added": 46,
+   "discovered_matches": 31,
    "pages": 16,
    "errors": [],
    "parsed_by_sport": {
@@ -3204,13 +3204,13 @@
    }
   },
   "error": null,
-  "tips": 21734,
+  "tips": 21760,
   "snapshots": 481,
-  "unmapped_markets": 32602,
+  "unmapped_markets": 32622,
   "quote_matches": 193
  },
  "vk_rss_audit": {
-  "last_poll": "2026-11-28T18:28:58.657922+03:00",
+  "last_poll": "2026-11-28T18:30:58.594277+03:00",
   "cursor": "511",
   "posts": [
    {
@@ -4196,7 +4196,7 @@
    "401882790": "in",
    "401882297": "in",
    "401882296": "in",
-   "401875537": "pre",
+   "401875537": "in",
    "401885392": "pre",
    "401885388": "pre",
    "401888368": "pre",
@@ -4365,7 +4365,10 @@
    "1817119": "pre",
    "1817118": "pre",
    "1817121": "pre",
-   "1817120": "pre"
+   "1817120": "pre",
+   "401841334": "pre",
+   "401841331": "pre",
+   "401841330": "pre"
   },
   "daily": {
    "day": "2026-11-28"
