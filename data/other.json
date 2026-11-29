@@ -4871,11 +4871,246 @@
   "btn": 2
  },
  "NHL|401892821": {
-  "status": "waiting_data",
-  "kickoff": "2026-11-29T05:00:00+03:00",
-  "sport": "hockey",
+  "id": "401892821",
   "div": "NHL",
-  "reason": "no_qualified_real_market",
-  "retry_at": 1795916681.156712
+  "sport": "hockey",
+  "kickoff": "2026-11-29T05:00:00+03:00",
+  "state": "pre",
+  "completed": false,
+  "status": "reviewed",
+  "detail": "Sat, November 28th at 9:00 PM EST",
+  "clock": "0:00",
+  "period": 0,
+  "home": {
+   "id": "8",
+   "name": "Los Angeles Kings",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/la.png",
+   "color": "121212",
+   "score": "0",
+   "record": "9-12-2",
+   "periods": [],
+   "ru": "Лос-Анджелес"
+  },
+  "away": {
+   "id": "25",
+   "name": "Anaheim Ducks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ana.png",
+   "color": "fc4c02",
+   "score": "0",
+   "record": "12-14-1",
+   "periods": [],
+   "ru": "Анахайм"
+  },
+  "odds": {
+   "H": 1.704,
+   "A": 2.2,
+   "line": 6.5,
+   "over": 1.926,
+   "under": 1.893,
+   "spread": -1.5,
+   "sp_h": 2.7,
+   "sp_a": 1.488
+  },
+  "probs": {
+   "HK_ML_H": 0.5635267822383508,
+   "HK_ML_A": 0.4364732177616493,
+   "HK_H": 0.48218242992592925,
+   "HK_D": 0.15643144675465684,
+   "HK_A": 0.36138612331941405,
+   "HK_O5.5": 0.6513820186647836,
+   "HK_U5.5": 0.34861798133521654,
+   "HK_O6.5": 0.4956674955094785,
+   "HK_U6.5": 0.5043325044905216,
+   "HK_O7.5": 0.3478153738599361,
+   "HK_U7.5": 0.6521846261400641,
+   "HK_IT1O1.5": 0.8664612065535856,
+   "HK_IT1O2.5": 0.6831897218411119,
+   "HK_IT1O3.5": 0.4679197099045863,
+   "HK_IT2O1.5": 0.8183789787588229,
+   "HK_IT2O2.5": 0.6035830729137108,
+   "HK_IT2O3.5": 0.3799974204119169,
+   "HK_H-1.5": 0.3291034244015769,
+   "HK_A+1.5": 0.6708965755984232,
+   "HK_A-1.5": 0.22572827397276987,
+   "HK_H+1.5": 0.7742717260272304
+  },
+  "labels": {
+   "HK_ML_H": "П1 (с ОТ и буллитами)",
+   "HK_ML_A": "П2 (с ОТ и буллитами)",
+   "HK_H": "П1 в основное время",
+   "HK_D": "Ничья в основное время",
+   "HK_A": "П2 в основное время",
+   "HK_O5.5": "ТБ 5.5",
+   "HK_U5.5": "ТМ 5.5",
+   "HK_O6.5": "ТБ 6.5",
+   "HK_U6.5": "ТМ 6.5",
+   "HK_O7.5": "ТБ 7.5",
+   "HK_U7.5": "ТМ 7.5",
+   "HK_IT1O1.5": "ИТ1 больше 1.5",
+   "HK_IT1O2.5": "ИТ1 больше 2.5",
+   "HK_IT1O3.5": "ИТ1 больше 3.5",
+   "HK_IT2O1.5": "ИТ2 больше 1.5",
+   "HK_IT2O2.5": "ИТ2 больше 2.5",
+   "HK_IT2O3.5": "ИТ2 больше 3.5",
+   "HK_H-1.5": "Ф1 (−1.5)",
+   "HK_A+1.5": "Ф2 (+1.5)",
+   "HK_A-1.5": "Ф2 (−1.5)",
+   "HK_H+1.5": "Ф1 (+1.5)"
+  },
+  "real": {
+   "HK_ML_H": 1.704,
+   "HK_ML_A": 2.2,
+   "HK_O6.5": 1.926,
+   "HK_U6.5": 1.893
+  },
+  "center": "Ожидаемые голы 3.5 : 3.1",
+  "bar": [
+   0.5635267822383508,
+   0,
+   0.4364732177616493
+  ],
+  "model": {
+   "lh": 3.523788967076677,
+   "la": 3.1227641647371973
+  },
+  "stavka_signal": {
+   "status": "collecting",
+   "weight": 0.0,
+   "authors": 14,
+   "group": "hockey",
+   "snapshot": "NHL|401892821",
+   "source": "https://stavka.tv"
+  },
+  "research": {
+   "articles": [
+    {
+     "id": "b2fe2c8ba0177d0f14e80ebb",
+     "kind": "context",
+     "provider": "metaratings",
+     "source": "https://metaratings.ru/prognozy/hokkey/los-andzheles-anahajm-prognoz-na-match-nhl-29-noyabrya-2026-goda/",
+     "sport": "hockey",
+     "div": "NHL",
+     "event_id": "401892821",
+     "kickoff": "2026-11-29T02:00:00+00:00",
+     "published_at": "2026-11-28T08:35:00+00:00",
+     "observed_at": "2026-11-28T17:01:45.999663+00:00",
+     "tables": []
+    }
+   ],
+   "dossier": null
+  },
+  "main": {
+   "key": "HK_ML_H",
+   "label": "П1 (с ОТ и буллитами)",
+   "p": 0.5635,
+   "odds": 1.7,
+   "est": false,
+   "stake": 0.5,
+   "strategy": "external_trial",
+   "selection_mode": "external_fallback",
+   "trial_expires_at": null,
+   "probability_origin": "baseline_model",
+   "model_edge": -0.042,
+   "source_count": 10,
+   "source_refs": [
+    {
+     "author": "/predictors/roman-sukotnov-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/ice-hockey/29-11-2026-los-angeles-kings-anaheim-ducks",
+     "published_at": "2026-11-28T03:39:00+00:00",
+     "observed_at": "2026-11-28T03:42:55.438049+00:00",
+     "odds": 1.66,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/ilya-kurbatov-2",
+     "provider": null,
+     "source": "https://stavka.tv/matches/ice-hockey/29-11-2026-los-angeles-kings-anaheim-ducks",
+     "published_at": "2026-11-28T05:41:00+00:00",
+     "observed_at": "2026-11-28T05:46:35.144040+00:00",
+     "odds": 1.66,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/aleksey-soldatov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/ice-hockey/29-11-2026-los-angeles-kings-anaheim-ducks",
+     "published_at": "2026-11-28T11:21:00+00:00",
+     "observed_at": "2026-11-28T11:44:56.270403+00:00",
+     "odds": 1.7,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/black-cernaia-mamba-mamba",
+     "provider": null,
+     "source": "https://stavka.tv/matches/ice-hockey/29-11-2026-los-angeles-kings-anaheim-ducks",
+     "published_at": "2026-11-28T13:45:00+00:00",
+     "observed_at": "2026-11-28T13:46:58.721645+00:00",
+     "odds": 1.7,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/sergey-shein",
+     "provider": null,
+     "source": "https://stavka.tv/matches/ice-hockey/29-11-2026-los-angeles-kings-anaheim-ducks",
+     "published_at": "2026-11-28T14:08:00+00:00",
+     "observed_at": "2026-11-28T14:28:58.715037+00:00",
+     "odds": 1.7,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/padenie-materatstsi",
+     "provider": null,
+     "source": "https://stavka.tv/matches/ice-hockey/29-11-2026-los-angeles-kings-anaheim-ducks",
+     "published_at": "2026-11-28T14:10:00+00:00",
+     "observed_at": "2026-11-28T14:28:58.715037+00:00",
+     "odds": 1.7,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/sergei-kitaev-3-ak",
+     "provider": null,
+     "source": "https://stavka.tv/matches/ice-hockey/29-11-2026-los-angeles-kings-anaheim-ducks",
+     "published_at": "2026-11-28T19:50:00+00:00",
+     "observed_at": "2026-11-28T19:57:18.991165+00:00",
+     "odds": 1.7,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/alex-gleb",
+     "provider": null,
+     "source": "https://stavka.tv/matches/ice-hockey/29-11-2026-los-angeles-kings-anaheim-ducks",
+     "published_at": "2026-11-28T21:19:00+00:00",
+     "observed_at": "2026-11-28T21:22:33.099355+00:00",
+     "odds": 1.7,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/ksenia-prognoz",
+     "provider": null,
+     "source": "https://stavka.tv/matches/ice-hockey/29-11-2026-los-angeles-kings-anaheim-ducks",
+     "published_at": "2026-11-28T23:25:00+00:00",
+     "observed_at": "2026-11-28T23:26:41.541872+00:00",
+     "odds": 1.7,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/iurii-sycev",
+     "provider": null,
+     "source": "https://stavka.tv/matches/ice-hockey/29-11-2026-los-angeles-kings-anaheim-ducks",
+     "published_at": "2026-11-29T00:48:00+00:00",
+     "observed_at": "2026-11-29T00:52:40.977028+00:00",
+     "odds": 1.7,
+     "price_kind": "author_recorded"
+    }
+   ]
+  },
+  "bold": {},
+  "open": {
+   "HK_ML_H": 0.5635
+  },
+  "top": false,
+  "msg_id": 10140,
+  "btn": 2
  }
 }

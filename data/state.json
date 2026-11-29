@@ -1570,7 +1570,7 @@
  "value_day": "2026-11-28",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-11-28",
- "site_stamp": "1615|10139|2026-11-29 04|6|c867024d24d0b918",
+ "site_stamp": "1615|10141|2026-11-29 04|6|68d470c04385e01f",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1741,7 +1741,7 @@
  "push_watch": {},
  "news_video": true,
  "vk_last": 5728,
- "dz_last": 10139,
+ "dz_last": 10141,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "now",
  "vk_mode": "photo",
@@ -3070,7 +3070,7 @@
   "external_sources": {
    "providers": {
     "legalbet": {
-     "at": "2026-11-29T01:14:41.749699+00:00",
+     "at": "2026-11-29T01:46:41.307504+00:00",
      "status": "ok",
      "discovered": 0,
      "pages": 0,
@@ -3081,29 +3081,29 @@
      "contexts": 0
     },
     "livesport": {
-     "at": "2026-11-29T01:14:41.749699+00:00",
+     "at": "2026-11-29T01:46:41.307504+00:00",
      "status": "ok",
      "discovered": 20,
      "pages": 6,
-     "opinions": 6,
-     "mapped": 3,
+     "opinions": 10,
+     "mapped": 4,
      "articles_available": 31,
-     "next_offset": 17,
+     "next_offset": 23,
      "contexts": 6
     },
     "metaratings": {
-     "at": "2026-11-29T01:14:41.749699+00:00",
+     "at": "2026-11-29T01:46:41.307504+00:00",
      "status": "ok",
-     "discovered": 14,
+     "discovered": 15,
      "pages": 6,
      "opinions": 24,
-     "mapped": 5,
-     "articles_available": 40,
-     "next_offset": 12,
+     "mapped": 1,
+     "articles_available": 41,
+     "next_offset": 18,
      "contexts": 6
     },
     "rb": {
-     "at": "2026-11-29T01:14:41.749699+00:00",
+     "at": "2026-11-29T01:46:41.307504+00:00",
      "status": "ok",
      "discovered": 2,
      "pages": 2,
@@ -3114,15 +3114,15 @@
      "contexts": 1
     },
     "vseprosport": {
-     "at": "2026-11-29T01:14:41.749699+00:00",
+     "at": "2026-11-29T01:46:41.307504+00:00",
      "status": "ok",
-     "discovered": 8,
+     "discovered": 9,
      "pages": 6,
      "opinions": 0,
      "mapped": 0,
      "articles_available": 10,
-     "next_offset": 8,
-     "contexts": 3
+     "next_offset": 14,
+     "contexts": 1
     }
    },
    "opinions": 99,
@@ -3246,7 +3246,7 @@
   "quote_matches": 211
  },
  "vk_rss_audit": {
-  "last_poll": "2026-11-29T04:44:41.087649+03:00",
+  "last_poll": "2026-11-29T04:46:41.307504+03:00",
   "cursor": "528",
   "posts": [
    {
@@ -4217,7 +4217,7 @@
    "401933723": "post",
    "401921318": "post",
    "401912709": "post",
-   "401936353": "in",
+   "401936353": "post",
    "401888558": "post",
    "401933722": "post",
    "401850706": "post",
@@ -11365,19 +11365,20 @@
    "estimated": false
   },
   "hockey|NHL|401892821": {
-   "reason": "no_qualified_real_market",
-   "checked_at": "2026-11-29T01:35:06.273721+00:00",
+   "reason": "published",
+   "checked_at": "2026-11-29T01:47:30.351080+00:00",
    "kickoff": "2026-11-29T05:00:00+03:00",
    "sport": "hockey",
    "id": "401892821",
    "home": "Лос-Анджелес",
    "away": "Анахайм",
-   "priced_markets": 4,
-   "market": "ТМ 7.5",
-   "probability": 0.6522,
-   "odds": 1.43,
-   "edge": -0.06735,
-   "estimated": true
+   "market": "П1 (с ОТ и буллитами)",
+   "strategy": "external_trial",
+   "source_count": 10,
+   "probability": 0.5635,
+   "odds": 1.7,
+   "edge": -0.04205,
+   "estimated": false
   }
  },
  "source_trial": {
@@ -27910,6 +27911,121 @@
        "published_at": "2026-11-28T23:44:00+00:00",
        "observed_at": "2026-11-28T23:48:41.532226+00:00",
        "odds": 1.45,
+       "price_kind": "author_recorded"
+      }
+     ]
+    }
+   },
+   "hockey|NHL|401892821": {
+    "status": "open",
+    "id": "401892821",
+    "sport": "hockey",
+    "div": "NHL",
+    "kickoff": "2026-11-29T05:00:00+03:00",
+    "published_at": "2026-11-29T01:47:26.931672+00:00",
+    "msg_id": 10140,
+    "tip": {
+     "key": "HK_ML_H",
+     "label": "П1 (с ОТ и буллитами)",
+     "p": 0.5635,
+     "odds": 1.7,
+     "est": false,
+     "stake": 0.5,
+     "strategy": "external_trial",
+     "selection_mode": "external_fallback",
+     "trial_expires_at": null,
+     "probability_origin": "baseline_model",
+     "model_edge": -0.042,
+     "source_count": 10,
+     "source_refs": [
+      {
+       "author": "/predictors/roman-sukotnov-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/29-11-2026-los-angeles-kings-anaheim-ducks",
+       "published_at": "2026-11-28T03:39:00+00:00",
+       "observed_at": "2026-11-28T03:42:55.438049+00:00",
+       "odds": 1.66,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/ilya-kurbatov-2",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/29-11-2026-los-angeles-kings-anaheim-ducks",
+       "published_at": "2026-11-28T05:41:00+00:00",
+       "observed_at": "2026-11-28T05:46:35.144040+00:00",
+       "odds": 1.66,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksey-soldatov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/29-11-2026-los-angeles-kings-anaheim-ducks",
+       "published_at": "2026-11-28T11:21:00+00:00",
+       "observed_at": "2026-11-28T11:44:56.270403+00:00",
+       "odds": 1.7,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/black-cernaia-mamba-mamba",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/29-11-2026-los-angeles-kings-anaheim-ducks",
+       "published_at": "2026-11-28T13:45:00+00:00",
+       "observed_at": "2026-11-28T13:46:58.721645+00:00",
+       "odds": 1.7,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/sergey-shein",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/29-11-2026-los-angeles-kings-anaheim-ducks",
+       "published_at": "2026-11-28T14:08:00+00:00",
+       "observed_at": "2026-11-28T14:28:58.715037+00:00",
+       "odds": 1.7,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/padenie-materatstsi",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/29-11-2026-los-angeles-kings-anaheim-ducks",
+       "published_at": "2026-11-28T14:10:00+00:00",
+       "observed_at": "2026-11-28T14:28:58.715037+00:00",
+       "odds": 1.7,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/sergei-kitaev-3-ak",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/29-11-2026-los-angeles-kings-anaheim-ducks",
+       "published_at": "2026-11-28T19:50:00+00:00",
+       "observed_at": "2026-11-28T19:57:18.991165+00:00",
+       "odds": 1.7,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/alex-gleb",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/29-11-2026-los-angeles-kings-anaheim-ducks",
+       "published_at": "2026-11-28T21:19:00+00:00",
+       "observed_at": "2026-11-28T21:22:33.099355+00:00",
+       "odds": 1.7,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/ksenia-prognoz",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/29-11-2026-los-angeles-kings-anaheim-ducks",
+       "published_at": "2026-11-28T23:25:00+00:00",
+       "observed_at": "2026-11-28T23:26:41.541872+00:00",
+       "odds": 1.7,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/iurii-sycev",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/29-11-2026-los-angeles-kings-anaheim-ducks",
+       "published_at": "2026-11-29T00:48:00+00:00",
+       "observed_at": "2026-11-29T00:52:40.977028+00:00",
+       "odds": 1.7,
        "price_kind": "author_recorded"
       }
      ]
