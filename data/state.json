@@ -1570,7 +1570,7 @@
  "value_day": "2026-11-29",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-11-29",
- "site_stamp": "1632|10317|2026-11-29 22|6|5a36e6e87f017533",
+ "site_stamp": "1632|10325|2026-11-29 22|6|9641548214f28b40",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1738,7 +1738,7 @@
  "push_watch": {},
  "news_video": true,
  "vk_last": 5728,
- "dz_last": 10317,
+ "dz_last": 10325,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "now",
  "vk_mode": "photo",
@@ -3294,7 +3294,7 @@
   "quote_matches": 237
  },
  "vk_rss_audit": {
-  "last_poll": "2026-11-29T22:27:44.367642+03:00",
+  "last_poll": "2026-11-29T22:29:44.571915+03:00",
   "cursor": "552",
   "posts": [
    {
@@ -4340,7 +4340,7 @@
    "401896720": "post",
    "401874727": "post",
    "401882795": "post",
-   "401883105": "in",
+   "401883105": "post",
    "401878927": "in",
    "401885390": "in",
    "401878925": "in",
@@ -4478,45 +4478,6 @@
   }
  },
  "forecast_decisions": {
-  "esports|DOTA|1816479": {
-   "reason": "no_real_odds",
-   "checked_at": "2026-11-24T17:24:07.233902+00:00",
-   "kickoff": "2026-11-24T20:30:00+03:00",
-   "sport": "esports",
-   "id": "1816479",
-   "home": "OG",
-   "away": "Aurora",
-   "priced_markets": 0,
-   "market": "Всухую (2:0 или 0:2)",
-   "probability": 0.5028,
-   "odds": 1.85,
-   "edge": -0.06982,
-   "estimated": true
-  },
-  "football|I2|401899536": {
-   "reason": "no_qualified_real_market",
-   "checked_at": "2026-11-24T17:46:06.808119+00:00",
-   "kickoff": "2026-11-24T21:00:00+03:00",
-   "sport": "football",
-   "id": "401899536",
-   "home": "Юве Стабия",
-   "away": "Катандзаро",
-   "priced_markets": 6,
-   "market": "Обе забьют — да",
-   "probability": 0.5766,
-   "odds": 1.61,
-   "edge": -0.07167,
-   "estimated": true
-  },
-  "tennis|WTA|186821": {
-   "reason": "insufficient_history_or_odds",
-   "checked_at": "2026-11-24T17:46:08.664182+00:00",
-   "kickoff": "2026-11-24T21:00:00+03:00",
-   "sport": "tennis",
-   "id": "186821",
-   "home": "Лурдес Эйала",
-   "away": "Ирен Бурильо"
-  },
   "tennis|WTA|186826": {
    "reason": "no_real_odds",
    "checked_at": "2026-11-24T17:46:09.993080+00:00",
@@ -11890,23 +11851,24 @@
    "estimated": false
   },
   "football|I1|401874994": {
-   "reason": "no_qualified_real_market",
-   "checked_at": "2026-11-29T19:18:09.779420+00:00",
+   "reason": "published",
+   "checked_at": "2026-11-29T19:30:23.283599+00:00",
    "kickoff": "2026-11-29T22:45:00+03:00",
    "sport": "football",
    "id": "401874994",
    "home": "Комо",
    "away": "Ювентус",
-   "priced_markets": 6,
-   "market": "Обе забьют — да",
-   "probability": 0.5576,
-   "odds": 1.67,
-   "edge": -0.06881,
-   "estimated": true
+   "market": "П1",
+   "strategy": "external_trial",
+   "source_count": 28,
+   "probability": 0.4814,
+   "odds": 1.95,
+   "edge": -0.06127,
+   "estimated": false
   },
   "football|F1|401876389": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-11-29T19:18:10.375527+00:00",
+   "checked_at": "2026-11-29T19:30:23.871144+00:00",
    "kickoff": "2026-11-29T22:45:00+03:00",
    "sport": "football",
    "id": "401876389",
@@ -11978,6 +11940,50 @@
    "odds": 1.65,
    "edge": -0.06726,
    "estimated": true
+  },
+  "football|P1|401885387": {
+   "reason": "no_qualified_real_market",
+   "checked_at": "2026-11-29T19:30:24.453319+00:00",
+   "kickoff": "2026-11-29T23:30:00+03:00",
+   "sport": "football",
+   "id": "401885387",
+   "home": "Порту",
+   "away": "Спортинг",
+   "priced_markets": 6,
+   "market": "Обе забьют — да",
+   "probability": 0.5357,
+   "odds": 1.74,
+   "edge": -0.06788,
+   "estimated": true
+  },
+  "football|PAR|401888644": {
+   "reason": "no_qualified_real_market",
+   "checked_at": "2026-11-29T19:30:25.044467+00:00",
+   "kickoff": "2026-11-29T23:30:00+03:00",
+   "sport": "football",
+   "id": "401888644",
+   "home": "Cerro Porteño",
+   "away": "Гуарани",
+   "priced_markets": 6,
+   "market": "Обе забьют — да",
+   "probability": 0.5368,
+   "odds": 1.73,
+   "edge": -0.07134,
+   "estimated": true
+  },
+  "basketball|NBA|401910054": {
+   "reason": "published",
+   "checked_at": "2026-11-29T19:30:40.057115+00:00",
+   "kickoff": "2026-11-29T23:30:00+03:00",
+   "sport": "basketball",
+   "id": "401910054",
+   "home": "Кливленд",
+   "away": "Майами Хит",
+   "market": "П1 (с ОТ)",
+   "probability": 0.5497,
+   "odds": 1.85,
+   "edge": 0.01694,
+   "estimated": false
   }
  },
  "source_trial": {
@@ -30371,7 +30377,7 @@
     "profit_pct": -0.5
    },
    "football|SP1|401882795": {
-    "status": "open",
+    "status": "settled",
     "id": "401882795",
     "sport": "football",
     "div": "SP1",
@@ -30456,7 +30462,10 @@
        "price_kind": "author_recorded"
       }
      ]
-    }
+    },
+    "settled_at": "2026-11-29T19:29:44.571915+00:00",
+    "hit": true,
+    "profit_pct": 0.73
    },
    "football|P1|401885390": {
     "status": "open",
@@ -30645,6 +30654,283 @@
        "published_at": "2026-11-29T08:27:00+00:00",
        "observed_at": "2026-11-29T08:33:28.819722+00:00",
        "odds": 2.85,
+       "price_kind": "author_recorded"
+      }
+     ]
+    }
+   },
+   "football|I1|401874994": {
+    "status": "open",
+    "id": "401874994",
+    "sport": "football",
+    "div": "I1",
+    "kickoff": "2026-11-29T22:45:00+03:00",
+    "published_at": "2026-11-29T19:30:19.858200+00:00",
+    "msg_id": 10322,
+    "tip": {
+     "key": "H",
+     "label": "П1",
+     "p": 0.4814,
+     "odds": 1.95,
+     "est": false,
+     "stake": 0.5,
+     "strategy": "external_trial",
+     "selection_mode": "external_fallback",
+     "trial_expires_at": null,
+     "probability_origin": "baseline_model",
+     "model_edge": -0.06135,
+     "source_count": 28,
+     "source_refs": [
+      {
+       "author": "/predictors/skayz999",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/29-11-2026-como-1907-juventus-turin",
+       "published_at": "2026-11-28T18:16:00+00:00",
+       "observed_at": "2026-11-29T07:11:14.153080+00:00",
+       "odds": 1.97,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "expert:александр москвин",
+       "provider": "metaratings",
+       "source": "https://metaratings.ru/prognozy/futbol/komo-yuventus-prognoz-na-match-serii-a-29-noyabrya-2026-goda/",
+       "published_at": "2026-11-28T18:36:52+00:00",
+       "observed_at": "2026-11-29T05:55:45.035635+00:00",
+       "odds": 2.0,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/podkat-spensa",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/29-11-2026-como-1907-juventus-turin",
+       "published_at": "2026-11-28T20:25:00+00:00",
+       "observed_at": "2026-11-29T07:11:14.153080+00:00",
+       "odds": 1.97,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/valar-doxaeris",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/29-11-2026-como-1907-juventus-turin",
+       "published_at": "2026-11-28T21:19:00+00:00",
+       "observed_at": "2026-11-28T21:22:33.099355+00:00",
+       "odds": 1.97,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/egor-002",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/29-11-2026-como-1907-juventus-turin",
+       "published_at": "2026-11-28T21:50:00+00:00",
+       "observed_at": "2026-11-29T07:11:14.153080+00:00",
+       "odds": 1.97,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/arsen-carikaev",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/29-11-2026-como-1907-juventus-turin",
+       "published_at": "2026-11-28T22:51:00+00:00",
+       "observed_at": "2026-11-29T07:11:14.153080+00:00",
+       "odds": 1.97,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/shogo-wada",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/29-11-2026-como-1907-juventus-turin",
+       "published_at": "2026-11-28T23:49:00+00:00",
+       "observed_at": "2026-11-29T07:11:14.153080+00:00",
+       "odds": 1.97,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/azenit-100",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/29-11-2026-como-1907-juventus-turin",
+       "published_at": "2026-11-29T00:08:00+00:00",
+       "observed_at": "2026-11-29T00:10:41.376375+00:00",
+       "odds": 1.97,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/maksim-tampa",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/29-11-2026-como-1907-juventus-turin",
+       "published_at": "2026-11-29T00:48:00+00:00",
+       "observed_at": "2026-11-29T00:52:40.977028+00:00",
+       "odds": 1.97,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/oleg-kovanev-2",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/29-11-2026-como-1907-juventus-turin",
+       "published_at": "2026-11-29T02:00:00+00:00",
+       "observed_at": "2026-11-29T02:14:41.847433+00:00",
+       "odds": 1.97,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksei-bondarenko-9",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/29-11-2026-como-1907-juventus-turin",
+       "published_at": "2026-11-29T03:27:00+00:00",
+       "observed_at": "2026-11-29T03:39:23.723852+00:00",
+       "odds": 1.97,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/nikitarsk11",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/29-11-2026-como-1907-juventus-turin",
+       "published_at": "2026-11-29T04:16:00+00:00",
+       "observed_at": "2026-11-29T04:22:21.533643+00:00",
+       "odds": 1.97,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/sk-house-i-ne-tolko",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/29-11-2026-como-1907-juventus-turin",
+       "published_at": "2026-11-29T04:58:00+00:00",
+       "observed_at": "2026-11-29T05:03:11.927979+00:00",
+       "odds": 1.97,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/artem-iakovlev",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/29-11-2026-como-1907-juventus-turin",
+       "published_at": "2026-11-29T05:25:00+00:00",
+       "observed_at": "2026-11-29T07:11:14.153080+00:00",
+       "odds": 1.97,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/maksim-cernov-3",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/29-11-2026-como-1907-juventus-turin",
+       "published_at": "2026-11-29T05:45:00+00:00",
+       "observed_at": "2026-11-29T05:47:11.767502+00:00",
+       "odds": 1.97,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/vladimir-48",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/29-11-2026-como-1907-juventus-turin",
+       "published_at": "2026-11-29T06:23:00+00:00",
+       "observed_at": "2026-11-29T06:29:12.005637+00:00",
+       "odds": 1.97,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/pliuskin",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/29-11-2026-como-1907-juventus-turin",
+       "published_at": "2026-11-29T07:07:00+00:00",
+       "observed_at": "2026-11-29T07:11:14.153080+00:00",
+       "odds": 1.97,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/nikolay-pshenichnykh-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/29-11-2026-como-1907-juventus-turin",
+       "published_at": "2026-11-29T07:27:00+00:00",
+       "observed_at": "2026-11-29T07:31:14.173293+00:00",
+       "odds": 1.97,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/randnety",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/29-11-2026-como-1907-juventus-turin",
+       "published_at": "2026-11-29T07:48:00+00:00",
+       "observed_at": "2026-11-29T07:53:14.036640+00:00",
+       "odds": 1.97,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/egor-nosov-2",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/29-11-2026-como-1907-juventus-turin",
+       "published_at": "2026-11-29T08:10:00+00:00",
+       "observed_at": "2026-11-29T08:13:28.261083+00:00",
+       "odds": 1.97,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/young-cap",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/29-11-2026-como-1907-juventus-turin",
+       "published_at": "2026-11-29T08:51:00+00:00",
+       "observed_at": "2026-11-29T08:55:29.071289+00:00",
+       "odds": 1.97,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/cs-tips",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/29-11-2026-como-1907-juventus-turin",
+       "published_at": "2026-11-29T14:41:00+00:00",
+       "observed_at": "2026-11-29T14:45:32.544473+00:00",
+       "odds": 1.92,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/konstantin-dmitriev-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/29-11-2026-como-1907-juventus-turin",
+       "published_at": "2026-11-29T15:20:00+00:00",
+       "observed_at": "2026-11-29T15:27:32.751650+00:00",
+       "odds": 1.92,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/dufoz-2",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/29-11-2026-como-1907-juventus-turin",
+       "published_at": "2026-11-29T16:26:00+00:00",
+       "observed_at": "2026-11-29T16:29:33.296247+00:00",
+       "odds": 1.92,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/geralt-riviiskii",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/29-11-2026-como-1907-juventus-turin",
+       "published_at": "2026-11-29T16:45:00+00:00",
+       "observed_at": "2026-11-29T16:49:33.656590+00:00",
+       "odds": 1.92,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/moro",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/29-11-2026-como-1907-juventus-turin",
+       "published_at": "2026-11-29T16:55:00+00:00",
+       "observed_at": "2026-11-29T17:09:38.635450+00:00",
+       "odds": 1.92,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/evgenii-552",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/29-11-2026-como-1907-juventus-turin",
+       "published_at": "2026-11-29T18:40:00+00:00",
+       "observed_at": "2026-11-29T18:55:43.240864+00:00",
+       "odds": 1.92,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/andrei-zv",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/29-11-2026-como-1907-juventus-turin",
+       "published_at": "2026-11-29T18:41:00+00:00",
+       "observed_at": "2026-11-29T18:55:43.240864+00:00",
+       "odds": 1.92,
        "price_kind": "author_recorded"
       }
      ]
