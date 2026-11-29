@@ -3113,7 +3113,7 @@
   "external_sources": {
    "providers": {
     "legalbet": {
-     "at": "2026-11-29T18:13:38.813357+00:00",
+     "at": "2026-11-29T18:43:43.437931+00:00",
      "status": "ok",
      "discovered": 0,
      "pages": 0,
@@ -3124,29 +3124,29 @@
      "contexts": 0
     },
     "livesport": {
-     "at": "2026-11-29T18:13:38.813357+00:00",
+     "at": "2026-11-29T18:43:43.437931+00:00",
      "status": "ok",
-     "discovered": 12,
-     "pages": 6,
+     "discovered": 4,
+     "pages": 4,
      "opinions": 6,
-     "mapped": 2,
-     "articles_available": 14,
-     "next_offset": 14,
-     "contexts": 3
+     "mapped": 3,
+     "articles_available": 13,
+     "next_offset": 6,
+     "contexts": 4
     },
     "metaratings": {
-     "at": "2026-11-29T18:13:38.813357+00:00",
+     "at": "2026-11-29T18:43:43.437931+00:00",
      "status": "ok",
      "discovered": 4,
      "pages": 4,
      "opinions": 16,
      "mapped": 5,
-     "articles_available": 30,
+     "articles_available": 28,
      "next_offset": 7,
      "contexts": 4
     },
     "rb": {
-     "at": "2026-11-29T18:13:38.813357+00:00",
+     "at": "2026-11-29T18:43:43.437931+00:00",
      "status": "ok",
      "discovered": 1,
      "pages": 1,
@@ -3157,21 +3157,20 @@
      "contexts": 0
     },
     "vseprosport": {
-     "at": "2026-11-29T18:13:38.813357+00:00",
+     "at": "2026-11-29T18:43:43.437931+00:00",
      "status": "ok",
-     "discovered": 6,
-     "pages": 5,
+     "discovered": 7,
+     "pages": 6,
      "opinions": 0,
      "mapped": 0,
      "articles_available": 10,
-     "next_offset": 7,
-     "page_errors": 1,
-     "contexts": 4
+     "next_offset": 6,
+     "contexts": 3
     }
    },
    "opinions": 105,
    "snapshots": 0,
-   "contexts": 295,
+   "contexts": 297,
    "model": {
     "weight": 0.0,
     "status": "collecting",
@@ -3220,15 +3219,15 @@
   "model": {
    "weight": 0.0,
    "status": "baseline_better",
-   "settled_matches": 242,
+   "settled_matches": 243,
    "required_matches": 100,
-   "trained_at": "2026-11-29T18:29:43.632783+00:00",
+   "trained_at": "2026-11-29T18:43:43.437931+00:00",
    "candidate_weight": 0.0,
    "train_matches": 188,
-   "validation_matches": 54,
+   "validation_matches": 55,
    "validation_from": "2026-11-28T00:00:00+00:00",
-   "validation_logloss": 2.981329159996912,
-   "validation_baseline_logloss": 2.981329159996912
+   "validation_logloss": 3.0248231065117026,
+   "validation_baseline_logloss": 3.0248231065117026
   },
   "sport_models": {
    "hockey": {
@@ -3290,7 +3289,7 @@
   "quote_matches": 236
  },
  "vk_rss_audit": {
-  "last_poll": "2026-11-29T21:41:43.765877+03:00",
+  "last_poll": "2026-11-29T21:43:43.437931+03:00",
   "cursor": "550",
   "posts": [
    {
@@ -4334,7 +4333,7 @@
    "401876386": "post",
    "401878753": "post",
    "401884725": "post",
-   "401879795": "in",
+   "401879795": "post",
    "401874769": "in",
    "401896720": "in",
    "401874727": "in",
@@ -4477,36 +4476,6 @@
   }
  },
  "forecast_decisions": {
-  "tennis|WTA|186818": {
-   "reason": "no_real_odds",
-   "checked_at": "2026-11-24T15:34:13.354289+00:00",
-   "kickoff": "2026-11-24T18:40:00+03:00",
-   "sport": "tennis",
-   "id": "186818",
-   "home": "Лючия Бронцетти",
-   "away": "Алисиа Херреро Линана",
-   "priced_markets": 0,
-   "market": "Будет 2 сета",
-   "probability": 0.5181,
-   "odds": 1.8,
-   "edge": -0.06742,
-   "estimated": true
-  },
-  "esports|DOTA|1816480": {
-   "reason": "no_real_odds",
-   "checked_at": "2026-11-24T16:12:04.689001+00:00",
-   "kickoff": "2026-11-24T20:00:00+03:00",
-   "sport": "esports",
-   "id": "1816480",
-   "home": "Xtreme Gaming",
-   "away": "Team Liquid",
-   "priced_markets": 0,
-   "market": "Всухую (2:0 или 0:2)",
-   "probability": 0.5015,
-   "odds": 1.85,
-   "edge": -0.07223,
-   "estimated": true
-  },
   "esports|DOTA|1816479": {
    "reason": "no_real_odds",
    "checked_at": "2026-11-24T17:24:07.233902+00:00",
@@ -11979,6 +11948,36 @@
    "odds": 3.05,
    "edge": -0.04047,
    "estimated": false
+  },
+  "football|I1|401874994": {
+   "reason": "no_qualified_real_market",
+   "checked_at": "2026-11-29T18:44:27.599852+00:00",
+   "kickoff": "2026-11-29T22:45:00+03:00",
+   "sport": "football",
+   "id": "401874994",
+   "home": "Комо",
+   "away": "Ювентус",
+   "priced_markets": 6,
+   "market": "Обе забьют — да",
+   "probability": 0.5576,
+   "odds": 1.67,
+   "edge": -0.06881,
+   "estimated": true
+  },
+  "football|F1|401876389": {
+   "reason": "no_qualified_real_market",
+   "checked_at": "2026-11-29T18:44:28.177515+00:00",
+   "kickoff": "2026-11-29T22:45:00+03:00",
+   "sport": "football",
+   "id": "401876389",
+   "home": "Олимпик",
+   "away": "Монако",
+   "priced_markets": 5,
+   "market": "Обе забьют — да",
+   "probability": 0.5438,
+   "odds": 1.71,
+   "edge": -0.0701,
+   "estimated": true
   }
  },
  "source_trial": {
