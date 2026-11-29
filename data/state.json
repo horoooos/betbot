@@ -1570,7 +1570,7 @@
  "value_day": "2026-11-29",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-11-29",
- "site_stamp": "1634|10349|2026-11-30 00|6|a3b2bc3d881543e1",
+ "site_stamp": "1634|10352|2026-11-30 00|6|eb3b5440f3945c4d",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1740,7 +1740,7 @@
  "push_watch": {},
  "news_video": true,
  "vk_last": 5728,
- "dz_last": 10349,
+ "dz_last": 10352,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "now",
  "vk_mode": "photo",
@@ -3303,7 +3303,7 @@
   "quote_matches": 241
  },
  "vk_rss_audit": {
-  "last_poll": "2026-11-30T00:07:32.892967+03:00",
+  "last_poll": "2026-11-30T00:09:32.836860+03:00",
   "cursor": "554",
   "posts": [
    {
@@ -11915,23 +11915,24 @@
    "estimated": true
   },
   "hockey|NHL|401892824": {
-   "reason": "no_qualified_real_market",
-   "checked_at": "2026-11-29T20:58:41.754008+00:00",
+   "reason": "published",
+   "checked_at": "2026-11-29T21:10:07.237676+00:00",
    "kickoff": "2026-11-30T01:00:00+03:00",
    "sport": "hockey",
    "id": "401892824",
    "home": "Бостон",
    "away": "Ванкувер",
-   "priced_markets": 4,
-   "market": "ТБ 5.5",
-   "probability": 0.6594,
-   "odds": 1.41,
-   "edge": -0.07025,
-   "estimated": true
+   "market": "П2 (с ОТ и буллитами)",
+   "strategy": "external_trial",
+   "source_count": 5,
+   "probability": 0.2821,
+   "odds": 3.4,
+   "edge": -0.04086,
+   "estimated": false
   },
   "basketball|NBA|401910053": {
    "reason": "edge_below_minimum",
-   "checked_at": "2026-11-29T20:58:42.498725+00:00",
+   "checked_at": "2026-11-29T21:10:07.991492+00:00",
    "kickoff": "2026-11-30T01:00:00+03:00",
    "sport": "basketball",
    "id": "401910053",
@@ -31029,6 +31030,76 @@
        "published_at": "2026-11-29T19:18:00+00:00",
        "observed_at": "2026-11-29T19:37:44.942041+00:00",
        "odds": 1.55,
+       "price_kind": "author_recorded"
+      }
+     ]
+    }
+   },
+   "hockey|NHL|401892824": {
+    "status": "open",
+    "id": "401892824",
+    "sport": "hockey",
+    "div": "NHL",
+    "kickoff": "2026-11-30T01:00:00+03:00",
+    "published_at": "2026-11-29T21:10:03.632507+00:00",
+    "msg_id": 10350,
+    "tip": {
+     "key": "HK_ML_A",
+     "label": "П2 (с ОТ и буллитами)",
+     "p": 0.2821,
+     "odds": 3.4,
+     "est": false,
+     "stake": 0.5,
+     "strategy": "external_trial",
+     "selection_mode": "external_fallback",
+     "trial_expires_at": null,
+     "probability_origin": "baseline_model",
+     "model_edge": -0.04089,
+     "source_count": 5,
+     "source_refs": [
+      {
+       "author": "/predictors/stanislav-stepanov-4",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/30-11-2026-boston-bruins-vancouver-canucks",
+       "published_at": "2026-11-29T03:36:00+00:00",
+       "observed_at": "2026-11-29T03:39:23.723852+00:00",
+       "odds": 3.2,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/mikhail-baranov-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/30-11-2026-boston-bruins-vancouver-canucks",
+       "published_at": "2026-11-29T05:20:00+00:00",
+       "observed_at": "2026-11-29T05:25:11.812330+00:00",
+       "odds": 3.2,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/sergei-bobrov-3",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/30-11-2026-boston-bruins-vancouver-canucks",
+       "published_at": "2026-11-29T14:27:00+00:00",
+       "observed_at": "2026-11-29T14:45:32.544473+00:00",
+       "odds": 3.25,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/venom-li",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/30-11-2026-boston-bruins-vancouver-canucks",
+       "published_at": "2026-11-29T16:12:00+00:00",
+       "observed_at": "2026-11-29T16:29:33.296247+00:00",
+       "odds": 3.3,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/-2209",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/30-11-2026-boston-bruins-vancouver-canucks",
+       "published_at": "2026-11-29T17:56:00+00:00",
+       "observed_at": "2026-11-29T18:13:38.813357+00:00",
+       "odds": 3.25,
        "price_kind": "author_recorded"
       }
      ]
