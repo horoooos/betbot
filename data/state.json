@@ -1564,7 +1564,7 @@
  "value_day": "2026-11-29",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-11-29",
- "site_stamp": "1622|10213|2026-11-29 15|6|3d463794e1e4ea6b",
+ "site_stamp": "1623|10215|2026-11-29 15|6|5d252f0e9a3b5cba",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1734,7 +1734,7 @@
  "push_watch": {},
  "news_video": true,
  "vk_last": 5728,
- "dz_last": 10213,
+ "dz_last": 10215,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "now",
  "vk_mode": "photo",
@@ -3191,15 +3191,15 @@
   "model": {
    "weight": 0.0,
    "status": "baseline_better",
-   "settled_matches": 225,
+   "settled_matches": 226,
    "required_matches": 100,
-   "trained_at": "2026-11-29T12:00:41.410094+00:00",
+   "trained_at": "2026-11-29T12:28:41.331372+00:00",
    "candidate_weight": 0.0,
    "train_matches": 177,
-   "validation_matches": 48,
+   "validation_matches": 49,
    "validation_from": "2026-11-27T00:00:00+00:00",
-   "validation_logloss": 3.0300335425405436,
-   "validation_baseline_logloss": 3.0300335425405436
+   "validation_logloss": 3.0239826348938927,
+   "validation_baseline_logloss": 3.0239826348938927
   },
   "sport_models": {
    "hockey": {
@@ -3261,7 +3261,7 @@
   "quote_matches": 229
  },
  "vk_rss_audit": {
-  "last_poll": "2026-11-29T15:26:41.746685+03:00",
+  "last_poll": "2026-11-29T15:28:41.331372+03:00",
   "cursor": "536",
   "posts": [
    {
@@ -4262,7 +4262,7 @@
    "401910060": "pre",
    "401877524": "post",
    "401879796": "post",
-   "401888367": "in",
+   "401888367": "post",
    "401875538": "in",
    "401875031": "in",
    "401879229": "in",
@@ -4450,51 +4450,6 @@
   }
  },
  "forecast_decisions": {
-  "football|DNK|401874538": {
-   "reason": "no_qualified_real_market",
-   "checked_at": "2026-11-23T17:49:43.064326+00:00",
-   "kickoff": "2026-11-23T21:00:00+03:00",
-   "sport": "football",
-   "id": "401874538",
-   "home": "Брондбю",
-   "away": "Мидтъюлланн",
-   "priced_markets": 3,
-   "market": "ТБ 2.5",
-   "probability": 0.6531,
-   "odds": 1.42,
-   "edge": -0.0726,
-   "estimated": true
-  },
-  "football|SWE|401842888": {
-   "reason": "no_qualified_real_market",
-   "checked_at": "2026-11-23T17:49:43.115975+00:00",
-   "kickoff": "2026-11-23T21:00:00+03:00",
-   "sport": "football",
-   "id": "401842888",
-   "home": "Хаммарбю",
-   "away": "IFK Göteborg",
-   "priced_markets": 3,
-   "market": "Обе забьют — да",
-   "probability": 0.5696,
-   "odds": 1.63,
-   "edge": -0.07155,
-   "estimated": true
-  },
-  "football|SWE|401842884": {
-   "reason": "no_qualified_real_market",
-   "checked_at": "2026-11-23T17:49:43.166332+00:00",
-   "kickoff": "2026-11-23T21:00:00+03:00",
-   "sport": "football",
-   "id": "401842884",
-   "home": "Örgryte IS",
-   "away": "Кальмар",
-   "priced_markets": 3,
-   "market": "Обе забьют — да",
-   "probability": 0.5822,
-   "odds": 1.6,
-   "edge": -0.06848,
-   "estimated": true
-  },
   "tennis|WTA|186815": {
    "reason": "no_qualified_real_market",
    "checked_at": "2026-11-23T18:45:41.668516+00:00",
@@ -11898,6 +11853,96 @@
    "odds": 1.53,
    "edge": -0.06991,
    "estimated": true
+  },
+  "football|N1|401875535": {
+   "reason": "no_qualified_real_market",
+   "checked_at": "2026-11-29T12:29:02.884177+00:00",
+   "kickoff": "2026-11-29T16:30:00+03:00",
+   "sport": "football",
+   "id": "401875535",
+   "home": "Фейеноорд",
+   "away": "Аякс",
+   "priced_markets": 5,
+   "market": "ТМ 3.5",
+   "probability": 0.5339,
+   "odds": 1.74,
+   "edge": -0.07101,
+   "estimated": true
+  },
+  "football|N1|401875534": {
+   "reason": "no_qualified_real_market",
+   "checked_at": "2026-11-29T12:29:03.741631+00:00",
+   "kickoff": "2026-11-29T16:30:00+03:00",
+   "sport": "football",
+   "id": "401875534",
+   "home": "Фортуна Ситтард",
+   "away": "Херенвен",
+   "priced_markets": 6,
+   "market": "Обе забьют — да",
+   "probability": 0.6252,
+   "odds": 1.49,
+   "edge": -0.06845,
+   "estimated": true
+  },
+  "football|AUT|401881743": {
+   "reason": "edge_below_minimum",
+   "checked_at": "2026-11-29T12:29:04.215810+00:00",
+   "kickoff": "2026-11-29T16:30:00+03:00",
+   "sport": "football",
+   "id": "401881743",
+   "home": "Штурм",
+   "away": "Тироль",
+   "priced_markets": 3,
+   "market": "П1",
+   "probability": 0.586,
+   "odds": 1.56,
+   "edge": -0.08584,
+   "estimated": false
+  },
+  "football|AUT|401881741": {
+   "reason": "no_qualified_real_market",
+   "checked_at": "2026-11-29T12:29:04.677708+00:00",
+   "kickoff": "2026-11-29T16:30:00+03:00",
+   "sport": "football",
+   "id": "401881741",
+   "home": "Рид",
+   "away": "TSV Hartberg",
+   "priced_markets": 3,
+   "market": "Обе забьют — да",
+   "probability": 0.6269,
+   "odds": 1.48,
+   "edge": -0.07219,
+   "estimated": true
+  },
+  "football|NOR|401843495": {
+   "reason": "no_qualified_real_market",
+   "checked_at": "2026-11-29T12:29:05.159665+00:00",
+   "kickoff": "2026-11-29T16:30:00+03:00",
+   "sport": "football",
+   "id": "401843495",
+   "home": "Фредрикстад",
+   "away": "Олесунн",
+   "priced_markets": 3,
+   "market": "Обе забьют — да",
+   "probability": 0.6209,
+   "odds": 1.5,
+   "edge": -0.06865,
+   "estimated": true
+  },
+  "football|RSA|401902002": {
+   "reason": "edge_below_minimum",
+   "checked_at": "2026-11-29T12:29:05.632868+00:00",
+   "kickoff": "2026-11-29T16:30:00+03:00",
+   "sport": "football",
+   "id": "401902002",
+   "home": "Marumo Gallants",
+   "away": "Richards Bay FC",
+   "priced_markets": 6,
+   "market": "ТМ 2.5",
+   "probability": 0.5843,
+   "odds": 1.61,
+   "edge": -0.05928,
+   "estimated": false
   }
  },
  "source_trial": {
