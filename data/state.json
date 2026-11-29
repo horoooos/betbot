@@ -1570,7 +1570,7 @@
  "value_day": "2026-11-28",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-11-28",
- "site_stamp": "1613|10133|2026-11-29 04|6|1255bb6ddfbe4d9e",
+ "site_stamp": "1613|10136|2026-11-29 04|6|cc3f05125f3fbc77",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1741,7 +1741,7 @@
  "push_watch": {},
  "news_video": true,
  "vk_last": 5728,
- "dz_last": 10133,
+ "dz_last": 10136,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "now",
  "vk_mode": "photo",
@@ -3246,7 +3246,7 @@
   "quote_matches": 208
  },
  "vk_rss_audit": {
-  "last_poll": "2026-11-29T04:08:41.147239+03:00",
+  "last_poll": "2026-11-29T04:10:41.163317+03:00",
   "cursor": "528",
   "posts": [
    {
@@ -4103,8 +4103,8 @@
    "401892822": "pre",
    "401910046": "post",
    "401910047": "in",
-   "401910048": "pre",
-   "401910049": "pre",
+   "401910048": "in",
+   "401910049": "in",
    "401910050": "pre",
    "401877525": "post",
    "401892132": "post",
@@ -11349,23 +11349,24 @@
    "estimated": true
   },
   "hockey|NHL|401892820": {
-   "reason": "no_qualified_real_market",
-   "checked_at": "2026-11-29T00:59:05.283920+00:00",
+   "reason": "published",
+   "checked_at": "2026-11-29T01:11:08.052635+00:00",
    "kickoff": "2026-11-29T05:00:00+03:00",
    "sport": "hockey",
    "id": "401892820",
    "home": "Колорадо",
    "away": "Сан-Хосе",
-   "priced_markets": 4,
-   "market": "ТМ 7.5",
-   "probability": 0.6524,
-   "odds": 1.43,
-   "edge": -0.06707,
-   "estimated": true
+   "market": "П1 (с ОТ и буллитами)",
+   "strategy": "external_trial",
+   "source_count": 3,
+   "probability": 0.6751,
+   "odds": 1.42,
+   "edge": -0.04136,
+   "estimated": false
   },
   "hockey|NHL|401892821": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-11-29T00:59:06.093995+00:00",
+   "checked_at": "2026-11-29T01:11:08.963155+00:00",
    "kickoff": "2026-11-29T05:00:00+03:00",
    "sport": "hockey",
    "id": "401892821",
@@ -27851,6 +27852,58 @@
        "published_at": "2026-11-28T22:42:00+00:00",
        "observed_at": "2026-11-28T22:46:40.070313+00:00",
        "odds": 1.9,
+       "price_kind": "author_recorded"
+      }
+     ]
+    }
+   },
+   "hockey|NHL|401892820": {
+    "status": "open",
+    "id": "401892820",
+    "sport": "hockey",
+    "div": "NHL",
+    "kickoff": "2026-11-29T05:00:00+03:00",
+    "published_at": "2026-11-29T01:11:04.449695+00:00",
+    "msg_id": 10134,
+    "tip": {
+     "key": "HK_ML_H",
+     "label": "П1 (с ОТ и буллитами)",
+     "p": 0.6751,
+     "odds": 1.42,
+     "est": false,
+     "stake": 0.5,
+     "strategy": "external_trial",
+     "selection_mode": "external_fallback",
+     "trial_expires_at": null,
+     "probability_origin": "baseline_model",
+     "model_edge": -0.04143,
+     "source_count": 3,
+     "source_refs": [
+      {
+       "author": "/predictors/artem-278",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/29-11-2026-colorado-avalanche-san-jose-sharks",
+       "published_at": "2026-11-28T15:59:00+00:00",
+       "observed_at": "2026-11-28T16:11:08.340213+00:00",
+       "odds": 1.42,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/ilya-kurbatov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/29-11-2026-colorado-avalanche-san-jose-sharks",
+       "published_at": "2026-11-28T20:10:00+00:00",
+       "observed_at": "2026-11-28T20:19:19.627687+00:00",
+       "odds": 1.43,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/dannil-mazur",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/29-11-2026-colorado-avalanche-san-jose-sharks",
+       "published_at": "2026-11-28T23:44:00+00:00",
+       "observed_at": "2026-11-28T23:48:41.532226+00:00",
+       "odds": 1.45,
        "price_kind": "author_recorded"
       }
      ]
