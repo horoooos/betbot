@@ -5540,11 +5540,212 @@
   "btn": 2
  },
  "NBA|401910053": {
-  "status": "waiting_data",
-  "kickoff": "2026-11-30T01:00:00+03:00",
-  "sport": "basketball",
+  "id": "401910053",
   "div": "NBA",
-  "reason": "edge_below_minimum",
-  "retry_at": 1795988612.790173
+  "sport": "basketball",
+  "kickoff": "2026-11-30T01:00:00+03:00",
+  "state": "pre",
+  "completed": false,
+  "status": "reviewed",
+  "detail": "Sun, November 29th at 5:00 PM EST",
+  "clock": "0.0",
+  "period": 0,
+  "home": {
+   "id": "26",
+   "name": "Utah Jazz",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
+   "color": "4e008e",
+   "score": "0",
+   "record": "3-17",
+   "periods": [],
+   "ru": "Юта Джаз"
+  },
+  "away": {
+   "id": "21",
+   "name": "Phoenix Suns",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
+   "color": "29127a",
+   "score": "0",
+   "record": "9-9",
+   "periods": [],
+   "ru": "Финикс Санз"
+  },
+  "odds": {
+   "H": 2.6,
+   "A": 1.524,
+   "line": 221.5,
+   "over": 1.893,
+   "under": 1.926,
+   "spread": 4.5,
+   "sp_h": 1.909,
+   "sp_a": 1.909
+  },
+  "probs": {
+   "BB_ML_H": 0.3538302333272762,
+   "BB_ML_A": 0.6461697666727237,
+   "BB_SPR_H": 0.5,
+   "BB_SPR_A": 0.5,
+   "BB_O214.5": 0.6597440535491568,
+   "BB_U214.5": 0.3402559464508432,
+   "BB_O221.5": 0.5,
+   "BB_U221.5": 0.5,
+   "BB_O228.5": 0.3402559464508432,
+   "BB_U228.5": 0.6597440535491568
+  },
+  "labels": {
+   "BB_ML_H": "П1 (с ОТ)",
+   "BB_ML_A": "П2 (с ОТ)",
+   "BB_SPR_H": "Ф1 (+4.5)",
+   "BB_SPR_A": "Ф2 (-4.5)",
+   "BB_O214.5": "ТБ 214.5",
+   "BB_U214.5": "ТМ 214.5",
+   "BB_O221.5": "ТБ 221.5",
+   "BB_U221.5": "ТМ 221.5",
+   "BB_O228.5": "ТБ 228.5",
+   "BB_U228.5": "ТМ 228.5"
+  },
+  "real": {
+   "BB_ML_H": 2.6,
+   "BB_ML_A": 1.524,
+   "BB_SPR_H": 1.909,
+   "BB_SPR_A": 1.909,
+   "BB_O221.5": 1.893,
+   "BB_U221.5": 1.926
+  },
+  "center": "Ожидаемый счёт 108 : 113",
+  "bar": [
+   0.3538302333272762,
+   0,
+   0.6461697666727237
+  ],
+  "model": {
+   "mu": -4.5,
+   "T": 221.5
+  },
+  "stavka_signal": {
+   "status": "collecting",
+   "weight": 0.0,
+   "authors": 17,
+   "group": "basketball",
+   "snapshot": "NBA|401910053",
+   "source": "https://stavka.tv"
+  },
+  "research": {
+   "articles": [],
+   "dossier": null
+  },
+  "main": {
+   "key": "BB_ML_A",
+   "label": "П2 (с ОТ)",
+   "p": 0.6462,
+   "odds": 1.52,
+   "est": false,
+   "stake": 0.5,
+   "strategy": "external_trial",
+   "selection_mode": "external_fallback",
+   "trial_expires_at": null,
+   "probability_origin": "baseline_model",
+   "model_edge": -0.01782,
+   "source_count": 10,
+   "source_refs": [
+    {
+     "author": "/predictors/nphne-ai-aa-io3lo426",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/30-11-2026-utah-jazz-phoenix-suns",
+     "published_at": "2026-11-29T05:32:00+00:00",
+     "observed_at": "2026-11-29T05:47:11.767502+00:00",
+     "odds": 1.48,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/tanay-basket",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/30-11-2026-utah-jazz-phoenix-suns",
+     "published_at": "2026-11-29T06:53:00+00:00",
+     "observed_at": "2026-11-29T07:11:14.153080+00:00",
+     "odds": 1.48,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/makkalister",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/30-11-2026-utah-jazz-phoenix-suns",
+     "published_at": "2026-11-29T07:33:00+00:00",
+     "observed_at": "2026-11-29T07:53:14.036640+00:00",
+     "odds": 1.48,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/skayz999",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/30-11-2026-utah-jazz-phoenix-suns",
+     "published_at": "2026-11-29T13:09:00+00:00",
+     "observed_at": "2026-11-29T16:49:33.656590+00:00",
+     "odds": 1.49,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/ruslan-babaev-5",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/30-11-2026-utah-jazz-phoenix-suns",
+     "published_at": "2026-11-29T14:24:00+00:00",
+     "observed_at": "2026-11-29T14:45:32.544473+00:00",
+     "odds": 1.48,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/radel-garayshin-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/30-11-2026-utah-jazz-phoenix-suns",
+     "published_at": "2026-11-29T16:03:00+00:00",
+     "observed_at": "2026-11-29T16:09:32.456847+00:00",
+     "odds": 1.48,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/ruslan-afandiyev",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/30-11-2026-utah-jazz-phoenix-suns",
+     "published_at": "2026-11-29T19:26:00+00:00",
+     "observed_at": "2026-11-29T19:37:44.942041+00:00",
+     "odds": 1.5,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/velikolepie-hel",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/30-11-2026-utah-jazz-phoenix-suns",
+     "published_at": "2026-11-29T20:55:00+00:00",
+     "observed_at": "2026-11-29T21:00:16.436673+00:00",
+     "odds": 1.5,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/nikolay-mantyshev",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/30-11-2026-utah-jazz-phoenix-suns",
+     "published_at": "2026-11-29T21:18:00+00:00",
+     "observed_at": "2026-11-29T21:21:32.985904+00:00",
+     "odds": 1.5,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/kishulya",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/30-11-2026-utah-jazz-phoenix-suns",
+     "published_at": "2026-11-29T21:20:00+00:00",
+     "observed_at": "2026-11-29T21:21:32.985904+00:00",
+     "odds": 1.5,
+     "price_kind": "author_recorded"
+    }
+   ]
+  },
+  "bold": {},
+  "open": {
+   "BB_ML_A": 0.6462
+  },
+  "top": false,
+  "msg_id": 10361,
+  "btn": 2
  }
 }
