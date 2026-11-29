@@ -1570,7 +1570,7 @@
  "value_day": "2026-11-28",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-11-28",
- "site_stamp": "1615|10141|2026-11-29 04|6|68d470c04385e01f",
+ "site_stamp": "1615|10143|2026-11-29 04|6|6f92df79fd7d66b9",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1741,7 +1741,7 @@
  "push_watch": {},
  "news_video": true,
  "vk_last": 5728,
- "dz_last": 10141,
+ "dz_last": 10143,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "now",
  "vk_mode": "photo",
@@ -3246,7 +3246,7 @@
   "quote_matches": 212
  },
  "vk_rss_audit": {
-  "last_poll": "2026-11-29T04:56:41.046801+03:00",
+  "last_poll": "2026-11-29T04:58:41.632477+03:00",
   "cursor": "528",
   "posts": [
    {
@@ -4221,7 +4221,7 @@
    "401888558": "post",
    "401933722": "post",
    "401850706": "post",
-   "401841336": "in",
+   "401841336": "post",
    "401936045": "in",
    "401936413": "in",
    "401931997": "in",
@@ -11378,6 +11378,37 @@
    "probability": 0.5635,
    "odds": 1.7,
    "edge": -0.04205,
+   "estimated": false
+  },
+  "football|MEX2|401934475": {
+   "reason": "no_qualified_real_market",
+   "checked_at": "2026-11-29T01:59:00.363474+00:00",
+   "kickoff": "2026-11-29T06:00:00+03:00",
+   "sport": "football",
+   "id": "401934475",
+   "home": "Club Atlético La Paz",
+   "away": "Монаркас Морелия",
+   "priced_markets": 6,
+   "market": "Обе забьют — да",
+   "probability": 0.5654,
+   "odds": 1.64,
+   "edge": -0.07274,
+   "estimated": true
+  },
+  "hockey|NHL|401892822": {
+   "reason": "published",
+   "checked_at": "2026-11-29T01:59:09.948112+00:00",
+   "kickoff": "2026-11-29T06:00:00+03:00",
+   "sport": "hockey",
+   "id": "401892822",
+   "home": "Сиэтл",
+   "away": "Эдмонтон",
+   "market": "П2 (с ОТ и буллитами)",
+   "strategy": "external_trial",
+   "source_count": 15,
+   "probability": 0.6038,
+   "odds": 1.59,
+   "edge": -0.03996,
    "estimated": false
   }
  },
@@ -28026,6 +28057,166 @@
        "published_at": "2026-11-29T00:48:00+00:00",
        "observed_at": "2026-11-29T00:52:40.977028+00:00",
        "odds": 1.7,
+       "price_kind": "author_recorded"
+      }
+     ]
+    }
+   },
+   "hockey|NHL|401892822": {
+    "status": "open",
+    "id": "401892822",
+    "sport": "hockey",
+    "div": "NHL",
+    "kickoff": "2026-11-29T06:00:00+03:00",
+    "published_at": "2026-11-29T01:59:06.500570+00:00",
+    "msg_id": 10142,
+    "tip": {
+     "key": "HK_ML_A",
+     "label": "П2 (с ОТ и буллитами)",
+     "p": 0.6038,
+     "odds": 1.59,
+     "est": false,
+     "stake": 0.5,
+     "strategy": "external_trial",
+     "selection_mode": "external_fallback",
+     "trial_expires_at": null,
+     "probability_origin": "baseline_model",
+     "model_edge": -0.03996,
+     "source_count": 15,
+     "source_refs": [
+      {
+       "author": "/predictors/vyacheslav-nezhdanov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/29-11-2026-seattle-kraken-edmonton-oilers",
+       "published_at": "2026-11-28T03:35:00+00:00",
+       "observed_at": "2026-11-28T03:42:55.438049+00:00",
+       "odds": 1.6,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/stanislav-novikov-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/29-11-2026-seattle-kraken-edmonton-oilers",
+       "published_at": "2026-11-28T04:28:00+00:00",
+       "observed_at": "2026-11-28T04:44:55.499710+00:00",
+       "odds": 1.59,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/maksim-tampa",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/29-11-2026-seattle-kraken-edmonton-oilers",
+       "published_at": "2026-11-28T07:31:00+00:00",
+       "observed_at": "2026-11-28T07:34:34.886041+00:00",
+       "odds": 1.59,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/evgenii-biianov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/29-11-2026-seattle-kraken-edmonton-oilers",
+       "published_at": "2026-11-28T14:01:00+00:00",
+       "observed_at": "2026-11-28T14:06:58.758963+00:00",
+       "odds": 1.57,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/boss-nkvd",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/29-11-2026-seattle-kraken-edmonton-oilers",
+       "published_at": "2026-11-28T14:05:00+00:00",
+       "observed_at": "2026-11-28T14:06:58.758963+00:00",
+       "odds": 1.57,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/artem-278",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/29-11-2026-seattle-kraken-edmonton-oilers",
+       "published_at": "2026-11-28T15:56:00+00:00",
+       "observed_at": "2026-11-28T16:11:08.340213+00:00",
+       "odds": 1.6,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/sergei-kitaev-3-ak",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/29-11-2026-seattle-kraken-edmonton-oilers",
+       "published_at": "2026-11-28T19:51:00+00:00",
+       "observed_at": "2026-11-28T19:57:18.991165+00:00",
+       "odds": 1.62,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/miron-svecnikov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/29-11-2026-seattle-kraken-edmonton-oilers",
+       "published_at": "2026-11-28T19:58:00+00:00",
+       "observed_at": "2026-11-28T20:19:19.627687+00:00",
+       "odds": 1.6,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/avangard-kursk",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/29-11-2026-seattle-kraken-edmonton-oilers",
+       "published_at": "2026-11-28T21:20:00+00:00",
+       "observed_at": "2026-11-28T21:22:33.099355+00:00",
+       "odds": 1.6,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/artur-kolesnikov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/29-11-2026-seattle-kraken-edmonton-oilers",
+       "published_at": "2026-11-28T21:58:00+00:00",
+       "observed_at": "2026-11-28T22:04:34.937962+00:00",
+       "odds": 1.6,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/kombat",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/29-11-2026-seattle-kraken-edmonton-oilers",
+       "published_at": "2026-11-28T21:59:00+00:00",
+       "observed_at": "2026-11-28T22:04:34.937962+00:00",
+       "odds": 1.6,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/valeriy-kandourov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/29-11-2026-seattle-kraken-edmonton-oilers",
+       "published_at": "2026-11-28T22:17:00+00:00",
+       "observed_at": "2026-11-28T22:24:40.261599+00:00",
+       "odds": 1.6,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/kurban-bairamov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/29-11-2026-seattle-kraken-edmonton-oilers",
+       "published_at": "2026-11-28T22:21:00+00:00",
+       "observed_at": "2026-11-28T22:24:40.261599+00:00",
+       "odds": 1.6,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/yuriy-lakhov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/29-11-2026-seattle-kraken-edmonton-oilers",
+       "published_at": "2026-11-28T22:39:00+00:00",
+       "observed_at": "2026-11-28T22:46:40.070313+00:00",
+       "odds": 1.6,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/dzirt-do",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/29-11-2026-seattle-kraken-edmonton-oilers",
+       "published_at": "2026-11-29T01:19:00+00:00",
+       "observed_at": "2026-11-29T01:34:41.156712+00:00",
+       "odds": 1.62,
        "price_kind": "author_recorded"
       }
      ]
