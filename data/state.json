@@ -1564,7 +1564,7 @@
  "value_day": "2026-11-29",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-11-29",
- "site_stamp": "1621|10179|2026-11-29 12|6|f0bf9645935f2273",
+ "site_stamp": "1621|10182|2026-11-29 12|6|52c8920ac7166bf5",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1734,7 +1734,7 @@
  "push_watch": {},
  "news_video": true,
  "vk_last": 5728,
- "dz_last": 10179,
+ "dz_last": 10182,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "now",
  "vk_mode": "photo",
@@ -3249,7 +3249,7 @@
   "quote_matches": 229
  },
  "vk_rss_audit": {
-  "last_poll": "2026-11-29T12:26:37.624896+03:00",
+  "last_poll": "2026-11-29T12:28:38.018978+03:00",
   "cursor": "532",
   "posts": [
    {
@@ -11629,6 +11629,52 @@
    "probability": 0.6046,
    "odds": 1.54,
    "edge": -0.06892,
+   "estimated": true
+  },
+  "football|T1|401888367": {
+   "reason": "published",
+   "checked_at": "2026-11-29T09:29:09.013767+00:00",
+   "kickoff": "2026-11-29T13:30:00+03:00",
+   "sport": "football",
+   "id": "401888367",
+   "home": "Чорум",
+   "away": "Коджаэлиспор",
+   "market": "X2",
+   "strategy": "external_trial",
+   "source_count": 8,
+   "probability": 0.5116,
+   "odds": 1.84,
+   "edge": -0.05866,
+   "estimated": false
+  },
+  "esports|CS2|1817121": {
+   "reason": "no_real_odds",
+   "checked_at": "2026-11-29T09:29:15.363951+00:00",
+   "kickoff": "2026-11-29T13:30:00+03:00",
+   "sport": "esports",
+   "id": "1817121",
+   "home": "Imperial",
+   "away": "PVISION",
+   "priced_markets": 0,
+   "market": "PVISION возьмёт хотя бы карту",
+   "probability": 0.6107,
+   "odds": 1.52,
+   "edge": -0.07174,
+   "estimated": true
+  },
+  "esports|CS2|1817120": {
+   "reason": "no_real_odds",
+   "checked_at": "2026-11-29T09:29:21.659607+00:00",
+   "kickoff": "2026-11-29T13:30:00+03:00",
+   "sport": "esports",
+   "id": "1817120",
+   "home": "FUT Esports",
+   "away": "Astralis",
+   "priced_markets": 0,
+   "market": "Всухую (2:0 или 0:2)",
+   "probability": 0.5009,
+   "odds": 1.86,
+   "edge": -0.06833,
    "estimated": true
   }
  },
@@ -28817,6 +28863,103 @@
        "published_at": "2026-11-29T08:50:00+00:00",
        "observed_at": "2026-11-29T08:55:29.071289+00:00",
        "odds": 1.93,
+       "price_kind": "author_recorded"
+      }
+     ]
+    }
+   },
+   "football|T1|401888367": {
+    "status": "open",
+    "id": "401888367",
+    "sport": "football",
+    "div": "T1",
+    "kickoff": "2026-11-29T13:30:00+03:00",
+    "published_at": "2026-11-29T09:29:05.610449+00:00",
+    "msg_id": 10181,
+    "tip": {
+     "key": "X2",
+     "label": "X2",
+     "p": 0.5116,
+     "odds": 1.84,
+     "est": false,
+     "stake": 0.5,
+     "strategy": "external_trial",
+     "selection_mode": "external_fallback",
+     "trial_expires_at": null,
+     "probability_origin": "baseline_model",
+     "model_edge": -0.05873,
+     "source_count": 8,
+     "source_refs": [
+      {
+       "author": "/predictors/yanis-bananis",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/29-11-2026-corum-kocaelispor",
+       "published_at": "2026-11-28T16:37:00+00:00",
+       "observed_at": "2026-11-28T20:19:19.627687+00:00",
+       "odds": 1.82,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/king-ofthe-hill",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/29-11-2026-corum-kocaelispor",
+       "published_at": "2026-11-28T17:29:00+00:00",
+       "observed_at": "2026-11-28T20:19:19.627687+00:00",
+       "odds": 1.82,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/kaktus-obyknovennyi",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/29-11-2026-corum-kocaelispor",
+       "published_at": "2026-11-28T22:20:00+00:00",
+       "observed_at": "2026-11-28T22:24:40.261599+00:00",
+       "odds": 1.82,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/anton-korcagin",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/29-11-2026-corum-kocaelispor",
+       "published_at": "2026-11-28T23:22:00+00:00",
+       "observed_at": "2026-11-28T23:26:41.541872+00:00",
+       "odds": 1.82,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/boss-bossov-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/29-11-2026-corum-kocaelispor",
+       "published_at": "2026-11-29T00:50:00+00:00",
+       "observed_at": "2026-11-29T00:52:40.977028+00:00",
+       "odds": 1.82,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/slava-nezdanov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/29-11-2026-corum-kocaelispor",
+       "published_at": "2026-11-29T05:47:00+00:00",
+       "observed_at": "2026-11-29T05:47:11.767502+00:00",
+       "odds": 1.82,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksey-voloshenyuk-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/29-11-2026-corum-kocaelispor",
+       "published_at": "2026-11-29T06:26:00+00:00",
+       "observed_at": "2026-11-29T06:29:12.005637+00:00",
+       "odds": 1.77,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksandr-kravcenko-3",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/29-11-2026-corum-kocaelispor",
+       "published_at": "2026-11-29T06:46:00+00:00",
+       "observed_at": "2026-11-29T06:51:11.459506+00:00",
+       "odds": 1.77,
        "price_kind": "author_recorded"
       }
      ]
