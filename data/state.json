@@ -1541,7 +1541,7 @@
  "value_day": "2026-11-30",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-11-30",
- "site_stamp": "1645|10464|2026-11-30 22|6|ac345483a55d8f61",
+ "site_stamp": "1645|10467|2026-11-30 22|6|b9a87ce3ad60efc8",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1710,7 +1710,7 @@
  "push_watch": {},
  "news_video": true,
  "vk_last": 5728,
- "dz_last": 10464,
+ "dz_last": 10467,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "now",
  "vk_mode": "photo",
@@ -3342,7 +3342,7 @@
   "quote_matches": 265
  },
  "vk_rss_audit": {
-  "last_poll": "2026-11-30T22:34:19.325195+03:00",
+  "last_poll": "2026-11-30T22:37:58.494611+03:00",
   "cursor": "586",
   "posts": [
    {
@@ -11749,8 +11749,8 @@
   },
   "tennis|WTA|186899": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-11-30T19:26:46.961692+00:00",
-   "kickoff": "2026-11-30T22:40:00+03:00",
+   "checked_at": "2026-11-30T19:39:07.209448+00:00",
+   "kickoff": "2026-11-30T22:50:00+03:00",
    "sport": "tennis",
    "id": "186899",
    "home": "Валентина Варгас",
@@ -11764,7 +11764,7 @@
   },
   "tennis|WTA|186900": {
    "reason": "insufficient_history_or_odds",
-   "checked_at": "2026-11-30T19:26:49.304187+00:00",
+   "checked_at": "2026-11-30T19:39:09.631766+00:00",
    "kickoff": "2026-11-30T22:50:00+03:00",
    "sport": "tennis",
    "id": "186900",
@@ -11849,7 +11849,7 @@
   },
   "football|P1|401885386": {
    "reason": "edge_below_minimum",
-   "checked_at": "2026-11-30T19:26:45.285647+00:00",
+   "checked_at": "2026-11-30T19:38:25.495301+00:00",
    "kickoff": "2026-11-30T23:15:00+03:00",
    "sport": "football",
    "id": "401885386",
@@ -11863,18 +11863,19 @@
    "estimated": false
   },
   "football|P1|401885391": {
-   "reason": "edge_below_minimum",
-   "checked_at": "2026-11-30T19:26:46.220103+00:00",
+   "reason": "published",
+   "checked_at": "2026-11-30T19:39:03.167289+00:00",
    "kickoff": "2026-11-30T23:15:00+03:00",
    "sport": "football",
    "id": "401885391",
    "home": "Каза Пия",
    "away": "Брага",
-   "priced_markets": 5,
-   "market": "П2",
-   "probability": 0.6352,
-   "odds": 1.45,
-   "edge": -0.07896,
+   "market": "ТМ 2.5",
+   "strategy": "external_trial",
+   "source_count": 6,
+   "probability": 0.5106,
+   "odds": 1.81,
+   "edge": -0.07581,
    "estimated": false
   },
   "football|ECU|401921362": {
@@ -31537,7 +31538,7 @@
     "profit_pct": -0.5
    },
    "football|I1|401875095": {
-    "status": "open",
+    "status": "settled",
     "id": "401875095",
     "sport": "football",
     "div": "I1",
@@ -32243,7 +32244,10 @@
        "price_kind": "author_recorded"
       }
      ]
-    }
+    },
+    "settled_at": "2026-11-30T19:37:58.494611+00:00",
+    "hit": true,
+    "profit_pct": 0.42
    },
    "football|T1|401888237": {
     "status": "open",
@@ -32657,6 +32661,85 @@
        "published_at": "2026-11-30T18:02:00+00:00",
        "observed_at": "2026-11-30T18:25:13.952558+00:00",
        "odds": 3.06,
+       "price_kind": "author_recorded"
+      }
+     ]
+    }
+   },
+   "football|P1|401885391": {
+    "status": "open",
+    "id": "401885391",
+    "sport": "football",
+    "div": "P1",
+    "kickoff": "2026-11-30T23:15:00+03:00",
+    "published_at": "2026-11-30T19:38:59.429650+00:00",
+    "msg_id": 10466,
+    "tip": {
+     "key": "U25",
+     "label": "ТМ 2.5",
+     "p": 0.5106,
+     "odds": 1.81,
+     "est": false,
+     "stake": 0.5,
+     "strategy": "external_trial",
+     "selection_mode": "external_fallback",
+     "trial_expires_at": null,
+     "probability_origin": "baseline_model",
+     "model_edge": -0.07584,
+     "source_count": 6,
+     "source_refs": [
+      {
+       "author": "/predictors/mx-ii",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-casa-pia-braga",
+       "published_at": "2026-11-30T05:18:00+00:00",
+       "observed_at": "2026-11-30T05:25:54.082646+00:00",
+       "odds": 1.81,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/koefficient-200",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-casa-pia-braga",
+       "published_at": "2026-11-30T06:50:00+00:00",
+       "observed_at": "2026-11-30T11:44:57.126883+00:00",
+       "odds": 1.81,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/alex-120",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-casa-pia-braga",
+       "published_at": "2026-11-30T10:04:00+00:00",
+       "observed_at": "2026-11-30T11:44:57.126883+00:00",
+       "odds": 1.83,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/zaurbek-kaytukov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-casa-pia-braga",
+       "published_at": "2026-11-30T10:32:00+00:00",
+       "observed_at": "2026-11-30T10:40:56.024849+00:00",
+       "odds": 1.83,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/king-ofthe-hill",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-casa-pia-braga",
+       "published_at": "2026-11-30T12:45:00+00:00",
+       "observed_at": "2026-11-30T12:47:38.008283+00:00",
+       "odds": 1.8,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/arsen-pichakchyan",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-casa-pia-braga",
+       "published_at": "2026-11-30T17:27:00+00:00",
+       "observed_at": "2026-11-30T19:06:19.653288+00:00",
+       "odds": 1.8,
        "price_kind": "author_recorded"
       }
      ]
