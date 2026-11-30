@@ -34,9 +34,9 @@ def download(url):
   raw=b''.join(chunks)
   with Image.open(io.BytesIO(raw)) as im:
    im.load()
-   if im.width<400 or im.height<250:return None
+   if im.width<400 or im.height<250 or im.width*im.height>35_000_000:return None
   return raw
- except (requests.RequestException,OSError,ValueError):return None
+ except (requests.RequestException,OSError,ValueError,Image.DecompressionBombError):return None
 
 def openverse(query):
  try:

@@ -44,7 +44,7 @@ def research(item,candidates,article):
    response=requests.get(url,timeout=12,headers={'User-Agent':'AIStavitBot/1.0'})
    if response.status_code==200:
     page=BeautifulSoup(response.content,'html.parser')
-    excerpts=[p.get_text(' ',strip=True) for p in page.select('p,li') if re.search(r'direct free kick|penalty kick|careless|reckless',p.get_text(),re.I)]
+    excerpts=[p.get_text(' ',strip=True) for p in page.select('p') if re.search(r'direct free kick|penalty kick|careless|reckless',p.get_text(),re.I)]
     context=' '.join(excerpts)[:1800]
     if len(context)>150:sources.append(dict(id='S3',url=url,title='IFAB Law 12: general rules, not a finding about this incident',text=context))
   except requests.RequestException:pass

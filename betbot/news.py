@@ -154,9 +154,10 @@ def _clean(html: str) -> str:
     return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", unescape(html or ""))).strip()
 
 
-def _items(sport: str) -> list[dict]:
+def _items(sport: str, deadline=None) -> list[dict]:
     out = []
     for url in FEEDS[sport] + MIXED:
+        if deadline is not None and time.monotonic()>deadline-5:break
         try:
             r = requests.get(url, timeout=15, headers={"User-Agent": "Mozilla/5.0"})
             root = ET.fromstring(r.content)
@@ -351,18 +352,22 @@ def run(state: dict, now: pd.Timestamp, brand: str) -> None:
     seen = state.setdefault("news_seen", [])
     i = state.get("news_i", 0)
     tries = 0
+    checked = 0
     global _EDITORIAL_DEADLINE
     _EDITORIAL_DEADLINE = time.monotonic()+180
     from . import newsroom, news_photos
     for shift in range(len(ORDER)):
         sport = ORDER[(i + shift) % len(ORDER)]
-        fresh = [x for x in _items(sport) if x["id"] not in seen and not newsroom.deferred(state,x,now) and now.tz_convert("UTC") - pd.Timedelta(hours=6) < x["when"] <= now.tz_convert("UTC") + pd.Timedelta(minutes=3)]
+        if time.monotonic()>_EDITORIAL_DEADLINE:
+            state["news_next"]=(now+pd.Timedelta(minutes=6)).isoformat();return
+        fresh = [x for x in _items(sport,deadline=_EDITORIAL_DEADLINE) if x["id"] not in seen and not newsroom.deferred(state,x,now) and now.tz_convert("UTC") - pd.Timedelta(hours=6) < x["when"] <= now.tz_convert("UTC") + pd.Timedelta(minutes=3)]
         fresh.sort(key=lambda x: -newsroom.rank(x,now))  # сначала новости с фото в ленте
         for item in fresh[:12]:
-            if tries >= MAX_TRIES:  # остальное — в следующий запуск (через пару минут)
+            if tries >= MAX_TRIES or checked >= 6 or time.monotonic()>_EDITORIAL_DEADLINE:  # остальное — в следующий запуск (через пару минут)
                 state["news_next"] = (now + pd.Timedelta(minutes=2)).isoformat()
                 return
             seen.append(item["id"])
+            checked += 1
             item["body"], og = _article(item)
             item["photo"] = item.get("photo") or og
             if item["photo"] and TEXT_PHOTO.search(item["photo"]):

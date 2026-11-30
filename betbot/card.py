@@ -6,7 +6,7 @@ from pathlib import Path
 from urllib.parse import quote
 
 import requests
-from PIL import Image, ImageDraw, ImageFilter, ImageFont
+from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps
 
 FONTS = Path(__file__).resolve().parent.parent / "assets" / "fonts"
 W, H = 1280, 720
@@ -943,7 +943,7 @@ def news_card(photo_url: str | None, title: str, tag: str, brand: str = "", spor
             # Wikimedia отдаёт файлы только запросам с понятным названием программы
             ua = "AIStavitBot/1.0 (https://horoooos.github.io/betbot/)" if isinstance(photo_url,str) and "wikimedia.org" in photo_url else "Mozilla/5.0"
             if isinstance(photo_url, bytes):
-                photo = Image.open(io.BytesIO(photo_url)).convert("RGB")
+                photo = ImageOps.exif_transpose(Image.open(io.BytesIO(photo_url))).convert("RGB")
             else:
                 r = requests.get(photo_url, timeout=25, headers={"User-Agent": ua})
                 if r.ok and len(r.content) > 5000:
