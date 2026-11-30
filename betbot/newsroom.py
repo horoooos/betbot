@@ -165,10 +165,10 @@ def names_supported(text,source):
    ensure()
    import pymorphy3
   _MORPH=pymorphy3.MorphAnalyzer()
- normal=lambda word:_MORPH.parse(word.lower().replace('ё','е'))[0].normal_form
- vocabulary={normal(w) for w in re.findall(r'[А-Яа-яЁё]+',source)}
+ forms=lambda word:{p.normal_form for p in _MORPH.parse(word.lower().replace('ё','е'))}
+ vocabulary=set().union(*(forms(w) for w in re.findall(r'[А-Яа-яЁё]+',source)))
  from .photos import NOT_NAMES
- for first,last in re.findall(r'\b([А-ЯЁ][а-яё]{2,})[ \t]+([А-ЯЁ][а-яё]{2,})\b',text):
-  if first in NOT_NAMES:continue
-  if normal(first) not in vocabulary or normal(last) not in vocabulary:return False
+ for first,last in re.findall(r'(?=\b([А-ЯЁ][а-яё]{2,})[ \t]+([А-ЯЁ][а-яё]{2,})\b)',text):
+  if first in NOT_NAMES or not any('Name' in p.tag for p in _MORPH.parse(first)):continue
+  if not forms(first)&vocabulary or not forms(last)&vocabulary:return False
  return True
