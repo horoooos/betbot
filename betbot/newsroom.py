@@ -187,7 +187,7 @@ def copyedit(draft,ask):
  title=clean(result.get('title',''));text=clean(result.get('text',''))
  if not 10<=len(title)<=110 or not 90<=len(text)<=3200:return None
  if not numbers(title+' '+text)<=numbers(draft['title']+' '+draft['text']):return None
- return {**draft,'title':title,'text':text}
+ return {**draft,'title':title,'text':decorate(text,draft.get('sport','football'))}
 
 
 
@@ -198,3 +198,21 @@ def usage(state,events,now):
   key=event['provider']+'/'+event['model'];row=desk['usage'].setdefault(key,{'requests':0,'tokens':0,'rate_limited':0})
   row['requests']+=1;row['tokens']+=int(event.get('tokens') or 0);row['rate_limited']+=int(event['status']==429)
  desk['last_ai_events']=events[-15:]
+
+
+
+def decorate(text,sport):
+ """Keep the channel's existing emoji/paragraph style even if a copy editor strips it."""
+ sports={'football':'⚽️','hockey':'🏒','basketball':'🏀','tennis':'🎾','esports':'🎮'}
+ paragraphs=[]
+ for index,paragraph in enumerate(text.split('\n\n')):
+  paragraph=paragraph.strip()
+  if not paragraph:continue
+  if re.match(r'^[\U0001F000-\U0001FAFF\u2600-\u27BF]',paragraph):paragraphs.append(paragraph);continue
+  if index==0:emoji=sports.get(sport,'📰')
+  elif re.search(r'таблиц|очк|сч[её]т|процент|статистик',paragraph,re.I):emoji='📊'
+  elif re.search(r'по словам|по мнению|отметил|сказал|подчеркнул',paragraph,re.I):emoji='💬'
+  elif re.search(r'следующ|предстоящ|весной|зимой|осенью|впереди',paragraph,re.I):emoji='🗓️'
+  else:emoji='📌'
+  paragraphs.append(emoji+' '+paragraph)
+ return '\n\n'.join(paragraphs)

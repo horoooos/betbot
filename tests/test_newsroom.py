@@ -129,3 +129,10 @@ class CaptionRightsTests(unittest.TestCase):
   draft={'title':'Команда победила в матче','text':'Команда выиграла со счётом 2:1. Затем футболисты поблагодарили зрителей на трибунах и отправились отдыхать.'}
   answer={'ready':True,'title':draft['title'],'text':draft['text'].replace('2:1','4:0')}
   self.assertIsNone(desk.copyedit(draft,lambda _: (answer,True)))
+
+
+class HouseStyleTests(unittest.TestCase):
+ def test_copy_editor_cannot_remove_the_channel_paragraph_style(self):
+  out=desk.decorate('Матч завершился ничьей.\n\nКоманда занимает третье место в таблице.\n\nПо словам тренера, следующий матч важен.','football')
+  self.assertTrue(out.startswith('⚽'));self.assertIn('\n\n📊 ',out);self.assertIn('\n\n💬 ',out)
+  self.assertEqual(desk.decorate(out,'football'),out)
