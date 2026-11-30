@@ -136,3 +136,11 @@ class HouseStyleTests(unittest.TestCase):
   out=desk.decorate('Матч завершился ничьей.\n\nКоманда занимает третье место в таблице.\n\nПо словам тренера, следующий матч важен.','football')
   self.assertTrue(out.startswith('⚽'));self.assertIn('\n\n📊 ',out);self.assertIn('\n\n💬 ',out)
   self.assertEqual(desk.decorate(out,'football'),out)
+
+
+class SportsTermsTests(unittest.TestCase):
+ def test_no_headless_draw_in_published_russian(self):
+  from betbot.editorial import clean
+  self.assertEqual(clean('Матч закончился безголовой ничьей 0:0.'),'Матч закончился безголевой ничьей 0:0.')
+  self.assertEqual(clean('Безголовая ничья.'),'Безголевая ничья.')
+  self.assertEqual(clean('Описание безголовой куклы.'),'Описание безголовой куклы.')
