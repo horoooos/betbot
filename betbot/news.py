@@ -421,11 +421,12 @@ def run(state: dict, now: pd.Timestamp, brand: str) -> None:
             emo = news["emoji"] or EMOJI[sport]
             body = news["text"]
             if ph.get("owned"):
-                body += "\n\nИнфографика: АИ СТАВИТ · по данным материала."
+                attribution="Инфографика: АИ СТАВИТ · по данным материала."
             else:
-                body += "\n\nФото: "+ph["author"]+" · "+ph["license"]+"\n"+ph["source_url"]+"\n"+ph["license_url"]
-                body += "\nИзменения: кадрирование, оформление и заголовок."
-                if "BY-SA" in ph["license"].upper():body += " Обложка — "+ph["license"]+"."
+                attribution="Фото: "+ph["author"]+" · "+ph["license"]+"\n"+ph["source_url"]+"\n"+ph["license_url"]
+                attribution += "\nИзменения: кадрирование, оформление и заголовок."
+                if "BY-SA" in ph["license"].upper():attribution += " Обложка — "+ph["license"]+"."
+            body += "\n\n"+attribution
             if body.startswith(emo):  # тот же эмодзи и в заголовке, и в начале текста — второй убираем
                 body = body[len(emo):].lstrip()
             # длинная новость: под картинкой/видео — сколько влезает в подпись (лимит Telegram 1024),
@@ -451,7 +452,7 @@ def run(state: dict, now: pd.Timestamp, brand: str) -> None:
                 print('  ! кнопки новости:',type(exc).__name__)
             try:
                 from . import dzen
-                dzen.post_news(png, caption, mid, state=state, continuation=rest)
+                dzen.post_news(png, caption, mid, state=state, continuation=rest, attribution=escape(attribution))
             except Exception as ex:
                 print(f"  ! Дзен-канал: новость не отправилась: {ex}")
             news_photos.remember(state,ph)
