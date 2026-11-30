@@ -262,6 +262,7 @@ def _ask(messages: list[dict]) -> tuple[dict | None, bool]:
     """Existing free providers only, bounded latency; no paid-model fallback."""
     import os
     deadline = globals().get('_EDITORIAL_DEADLINE', time.monotonic()+120)
+    remote_deadline=min(deadline,time.monotonic()+65)
     for env, base, rank in STRONG:
         key=os.environ.get(env)
         if not key: continue
@@ -270,14 +271,14 @@ def _ask(messages: list[dict]) -> tuple[dict | None, bool]:
         models=sorted(models,key=lambda model: (('gpt-oss' if chief else 'qwen') not in model.lower()))
         for model in models:
             if time.monotonic()<_MODEL_COOLDOWNS.get((env,model),0):continue
-            remaining=deadline-time.monotonic()
-            if remaining<8:return None,False
+            remaining=remote_deadline-time.monotonic()
+            if remaining<8:break
             body={"model":model,"temperature":.4,"messages":messages,"max_tokens":2800}
             if 'gpt-oss' in model:body['reasoning_effort']='low'
             if env=='OPENROUTER_KEY':
                 body['provider']={'max_price':{'prompt':0,'completion':0},'allow_fallbacks':False}
             try:
-                r=requests.post(f"{base}/chat/completions",timeout=min(45,remaining),
+                r=requests.post(f"{base}/chat/completions",timeout=min(25,remaining),
                                 headers={"Authorization":f"Bearer {key}"},json=body)
                 if r.status_code!=200:
                     print(f"  ! редакция {env}: HTTP {r.status_code}")
@@ -292,6 +293,14 @@ def _ask(messages: list[dict]) -> tuple[dict | None, bool]:
                 raw=payload['choices'][0]['message']['content']
                 return json.loads(raw[raw.index('{'):raw.rindex('}')+1],strict=False),True
             except (requests.RequestException,ValueError,KeyError,IndexError,TypeError):continue
+    from . import local_writer
+    if local_writer.enabled() and deadline-time.monotonic()>10:
+        try:
+            answer,usage=local_writer.complete(messages,timeout=min(150,max(10,deadline-time.monotonic())))
+            _AI_EVENTS.append({'provider':'local_cpu','model':'Qwen2.5-1.5B-Q4_K_M','status':200,'tokens':usage.get('total_tokens',0)})
+            return answer,False
+        except Exception as exc:
+            _AI_EVENTS.append({'provider':'local_cpu','model':'Qwen2.5-1.5B-Q4_K_M','status':'unavailable','error':type(exc).__name__})
     return None,False
 
 
@@ -368,7 +377,8 @@ def run(state: dict, now: pd.Timestamp, brand: str) -> None:
     checked = 0
     global _EDITORIAL_DEADLINE, _AI_EVENTS
     _AI_EVENTS=[]
-    _EDITORIAL_DEADLINE = time.monotonic()+180
+    from .local_writer import enabled as local_enabled
+    _EDITORIAL_DEADLINE = time.monotonic()+(600 if local_enabled() else 180)
     from . import newsroom, news_photos
     for shift in range(len(ORDER)):
         sport = ORDER[(i + shift) % len(ORDER)]
