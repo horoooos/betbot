@@ -1541,7 +1541,7 @@
  "value_day": "2026-11-30",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-11-30",
- "site_stamp": "1643|10432|2026-11-30 19|6|4de82100f875b879",
+ "site_stamp": "1643|10435|2026-11-30 19|6|d70eba7194305b4d",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1712,7 +1712,7 @@
  "push_watch": {},
  "news_video": true,
  "vk_last": 5728,
- "dz_last": 10432,
+ "dz_last": 10435,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "now",
  "vk_mode": "photo",
@@ -3332,7 +3332,7 @@
   "quote_matches": 263
  },
  "vk_rss_audit": {
-  "last_poll": "2026-11-30T19:27:54.835008+03:00",
+  "last_poll": "2026-11-30T19:29:54.833399+03:00",
   "cursor": "581",
   "posts": [
    {
@@ -4426,30 +4426,6 @@
   }
  },
  "forecast_decisions": {
-  "esports|CS2|1816916": {
-   "reason": "insufficient_history_or_odds",
-   "checked_at": "2026-11-25T07:03:16.313072+00:00",
-   "kickoff": "2026-11-25T10:15:00+03:00",
-   "sport": "esports",
-   "id": "1816916",
-   "home": "PVISION",
-   "away": "FaZe"
-  },
-  "esports|CS2|1816918": {
-   "reason": "no_real_odds",
-   "checked_at": "2026-11-25T08:03:07.866524+00:00",
-   "kickoff": "2026-11-25T11:10:00+03:00",
-   "sport": "esports",
-   "id": "1816918",
-   "home": "9z",
-   "away": "DENDELE CS",
-   "priced_markets": 0,
-   "market": "9z возьмёт хотя бы карту",
-   "probability": 0.5513,
-   "odds": 1.69,
-   "edge": -0.0683,
-   "estimated": true
-  },
   "esports|CS2|1816917": {
    "reason": "no_real_odds",
    "checked_at": "2026-11-25T08:25:14.414260+00:00",
@@ -11897,6 +11873,37 @@
    "probability": 0.5005,
    "odds": 1.86,
    "edge": -0.06907,
+   "estimated": true
+  },
+  "football|I1|401875095": {
+   "reason": "published",
+   "checked_at": "2026-11-30T16:30:34.199960+00:00",
+   "kickoff": "2026-11-30T20:30:00+03:00",
+   "sport": "football",
+   "id": "401875095",
+   "home": "Лечче",
+   "away": "Аталанта",
+   "market": "П2",
+   "strategy": "external_trial",
+   "source_count": 76,
+   "probability": 0.5096,
+   "odds": 1.84,
+   "edge": -0.06234,
+   "estimated": false
+  },
+  "tennis|WTA|186852": {
+   "reason": "no_real_odds",
+   "checked_at": "2026-11-30T16:30:37.051341+00:00",
+   "kickoff": "2026-11-30T20:30:00+03:00",
+   "sport": "tennis",
+   "id": "186852",
+   "home": "Сонай Картал",
+   "away": "Барбора Паликова",
+   "priced_markets": 0,
+   "market": "Будет 2 сета",
+   "probability": 0.672,
+   "odds": 1.38,
+   "edge": -0.07264,
    "estimated": true
   }
  },
@@ -31535,6 +31542,715 @@
        "published_at": "2026-11-30T14:05:00+00:00",
        "observed_at": "2026-11-30T14:11:54.847624+00:00",
        "odds": 1.55,
+       "price_kind": "author_recorded"
+      }
+     ]
+    }
+   },
+   "football|I1|401875095": {
+    "status": "open",
+    "id": "401875095",
+    "sport": "football",
+    "div": "I1",
+    "kickoff": "2026-11-30T20:30:00+03:00",
+    "published_at": "2026-11-30T16:30:30.546512+00:00",
+    "msg_id": 10434,
+    "tip": {
+     "key": "A",
+     "label": "П2",
+     "p": 0.5096,
+     "odds": 1.84,
+     "est": false,
+     "stake": 0.5,
+     "strategy": "external_trial",
+     "selection_mode": "external_fallback",
+     "trial_expires_at": null,
+     "probability_origin": "baseline_model",
+     "model_edge": -0.0623,
+     "source_count": 76,
+     "source_refs": [
+      {
+       "author": "/predictors/roman-pavlov-21",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-29T06:45:00+00:00",
+       "observed_at": "2026-11-30T04:24:58.423306+00:00",
+       "odds": 1.83,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/denis-m-6",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-29T14:59:00+00:00",
+       "observed_at": "2026-11-29T15:05:32.794991+00:00",
+       "odds": 1.83,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/valera-petrov-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-29T16:23:00+00:00",
+       "observed_at": "2026-11-29T16:29:33.296247+00:00",
+       "odds": 1.83,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksei-borisov-15",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-29T16:28:00+00:00",
+       "observed_at": "2026-11-29T16:29:33.296247+00:00",
+       "odds": 1.83,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/yapocka-vasilev",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-29T20:03:00+00:00",
+       "observed_at": "2026-11-29T20:18:16.896448+00:00",
+       "odds": 1.83,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/andrei-malko-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-29T20:06:00+00:00",
+       "observed_at": "2026-11-29T20:18:16.896448+00:00",
+       "odds": 1.83,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/velikolepie-hel",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-29T20:20:00+00:00",
+       "observed_at": "2026-11-29T20:38:16.976449+00:00",
+       "odds": 1.83,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/armeec-moskvy",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-29T21:17:00+00:00",
+       "observed_at": "2026-11-29T21:21:32.985904+00:00",
+       "odds": 1.83,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/marginal-truman",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-29T21:32:00+00:00",
+       "observed_at": "2026-11-29T21:41:36.565079+00:00",
+       "odds": 1.83,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/maksimka-kaper",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-29T21:39:00+00:00",
+       "observed_at": "2026-11-29T21:41:36.565079+00:00",
+       "odds": 1.83,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/nas-nedogonyat",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-29T21:57:00+00:00",
+       "observed_at": "2026-11-29T22:03:36.939334+00:00",
+       "odds": 1.83,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksey-kovalenko-4",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-29T21:59:00+00:00",
+       "observed_at": "2026-11-29T22:03:36.939334+00:00",
+       "odds": 1.83,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/gleb-mugattarov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-29T22:14:00+00:00",
+       "observed_at": "2026-11-29T22:25:36.868177+00:00",
+       "odds": 1.83,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/ochen-vajno",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-29T22:15:00+00:00",
+       "observed_at": "2026-11-29T22:25:36.868177+00:00",
+       "odds": 1.83,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/maks-negodnykh",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-29T22:16:00+00:00",
+       "observed_at": "2026-11-29T22:25:36.868177+00:00",
+       "odds": 1.83,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/valek-valek",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-29T22:18:00+00:00",
+       "observed_at": "2026-11-29T22:25:36.868177+00:00",
+       "odds": 1.83,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/george44k",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-29T22:52:00+00:00",
+       "observed_at": "2026-11-29T23:07:36.594587+00:00",
+       "odds": 1.83,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/maksim-547",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-29T23:30:00+00:00",
+       "observed_at": "2026-11-29T23:49:36.268285+00:00",
+       "odds": 1.83,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/marat-maratov-10",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-29T23:42:00+00:00",
+       "observed_at": "2026-11-29T23:49:36.268285+00:00",
+       "odds": 1.83,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/roman-sukotnov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-30T00:01:00+00:00",
+       "observed_at": "2026-11-30T00:09:36.857759+00:00",
+       "odds": 1.83,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/vasiliy-shabalin",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-30T00:07:00+00:00",
+       "observed_at": "2026-11-30T00:31:36.525039+00:00",
+       "odds": 1.83,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/sergei-antonov-20",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-30T01:04:00+00:00",
+       "observed_at": "2026-11-30T01:13:36.921108+00:00",
+       "odds": 1.83,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/yurii-sycev-25",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-30T01:28:00+00:00",
+       "observed_at": "2026-11-30T01:35:36.175732+00:00",
+       "odds": 1.83,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/fail-akhmetov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-30T01:48:00+00:00",
+       "observed_at": "2026-11-30T01:56:46.531987+00:00",
+       "odds": 1.83,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/asi-m",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-30T01:51:00+00:00",
+       "observed_at": "2026-11-30T01:56:46.531987+00:00",
+       "odds": 1.83,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/maksim-503",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-30T01:51:00+00:00",
+       "observed_at": "2026-11-30T01:56:46.531987+00:00",
+       "odds": 1.83,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/sergei-borisov-14",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-30T02:12:00+00:00",
+       "observed_at": "2026-11-30T02:16:58.391385+00:00",
+       "odds": 1.83,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/dmitrii-ivanov-110",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-30T02:17:00+00:00",
+       "observed_at": "2026-11-30T02:38:58.984541+00:00",
+       "odds": 1.83,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/evgeny-kiryuhin-2",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-30T02:23:00+00:00",
+       "observed_at": "2026-11-30T02:38:58.984541+00:00",
+       "odds": 1.83,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/vladislav-2",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-30T02:55:00+00:00",
+       "observed_at": "2026-11-30T02:58:59.011589+00:00",
+       "odds": 1.83,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/ninja-gaiden",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-30T03:02:00+00:00",
+       "observed_at": "2026-11-30T03:20:58.402146+00:00",
+       "odds": 1.83,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/yurii-mititel",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-30T03:40:00+00:00",
+       "observed_at": "2026-11-30T04:02:58.632272+00:00",
+       "odds": 1.83,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/vitaliy-zakharov-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-30T03:44:00+00:00",
+       "observed_at": "2026-11-30T04:02:58.632272+00:00",
+       "odds": 1.83,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/evgeniy-krasnykh",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-30T03:45:00+00:00",
+       "observed_at": "2026-11-30T04:02:58.632272+00:00",
+       "odds": 1.83,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/evgenii-kalasnik",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-30T04:19:00+00:00",
+       "observed_at": "2026-11-30T04:24:58.423306+00:00",
+       "odds": 1.83,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksandr-suslebin",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-30T04:40:00+00:00",
+       "observed_at": "2026-11-30T04:44:58.874607+00:00",
+       "odds": 1.83,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/andrey-almaxov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-30T04:59:00+00:00",
+       "observed_at": "2026-11-30T05:05:53.960620+00:00",
+       "odds": 1.83,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksandr-tolkacev-3",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-30T04:59:00+00:00",
+       "observed_at": "2026-11-30T05:05:53.960620+00:00",
+       "odds": 1.83,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/vladimir-48",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-30T05:19:00+00:00",
+       "observed_at": "2026-11-30T05:25:54.082646+00:00",
+       "odds": 1.83,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/mirroronelove",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-30T05:23:00+00:00",
+       "observed_at": "2026-11-30T05:25:54.082646+00:00",
+       "odds": 1.83,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/sergey-evtyukhin",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-30T05:37:00+00:00",
+       "observed_at": "2026-11-30T06:49:53.978127+00:00",
+       "odds": 1.83,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/success-essence",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-30T05:42:00+00:00",
+       "observed_at": "2026-11-30T05:47:53.201021+00:00",
+       "odds": 1.83,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/leonid-zemliakov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-30T06:23:00+00:00",
+       "observed_at": "2026-11-30T06:27:54.019462+00:00",
+       "odds": 1.83,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/andrey-malko-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-30T06:39:00+00:00",
+       "observed_at": "2026-11-30T06:49:53.978127+00:00",
+       "odds": 1.83,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/eduard-siskin-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-30T06:39:00+00:00",
+       "observed_at": "2026-11-30T06:49:53.978127+00:00",
+       "odds": 1.83,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/iaroslav-mitkov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-30T07:07:00+00:00",
+       "observed_at": "2026-11-30T07:11:54.076273+00:00",
+       "odds": 1.83,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/roman-timofeev-3",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-30T08:52:00+00:00",
+       "observed_at": "2026-11-30T08:56:53.546397+00:00",
+       "odds": 1.83,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/dima-siriaev",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-30T09:09:00+00:00",
+       "observed_at": "2026-11-30T09:18:53.883544+00:00",
+       "odds": 1.83,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/max-alekseev",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-30T09:11:00+00:00",
+       "observed_at": "2026-11-30T09:18:53.883544+00:00",
+       "odds": 1.88,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksandr-ignatev-19",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-30T09:55:00+00:00",
+       "observed_at": "2026-11-30T10:00:53.881419+00:00",
+       "odds": 1.88,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/andrei-makarov-26",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-30T09:56:00+00:00",
+       "observed_at": "2026-11-30T10:00:53.881419+00:00",
+       "odds": 1.88,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/maguk55",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-30T09:56:00+00:00",
+       "observed_at": "2026-11-30T10:00:53.881419+00:00",
+       "odds": 1.88,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/vadim-fairuzov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-30T10:15:00+00:00",
+       "observed_at": "2026-11-30T10:20:55.326573+00:00",
+       "odds": 1.88,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/mixail-gunin-3",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-30T10:19:00+00:00",
+       "observed_at": "2026-11-30T10:20:55.326573+00:00",
+       "odds": 1.88,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/sanya-bazuev-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-30T10:31:00+00:00",
+       "observed_at": "2026-11-30T10:40:56.024849+00:00",
+       "odds": 1.88,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/oleg-kovanev-5",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-30T11:16:00+00:00",
+       "observed_at": "2026-11-30T11:22:56.822971+00:00",
+       "odds": 1.88,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/sergei-lapsin",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-30T11:19:00+00:00",
+       "observed_at": "2026-11-30T11:22:56.822971+00:00",
+       "odds": 1.88,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/denis-oleynik",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-30T11:39:00+00:00",
+       "observed_at": "2026-11-30T11:44:57.126883+00:00",
+       "odds": 1.88,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/dmitrii-solovev-40",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-30T12:23:00+00:00",
+       "observed_at": "2026-11-30T12:26:57.918768+00:00",
+       "odds": 1.88,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/luchshiyvsvoem-dele",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-30T12:42:00+00:00",
+       "observed_at": "2026-11-30T12:47:38.008283+00:00",
+       "odds": 1.88,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksandr-vanturin-7",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-30T12:45:00+00:00",
+       "observed_at": "2026-11-30T12:47:38.008283+00:00",
+       "odds": 1.88,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/maxim-patrakhin",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-30T12:58:00+00:00",
+       "observed_at": "2026-11-30T13:07:54.847773+00:00",
+       "odds": 1.88,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/tanya-5",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-30T13:05:00+00:00",
+       "observed_at": "2026-11-30T13:07:54.847773+00:00",
+       "odds": 1.88,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/rus-vv",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-30T13:05:00+00:00",
+       "observed_at": "2026-11-30T13:07:54.847773+00:00",
+       "odds": 1.88,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/natasha-galkina",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-30T13:20:00+00:00",
+       "observed_at": "2026-11-30T13:29:54.649714+00:00",
+       "odds": 1.88,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/andrei-matveenko",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-30T13:25:00+00:00",
+       "observed_at": "2026-11-30T13:29:54.649714+00:00",
+       "odds": 1.88,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/egor-002",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-30T13:48:00+00:00",
+       "observed_at": "2026-11-30T13:51:54.781762+00:00",
+       "odds": 1.88,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/maksim-builov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-30T14:00:00+00:00",
+       "observed_at": "2026-11-30T14:11:54.847624+00:00",
+       "odds": 1.88,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/anastasiya-doc",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-30T14:52:00+00:00",
+       "observed_at": "2026-11-30T14:53:54.126684+00:00",
+       "odds": 1.88,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/oleksandr-zilka",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-30T15:08:00+00:00",
+       "observed_at": "2026-11-30T15:13:54.702683+00:00",
+       "odds": 1.83,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/egor-derzavin",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-30T15:31:00+00:00",
+       "observed_at": "2026-11-30T15:35:54.040246+00:00",
+       "odds": 1.83,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/andrei-malko",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-30T15:32:00+00:00",
+       "observed_at": "2026-11-30T15:35:54.040246+00:00",
+       "odds": 1.83,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/skrytyi-genii",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-30T15:35:00+00:00",
+       "observed_at": "2026-11-30T15:35:54.040246+00:00",
+       "odds": 1.83,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/miska-kozevnikov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-30T15:46:00+00:00",
+       "observed_at": "2026-11-30T15:55:54.040457+00:00",
+       "odds": 1.83,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/dmitriy-vyshinskiy",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-30T15:49:00+00:00",
+       "observed_at": "2026-11-30T15:55:54.040457+00:00",
+       "odds": 1.83,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/sergei-bystrov-5",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-11-2026-lecce-atalanta",
+       "published_at": "2026-11-30T16:12:00+00:00",
+       "observed_at": "2026-11-30T16:17:54.189419+00:00",
+       "odds": 1.83,
        "price_kind": "author_recorded"
       }
      ]
