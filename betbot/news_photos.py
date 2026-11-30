@@ -1,0 +1,86 @@
+"""Licensed entity photographs. No generic-sport substitution for a named subject."""
+import re,io
+from urllib.parse import urlsplit
+import requests
+from PIL import Image,ImageOps
+from . import photos
+
+ALLOWED=re.compile(r'^(?:CC BY(?:-SA)?(?: \d(?:\.\d)?)?|CC0(?: \d(?:\.\d)?)?|Public domain|PD|cc-by(?:-sa)?|cc0|pdm)$',re.I)
+def licensed(p):
+ return bool(p.get('url') and p.get('source_url') and p.get('license_url') and p.get('author') and ALLOWED.fullmatch(p.get('license','').strip()))
+def dhash(data):
+ im=ImageOps.exif_transpose(Image.open(io.BytesIO(data))).convert('L').resize((9,8))
+ px=list(im.getdata());n=0
+ for y in range(8):
+  for x in range(8):n=(n<<1)|int(px[y*9+x]>px[y*9+x+1])
+ return f'{n:016x}'
+def repeated(value,history):
+ return any((int(value,16)^int(old,16)).bit_count()<=5 for old in history)
+def download(url):
+ # Reject local/private URL targets; public image metadata remains untrusted input.
+ # Openverse/Commons URLs need not belong to prediction providers.
+ import ipaddress,socket
+ host=urlsplit(url).hostname
+ if urlsplit(url).scheme!='https' or not host:return None
+ try:
+  if any(not ipaddress.ip_address(a[4][0]).is_global for a in socket.getaddrinfo(host,443)):return None
+  r=requests.get(url,headers=photos.UA,timeout=18,stream=True,allow_redirects=False)
+  if r.status_code!=200:return None
+  chunks=[];size=0
+  for part in r.iter_content(65536):
+   size+=len(part)
+   if size>12_000_000:return None
+   chunks.append(part)
+  raw=b''.join(chunks)
+  with Image.open(io.BytesIO(raw)) as im:
+   im.load()
+   if im.width<400 or im.height<250 or im.width*im.height>35_000_000:return None
+  return raw
+ except (requests.RequestException,OSError,ValueError,Image.DecompressionBombError):return None
+
+def openverse(query):
+ try:
+  r=requests.get('https://api.openverse.org/v1/images/',params={'q':query,'license_type':'commercial,modification','mature':'false','page_size':8},headers=photos.UA,timeout=12)
+  if r.status_code!=200:return []
+  filenames=[]
+  for v in r.json().get('results',[]):
+   # Openverse is a discovery index, not a licence guarantee: verify Commons metadata.
+   landing=v.get('foreign_landing_url','')
+   if urlsplit(landing).hostname!='commons.wikimedia.org' or '/wiki/File:' not in landing:continue
+   from urllib.parse import unquote
+   filename=unquote(landing.split('/wiki/File:',1)[1]).replace('_',' ')
+   filenames.append(filename)
+  return photos._commons_info(filenames)
+ except (requests.RequestException,ValueError):return []
+
+def find(title,text,sport,state):
+ candidates=[];entities=photos.names(title,text,singles=False)[:3]
+ if not entities:entities=photos.names(title,'')[:2]
+ for entity in entities:
+  matches,en=photos._wikidata(entity,sport)
+  if not matches and en:matches=photos._commons_search(en,must=(en.split()[-1].lower(),))
+  # Require subject terms in metadata when falling back to search.
+  if not matches and len(entity.split())>=2:matches=openverse(entity)
+  for p in matches:
+   if not licensed(p) or p['url'] in state.get('img_used',[]):continue
+   if sum(len(p.get(k,'')) for k in ('author','source_url','license_url','license'))>300:continue
+   if not en and not all(w.lower()[:5] in p.get('title','').lower() for w in entity.split() if len(w)>3):continue
+   p={**p,'entity':entity,'query':en or entity,'role':'archive_subject_portrait'}
+   candidates.append(p)
+  if len(candidates)>=4:break
+ candidates.sort(key=lambda p: int(next(iter(re.findall(r'(?:19|20)\d{2}',p.get('captured_at') or '')),0)),reverse=True)
+ for p in candidates[:4]:
+  raw=download(p['url'])
+  if not raw:continue
+  fingerprint=dhash(raw)
+  if repeated(fingerprint,state.get('newsroom',{}).get('image_hashes',[])):continue
+  from .photo_clip import verify
+  clip=verify(raw,p['query'],sport)
+  if clip.get('status')=='unavailable':return None
+  if not clip.get('passed'):continue
+  return {**p,'hash':fingerprint,'clip':clip,'bytes':raw}
+ return None
+
+def remember(state,p):
+ photos.remember(state,p['url']);history=state.setdefault('newsroom',{}).setdefault('image_hashes',[])
+ history.append(p['hash']);del history[:-300]

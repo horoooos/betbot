@@ -96,7 +96,7 @@ def _match_text(html: str) -> str:
     return re.sub(r"\n{3,}", "\n\n", "\n".join(lines)).strip()
 
 
-def post_news(png: bytes, caption: str, source_id: int | None = None, *, state: dict | None = None) -> None:
+def post_news(png: bytes, caption: str, source_id: int | None = None, *, state: dict | None = None, continuation: str = "", attribution: str = "") -> None:
     """Новость — в канал для Дзена сразу картинкой (видео @zen_sync_bot не берёт, пост в Дзене был бы пустым)."""
     if not os.environ.get("TELEGRAM_TOKEN"):
         return
@@ -106,12 +106,52 @@ def post_news(png: bytes, caption: str, source_id: int | None = None, *, state: 
     key = _delivery_key(caption, "новость", datetime.now(timezone.utc).date().isoformat())
     if _seen(state, source_id, key):
         return
-    cap = caption.replace("👇 Продолжение — в ответе", "📖 Полностью — в Telegram-канале @aistavvit")
-    tags = hashtags(caption, "новость", limit=10)
+    cap = caption if continuation else caption.replace("👇 Продолжение — в ответе", "📖 Полностью — в Telegram-канале @aistavvit")
+    tags = hashtags(caption.split("\n\nФото:",1)[0].split("\n\nИнфографика:",1)[0], "новость", limit=10)
     if len(cap) + len(tags) + 2 <= 1024:   # хештеги по теме (команды, игроки, лига) — в конец подписи
         cap += "\n" + tags
+    if attribution:
+        # Every imported photo post carries its own author/source/licence, even if Dzen ignores replies.
+        cap=cap.replace("👇 Продолжение — в ответе","").strip()
+        cap=cap.split("\n\nФото:",1)[0].split("\n\nИнфографика:",1)[0]
+        paragraphs=[p for p in cap.split("\n\n") if p.strip() and not p.lstrip().startswith('#')]
+        footer=attribution+('\n\n'+tags if tags else '')
+        selected=[];moved=[]
+        for paragraph in paragraphs:
+            if not moved and len('\n\n'.join(selected+[paragraph,footer]))<=950:selected.append(paragraph)
+            else:moved.append(paragraph)
+        if moved and len(selected)==1:
+            sentences=re.split(r'(?<=[.!?…])\s+',moved[0]);lead=[]
+            while sentences and len('\n\n'.join(selected+[' '.join(lead+[sentences[0]]),footer]))<=950:lead.append(sentences.pop(0))
+            if lead:selected.append(' '.join(lead));moved=moved[1:] if not sentences else [' '.join(sentences)]+moved[1:]
+        continuation=continuation.replace(attribution,'').strip()
+        if not selected or len(footer)>800:raise ValueError('Photo attribution does not fit mirror caption')
+        cap='\n\n'.join(selected+[footer])
+        if moved:continuation='\n\n'.join(moved+([continuation] if continuation else []))
     result = telegram._call("sendPhoto", chat_id=TARGET, files={"photo": ("news.png", png, "image/png")}, caption=cap[:1024], parse_mode="HTML")
     _remember(state, source_id, key, result, "новость")
+    if continuation:
+        pending=state.setdefault('dz_continuations',{})
+        pending[str(source_id)]={'message_id':result['message_id'],'text':continuation,'tag':tags}
+        flush_continuations(state)
+
+
+def flush_continuations(state):
+    """Keep the complete article in the mirror thread; retry failed delivery separately."""
+    from . import telegram
+    pending=state.setdefault('dz_continuations',{})
+    for key,entry in list(pending.items())[:2]:
+        try:
+            # Persist progress after each complete paragraph chunk to avoid repeating delivered chunks.
+            paras=entry['text'].split('\n\n');chunk=[]
+            while paras and len('\n\n'.join(chunk+[paras[0]]))<3500:chunk.append(paras.pop(0))
+            if not chunk:chunk=[paras.pop(0)]
+            telegram._call('sendMessage',chat_id=TARGET,text='📖 <b>Продолжение</b>\n\n'+'\n\n'.join(chunk),parse_mode='HTML',disable_web_page_preview=True,reply_to_message_id=entry['message_id'])
+            if paras:entry['text']='\n\n'.join(paras)
+            else:pending.pop(key,None)
+        except Exception as exc:
+            state['dz_err']='Продолжение новости: '+type(exc).__name__
+            break
 
 
 SPORT_TAG = (("⚽", "#футбол"), ("🏒", "#хоккей"), ("🏀", "#баскетбол"), ("🎾", "#теннис"), ("🎮", "#киберспорт"))
@@ -174,6 +214,7 @@ def _caption(text: str, tags: str, tail: str = "") -> str:
 def crosspost(state: dict, checkpoint=None) -> int:
     if not CHANNEL.exists() or not os.environ.get("TELEGRAM_TOKEN"):
         return 0
+    flush_continuations(state)
     posts = json.loads(CHANNEL.read_text(encoding="utf-8")).get("posts", {})
     if not posts:
         return 0
