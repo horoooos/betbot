@@ -27,11 +27,11 @@ try:
   sources=desk.research({**item,'body':body},candidates,news._article)
   enriched={**item,'body':'\n\n'.join('['+s['id']+'] '+s['title']+'\n'+s['text'] for s in sources)}
   news._EDITORIAL_DEADLINE=time.monotonic()+180
-  draft=news._rewrite(enriched)
+  draft,quality=desk.prepare(enriched,sources,news._rewrite,news._ask)
   if not draft:
-   report['attempts'].append({'title':item['title'],'status':'no_valid_draft'});continue
-  quality=desk.review(draft,sources,news._ask)
+   report['attempts'].append({'title':item['title'],'status':'no_valid_draft'});time.sleep(20);continue
   report['attempts'].append({'title':item['title'],'status':quality['reason'],'quality':quality,'draft':draft,'sources':[{'id':s['id'],'url':s['url'],'title':s['title']} for s in sources]})
+  if not quality['passed']:time.sleep(20)
   if quality['passed']:
    (out/'article.html').write_text('<!doctype html><meta charset="utf-8"><style>body{background:#0b1027;color:white;max-width:740px;margin:40px auto;font:18px/1.65 system-ui;padding:20px}img{width:100%;border-radius:16px}p{margin:22px 0}h1{font-size:30px;line-height:1.3}</style><img src="cover.png"><h1>'+html.escape(draft['title'])+'</h1>'+''.join('<p>'+html.escape(p)+'</p>' for p in draft['text'].split('\n\n')),encoding='utf-8')
    graphic=news_visual.make(draft)

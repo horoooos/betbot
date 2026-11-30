@@ -42,15 +42,15 @@ def openverse(query):
  try:
   r=requests.get('https://api.openverse.org/v1/images/',params={'q':query,'license_type':'commercial,modification','mature':'false','page_size':8},headers=photos.UA,timeout=12)
   if r.status_code!=200:return []
-  out=[]
+  filenames=[]
   for v in r.json().get('results',[]):
    # Openverse is a discovery index, not a licence guarantee: verify Commons metadata.
    landing=v.get('foreign_landing_url','')
    if urlsplit(landing).hostname!='commons.wikimedia.org' or '/wiki/File:' not in landing:continue
    from urllib.parse import unquote
    filename=unquote(landing.split('/wiki/File:',1)[1]).replace('_',' ')
-   out.extend(photos._commons_info([filename]))
-  return out
+   filenames.append(filename)
+  return photos._commons_info(filenames)
  except (requests.RequestException,ValueError):return []
 
 def find(title,text,sport,state):

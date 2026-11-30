@@ -284,6 +284,8 @@ def _ask(messages: list[dict]) -> tuple[dict | None, bool]:
 def _rewrite(item: dict) -> dict | None:
     user = {"role": "user", "content": f"Заголовок: {item['title']}\nОписание: {item['desc']}"
                                        + (f"\nТекст статьи: {item['body']}" if item.get("body") else "")}
+    if item.get("editorial_feedback"):
+        user["content"] += "\n\nЗадание редактора: исправь замечание, сохрани остальные подтверждённые факты. Не придумывай прямые цитаты в заголовке. Замечание: "+item["editorial_feedback"]
     data, strong = _ask([{"role": "system", "content": STRONG_STYLE + PROMPT}, user])
     if not data:
         return None
@@ -354,7 +356,7 @@ def run(state: dict, now: pd.Timestamp, brand: str) -> None:
     from . import newsroom, news_photos
     for shift in range(len(ORDER)):
         sport = ORDER[(i + shift) % len(ORDER)]
-        fresh = [x for x in _items(sport) if x["id"] not in seen and now.tz_convert("UTC") - pd.Timedelta(hours=6) < x["when"] <= now.tz_convert("UTC") + pd.Timedelta(minutes=3)]
+        fresh = [x for x in _items(sport) if x["id"] not in seen and not newsroom.deferred(state,x,now) and now.tz_convert("UTC") - pd.Timedelta(hours=6) < x["when"] <= now.tz_convert("UTC") + pd.Timedelta(minutes=3)]
         fresh.sort(key=lambda x: -newsroom.rank(x,now))  # сначала новости с фото в ленте
         for item in fresh[:12]:
             if tries >= MAX_TRIES:  # остальное — в следующий запуск (через пару минут)
@@ -366,29 +368,34 @@ def run(state: dict, now: pd.Timestamp, brand: str) -> None:
             if item["photo"] and TEXT_PHOTO.search(item["photo"]):
                 item["photo"] = None   # «фото» — баннер источника с их заголовком: наш текст лёг бы поверх их текста
             if len(item["body"]) < 300:  # сайт не отдал статью (Чемпионат закрылся от ботов) — длинную новость не из чего писать
+                seen.remove(item["id"]);newsroom.defer(state,item,now)
                 continue
             history=newsroom.history(state)
             if newsroom.duplicate(item['title'],item['body'],history):
                 newsroom.record(state,item,'duplicate_source');continue
             sources=newsroom.research(item,fresh,_article)
-            original_body=item['body']
             item={**item,'body':'\n\n'.join('['+v['id']+'] '+v['title']+'\n'+v['text'] for v in sources)}
             tries += 1
-            news = _rewrite(item)
-            if not news or news["sport"] != sport:  # новость не про этот вид спорта (Ф-1, бокс…) — пропускаем
+            news,quality = newsroom.prepare(item,sources,_rewrite,_ask)
+            if not news:
+                seen.remove(item["id"]);newsroom.defer(state,item,now,10)
+                newsroom.record(state,item,"no_valid_draft");continue
+            if news["sport"] != sport:  # новость не про этот вид спорта (Ф-1, бокс…) — пропускаем
                 continue
             if newsroom.duplicate(news['title'],news['text'],history):
                 newsroom.record(state,item,'duplicate_draft');continue
+            if not quality['passed']:
+                newsroom.record(state,item,quality['reason'])
+                if quality.get('review','present') is None:
+                    seen.remove(item['id']);newsroom.defer(state,item,now,10)
+                continue
             try:
                 semantic=newsroom.semantic_check(news['title'],news['text'],history)
             except Exception as exc:
-                newsroom.record(state,item,'embeddings_unavailable',error=type(exc).__name__);continue
+                newsroom.record(state,item,'embeddings_unavailable',error=type(exc).__name__);seen.remove(item['id']);newsroom.defer(state,item,now,10);continue
             if semantic['duplicate']:
                 newsroom.record(state,item,'semantic_duplicate',message_id=semantic.get('message_id'));continue
             news['embedding']=semantic['embedding']
-            quality=newsroom.review(news,sources,_ask)
-            if not quality['passed']:
-                newsroom.record(state,item,quality['reason']);continue
             ph=news_photos.find(item['title']+' . '+news['title'],news['text'],sport,state)
             if not ph:
                 from .news_visual import make
@@ -396,7 +403,7 @@ def run(state: dict, now: pd.Timestamp, brand: str) -> None:
             if not ph:
                 newsroom.record(state,item,'photo_unavailable')
                 # A suitable licensed photograph may become available on a later pass.
-                seen.remove(item['id']);continue
+                seen.remove(item['id']);newsroom.defer(state,item,now,20);continue
             credit='Инфографика: АИ СТАВИТ' if ph.get('owned') else photos.credit(ph)+' · Архивное фото'
             tag = TAGS[sport].lstrip("#").capitalize()
             png = ph['bytes'] if ph.get('owned') else card.news_card(ph['bytes'], news['title'], tag, brand, sport, "", credit=credit)

@@ -15,7 +15,7 @@ class NewsDeskTests(unittest.TestCase):
   bad=self.approved();bad['paragraphs'][1]['evidence'][0]['quote']='Соперник проиграл со счётом 9:0.'
   self.assertFalse(desk.review(self.article(),self.sources(),lambda _: (bad,True))['passed'])
   altered={**self.article(),'text':self.article()['text'].replace('2:1','3:1')}
-  self.assertEqual(desk.review(altered,self.sources(),lambda _: (self.approved(),True))['reason'],'unsupported_number')
+  self.assertEqual(desk.review(altered,self.sources(),lambda _: (self.approved(),True))['reason'],'paragraph_number_mismatch')
  def test_reviewer_unavailable_or_unapproved_fails_closed(self):
   for answer in (None,{'approved':False},{'approved':True,'risks':['conflict']}):
    self.assertFalse(desk.review(self.article(),self.sources(),lambda _: (answer,False))['passed'])
