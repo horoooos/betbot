@@ -35,7 +35,8 @@ KEEP = 300   # сколько последних картинок помним, 
 def names(title: str, text: str = "", singles: bool = True) -> list[str]:
     """Кто в новости: люди «Имя Фамилия», команды «в кавычках» и латиницей, одиночные фамилии (если singles)."""
     src = title + " . " + text[:500]
-    persons, teams, singles = [], [], []
+    include_singles = singles
+    persons, teams, single_names = [], [], []
     for m in re.finditer(r"«([^»]{2,30})»(\s+[А-ЯЁ][а-яё]+)?", src):            # «Динамо» Махачкала
         teams.append((m.group(1) + (m.group(2) or "")).strip())
     for m in re.finditer(r"([А-ЯЁ][а-яё]+(?:-[А-ЯЁ][а-яё]+)?)\s+([А-ЯЁ][а-яё]{2,}(?:-[А-ЯЁ][а-яё]+)?)", src):
@@ -45,9 +46,9 @@ def names(title: str, text: str = "", singles: bool = True) -> list[str]:
         teams.append(m.group(1))
     for m in re.finditer(r"(?<![«\w-])([А-ЯЁ][а-яё]{3,})", src):             # Канчельскис, Мбаппе
         if m.group(1) not in NOT_NAMES:
-            singles.append(m.group(1))
+            single_names.append(m.group(1))
     out: list[str] = []
-    for n in persons + [t for t in teams if len(t) >= 3] + (singles if singles else []):
+    for n in persons + [t for t in teams if len(t) >= 3] + (single_names if include_singles else []):
         if n not in out and not any(n in o for o in out):
             out.append(n)
     return out[:6]
@@ -90,7 +91,9 @@ def _commons_info(files: list[str], min_w: int = 600, min_h: int = 400) -> list[
                 continue
             out.append({"url": ii.get("thumburl") or ii.get("url"), "w": ii.get("width"), "h": ii.get("height"),
                         "title": p.get("title", ""),
-                        "author": _strip(meta.get("Artist", {}).get("value", ""))[:40],
+                        "author": _strip(meta.get("Artist", {}).get("value", "")),
+                        "source_url": ii.get("descriptionurl", ""),
+                        "license_url": meta.get("LicenseUrl", {}).get("value", ""),
                         "license": _strip(meta.get("LicenseShortName", {}).get("value", "")),
                         "source": "Wikimedia Commons"})
     return out

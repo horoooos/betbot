@@ -941,10 +941,13 @@ def news_card(photo_url: str | None, title: str, tag: str, brand: str = "", spor
     if photo_url:
         try:
             # Wikimedia отдаёт файлы только запросам с понятным названием программы
-            ua = "AIStavitBot/1.0 (https://horoooos.github.io/betbot/)" if "wikimedia.org" in photo_url else "Mozilla/5.0"
-            r = requests.get(photo_url, timeout=25, headers={"User-Agent": ua})
-            if r.ok and len(r.content) > 5000:
-                photo = Image.open(io.BytesIO(r.content)).convert("RGB")
+            ua = "AIStavitBot/1.0 (https://horoooos.github.io/betbot/)" if isinstance(photo_url,str) and "wikimedia.org" in photo_url else "Mozilla/5.0"
+            if isinstance(photo_url, bytes):
+                photo = Image.open(io.BytesIO(photo_url)).convert("RGB")
+            else:
+                r = requests.get(photo_url, timeout=25, headers={"User-Agent": ua})
+                if r.ok and len(r.content) > 5000:
+                    photo = Image.open(io.BytesIO(r.content)).convert("RGB")
         except Exception:
             photo = None
     if photo is None:
