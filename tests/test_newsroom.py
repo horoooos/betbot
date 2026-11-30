@@ -78,7 +78,7 @@ class EditorialRegressionTests(unittest.TestCase):
    self.assertEqual(news._article({'link':'https://example.test/a'})[0],'')
  def test_one_editorial_revision_then_stop(self):
   item={'title':'Исходник'};draft={'title':'Черновик','text':'Абзац'}
-  with patch.object(desk,'review',side_effect=[{'passed':False,'review':{'reason':'Имя неверно'}},{'passed':True,'reason':'ready'}]),patch.object(news,'_rewrite',return_value=draft) as rewrite:
+  with patch.object(desk,'copyedit',side_effect=lambda d,a:d),patch.object(desk,'review',side_effect=[{'passed':False,'review':{'reason':'Имя неверно'}},{'passed':True,'reason':'ready'}]),patch.object(news,'_rewrite',return_value=draft) as rewrite:
    result,quality=desk.prepare(item,[],rewrite,lambda _:None)
   self.assertTrue(quality['passed']);self.assertTrue(quality['revised']);self.assertEqual(rewrite.call_count,2)
   self.assertEqual(rewrite.call_args.args[0]['editorial_feedback'],'Имя неверно')
@@ -91,3 +91,28 @@ class EditorialRegressionTests(unittest.TestCase):
   state={};item={'id':'one'};now=pd.Timestamp('2026-12-01T10:00:00Z')
   desk.defer(state,item,now,10);self.assertTrue(desk.deferred(state,item,now))
   self.assertFalse(desk.deferred(state,item,now+pd.Timedelta(minutes=11)))
+
+class NewsPublicationIntegrationTests(unittest.TestCase):
+ def exercise(self,photo=True,approved=True):
+  from image_fixture import JPEG
+  now=pd.Timestamp('2026-12-01T10:00:00+03:00')
+  item={'id':'fresh-one','title':'Дмитрий Булыкин рассказал о матче','desc':'Данные о матче.','when':now.tz_convert('UTC'),'link':'https://example.test/a','photo':None}
+  draft={'sport':'football','title':'Булыкин оценил игру команды в матче','text':'⚽ Команда сыграла вничью в прошедшем матче.\n\nТренер поделился мнением о действиях футболистов.','emoji':'⚽'}
+  picture={'bytes':JPEG,'url':'https://upload.wikimedia.org/p.jpg','source_url':'https://commons.wikimedia.org/wiki/File:p.jpg','license_url':'https://creativecommons.org/licenses/by/4.0/','author':'Автор','license':'CC BY 4.0','hash':'0123456789abcdef'} if photo else None
+  state={}
+  with patch.object(news,'_items',return_value=[item]),patch.object(news,'_article',return_value=('Подробный материал о матче и его участниках. '*20,None)),patch.object(desk,'history',return_value=[]),patch.object(desk,'prepare',return_value=(draft,{'passed':approved,'reason':'ready' if approved else 'unsupported_name'})),patch.object(desk,'semantic_check',return_value={'duplicate':False,'embedding':[1.,0.]}),patch.object(ph,'find',return_value=picture),patch('betbot.news_visual.make',return_value=None),patch.object(news.card,'news_card',return_value=JPEG),patch.object(news.telegram,'send_photo',return_value=77) as send,patch('betbot.promotion.attach_news_links'),patch.object(dzen,'post_news') as mirror:
+   news.run(state,now,'АИ СТАВИТ')
+  return state,send,mirror
+ def test_all_gates_pass_then_photo_and_full_mirror_delivery_are_recorded(self):
+  state,send,mirror=self.exercise()
+  send.assert_called_once();mirror.assert_called_once()
+  self.assertEqual(state['newsroom']['published'][0]['message_id'],77)
+  self.assertIn('fresh-one',state['news_seen']);self.assertIn('0123456789abcdef',state['newsroom']['image_hashes'])
+ def test_no_picture_means_no_publication_and_retry_without_losing_article(self):
+  state,send,mirror=self.exercise(photo=False)
+  send.assert_not_called();mirror.assert_not_called()
+  self.assertNotIn('fresh-one',state['news_seen']);self.assertTrue(state['newsroom']['deferred'])
+ def test_failed_fact_check_cannot_be_overridden_by_good_image(self):
+  state,send,mirror=self.exercise(approved=False)
+  send.assert_not_called();mirror.assert_not_called()
+  self.assertEqual(state['newsroom']['checks'][0]['status'],'unsupported_name')
