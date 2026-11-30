@@ -2051,8 +2051,8 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 10428,
- "vk_story_err": null,
+ "vk_story_last": 10430,
+ "vk_story_err": "VK stories: ошибка загрузки; подписанный URL скрыт",
  "push_weekly": "2026-48",
  "vk_story_at": 1796069733.4309397,
  "vk_story_url": "https://vk.com/story-228963529_456239226",
@@ -3163,7 +3163,7 @@
   "external_sources": {
    "providers": {
     "legalbet": {
-     "at": "2026-11-30T20:00:52.823152+00:00",
+     "at": "2026-11-30T20:31:01.502645+00:00",
      "status": "ok",
      "discovered": 5,
      "pages": 5,
@@ -3174,18 +3174,18 @@
      "contexts": 5
     },
     "livesport": {
-     "at": "2026-11-30T20:00:52.823152+00:00",
+     "at": "2026-11-30T20:31:01.502645+00:00",
      "status": "ok",
-     "discovered": 12,
+     "discovered": 7,
      "pages": 6,
-     "opinions": 4,
-     "mapped": 0,
+     "opinions": 6,
+     "mapped": 1,
      "articles_available": 17,
-     "next_offset": 12,
-     "contexts": 4
+     "next_offset": 11,
+     "contexts": 6
     },
     "metaratings": {
-     "at": "2026-11-30T20:00:52.823152+00:00",
+     "at": "2026-11-30T20:31:01.502645+00:00",
      "status": "ok",
      "discovered": 0,
      "pages": 0,
@@ -3196,26 +3196,27 @@
      "contexts": 0
     },
     "rb": {
-     "at": "2026-11-30T20:00:52.823152+00:00",
+     "at": "2026-11-30T20:31:01.502645+00:00",
      "status": "ok",
      "discovered": 1,
      "pages": 1,
      "opinions": 0,
      "mapped": 0,
-     "articles_available": 2,
+     "articles_available": 1,
      "next_offset": 1,
      "contexts": 0
     },
     "vseprosport": {
-     "at": "2026-11-30T20:00:52.823152+00:00",
+     "at": "2026-11-30T20:31:01.502645+00:00",
      "status": "ok",
-     "discovered": 2,
-     "pages": 2,
+     "discovered": 10,
+     "pages": 4,
      "opinions": 0,
      "mapped": 0,
      "articles_available": 10,
-     "next_offset": 3,
-     "contexts": 2
+     "next_offset": 9,
+     "page_errors": 2,
+     "contexts": 0
     }
    },
    "opinions": 109,
@@ -3323,9 +3324,9 @@
    }
   },
   "source": {
-   "last_success": "2026-11-30T20:11:01.199170+00:00",
+   "last_success": "2026-11-30T20:31:01.502645+00:00",
    "parsed": 340,
-   "added": 65,
+   "added": 77,
    "discovered_matches": 15,
    "pages": 16,
    "errors": [],
@@ -3339,13 +3340,13 @@
    }
   },
   "error": null,
-  "tips": 25400,
+  "tips": 25435,
   "snapshots": 582,
-  "unmapped_markets": 38166,
-  "quote_matches": 265
+  "unmapped_markets": 38208,
+  "quote_matches": 266
  },
  "vk_rss_audit": {
-  "last_poll": "2026-11-30T23:29:01.363081+03:00",
+  "last_poll": "2026-11-30T23:31:01.502645+03:00",
   "cursor": "588",
   "posts": [
    {
@@ -4195,8 +4196,6 @@
    "401910058": "post",
    "401910059": "post",
    "401910060": "post",
-   "401884724": "post",
-   "401879799": "post",
    "401878928": "post",
    "401896719": "post",
    "401878330": "post",
@@ -4343,7 +4342,7 @@
    "401882792": "in",
    "401885386": "in",
    "401885391": "in",
-   "401921362": "pre",
+   "401921362": "in",
    "401892831": "pre",
    "401892833": "pre",
    "401892834": "pre",
@@ -11751,8 +11750,8 @@
   },
   "tennis|WTA|186900": {
    "reason": "insufficient_history_or_odds",
-   "checked_at": "2026-11-30T20:19:27.817700+00:00",
-   "kickoff": "2026-11-30T23:30:00+03:00",
+   "checked_at": "2026-11-30T20:31:56.939069+00:00",
+   "kickoff": "2026-11-30T23:40:00+03:00",
    "sport": "tennis",
    "id": "186900",
    "home": "Аран Теиксидо Гарсиа",
@@ -32792,5 +32791,6 @@
   "home": "Эспаньол",
   "away": "Хетафе",
   "kickoff": "2026-11-30T23:00:00+03:00"
- }
+ },
+ "vk_story_retry_at": 1796074325.9878047
 }
