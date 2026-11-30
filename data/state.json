@@ -1545,7 +1545,7 @@
  "value_day": "2026-11-30",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-11-30",
- "site_stamp": "1650|10498|2026-12-01 02|6|151025ff89d16112",
+ "site_stamp": "1650|10500|2026-12-01 02|6|23e9ebf640d86628",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1716,7 +1716,7 @@
  "push_watch": {},
  "news_video": true,
  "vk_last": 5728,
- "dz_last": 10498,
+ "dz_last": 10500,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -3359,7 +3359,7 @@
   "quote_matches": 276
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-01T02:26:04.504310+03:00",
+  "last_poll": "2026-12-01T02:28:03.929197+03:00",
   "cursor": "594",
   "posts": [
    {
@@ -4394,67 +4394,6 @@
   }
  },
  "forecast_decisions": {
-  "tennis|WTA|186837": {
-   "reason": "no_qualified_real_market",
-   "checked_at": "2026-11-25T19:22:46.442009+00:00",
-   "kickoff": "2026-11-25T22:30:00+03:00",
-   "sport": "tennis",
-   "id": "186837",
-   "home": "Ипек Оз",
-   "away": "Хулия Риера",
-   "priced_markets": 2,
-   "market": "Будет 2 сета",
-   "probability": 0.5399,
-   "odds": 1.72,
-   "edge": -0.07137,
-   "estimated": true
-  },
-  "tennis|WTA|186838": {
-   "reason": "no_real_odds",
-   "checked_at": "2026-11-25T19:02:44.803269+00:00",
-   "kickoff": "2026-11-25T22:30:00+03:00",
-   "sport": "tennis",
-   "id": "186838",
-   "home": "Алисиа Херреро Линана",
-   "away": "Ариана Гирлингс",
-   "priced_markets": 0,
-   "market": "Будет 2 сета",
-   "probability": 0.5441,
-   "odds": 1.71,
-   "edge": -0.06959,
-   "estimated": true
-  },
-  "football|E1|401880140": {
-   "reason": "published",
-   "checked_at": "2026-11-25T19:38:58.261328+00:00",
-   "kickoff": "2026-11-25T22:45:00+03:00",
-   "sport": "football",
-   "id": "401880140",
-   "home": "Болтон Уондерерс",
-   "away": "Вест Бромвич Альбион",
-   "market": "П2",
-   "strategy": "external_trial",
-   "source_count": 3,
-   "probability": 0.4749,
-   "odds": 1.97,
-   "edge": -0.06445,
-   "estimated": false
-  },
-  "football|E1|401880139": {
-   "reason": "no_qualified_real_market",
-   "checked_at": "2026-11-25T19:38:58.731274+00:00",
-   "kickoff": "2026-11-25T22:45:00+03:00",
-   "sport": "football",
-   "id": "401880139",
-   "home": "Бернли",
-   "away": "Бирмингем Сити",
-   "priced_markets": 5,
-   "market": "Обе забьют — да",
-   "probability": 0.5927,
-   "odds": 1.57,
-   "edge": -0.06946,
-   "estimated": true
-  },
   "football|E1|401880137": {
    "reason": "no_qualified_real_market",
    "checked_at": "2026-11-25T19:38:59.191016+00:00",
@@ -11876,6 +11815,67 @@
    "probability": 0.6462,
    "odds": 1.58,
    "edge": 0.021,
+   "estimated": false
+  },
+  "hockey|NHL|401892828": {
+   "reason": "published",
+   "checked_at": "2026-11-30T23:28:39.903664+00:00",
+   "kickoff": "2026-12-01T03:30:00+03:00",
+   "sport": "hockey",
+   "id": "401892828",
+   "home": "Торонто",
+   "away": "Филадельфия",
+   "market": "П1 (с ОТ и буллитами)",
+   "strategy": "external_trial",
+   "source_count": 20,
+   "probability": 0.5514,
+   "odds": 1.74,
+   "edge": -0.04056,
+   "estimated": false
+  },
+  "hockey|NHL|401892829": {
+   "reason": "no_qualified_real_market",
+   "checked_at": "2026-11-30T23:28:40.845876+00:00",
+   "kickoff": "2026-12-01T03:30:00+03:00",
+   "sport": "hockey",
+   "id": "401892829",
+   "home": "Виннипег",
+   "away": "Чикаго",
+   "priced_markets": 4,
+   "market": "ТБ 5.5",
+   "probability": 0.6161,
+   "odds": 1.51,
+   "edge": -0.06969,
+   "estimated": true
+  },
+  "basketball|NBA|401910063": {
+   "reason": "no_qualified_real_market",
+   "checked_at": "2026-11-30T23:28:41.747936+00:00",
+   "kickoff": "2026-12-01T03:30:00+03:00",
+   "sport": "basketball",
+   "id": "401910063",
+   "home": "Бруклин Нетс",
+   "away": "Оклахома-Сити Тандер",
+   "priced_markets": 6,
+   "market": "ТБ 218.5",
+   "probability": 0.6597,
+   "odds": 1.41,
+   "edge": -0.06982,
+   "estimated": true
+  },
+  "basketball|NBA|401910064": {
+   "reason": "edge_below_minimum",
+   "checked_at": "2026-11-30T23:28:42.210564+00:00",
+   "kickoff": "2026-12-01T03:30:00+03:00",
+   "sport": "basketball",
+   "id": "401910064",
+   "home": "Хьюстон Рокетс",
+   "away": "Лейкерс",
+   "priced_markets": 6,
+   "market": "П1 (с ОТ)",
+   "probability": 0.6766,
+   "odds": 1.49,
+   "edge": 0.00813,
    "estimated": false
   }
  },
@@ -33371,6 +33371,211 @@
        "published_at": "2026-11-30T21:51:00+00:00",
        "observed_at": "2026-11-30T21:58:52.525153+00:00",
        "odds": 2.37,
+       "price_kind": "author_recorded"
+      }
+     ]
+    }
+   },
+   "hockey|NHL|401892828": {
+    "status": "open",
+    "id": "401892828",
+    "sport": "hockey",
+    "div": "NHL",
+    "kickoff": "2026-12-01T03:30:00+03:00",
+    "published_at": "2026-11-30T23:28:36.368315+00:00",
+    "msg_id": 10499,
+    "tip": {
+     "key": "HK_ML_H",
+     "label": "П1 (с ОТ и буллитами)",
+     "p": 0.5514,
+     "odds": 1.74,
+     "est": false,
+     "stake": 0.5,
+     "strategy": "external_trial",
+     "selection_mode": "external_fallback",
+     "trial_expires_at": null,
+     "probability_origin": "baseline_model",
+     "model_edge": -0.04055,
+     "source_count": 20,
+     "source_refs": [
+      {
+       "author": "/predictors/player-successful",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/01-12-2026-toronto-maple-leafs-philadelphia-flyers",
+       "published_at": "2026-11-29T23:16:00+00:00",
+       "observed_at": "2026-11-30T01:35:36.175732+00:00",
+       "odds": 1.75,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksandr-manaenko",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/01-12-2026-toronto-maple-leafs-philadelphia-flyers",
+       "published_at": "2026-11-30T01:40:00+00:00",
+       "observed_at": "2026-11-30T01:56:46.531987+00:00",
+       "odds": 1.75,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/anatoliy-vasilev",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/01-12-2026-toronto-maple-leafs-philadelphia-flyers",
+       "published_at": "2026-11-30T08:18:00+00:00",
+       "observed_at": "2026-11-30T08:34:54.147902+00:00",
+       "odds": 1.75,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/tatyana-proxorova",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/01-12-2026-toronto-maple-leafs-philadelphia-flyers",
+       "published_at": "2026-11-30T13:36:00+00:00",
+       "observed_at": "2026-11-30T13:51:54.781762+00:00",
+       "odds": 1.75,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/vyaceslav-strunkin-3",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/01-12-2026-toronto-maple-leafs-philadelphia-flyers",
+       "published_at": "2026-11-30T16:32:00+00:00",
+       "observed_at": "2026-11-30T16:37:54.223071+00:00",
+       "odds": 1.75,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/sveta-podolsk",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/01-12-2026-toronto-maple-leafs-philadelphia-flyers",
+       "published_at": "2026-11-30T17:04:00+00:00",
+       "observed_at": "2026-11-30T17:18:44.848970+00:00",
+       "odds": 1.75,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/verhovtsevk",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/01-12-2026-toronto-maple-leafs-philadelphia-flyers",
+       "published_at": "2026-11-30T17:40:00+00:00",
+       "observed_at": "2026-11-30T17:40:44.626548+00:00",
+       "odds": 1.75,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/sergei-davladov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/01-12-2026-toronto-maple-leafs-philadelphia-flyers",
+       "published_at": "2026-11-30T17:58:00+00:00",
+       "observed_at": "2026-11-30T18:00:48.220902+00:00",
+       "odds": 1.75,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksandr-potapychev-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/01-12-2026-toronto-maple-leafs-philadelphia-flyers",
+       "published_at": "2026-11-30T18:04:00+00:00",
+       "observed_at": "2026-11-30T18:25:13.952558+00:00",
+       "odds": 1.75,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/pobeditel-cm",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/01-12-2026-toronto-maple-leafs-philadelphia-flyers",
+       "published_at": "2026-11-30T18:15:00+00:00",
+       "observed_at": "2026-11-30T18:25:13.952558+00:00",
+       "odds": 1.75,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/yaroslav-zahodovich",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/01-12-2026-toronto-maple-leafs-philadelphia-flyers",
+       "published_at": "2026-11-30T18:21:00+00:00",
+       "observed_at": "2026-11-30T18:25:13.952558+00:00",
+       "odds": 1.75,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksandr-tkachenko-14",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/01-12-2026-toronto-maple-leafs-philadelphia-flyers",
+       "published_at": "2026-11-30T18:31:00+00:00",
+       "observed_at": "2026-11-30T18:46:04.320013+00:00",
+       "odds": 1.75,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/iren-niki",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/01-12-2026-toronto-maple-leafs-philadelphia-flyers",
+       "published_at": "2026-11-30T18:40:00+00:00",
+       "observed_at": "2026-11-30T18:46:04.320013+00:00",
+       "odds": 1.75,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/-328",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/01-12-2026-toronto-maple-leafs-philadelphia-flyers",
+       "published_at": "2026-11-30T19:29:00+00:00",
+       "observed_at": "2026-11-30T19:50:14.724332+00:00",
+       "odds": 1.75,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/david-genizov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/01-12-2026-toronto-maple-leafs-philadelphia-flyers",
+       "published_at": "2026-11-30T20:07:00+00:00",
+       "observed_at": "2026-11-30T20:11:01.199170+00:00",
+       "odds": 1.77,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/sergey-snimshchikov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/01-12-2026-toronto-maple-leafs-philadelphia-flyers",
+       "published_at": "2026-11-30T21:06:00+00:00",
+       "observed_at": "2026-11-30T21:13:34.818820+00:00",
+       "odds": 1.75,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/rif-subaev-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/01-12-2026-toronto-maple-leafs-philadelphia-flyers",
+       "published_at": "2026-11-30T21:09:00+00:00",
+       "observed_at": "2026-11-30T21:13:34.818820+00:00",
+       "odds": 1.75,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/nyurgun-semenov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/01-12-2026-toronto-maple-leafs-philadelphia-flyers",
+       "published_at": "2026-11-30T21:47:00+00:00",
+       "observed_at": "2026-11-30T21:58:52.525153+00:00",
+       "odds": 1.77,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/matvey-zhuravlev",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/01-12-2026-toronto-maple-leafs-philadelphia-flyers",
+       "published_at": "2026-11-30T21:52:00+00:00",
+       "observed_at": "2026-11-30T21:58:52.525153+00:00",
+       "odds": 1.75,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/azat-9",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/01-12-2026-toronto-maple-leafs-philadelphia-flyers",
+       "published_at": "2026-11-30T22:25:00+00:00",
+       "observed_at": "2026-11-30T22:41:20.129203+00:00",
+       "odds": 1.75,
        "price_kind": "author_recorded"
       }
      ]
