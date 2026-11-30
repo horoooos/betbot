@@ -507,7 +507,8 @@
   "https://www.sport-express.ru/football/rfpl/news/kechinov-nazval-pobedu-zenita-nad-cska-zasluzhennoy-igrala-tolko-odna-komanda-2480869/",
   "https://www.sport-express.ru/football/rfpl/news/istochnik-viveros-pereydet-iz-atletiko-paranaense-v-cska-2480931/",
   "https://www.sport-express.ru/football/rfpl/news/zaschitnik-fakela-kleyton-ob-epizode-s-rukoy-v-matche-so-spartakom-schitayu-ya-pravilno-sygral-2480921/",
-  "https://www.sport-express.ru/football/rfpl/news/kahigao-o-sudeystve-v-matche-spartaka-s-fakelom-chto-proishodit-2480917/"
+  "https://www.sport-express.ru/football/rfpl/news/kahigao-o-sudeystve-v-matche-spartaka-s-fakelom-chto-proishodit-2480917/",
+  "https://www.sport-express.ru/football/rfpl/news/kechinov-o-rolike-cska-krugovoy-smotiviroval-zenit-razorvat-armeyskuyu-komandu-2480876/"
  ],
  "news_i": 1,
  "oddspapi": {
@@ -2057,14 +2058,14 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 10442,
+ "vk_story_last": 10444,
  "vk_story_err": null,
  "push_weekly": "2026-48",
- "vk_story_at": 1796076324.6577692,
- "vk_story_url": "https://vk.com/story-228963529_456239229",
+ "vk_story_at": 1796077230.0492656,
+ "vk_story_url": "https://vk.com/story-228963529_456239230",
  "vk_story_day": {
   "date": "2026-11-30",
-  "count": 11
+  "count": 12
  },
  "vk_legacy_pending": [
   {
@@ -3335,9 +3336,9 @@
    }
   },
   "source": {
-   "last_success": "2026-11-30T21:58:52.525153+00:00",
-   "parsed": 354,
-   "added": 97,
+   "last_success": "2026-11-30T22:19:47.834567+00:00",
+   "parsed": 343,
+   "added": 85,
    "discovered_matches": 37,
    "pages": 20,
    "errors": [],
@@ -3351,13 +3352,13 @@
    }
   },
   "error": null,
-  "tips": 25556,
+  "tips": 25579,
   "snapshots": 582,
-  "unmapped_markets": 38446,
-  "quote_matches": 273
+  "unmapped_markets": 38508,
+  "quote_matches": 274
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-01T01:16:52.119201+03:00",
+  "last_poll": "2026-12-01T01:19:47.834567+03:00",
   "cursor": "592",
   "posts": [
    {
@@ -32658,7 +32659,7 @@
     "profit_pct": -0.5
    },
    "football|P1|401885391": {
-    "status": "open",
+    "status": "settled",
     "id": "401885391",
     "sport": "football",
     "div": "P1",
@@ -32734,7 +32735,10 @@
        "price_kind": "author_recorded"
       }
      ]
-    }
+    },
+    "settled_at": "2026-11-30T22:19:47.834567+00:00",
+    "hit": true,
+    "profit_pct": 0.405
    },
    "football|ECU|401921362": {
     "status": "open",
@@ -41035,13 +41039,13 @@
   "usage_day": "2026-12-01",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 8,
-    "tokens": 0,
-    "rate_limited": 8
+    "requests": 10,
+    "tokens": 1456,
+    "rate_limited": 9
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 42,
-    "tokens": 58121,
+    "requests": 47,
+    "tokens": 64659,
     "rate_limited": 4
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -41059,43 +41063,43 @@
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1456
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
     "status": 429
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1540
+    "tokens": 852
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 732
+    "tokens": 1543
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1477
+    "tokens": 1595
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1622
+    "tokens": 851
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 664
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1141
+    "tokens": 1697
    }
   ],
   "checks": [
@@ -41143,6 +41147,14 @@
     "title": "Гендиректор «Факела» Кондратов: «Нападающий нужен сто процентов»",
     "review_reason": "Во втором абзаце текста добавлено утверждение «уже прошёл операцию», которого нет в источнике. Кроме того, в абзаце присутствует небольшая стилистическая неточность: слово «оперироваться» в источнике заменено на «прошёл операцию», что меняет смысл.",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/fakel-spartak-igroki-komand-ustroili-potasovku-posle-matcha-2480902/",
+    "at": "2026-11-30T22:21:09.766722+00:00",
+    "status": "unverifiable_evidence",
+    "title": "Игроки «Спартака» и «Факела» устроили потасовку после матча",
+    "review_reason": "",
+    "scores": null
    }
   ],
   "deferred": {
@@ -41152,7 +41164,10 @@
    "0905166cd42f4c2faf90": "2026-12-01T01:34:51.988918+03:00",
    "d33b3d66495fa42d891f": "2026-12-01T01:34:51.988918+03:00",
    "5a5304d94842b1dae8d2": "2026-12-01T01:34:51.988918+03:00",
-   "486a6a3347bcdaded666": "2026-12-01T01:36:52.119201+03:00"
+   "486a6a3347bcdaded666": "2026-12-01T01:36:52.119201+03:00",
+   "51c3d1026c0a1c489848": "2026-12-01T01:39:47.834567+03:00",
+   "fd7330e94d9af54c08b4": "2026-12-01T01:39:47.834567+03:00",
+   "8215926693a8bdc95d82": "2026-12-01T01:39:47.834567+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1"
