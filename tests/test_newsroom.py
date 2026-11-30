@@ -62,3 +62,32 @@ class NewsDeskTests(unittest.TestCase):
   self.assertIn('7',state['dz_continuations'])
   with patch.object(dzen.telegram,'_call',return_value={}):dzen.flush_continuations(state)
   self.assertEqual(state['dz_continuations'],{})
+
+class EditorialRegressionTests(unittest.TestCase):
+ def test_no_invented_first_names_inflation(self):
+  source='Камил Гаджиев обсудил возможный бой Дзюбы и Смолова, а также поединок Мостового и Слуцкого.'
+  self.assertFalse(desk.names_supported('Камил Гаджиев сравнил бой Игоря Мостового и Андрея Слуцкого.',source))
+  self.assertTrue(desk.names_supported('Слова Камила Гаджиева о бое Дзюбы и Смолова.',source))
+ def test_article_container_does_not_absorb_other_news(self):
+  page='<html><div class="se-material-page__content"><p>Камил Гаджиев рассказал о возможном бое Артёма Дзюбы и Фёдора Смолова. Стороны ещё не договорились о поединке.</p></div><article><p>Другая новость: Константин Кондратов обсуждает переход тренера Кириченко в клуб и зарплату футболистов.</p></article></html>'
+  with patch.object(news.requests,'get',return_value=Mock(text=page)):
+   text,_=news._article({'link':'https://example.test/a'})
+  self.assertIn('Гаджиев',text);self.assertNotIn('Кондратов',text);self.assertNotIn('Другая новость',text)
+ def test_article_fails_closed_when_only_recommendations_exist(self):
+  with patch.object(news.requests,'get',return_value=Mock(text='<article class="se-material--type-text"><p>'+('Рекомендуем другую новость. '*20)+'</p></article>')):
+   self.assertEqual(news._article({'link':'https://example.test/a'})[0],'')
+ def test_one_editorial_revision_then_stop(self):
+  item={'title':'Исходник'};draft={'title':'Черновик','text':'Абзац'}
+  with patch.object(desk,'review',side_effect=[{'passed':False,'review':{'reason':'Имя неверно'}},{'passed':True,'reason':'ready'}]),patch.object(news,'_rewrite',return_value=draft) as rewrite:
+   result,quality=desk.prepare(item,[],rewrite,lambda _:None)
+  self.assertTrue(quality['passed']);self.assertTrue(quality['revised']);self.assertEqual(rewrite.call_count,2)
+  self.assertEqual(rewrite.call_args.args[0]['editorial_feedback'],'Имя неверно')
+ def test_infographic_requires_actual_numerical_facts(self):
+  from betbot.news_visual import make
+  self.assertIsNone(make({'title':'Мнение о матче','text':'Тренер поделился мнением о своей команде.'}))
+  result=make({'title':'Матч завершился победой хозяев','text':'Команда победила со счётом 2:1 в финальном матче турнира.\n\nРешающий гол был забит на 78-й минуте встречи.'})
+  self.assertTrue(result['owned']);self.assertTrue(result['bytes'])
+ def test_transient_failure_defers_article_without_permanent_loss(self):
+  state={};item={'id':'one'};now=pd.Timestamp('2026-12-01T10:00:00Z')
+  desk.defer(state,item,now,10);self.assertTrue(desk.deferred(state,item,now))
+  self.assertFalse(desk.deferred(state,item,now+pd.Timedelta(minutes=11)))

@@ -140,7 +140,8 @@ PROMPT = (
     "Если фактов мало — напиши коротко по существу, не растягивай водой и не додумывай. "
     "СТРОГО: только факты из исходника, ничего не выдумывай. Без канцелярита и пустых фраз вроде "
     "«отметил впечатление», «стоит отметить», «это событие вызвало интерес». Не пиши про источник. "
-    "Пиши грамотно, без опечаток и несуществующих слов. "
+    "Пиши грамотно, без опечаток и несуществующих слов. Не дополняй фамилии именами по памяти. "
+    "Не пересказывай блоки соседних публикаций, рекламу и рекомендации сайта. "
     "Ответь только JSON без пояснений: {\"sport\": \"football|hockey|basketball|tennis|esports|other\", "
     "\"title\": \"цепляющий информативный заголовок до 70 символов: кто и что сделал (не цитата, не обрывок)\", "
     "\"text\": \"полный пересказ существенных фактов в естественных абзацах, объём по содержанию исходника; "
@@ -190,25 +191,24 @@ def _article(item: dict) -> tuple[str, str | None]:
         h = requests.get(item["link"], timeout=20, headers={"User-Agent": "Mozilla/5.0"}).text
     except Exception:
         return "", None
-    og = re.search(r'property="og:image"\s+content="([^"]+)"', h) or re.search(r'content="([^"]+)"\s+property="og:image"', h)
-    h = re.sub(r"<(script|style|nav|header|footer|aside|noscript)\b.*?</\1>", " ", h, flags=re.S | re.I)
-    # сам текст статьи: блок <article> или itemprop="articleBody" (иначе — вся страница)
-    blocks = re.findall(r"<article\b.*?</article>", h, re.S | re.I) or re.findall(r'itemprop="articleBody".*', h, re.S)
-    junk = ("cookie", "реклама", "получить", "{", "}", "подпишитесь", "читайте также", "©")
-
-    def text_of(html: str, strict: bool) -> str:
-        paras = [_clean(p) for p in re.findall(r"<p[^>]*>(.*?)</p>", html, re.S)]
-        # меню и подписи короткие, а абзацы статьи — длинные предложения; реклама и стили — не текст
-        paras = [p for p in paras if len(p) >= 60 and p.count(" ") >= 8 and not any(j in p.lower() for j in junk)
-                 and (not strict or re.search(r"[.!?»…]$", p))]
-        return " ".join(paras)[:6000]   # почти вся статья — чтобы пересказ был подробным
-
-    body = text_of(max(blocks, key=len), True) if blocks else ""
-    if len(body) < 300:   # блока статьи нет или в нём пусто — берём абзацы со всей страницы
-        body = text_of(h, False)
-    if any(w in body.lower() for w in ("перенаправлен", "подождите", "javascript", "включите")):
-        body = ""  # вместо статьи — заглушка сайта
-    return body, (og.group(1) if og else None)
+    from bs4 import BeautifulSoup
+    page=BeautifulSoup(h,'html.parser')
+    og=page.select_one('meta[property="og:image"]')
+    # Never fall back to the entire page: it includes unrelated recommendation cards.
+    container=next((page.select_one(selector) for selector in
+                    ('[itemprop="articleBody"]','.se-material-page__content','.article-content','.article__content','.article__text','.news-detail__text')
+                    if page.select_one(selector)),None)
+    if container is None:
+        articles=[v for v in page.find_all('article') if not any(w in ' '.join(v.get('class',[])).lower() for w in ('card','preview','material--type'))]
+        container=max(articles,key=lambda v:len(v.get_text()),default=None)
+    if container is None:return '',og.get('content') if og else None
+    for node in container.select('script,style,nav,aside,footer,noscript,.related,.recommendations,.advertisement'):node.decompose()
+    junk=('cookie','реклама','подпишитесь','читайте также','javascript')
+    paragraphs=[v.get_text(' ',strip=True) for v in container.find_all('p')]
+    paragraphs=[v for v in paragraphs if len(v)>=35 and not any(w in v.casefold() for w in junk)]
+    body='\n\n'.join(paragraphs)
+    if len(body)>12000:body='\n\n'.join(paragraphs[:max(1,next((i for i in range(len(paragraphs)) if len('\n\n'.join(paragraphs[:i+1]))>12000),len(paragraphs)))])
+    return body,og.get('content') if og else None
 
 
 def _stems(text: str) -> set[str]:
@@ -419,6 +419,8 @@ def run(state: dict, now: pd.Timestamp, brand: str) -> None:
                 body += "\n\nИнфографика: АИ СТАВИТ · по данным материала."
             else:
                 body += "\n\nФото: "+ph["author"]+" · "+ph["license"]+"\n"+ph["source_url"]+"\n"+ph["license_url"]
+                body += "\nИзменения: кадрирование, оформление и заголовок."
+                if "BY-SA" in ph["license"].upper():body += " Обложка — "+ph["license"]+"."
             if body.startswith(emo):  # тот же эмодзи и в заголовке, и в начале текста — второй убираем
                 body = body[len(emo):].lstrip()
             # длинная новость: под картинкой/видео — сколько влезает в подпись (лимит Telegram 1024),

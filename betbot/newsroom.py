@@ -71,6 +71,7 @@ def review(news,sources,ask):
  if any(not numbers(paragraphs[row['index']])<=numbers(' '.join(e['quote'] for e in row['evidence'])) for row in rows):
   return {'passed':False,'reason':'paragraph_number_mismatch'}
  source=' '.join(s['title']+' '+s['text'] for s in sources)
+ if not names_supported(news['title']+' '+news['text'],source):return {'passed':False,'reason':'unsupported_name'}
  if not numbers(news['title']+' '+news['text'])<=numbers(source):return {'passed':False,'reason':'unsupported_number'}
  # Transparent local checks, NOT a probability of truth or Dzen's ranking score.
  text=news['text']
@@ -152,3 +153,22 @@ def prepare(item,sources,rewrite,ask):
    revised_quality=review(revised,sources,ask)
    if revised_quality['passed']:return revised,{**revised_quality,'revised':True}
  return draft,quality
+
+
+_MORPH=None
+def names_supported(text,source):
+ global _MORPH
+ if _MORPH is None:
+  try:import pymorphy3
+  except ImportError:
+   from .news_runtime import ensure
+   ensure()
+   import pymorphy3
+  _MORPH=pymorphy3.MorphAnalyzer()
+ normal=lambda word:_MORPH.parse(word.lower().replace('ё','е'))[0].normal_form
+ vocabulary={normal(w) for w in re.findall(r'[А-Яа-яЁё]+',source)}
+ from .photos import NOT_NAMES
+ for first,last in re.findall(r'\b([А-ЯЁ][а-яё]{2,})[ \t]+([А-ЯЁ][а-яё]{2,})\b',text):
+  if first in NOT_NAMES:continue
+  if normal(first) not in vocabulary or normal(last) not in vocabulary:return False
+ return True

@@ -128,7 +128,7 @@ def flush_continuations(state):
             paras=entry['text'].split('\n\n');chunk=[]
             while paras and len('\n\n'.join(chunk+[paras[0]]))<3500:chunk.append(paras.pop(0))
             if not chunk:chunk=[paras.pop(0)]
-            telegram._call('sendMessage',chat_id=TARGET,text='📖 <b>Продолжение</b>\n\n'+'\n\n'.join(chunk),parse_mode='HTML',reply_to_message_id=entry['message_id'])
+            telegram._call('sendMessage',chat_id=TARGET,text='📖 <b>Продолжение</b>\n\n'+'\n\n'.join(chunk),parse_mode='HTML',disable_web_page_preview=True,reply_to_message_id=entry['message_id'])
             if paras:entry['text']='\n\n'.join(paras)
             else:pending.pop(key,None)
         except Exception as exc:
