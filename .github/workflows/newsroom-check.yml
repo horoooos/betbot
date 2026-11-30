@@ -25,6 +25,7 @@ jobs:
           OPENROUTER_KEY: ${{ secrets.OPENROUTER_KEY }}
         run: python tools/newsroom_smoke.py
       - name: Prove CPU writer without external API keys
+        if: always()
         run: python tools/local_news_smoke.py
       - uses: actions/upload-artifact@v4
         if: always()
