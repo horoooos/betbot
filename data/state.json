@@ -506,7 +506,8 @@
   "https://www.sport-express.ru/football/rfpl/news/grishin-ob-igre-borisko-on-ne-vinovat-v-porazheniyah-cska-2480870/",
   "https://www.sport-express.ru/football/rfpl/news/kechinov-nazval-pobedu-zenita-nad-cska-zasluzhennoy-igrala-tolko-odna-komanda-2480869/",
   "https://www.sport-express.ru/football/rfpl/news/istochnik-viveros-pereydet-iz-atletiko-paranaense-v-cska-2480931/",
-  "https://www.sport-express.ru/football/rfpl/news/zaschitnik-fakela-kleyton-ob-epizode-s-rukoy-v-matche-so-spartakom-schitayu-ya-pravilno-sygral-2480921/"
+  "https://www.sport-express.ru/football/rfpl/news/zaschitnik-fakela-kleyton-ob-epizode-s-rukoy-v-matche-so-spartakom-schitayu-ya-pravilno-sygral-2480921/",
+  "https://www.sport-express.ru/football/rfpl/news/kahigao-o-sudeystve-v-matche-spartaka-s-fakelom-chto-proishodit-2480917/"
  ],
  "news_i": 1,
  "oddspapi": {
@@ -1530,19 +1531,21 @@
      "000000",
      "de1f26"
     ],
-    "label": "Победа: Брага"
+    "label": "Победа: Брага",
+    "win": false,
+    "score": "1:1"
    }
   ],
   "odds": 1.70817,
   "day": "2026-11-30",
   "stake_pct": 0.5,
-  "done": false
+  "done": true
  },
  "streak_posted": 0,
  "value_day": "2026-11-30",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-11-30",
- "site_stamp": "1648|10485|2026-12-01 01|6|79022b28f6165439",
+ "site_stamp": "1649|10488|2026-12-01 01|6|2675c38c7229ebba",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1713,7 +1716,7 @@
  "push_watch": {},
  "news_video": true,
  "vk_last": 5728,
- "dz_last": 10485,
+ "dz_last": 10488,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -3278,15 +3281,15 @@
   "model": {
    "weight": 0.0,
    "status": "baseline_better",
-   "settled_matches": 263,
+   "settled_matches": 264,
    "required_matches": 100,
-   "trained_at": "2026-11-30T22:08:51.968168+00:00",
+   "trained_at": "2026-11-30T22:16:52.119201+00:00",
    "candidate_weight": 0.0,
    "train_matches": 188,
-   "validation_matches": 75,
+   "validation_matches": 76,
    "validation_from": "2026-11-28T00:00:00+00:00",
-   "validation_logloss": 2.957318552999099,
-   "validation_baseline_logloss": 2.957318552999099
+   "validation_logloss": 2.9525509661684484,
+   "validation_baseline_logloss": 2.9525509661684484
   },
   "sport_models": {
    "hockey": {
@@ -3354,7 +3357,7 @@
   "quote_matches": 273
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-01T01:14:51.988918+03:00",
+  "last_poll": "2026-12-01T01:16:52.119201+03:00",
   "cursor": "592",
   "posts": [
    {
@@ -4204,8 +4207,6 @@
    "401910058": "post",
    "401910059": "post",
    "401910060": "post",
-   "401899521": "post",
-   "401876386": "post",
    "401878753": "post",
    "401884725": "post",
    "401879795": "post",
@@ -4335,7 +4336,7 @@
    "401875019": "post",
    "401882792": "post",
    "401885386": "post",
-   "401885391": "in",
+   "401885391": "post",
    "401921362": "in",
    "401892831": "pre",
    "401892833": "pre",
@@ -41034,13 +41035,13 @@
   "usage_day": "2026-12-01",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 7,
+    "requests": 8,
     "tokens": 0,
-    "rate_limited": 7
+    "rate_limited": 8
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 36,
-    "tokens": 50945,
+    "requests": 42,
+    "tokens": 58121,
     "rate_limited": 4
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -41064,19 +41065,37 @@
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1696
+    "tokens": 1540
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 923
+    "tokens": 732
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1966
+    "tokens": 1477
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1622
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 664
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1141
    }
   ],
   "checks": [
@@ -41116,6 +41135,14 @@
     "at": "2026-11-30T21:42:03.843858+00:00",
     "status": "published",
     "message_id": 10483
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/gendirektor-fakela-kondratov-napadayuschiy-nuzhen-sto-procentov-2480916/",
+    "at": "2026-11-30T22:18:39.776678+00:00",
+    "status": "editor_rejected",
+    "title": "Гендиректор «Факела» Кондратов: «Нападающий нужен сто процентов»",
+    "review_reason": "Во втором абзаце текста добавлено утверждение «уже прошёл операцию», которого нет в источнике. Кроме того, в абзаце присутствует небольшая стилистическая неточность: слово «оперироваться» в источнике заменено на «прошёл операцию», что меняет смысл.",
+    "scores": null
    }
   ],
   "deferred": {
@@ -41124,7 +41151,8 @@
    "5d3d4dd0ac1552c33448": "2026-12-01T01:34:51.988918+03:00",
    "0905166cd42f4c2faf90": "2026-12-01T01:34:51.988918+03:00",
    "d33b3d66495fa42d891f": "2026-12-01T01:34:51.988918+03:00",
-   "5a5304d94842b1dae8d2": "2026-12-01T01:34:51.988918+03:00"
+   "5a5304d94842b1dae8d2": "2026-12-01T01:34:51.988918+03:00",
+   "486a6a3347bcdaded666": "2026-12-01T01:36:52.119201+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1"
