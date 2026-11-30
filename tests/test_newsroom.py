@@ -144,3 +144,14 @@ class SportsTermsTests(unittest.TestCase):
   self.assertEqual(clean('Матч закончился безголовой ничьей 0:0.'),'Матч закончился безголевой ничьей 0:0.')
   self.assertEqual(clean('Безголовая ничья.'),'Безголевая ничья.')
   self.assertEqual(clean('Описание безголовой куклы.'),'Описание безголовой куклы.')
+
+
+class InfographicLayoutTests(unittest.TestCase):
+ def test_long_title_and_facts_wrap_inside_image_with_patched_pillow(self):
+  from betbot.news_visual import make
+  article={'title':'Защитник команды рассказал о спорном эпизоде в концовке матча и объяснил свою позицию',
+           'text':'Защитник команды заявил, что не совершил нарушения в концовке матча 16-го тура чемпионата, который закончился безголевой ничьей 0:0.\n\nКоманда после матча удерживает 31 очко и занимает третье место в турнирной таблице чемпионата страны.'}
+  result=make(article);im=Image.open(io.BytesIO(result['bytes'])).convert('RGB')
+  white=lambda pixel:min(pixel)>200
+  self.assertTrue(any(white(p) for p in im.crop((50,140,1230,230)).getdata()),'Title has no second line')
+  self.assertFalse(any(white(p) for p in im.crop((1240,90,1280,630)).getdata()),'Text runs off the right edge')
