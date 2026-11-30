@@ -24,12 +24,15 @@ def make(news):
   return lines
  title=card.safe(news['title']);size=36
  while len(wrap(title,size,1160))>3 and size>25:size-=1
- d.multiline_text((56,95),'\n'.join(wrap(title,size,1160)),font=card.font(size),fill='white',spacing=8)
+ for line_no,line in enumerate(wrap(title,size,1160)):
+  d.text((56,95+line_no*(size+8)),line,font=card.font(size),fill='white')
  y=265
  for i,fact in enumerate(facts[:2],1):
   d.rounded_rectangle((48,y,1232,y+156),radius=22,fill='#182444',outline='#34496f',width=2)
   d.ellipse((70,y+40,136,y+106),fill='#ffcb22');d.text((91,y+53),str(i),font=card.font(28),fill='#11172a')
-  d.multiline_text((163,y+28),'\n'.join(wrap(fact,27,1020)),font=card.font(27),fill='white',spacing=9);y+=176
+  for line_no,line in enumerate(wrap(fact,27,1020)):
+   d.text((163,y+28+line_no*36),line,font=card.font(27),fill='white')
+  y+=176
  d.text((53,675),'АИ СТАВИТ · собственная инфографика по фактам материала',font=card.font(20),fill='#a8b8d7')
  out=io.BytesIO();im.save(out,'PNG');data=out.getvalue()
  return {'bytes':data,'hash':hashlib.sha256(data).hexdigest()[:16],'owned':True,'role':'original_fact_infographic','author':'АИ СТАВИТ','license':'original','url':'','facts':facts[:2]}
