@@ -92,8 +92,10 @@ STRONG = [
                                                         "gemma-4", "kimi", "llama-3.3", "openrouter/free")),
 ]
 SKIP = ("whisper", "guard", "tts", "orpheus", "safety", "code", "omni", "lyria", "vision", "-vl", "lightning", "nano",
-        "embed", "compound", "audio", "2.6b", "mini")
+        "embed", "compound", "audio", "2.6b", "mini", "allam")
 _models_cache: dict[str, list[str]] = {}
+_MODEL_COOLDOWNS = {}
+_AI_EVENTS = []
 
 
 def _models(env: str, base: str, rank: tuple, key: str) -> list[str]:
@@ -263,10 +265,15 @@ def _ask(messages: list[dict]) -> tuple[dict | None, bool]:
     for env, base, rank in STRONG:
         key=os.environ.get(env)
         if not key: continue
-        for model in _models(env, base, rank, key)[:2]:
+        models=_models(env, base, rank, key)[:2]
+        chief=bool(messages and 'главный редактор' in messages[0].get('content','').lower())
+        models=sorted(models,key=lambda model: (('gpt-oss' if chief else 'qwen') not in model.lower()))
+        for model in models:
+            if time.monotonic()<_MODEL_COOLDOWNS.get((env,model),0):continue
             remaining=deadline-time.monotonic()
             if remaining<8:return None,False
-            body={"model":model,"temperature":.4,"messages":messages,"max_tokens":4000}
+            body={"model":model,"temperature":.4,"messages":messages,"max_tokens":2800}
+            if 'gpt-oss' in model:body['reasoning_effort']='low'
             if env=='OPENROUTER_KEY':
                 body['provider']={'max_price':{'prompt':0,'completion':0},'allow_fallbacks':False}
             try:
@@ -274,9 +281,15 @@ def _ask(messages: list[dict]) -> tuple[dict | None, bool]:
                                 headers={"Authorization":f"Bearer {key}"},json=body)
                 if r.status_code!=200:
                     print(f"  ! редакция {env}: HTTP {r.status_code}")
-                    if r.status_code==429:break
+                    _AI_EVENTS.append({'provider':env,'model':model,'status':r.status_code})
+                    if r.status_code==429:
+                        try:delay=max(30,min(3600,float(r.headers.get('Retry-After',60))))
+                        except (TypeError,ValueError):delay=60
+                        _MODEL_COOLDOWNS[(env,model)]=time.monotonic()+delay
                     continue
-                raw=r.json()['choices'][0]['message']['content']
+                payload=r.json()
+                _AI_EVENTS.append({'provider':env,'model':model,'status':200,'tokens':(payload.get('usage') or {}).get('total_tokens',0)})
+                raw=payload['choices'][0]['message']['content']
                 return json.loads(raw[raw.index('{'):raw.rindex('}')+1],strict=False),True
             except (requests.RequestException,ValueError,KeyError,IndexError,TypeError):continue
     return None,False
@@ -353,7 +366,8 @@ def run(state: dict, now: pd.Timestamp, brand: str) -> None:
     i = state.get("news_i", 0)
     tries = 0
     checked = 0
-    global _EDITORIAL_DEADLINE
+    global _EDITORIAL_DEADLINE, _AI_EVENTS
+    _AI_EVENTS=[]
     _EDITORIAL_DEADLINE = time.monotonic()+180
     from . import newsroom, news_photos
     for shift in range(len(ORDER)):
@@ -381,7 +395,9 @@ def run(state: dict, now: pd.Timestamp, brand: str) -> None:
             sources=newsroom.research(item,fresh,_article)
             item={**item,'body':'\n\n'.join('['+v['id']+'] '+v['title']+'\n'+v['text'] for v in sources)}
             tries += 1
+            offset=len(_AI_EVENTS)
             news,quality = newsroom.prepare(item,sources,_rewrite,_ask)
+            newsroom.usage(state,_AI_EVENTS[offset:],now)
             if not news:
                 seen.remove(item["id"]);newsroom.defer(state,item,now,10)
                 newsroom.record(state,item,"no_valid_draft");continue

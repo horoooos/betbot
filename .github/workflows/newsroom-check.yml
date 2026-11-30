@@ -3,6 +3,9 @@ on:
   push:
     branches: [codex/newsroom-quality]
   workflow_dispatch:
+concurrency:
+  group: newsroom-qa
+  cancel-in-progress: true
 permissions:
   contents: read
 jobs:

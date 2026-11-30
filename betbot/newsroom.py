@@ -188,3 +188,13 @@ def copyedit(draft,ask):
  if not 10<=len(title)<=110 or not 90<=len(text)<=3200:return None
  if not numbers(title+' '+text)<=numbers(draft['title']+' '+draft['text']):return None
  return {**draft,'title':title,'text':text}
+
+
+
+def usage(state,events,now):
+ desk=state.setdefault('newsroom',{});day=now.strftime('%Y-%m-%d')
+ if desk.get('usage_day')!=day:desk['usage_day']=day;desk['usage']={}
+ for event in events:
+  key=event['provider']+'/'+event['model'];row=desk['usage'].setdefault(key,{'requests':0,'tokens':0,'rate_limited':0})
+  row['requests']+=1;row['tokens']+=int(event.get('tokens') or 0);row['rate_limited']+=int(event['status']==429)
+ desk['last_ai_events']=events[-15:]

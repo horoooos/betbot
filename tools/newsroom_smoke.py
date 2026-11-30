@@ -52,5 +52,6 @@ except Exception as exc:
  report['failure']=type(exc).__name__+': '+str(exc)[:180]
  raise
 finally:
+ report['ai_events']=news._AI_EVENTS
  (out/'report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
  print(json.dumps({k:v for k,v in report.items() if k!='attempts'},ensure_ascii=False))
