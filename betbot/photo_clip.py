@@ -19,6 +19,8 @@ def asset(name):
 def load():
  global _models
  if _models is not None:return _models
+ from .news_runtime import ensure
+ ensure()
  import onnxruntime as ort
  from tokenizers import Tokenizer
  opts=ort.SessionOptions();opts.intra_op_num_threads=2;opts.inter_op_num_threads=1

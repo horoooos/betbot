@@ -82,7 +82,7 @@ def _commons_info(files: list[str], min_w: int = 600, min_h: int = 400) -> list[
     """Адрес картинки 1280px, размеры, автор и лицензия для файлов Commons."""
     out = []
     for i in range(0, len(files), 20):
-        r = _get(COMMONS, action="query", format="json", prop="imageinfo", iiprop="url|size|extmetadata",
+        r = _get(COMMONS, action="query", format="json", prop="imageinfo", iiprop="url|size|extmetadata|timestamp",
                  iiurlwidth=1280, titles="|".join("File:" + f for f in files[i:i + 20]))
         for p in r.get("query", {}).get("pages", {}).values():
             ii = (p.get("imageinfo") or [{}])[0]
@@ -93,6 +93,8 @@ def _commons_info(files: list[str], min_w: int = 600, min_h: int = 400) -> list[
                         "title": p.get("title", ""),
                         "author": _strip(meta.get("Artist", {}).get("value", "")),
                         "source_url": ii.get("descriptionurl", ""),
+                        "captured_at": _strip(meta.get("DateTimeOriginal", {}).get("value", "")),
+                        "uploaded_at": ii.get("timestamp", ""),
                         "license_url": meta.get("LicenseUrl", {}).get("value", ""),
                         "license": _strip(meta.get("LicenseShortName", {}).get("value", "")),
                         "source": "Wikimedia Commons"})

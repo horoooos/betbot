@@ -9,6 +9,8 @@ _model=None
 def encode(texts):
  global _model
  if _model is None:
+  from .news_runtime import ensure
+  ensure()
   import onnxruntime as ort
   from tokenizers import Tokenizer
   root=Path(tempfile.gettempdir())/'aistavvit-embeddings'/REV;root.mkdir(parents=True,exist_ok=True)

@@ -67,6 +67,7 @@ def find(title,text,sport,state):
    p={**p,'entity':entity,'query':en or entity,'role':'archive_subject_portrait'}
    candidates.append(p)
   if len(candidates)>=4:break
+ candidates.sort(key=lambda p: p.get('captured_at') or '',reverse=True)
  for p in candidates[:4]:
   raw=download(p['url'])
   if not raw:continue
