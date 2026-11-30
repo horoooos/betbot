@@ -116,3 +116,16 @@ class NewsPublicationIntegrationTests(unittest.TestCase):
   state,send,mirror=self.exercise(approved=False)
   send.assert_not_called();mirror.assert_not_called()
   self.assertEqual(state['newsroom']['checks'][0]['status'],'unsupported_name')
+
+class CaptionRightsTests(unittest.TestCase):
+ def test_mirror_photo_itself_retains_licence_when_body_has_continuation(self):
+  attribution='Фото: Автор · CC BY 4.0\nhttps://commons.wikimedia.org/wiki/File:a.jpg\nhttps://creativecommons.org/licenses/by/4.0/'
+  caption='⚽ <b>Команда выиграла матч</b>\n\n'+('Завершённое предложение о матче. '*18)+'\n\n#футбол'
+  with patch.dict(os.environ,{'TELEGRAM_TOKEN':'test'}),patch.object(dzen.telegram,'_call',return_value={'message_id':9}) as api:
+   dzen.post_news(b'png',caption,77,state={},continuation='Последний абзац.',attribution=attribution)
+  photo=api.call_args_list[0].kwargs['caption'];self.assertIn(attribution,photo);self.assertLessEqual(len(photo),1024)
+  self.assertIn('Завершённое предложение',photo);self.assertNotIn('reply_markup',api.call_args_list[0].kwargs)
+ def test_language_editor_cannot_invent_new_numbers(self):
+  draft={'title':'Команда победила в матче','text':'Команда выиграла со счётом 2:1. Затем футболисты поблагодарили зрителей на трибунах и отправились отдыхать.'}
+  answer={'ready':True,'title':draft['title'],'text':draft['text'].replace('2:1','4:0')}
+  self.assertIsNone(desk.copyedit(draft,lambda _: (answer,True)))

@@ -63,7 +63,7 @@ def find(title,text,sport,state):
   if not matches and len(entity.split())>=2:matches=openverse(entity)
   for p in matches:
    if not licensed(p) or p['url'] in state.get('img_used',[]):continue
-   if sum(len(p.get(k,'')) for k in ('author','source_url','license_url','license'))>550:continue
+   if sum(len(p.get(k,'')) for k in ('author','source_url','license_url','license'))>300:continue
    if not en and not all(w.lower()[:5] in p.get('title','').lower() for w in entity.split() if len(w)>3):continue
    p={**p,'entity':entity,'query':en or entity,'role':'archive_subject_portrait'}
    candidates.append(p)

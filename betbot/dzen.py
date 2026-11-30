@@ -120,6 +120,11 @@ def post_news(png: bytes, caption: str, source_id: int | None = None, *, state: 
         for paragraph in paragraphs:
             if not moved and len('\n\n'.join(selected+[paragraph,footer]))<=950:selected.append(paragraph)
             else:moved.append(paragraph)
+        if moved and len(selected)==1:
+            sentences=re.split(r'(?<=[.!?…])\s+',moved[0]);lead=[]
+            while sentences and len('\n\n'.join(selected+[' '.join(lead+[sentences[0]]),footer]))<=950:lead.append(sentences.pop(0))
+            if lead:selected.append(' '.join(lead));moved=moved[1:] if not sentences else [' '.join(sentences)]+moved[1:]
+        continuation=continuation.replace(attribution,'').strip()
         if not selected or len(footer)>800:raise ValueError('Photo attribution does not fit mirror caption')
         cap='\n\n'.join(selected+[footer])
         if moved:continuation='\n\n'.join(moved+([continuation] if continuation else []))
