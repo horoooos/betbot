@@ -16,7 +16,7 @@ try:
   p=ph.find(entity,'',sport,{})
   if p:
    examples.append({k:v for k,v in p.items() if k!='bytes'});(out/'licensed-photo.png').write_bytes(p['bytes'])
-   (out/'cover.png').write_bytes(card.news_card(p['bytes'],entity+': что важно знать о последних событиях','СПОРТ','АИ СТАВИТ',sport,credit='Архивное фото · '+p['license']))
+   (out/'photo-check.png').write_bytes(card.news_card(p['bytes'],entity+': что важно знать о последних событиях','СПОРТ','АИ СТАВИТ',sport,credit='Архивное фото · '+p['license']))
    break
  report['photo_examples']=examples
  assert examples,'No verified licensed photo passed the local CLIP gate'
@@ -33,6 +33,16 @@ try:
   report['attempts'].append({'title':item['title'],'status':quality['reason'],'quality':quality,'draft':draft,'sources':[{'id':s['id'],'url':s['url'],'title':s['title']} for s in sources]})
   if not quality['passed']:time.sleep(20)
   if quality['passed']:
+   actual=ph.find(draft['title'],draft['text'],'football',{})
+   if actual:
+    cover=card.news_card(actual['bytes'],draft['title'],'ФУТБОЛ','АИ СТАВИТ','football',credit='Архивное фото · '+actual['license'])
+    report['article_visual']={k:v for k,v in actual.items() if k!='bytes'}
+   else:
+    actual=news_visual.make(draft)
+    if not actual:
+     report['attempts'][-1]['status']='actual_visual_unavailable';continue
+    cover=actual['bytes'];report['article_visual']={k:v for k,v in actual.items() if k!='bytes'}
+   (out/'cover.png').write_bytes(cover)
    (out/'article.html').write_text('<!doctype html><meta charset="utf-8"><style>body{background:#0b1027;color:white;max-width:740px;margin:40px auto;font:18px/1.65 system-ui;padding:20px}img{width:100%;border-radius:16px}p{margin:22px 0}h1{font-size:30px;line-height:1.3}</style><img src="cover.png"><h1>'+html.escape(draft['title'])+'</h1>'+''.join('<p>'+html.escape(p)+'</p>' for p in draft['text'].split('\n\n')),encoding='utf-8')
    graphic=news_visual.make(draft)
    if graphic:(out/'infographic.png').write_bytes(graphic['bytes'])

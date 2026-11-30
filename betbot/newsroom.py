@@ -146,8 +146,9 @@ def prepare(item,sources,rewrite,ask):
  draft=rewrite(item)
  if not draft:return None,{'passed':False,'reason':'no_valid_draft'}
  quality=review(draft,sources,ask)
- if not quality['passed'] and quality.get('review'):
-  feedback=str(quality['review'].get('reason',''))[:1000]
+ if not quality['passed'] and quality.get('review','present') is not None:
+  feedback=str((quality.get('review') or {}).get('reason',quality.get('reason','editorial_check')))[:1000]
+  if quality.get('reason')=='unsupported_name':feedback='В тексте появились имена, которых нет в исходнике. Не дополняй фамилии именами по памяти. Исправь по исходнику.'
   revised=rewrite({**item,'editorial_feedback':feedback})
   if revised:
    revised_quality=review(revised,sources,ask)
