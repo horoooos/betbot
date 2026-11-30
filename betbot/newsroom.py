@@ -88,7 +88,7 @@ def review(news,sources,ask):
 
 def record(state,item,status,**details):
  desk=state.setdefault('newsroom',{});logs=desk.setdefault('checks',[])
- logs.append({'id':str(item['id']),'at':pd.Timestamp.now(tz='UTC').isoformat(),'status':status,**details});del logs[:-80]
+ logs.append({'id':str(item['id']),'at':pd.Timestamp.now(tz='UTC').isoformat(),'status':status,'title':item.get('title',''),**details});del logs[:-80]
 
 def published(state,item,news,mid,photo,quality):
  desk=state.setdefault('newsroom',{});history=desk.setdefault('published',[])

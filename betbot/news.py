@@ -416,9 +416,8 @@ def run(state: dict, now: pd.Timestamp, brand: str) -> None:
             if newsroom.duplicate(news['title'],news['text'],history):
                 newsroom.record(state,item,'duplicate_draft');continue
             if not quality['passed']:
-                newsroom.record(state,item,quality['reason'])
-                if quality.get('review','present') is None:
-                    seen.remove(item['id']);newsroom.defer(state,item,now,10)
+                newsroom.record(state,item,quality['reason'],review_reason=str((quality.get('review') or {}).get('reason',''))[:400],scores=quality.get('scores'))
+                seen.remove(item['id']);newsroom.defer(state,item,now,20)
                 continue
             try:
                 semantic=newsroom.semantic_check(news['title'],news['text'],history)
