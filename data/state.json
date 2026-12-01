@@ -507,7 +507,8 @@
   "https://www.sport-express.ru/football/rfpl/news/smorodskaya-ne-veryu-v-ovchinnikova-ne-vizhu-chto-dela-u-lokomotiva-nalazhivayutsya-2481185/",
   "https://www.sport-express.ru/football/rfpl/news/romancev-temu-rasshireniya-rpl-obychno-podnimayut-kluby-kotorye-ne-stavyat-pered-soboy-bolshih-zadach-2481082/",
   "https://www.sport-express.ru/football/rfpl/news/mostovoy-ob-otnosheniyah-s-semakom-on-ne-ponimal-menya-a-ya-ego-2481167/",
-  "v-dota-2-poyavilas-vozmozhnost-sygrat-v-gta"
+  "v-dota-2-poyavilas-vozmozhnost-sygrat-v-gta",
+  "sistema-jame-bolshe-ne-rabotayet-pochemu-parivision-provalilas-na-pgl-major"
  ],
  "news_i": 1,
  "oddspapi": {
@@ -3418,7 +3419,7 @@
   "quote_matches": 297
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-01T18:55:31.681459+03:00",
+  "last_poll": "2026-12-01T18:57:50.086743+03:00",
   "cursor": "605",
   "posts": [
    {
@@ -4357,7 +4358,6 @@
    "401881231": "pre",
    "401881229": "pre",
    "401878525": "pre",
-   "401878541": "pre",
    "401932935": "pre",
    "401932915": "pre",
    "401879221": "pre",
@@ -70477,28 +70477,28 @@
   "usage_day": "2026-12-01",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 189,
-    "tokens": 181291,
-    "rate_limited": 43
+    "requests": 195,
+    "tokens": 187059,
+    "rate_limited": 45
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 184,
+    "requests": 185,
     "tokens": 237717,
-    "rate_limited": 21
+    "rate_limited": 22
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 22,
+    "requests": 23,
     "tokens": 2335,
-    "rate_limited": 20
+    "rate_limited": 21
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 26,
-    "tokens": 68547,
+    "requests": 27,
+    "tokens": 70586,
     "rate_limited": 0
    },
    "local_cpu/Qwen2.5-1.5B-Q4_K_M": {
-    "requests": 7,
-    "tokens": 11641,
+    "requests": 8,
+    "tokens": 13691,
     "rate_limited": 0
    }
   },
@@ -70507,19 +70507,24 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1449
+    "tokens": 1484
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 602
+    "tokens": 734
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1243
+    "tokens": 2451
    },
    {
     "provider": "GROQ_KEY",
@@ -70527,27 +70532,32 @@
     "status": 429
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
     "status": 429
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-1.5B-Q4_K_M",
     "status": 200,
-    "tokens": 1565
+    "tokens": 2050
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 200,
+    "tokens": 2039
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 369
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 952
+    "tokens": 1099
    }
   ],
   "checks": [
@@ -71049,12 +71059,22 @@
     "at": "2026-12-01T15:57:03.384459+00:00",
     "status": "no_valid_draft",
     "title": "Sh1ro рассказал, как прошла подготовка Team Spirit к PGL Major Singapore 2026"
+   },
+   {
+    "id": "navi-vybili-the-mongolz-iz-pgl-major-singapore-2026-i-proshli-v-tretyu-stadiyu",
+    "at": "2026-12-01T16:00:48.429176+00:00",
+    "status": "editor_rejected",
+    "title": "NAVI выбили The Mongolz из PGL Major Singapore 2026 и прошли в третью стадию",
+    "review_reason": "В заголовке отсутствует название турнира (PGL Major Singapore 2026), что делает его неточным по сравнению с исходником. В первом абзаце тела статьи неверно указано название команды: «Натус Винсере» вместо правильного «Natus Vincere» (или «Натус Винсере» как транслитерация, но в контексте киберспорта обычно используется латиница или точное название, однако в исходнике используется Natus Vincere, а ",
+    "scores": null
    }
   ],
   "deferred": {
    "5b34374dbfa33832f35e": "2026-12-01T19:15:31.681459+03:00",
    "ea7b6c7b3902b37a9771": "2026-12-01T19:15:31.681459+03:00",
-   "8b860a343a7eb2326f22": "2026-12-01T19:05:31.681459+03:00"
+   "8b860a343a7eb2326f22": "2026-12-01T19:05:31.681459+03:00",
+   "f8ee83b5f32f3132b38e": "2026-12-01T19:17:50.086743+03:00",
+   "3e7829b2a7025f650eed": "2026-12-01T19:17:50.086743+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
