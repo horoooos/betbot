@@ -24496,12 +24496,1157 @@
   "retry_at": 1796154585.915934
  },
  "401879221": {
-  "status": "waiting_data",
-  "kickoff": "2026-12-01T23:00:00+03:00",
-  "sport": "football",
+  "id": "401879221",
   "div": "E0",
-  "reason": "no_qualified_real_market",
-  "retry_at": 1796154712.548482
+  "slug": "eng.1",
+  "kickoff": "2026-12-01T23:00:00+03:00",
+  "state": "pre",
+  "completed": false,
+  "status": "reviewed",
+  "detail": "Scheduled",
+  "home": {
+   "id": "388",
+   "name": "Coventry City",
+   "short": "Coventry",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+   "color": "87cced",
+   "alt": "ffffff",
+   "form": "LWLWL",
+   "score": "0",
+   "ru": "Ковентри Сити"
+  },
+  "away": {
+   "id": "373",
+   "name": "Ipswich Town",
+   "short": "Ipswich",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+   "color": "0000fa",
+   "alt": "F5F2DC",
+   "form": "DLLDD",
+   "score": "0",
+   "ru": "Ипсвич Таун"
+  },
+  "odds": {
+   "H": 2.35,
+   "D": 3.5,
+   "A": 3.0,
+   "line": 2.5,
+   "over": 1.69,
+   "under": 2.2,
+   "spread_h": [
+    -0.5,
+    2.2
+   ],
+   "spread_a": [
+    0.5,
+    1.606
+   ]
+  },
+  "venue": "Coventry Building Society Arena",
+  "clock": "0'",
+  "goals": [],
+  "open": {
+   "H": 0.4121
+  },
+  "top": false,
+  "lam": [
+   1.5205508053955668,
+   1.3865238956974157
+  ],
+  "probs": {
+   "H": 0.3972563419955281,
+   "D": 0.26522686094941367,
+   "A": 0.33751679705505827,
+   "1X": 0.662483202944942,
+   "12": 0.7347731390505866,
+   "X2": 0.6027436580044722,
+   "BTTS_Y": 0.595316024833203,
+   "BTTS_N": 0.40468397516679744,
+   "O15": 0.7957504630556818,
+   "U15": 0.20424953694431858,
+   "O25": 0.555671500942518,
+   "U25": 0.4443284990574823,
+   "O35": 0.33195850778820096,
+   "U35": 0.668041492211799,
+   "H_O05": 0.7814084100680769,
+   "H_O15": 0.44902879194439277,
+   "A_O05": 0.7500573127161542,
+   "A_O15": 0.40350580424227434,
+   "H-1.5": 0.19903193320189605,
+   "A+1.5": 0.8009680667981038,
+   "A-1.5": 0.15757685056549078,
+   "H+1.5": 0.8424231494345094,
+   "H-2.5": 0.07798964204813978,
+   "A-2.5": 0.056932365563552606,
+   "H+2.5": 0.9430676344364477,
+   "A+2.5": 0.9220103579518603,
+   "O45": 0.16937091211202562,
+   "U45": 0.8306290878879743,
+   "H_O25": 0.19632874392687386,
+   "A_O25": 0.16325483044776473,
+   "H&O15": 0.32339541968705476,
+   "A&O15": 0.2709784844681852,
+   "H&BTTS": 0.21116395676065408,
+   "A&BTTS": 0.18277550917210694,
+   "1X&U35": 0.44485985807778483,
+   "X2&U35": 0.4114335268734597,
+   "BTTS&O25": 0.4709144341427292,
+   "HT_H": 0.3100354034817565,
+   "HT_D": 0.4170951370803452,
+   "HT_A": 0.27286945943789814,
+   "HT_O05": 0.720457176126941,
+   "HT_U05": 0.27954282387305995,
+   "HT_O15": 0.38530572981560485,
+   "HT_U15": 0.6146942701843949
+  },
+  "scores": [
+   [
+    "1:1",
+    0.12440159069047331
+   ],
+   [
+    "2:1",
+    0.08757358283189295
+   ],
+   [
+    "1:2",
+    0.07985452692366224
+   ]
+  ],
+  "main": {
+   "key": "H",
+   "label": "П1",
+   "p": 0.3973,
+   "odds": 2.39,
+   "est": false,
+   "stake": 0.5,
+   "strategy": "external_trial",
+   "selection_mode": "external_fallback",
+   "trial_expires_at": null,
+   "probability_origin": "baseline_model",
+   "model_edge": -0.05056,
+   "source_count": 39,
+   "source_refs": [
+    {
+     "author": "/predictors/velikii-mag",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-coventry-ipswich-town",
+     "published_at": "2026-11-30T13:18:00+00:00",
+     "observed_at": "2026-11-30T20:53:01.061658+00:00",
+     "odds": 2.39,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/ameliya-mixailova",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-coventry-ipswich-town",
+     "published_at": "2026-11-30T17:55:00+00:00",
+     "observed_at": "2026-11-30T18:00:48.220902+00:00",
+     "odds": 2.39,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/easy-street",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-coventry-ipswich-town",
+     "published_at": "2026-11-30T20:51:00+00:00",
+     "observed_at": "2026-11-30T20:53:01.061658+00:00",
+     "odds": 2.39,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/besprosvetnaya-toska",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-coventry-ipswich-town",
+     "published_at": "2026-11-30T21:33:00+00:00",
+     "observed_at": "2026-11-30T21:37:27.044519+00:00",
+     "odds": 2.39,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/mark-kotov-2",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-coventry-ipswich-town",
+     "published_at": "2026-11-30T21:33:00+00:00",
+     "observed_at": "2026-11-30T21:37:27.044519+00:00",
+     "odds": 2.39,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/evgenii-rozkov-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-coventry-ipswich-town",
+     "published_at": "2026-11-30T22:11:00+00:00",
+     "observed_at": "2026-11-30T22:19:47.834567+00:00",
+     "odds": 2.39,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/stepa-2",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-coventry-ipswich-town",
+     "published_at": "2026-11-30T23:18:00+00:00",
+     "observed_at": "2026-11-30T23:22:04.015134+00:00",
+     "odds": 2.39,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/polina-novikova",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-coventry-ipswich-town",
+     "published_at": "2026-12-01T01:50:00+00:00",
+     "observed_at": "2026-12-01T02:09:32.992071+00:00",
+     "odds": 2.39,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/viktor-kirov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-coventry-ipswich-town",
+     "published_at": "2026-12-01T02:04:00+00:00",
+     "observed_at": "2026-12-01T02:09:32.992071+00:00",
+     "odds": 2.39,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/pavel-appolonov-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-coventry-ipswich-town",
+     "published_at": "2026-12-01T03:00:00+00:00",
+     "observed_at": "2026-12-01T03:15:33.302585+00:00",
+     "odds": 2.39,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/lalo-salamanca-2",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-coventry-ipswich-town",
+     "published_at": "2026-12-01T03:08:00+00:00",
+     "observed_at": "2026-12-01T03:15:33.302585+00:00",
+     "odds": 2.39,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/serz-nikson-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-coventry-ipswich-town",
+     "published_at": "2026-12-01T04:34:00+00:00",
+     "observed_at": "2026-12-01T04:39:33.331570+00:00",
+     "odds": 2.39,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/aleksandr-shvets-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-coventry-ipswich-town",
+     "published_at": "2026-12-01T05:03:00+00:00",
+     "observed_at": "2026-12-01T11:04:56.374597+00:00",
+     "odds": 2.39,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/sergey-skokshin",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-coventry-ipswich-town",
+     "published_at": "2026-12-01T06:03:00+00:00",
+     "observed_at": "2026-12-01T06:05:32.029147+00:00",
+     "odds": 2.39,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/ivan-422",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-coventry-ipswich-town",
+     "published_at": "2026-12-01T06:25:00+00:00",
+     "observed_at": "2026-12-01T06:27:31.171508+00:00",
+     "odds": 2.39,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/aleksandra-kuropatkina",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-coventry-ipswich-town",
+     "published_at": "2026-12-01T06:37:00+00:00",
+     "observed_at": "2026-12-01T06:47:34.517577+00:00",
+     "odds": 2.39,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/dmitrii-yarancev",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-coventry-ipswich-town",
+     "published_at": "2026-12-01T07:01:00+00:00",
+     "observed_at": "2026-12-01T07:07:58.658680+00:00",
+     "odds": 2.39,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/igor-kraev-2",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-coventry-ipswich-town",
+     "published_at": "2026-12-01T07:18:00+00:00",
+     "observed_at": "2026-12-01T07:27:58.865811+00:00",
+     "odds": 2.39,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/nikita-savelev-17",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-coventry-ipswich-town",
+     "published_at": "2026-12-01T08:05:00+00:00",
+     "observed_at": "2026-12-01T08:10:39.624924+00:00",
+     "odds": 2.39,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/sasa-bazanov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-coventry-ipswich-town",
+     "published_at": "2026-12-01T08:45:00+00:00",
+     "observed_at": "2026-12-01T08:51:47.823635+00:00",
+     "odds": 2.39,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/poligraf-poligrafyc-2",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-coventry-ipswich-town",
+     "published_at": "2026-12-01T09:10:00+00:00",
+     "observed_at": "2026-12-01T09:12:02.251711+00:00",
+     "odds": 2.39,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/yurii-styk",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-coventry-ipswich-town",
+     "published_at": "2026-12-01T11:17:00+00:00",
+     "observed_at": "2026-12-01T11:25:01.538773+00:00",
+     "odds": 2.49,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/petr-24",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-coventry-ipswich-town",
+     "published_at": "2026-12-01T11:43:00+00:00",
+     "observed_at": "2026-12-01T11:47:01.074851+00:00",
+     "odds": 2.49,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/valya-zena",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-coventry-ipswich-town",
+     "published_at": "2026-12-01T11:44:00+00:00",
+     "observed_at": "2026-12-01T11:47:01.074851+00:00",
+     "odds": 2.49,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/leonid-zemliakov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-coventry-ipswich-town",
+     "published_at": "2026-12-01T12:24:00+00:00",
+     "observed_at": "2026-12-01T12:28:52.406733+00:00",
+     "odds": 2.49,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/mesok-lenivyi",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-coventry-ipswich-town",
+     "published_at": "2026-12-01T13:32:00+00:00",
+     "observed_at": "2026-12-01T13:35:38.902551+00:00",
+     "odds": 2.49,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/viktor-cerkasov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-coventry-ipswich-town",
+     "published_at": "2026-12-01T13:52:00+00:00",
+     "observed_at": "2026-12-01T13:56:21.402646+00:00",
+     "odds": 2.49,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/nphne-aa-aa-pw7zud4p",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-coventry-ipswich-town",
+     "published_at": "2026-12-01T14:13:00+00:00",
+     "observed_at": "2026-12-01T14:16:21.473417+00:00",
+     "odds": 2.49,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/tshhetnost-bytiya",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-coventry-ipswich-town",
+     "published_at": "2026-12-01T14:54:00+00:00",
+     "observed_at": "2026-12-01T14:58:21.052085+00:00",
+     "odds": 2.49,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/professional-analitiki",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-coventry-ipswich-town",
+     "published_at": "2026-12-01T15:15:00+00:00",
+     "observed_at": "2026-12-01T15:21:30.775327+00:00",
+     "odds": 2.49,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/konstantin-dmitriev-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-coventry-ipswich-town",
+     "published_at": "2026-12-01T16:19:00+00:00",
+     "observed_at": "2026-12-01T16:22:12.499961+00:00",
+     "odds": 2.49,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/sveta-podolsk",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-coventry-ipswich-town",
+     "published_at": "2026-12-01T16:39:00+00:00",
+     "observed_at": "2026-12-01T16:43:46.875052+00:00",
+     "odds": 2.49,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/max-m-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-coventry-ipswich-town",
+     "published_at": "2026-12-01T17:03:00+00:00",
+     "observed_at": "2026-12-01T17:03:55.218794+00:00",
+     "odds": 2.49,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/lucky-roger",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-coventry-ipswich-town",
+     "published_at": "2026-12-01T17:40:00+00:00",
+     "observed_at": "2026-12-01T17:46:04.994762+00:00",
+     "odds": 2.49,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/dmitrii2-mortvicev",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-coventry-ipswich-town",
+     "published_at": "2026-12-01T18:04:00+00:00",
+     "observed_at": "2026-12-01T18:06:26.330320+00:00",
+     "odds": 2.49,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/aleksei-nesterov-7",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-coventry-ipswich-town",
+     "published_at": "2026-12-01T18:22:00+00:00",
+     "observed_at": "2026-12-01T18:26:26.499863+00:00",
+     "odds": 2.49,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/andrey-kulyazin-3",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-coventry-ipswich-town",
+     "published_at": "2026-12-01T18:41:00+00:00",
+     "observed_at": "2026-12-01T18:48:26.912327+00:00",
+     "odds": 2.49,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/rossoverde-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-coventry-ipswich-town",
+     "published_at": "2026-12-01T19:30:00+00:00",
+     "observed_at": "2026-12-01T19:30:52.830228+00:00",
+     "odds": 2.38,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/artem-bloxin",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-coventry-ipswich-town",
+     "published_at": "2026-12-01T19:42:00+00:00",
+     "observed_at": "2026-12-01T19:52:20.861963+00:00",
+     "odds": 2.38,
+     "price_kind": "author_recorded"
+    }
+   ]
+  },
+  "bold": {},
+  "value": null,
+  "odds_src": "среднее по букмекерам",
+  "model_w": 0.0,
+  "learned_n": 1660,
+  "stavka_signal": {
+   "status": "baseline_better",
+   "weight": 0.0,
+   "authors": 99,
+   "votes": {
+    "A": 26.122427543596867,
+    "H": 38.94432991753746,
+    "D": 6.0108997742859485,
+    "O25": 25.993401845715542,
+    "U25": 2.0
+   },
+   "source": "https://stavka.tv",
+   "snapshot": "E0|401879221"
+  },
+  "research": {
+   "articles": [],
+   "dossier": {
+    "observed_at": "2026-12-01T19:42:24.056498+00:00",
+    "kickoff": "2026-12-01T20:00:00+00:00",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879221",
+    "status": "available",
+    "facts": {
+     "table": {
+      "359": {
+       "rank": "1",
+       "gp": "12",
+       "w": "9",
+       "d": "2",
+       "l": "1",
+       "gd": "+10",
+       "pts": "29",
+       "of": 20,
+       "raw": {
+        "GP": "12",
+        "L": "1",
+        "GD": "+10",
+        "P": "29",
+        "D": "2",
+        "W": "9",
+        "R": "1",
+        "Total": "9-2-1"
+       },
+       "group": "English Premier League Standings"
+      },
+      "382": {
+       "rank": "2",
+       "gp": "12",
+       "w": "7",
+       "d": "2",
+       "l": "3",
+       "gd": "+8",
+       "pts": "23",
+       "of": 20,
+       "raw": {
+        "GP": "12",
+        "L": "3",
+        "GD": "+8",
+        "P": "23",
+        "D": "2",
+        "W": "7",
+        "R": "2",
+        "Total": "7-2-3"
+       },
+       "group": "English Premier League Standings"
+      },
+      "331": {
+       "rank": "3",
+       "gp": "12",
+       "w": "7",
+       "d": "1",
+       "l": "4",
+       "gd": "+16",
+       "pts": "22",
+       "of": 20,
+       "raw": {
+        "GP": "12",
+        "L": "4",
+        "GD": "+16",
+        "P": "22",
+        "D": "1",
+        "W": "7",
+        "R": "3",
+        "Total": "7-1-4"
+       },
+       "group": "English Premier League Standings"
+      },
+      "364": {
+       "rank": "4",
+       "gp": "12",
+       "w": "6",
+       "d": "4",
+       "l": "2",
+       "gd": "+8",
+       "pts": "22",
+       "of": 20,
+       "raw": {
+        "GP": "12",
+        "L": "2",
+        "GD": "+8",
+        "P": "22",
+        "D": "4",
+        "W": "6",
+        "R": "4",
+        "Total": "6-4-2"
+       },
+       "group": "English Premier League Standings"
+      },
+      "349": {
+       "rank": "5",
+       "gp": "12",
+       "w": "6",
+       "d": "3",
+       "l": "3",
+       "gd": "+5",
+       "pts": "21",
+       "of": 20,
+       "raw": {
+        "GP": "12",
+        "L": "3",
+        "GD": "+5",
+        "P": "21",
+        "D": "3",
+        "W": "6",
+        "R": "5",
+        "Total": "6-3-3"
+       },
+       "group": "English Premier League Standings"
+      },
+      "337": {
+       "rank": "6",
+       "gp": "12",
+       "w": "5",
+       "d": "5",
+       "l": "2",
+       "gd": "+13",
+       "pts": "20",
+       "of": 20,
+       "raw": {
+        "GP": "12",
+        "L": "2",
+        "GD": "+13",
+        "P": "20",
+        "D": "5",
+        "W": "5",
+        "R": "6",
+        "Total": "5-5-2"
+       },
+       "group": "English Premier League Standings"
+      },
+      "357": {
+       "rank": "7",
+       "gp": "12",
+       "w": "5",
+       "d": "5",
+       "l": "2",
+       "gd": "+8",
+       "pts": "20",
+       "of": 20,
+       "raw": {
+        "GP": "12",
+        "L": "2",
+        "GD": "+8",
+        "P": "20",
+        "D": "5",
+        "W": "5",
+        "R": "7",
+        "Total": "5-5-2"
+       },
+       "group": "English Premier League Standings"
+      },
+      "367": {
+       "rank": "8",
+       "gp": "12",
+       "w": "5",
+       "d": "3",
+       "l": "4",
+       "gd": "+3",
+       "pts": "18",
+       "of": 20,
+       "raw": {
+        "GP": "12",
+        "L": "4",
+        "GD": "+3",
+        "P": "18",
+        "D": "3",
+        "W": "5",
+        "R": "8",
+        "Total": "5-3-4"
+       },
+       "group": "English Premier League Standings"
+      },
+      "306": {
+       "rank": "9",
+       "gp": "12",
+       "w": "4",
+       "d": "5",
+       "l": "3",
+       "gd": "+3",
+       "pts": "17",
+       "of": 20,
+       "raw": {
+        "GP": "12",
+        "L": "3",
+        "GD": "+3",
+        "P": "17",
+        "D": "5",
+        "W": "4",
+        "R": "9",
+        "Total": "4-5-3"
+       },
+       "group": "English Premier League Standings"
+      },
+      "368": {
+       "rank": "10",
+       "gp": "12",
+       "w": "4",
+       "d": "5",
+       "l": "3",
+       "gd": "-2",
+       "pts": "17",
+       "of": 20,
+       "raw": {
+        "GP": "12",
+        "L": "3",
+        "GD": "-2",
+        "P": "17",
+        "D": "5",
+        "W": "4",
+        "R": "10",
+        "Total": "4-5-3"
+       },
+       "group": "English Premier League Standings"
+      },
+      "363": {
+       "rank": "11",
+       "gp": "12",
+       "w": "5",
+       "d": "1",
+       "l": "6",
+       "gd": "-1",
+       "pts": "16",
+       "of": 20,
+       "raw": {
+        "GP": "12",
+        "L": "6",
+        "GD": "-1",
+        "P": "16",
+        "D": "1",
+        "W": "5",
+        "R": "11",
+        "Total": "5-1-6"
+       },
+       "group": "English Premier League Standings"
+      },
+      "361": {
+       "rank": "12",
+       "gp": "12",
+       "w": "4",
+       "d": "4",
+       "l": "4",
+       "gd": "-2",
+       "pts": "16",
+       "of": 20,
+       "raw": {
+        "GP": "12",
+        "L": "4",
+        "GD": "-2",
+        "P": "16",
+        "D": "4",
+        "W": "4",
+        "R": "12",
+        "Total": "4-4-4"
+       },
+       "group": "English Premier League Standings"
+      },
+      "362": {
+       "rank": "13",
+       "gp": "12",
+       "w": "3",
+       "d": "6",
+       "l": "3",
+       "gd": "-3",
+       "pts": "15",
+       "of": 20,
+       "raw": {
+        "GP": "12",
+        "L": "3",
+        "GD": "-3",
+        "P": "15",
+        "D": "6",
+        "W": "3",
+        "R": "13",
+        "Total": "3-6-3"
+       },
+       "group": "English Premier League Standings"
+      },
+      "393": {
+       "rank": "14",
+       "gp": "12",
+       "w": "3",
+       "d": "3",
+       "l": "6",
+       "gd": "-5",
+       "pts": "12",
+       "of": 20,
+       "raw": {
+        "GP": "12",
+        "L": "6",
+        "GD": "-5",
+        "P": "12",
+        "D": "3",
+        "W": "3",
+        "R": "14",
+        "Total": "3-3-6"
+       },
+       "group": "English Premier League Standings"
+      },
+      "373": {
+       "rank": "15",
+       "gp": "12",
+       "w": "3",
+       "d": "3",
+       "l": "6",
+       "gd": "-7",
+       "pts": "12",
+       "of": 20,
+       "raw": {
+        "GP": "12",
+        "L": "6",
+        "GD": "-7",
+        "P": "12",
+        "D": "3",
+        "W": "3",
+        "R": "15",
+        "Total": "3-3-6"
+       },
+       "group": "English Premier League Standings"
+      },
+      "388": {
+       "rank": "16",
+       "gp": "12",
+       "w": "4",
+       "d": "0",
+       "l": "8",
+       "gd": "-11",
+       "pts": "12",
+       "of": 20,
+       "raw": {
+        "GP": "12",
+        "L": "8",
+        "GD": "-11",
+        "P": "12",
+        "D": "0",
+        "W": "4",
+        "R": "16",
+        "Total": "4-0-8"
+       },
+       "group": "English Premier League Standings"
+      },
+      "370": {
+       "rank": "17",
+       "gp": "12",
+       "w": "2",
+       "d": "5",
+       "l": "5",
+       "gd": "-3",
+       "pts": "11",
+       "of": 20,
+       "raw": {
+        "GP": "12",
+        "L": "5",
+        "GD": "-3",
+        "P": "11",
+        "D": "5",
+        "W": "2",
+        "R": "17",
+        "Total": "2-5-5"
+       },
+       "group": "English Premier League Standings"
+      },
+      "366": {
+       "rank": "18",
+       "gp": "12",
+       "w": "2",
+       "d": "3",
+       "l": "7",
+       "gd": "-11",
+       "pts": "9",
+       "of": 20,
+       "raw": {
+        "GP": "12",
+        "L": "7",
+        "GD": "-11",
+        "P": "9",
+        "D": "3",
+        "W": "2",
+        "R": "18",
+        "Total": "2-3-7"
+       },
+       "group": "English Premier League Standings"
+      },
+      "360": {
+       "rank": "19",
+       "gp": "12",
+       "w": "1",
+       "d": "5",
+       "l": "6",
+       "gd": "-13",
+       "pts": "8",
+       "of": 20,
+       "raw": {
+        "GP": "12",
+        "L": "6",
+        "GD": "-13",
+        "P": "8",
+        "D": "5",
+        "W": "1",
+        "R": "19",
+        "Total": "1-5-6"
+       },
+       "group": "English Premier League Standings"
+      },
+      "384": {
+       "rank": "20",
+       "gp": "12",
+       "w": "2",
+       "d": "1",
+       "l": "9",
+       "gd": "-16",
+       "pts": "7",
+       "of": 20,
+       "raw": {
+        "GP": "12",
+        "L": "9",
+        "GD": "-16",
+        "P": "7",
+        "D": "1",
+        "W": "2",
+        "R": "20",
+        "Total": "2-1-9"
+       },
+       "group": "English Premier League Standings"
+      }
+     },
+     "last5": {
+      "388": [
+       {
+        "res": "L",
+        "gf": 0,
+        "ga": 1,
+        "opp": "Fulham",
+        "home": true,
+        "date": "2026-10-24"
+       },
+       {
+        "res": "W",
+        "gf": 3,
+        "ga": 1,
+        "opp": "Sunderland",
+        "home": true,
+        "date": "2026-10-31"
+       },
+       {
+        "res": "L",
+        "gf": 1,
+        "ga": 3,
+        "opp": "Everton",
+        "home": false,
+        "date": "2026-11-06"
+       },
+       {
+        "res": "W",
+        "gf": 3,
+        "ga": 2,
+        "opp": "Crystal Palace",
+        "home": true,
+        "date": "2026-11-21"
+       },
+       {
+        "res": "L",
+        "gf": 0,
+        "ga": 3,
+        "opp": "Leeds United",
+        "home": false,
+        "date": "2026-11-28"
+       }
+      ],
+      "373": [
+       {
+        "res": "D",
+        "gf": 1,
+        "ga": 1,
+        "opp": "Nottingham Forest",
+        "home": true,
+        "date": "2026-10-23"
+       },
+       {
+        "res": "D",
+        "gf": 2,
+        "ga": 2,
+        "opp": "Hull City",
+        "home": false,
+        "date": "2026-10-31"
+       },
+       {
+        "res": "L",
+        "gf": 1,
+        "ga": 2,
+        "opp": "AFC Bournemouth",
+        "home": true,
+        "date": "2026-11-08"
+       },
+       {
+        "res": "L",
+        "gf": 0,
+        "ga": 2,
+        "opp": "Tottenham Hotspur",
+        "home": false,
+        "date": "2026-11-21"
+       },
+       {
+        "res": "D",
+        "gf": 2,
+        "ga": 2,
+        "opp": "Aston Villa",
+        "home": true,
+        "date": "2026-11-28"
+       }
+      ]
+     },
+     "h2h": [
+      {
+       "date": "2025-12-29",
+       "home_id": "388",
+       "hs": "0",
+       "as": "2"
+      },
+      {
+       "date": "2025-12-06",
+       "home_id": "373",
+       "hs": "3",
+       "as": "0"
+      },
+      {
+       "date": "2025-02-08",
+       "home_id": "388",
+       "hs": "1",
+       "as": "4"
+      },
+      {
+       "date": "2024-04-30",
+       "home_id": "388",
+       "hs": "1",
+       "as": "2"
+      },
+      {
+       "date": "2023-12-02",
+       "home_id": "373",
+       "hs": "2",
+       "as": "1"
+      }
+     ],
+     "lineups": {
+      "388": {
+       "formation": "4-2-3-1",
+       "starters": [
+        "Carl Rushworth",
+        "Ethan Pinnock",
+        "Stephen Mfuni",
+        "Bobby Thomas",
+        "Milan van Ewijk",
+        "Matt Grimes",
+        "Victor Torp",
+        "Tatsuhiro Sakamoto",
+        "Jack Rudoni",
+        "Yann Gboho",
+        "Brandon Thomas-Asante"
+       ]
+      },
+      "373": {
+       "formation": "4-2-3-1",
+       "starters": [
+        "Christian Walton",
+        "Issa Diop",
+        "Abdoul Ouattara",
+        "Leif Davis",
+        "Dara O'Shea",
+        "Jaden Philogene",
+        "Julio Enciso",
+        "Exequiel Palacios",
+        "Sasa Lukic",
+        "Fatawu Issahaku",
+        "Emersonn"
+       ]
+      }
+     },
+     "leaders": {
+      "388": [
+       [
+        "Goals",
+        "Jack Rudoni",
+        "Matches: 12, Goals: 3"
+       ],
+       [
+        "Assists",
+        "Jack Rudoni",
+        "Matches: 12, Assists: 2"
+       ],
+       [
+        "Total Shots",
+        "Jack Rudoni",
+        "18"
+       ]
+      ],
+      "373": [
+       [
+        "Goals",
+        "Leif Davis",
+        "Matches: 12, Goals: 3"
+       ],
+       [
+        "Assists",
+        "Julio Enciso",
+        "Matches: 12, Assists: 3"
+       ],
+       [
+        "Total Shots",
+        "Julio Enciso",
+        "41"
+       ]
+      ]
+     },
+     "venue": "Coventry Building Society Arena",
+     "city": "Coventry"
+    }
+   }
+  },
+  "extra": {
+   "corners": {
+    "home": 3.9854206885456884,
+    "away": 3.201817889317889,
+    "total": 7.187238577863577,
+    "lines": {
+     "8.5": 0.29562640704015286,
+     "9.5": 0.18898706305061208,
+     "10.5": 0.11234282234664295
+    }
+   },
+   "cards": {
+    "total": 3.458333333333333,
+    "lines": {
+     "3.5": 0.4543501023752693,
+     "4.5": 0.26671198033544097,
+     "5.5": 0.13692894592455962
+    }
+   }
+  },
+  "msg_id": 10616,
+  "btn": 2,
+  "close": {
+   "H": 0.4121
+  }
  },
  "401880707": {
   "status": "waiting_data",
@@ -24509,7 +25654,7 @@
   "sport": "football",
   "div": "E2",
   "reason": "edge_below_minimum",
-  "retry_at": 1796154712.548482
+  "retry_at": 1796155340.861963
  },
  "401912257": {
   "status": "waiting_data",
@@ -24517,6 +25662,6 @@
   "sport": "football",
   "div": "CIT",
   "reason": "no_qualified_real_market",
-  "retry_at": 1796154712.548482
+  "retry_at": 1796155340.861963
  }
 }
