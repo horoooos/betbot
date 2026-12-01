@@ -1564,7 +1564,7 @@
  "value_day": "2026-12-01",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-01",
- "site_stamp": "1657|10555|2026-12-01 14|6|2efde12b2ec0072f",
+ "site_stamp": "1657|10555|2026-12-01 14|6|29e77f530d9f33b7",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1713,7 +1713,7 @@
  "streak_day": {
   "2026-12-01": 1
  },
- "news_next": "2026-12-01T14:06:56.374597+03:00",
+ "news_next": "2026-12-01T14:09:19.661281+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3404,7 +3404,7 @@
   "quote_matches": 295
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-01T14:04:56.374597+03:00",
+  "last_poll": "2026-12-01T14:07:19.661281+03:00",
   "cursor": "599",
   "posts": [
    {
@@ -63864,23 +63864,28 @@
   "usage_day": "2026-12-01",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 108,
-    "tokens": 97613,
-    "rate_limited": 29
+    "requests": 112,
+    "tokens": 101591,
+    "rate_limited": 30
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 150,
-    "tokens": 201279,
-    "rate_limited": 10
+    "requests": 153,
+    "tokens": 203934,
+    "rate_limited": 11
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 9,
+    "requests": 10,
     "tokens": 1664,
-    "rate_limited": 8
+    "rate_limited": 9
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 13,
-    "tokens": 33132,
+    "requests": 14,
+    "tokens": 37052,
+    "rate_limited": 0
+   },
+   "local_cpu/Qwen2.5-1.5B-Q4_K_M": {
+    "requests": 1,
+    "tokens": 1206,
     "rate_limited": 0
    }
   },
@@ -63889,25 +63894,25 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1560
+    "tokens": 1547
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 715
+    "tokens": 838
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1663
+    "tokens": 1726
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1718
+    "tokens": 1593
    },
    {
     "provider": "GROQ_KEY",
@@ -63918,13 +63923,29 @@
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 895
+    "tokens": 929
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 200,
-    "tokens": 1873
+    "tokens": 3920
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-1.5B-Q4_K_M",
+    "status": 200,
+    "tokens": 1206
    }
   ],
   "checks": [
@@ -64243,6 +64264,14 @@
     "title": "Мостовой — о «Краснодаре»: «Не все так плохо, команда поборется за чемпионство»",
     "review_reason": "Заголовок «Мостовой: «Краснодар» не выбыл из борьбы за золото» не найден в предоставленном источнике S1. Все остальные утверждения подтверждаются, но отсутствие подтверждения заголовка делает материал неприемлемым.",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/tass-cska-ne-poluchal-predlozheniya-ot-galatasaraya-po-kislyaku-2480998/",
+    "at": "2026-12-01T11:10:50.719315+00:00",
+    "status": "unverifiable_evidence",
+    "title": "ТАСС: ЦСКА не получал предложения от «Галатасарая» по Кисляку",
+    "review_reason": "",
+    "scores": null
    }
   ],
   "deferred": {
@@ -64264,7 +64293,13 @@
    "f3b2b997a8308ec0fab8": "2026-12-01T14:24:56.374597+03:00",
    "6cec9f6ecfc1433cb093": "2026-12-01T14:24:56.374597+03:00",
    "27993d9fabde9ad1281b": "2026-12-01T14:24:56.374597+03:00",
-   "536ef55579c7afdef25f": "2026-12-01T14:24:56.374597+03:00"
+   "536ef55579c7afdef25f": "2026-12-01T14:24:56.374597+03:00",
+   "bcf857dd21c7063cdf08": "2026-12-01T14:27:19.661281+03:00",
+   "a078169835c7acde94b2": "2026-12-01T14:27:19.661281+03:00",
+   "a6e3338b64bd0a95ff4f": "2026-12-01T14:27:19.661281+03:00",
+   "c27826afdf9b4acf7dd4": "2026-12-01T14:27:19.661281+03:00",
+   "448102ba1fcfd44fa06b": "2026-12-01T14:27:19.661281+03:00",
+   "a0445b2522e6b7427d51": "2026-12-01T14:27:19.661281+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
