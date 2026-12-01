@@ -1545,7 +1545,7 @@
  "value_day": "2026-11-30",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-11-30",
- "site_stamp": "1656|10533|2026-12-01 08|6|f749ee254effb858",
+ "site_stamp": "1657|10536|2026-12-01 08|6|c17654db1109e32d",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1681,18 +1681,20 @@
      "5a2d81",
      "0a2240"
     ],
-    "label": "Победа: Нью-Орлеан Пеликанс (с ОТ)"
+    "label": "Победа: Нью-Орлеан Пеликанс (с ОТ)",
+    "win": true,
+    "score": "105:113"
    }
   ],
   "odds": 14.170117278804481,
   "day": "2026-11-30",
   "stake_pct": 0.5,
-  "done": false
+  "done": true
  },
  "streak_day": {
   "2026-12-01": 1
  },
- "news_next": "2026-12-01T08:34:58.539549+03:00",
+ "news_next": "2026-12-01T08:36:58.730874+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -1721,7 +1723,7 @@
  "push_watch": {},
  "news_video": true,
  "vk_last": 5728,
- "dz_last": 10533,
+ "dz_last": 10536,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -2062,7 +2064,7 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 10533,
+ "vk_story_last": 10536,
  "vk_story_err": null,
  "push_weekly": "2026-48",
  "vk_story_at": 1796092208.8021162,
@@ -3304,7 +3306,7 @@
     "weight": 0.0,
     "settled_matches": 104,
     "required_matches": 100,
-    "trained_at": "2026-12-01T03:29:32.921783+00:00",
+    "trained_at": "2026-12-01T05:34:58.730874+00:00",
     "candidate_weight": 0.0,
     "train_matches": 81,
     "validation_matches": 22,
@@ -3315,36 +3317,36 @@
    "basketball": {
     "status": "baseline_better",
     "weight": 0.0,
-    "settled_matches": 105,
+    "settled_matches": 106,
     "required_matches": 100,
-    "trained_at": "2026-12-01T03:29:32.921783+00:00",
+    "trained_at": "2026-12-01T05:34:58.730874+00:00",
     "candidate_weight": 0.0,
     "train_matches": 76,
-    "validation_matches": 29,
+    "validation_matches": 30,
     "validation_from": "2026-11-28T00:00:00+00:00",
-    "validation_logloss": 0.6998974328365312,
-    "validation_baseline_logloss": 0.6998974328365312
+    "validation_logloss": 0.6945808261555996,
+    "validation_baseline_logloss": 0.6945808261555996
    },
    "tennis": {
     "status": "collecting",
     "weight": 0.0,
     "settled_matches": 12,
     "required_matches": 100,
-    "trained_at": "2026-12-01T03:29:32.921783+00:00"
+    "trained_at": "2026-12-01T05:34:58.730874+00:00"
    },
    "esports:CS2": {
     "status": "collecting",
     "weight": 0.0,
     "settled_matches": 0,
     "required_matches": 100,
-    "trained_at": "2026-12-01T03:29:32.921783+00:00"
+    "trained_at": "2026-12-01T05:34:58.730874+00:00"
    },
    "esports:DOTA": {
     "status": "collecting",
     "weight": 0.0,
     "settled_matches": 0,
     "required_matches": 100,
-    "trained_at": "2026-12-01T03:29:32.921783+00:00"
+    "trained_at": "2026-12-01T05:34:58.730874+00:00"
    }
   },
   "source": {
@@ -3370,7 +3372,7 @@
   "quote_matches": 291
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-01T08:32:58.539549+03:00",
+  "last_poll": "2026-12-01T08:34:58.730874+03:00",
   "cursor": "594",
   "posts": [
    {
@@ -4189,7 +4191,7 @@
    "401910064": "post",
    "401910065": "post",
    "401910066": "post",
-   "401910067": "in",
+   "401910067": "post",
    "186852": "post",
    "186872": "pre",
    "186871": "pre",
@@ -48673,13 +48675,13 @@
   "usage_day": "2026-12-01",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 15,
-    "tokens": 3071,
+    "requests": 19,
+    "tokens": 7926,
     "rate_limited": 13
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 70,
-    "tokens": 92864,
+    "requests": 72,
+    "tokens": 96361,
     "rate_limited": 5
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -48696,21 +48698,39 @@
   "last_ai_events": [
    {
     "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1384
+    "tokens": 1580
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 892
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 657
+    "tokens": 1751
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1595
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 788
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1357
+    "tokens": 1746
    }
   ],
   "checks": [
@@ -48808,6 +48828,14 @@
     "status": "semantic_duplicate",
     "title": "«Факел» — «Спартак»: Умяров заменен на 40-й минуте из-за повреждения",
     "message_id": 10445
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/tass-cska-ne-poluchal-predlozheniya-ot-galatasaraya-po-kislyaku-2480998/",
+    "at": "2026-12-01T05:37:12.496316+00:00",
+    "status": "unsupported_name",
+    "title": "ТАСС: ЦСКА не получал предложения от «Галатасарая» по Кисляку",
+    "review_reason": "",
+    "scores": null
    }
   ],
   "deferred": {
@@ -48823,7 +48851,13 @@
    "c49e378bcd0927c3a04a": "2026-12-01T08:52:58.539549+03:00",
    "4db570be2fabc2328aff": "2026-12-01T08:52:58.539549+03:00",
    "1f7367074ffc9f42bc2a": "2026-12-01T08:52:58.539549+03:00",
-   "cfcff5f3849fcb76f466": "2026-12-01T08:52:58.539549+03:00"
+   "cfcff5f3849fcb76f466": "2026-12-01T08:52:58.539549+03:00",
+   "c27826afdf9b4acf7dd4": "2026-12-01T08:54:58.730874+03:00",
+   "00edd97e1676d5f16374": "2026-12-01T08:54:58.730874+03:00",
+   "c0be6bcf3d8b47cbe1ad": "2026-12-01T08:54:58.730874+03:00",
+   "fab1560a33c2f5e9594a": "2026-12-01T08:54:58.730874+03:00",
+   "113c0e619f0158c7339a": "2026-12-01T08:54:58.730874+03:00",
+   "254425058bf22d26b97d": "2026-12-01T08:54:58.730874+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
