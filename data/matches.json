@@ -27245,12 +27245,910 @@
   }
  },
  "401880718": {
-  "status": "waiting_data",
-  "kickoff": "2026-12-01T22:45:00+03:00",
-  "sport": "football",
+  "id": "401880718",
   "div": "E2",
-  "reason": "no_qualified_real_market",
-  "retry_at": 1796151986.746786
+  "slug": "eng.3",
+  "kickoff": "2026-12-01T22:45:00+03:00",
+  "state": "pre",
+  "completed": false,
+  "status": "reviewed",
+  "detail": "Scheduled",
+  "home": {
+   "id": "397",
+   "name": "Barnsley",
+   "short": "Barnsley",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/397.png",
+   "color": "f42727",
+   "alt": "065035",
+   "form": "DLLLW",
+   "score": "0",
+   "ru": "Барнсли"
+  },
+  "away": {
+   "id": "344",
+   "name": "Wycombe Wanderers",
+   "short": "Wycombe",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/344.png",
+   "color": "4cb8e5",
+   "alt": "ffff00",
+   "form": "DDLWW",
+   "score": "0",
+   "ru": "Уиком Уондерерс"
+  },
+  "odds": {
+   "H": 2.75,
+   "D": 3.95,
+   "A": 2.25,
+   "line": 3.5,
+   "over": 2.1,
+   "under": 1.667,
+   "spread_h": [
+    0.5,
+    1.625
+   ],
+   "spread_a": [
+    -0.5,
+    2.15
+   ]
+  },
+  "venue": "Oakwell",
+  "clock": "0'",
+  "goals": [],
+  "open": {
+   "D": 0.2406
+  },
+  "top": false,
+  "lam": [
+   1.518805262088967,
+   1.7194836855416835
+  ],
+  "probs": {
+   "H": 0.33347237680364006,
+   "D": 0.2479040855598412,
+   "A": 0.41862353763651877,
+   "1X": 0.5813764623634814,
+   "12": 0.752095914440159,
+   "X2": 0.6665276231963599,
+   "BTTS_Y": 0.6492949409625325,
+   "BTTS_N": 0.3507050590374678,
+   "O15": 0.8419237437516968,
+   "U15": 0.15807625624830354,
+   "O25": 0.6280288002716462,
+   "U25": 0.3719711997283541,
+   "O35": 0.4059916351031165,
+   "U35": 0.5940083648968837,
+   "H_O05": 0.7810265172857139,
+   "H_O15": 0.44844843948130825,
+   "A_O05": 0.8208410098800677,
+   "A_O15": 0.5127800492507202,
+   "H-1.5": 0.16199362315963478,
+   "A+1.5": 0.8380063768403654,
+   "A-1.5": 0.2234044687695839,
+   "H+1.5": 0.7765955312304162,
+   "H-2.5": 0.06199521931699681,
+   "A-2.5": 0.09523487706621715,
+   "H+2.5": 0.9047651229337832,
+   "A+2.5": 0.938004780683003,
+   "O45": 0.2262365106209938,
+   "U45": 0.7737634893790062,
+   "H_O25": 0.1958877721689256,
+   "A_O25": 0.24792715127348902,
+   "H&O15": 0.2820843700187894,
+   "A&O15": 0.3593627019698169,
+   "H&BTTS": 0.20174080048045862,
+   "A&BTTS": 0.24707746871898337,
+   "1X&U35": 0.3554265781461597,
+   "X2&U35": 0.3966598684507769,
+   "BTTS&O25": 0.5386442730592306,
+   "HT_H": 0.2767385207286813,
+   "HT_D": 0.3930139419537578,
+   "HT_A": 0.3302475373175609,
+   "HT_O05": 0.7572670049037459,
+   "HT_U05": 0.24273299509625476,
+   "HT_O15": 0.4376116932947511,
+   "HT_U15": 0.5623883067052489
+  },
+  "scores": [
+   [
+    "1:1",
+    0.110650667903302
+   ],
+   [
+    "1:2",
+    0.0880842677101938
+   ],
+   [
+    "2:1",
+    0.0778040817894416
+   ]
+  ],
+  "main": {
+   "key": "D",
+   "label": "Ничья",
+   "p": 0.2479,
+   "odds": 3.76,
+   "est": false,
+   "stake": 0.5,
+   "strategy": "external_trial",
+   "selection_mode": "external_fallback",
+   "trial_expires_at": null,
+   "probability_origin": "baseline_model",
+   "model_edge": -0.06788,
+   "source_count": 3,
+   "source_refs": [
+    {
+     "author": "/predictors/valerii-tumanov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-barnsley-wycombe-wanderers",
+     "published_at": "2026-11-30T03:30:00+00:00",
+     "observed_at": "2026-11-30T21:13:34.818820+00:00",
+     "odds": 3.78,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/soldertq-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-barnsley-wycombe-wanderers",
+     "published_at": "2026-11-30T08:34:00+00:00",
+     "observed_at": "2026-11-30T21:13:34.818820+00:00",
+     "odds": 3.78,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/oleg-nikitin-17",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-barnsley-wycombe-wanderers",
+     "published_at": "2026-12-01T04:59:00+00:00",
+     "observed_at": "2026-12-01T09:32:02.928463+00:00",
+     "odds": 3.78,
+     "price_kind": "author_recorded"
+    }
+   ]
+  },
+  "bold": {},
+  "value": null,
+  "odds_src": "среднее по букмекерам",
+  "model_w": 0.0,
+  "learned_n": 1659,
+  "stavka_signal": {
+   "status": "baseline_better",
+   "weight": 0.0,
+   "authors": 3,
+   "votes": {
+    "D": 3.0288877254808773
+   },
+   "source": "https://stavka.tv",
+   "snapshot": "E2|401880718"
+  },
+  "research": {
+   "articles": [],
+   "dossier": {
+    "observed_at": "2026-12-01T19:07:22.481306+00:00",
+    "kickoff": "2026-12-01T19:45:00+00:00",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.3/summary?event=401880718",
+    "status": "available",
+    "facts": {
+     "table": {
+      "400": {
+       "rank": "1",
+       "gp": "17",
+       "w": "10",
+       "d": "2",
+       "l": "5",
+       "gd": "+16",
+       "pts": "32",
+       "of": 24,
+       "raw": {
+        "GP": "17",
+        "L": "5",
+        "GD": "+16",
+        "P": "32",
+        "D": "2",
+        "W": "10",
+        "R": "1",
+        "Total": "10-2-5"
+       },
+       "group": "English League One Standings"
+      },
+      "335": {
+       "rank": "2",
+       "gp": "16",
+       "w": "9",
+       "d": "5",
+       "l": "2",
+       "gd": "+16",
+       "pts": "32",
+       "of": 24,
+       "raw": {
+        "GP": "16",
+        "L": "2",
+        "GD": "+16",
+        "P": "32",
+        "D": "5",
+        "W": "9",
+        "R": "2",
+        "Total": "9-5-2"
+       },
+       "group": "English League One Standings"
+      },
+      "311": {
+       "rank": "3",
+       "gp": "15",
+       "w": "8",
+       "d": "6",
+       "l": "1",
+       "gd": "+12",
+       "pts": "30",
+       "of": 24,
+       "raw": {
+        "GP": "15",
+        "L": "1",
+        "GD": "+12",
+        "P": "30",
+        "D": "6",
+        "W": "8",
+        "R": "3",
+        "Total": "8-6-1"
+       },
+       "group": "English League One Standings"
+      },
+      "301": {
+       "rank": "4",
+       "gp": "16",
+       "w": "8",
+       "d": "4",
+       "l": "4",
+       "gd": "+7",
+       "pts": "28",
+       "of": 24,
+       "raw": {
+        "GP": "16",
+        "L": "4",
+        "GD": "+7",
+        "P": "28",
+        "D": "4",
+        "W": "8",
+        "R": "4",
+        "Total": "8-4-4"
+       },
+       "group": "English League One Standings"
+      },
+      "399": {
+       "rank": "5",
+       "gp": "17",
+       "w": "7",
+       "d": "6",
+       "l": "4",
+       "gd": "+9",
+       "pts": "27",
+       "of": 24,
+       "raw": {
+        "GP": "17",
+        "L": "4",
+        "GD": "+9",
+        "P": "27",
+        "D": "6",
+        "W": "7",
+        "R": "5",
+        "Total": "7-6-4"
+       },
+       "group": "English League One Standings"
+      },
+      "387": {
+       "rank": "6",
+       "gp": "16",
+       "w": "7",
+       "d": "6",
+       "l": "3",
+       "gd": "+5",
+       "pts": "27",
+       "of": 24,
+       "raw": {
+        "GP": "16",
+        "L": "3",
+        "GD": "+5",
+        "P": "27",
+        "D": "6",
+        "W": "7",
+        "R": "6",
+        "Total": "7-6-3"
+       },
+       "group": "English League One Standings"
+      },
+      "375": {
+       "rank": "7",
+       "gp": "16",
+       "w": "7",
+       "d": "5",
+       "l": "4",
+       "gd": "+5",
+       "pts": "26",
+       "of": 24,
+       "raw": {
+        "GP": "16",
+        "L": "4",
+        "GD": "+5",
+        "P": "26",
+        "D": "5",
+        "W": "7",
+        "R": "7",
+        "Total": "7-5-4"
+       },
+       "group": "English League One Standings"
+      },
+      "338": {
+       "rank": "8",
+       "gp": "17",
+       "w": "7",
+       "d": "4",
+       "l": "6",
+       "gd": "+10",
+       "pts": "25",
+       "of": 24,
+       "raw": {
+        "GP": "17",
+        "L": "6",
+        "GD": "+10",
+        "P": "25",
+        "D": "4",
+        "W": "7",
+        "R": "8",
+        "Total": "7-4-6"
+       },
+       "group": "English League One Standings"
+      },
+      "351": {
+       "rank": "9",
+       "gp": "16",
+       "w": "6",
+       "d": "6",
+       "l": "4",
+       "gd": "-2",
+       "pts": "24",
+       "of": 24,
+       "raw": {
+        "GP": "16",
+        "L": "4",
+        "GD": "-2",
+        "P": "24",
+        "D": "6",
+        "W": "6",
+        "R": "9",
+        "Total": "6-6-4"
+       },
+       "group": "English League One Standings"
+      },
+      "307": {
+       "rank": "10",
+       "gp": "17",
+       "w": "7",
+       "d": "3",
+       "l": "7",
+       "gd": "-3",
+       "pts": "24",
+       "of": 24,
+       "raw": {
+        "GP": "17",
+        "L": "7",
+        "GD": "-3",
+        "P": "24",
+        "D": "3",
+        "W": "7",
+        "R": "10",
+        "Total": "7-3-7"
+       },
+       "group": "English League One Standings"
+      },
+      "309": {
+       "rank": "11",
+       "gp": "15",
+       "w": "7",
+       "d": "2",
+       "l": "6",
+       "gd": "+9",
+       "pts": "23",
+       "of": 24,
+       "raw": {
+        "GP": "15",
+        "L": "6",
+        "GD": "+9",
+        "P": "23",
+        "D": "2",
+        "W": "7",
+        "R": "11",
+        "Total": "7-2-6"
+       },
+       "group": "English League One Standings"
+      },
+      "390": {
+       "rank": "12",
+       "gp": "16",
+       "w": "5",
+       "d": "8",
+       "l": "3",
+       "gd": "+6",
+       "pts": "23",
+       "of": 24,
+       "raw": {
+        "GP": "16",
+        "L": "3",
+        "GD": "+6",
+        "P": "23",
+        "D": "8",
+        "W": "5",
+        "R": "12",
+        "Total": "5-8-3"
+       },
+       "group": "English League One Standings"
+      },
+      "285": {
+       "rank": "13",
+       "gp": "15",
+       "w": "5",
+       "d": "6",
+       "l": "4",
+       "gd": "+5",
+       "pts": "21",
+       "of": 24,
+       "raw": {
+        "GP": "15",
+        "L": "4",
+        "GD": "+5",
+        "P": "21",
+        "D": "6",
+        "W": "5",
+        "R": "13",
+        "Total": "5-6-4"
+       },
+       "group": "English League One Standings"
+      },
+      "304": {
+       "rank": "14",
+       "gp": "15",
+       "w": "5",
+       "d": "5",
+       "l": "5",
+       "gd": "+1",
+       "pts": "20",
+       "of": 24,
+       "raw": {
+        "GP": "15",
+        "L": "5",
+        "GD": "+1",
+        "P": "20",
+        "D": "5",
+        "W": "5",
+        "R": "14",
+        "Total": "5-5-5"
+       },
+       "group": "English League One Standings"
+      },
+      "344": {
+       "rank": "15",
+       "gp": "16",
+       "w": "4",
+       "d": "8",
+       "l": "4",
+       "gd": "-3",
+       "pts": "20",
+       "of": 24,
+       "raw": {
+        "GP": "16",
+        "L": "4",
+        "GD": "-3",
+        "P": "20",
+        "D": "8",
+        "W": "4",
+        "R": "15",
+        "Total": "4-8-4"
+       },
+       "group": "English League One Standings"
+      },
+      "2567": {
+       "rank": "16",
+       "gp": "17",
+       "w": "5",
+       "d": "5",
+       "l": "7",
+       "gd": "-5",
+       "pts": "20",
+       "of": 24,
+       "raw": {
+        "GP": "17",
+        "L": "7",
+        "GD": "-5",
+        "P": "20",
+        "D": "5",
+        "W": "5",
+        "R": "16",
+        "Total": "5-5-7"
+       },
+       "group": "English League One Standings"
+      },
+      "3802": {
+       "rank": "17",
+       "gp": "16",
+       "w": "5",
+       "d": "4",
+       "l": "7",
+       "gd": "-12",
+       "pts": "19",
+       "of": 24,
+       "raw": {
+        "GP": "16",
+        "L": "7",
+        "GD": "-12",
+        "P": "19",
+        "D": "4",
+        "W": "5",
+        "R": "17",
+        "Total": "5-4-7"
+       },
+       "group": "English League One Standings"
+      },
+      "350": {
+       "rank": "18",
+       "gp": "17",
+       "w": "5",
+       "d": "3",
+       "l": "9",
+       "gd": "-9",
+       "pts": "18",
+       "of": 24,
+       "raw": {
+        "GP": "17",
+        "L": "9",
+        "GD": "-9",
+        "P": "18",
+        "D": "3",
+        "W": "5",
+        "R": "18",
+        "Total": "5-3-9"
+       },
+       "group": "English League One Standings"
+      },
+      "340": {
+       "rank": "19",
+       "gp": "14",
+       "w": "3",
+       "d": "6",
+       "l": "5",
+       "gd": "-2",
+       "pts": "15",
+       "of": 24,
+       "raw": {
+        "GP": "14",
+        "L": "5",
+        "GD": "-2",
+        "P": "15",
+        "D": "6",
+        "W": "3",
+        "R": "19",
+        "Total": "3-6-5"
+       },
+       "group": "English League One Standings"
+      },
+      "346": {
+       "rank": "20",
+       "gp": "16",
+       "w": "3",
+       "d": "5",
+       "l": "8",
+       "gd": "-6",
+       "pts": "14",
+       "of": 24,
+       "raw": {
+        "GP": "16",
+        "L": "8",
+        "GD": "-6",
+        "P": "14",
+        "D": "5",
+        "W": "3",
+        "R": "20",
+        "Total": "3-5-8"
+       },
+       "group": "English League One Standings"
+      },
+      "279": {
+       "rank": "21",
+       "gp": "15",
+       "w": "3",
+       "d": "4",
+       "l": "8",
+       "gd": "-9",
+       "pts": "13",
+       "of": 24,
+       "raw": {
+        "GP": "15",
+        "L": "8",
+        "GD": "-9",
+        "P": "13",
+        "D": "4",
+        "W": "3",
+        "R": "21",
+        "Total": "3-4-8"
+       },
+       "group": "English League One Standings"
+      },
+      "342": {
+       "rank": "22",
+       "gp": "15",
+       "w": "3",
+       "d": "4",
+       "l": "8",
+       "gd": "-11",
+       "pts": "13",
+       "of": 24,
+       "raw": {
+        "GP": "15",
+        "L": "8",
+        "GD": "-11",
+        "P": "13",
+        "D": "4",
+        "W": "3",
+        "R": "22",
+        "Total": "3-4-8"
+       },
+       "group": "English League One Standings"
+      },
+      "3129": {
+       "rank": "23",
+       "gp": "16",
+       "w": "3",
+       "d": "4",
+       "l": "9",
+       "gd": "-22",
+       "pts": "13",
+       "of": 24,
+       "raw": {
+        "GP": "16",
+        "L": "9",
+        "GD": "-22",
+        "P": "13",
+        "D": "4",
+        "W": "3",
+        "R": "23",
+        "Total": "3-4-9"
+       },
+       "group": "English League One Standings"
+      },
+      "397": {
+       "rank": "24",
+       "gp": "16",
+       "w": "2",
+       "d": "3",
+       "l": "11",
+       "gd": "-17",
+       "pts": "9",
+       "of": 24,
+       "raw": {
+        "GP": "16",
+        "L": "11",
+        "GD": "-17",
+        "P": "9",
+        "D": "3",
+        "W": "2",
+        "R": "24",
+        "Total": "2-3-11"
+       },
+       "group": "English League One Standings"
+      }
+     },
+     "last5": {
+      "397": [
+       {
+        "res": "W",
+        "gf": 5,
+        "ga": 2,
+        "opp": "Oldham Athletic",
+        "home": true,
+        "date": "2026-11-11"
+       },
+       {
+        "res": "L",
+        "gf": 1,
+        "ga": 2,
+        "opp": "Wigan Athletic",
+        "home": false,
+        "date": "2026-11-14"
+       },
+       {
+        "res": "L",
+        "gf": 1,
+        "ga": 2,
+        "opp": "Sheffield Wednesday",
+        "home": true,
+        "date": "2026-11-20"
+       },
+       {
+        "res": "L",
+        "gf": 0,
+        "ga": 3,
+        "opp": "Bradford City",
+        "home": false,
+        "date": "2026-11-24"
+       },
+       {
+        "res": "L",
+        "gf": 0,
+        "ga": 2,
+        "opp": "AFC Wimbledon",
+        "home": false,
+        "date": "2026-11-28"
+       }
+      ],
+      "344": [
+       {
+        "res": "W",
+        "gf": 2,
+        "ga": 0,
+        "opp": "Burton Albion",
+        "home": true,
+        "date": "2026-10-31"
+       },
+       {
+        "res": "W",
+        "gf": 2,
+        "ga": 0,
+        "opp": "Accrington Stanley",
+        "home": false,
+        "date": "2026-11-07"
+       },
+       {
+        "res": "L",
+        "gf": 3,
+        "ga": 4,
+        "opp": "Oxford United",
+        "home": false,
+        "date": "2026-11-21"
+       },
+       {
+        "res": "D",
+        "gf": 1,
+        "ga": 1,
+        "opp": "Bromley",
+        "home": false,
+        "date": "2026-11-24"
+       },
+       {
+        "res": "D",
+        "gf": 2,
+        "ga": 2,
+        "opp": "Bradford City",
+        "home": true,
+        "date": "2026-11-28"
+       }
+      ]
+     },
+     "h2h": [
+      {
+       "date": "2026-03-03",
+       "home_id": "397",
+       "hs": "0",
+       "as": "1"
+      },
+      {
+       "date": "2025-10-04",
+       "home_id": "344",
+       "hs": "2",
+       "as": "2"
+      },
+      {
+       "date": "2025-01-28",
+       "home_id": "344",
+       "hs": "2",
+       "as": "1"
+      },
+      {
+       "date": "2024-10-01",
+       "home_id": "397",
+       "hs": "2",
+       "as": "2"
+      },
+      {
+       "date": "2024-03-02",
+       "home_id": "344",
+       "hs": "2",
+       "as": "4"
+      }
+     ],
+     "lineups": {
+      "397": {
+       "formation": "4-2-3-1",
+       "starters": [
+        "Cieran Slicker",
+        "Jack Shepherd",
+        "Sam Gale",
+        "Ziyad Larkeche",
+        "Jubril Adesope Okedina",
+        "Vimal Yoganathan",
+        "Luca Connell",
+        "Cameron McGeehan",
+        "Rylan Brownlie",
+        "Reyes Cleary",
+        "Luke Alker"
+       ]
+      },
+      "344": {
+       "formation": "4-2-3-1",
+       "starters": [
+        "Joe Wildsmith",
+        "Connor Taylor",
+        "Dan Casey",
+        "Daniel Harvie",
+        "Sam Parker",
+        "Josh Scowen",
+        "Caolan Boyd-Munce",
+        "Aaron Morley",
+        "Jayden Wareham",
+        "Luke Leahy",
+        "Fred Onyedinma"
+       ]
+      }
+     },
+     "leaders": {
+      "397": [
+       [
+        "Goals",
+        "Cameron McGeehan",
+        "Matches: 15, Goals: 4"
+       ],
+       [
+        "Assists",
+        "Reyes Cleary",
+        "Matches: 15, Assists: 3"
+       ],
+       [
+        "Total Shots",
+        "Cameron McGeehan",
+        "35"
+       ]
+      ],
+      "344": [
+       [
+        "Goals",
+        "Jayden Wareham",
+        "Matches: 12, Goals: 9"
+       ],
+       [
+        "Assists",
+        "Aaron Morley",
+        "Matches: 13, Assists: 4"
+       ],
+       [
+        "Total Shots",
+        "Jayden Wareham",
+        "37"
+       ]
+      ]
+     },
+     "venue": "Oakwell",
+     "city": "Barnsley"
+    }
+   }
+  },
+  "extra": {
+   "corners": {
+    "home": 7.123676375404531,
+    "away": 7.799197411003237,
+    "total": 14.922873786407768,
+    "lines": {
+     "8.5": 0.9610265808361997,
+     "9.5": 0.9276080448458123,
+     "10.5": 0.8777379853747045
+    }
+   },
+   "cards": {
+    "total": 3.8499999999999996,
+    "lines": {
+     "3.5": 0.5366900416903303,
+     "4.5": 0.341886018907136,
+     "5.5": 0.19188692136407615
+    }
+   }
+  },
+  "msg_id": 10609,
+  "btn": 2
  },
  "401880717": {
   "status": "waiting_data",
@@ -27258,7 +28156,7 @@
   "sport": "football",
   "div": "E2",
   "reason": "no_qualified_real_market",
-  "retry_at": 1796151986.746786
+  "retry_at": 1796152597.906577
  },
  "401880716": {
   "status": "waiting_data",
@@ -27266,7 +28164,7 @@
   "sport": "football",
   "div": "E2",
   "reason": "no_qualified_real_market",
-  "retry_at": 1796151986.746786
+  "retry_at": 1796152597.906577
  },
  "401880715": {
   "status": "waiting_data",
@@ -27274,7 +28172,7 @@
   "sport": "football",
   "div": "E2",
   "reason": "no_qualified_real_market",
-  "retry_at": 1796151986.746786
+  "retry_at": 1796152597.906577
  },
  "401880714": {
   "status": "waiting_data",
@@ -27282,7 +28180,7 @@
   "sport": "football",
   "div": "E2",
   "reason": "no_qualified_real_market",
-  "retry_at": 1796151986.746786
+  "retry_at": 1796152597.906577
  },
  "401880713": {
   "status": "waiting_data",
@@ -27290,7 +28188,7 @@
   "sport": "football",
   "div": "E2",
   "reason": "edge_below_minimum",
-  "retry_at": 1796151986.746786
+  "retry_at": 1796152597.906577
  },
  "401880711": {
   "status": "waiting_data",
@@ -27298,7 +28196,7 @@
   "sport": "football",
   "div": "E2",
   "reason": "no_qualified_real_market",
-  "retry_at": 1796151986.746786
+  "retry_at": 1796152597.906577
  },
  "401880710": {
   "status": "waiting_data",
@@ -27306,7 +28204,7 @@
   "sport": "football",
   "div": "E2",
   "reason": "edge_below_minimum",
-  "retry_at": 1796151986.746786
+  "retry_at": 1796152597.906577
  },
  "401880709": {
   "status": "waiting_data",
@@ -27314,7 +28212,7 @@
   "sport": "football",
   "div": "E2",
   "reason": "no_qualified_real_market",
-  "retry_at": 1796151986.746786
+  "retry_at": 1796152597.906577
  },
  "401880708": {
   "status": "waiting_data",
@@ -27322,7 +28220,7 @@
   "sport": "football",
   "div": "E2",
   "reason": "edge_below_minimum",
-  "retry_at": 1796151986.746786
+  "retry_at": 1796152597.906577
  },
  "401881240": {
   "status": "waiting_data",
@@ -27330,7 +28228,7 @@
   "sport": "football",
   "div": "E3",
   "reason": "no_qualified_real_market",
-  "retry_at": 1796151986.746786
+  "retry_at": 1796152597.906577
  },
  "401881239": {
   "status": "waiting_data",
@@ -27338,7 +28236,7 @@
   "sport": "football",
   "div": "E3",
   "reason": "no_qualified_real_market",
-  "retry_at": 1796151986.746786
+  "retry_at": 1796152597.906577
  },
  "401881238": {
   "status": "waiting_data",
@@ -27346,7 +28244,7 @@
   "sport": "football",
   "div": "E3",
   "reason": "no_qualified_real_market",
-  "retry_at": 1796151986.746786
+  "retry_at": 1796152597.906577
  },
  "401881237": {
   "status": "waiting_data",
@@ -27354,7 +28252,7 @@
   "sport": "football",
   "div": "E3",
   "reason": "edge_below_minimum",
-  "retry_at": 1796151986.746786
+  "retry_at": 1796152597.906577
  },
  "401881236": {
   "status": "waiting_data",
@@ -27362,7 +28260,7 @@
   "sport": "football",
   "div": "E3",
   "reason": "no_qualified_real_market",
-  "retry_at": 1796151986.746786
+  "retry_at": 1796152597.906577
  },
  "401881235": {
   "status": "waiting_data",
@@ -27370,7 +28268,7 @@
   "sport": "football",
   "div": "E3",
   "reason": "no_qualified_real_market",
-  "retry_at": 1796151986.746786
+  "retry_at": 1796152597.906577
  },
  "401881234": {
   "status": "waiting_data",
@@ -27378,7 +28276,7 @@
   "sport": "football",
   "div": "E3",
   "reason": "edge_below_minimum",
-  "retry_at": 1796151986.746786
+  "retry_at": 1796152597.906577
  },
  "401881233": {
   "status": "waiting_data",
@@ -27386,7 +28284,7 @@
   "sport": "football",
   "div": "E3",
   "reason": "no_qualified_real_market",
-  "retry_at": 1796151986.746786
+  "retry_at": 1796152597.906577
  },
  "401881232": {
   "status": "waiting_data",
@@ -27394,7 +28292,7 @@
   "sport": "football",
   "div": "E3",
   "reason": "edge_below_minimum",
-  "retry_at": 1796151986.746786
+  "retry_at": 1796152597.906577
  },
  "401881231": {
   "status": "waiting_data",
@@ -27402,7 +28300,7 @@
   "sport": "football",
   "div": "E3",
   "reason": "no_qualified_real_market",
-  "retry_at": 1796151986.746786
+  "retry_at": 1796152597.906577
  },
  "401881229": {
   "status": "waiting_data",
@@ -27410,7 +28308,7 @@
   "sport": "football",
   "div": "E3",
   "reason": "no_qualified_real_market",
-  "retry_at": 1796151986.746786
+  "retry_at": 1796152597.906577
  },
  "401878525": {
   "status": "waiting_data",
@@ -27418,7 +28316,7 @@
   "sport": "football",
   "div": "SC1",
   "reason": "edge_below_minimum",
-  "retry_at": 1796151986.746786
+  "retry_at": 1796152597.906577
  },
  "401932935": {
   "status": "waiting_data",
@@ -27426,7 +28324,7 @@
   "sport": "football",
   "div": "DFB",
   "reason": "no_qualified_real_market",
-  "retry_at": 1796151986.746786
+  "retry_at": 1796152597.906577
  },
  "401932915": {
   "status": "waiting_data",
@@ -27434,7 +28332,7 @@
   "sport": "football",
   "div": "DFB",
   "reason": "edge_below_minimum",
-  "retry_at": 1796151986.746786
+  "retry_at": 1796152597.906577
  },
  "401879221": {
   "status": "waiting_data",
