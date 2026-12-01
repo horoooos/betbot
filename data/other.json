@@ -5254,11 +5254,329 @@
   "retry_at": 1796092052.904748
  },
  "NBA|401910067": {
-  "status": "waiting_data",
-  "kickoff": "2026-12-01T06:00:00+03:00",
-  "sport": "basketball",
+  "id": "401910067",
   "div": "NBA",
-  "reason": "no_qualified_real_market",
-  "retry_at": 1796091692.8669
+  "sport": "basketball",
+  "kickoff": "2026-12-01T06:00:00+03:00",
+  "state": "pre",
+  "completed": false,
+  "status": "reviewed",
+  "detail": "Mon, November 30th at 10:00 PM EST",
+  "clock": "0.0",
+  "period": 0,
+  "home": {
+   "id": "23",
+   "name": "Sacramento Kings",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
+   "color": "5a2d81",
+   "score": "0",
+   "record": "2-17",
+   "periods": [],
+   "ru": "Сакраменто Кингз"
+  },
+  "away": {
+   "id": "3",
+   "name": "New Orleans Pelicans",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
+   "color": "0a2240",
+   "score": "0",
+   "record": "6-15",
+   "periods": [],
+   "ru": "Нью-Орлеан Пеликанс"
+  },
+  "odds": {
+   "H": 2.05,
+   "A": 1.8,
+   "line": 232.5,
+   "over": 1.909,
+   "under": 1.909,
+   "spread": 1.5,
+   "sp_h": 1.943,
+   "sp_a": 1.877
+  },
+  "probs": {
+   "BB_ML_H": 0.4502617751698871,
+   "BB_ML_A": 0.5497382248301129,
+   "BB_SPR_H": 0.5,
+   "BB_SPR_A": 0.5,
+   "BB_O225.5": 0.6597440535491568,
+   "BB_U225.5": 0.3402559464508432,
+   "BB_O232.5": 0.5,
+   "BB_U232.5": 0.5,
+   "BB_O239.5": 0.3402559464508432,
+   "BB_U239.5": 0.6597440535491568
+  },
+  "labels": {
+   "BB_ML_H": "П1 (с ОТ)",
+   "BB_ML_A": "П2 (с ОТ)",
+   "BB_SPR_H": "Ф1 (+1.5)",
+   "BB_SPR_A": "Ф2 (-1.5)",
+   "BB_O225.5": "ТБ 225.5",
+   "BB_U225.5": "ТМ 225.5",
+   "BB_O232.5": "ТБ 232.5",
+   "BB_U232.5": "ТМ 232.5",
+   "BB_O239.5": "ТБ 239.5",
+   "BB_U239.5": "ТМ 239.5"
+  },
+  "real": {
+   "BB_ML_H": 2.05,
+   "BB_ML_A": 1.8,
+   "BB_SPR_H": 1.943,
+   "BB_SPR_A": 1.877,
+   "BB_O232.5": 1.909,
+   "BB_U232.5": 1.909
+  },
+  "center": "Ожидаемый счёт 116 : 117",
+  "bar": [
+   0.4502617751698871,
+   0,
+   0.5497382248301129
+  ],
+  "model": {
+   "mu": -1.5,
+   "T": 232.5
+  },
+  "stavka_signal": {
+   "status": "baseline_better",
+   "weight": 0.0,
+   "authors": 41,
+   "group": "basketball",
+   "snapshot": "NBA|401910067",
+   "source": "https://stavka.tv"
+  },
+  "research": {
+   "articles": [],
+   "dossier": null
+  },
+  "main": {
+   "key": "BB_ML_A",
+   "label": "П2 (с ОТ)",
+   "p": 0.5497,
+   "odds": 1.8,
+   "est": false,
+   "stake": 0.5,
+   "strategy": "external_trial",
+   "selection_mode": "external_fallback",
+   "trial_expires_at": null,
+   "probability_origin": "baseline_model",
+   "model_edge": -0.01047,
+   "source_count": 23,
+   "source_refs": [
+    {
+     "author": "/predictors/nenastradamus-zatovanga",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/01-12-2026-sacramento-kings-new-orleans-pelicans",
+     "published_at": "2026-11-30T10:36:00+00:00",
+     "observed_at": "2026-11-30T10:40:56.024849+00:00",
+     "odds": 1.72,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/evgenii-kalasnik",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/01-12-2026-sacramento-kings-new-orleans-pelicans",
+     "published_at": "2026-11-30T14:06:00+00:00",
+     "observed_at": "2026-11-30T14:11:54.847624+00:00",
+     "odds": 1.68,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/timofei-tereshhenko",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/01-12-2026-sacramento-kings-new-orleans-pelicans",
+     "published_at": "2026-11-30T14:43:00+00:00",
+     "observed_at": "2026-11-30T14:53:54.126684+00:00",
+     "odds": 1.67,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/rambay-chelovek",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/01-12-2026-sacramento-kings-new-orleans-pelicans",
+     "published_at": "2026-11-30T15:06:00+00:00",
+     "observed_at": "2026-11-30T15:13:54.702683+00:00",
+     "odds": 1.67,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/mesok-lenivyi",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/01-12-2026-sacramento-kings-new-orleans-pelicans",
+     "published_at": "2026-11-30T16:56:00+00:00",
+     "observed_at": "2026-11-30T16:58:07.011547+00:00",
+     "odds": 1.67,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/vitia-gassman",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/01-12-2026-sacramento-kings-new-orleans-pelicans",
+     "published_at": "2026-11-30T17:24:00+00:00",
+     "observed_at": "2026-11-30T17:40:44.626548+00:00",
+     "odds": 1.67,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/misa-steskin",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/01-12-2026-sacramento-kings-new-orleans-pelicans",
+     "published_at": "2026-11-30T17:43:00+00:00",
+     "observed_at": "2026-11-30T18:00:48.220902+00:00",
+     "odds": 1.67,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/cuk-cibo",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/01-12-2026-sacramento-kings-new-orleans-pelicans",
+     "published_at": "2026-11-30T17:48:00+00:00",
+     "observed_at": "2026-11-30T18:00:48.220902+00:00",
+     "odds": 1.67,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/iren-niki",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/01-12-2026-sacramento-kings-new-orleans-pelicans",
+     "published_at": "2026-11-30T18:39:00+00:00",
+     "observed_at": "2026-11-30T18:46:04.320013+00:00",
+     "odds": 1.67,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/svetlana-perova",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/01-12-2026-sacramento-kings-new-orleans-pelicans",
+     "published_at": "2026-11-30T19:01:00+00:00",
+     "observed_at": "2026-11-30T19:06:19.653288+00:00",
+     "odds": 1.67,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/ruslan-afandiyev",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/01-12-2026-sacramento-kings-new-orleans-pelicans",
+     "published_at": "2026-11-30T20:18:00+00:00",
+     "observed_at": "2026-11-30T20:31:01.502645+00:00",
+     "odds": 1.67,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/miska-kozevnikov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/01-12-2026-sacramento-kings-new-orleans-pelicans",
+     "published_at": "2026-11-30T20:26:00+00:00",
+     "observed_at": "2026-11-30T20:31:01.502645+00:00",
+     "odds": 1.75,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/kharli-kvin",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/01-12-2026-sacramento-kings-new-orleans-pelicans",
+     "published_at": "2026-11-30T20:44:00+00:00",
+     "observed_at": "2026-11-30T20:53:01.061658+00:00",
+     "odds": 1.8,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/dmitriy-voynov-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/01-12-2026-sacramento-kings-new-orleans-pelicans",
+     "published_at": "2026-11-30T21:23:00+00:00",
+     "observed_at": "2026-11-30T21:37:27.044519+00:00",
+     "odds": 1.76,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/maksimka-kaper",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/01-12-2026-sacramento-kings-new-orleans-pelicans",
+     "published_at": "2026-11-30T21:27:00+00:00",
+     "observed_at": "2026-11-30T21:37:27.044519+00:00",
+     "odds": 1.76,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/nyurgun-semenov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/01-12-2026-sacramento-kings-new-orleans-pelicans",
+     "published_at": "2026-11-30T21:33:00+00:00",
+     "observed_at": "2026-11-30T21:37:27.044519+00:00",
+     "odds": 1.76,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/vladimir-ooops",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/01-12-2026-sacramento-kings-new-orleans-pelicans",
+     "published_at": "2026-11-30T21:53:00+00:00",
+     "observed_at": "2026-11-30T21:58:52.525153+00:00",
+     "odds": 1.78,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/oleg-zakharevskiy",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/01-12-2026-sacramento-kings-new-orleans-pelicans",
+     "published_at": "2026-11-30T22:04:00+00:00",
+     "observed_at": "2026-11-30T22:19:47.834567+00:00",
+     "odds": 1.78,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/xitrulka-nastya",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/01-12-2026-sacramento-kings-new-orleans-pelicans",
+     "published_at": "2026-11-30T22:18:00+00:00",
+     "observed_at": "2026-11-30T22:19:47.834567+00:00",
+     "odds": 1.78,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/georgii-vinder",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/01-12-2026-sacramento-kings-new-orleans-pelicans",
+     "published_at": "2026-11-30T22:27:00+00:00",
+     "observed_at": "2026-11-30T22:41:20.129203+00:00",
+     "odds": 1.78,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/aleksei-movsenko",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/01-12-2026-sacramento-kings-new-orleans-pelicans",
+     "published_at": "2026-11-30T22:30:00+00:00",
+     "observed_at": "2026-11-30T22:41:20.129203+00:00",
+     "odds": 1.78,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/veronika-10",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/01-12-2026-sacramento-kings-new-orleans-pelicans",
+     "published_at": "2026-11-30T22:32:00+00:00",
+     "observed_at": "2026-11-30T22:41:20.129203+00:00",
+     "odds": 1.78,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/obelix",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/01-12-2026-sacramento-kings-new-orleans-pelicans",
+     "published_at": "2026-12-01T00:53:00+00:00",
+     "observed_at": "2026-12-01T01:07:31.475695+00:00",
+     "odds": 1.78,
+     "price_kind": "author_recorded"
+    }
+   ]
+  },
+  "bold": {},
+  "open": {
+   "BB_ML_A": 0.5497
+  },
+  "top": false,
+  "msg_id": 10514,
+  "btn": 2
  }
 }
