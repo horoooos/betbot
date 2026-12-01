@@ -1712,7 +1712,7 @@
  "streak_day": {
   "2026-12-01": 1
  },
- "news_next": "2026-12-01T11:18:39.459101+03:00",
+ "news_next": "2026-12-01T11:24:39.668184+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3395,7 +3395,7 @@
   "quote_matches": 295
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-01T11:16:39.295123+03:00",
+  "last_poll": "2026-12-01T11:18:39.668184+03:00",
   "cursor": "595",
   "posts": [
    {
@@ -55036,61 +55036,32 @@
   "usage_day": "2026-12-01",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 68,
-    "tokens": 55565,
-    "rate_limited": 23
+    "requests": 76,
+    "tokens": 63489,
+    "rate_limited": 24
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 116,
-    "tokens": 156026,
-    "rate_limited": 7
+    "requests": 127,
+    "tokens": 170957,
+    "rate_limited": 8
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 7,
+    "requests": 8,
     "tokens": 1664,
-    "rate_limited": 6
+    "rate_limited": 7
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 11,
-    "tokens": 27509,
+    "requests": 12,
+    "tokens": 30030,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
     "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 429
-   },
-   {
-    "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1589
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 895
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1711
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1624
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 836
+    "tokens": 1557
    },
    {
     "provider": "GROQ_KEY",
@@ -55100,8 +55071,37 @@
    {
     "provider": "OPENROUTER_KEY",
     "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 200,
-    "tokens": 1664
+    "tokens": 2521
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1741
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1459
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 610
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1420
    }
   ],
   "checks": [
@@ -55315,13 +55315,33 @@
     "title": "The Mongolz или NAVI — кто останется на мейджоре?",
     "review_reason": "",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/guberniev-o-cska-u-armeycev-net-krizisa-no-za-chempionstvo-im-budet-tyazhelo-borotsya-2481022/",
+    "at": "2026-12-01T08:19:31.148878+00:00",
+    "status": "unverifiable_evidence",
+    "title": "Губерниев — о ЦСКА: «У армейцев нет кризиса, но за чемпионство им будет тяжело бороться»",
+    "review_reason": "",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/tass-cska-ne-poluchal-predlozheniya-ot-galatasaraya-po-kislyaku-2480998/",
+    "at": "2026-12-01T08:19:43.002780+00:00",
+    "status": "editor_rejected",
+    "title": "ТАСС: ЦСКА не получал предложения от «Галатасарая» по Кисляку",
+    "review_reason": "Заголовок статьи не подтверждён ни в одном из предоставленных источников. Требуется дословная цитата из источника для заголовка, которой здесь нет.",
+    "scores": null
+   },
+   {
+    "id": "andreyimmersion-dota-2-ne-umret-ona-milliardy-prinosit",
+    "at": "2026-12-01T08:21:21.544330+00:00",
+    "status": "unverifiable_evidence",
+    "title": "AndreyIMMERSION: «Dota 2 не умрёт, она миллиарды приносит»",
+    "review_reason": "",
+    "scores": null
    }
   ],
   "deferred": {
-   "1f6ecd63fa58e5eb0b1c": "2026-12-01T11:17:58.865441+03:00",
-   "c27826afdf9b4acf7dd4": "2026-12-01T11:17:58.865441+03:00",
-   "a8a8a8e63554914ea700": "2026-12-01T11:17:58.865441+03:00",
-   "b745f4113bd93d09e549": "2026-12-01T11:17:58.865441+03:00",
    "a6e3338b64bd0a95ff4f": "2026-12-01T11:20:03.044758+03:00",
    "b32d8e4a35666e1a9bcb": "2026-12-01T11:20:03.044758+03:00",
    "89fbac2631c0f312d86e": "2026-12-01T11:20:03.044758+03:00",
@@ -55347,7 +55367,11 @@
    "b9a4489799321617b76f": "2026-12-01T11:28:39.945355+03:00",
    "f83f58225786e7cc57ed": "2026-12-01T11:28:39.945355+03:00",
    "0b7dec9e6ac997486b63": "2026-12-01T11:32:39.459101+03:00",
-   "8f76dd3b11028ccf5be0": "2026-12-01T11:32:39.459101+03:00"
+   "8f76dd3b11028ccf5be0": "2026-12-01T11:32:39.459101+03:00",
+   "1f6ecd63fa58e5eb0b1c": "2026-12-01T11:38:39.668184+03:00",
+   "c27826afdf9b4acf7dd4": "2026-12-01T11:38:39.668184+03:00",
+   "a8a8a8e63554914ea700": "2026-12-01T11:38:39.668184+03:00",
+   "b745f4113bd93d09e549": "2026-12-01T11:38:39.668184+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
