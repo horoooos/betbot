@@ -1716,7 +1716,7 @@
  "streak_day": {
   "2026-12-01": 1
  },
- "news_next": "2026-12-01T16:23:01.881289+03:00",
+ "news_next": "2026-12-01T16:37:38.902551+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3393,11 +3393,11 @@
    }
   },
   "source": {
-   "last_success": "2026-12-01T13:10:52.868146+00:00",
-   "parsed": 350,
-   "added": 80,
-   "discovered_matches": 41,
-   "pages": 19,
+   "last_success": "2026-12-01T13:35:38.902551+00:00",
+   "parsed": 341,
+   "added": 57,
+   "discovered_matches": 45,
+   "pages": 20,
    "errors": [],
    "parsed_by_sport": {
     "soccer": 50,
@@ -3409,13 +3409,13 @@
    }
   },
   "error": null,
-  "tips": 26277,
+  "tips": 26306,
   "snapshots": 596,
-  "unmapped_markets": 39775,
-  "quote_matches": 295
+  "unmapped_markets": 39803,
+  "quote_matches": 296
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-01T16:28:08.638206+03:00",
+  "last_poll": "2026-12-01T16:35:38.902551+03:00",
   "cursor": "603",
   "posts": [
    {
@@ -4400,7 +4400,11 @@
    "1847851": "pre",
    "1847850": "pre",
    "1847849": "pre",
-   "1847848": "pre"
+   "1847848": "pre",
+   "401879222": "pre",
+   "401879220": "pre",
+   "401879219": "pre",
+   "401879218": "pre"
   },
   "daily": {
    "day": "2026-12-01"
@@ -67732,23 +67736,23 @@
   "usage_day": "2026-12-01",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 136,
-    "tokens": 127856,
-    "rate_limited": 32
+    "requests": 147,
+    "tokens": 137989,
+    "rate_limited": 36
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 164,
-    "tokens": 217763,
-    "rate_limited": 13
+    "requests": 166,
+    "tokens": 219365,
+    "rate_limited": 14
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 13,
+    "requests": 17,
     "tokens": 2335,
-    "rate_limited": 11
+    "rate_limited": 15
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 17,
-    "tokens": 45092,
+    "requests": 23,
+    "tokens": 62569,
     "rate_limited": 0
    },
    "local_cpu/Qwen2.5-1.5B-Q4_K_M": {
@@ -67761,8 +67765,24 @@
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 200,
-    "tokens": 1481
+    "tokens": 3637
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 723
    }
   ],
   "checks": [
@@ -68153,10 +68173,31 @@
     "at": "2026-12-01T13:28:49.280599+00:00",
     "status": "no_valid_draft",
     "title": "100 Thieves выиграли у FlyQuest и заработали слот в третьей стадии PGL Major Singapore 2026"
+   },
+   {
+    "id": "betboom-premium-provel-zakrytyi-prosmotr-finala-blast-slam-ix-vmeste-s-travoman",
+    "at": "2026-12-01T13:38:22.558028+00:00",
+    "status": "paragraph_number_mismatch",
+    "title": "«BETBOOM ПРЕМИУМ» провел закрытый просмотр финала BLAST Slam IX вместе с ТраВоМаН",
+    "review_reason": "",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/predstavitel-mironova-na-dannyy-moment-ni-odnogo-predlozheniya-po-nemu-ne-postupalo-2481124/",
+    "at": "2026-12-01T13:42:07.887584+00:00",
+    "status": "editor_rejected",
+    "title": "Представитель Миронова: «На данный момент ни одного предложения по нему не поступало»",
+    "review_reason": "В тексте допущена фактическая неточность в первом абзаце: утверждается, что «ни один клуб не подавал официальных предложений», тогда как в источнике (S1) представитель клуба заявил, что «в «Ростов» не поступало ни одного предложения». Это разные понятия: отсутствие предложений, направленных в клуб, не тождественно отсутствию любых официальных предложений от клубов (которые могли бы быть направлены",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/romancev-o-rossiyskih-trenerah-priyatno-chto-doveryayut-nashim-2481088/",
+    "at": "2026-12-01T13:44:13.843289+00:00",
+    "status": "no_valid_draft",
+    "title": "Романцев — о российских тренерах: «Приятно, что доверяют нашим»"
    }
   ],
   "deferred": {
-   "ea7b6c7b3902b37a9771": "2026-12-01T16:34:52.589375+03:00",
    "c88937c693853584b55f": "2026-12-01T16:37:59.969598+03:00",
    "02188051b210a40fe21b": "2026-12-01T16:37:59.969598+03:00",
    "815cca289401376f3058": "2026-12-01T16:41:01.881289+03:00",
@@ -68171,7 +68212,12 @@
    "82d00e26b07348ad8be4": "2026-12-01T16:45:01.485648+03:00",
    "0b7dec9e6ac997486b63": "2026-12-01T16:45:01.485648+03:00",
    "62599bca9d2315296dcb": "2026-12-01T16:48:08.638206+03:00",
-   "d22fc54bc3bf301559b3": "2026-12-01T16:38:08.638206+03:00"
+   "d22fc54bc3bf301559b3": "2026-12-01T16:38:08.638206+03:00",
+   "5b34374dbfa33832f35e": "2026-12-01T16:55:38.902551+03:00",
+   "ea7b6c7b3902b37a9771": "2026-12-01T16:55:38.902551+03:00",
+   "0563da26985d2e65242d": "2026-12-01T16:55:38.902551+03:00",
+   "b1465cc9075a36d18305": "2026-12-01T16:55:38.902551+03:00",
+   "a23de45a02ebbb7747f3": "2026-12-01T16:45:38.902551+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
