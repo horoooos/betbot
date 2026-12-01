@@ -61,10 +61,9 @@ class CuratedChannelTests(unittest.TestCase):
         state = {"dz_last": 0}
         done, calls, cards = self._run(entries, state)
         self.assertEqual(done, 1)
-        self.assertEqual(calls[0].args[0], "copyMessage")
-        self.assertEqual(calls[0].kwargs["message_id"], news_id)
+        self.assertEqual(calls[0].args[0], "sendPhoto")
         self.assertEqual(calls[0].kwargs["chat_id"], "@aistavvit_dzen")
-        self.assertEqual(json.loads(calls[0].kwargs["reply_markup"]), {"inline_keyboard": []})
+        self.assertNotIn("reply_markup", calls[0].kwargs)
         self.assertFalse(cards)
         self.assertEqual(state["dz_last"], news_id + 1)
 

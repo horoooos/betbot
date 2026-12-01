@@ -3,7 +3,7 @@
 Бот копирует только спортивные новости из основного канала.
 Прогнозы, статистика, расписания, старты матчей, экспрессы, итоги и live исключены.
 Суточного лимита нет. Дзен (@zen_sync_bot) забирает посты уже из этого канала.
-Копия — через copyMessage: картинка/видео и подпись как в оригинале, без пометки «переслано».
+Новость отправляется одним фото с цельной подписью, без кнопок и отдельных продолжений.
 """
 from __future__ import annotations
 
@@ -106,52 +106,18 @@ def post_news(png: bytes, caption: str, source_id: int | None = None, *, state: 
     key = _delivery_key(caption, "новость", datetime.now(timezone.utc).date().isoformat())
     if _seen(state, source_id, key):
         return
-    cap = caption if continuation else caption.replace("👇 Продолжение — в ответе", "📖 Полностью — в Telegram-канале @aistavvit")
-    tags = hashtags(caption.split("\n\nФото:",1)[0].split("\n\nИнфографика:",1)[0], "новость", limit=10)
-    if len(cap) + len(tags) + 2 <= 1024:   # хештеги по теме (команды, игроки, лига) — в конец подписи
-        cap += "\n" + tags
-    if attribution:
-        # Every imported photo post carries its own author/source/licence, even if Dzen ignores replies.
-        cap=cap.replace("👇 Продолжение — в ответе","").strip()
-        cap=cap.split("\n\nФото:",1)[0].split("\n\nИнфографика:",1)[0]
-        paragraphs=[p for p in cap.split("\n\n") if p.strip() and not p.lstrip().startswith('#')]
-        footer=attribution+('\n\n'+tags if tags else '')
-        selected=[];moved=[]
-        for paragraph in paragraphs:
-            if not moved and len('\n\n'.join(selected+[paragraph,footer]))<=950:selected.append(paragraph)
-            else:moved.append(paragraph)
-        if moved and len(selected)==1:
-            sentences=re.split(r'(?<=[.!?…])\s+',moved[0]);lead=[]
-            while sentences and len('\n\n'.join(selected+[' '.join(lead+[sentences[0]]),footer]))<=950:lead.append(sentences.pop(0))
-            if lead:selected.append(' '.join(lead));moved=moved[1:] if not sentences else [' '.join(sentences)]+moved[1:]
-        continuation=continuation.replace(attribution,'').strip()
-        if not selected or len(footer)>800:raise ValueError('Photo attribution does not fit mirror caption')
-        cap='\n\n'.join(selected+[footer])
-        if moved:continuation='\n\n'.join(moved+([continuation] if continuation else []))
-    result = telegram._call("sendPhoto", chat_id=TARGET, files={"photo": ("news.png", png, "image/png")}, caption=cap[:1024], parse_mode="HTML")
+    from .dzen_single import compose, attributed_image
+    cap, credit = compose(caption, continuation, attribution)
+    image = attributed_image(png, credit) if credit else png
+    result = telegram._call("sendPhoto", chat_id=TARGET, files={"photo": ("news.png", image, "image/png")}, caption=cap, parse_mode="HTML")
     _remember(state, source_id, key, result, "новость")
-    if continuation:
-        pending=state.setdefault('dz_continuations',{})
-        pending[str(source_id)]={'message_id':result['message_id'],'text':continuation,'tag':tags}
-        flush_continuations(state)
 
 
 def flush_continuations(state):
-    """Keep the complete article in the mirror thread; retry failed delivery separately."""
-    from . import telegram
-    pending=state.setdefault('dz_continuations',{})
-    for key,entry in list(pending.items())[:2]:
-        try:
-            # Persist progress after each complete paragraph chunk to avoid repeating delivered chunks.
-            paras=entry['text'].split('\n\n');chunk=[]
-            while paras and len('\n\n'.join(chunk+[paras[0]]))<3500:chunk.append(paras.pop(0))
-            if not chunk:chunk=[paras.pop(0)]
-            telegram._call('sendMessage',chat_id=TARGET,text='📖 <b>Продолжение</b>\n\n'+'\n\n'.join(chunk),parse_mode='HTML',disable_web_page_preview=True,reply_to_message_id=entry['message_id'])
-            if paras:entry['text']='\n\n'.join(paras)
-            else:pending.pop(key,None)
-        except Exception as exc:
-            state['dz_err']='Продолжение новости: '+type(exc).__name__
-            break
+    """Retain legacy queued text for recovery, without sending separate reply posts."""
+    pending = state.pop('dz_continuations', {})
+    if pending:
+        state.setdefault('dz_legacy_continuations', {}).update(pending)
 
 
 SPORT_TAG = (("⚽", "#футбол"), ("🏒", "#хоккей"), ("🏀", "#баскетбол"), ("🎾", "#теннис"), ("🎮", "#киберспорт"))
@@ -240,24 +206,13 @@ def crosspost(state: dict, checkpoint=None) -> int:
         if k == "новость" and 0 <= age <= max_age and not _seen(state, pid, key):
             try:
                 from . import postimg
-                text = _match_text(html) if k in {"начало", "матчи"} else postimg.plain(html).strip()
-                if k == "статистика":
-                    tail = posts.get(str(pid + 1), {}).get("html", "")
-                    if postimg.plain(tail).strip().startswith("Вчера,"):
-                        text += "\n\n" + postimg.plain(tail).strip()
-                tags = "#спорт #матчи #аиставит" if k in {"начало", "матчи"} else hashtags(html, k)
-                cap = _caption(text, tags, f"\n\n📖 Полностью: t.me/aistavvit/{pid}")
-                if post.get("photo") and k != "начало":
-                    result = telegram._call("copyMessage", chat_id=TARGET, from_chat_id=os.environ["TELEGRAM_CHAT_ID"], message_id=pid,
-                                   caption=cap, reply_markup=json.dumps({"inline_keyboard": []}))
-                else:
-                    # Start cards are redrawn from sanitized text so the original
-                    # forecast cannot remain embedded in the copied image.
-                    img = postimg._card(text, "начало") if k == "начало" else postimg.image_for(post, k, posts)
-                    if not img:
-                        raise RuntimeError("Картинка публикации не получена")
-                    result = telegram._call("sendPhoto", chat_id=TARGET, files={"photo": ("post.png", img, "image/png")}, caption=cap)
-                _remember(state, pid, key, result, k)
+                img = postimg.image_for(post, k, posts)
+                if not img:
+                    raise RuntimeError("Картинка публикации не получена")
+                tails = [p.get("html", "") for p in posts.values()
+                         if str(p.get("reply")) == str(pid)
+                         and "Продолжение" in postimg.plain(p.get("html", ""))[:40]]
+                post_news(img, html, pid, state=state, continuation="\n\n".join(tails))
                 done += 1
             except Exception as e:
                 print(f"  ! Дзен-канал: пост {pid} не скопирован (бот — админ в {TARGET}?): {e}")
