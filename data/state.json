@@ -1560,10 +1560,10 @@
   "done": false
  },
  "streak_posted": 5,
- "value_day": "2026-11-30",
+ "value_day": "2026-12-01",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-11-30",
- "site_stamp": "1657|10540|2026-12-01 10|6|2efde12b2ec0072f",
+ "site_stamp": "1657|10540|2026-12-01 11|6|2efde12b2ec0072f",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1712,7 +1712,7 @@
  "streak_day": {
   "2026-12-01": 1
  },
- "news_next": "2026-12-01T10:59:58.865441+03:00",
+ "news_next": "2026-12-01T11:02:03.044758+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3395,7 +3395,7 @@
   "quote_matches": 294
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-01T10:57:58.865441+03:00",
+  "last_poll": "2026-12-01T11:00:03.044758+03:00",
   "cursor": "595",
   "posts": [
    {
@@ -4365,21 +4365,6 @@
   }
  },
  "forecast_decisions": {
-  "football|UCL|401915374": {
-   "reason": "edge_below_minimum",
-   "checked_at": "2026-11-25T19:45:01.711178+00:00",
-   "kickoff": "2026-11-25T23:00:00+03:00",
-   "sport": "football",
-   "id": "401915374",
-   "home": "ПСЖ",
-   "away": "Рома",
-   "priced_markets": 7,
-   "market": "П1",
-   "probability": 0.6426,
-   "odds": 1.49,
-   "edge": -0.04253,
-   "estimated": false
-  },
   "football|UCL|401915375": {
    "reason": "no_qualified_real_market",
    "checked_at": "2026-11-25T19:45:01.960369+00:00",
@@ -11846,6 +11831,21 @@
    "probability": 0.5792,
    "odds": 1.61,
    "edge": -0.06749,
+   "estimated": true
+  },
+  "tennis|WTA|186871": {
+   "reason": "no_real_odds",
+   "checked_at": "2026-12-01T08:00:34.157396+00:00",
+   "kickoff": "2026-12-01T12:00:00+03:00",
+   "sport": "tennis",
+   "id": "186871",
+   "home": "Самира Де Стефано",
+   "away": "Мина Ходзич",
+   "priced_markets": 0,
+   "market": "Будет 2 сета",
+   "probability": 0.6402,
+   "odds": 1.45,
+   "edge": -0.07171,
    "estimated": true
   }
  },
@@ -55037,18 +55037,18 @@
   "usage_day": "2026-12-01",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 63,
-    "tokens": 51262,
-    "rate_limited": 22
+    "requests": 68,
+    "tokens": 55565,
+    "rate_limited": 23
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 108,
-    "tokens": 146508,
-    "rate_limited": 6
+    "requests": 116,
+    "tokens": 156026,
+    "rate_limited": 7
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 6,
-    "tokens": 0,
+    "requests": 7,
+    "tokens": 1664,
     "rate_limited": 6
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
@@ -55060,54 +55060,49 @@
   "last_ai_events": [
    {
     "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1589
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 895
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1711
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1624
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 836
+   },
+   {
+    "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 429
    },
    {
     "provider": "OPENROUTER_KEY",
     "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 200,
-    "tokens": 2242
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 757
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1464
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 200,
-    "tokens": 2340
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 763
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1474
+    "tokens": 1664
    }
   ],
   "checks": [
@@ -55305,13 +55300,35 @@
     "title": "AndreyIMMERSION: «Dota 2 не умрёт, она миллиарды приносит»",
     "review_reason": "",
     "scores": null
+   },
+   {
+    "id": "nemiga-gaming-proshla-v-tretyu-stadiyu-pgl-major-singapore-2026-posle-pobedy-nad",
+    "at": "2026-12-01T08:01:52.555833+00:00",
+    "status": "unverifiable_evidence",
+    "title": "Nemiga Gaming прошла в третью стадию PGL Major Singapore 2026 после победы над MIBR",
+    "review_reason": "",
+    "scores": null
+   },
+   {
+    "id": "the-mongolz-ili-navi-kto-ostanet-sya-na-meidzhore",
+    "at": "2026-12-01T08:02:25.772316+00:00",
+    "status": "unverifiable_evidence",
+    "title": "The Mongolz или NAVI — кто останется на мейджоре?",
+    "review_reason": "",
+    "scores": null
    }
   ],
   "deferred": {
    "1f6ecd63fa58e5eb0b1c": "2026-12-01T11:17:58.865441+03:00",
    "c27826afdf9b4acf7dd4": "2026-12-01T11:17:58.865441+03:00",
    "a8a8a8e63554914ea700": "2026-12-01T11:17:58.865441+03:00",
-   "b745f4113bd93d09e549": "2026-12-01T11:17:58.865441+03:00"
+   "b745f4113bd93d09e549": "2026-12-01T11:17:58.865441+03:00",
+   "a6e3338b64bd0a95ff4f": "2026-12-01T11:20:03.044758+03:00",
+   "b32d8e4a35666e1a9bcb": "2026-12-01T11:20:03.044758+03:00",
+   "89fbac2631c0f312d86e": "2026-12-01T11:20:03.044758+03:00",
+   "cfc95c97656c1cd0a586": "2026-12-01T11:20:03.044758+03:00",
+   "43538797f895b45c5061": "2026-12-01T11:20:03.044758+03:00",
+   "00edd97e1676d5f16374": "2026-12-01T11:20:03.044758+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
