@@ -1505,7 +1505,9 @@
      "00239c",
      "08305d"
     ],
-    "label": "Победа: Интер"
+    "label": "Победа: Интер",
+    "win": true,
+    "score": "1:0"
    },
    {
     "sport": "football",
@@ -1561,13 +1563,13 @@
   "odds": 2.00720104,
   "day": "2026-12-01",
   "stake_pct": 0.5,
-  "done": false
+  "done": true
  },
  "streak_posted": 0,
  "value_day": "2026-12-01",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-01",
- "site_stamp": "1664|10634|2026-12-02 00|6|1a1e93631d342d56",
+ "site_stamp": "1664|10635|2026-12-02 00|6|1a1e93631d342d56",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1737,7 +1739,7 @@
  "push_watch": {},
  "news_video": true,
  "vk_last": 5728,
- "dz_last": 10634,
+ "dz_last": 10635,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -3353,15 +3355,15 @@
   "model": {
    "weight": 0.0,
    "status": "baseline_better",
-   "settled_matches": 275,
+   "settled_matches": 276,
    "required_matches": 100,
-   "trained_at": "2026-12-01T21:55:19.199084+00:00",
+   "trained_at": "2026-12-01T21:58:02.435836+00:00",
    "candidate_weight": 0.0,
    "train_matches": 188,
-   "validation_matches": 87,
+   "validation_matches": 88,
    "validation_from": "2026-11-28T00:00:00+00:00",
-   "validation_logloss": 2.969949301282361,
-   "validation_baseline_logloss": 2.969949301282361
+   "validation_logloss": 2.967587101413659,
+   "validation_baseline_logloss": 2.967587101413659
   },
   "sport_models": {
    "hockey": {
@@ -3435,7 +3437,7 @@
   "quote_matches": 307
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-02T00:55:19.199084+03:00",
+  "last_poll": "2026-12-02T00:58:02.435836+03:00",
   "cursor": "615",
   "posts": [
    {
@@ -4378,7 +4380,7 @@
    "401932915": "post",
    "401879221": "post",
    "401880707": "post",
-   "401912257": "in",
+   "401912257": "post",
    "401936053": "pre",
    "401936046": "pre",
    "401892840": "pre",
@@ -34524,7 +34526,7 @@
     "profit_pct": 1.38
    },
    "football|E0|401879221": {
-    "status": "open",
+    "status": "settled",
     "id": "401879221",
     "sport": "football",
     "div": "E0",
@@ -34897,7 +34899,10 @@
        "price_kind": "author_recorded"
       }
      ]
-    }
+    },
+    "settled_at": "2026-12-01T21:58:02.435836+00:00",
+    "hit": true,
+    "profit_pct": 0.695
    }
   }
  },
