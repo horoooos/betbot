@@ -1712,7 +1712,7 @@
  "streak_day": {
   "2026-12-01": 1
  },
- "news_next": "2026-12-01T18:02:21.326014+03:00",
+ "news_next": "2026-12-01T18:06:21.089171+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3415,7 +3415,7 @@
   "quote_matches": 296
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-01T18:02:20.976880+03:00",
+  "last_poll": "2026-12-01T18:04:21.089171+03:00",
   "cursor": "605",
   "posts": [
    {
@@ -70216,23 +70216,23 @@
   "usage_day": "2026-12-01",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 156,
-    "tokens": 148682,
-    "rate_limited": 36
+    "requests": 164,
+    "tokens": 157581,
+    "rate_limited": 38
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 170,
-    "tokens": 226414,
-    "rate_limited": 14
+    "requests": 175,
+    "tokens": 231430,
+    "rate_limited": 16
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 17,
+    "requests": 19,
     "tokens": 2335,
-    "rate_limited": 15
+    "rate_limited": 17
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 23,
-    "tokens": 62569,
+    "requests": 26,
+    "tokens": 68547,
     "rate_limited": 0
    },
    "local_cpu/Qwen2.5-1.5B-Q4_K_M": {
@@ -70245,20 +70245,68 @@
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1328
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 545
+    "status": 429
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1412
+    "tokens": 1562
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 200,
+    "tokens": 2174
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 2238
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 200,
+    "tokens": 2303
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 200,
+    "tokens": 1501
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1678
    }
   ],
   "checks": [
@@ -70699,6 +70747,22 @@
     "status": "published",
     "title": "В Dota 2 устранили ошибку с Fortune’s End",
     "message_id": 10566
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/mostovoy-ob-otnosheniyah-s-semakom-on-ne-ponimal-menya-a-ya-ego-2481167/",
+    "at": "2026-12-01T15:05:10.400561+00:00",
+    "status": "unverifiable_evidence",
+    "title": "Мостовой об отношениях с Семаком: «Он не понимал меня, а я — его»",
+    "review_reason": "",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/predstavitel-mironova-na-dannyy-moment-ni-odnogo-predlozheniya-po-nemu-ne-postupalo-2481124/",
+    "at": "2026-12-01T15:07:54.011590+00:00",
+    "status": "editor_rejected",
+    "title": "Представитель Миронова: «На данный момент ни одного предложения по нему не поступало»",
+    "review_reason": "В первом абзаце тела материала допущена фактическая неточность относительно источника. В исходнике (S1) представитель говорит, что в «Ростов» не поступало предложений и с ним (представителем) никто не общался. В тексте утверждается, что «клубу пока не поступало никаких предложений о переходе игрока». Хотя это близко к правде, формулировка «подтвердил, что клубу... не поступало» является интерпрета",
+    "scores": null
    }
   ],
   "deferred": {
@@ -70707,7 +70771,13 @@
    "82d00e26b07348ad8be4": "2026-12-01T18:20:21.326014+03:00",
    "4d73881534ae973fa5df": "2026-12-01T18:20:21.326014+03:00",
    "7516fbe93ce42c6dd2c7": "2026-12-01T18:20:21.326014+03:00",
-   "4ef3f9b56887b85ad153": "2026-12-01T18:20:21.326014+03:00"
+   "4ef3f9b56887b85ad153": "2026-12-01T18:20:21.326014+03:00",
+   "901da9c97fcfa5e380fb": "2026-12-01T18:24:21.089171+03:00",
+   "f232fb328547bd69e8cf": "2026-12-01T18:24:21.089171+03:00",
+   "d4e5882485f3909d1873": "2026-12-01T18:24:21.089171+03:00",
+   "135998a5387747983c5c": "2026-12-01T18:24:21.089171+03:00",
+   "48d8780ecc506585de7a": "2026-12-01T18:24:21.089171+03:00",
+   "0563da26985d2e65242d": "2026-12-01T18:24:21.089171+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
