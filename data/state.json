@@ -1563,7 +1563,7 @@
  "value_day": "2026-12-01",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-01",
- "site_stamp": "1657|10578|2026-12-01 19|6|ef3d61c73f4ab943",
+ "site_stamp": "1657|10580|2026-12-01 19|6|fc5ac4fbb9cb5818",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1741,7 +1741,7 @@
  "push_watch": {},
  "news_video": true,
  "vk_last": 5728,
- "dz_last": 10578,
+ "dz_last": 10580,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -3416,7 +3416,7 @@
   "quote_matches": 298
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-01T19:57:46.035822+03:00",
+  "last_poll": "2026-12-01T19:59:46.812784+03:00",
   "cursor": "607",
   "posts": [
    {
@@ -4428,36 +4428,6 @@
   }
  },
  "forecast_decisions": {
-  "hockey|NHL|401892788": {
-   "reason": "no_qualified_real_market",
-   "checked_at": "2026-11-25T23:54:41.676480+00:00",
-   "kickoff": "2026-11-26T03:00:00+03:00",
-   "sport": "hockey",
-   "id": "401892788",
-   "home": "Коламбус",
-   "away": "Нью-Джерси",
-   "priced_markets": 4,
-   "market": "Ф1 (+1.5)",
-   "probability": 0.6612,
-   "odds": 1.41,
-   "edge": -0.06771,
-   "estimated": true
-  },
-  "basketball|NBA|401909318": {
-   "reason": "edge_below_minimum",
-   "checked_at": "2026-11-25T23:54:42.250798+00:00",
-   "kickoff": "2026-11-26T03:00:00+03:00",
-   "sport": "basketball",
-   "id": "401909318",
-   "home": "Шарлотт Хорнетс",
-   "away": "Чикаго Буллз",
-   "priced_markets": 6,
-   "market": "П1 (с ОТ)",
-   "probability": 0.6462,
-   "odds": 1.56,
-   "edge": 0.00807,
-   "estimated": false
-  },
   "hockey|NHL|401892789": {
    "reason": "no_qualified_real_market",
    "checked_at": "2026-11-26T00:24:37.130620+00:00",
@@ -11774,8 +11744,8 @@
   },
   "tennis|WTA|186895": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-01T16:50:16.484738+00:00",
-   "kickoff": "2026-12-01T20:00:00+03:00",
+   "checked_at": "2026-12-01T17:00:21.581680+00:00",
+   "kickoff": "2026-12-01T20:15:00+03:00",
    "sport": "tennis",
    "id": "186895",
    "home": "Варвара Лепченко",
@@ -11867,6 +11837,37 @@
    "id": "186868",
    "home": "Клерви Нгунуэ",
    "away": "Клара Бюрель"
+  },
+  "tennis|WTA|186897": {
+   "reason": "published",
+   "checked_at": "2026-12-01T17:00:32.304925+00:00",
+   "kickoff": "2026-12-01T21:00:00+03:00",
+   "sport": "tennis",
+   "id": "186897",
+   "home": "Мириана Тона",
+   "away": "Деспина Папамихаил",
+   "market": "Победа: Мириана Тона",
+   "strategy": "external_trial",
+   "source_count": 2,
+   "probability": 0.3043,
+   "odds": 3.04,
+   "edge": -0.07493,
+   "estimated": false
+  },
+  "tennis|WTA|186903": {
+   "reason": "no_qualified_real_market",
+   "checked_at": "2026-12-01T17:00:32.734113+00:00",
+   "kickoff": "2026-12-01T21:00:00+03:00",
+   "sport": "tennis",
+   "id": "186903",
+   "home": "Мари Вогт",
+   "away": "Камила Ромеро",
+   "priced_markets": 2,
+   "market": "Будет 2 сета",
+   "probability": 0.6454,
+   "odds": 1.44,
+   "edge": -0.07062,
+   "estimated": true
   }
  },
  "source_trial": {
@@ -34086,6 +34087,49 @@
        "published_at": "2026-12-01T11:58:00+00:00",
        "observed_at": "2026-12-01T12:28:52.406733+00:00",
        "odds": 1.91,
+       "price_kind": "author_recorded"
+      }
+     ]
+    }
+   },
+   "tennis|WTA|186897": {
+    "status": "open",
+    "id": "186897",
+    "sport": "tennis",
+    "div": "WTA",
+    "kickoff": "2026-12-01T21:00:00+03:00",
+    "published_at": "2026-12-01T17:00:28.787824+00:00",
+    "msg_id": 10579,
+    "tip": {
+     "key": "TN_W1",
+     "label": "Победа: Мириана Тона",
+     "p": 0.3043,
+     "odds": 3.04,
+     "est": false,
+     "stake": 0.5,
+     "strategy": "external_trial",
+     "selection_mode": "external_fallback",
+     "trial_expires_at": null,
+     "probability_origin": "baseline_model",
+     "model_edge": -0.07478,
+     "source_count": 2,
+     "source_refs": [
+      {
+       "author": "/predictors/miru-mir-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/tennis/01-12-2026-tona-miriana-papamichail-despina",
+       "published_at": "2026-12-01T07:02:00+00:00",
+       "observed_at": "2026-12-01T07:07:58.658680+00:00",
+       "odds": 2.98,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/andrew-rumyan",
+       "provider": null,
+       "source": "https://stavka.tv/matches/tennis/01-12-2026-tona-miriana-papamichail-despina",
+       "published_at": "2026-12-01T08:45:00+00:00",
+       "observed_at": "2026-12-01T08:51:47.823635+00:00",
+       "odds": 2.98,
        "price_kind": "author_recorded"
       }
      ]
