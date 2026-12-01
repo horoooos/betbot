@@ -1545,7 +1545,7 @@
  "value_day": "2026-11-30",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-11-30",
- "site_stamp": "1650|10511|2026-12-01 05|6|66c3f6e473ff5afa",
+ "site_stamp": "1651|10513|2026-12-01 05|6|ee751edf2ade76f8",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1607,7 +1607,9 @@
      "008ca8",
      "e31837"
     ],
-    "label": "Победа: Шарлотт Хорнетс (с ОТ)"
+    "label": "Победа: Шарлотт Хорнетс (с ОТ)",
+    "win": true,
+    "score": "115:103"
    },
    {
     "sport": "hockey",
@@ -1716,7 +1718,7 @@
  "push_watch": {},
  "news_video": true,
  "vk_last": 5728,
- "dz_last": 10511,
+ "dz_last": 10513,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -3295,18 +3297,24 @@
   },
   "sport_models": {
    "hockey": {
-    "status": "collecting",
+    "status": "baseline_better",
     "weight": 0.0,
-    "settled_matches": 99,
+    "settled_matches": 100,
     "required_matches": 100,
-    "trained_at": "2026-11-30T20:43:01.836899+00:00"
+    "trained_at": "2026-12-01T02:21:32.817515+00:00",
+    "candidate_weight": 0.30000000000000004,
+    "train_matches": 70,
+    "validation_matches": 30,
+    "validation_from": "2026-11-27T00:00:00+00:00",
+    "validation_logloss": 0.6742986450515296,
+    "validation_baseline_logloss": 0.6742986450515296
    },
    "basketball": {
     "status": "baseline_better",
     "weight": 0.0,
     "settled_matches": 100,
     "required_matches": 100,
-    "trained_at": "2026-11-30T20:43:01.836899+00:00",
+    "trained_at": "2026-12-01T02:21:32.817515+00:00",
     "candidate_weight": 0.0,
     "train_matches": 76,
     "validation_matches": 24,
@@ -3319,21 +3327,21 @@
     "weight": 0.0,
     "settled_matches": 12,
     "required_matches": 100,
-    "trained_at": "2026-11-30T20:43:01.836899+00:00"
+    "trained_at": "2026-12-01T02:21:32.817515+00:00"
    },
    "esports:CS2": {
     "status": "collecting",
     "weight": 0.0,
     "settled_matches": 0,
     "required_matches": 100,
-    "trained_at": "2026-11-30T20:43:01.836899+00:00"
+    "trained_at": "2026-12-01T02:21:32.817515+00:00"
    },
    "esports:DOTA": {
     "status": "collecting",
     "weight": 0.0,
     "settled_matches": 0,
     "required_matches": 100,
-    "trained_at": "2026-11-30T20:43:01.836899+00:00"
+    "trained_at": "2026-12-01T02:21:32.817515+00:00"
    }
   },
   "source": {
@@ -3359,7 +3367,7 @@
   "quote_matches": 283
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-01T05:19:33.064821+03:00",
+  "last_poll": "2026-12-01T05:21:32.817515+03:00",
   "cursor": "594",
   "posts": [
    {
@@ -4172,7 +4180,7 @@
    "401892828": "in",
    "401892829": "in",
    "401892830": "pre",
-   "401910061": "in",
+   "401910061": "post",
    "401910062": "in",
    "401910063": "in",
    "401910064": "in",
