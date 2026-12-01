@@ -26626,14 +26626,816 @@
   "sport": "football",
   "div": "E2",
   "reason": "no_qualified_real_market",
-  "retry_at": 1796150546.557066
+  "retry_at": 1796151266.651689
  },
  "401936424": {
-  "status": "waiting_data",
-  "kickoff": "2026-12-01T22:00:00+03:00",
-  "sport": "football",
+  "id": "401936424",
   "div": "CDR",
+  "slug": "esp.copa_del_rey",
+  "kickoff": "2026-12-01T22:00:00+03:00",
+  "state": "pre",
+  "completed": false,
+  "status": "reviewed",
+  "detail": "Scheduled",
+  "home": {
+   "id": "2737",
+   "name": "Albacete",
+   "short": "Albacete",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2737.png",
+   "color": "BC0814",
+   "alt": "C60000",
+   "form": "WLWWW",
+   "score": "0",
+   "ru": "Альбасете"
+  },
+  "away": {
+   "id": "98",
+   "name": "Las Palmas",
+   "short": "Las Palmas",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/98.png",
+   "color": "ffff00",
+   "alt": "3366CC",
+   "form": "WWLWW",
+   "score": "0",
+   "ru": "Лас-Пальмас"
+  },
+  "odds": {
+   "H": 1.952,
+   "D": 3.75,
+   "A": 3.75,
+   "line": 2.5,
+   "over": 1.606,
+   "under": 2.3,
+   "spread_h": [
+    -0.5,
+    1.87
+   ],
+   "spread_a": [
+    0.5,
+    1.833
+   ]
+  },
+  "venue": "Carlos Belmonte",
+  "clock": "0'",
+  "goals": [],
+  "open": {
+   "H": 0.4922
+  },
+  "top": false,
+  "lam": [
+   1.7923521082140945,
+   1.2523420744614655
+  ],
+  "probs": {
+   "H": 0.4922485673245461,
+   "D": 0.2488064596630934,
+   "A": 0.25894497301236047,
+   "1X": 0.7410550269876399,
+   "12": 0.7511935403369071,
+   "X2": 0.5077514326754541,
+   "BTTS_Y": 0.603757560825304,
+   "BTTS_N": 0.3962424391746967,
+   "O15": 0.8159775545443716,
+   "U15": 0.18402244545562893,
+   "O25": 0.586747056683158,
+   "U25": 0.4132529433168425,
+   "O35": 0.3627784005202855,
+   "U35": 0.6372215994797146,
+   "H_O05": 0.8334315772428339,
+   "H_O15": 0.5348823135521297,
+   "A_O05": 0.7141654064061415,
+   "A_O15": 0.3562027185119571,
+   "H-1.5": 0.2763452822151839,
+   "A+1.5": 0.7236547177848162,
+   "A-1.5": 0.11066611715100434,
+   "H+1.5": 0.889333882848996,
+   "H-2.5": 0.12395217921841627,
+   "A-2.5": 0.03626754624312423,
+   "H+2.5": 0.9637324537568763,
+   "A+2.5": 0.8760478207815839,
+   "O45": 0.19229938439009547,
+   "U45": 0.8077006156099042,
+   "H_O25": 0.26732961246123,
+   "A_O25": 0.13205685094335484,
+   "H&O15": 0.4154624196217321,
+   "A&O15": 0.20786925243587476,
+   "H&BTTS": 0.26257455090701604,
+   "A&BTTS": 0.14853712743152306,
+   "1X&U35": 0.4663060141041526,
+   "X2&U35": 0.34249521920340925,
+   "BTTS&O25": 0.4883385041737852,
+   "HT_H": 0.37248869930940987,
+   "HT_D": 0.40185066357588867,
+   "HT_A": 0.22566063711470125,
+   "HT_O05": 0.7366825083547796,
+   "HT_U05": 0.2633174916452211,
+   "HT_O15": 0.4070447150936945,
+   "HT_U15": 0.5929552849063053
+  },
+  "scores": [
+   [
+    "1:1",
+    0.11541905665151816
+   ],
+   [
+    "2:1",
+    0.09577388403584747
+   ],
+   [
+    "1:0",
+    0.07678614770281403
+   ]
+  ],
+  "main": {
+   "key": "H",
+   "label": "П1",
+   "p": 0.4922,
+   "odds": 1.95,
+   "est": false,
+   "stake": 0.5,
+   "strategy": "external_trial",
+   "selection_mode": "external_fallback",
+   "trial_expires_at": null,
+   "probability_origin": "baseline_model",
+   "model_edge": -0.04012,
+   "source_count": 29,
+   "source_refs": [
+    {
+     "author": "/predictors/georgii-domnikov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-albacete-balompie-las-palmas",
+     "published_at": "2026-11-30T10:52:00+00:00",
+     "observed_at": "2026-11-30T20:31:01.502645+00:00",
+     "odds": 2.2,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/velikii-mag",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-albacete-balompie-las-palmas",
+     "published_at": "2026-11-30T13:16:00+00:00",
+     "observed_at": "2026-11-30T20:31:01.502645+00:00",
+     "odds": 2.16,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/cupapi-muniania",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-albacete-balompie-las-palmas",
+     "published_at": "2026-11-30T16:33:00+00:00",
+     "observed_at": "2026-11-30T16:37:54.223071+00:00",
+     "odds": 2.16,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/artem-lasin",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-albacete-balompie-las-palmas",
+     "published_at": "2026-11-30T17:39:00+00:00",
+     "observed_at": "2026-11-30T17:40:44.626548+00:00",
+     "odds": 2.16,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/evgenii-kiryuxin",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-albacete-balompie-las-palmas",
+     "published_at": "2026-11-30T17:41:00+00:00",
+     "observed_at": "2026-11-30T20:31:01.502645+00:00",
+     "odds": 2.16,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/ameliya-mixailova",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-albacete-balompie-las-palmas",
+     "published_at": "2026-11-30T17:55:00+00:00",
+     "observed_at": "2026-11-30T18:00:48.220902+00:00",
+     "odds": 2.16,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/ilyukha-murzaleev",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-albacete-balompie-las-palmas",
+     "published_at": "2026-11-30T18:35:00+00:00",
+     "observed_at": "2026-11-30T18:46:04.320013+00:00",
+     "odds": 2.16,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/mr-xx-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-albacete-balompie-las-palmas",
+     "published_at": "2026-11-30T19:46:00+00:00",
+     "observed_at": "2026-11-30T19:50:14.724332+00:00",
+     "odds": 2.16,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/novyi-profi-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-albacete-balompie-las-palmas",
+     "published_at": "2026-11-30T20:57:00+00:00",
+     "observed_at": "2026-12-01T03:15:33.302585+00:00",
+     "odds": 2.16,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/stepa-2",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-albacete-balompie-las-palmas",
+     "published_at": "2026-11-30T23:16:00+00:00",
+     "observed_at": "2026-11-30T23:22:04.015134+00:00",
+     "odds": 2.16,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/aleksandr-saulov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-albacete-balompie-las-palmas",
+     "published_at": "2026-11-30T23:36:00+00:00",
+     "observed_at": "2026-11-30T23:42:04.659882+00:00",
+     "odds": 2.16,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/viktor-denisov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-albacete-balompie-las-palmas",
+     "published_at": "2026-11-30T23:49:00+00:00",
+     "observed_at": "2026-12-01T00:03:30.967061+00:00",
+     "odds": 2.16,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/marat-maratov-10",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-albacete-balompie-las-palmas",
+     "published_at": "2026-12-01T00:14:00+00:00",
+     "observed_at": "2026-12-01T00:25:31.419589+00:00",
+     "odds": 2.16,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/viktor-kirov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-albacete-balompie-las-palmas",
+     "published_at": "2026-12-01T02:16:00+00:00",
+     "observed_at": "2026-12-01T02:31:33.472315+00:00",
+     "odds": 2.16,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/yurii-mititel",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-albacete-balompie-las-palmas",
+     "published_at": "2026-12-01T02:39:00+00:00",
+     "observed_at": "2026-12-01T02:53:33.380140+00:00",
+     "odds": 2.16,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/aleksandr-suslebin",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-albacete-balompie-las-palmas",
+     "published_at": "2026-12-01T03:50:00+00:00",
+     "observed_at": "2026-12-01T03:55:33.369036+00:00",
+     "odds": 2.11,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/anton-ivannikov-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-albacete-balompie-las-palmas",
+     "published_at": "2026-12-01T04:11:00+00:00",
+     "observed_at": "2026-12-01T04:17:33.788883+00:00",
+     "odds": 2.11,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/anton-salixov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-albacete-balompie-las-palmas",
+     "published_at": "2026-12-01T05:17:00+00:00",
+     "observed_at": "2026-12-01T05:21:47.619680+00:00",
+     "odds": 2.09,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/vadim-fairuzov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-albacete-balompie-las-palmas",
+     "published_at": "2026-12-01T06:25:00+00:00",
+     "observed_at": "2026-12-01T06:27:31.171508+00:00",
+     "odds": 2.09,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/vdadimir",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-albacete-balompie-las-palmas",
+     "published_at": "2026-12-01T06:38:00+00:00",
+     "observed_at": "2026-12-01T06:47:34.517577+00:00",
+     "odds": 2.09,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/plohish",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-albacete-balompie-las-palmas",
+     "published_at": "2026-12-01T10:36:00+00:00",
+     "observed_at": "2026-12-01T10:36:56.374864+00:00",
+     "odds": 2.09,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/roman-grigorev-7",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-albacete-balompie-las-palmas",
+     "published_at": "2026-12-01T11:43:00+00:00",
+     "observed_at": "2026-12-01T11:47:01.074851+00:00",
+     "odds": 2.09,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/andrei-cepelev-2",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-albacete-balompie-las-palmas",
+     "published_at": "2026-12-01T13:04:00+00:00",
+     "observed_at": "2026-12-01T13:10:52.868146+00:00",
+     "odds": 2.09,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/misa-vinters",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-albacete-balompie-las-palmas",
+     "published_at": "2026-12-01T13:05:00+00:00",
+     "observed_at": "2026-12-01T13:10:52.868146+00:00",
+     "odds": 2.09,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/sergey-stepanov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-albacete-balompie-las-palmas",
+     "published_at": "2026-12-01T14:36:00+00:00",
+     "observed_at": "2026-12-01T14:36:21.599542+00:00",
+     "odds": 2.09,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/aleksey-alekseevich-6",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-albacete-balompie-las-palmas",
+     "published_at": "2026-12-01T16:04:00+00:00",
+     "observed_at": "2026-12-01T17:46:04.994762+00:00",
+     "odds": 2.09,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/luchshiyvsvoem-dele",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-albacete-balompie-las-palmas",
+     "published_at": "2026-12-01T16:50:00+00:00",
+     "observed_at": "2026-12-01T17:46:04.994762+00:00",
+     "odds": 2.09,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/yuriy-plyatsko",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-albacete-balompie-las-palmas",
+     "published_at": "2026-12-01T17:14:00+00:00",
+     "observed_at": "2026-12-01T17:24:04.786259+00:00",
+     "odds": 2.09,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/andrei-matveenko",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/01-12-2026-albacete-balompie-las-palmas",
+     "published_at": "2026-12-01T18:05:00+00:00",
+     "observed_at": "2026-12-01T18:06:26.330320+00:00",
+     "odds": 2.02,
+     "price_kind": "author_recorded"
+    }
+   ]
+  },
+  "bold": {},
+  "value": null,
+  "odds_src": "DraftKings",
+  "model_w": 0.0,
+  "learned_n": 1658,
+  "stavka_signal": {
+   "status": "baseline_better",
+   "weight": 0.0,
+   "authors": 51,
+   "votes": {
+    "H": 29.313315726921484,
+    "D": 3.9654571731126333,
+    "A": 2.0,
+    "O25": 14.051869975066635,
+    "U25": 1.9763548628578438
+   },
+   "source": "https://stavka.tv",
+   "snapshot": "CDR|401936424"
+  },
+  "research": {
+   "articles": [],
+   "dossier": {
+    "observed_at": "2026-12-01T18:38:51.186580+00:00",
+    "kickoff": "2026-12-01T19:00:00+00:00",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.copa_del_rey/summary?event=401936424",
+    "status": "available",
+    "facts": {
+     "last5": {
+      "2737": [
+       {
+        "res": "W",
+        "gf": 3,
+        "ga": 1,
+        "opp": "Leganés",
+        "home": false,
+        "date": "2026-11-07"
+       },
+       {
+        "res": "W",
+        "gf": 3,
+        "ga": 0,
+        "opp": "CS Puertollano",
+        "home": false,
+        "date": "2026-11-12"
+       },
+       {
+        "res": "W",
+        "gf": 1,
+        "ga": 0,
+        "opp": "RC Celta Fortuna",
+        "home": true,
+        "date": "2026-11-16"
+       },
+       {
+        "res": "L",
+        "gf": 0,
+        "ga": 1,
+        "opp": "Burgos",
+        "home": false,
+        "date": "2026-11-22"
+       },
+       {
+        "res": "W",
+        "gf": 4,
+        "ga": 0,
+        "opp": "Tenerife",
+        "home": true,
+        "date": "2026-11-28"
+       }
+      ],
+      "98": [
+       {
+        "res": "W",
+        "gf": 3,
+        "ga": 2,
+        "opp": "Real Oviedo",
+        "home": false,
+        "date": "2026-11-02"
+       },
+       {
+        "res": "W",
+        "gf": 2,
+        "ga": 0,
+        "opp": "Eldense",
+        "home": true,
+        "date": "2026-11-09"
+       },
+       {
+        "res": "L",
+        "gf": 0,
+        "ga": 1,
+        "opp": "Granada",
+        "home": false,
+        "date": "2026-11-15"
+       },
+       {
+        "res": "W",
+        "gf": 2,
+        "ga": 0,
+        "opp": "Sporting Gijón",
+        "home": false,
+        "date": "2026-11-22"
+       },
+       {
+        "res": "W",
+        "gf": 4,
+        "ga": 1,
+        "opp": "FC Andorra",
+        "home": true,
+        "date": "2026-11-28"
+       }
+      ]
+     },
+     "h2h": [
+      {
+       "date": "2026-08-16",
+       "home_id": "98",
+       "hs": "2",
+       "as": "1"
+      },
+      {
+       "date": "2026-03-16",
+       "home_id": "2737",
+       "hs": "2",
+       "as": "1"
+      },
+      {
+       "date": "2025-11-21",
+       "home_id": "98",
+       "hs": "2",
+       "as": "1"
+      },
+      {
+       "date": "2023-04-03",
+       "home_id": "2737",
+       "hs": "1",
+       "as": "2"
+      },
+      {
+       "date": "2022-12-11",
+       "home_id": "98",
+       "hs": "1",
+       "as": "2"
+      }
+     ],
+     "lineups": {
+      "2737": {
+       "formation": "4-4-2",
+       "starters": [
+        "Carlos Marín",
+        "Antonio Velilla",
+        "Pepe Sanchez",
+        "Lorenzo Aguado",
+        "Daniel Bernabeu",
+        "Agustín Albarracín",
+        "Munir El Haddadi",
+        "Javi Villar",
+        "Miguel Scott Belem Escribano",
+        "Mario Soberón",
+        "Álex Rubio"
+       ]
+      },
+      "98": {
+       "formation": "4-4-2",
+       "starters": [
+        "Adri Suárez",
+        "Giovanni Bonfanti",
+        "Álex Suárez",
+        "Adrián Rodríguez Del Rosario",
+        "Andrés Rodríguez",
+        "Mateo Acimovic",
+        "Iñaki González",
+        "Iván Medina",
+        "Elias Romero",
+        "Jeremía Recoba",
+        "Jefté"
+       ]
+      }
+     },
+     "leaders": {
+      "2737": [
+       [
+        "Goals",
+        "Roberto González",
+        "Matches: 1, Goals: 1"
+       ],
+       [
+        "Assists",
+        "Agustín Albarracín",
+        "Matches: 1, Assists: 1"
+       ],
+       [
+        "Total Shots",
+        "",
+        ""
+       ]
+      ],
+      "98": [
+       [
+        "Goals",
+        "Kirian Rodríguez",
+        "Matches: 1, Goals: 2"
+       ],
+       [
+        "Assists",
+        "Andrés Rodríguez",
+        "Matches: 1, Assists: 1"
+       ],
+       [
+        "Total Shots",
+        "",
+        ""
+       ]
+      ]
+     },
+     "venue": "Carlos Belmonte",
+     "city": "Albacete"
+    }
+   }
+  },
+  "msg_id": 10598,
+  "btn": 2
+ },
+ "401880718": {
+  "status": "waiting_data",
+  "kickoff": "2026-12-01T22:45:00+03:00",
+  "sport": "football",
+  "div": "E2",
   "reason": "no_qualified_real_market",
-  "retry_at": 1796150546.557066
+  "retry_at": 1796151266.651689
+ },
+ "401880717": {
+  "status": "waiting_data",
+  "kickoff": "2026-12-01T22:45:00+03:00",
+  "sport": "football",
+  "div": "E2",
+  "reason": "no_qualified_real_market",
+  "retry_at": 1796151266.651689
+ },
+ "401880716": {
+  "status": "waiting_data",
+  "kickoff": "2026-12-01T22:45:00+03:00",
+  "sport": "football",
+  "div": "E2",
+  "reason": "no_qualified_real_market",
+  "retry_at": 1796151266.651689
+ },
+ "401880715": {
+  "status": "waiting_data",
+  "kickoff": "2026-12-01T22:45:00+03:00",
+  "sport": "football",
+  "div": "E2",
+  "reason": "no_qualified_real_market",
+  "retry_at": 1796151266.651689
+ },
+ "401880714": {
+  "status": "waiting_data",
+  "kickoff": "2026-12-01T22:45:00+03:00",
+  "sport": "football",
+  "div": "E2",
+  "reason": "no_qualified_real_market",
+  "retry_at": 1796151266.651689
+ },
+ "401880713": {
+  "status": "waiting_data",
+  "kickoff": "2026-12-01T22:45:00+03:00",
+  "sport": "football",
+  "div": "E2",
+  "reason": "edge_below_minimum",
+  "retry_at": 1796151266.651689
+ },
+ "401880711": {
+  "status": "waiting_data",
+  "kickoff": "2026-12-01T22:45:00+03:00",
+  "sport": "football",
+  "div": "E2",
+  "reason": "no_qualified_real_market",
+  "retry_at": 1796151266.651689
+ },
+ "401880710": {
+  "status": "waiting_data",
+  "kickoff": "2026-12-01T22:45:00+03:00",
+  "sport": "football",
+  "div": "E2",
+  "reason": "edge_below_minimum",
+  "retry_at": 1796151266.651689
+ },
+ "401880709": {
+  "status": "waiting_data",
+  "kickoff": "2026-12-01T22:45:00+03:00",
+  "sport": "football",
+  "div": "E2",
+  "reason": "no_qualified_real_market",
+  "retry_at": 1796151266.651689
+ },
+ "401880708": {
+  "status": "waiting_data",
+  "kickoff": "2026-12-01T22:45:00+03:00",
+  "sport": "football",
+  "div": "E2",
+  "reason": "edge_below_minimum",
+  "retry_at": 1796151266.651689
+ },
+ "401881240": {
+  "status": "waiting_data",
+  "kickoff": "2026-12-01T22:45:00+03:00",
+  "sport": "football",
+  "div": "E3",
+  "reason": "no_qualified_real_market",
+  "retry_at": 1796151266.651689
+ },
+ "401881239": {
+  "status": "waiting_data",
+  "kickoff": "2026-12-01T22:45:00+03:00",
+  "sport": "football",
+  "div": "E3",
+  "reason": "no_qualified_real_market",
+  "retry_at": 1796151266.651689
+ },
+ "401881238": {
+  "status": "waiting_data",
+  "kickoff": "2026-12-01T22:45:00+03:00",
+  "sport": "football",
+  "div": "E3",
+  "reason": "no_qualified_real_market",
+  "retry_at": 1796151266.651689
+ },
+ "401881237": {
+  "status": "waiting_data",
+  "kickoff": "2026-12-01T22:45:00+03:00",
+  "sport": "football",
+  "div": "E3",
+  "reason": "edge_below_minimum",
+  "retry_at": 1796151266.651689
+ },
+ "401881236": {
+  "status": "waiting_data",
+  "kickoff": "2026-12-01T22:45:00+03:00",
+  "sport": "football",
+  "div": "E3",
+  "reason": "no_qualified_real_market",
+  "retry_at": 1796151266.651689
+ },
+ "401881235": {
+  "status": "waiting_data",
+  "kickoff": "2026-12-01T22:45:00+03:00",
+  "sport": "football",
+  "div": "E3",
+  "reason": "no_qualified_real_market",
+  "retry_at": 1796151266.651689
+ },
+ "401881234": {
+  "status": "waiting_data",
+  "kickoff": "2026-12-01T22:45:00+03:00",
+  "sport": "football",
+  "div": "E3",
+  "reason": "edge_below_minimum",
+  "retry_at": 1796151266.651689
+ },
+ "401881233": {
+  "status": "waiting_data",
+  "kickoff": "2026-12-01T22:45:00+03:00",
+  "sport": "football",
+  "div": "E3",
+  "reason": "no_qualified_real_market",
+  "retry_at": 1796151266.651689
+ },
+ "401881232": {
+  "status": "waiting_data",
+  "kickoff": "2026-12-01T22:45:00+03:00",
+  "sport": "football",
+  "div": "E3",
+  "reason": "edge_below_minimum",
+  "retry_at": 1796151266.651689
+ },
+ "401881231": {
+  "status": "waiting_data",
+  "kickoff": "2026-12-01T22:45:00+03:00",
+  "sport": "football",
+  "div": "E3",
+  "reason": "no_qualified_real_market",
+  "retry_at": 1796151266.651689
+ },
+ "401881229": {
+  "status": "waiting_data",
+  "kickoff": "2026-12-01T22:45:00+03:00",
+  "sport": "football",
+  "div": "E3",
+  "reason": "no_qualified_real_market",
+  "retry_at": 1796151266.651689
+ },
+ "401878525": {
+  "status": "waiting_data",
+  "kickoff": "2026-12-01T22:45:00+03:00",
+  "sport": "football",
+  "div": "SC1",
+  "reason": "edge_below_minimum",
+  "retry_at": 1796151266.651689
+ },
+ "401932935": {
+  "status": "waiting_data",
+  "kickoff": "2026-12-01T22:45:00+03:00",
+  "sport": "football",
+  "div": "DFB",
+  "reason": "no_qualified_real_market",
+  "retry_at": 1796151266.651689
+ },
+ "401932915": {
+  "status": "waiting_data",
+  "kickoff": "2026-12-01T22:45:00+03:00",
+  "sport": "football",
+  "div": "DFB",
+  "reason": "edge_below_minimum",
+  "retry_at": 1796151266.651689
  }
 }
