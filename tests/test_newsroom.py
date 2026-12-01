@@ -53,15 +53,13 @@ class NewsDeskTests(unittest.TestCase):
   state={};result={'message_id':42}
   with patch.dict(os.environ,{'TELEGRAM_TOKEN':'test'}),patch.object(dzen.telegram,'_call',return_value=result) as api:
    dzen.post_news(b'png','⚽ Новость\n\nПервый абзац.\n\n👇 Продолжение — в ответе\n\n#футбол',7,state=state,continuation='Последний абзац не теряется.')
-  self.assertEqual(api.call_count,2);self.assertEqual(api.call_args.kwargs['reply_to_message_id'],42)
-  self.assertIn('Последний абзац',api.call_args.kwargs['text']);self.assertNotIn('reply_markup',api.call_args.kwargs)
-  self.assertEqual(state['dz_continuations'],{})
- def test_failed_mirror_continuation_is_retryable(self):
+  self.assertEqual(api.call_count,1);self.assertNotIn('reply_to_message_id',api.call_args.kwargs)
+  self.assertIn('Последний абзац',api.call_args.kwargs['caption']);self.assertNotIn('reply_markup',api.call_args.kwargs)
+  self.assertFalse(state.get('dz_continuations'))
+ def test_legacy_continuations_are_retained_without_new_reply_posts(self):
   state={'dz_continuations':{'7':{'message_id':42,'text':'Полный абзац.','tag':''}}}
-  with patch.object(dzen.telegram,'_call',side_effect=RuntimeError()):dzen.flush_continuations(state)
-  self.assertIn('7',state['dz_continuations'])
-  with patch.object(dzen.telegram,'_call',return_value={}):dzen.flush_continuations(state)
-  self.assertEqual(state['dz_continuations'],{})
+  with patch.object(dzen.telegram,'_call') as api:dzen.flush_continuations(state)
+  api.assert_not_called();self.assertIn('7',state['dz_legacy_continuations'])
 
 class EditorialRegressionTests(unittest.TestCase):
  def test_no_invented_first_names_inflation(self):
@@ -118,13 +116,16 @@ class NewsPublicationIntegrationTests(unittest.TestCase):
   self.assertEqual(state['newsroom']['checks'][0]['status'],'unsupported_name')
 
 class CaptionRightsTests(unittest.TestCase):
- def test_mirror_photo_itself_retains_licence_when_body_has_continuation(self):
+ def test_mirror_moves_licence_onto_image_and_sends_one_complete_caption(self):
+  from image_fixture import JPEG
   attribution='Фото: Автор · CC BY 4.0\nhttps://commons.wikimedia.org/wiki/File:a.jpg\nhttps://creativecommons.org/licenses/by/4.0/'
   caption='⚽ <b>Команда выиграла матч</b>\n\n'+('Завершённое предложение о матче. '*18)+'\n\n#футбол'
   with patch.dict(os.environ,{'TELEGRAM_TOKEN':'test'}),patch.object(dzen.telegram,'_call',return_value={'message_id':9}) as api:
-   dzen.post_news(b'png',caption,77,state={},continuation='Последний абзац.',attribution=attribution)
-  photo=api.call_args_list[0].kwargs['caption'];self.assertIn(attribution,photo);self.assertLessEqual(len(photo),1024)
-  self.assertIn('Завершённое предложение',photo);self.assertNotIn('reply_markup',api.call_args_list[0].kwargs)
+   dzen.post_news(JPEG,caption,77,state={},continuation='Последний абзац.',attribution=attribution)
+  self.assertEqual(api.call_count,1)
+  photo=api.call_args.kwargs['caption'];self.assertNotIn('Фото:',photo);self.assertNotIn('creativecommons',photo)
+  self.assertIn('Последний абзац.',photo);self.assertNotIn('reply_markup',api.call_args.kwargs)
+  self.assertGreater(len(api.call_args.kwargs['files']['photo'][1]),len(JPEG))
  def test_language_editor_cannot_invent_new_numbers(self):
   draft={'title':'Команда победила в матче','text':'Команда выиграла со счётом 2:1. Затем футболисты поблагодарили зрителей на трибунах и отправились отдыхать.'}
   answer={'ready':True,'title':draft['title'],'text':draft['text'].replace('2:1','4:0')}
