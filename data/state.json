@@ -1704,7 +1704,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-01T23:50:20.670742+03:00",
+ "news_next": "2026-12-01T23:52:20.855653+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3426,7 +3426,7 @@
   "quote_matches": 300
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-01T23:48:20.670742+03:00",
+  "last_poll": "2026-12-01T23:50:20.855653+03:00",
   "cursor": "614",
   "posts": [
    {
@@ -75101,13 +75101,13 @@
   "usage_day": "2026-12-01",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 247,
-    "tokens": 244971,
-    "rate_limited": 52
+    "requests": 251,
+    "tokens": 248918,
+    "rate_limited": 53
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 208,
-    "tokens": 271616,
+    "requests": 211,
+    "tokens": 276002,
     "rate_limited": 27
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -75131,28 +75131,45 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1389
+    "tokens": 1530
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 662
+    "tokens": 751
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1694
+    "tokens": 1699
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1666
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 958
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1729
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/zaschitnik-fakela-kleyton-ob-epizode-s-rukoy-v-matche-so-spartakom-schitayu-ya-pravilno-sygral-2480921/",
-    "at": "2026-11-30T21:42:03.843858+00:00",
-    "status": "published",
-    "message_id": 10483
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/gendirektor-fakela-kondratov-napadayuschiy-nuzhen-sto-procentov-2480916/",
     "at": "2026-11-30T22:18:39.776678+00:00",
@@ -75740,6 +75757,14 @@
     "status": "published",
     "title": "На FiRe Major CS2 Buenos Aires 2027 выступят 20 европейских команд",
     "message_id": 10620
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/tashuev-glavnaya-problema-cska-v-tom-chto-igdisamov-prodolzhaet-iskat-shemu-2481279/",
+    "at": "2026-12-01T20:51:16.045893+00:00",
+    "status": "editor_rejected",
+    "title": "Ташуев: «Главная проблема ЦСКА в том, что Игдисамов продолжает искать схему»",
+    "review_reason": "Заголовок не подтверждён источником: в тексте нет прямой цитаты «Ташуев: Игдисамов тактически проиграл Семаку», а лишь фраза «Семак тактически переиграл своего коллегу». Поэтому заголовок не может считаться подтверждённым.",
+    "scores": null
    }
   ],
   "deferred": {
@@ -75760,7 +75785,13 @@
    "86eb62ff719a300bda49": "2026-12-02T00:08:20.670742+03:00",
    "14ead9ac4f2c4665d0b0": "2026-12-02T00:08:20.670742+03:00",
    "acf66652298f887083a1": "2026-12-02T00:08:20.670742+03:00",
-   "691d2a7cf1d3ccbe56c7": "2026-12-02T00:08:20.670742+03:00"
+   "691d2a7cf1d3ccbe56c7": "2026-12-02T00:08:20.670742+03:00",
+   "8678d212875920a31e0a": "2026-12-02T00:10:20.855653+03:00",
+   "f66d51e44f8c32fde97e": "2026-12-02T00:10:20.855653+03:00",
+   "ebc8bbb5292526b2804a": "2026-12-02T00:10:20.855653+03:00",
+   "0367bedcaba1a8cf1e8a": "2026-12-02T00:10:20.855653+03:00",
+   "ad773fa3809002a630f1": "2026-12-02T00:10:20.855653+03:00",
+   "7fb54b3cb34a86d0e9dc": "2026-12-02T00:10:20.855653+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
