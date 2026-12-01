@@ -91,6 +91,7 @@ def _commons_info(files: list[str], min_w: int = 600, min_h: int = 400) -> list[
                 continue
             out.append({"url": ii.get("thumburl") or ii.get("url"), "w": ii.get("width"), "h": ii.get("height"),
                         "title": p.get("title", ""),
+                        "description": _strip(meta.get("ImageDescription", {}).get("value", "")),
                         "author": _strip(meta.get("Artist", {}).get("value", "")),
                         "source_url": ii.get("descriptionurl", ""),
                         "captured_at": _strip(meta.get("DateTimeOriginal", {}).get("value", "")),
@@ -99,6 +100,13 @@ def _commons_info(files: list[str], min_w: int = 600, min_h: int = 400) -> list[
                         "license": _strip(meta.get("LicenseShortName", {}).get("value", "")),
                         "source": "Wikimedia Commons"})
     return out
+
+
+def sport_identity(description: str, sport: str) -> bool:
+    terms = {"football": r"football|soccer|футбол", "hockey": r"ice hockey|хокке|hockey player",
+             "basketball": r"basketball|баскетбол", "tennis": r"tennis|теннис",
+             "esports": r"esports|e-sports|киберспорт|counter.strike|dota|gamer"}
+    return bool(re.search(terms.get(sport, r"(?!)"), description, re.I))
 
 
 def _wikidata(q: str, sport: str) -> tuple[list[dict], str]:
@@ -117,11 +125,11 @@ def _wikidata(q: str, sport: str) -> tuple[list[dict], str]:
         e = ents.get(eid) or {}
         desc = " ".join(d.get("value", "") for d in e.get("descriptions", {}).values()).lower()
         label = " ".join(lb.get("value", "") for lb in e.get("labels", {}).values()).lower()
-        if not any(s in desc for s in SPORTY) or not all(w in label for w in words):
+        if not sport_identity(desc, sport) or not all(w in label for w in words):
             continue
         en = (e.get("labels", {}).get("en") or {}).get("value", "")
         files = _commons_files(e)
-        return (_commons_info(files, 250, 250) if files else []), en   # портрет может быть небольшим — карточка покажет его рамкой
+        return ([{**p, "identity_id": eid, "identity_description": desc, "identity_sport": sport} for p in _commons_info(files, 250, 250)] if files else []), en   # портрет может быть небольшим — карточка покажет его рамкой
     return [], ""
 
 

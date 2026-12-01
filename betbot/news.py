@@ -402,6 +402,10 @@ def run(state: dict, now: pd.Timestamp, brand: str) -> None:
             history=newsroom.history(state)
             if newsroom.duplicate(item['title'],item['body'],history):
                 newsroom.record(state,item,'duplicate_source');continue
+            from .news_checks import topic_limited
+            if topic_limited(item['title'],item['body'],history,now):
+                seen.remove(item['id']);newsroom.defer(state,item,now,60)
+                newsroom.record(state,item,'topic_cooldown');continue
             sources=newsroom.research(item,fresh,_article)
             item={**item,'body':'\n\n'.join('['+v['id']+'] '+v['title']+'\n'+v['text'] for v in sources)}
             tries += 1
