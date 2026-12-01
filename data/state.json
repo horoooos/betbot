@@ -1704,7 +1704,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-02T00:33:19.741122+03:00",
+ "news_next": "2026-12-02T00:37:19.448500+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3428,7 +3428,7 @@
   "quote_matches": 305
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-02T00:33:19.103845+03:00",
+  "last_poll": "2026-12-02T00:35:19.448500+03:00",
   "cursor": "615",
   "posts": [
    {
@@ -75566,8 +75566,13 @@
   "usage_day": "2026-12-02",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 1,
-    "tokens": 1742,
+    "requests": 5,
+    "tokens": 5699,
+    "rate_limited": 1
+   },
+   "GROQ_KEY/openai/gpt-oss-120b": {
+    "requests": 3,
+    "tokens": 4340,
     "rate_limited": 0
    }
   },
@@ -75576,16 +75581,45 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1742
+    "tokens": 1566
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 802
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1625
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1589
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 940
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1775
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rus_cup/news/gazizov-ocenil-vozmozhnoe-izmenenie-formata-kubka-regionalnye-komandy-hotyat-vstretitsya-s-top-klubami-rpl-2480867/",
-    "at": "2026-11-30T22:23:16.311828+00:00",
-    "status": "photo_unavailable",
-    "title": "Газизов оценил возможное изменение формата Кубка: «Региональные команды хотят встретиться с топ-клубами РПЛ»"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/grishin-nazval-agentskimi-vbrosami-informaciyu-pro-interes-k-kislyaku-so-storony-galatasaraya-2480862/",
     "at": "2026-11-30T22:25:16.959972+00:00",
@@ -76172,6 +76206,14 @@
     "at": "2026-12-01T21:32:15.518265+00:00",
     "status": "no_valid_draft",
     "title": "Букмекеры обновили расклады на победителя мейджора — Team Spirit вне двойки фаворитов"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/tashuev-glavnaya-problema-cska-v-tom-chto-igdisamov-prodolzhaet-iskat-shemu-2481279/",
+    "at": "2026-12-01T21:36:23.279802+00:00",
+    "status": "unverifiable_evidence",
+    "title": "Ташуев: «Главная проблема ЦСКА в том, что Игдисамов продолжает искать схему»",
+    "review_reason": "",
+    "scores": null
    }
   ],
   "deferred": {
@@ -76180,7 +76222,13 @@
    "d08355afc0086c7b0c9f": "2026-12-02T00:51:19.741122+03:00",
    "14ead9ac4f2c4665d0b0": "2026-12-02T00:51:19.741122+03:00",
    "acf66652298f887083a1": "2026-12-02T00:51:19.741122+03:00",
-   "691d2a7cf1d3ccbe56c7": "2026-12-02T00:51:19.741122+03:00"
+   "691d2a7cf1d3ccbe56c7": "2026-12-02T00:51:19.741122+03:00",
+   "2a85df32290de51496ec": "2026-12-02T00:55:19.448500+03:00",
+   "ebc8bbb5292526b2804a": "2026-12-02T00:55:19.448500+03:00",
+   "0367bedcaba1a8cf1e8a": "2026-12-02T00:55:19.448500+03:00",
+   "ad773fa3809002a630f1": "2026-12-02T00:55:19.448500+03:00",
+   "7fb54b3cb34a86d0e9dc": "2026-12-02T00:55:19.448500+03:00",
+   "f8fd72e38bc7f822569d": "2026-12-02T00:55:19.448500+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
