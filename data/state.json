@@ -506,7 +506,8 @@
   "v-dota-2-ustranili-oshibku-s-fortune-s-end",
   "https://www.sport-express.ru/football/rfpl/news/smorodskaya-ne-veryu-v-ovchinnikova-ne-vizhu-chto-dela-u-lokomotiva-nalazhivayutsya-2481185/",
   "https://www.sport-express.ru/football/rfpl/news/romancev-temu-rasshireniya-rpl-obychno-podnimayut-kluby-kotorye-ne-stavyat-pered-soboy-bolshih-zadach-2481082/",
-  "https://www.sport-express.ru/football/rfpl/news/mostovoy-ob-otnosheniyah-s-semakom-on-ne-ponimal-menya-a-ya-ego-2481167/"
+  "https://www.sport-express.ru/football/rfpl/news/mostovoy-ob-otnosheniyah-s-semakom-on-ne-ponimal-menya-a-ya-ego-2481167/",
+  "v-dota-2-poyavilas-vozmozhnost-sygrat-v-gta"
  ],
  "news_i": 1,
  "oddspapi": {
@@ -1712,7 +1713,7 @@
  "streak_day": {
   "2026-12-01": 1
  },
- "news_next": "2026-12-01T18:55:30.599253+03:00",
+ "news_next": "2026-12-01T18:57:31.681459+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3417,7 +3418,7 @@
   "quote_matches": 297
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-01T18:53:31.529636+03:00",
+  "last_poll": "2026-12-01T18:55:31.681459+03:00",
   "cursor": "605",
   "posts": [
    {
@@ -70476,19 +70477,19 @@
   "usage_day": "2026-12-01",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 178,
-    "tokens": 172748,
-    "rate_limited": 41
+    "requests": 189,
+    "tokens": 181291,
+    "rate_limited": 43
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 179,
-    "tokens": 233348,
-    "rate_limited": 19
+    "requests": 184,
+    "tokens": 237717,
+    "rate_limited": 21
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 21,
+    "requests": 22,
     "tokens": 2335,
-    "rate_limited": 19
+    "rate_limited": 20
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
     "requests": 26,
@@ -70496,8 +70497,8 @@
     "rate_limited": 0
    },
    "local_cpu/Qwen2.5-1.5B-Q4_K_M": {
-    "requests": 5,
-    "tokens": 8362,
+    "requests": 7,
+    "tokens": 11641,
     "rate_limited": 0
    }
   },
@@ -70506,13 +70507,24 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1620
+    "tokens": 1449
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 817
+    "tokens": 602
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1243
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
    },
    {
     "provider": "GROQ_KEY",
@@ -70520,10 +70532,22 @@
     "status": 429
    },
    {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-1.5B-Q4_K_M",
+    "status": 200,
+    "tokens": 1565
+   },
+   {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1671
+    "tokens": 369
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 952
    }
   ],
   "checks": [
@@ -71011,33 +71035,26 @@
     "status": "published",
     "title": "Мостовой об отношениях с Семаком: «Он не понимал меня, а я — его»",
     "message_id": 10567
+   },
+   {
+    "id": "betboom-premium-provel-zakrytyi-prosmotr-finala-blast-slam-ix-vmeste-s-travoman",
+    "at": "2026-12-01T15:56:18.823802+00:00",
+    "status": "paragraph_number_mismatch",
+    "title": "«BETBOOM ПРЕМИУМ» провел закрытый просмотр финала BLAST Slam IX вместе с ТраВоМаН",
+    "review_reason": "",
+    "scores": null
+   },
+   {
+    "id": "sh1ro-rasskazal-kak-proshla-podgotovka-team-spirit-k-pgl-major-singapore-2026",
+    "at": "2026-12-01T15:57:03.384459+00:00",
+    "status": "no_valid_draft",
+    "title": "Sh1ro рассказал, как прошла подготовка Team Spirit к PGL Major Singapore 2026"
    }
   ],
   "deferred": {
-   "f66d51e44f8c32fde97e": "2026-12-01T18:31:36.535386+03:00",
-   "b1465cc9075a36d18305": "2026-12-01T18:31:36.535386+03:00",
-   "3237b5f1b7394be1fedc": "2026-12-01T18:31:36.535386+03:00",
-   "f6f25632f7c8404f6daf": "2026-12-01T18:33:36.891967+03:00",
-   "9891e9d2b2f9221a554e": "2026-12-01T18:33:36.891967+03:00",
-   "7230b5b1ffe3d3b7c987": "2026-12-01T18:33:36.891967+03:00",
-   "73bb6d32e3a9bfe171a8": "2026-12-01T18:33:36.891967+03:00",
-   "3a78838fb91f86b0bff3": "2026-12-01T18:33:36.891967+03:00",
-   "341b9177762144ad11c8": "2026-12-01T18:33:36.891967+03:00",
-   "1202dc0e6119fad76a9d": "2026-12-01T18:37:36.660432+03:00",
-   "f3b2b997a8308ec0fab8": "2026-12-01T18:37:36.660432+03:00",
-   "6cec9f6ecfc1433cb093": "2026-12-01T18:37:36.660432+03:00",
-   "809b1c7df897430dde0e": "2026-12-01T18:37:36.660432+03:00",
-   "3315913eaa708a3df0c0": "2026-12-01T18:37:36.660432+03:00",
-   "809378f30482abfc2094": "2026-12-01T18:41:30.775327+03:00",
-   "a53cb1e1094118ca37ac": "2026-12-01T18:41:30.775327+03:00",
-   "82d00e26b07348ad8be4": "2026-12-01T18:41:30.775327+03:00",
-   "32e9f53a1b6d21d0131e": "2026-12-01T18:41:30.775327+03:00",
-   "4d73881534ae973fa5df": "2026-12-01T18:41:30.775327+03:00",
-   "7516fbe93ce42c6dd2c7": "2026-12-01T18:41:30.775327+03:00",
-   "4ef3f9b56887b85ad153": "2026-12-01T18:45:30.599253+03:00",
-   "901da9c97fcfa5e380fb": "2026-12-01T18:45:30.599253+03:00",
-   "f232fb328547bd69e8cf": "2026-12-01T18:45:30.599253+03:00",
-   "d4e5882485f3909d1873": "2026-12-01T18:45:30.599253+03:00"
+   "5b34374dbfa33832f35e": "2026-12-01T19:15:31.681459+03:00",
+   "ea7b6c7b3902b37a9771": "2026-12-01T19:15:31.681459+03:00",
+   "8b860a343a7eb2326f22": "2026-12-01T19:05:31.681459+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
