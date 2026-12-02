@@ -1716,7 +1716,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-02T17:48:03.943747+03:00",
+ "news_next": "2026-12-02T17:52:03.475968+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3466,7 +3466,7 @@
   "quote_matches": 334
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-02T17:48:03.357229+03:00",
+  "last_poll": "2026-12-02T17:50:03.475968+03:00",
   "cursor": "628",
   "posts": [
    {
@@ -81747,28 +81747,28 @@
   "usage_day": "2026-12-02",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 177,
+    "requests": 178,
     "tokens": 184270,
-    "rate_limited": 40
+    "rate_limited": 41
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 115,
+    "requests": 116,
     "tokens": 143499,
-    "rate_limited": 21
+    "rate_limited": 22
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 29,
+    "requests": 31,
     "tokens": 0,
-    "rate_limited": 29
+    "rate_limited": 31
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 45,
+    "requests": 47,
     "tokens": 111559,
-    "rate_limited": 3
+    "rate_limited": 5
    },
    "local_cpu/Qwen2.5-1.5B-Q4_K_M": {
-    "requests": 11,
-    "tokens": 10600,
+    "requests": 15,
+    "tokens": 15668,
     "rate_limited": 0
    }
   },
@@ -81777,12 +81777,6 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 429
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1710
    },
    {
     "provider": "GROQ_KEY",
@@ -81803,34 +81797,38 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-1.5B-Q4_K_M",
     "status": 200,
-    "tokens": 974
+    "tokens": 1616
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "provider": "local_cpu",
+    "model": "Qwen2.5-1.5B-Q4_K_M",
     "status": 200,
-    "tokens": 1162
+    "tokens": 692
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "provider": "local_cpu",
+    "model": "Qwen2.5-1.5B-Q4_K_M",
+    "status": 200,
+    "tokens": 1213
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 429
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-1.5B-Q4_K_M",
     "status": 200,
-    "tokens": 1845
+    "tokens": 1547
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/predstavitel-mironova-na-dannyy-moment-ni-odnogo-predlozheniya-po-nemu-ne-postupalo-2481124/",
-    "at": "2026-12-01T17:58:23.057478+00:00",
-    "status": "published",
-    "title": "Представитель Миронова: «На данный момент ни одного предложения по нему не поступало»",
-    "message_id": 10590
-   },
    {
     "id": "niko-o-falcons-na-blast-rivals-fall-2026-my-zametno-pribavili-po-sravneniyu-s",
     "at": "2026-12-01T18:25:42.761188+00:00",
@@ -82397,12 +82395,17 @@
     "title": "Кисляк — о возможном уходе из ЦСКА: «Сейчас мне нечего сказать»",
     "review_reason": "В заголовке нарушена пунктуация: использована закрывающая прямая цитата двойными угловыми скобками (\"), тогда как открывающая — одинарная («). Это является языковой ошибкой (несогласование знаков препинания).",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/v-akademii-zenita-proydet-otkrytaya-lekciya-andreya-talalaeva-2481447/",
+    "at": "2026-12-02T14:51:57.398826+00:00",
+    "status": "paragraph_number_mismatch",
+    "title": "В академии «Зенита» пройдет открытая лекция Андрея Талалаева",
+    "review_reason": "",
+    "scores": null
    }
   ],
   "deferred": {
-   "06be02ce851be109464d": "2026-12-02T17:49:34.632364+03:00",
-   "1025e93e2f5fd460abfd": "2026-12-02T17:49:34.632364+03:00",
-   "9ab022471b2697ec1a82": "2026-12-02T17:49:34.632364+03:00",
    "d6223ce1b3360d5fc798": "2026-12-02T17:54:04.875800+03:00",
    "6af9e9241a0630f2f7ce": "2026-12-02T17:54:04.875800+03:00",
    "3db109a793066a5a4851": "2026-12-02T17:54:04.875800+03:00",
@@ -82420,7 +82423,13 @@
    "7bb16f61f7a1ce90c184": "2026-12-02T18:06:03.943747+03:00",
    "0dd340a45896494bf6b8": "2026-12-02T18:06:03.943747+03:00",
    "8373313baf8b43582457": "2026-12-02T18:06:03.943747+03:00",
-   "6b941dd25e5b53ea3b02": "2026-12-02T18:06:03.943747+03:00"
+   "6b941dd25e5b53ea3b02": "2026-12-02T18:06:03.943747+03:00",
+   "acc369ea725299c63cd2": "2026-12-02T18:10:03.475968+03:00",
+   "06be02ce851be109464d": "2026-12-02T18:10:03.475968+03:00",
+   "1025e93e2f5fd460abfd": "2026-12-02T18:10:03.475968+03:00",
+   "9ab022471b2697ec1a82": "2026-12-02T18:10:03.475968+03:00",
+   "cec041e076498cec1c88": "2026-12-02T18:10:03.475968+03:00",
+   "dcc4bd32ae5bbf27d10c": "2026-12-02T18:10:03.475968+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
