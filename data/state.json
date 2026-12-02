@@ -1719,7 +1719,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-02T18:19:48.757660+03:00",
+ "news_next": "2026-12-02T18:23:48.177426+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3469,7 +3469,7 @@
   "quote_matches": 334
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-02T18:19:48.581919+03:00",
+  "last_poll": "2026-12-02T18:21:48.177426+03:00",
   "cursor": "628",
   "posts": [
    {
@@ -81757,46 +81757,100 @@
   "usage_day": "2026-12-02",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 188,
+    "requests": 189,
     "tokens": 189393,
-    "rate_limited": 47
+    "rate_limited": 48
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 125,
+    "requests": 126,
     "tokens": 148406,
-    "rate_limited": 28
+    "rate_limited": 29
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 42,
+    "requests": 44,
     "tokens": 0,
-    "rate_limited": 42
+    "rate_limited": 44
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 58,
+    "requests": 60,
     "tokens": 111559,
-    "rate_limited": 16
+    "rate_limited": 18
    },
    "local_cpu/Qwen2.5-1.5B-Q4_K_M": {
-    "requests": 46,
-    "tokens": 52071,
+    "requests": 52,
+    "tokens": 59972,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
     "provider": "local_cpu",
     "model": "Qwen2.5-1.5B-Q4_K_M",
     "status": 200,
-    "tokens": 1722
+    "tokens": 1979
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-1.5B-Q4_K_M",
+    "status": 200,
+    "tokens": 972
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-1.5B-Q4_K_M",
+    "status": 200,
+    "tokens": 1442
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-1.5B-Q4_K_M",
+    "status": 200,
+    "tokens": 1780
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-1.5B-Q4_K_M",
+    "status": 200,
+    "tokens": 496
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-1.5B-Q4_K_M",
+    "status": 200,
+    "tokens": 1232
    }
   ],
   "checks": [
-   {
-    "id": "bukmekery-obnovili-rasklady-na-pobeditelya-meidzhora-team-spirit-vne-dvoiki",
-    "at": "2026-12-01T21:32:15.518265+00:00",
-    "status": "no_valid_draft",
-    "title": "Букмекеры обновили расклады на победителя мейджора — Team Spirit вне двойки фаворитов"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/tashuev-glavnaya-problema-cska-v-tom-chto-igdisamov-prodolzhaet-iskat-shemu-2481279/",
     "at": "2026-12-01T21:36:23.279802+00:00",
@@ -82360,15 +82414,17 @@
     "at": "2026-12-02T15:19:08.800477+00:00",
     "status": "no_valid_draft",
     "title": "Семин назвал Семака лучшим тренером первой части сезона РПЛ"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/advokat-promesa-potrebovala-ego-polnogo-opravdaniya-po-dvum-ugolovnym-delam-2481592/",
+    "at": "2026-12-02T15:24:20.731739+00:00",
+    "status": "unverifiable_evidence",
+    "title": "Адвокат Промеса потребовала его полного оправдания по двум уголовным делам",
+    "review_reason": "",
+    "scores": null
    }
   ],
   "deferred": {
-   "d6223ce1b3360d5fc798": "2026-12-02T18:18:03.720527+03:00",
-   "6af9e9241a0630f2f7ce": "2026-12-02T18:18:03.720527+03:00",
-   "3db109a793066a5a4851": "2026-12-02T18:18:03.720527+03:00",
-   "578e4572e7326e356967": "2026-12-02T18:18:03.720527+03:00",
-   "5741b847062c535188ab": "2026-12-02T18:18:03.720527+03:00",
-   "ab9cd3c345132949fbfa": "2026-12-02T18:18:03.720527+03:00",
    "8e1ab9b210ae48b33e56": "2026-12-02T18:23:21.409486+03:00",
    "6cb66825e65bfb3bc197": "2026-12-02T18:27:24.566765+03:00",
    "a9ef37f39adf6d823584": "2026-12-02T18:27:24.566765+03:00",
@@ -82392,7 +82448,13 @@
    "cb11e3f2344fa38127da": "2026-12-02T18:37:48.757660+03:00",
    "ae2153e12790c9d13bf8": "2026-12-02T18:37:48.757660+03:00",
    "4c217c42878552fb708a": "2026-12-02T18:37:48.757660+03:00",
-   "a3e254c888e62b1185d0": "2026-12-02T18:27:48.757660+03:00"
+   "a3e254c888e62b1185d0": "2026-12-02T18:27:48.757660+03:00",
+   "ae3519011f358dcc1349": "2026-12-02T18:41:48.177426+03:00",
+   "d6223ce1b3360d5fc798": "2026-12-02T18:41:48.177426+03:00",
+   "6af9e9241a0630f2f7ce": "2026-12-02T18:41:48.177426+03:00",
+   "3db109a793066a5a4851": "2026-12-02T18:41:48.177426+03:00",
+   "578e4572e7326e356967": "2026-12-02T18:41:48.177426+03:00",
+   "5741b847062c535188ab": "2026-12-02T18:41:48.177426+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
