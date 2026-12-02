@@ -6094,27 +6094,1024 @@
   }
  },
  "NHL|401892838": {
-  "status": "waiting_data",
-  "kickoff": "2026-12-02T06:00:00+03:00",
-  "sport": "hockey",
+  "id": "401892838",
   "div": "NHL",
-  "reason": "no_qualified_real_market",
-  "retry_at": 1796179428.896289
+  "sport": "hockey",
+  "kickoff": "2026-12-02T06:00:00+03:00",
+  "state": "pre",
+  "completed": false,
+  "status": "reviewed",
+  "detail": "Tue, December 1st at 10:00 PM EST",
+  "clock": "0:00",
+  "period": 0,
+  "home": {
+   "id": "25",
+   "name": "Anaheim Ducks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ana.png",
+   "color": "fc4c02",
+   "score": "0",
+   "record": "12-15-1",
+   "periods": [],
+   "ru": "Анахайм"
+  },
+  "away": {
+   "id": "30",
+   "name": "Minnesota Wild",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/min.png",
+   "color": "124734",
+   "score": "0",
+   "record": "18-5-6",
+   "periods": [],
+   "ru": "Миннесота"
+  },
+  "odds": {
+   "H": 2.24,
+   "A": 1.676,
+   "line": 6.5,
+   "over": 1.952,
+   "under": 1.87,
+   "spread": 1.5,
+   "sp_h": 1.521,
+   "sp_a": 2.6
+  },
+  "probs": {
+   "HK_ML_H": 0.4279893004554671,
+   "HK_ML_A": 0.5720106995445329,
+   "HK_H": 0.3468834498782769,
+   "HK_D": 0.15597278957151958,
+   "HK_A": 0.49714376055020354,
+   "HK_O5.5": 0.645595474824565,
+   "HK_U5.5": 0.35440452517543475,
+   "HK_O6.5": 0.4892770931100686,
+   "HK_U6.5": 0.5107229068899316,
+   "HK_O7.5": 0.3417662133541352,
+   "HK_U7.5": 0.6582337866458647,
+   "HK_IT1O1.5": 0.8086632133066999,
+   "HK_IT1O2.5": 0.5885900965027334,
+   "HK_IT1O3.5": 0.3645787546966289,
+   "HK_IT2O1.5": 0.8693481312103442,
+   "HK_IT2O2.5": 0.6882908216879947,
+   "HK_IT2O3.5": 0.4739243208250709,
+   "HK_H-1.5": 0.21374525091917201,
+   "HK_A+1.5": 0.7862547490808278,
+   "HK_A-1.5": 0.34228330913591815,
+   "HK_H+1.5": 0.6577166908640818
+  },
+  "labels": {
+   "HK_ML_H": "П1 (с ОТ и буллитами)",
+   "HK_ML_A": "П2 (с ОТ и буллитами)",
+   "HK_H": "П1 в основное время",
+   "HK_D": "Ничья в основное время",
+   "HK_A": "П2 в основное время",
+   "HK_O5.5": "ТБ 5.5",
+   "HK_U5.5": "ТМ 5.5",
+   "HK_O6.5": "ТБ 6.5",
+   "HK_U6.5": "ТМ 6.5",
+   "HK_O7.5": "ТБ 7.5",
+   "HK_U7.5": "ТМ 7.5",
+   "HK_IT1O1.5": "ИТ1 больше 1.5",
+   "HK_IT1O2.5": "ИТ1 больше 2.5",
+   "HK_IT1O3.5": "ИТ1 больше 3.5",
+   "HK_IT2O1.5": "ИТ2 больше 1.5",
+   "HK_IT2O2.5": "ИТ2 больше 2.5",
+   "HK_IT2O3.5": "ИТ2 больше 3.5",
+   "HK_H-1.5": "Ф1 (−1.5)",
+   "HK_A+1.5": "Ф2 (+1.5)",
+   "HK_A-1.5": "Ф2 (−1.5)",
+   "HK_H+1.5": "Ф1 (+1.5)"
+  },
+  "real": {
+   "HK_ML_H": 2.24,
+   "HK_ML_A": 1.676,
+   "HK_O6.5": 1.952,
+   "HK_U6.5": 1.87
+  },
+  "center": "Ожидаемые голы 3.1 : 3.6",
+  "bar": [
+   0.4279893004554671,
+   0,
+   0.5720106995445329
+  ],
+  "model": {
+   "lh": 3.053685225973966,
+   "la": 3.5519112941937747
+  },
+  "stavka_signal": {
+   "status": "baseline_better",
+   "weight": 0.0,
+   "authors": 23,
+   "group": "hockey",
+   "snapshot": "NHL|401892838",
+   "source": "https://stavka.tv"
+  },
+  "research": {
+   "articles": [
+    {
+     "id": "23e2caa003694f3f9b798d64",
+     "kind": "context",
+     "provider": "livesport",
+     "source": "https://www.livesport.ru/tips/hockey/2026/12/02/anaheim-ducks-minnesota-wild/",
+     "sport": "hockey",
+     "div": "NHL",
+     "event_id": "401892838",
+     "kickoff": "2026-12-02T03:00:00+00:00",
+     "published_at": "2026-12-01T02:00:00+00:00",
+     "observed_at": "2026-12-01T02:38:02.629042+00:00",
+     "tables": [
+      [
+       [
+        "",
+        "Букмекер",
+        "1",
+        "x",
+        "2",
+        "Новым игрокам",
+        ""
+       ],
+       [
+        "",
+        "",
+        "3.10",
+        "4.40",
+        "2.00",
+        "Фрибет",
+        "15 000 ₽"
+       ],
+       [
+        "",
+        "",
+        "3.10",
+        "4.42",
+        "2.01",
+        "Фрибет",
+        "30 000 ₽"
+       ],
+       [
+        "",
+        "",
+        "3.10",
+        "4.40",
+        "2.00",
+        "Фрибет всем",
+        "10 000 ₽"
+       ]
+      ]
+     ]
+    },
+    {
+     "id": "e539174101d9667a97f3304c",
+     "kind": "context",
+     "provider": "metaratings",
+     "source": "https://metaratings.ru/prognozy/hokkey/anakhaym-daks-minnesota-uayld-prognoz-na-match-nkhl-2-dekabrya-2026-goda/",
+     "sport": "hockey",
+     "div": "NHL",
+     "event_id": "401892838",
+     "kickoff": "2026-12-02T03:00:00+00:00",
+     "published_at": "2026-12-01T12:28:52+00:00",
+     "observed_at": "2026-12-01T18:07:13.403660+00:00",
+     "tables": []
+    }
+   ],
+   "dossier": null
+  },
+  "main": {
+   "key": "HK_ML_A",
+   "label": "П2 (с ОТ и буллитами)",
+   "p": 0.572,
+   "odds": 1.68,
+   "est": false,
+   "stake": 0.5,
+   "strategy": "external_trial",
+   "selection_mode": "external_fallback",
+   "trial_expires_at": null,
+   "probability_origin": "baseline_model",
+   "model_edge": -0.03902,
+   "source_count": 13,
+   "source_refs": [
+    {
+     "author": "/predictors/aleksey-soldatov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/ice-hockey/02-12-2026-anaheim-ducks-minnesota-wild",
+     "published_at": "2026-12-01T03:00:00+00:00",
+     "observed_at": "2026-12-01T03:15:33.302585+00:00",
+     "odds": 1.62,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/tony-tonite",
+     "provider": null,
+     "source": "https://stavka.tv/matches/ice-hockey/02-12-2026-anaheim-ducks-minnesota-wild",
+     "published_at": "2026-12-01T04:11:00+00:00",
+     "observed_at": "2026-12-01T04:17:33.788883+00:00",
+     "odds": 1.62,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/vyacheslav-nezhdanov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/ice-hockey/02-12-2026-anaheim-ducks-minnesota-wild",
+     "published_at": "2026-12-01T04:13:00+00:00",
+     "observed_at": "2026-12-01T04:17:33.788883+00:00",
+     "odds": 1.62,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/spartakas-win-sukotnov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/ice-hockey/02-12-2026-anaheim-ducks-minnesota-wild",
+     "published_at": "2026-12-01T04:24:00+00:00",
+     "observed_at": "2026-12-01T04:39:33.331570+00:00",
+     "odds": 1.62,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/aleksandr-tkachenko-14",
+     "provider": null,
+     "source": "https://stavka.tv/matches/ice-hockey/02-12-2026-anaheim-ducks-minnesota-wild",
+     "published_at": "2026-12-01T16:07:00+00:00",
+     "observed_at": "2026-12-01T16:22:12.499961+00:00",
+     "odds": 1.62,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/yakob-fraumann",
+     "provider": null,
+     "source": "https://stavka.tv/matches/ice-hockey/02-12-2026-anaheim-ducks-minnesota-wild",
+     "published_at": "2026-12-01T19:55:00+00:00",
+     "observed_at": "2026-12-01T20:14:21.050675+00:00",
+     "odds": 1.63,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/artur-gatsenbiler-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/ice-hockey/02-12-2026-anaheim-ducks-minnesota-wild",
+     "published_at": "2026-12-01T20:34:00+00:00",
+     "observed_at": "2026-12-01T20:36:20.991259+00:00",
+     "odds": 1.63,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/kapitan-kryuk-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/ice-hockey/02-12-2026-anaheim-ducks-minnesota-wild",
+     "published_at": "2026-12-01T20:47:00+00:00",
+     "observed_at": "2026-12-01T20:58:20.333659+00:00",
+     "odds": 1.63,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/mshp",
+     "provider": null,
+     "source": "https://stavka.tv/matches/ice-hockey/02-12-2026-anaheim-ducks-minnesota-wild",
+     "published_at": "2026-12-01T22:22:00+00:00",
+     "observed_at": "2026-12-01T22:27:04.458052+00:00",
+     "odds": 1.63,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/rossoverde-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/ice-hockey/02-12-2026-anaheim-ducks-minnesota-wild",
+     "published_at": "2026-12-01T22:44:00+00:00",
+     "observed_at": "2026-12-01T22:47:04.594220+00:00",
+     "odds": 1.63,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/boss-nkvd",
+     "provider": null,
+     "source": "https://stavka.tv/matches/ice-hockey/02-12-2026-anaheim-ducks-minnesota-wild",
+     "published_at": "2026-12-01T23:55:00+00:00",
+     "observed_at": "2026-12-02T00:11:47.068161+00:00",
+     "odds": 1.63,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/ilia-poltoryxin",
+     "provider": null,
+     "source": "https://stavka.tv/matches/ice-hockey/02-12-2026-anaheim-ducks-minnesota-wild",
+     "published_at": "2026-12-02T01:17:00+00:00",
+     "observed_at": "2026-12-02T01:35:47.979407+00:00",
+     "odds": 1.65,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/ferdinant-garifullin",
+     "provider": null,
+     "source": "https://stavka.tv/matches/ice-hockey/02-12-2026-anaheim-ducks-minnesota-wild",
+     "published_at": "2026-12-02T02:32:00+00:00",
+     "observed_at": "2026-12-02T02:37:49.227403+00:00",
+     "odds": 1.65,
+     "price_kind": "author_recorded"
+    }
+   ]
+  },
+  "bold": {},
+  "open": {
+   "HK_ML_A": 0.572
+  },
+  "top": false,
+  "msg_id": 10666,
+  "btn": 2
  },
  "NHL|401892839": {
-  "status": "waiting_data",
-  "kickoff": "2026-12-02T06:00:00+03:00",
-  "sport": "hockey",
+  "id": "401892839",
   "div": "NHL",
-  "reason": "no_qualified_real_market",
-  "retry_at": 1796179428.896289
+  "sport": "hockey",
+  "kickoff": "2026-12-02T06:00:00+03:00",
+  "state": "pre",
+  "completed": false,
+  "status": "reviewed",
+  "detail": "Tue, December 1st at 10:00 PM EST",
+  "clock": "0:00",
+  "period": 0,
+  "home": {
+   "id": "8",
+   "name": "Los Angeles Kings",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/la.png",
+   "color": "121212",
+   "score": "0",
+   "record": "10-12-2",
+   "periods": [],
+   "ru": "Лос-Анджелес"
+  },
+  "away": {
+   "id": "37",
+   "name": "Vegas Golden Knights",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/vgk.png",
+   "color": "344043",
+   "score": "0",
+   "record": "16-7-5",
+   "periods": [],
+   "ru": "Вегас"
+  },
+  "odds": {
+   "H": 2.05,
+   "A": 1.8,
+   "line": 6.5,
+   "over": 2.2,
+   "under": 1.704,
+   "spread": 1.5,
+   "sp_h": 1.42,
+   "sp_a": 2.95
+  },
+  "probs": {
+   "HK_ML_H": 0.46754178786611106,
+   "HK_ML_A": 0.5324582121338891,
+   "HK_H": 0.38311188860093576,
+   "HK_D": 0.1623651908945679,
+   "HK_A": 0.4545229205044965,
+   "HK_O5.5": 0.5962933018645661,
+   "HK_U5.5": 0.40370669813543403,
+   "HK_O6.5": 0.43647483638195245,
+   "HK_U6.5": 0.5635251636180477,
+   "HK_O7.5": 0.2933250478246119,
+   "HK_U7.5": 0.7066749521753882,
+   "HK_IT1O1.5": 0.8037736030109173,
+   "HK_IT1O2.5": 0.5811692201930837,
+   "HK_IT1O3.5": 0.35707318698231905,
+   "HK_IT2O1.5": 0.8350932768447434,
+   "HK_IT2O2.5": 0.6301868838556234,
+   "HK_IT2O3.5": 0.40821763977833964,
+   "HK_H-1.5": 0.23969133980226828,
+   "HK_A+1.5": 0.7603086601977318,
+   "HK_A-1.5": 0.300193680882758,
+   "HK_H+1.5": 0.699806319117242
+  },
+  "labels": {
+   "HK_ML_H": "П1 (с ОТ и буллитами)",
+   "HK_ML_A": "П2 (с ОТ и буллитами)",
+   "HK_H": "П1 в основное время",
+   "HK_D": "Ничья в основное время",
+   "HK_A": "П2 в основное время",
+   "HK_O5.5": "ТБ 5.5",
+   "HK_U5.5": "ТМ 5.5",
+   "HK_O6.5": "ТБ 6.5",
+   "HK_U6.5": "ТМ 6.5",
+   "HK_O7.5": "ТБ 7.5",
+   "HK_U7.5": "ТМ 7.5",
+   "HK_IT1O1.5": "ИТ1 больше 1.5",
+   "HK_IT1O2.5": "ИТ1 больше 2.5",
+   "HK_IT1O3.5": "ИТ1 больше 3.5",
+   "HK_IT2O1.5": "ИТ2 больше 1.5",
+   "HK_IT2O2.5": "ИТ2 больше 2.5",
+   "HK_IT2O3.5": "ИТ2 больше 3.5",
+   "HK_H-1.5": "Ф1 (−1.5)",
+   "HK_A+1.5": "Ф2 (+1.5)",
+   "HK_A-1.5": "Ф2 (−1.5)",
+   "HK_H+1.5": "Ф1 (+1.5)"
+  },
+  "real": {
+   "HK_ML_H": 2.05,
+   "HK_ML_A": 1.8,
+   "HK_O6.5": 2.2,
+   "HK_U6.5": 1.704
+  },
+  "center": "Ожидаемые голы 3.0 : 3.2",
+  "bar": [
+   0.46754178786611106,
+   0,
+   0.5324582121338891
+  ],
+  "model": {
+   "lh": 3.0201027092195956,
+   "la": 3.249814329937521
+  },
+  "stavka_signal": {
+   "status": "baseline_better",
+   "weight": 0.0,
+   "authors": 29,
+   "group": "hockey",
+   "snapshot": "NHL|401892839",
+   "source": "https://stavka.tv"
+  },
+  "research": {
+   "articles": [
+    {
+     "id": "3d07f1873524d59a098d394e",
+     "kind": "context",
+     "provider": "vseprosport",
+     "source": "https://www.vseprosport.ru/news/2026/11/30/los-andzheles-vegas-prognoz-kf-1-77-i-stavki-na-match-nhl-2-dekabrja-2026-goda",
+     "sport": "hockey",
+     "div": "NHL",
+     "event_id": "401892839",
+     "kickoff": "2026-12-02T03:00:00+00:00",
+     "published_at": "2026-11-30T19:49:37+00:00",
+     "observed_at": "2026-11-30T21:04:25.100403+00:00",
+     "tables": []
+    },
+    {
+     "id": "2988ae1946123a586860eaad",
+     "kind": "context",
+     "provider": "metaratings",
+     "source": "https://metaratings.ru/prognozy/hokkey/los-andzheles-vegas-prognoz-na-match-nhl-2-dekabrya-2026-goda/",
+     "sport": "hockey",
+     "div": "NHL",
+     "event_id": "401892839",
+     "kickoff": "2026-12-02T03:00:00+00:00",
+     "published_at": "2026-12-01T13:50:00+00:00",
+     "observed_at": "2026-12-01T13:56:58.805594+00:00",
+     "tables": []
+    }
+   ],
+   "dossier": null
+  },
+  "main": {
+   "key": "HK_ML_A",
+   "label": "П2 (с ОТ и буллитами)",
+   "p": 0.5325,
+   "odds": 1.8,
+   "est": false,
+   "stake": 0.5,
+   "strategy": "external_trial",
+   "selection_mode": "external_fallback",
+   "trial_expires_at": null,
+   "probability_origin": "baseline_model",
+   "model_edge": -0.04158,
+   "source_count": 21,
+   "source_refs": [
+    {
+     "author": "/predictors/aleksey-soldatov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/ice-hockey/02-12-2026-los-angeles-kings-vegas-golden-knights",
+     "published_at": "2026-12-01T02:58:00+00:00",
+     "observed_at": "2026-12-01T03:15:33.302585+00:00",
+     "odds": 1.75,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/vyacheslav-nezhdanov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/ice-hockey/02-12-2026-los-angeles-kings-vegas-golden-knights",
+     "published_at": "2026-12-01T04:12:00+00:00",
+     "observed_at": "2026-12-01T04:17:33.788883+00:00",
+     "odds": 1.75,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/ilya-kurbatov-2",
+     "provider": null,
+     "source": "https://stavka.tv/matches/ice-hockey/02-12-2026-los-angeles-kings-vegas-golden-knights",
+     "published_at": "2026-12-01T07:01:00+00:00",
+     "observed_at": "2026-12-01T07:07:58.658680+00:00",
+     "odds": 1.75,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/attila-gunn",
+     "provider": null,
+     "source": "https://stavka.tv/matches/ice-hockey/02-12-2026-los-angeles-kings-vegas-golden-knights",
+     "published_at": "2026-12-01T11:00:00+00:00",
+     "observed_at": "2026-12-01T11:04:56.374597+00:00",
+     "odds": 1.75,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/andrei-malko-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/ice-hockey/02-12-2026-los-angeles-kings-vegas-golden-knights",
+     "published_at": "2026-12-01T12:15:00+00:00",
+     "observed_at": "2026-12-01T12:28:52.406733+00:00",
+     "odds": 1.8,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/sergey-evtyukhin",
+     "provider": null,
+     "source": "https://stavka.tv/matches/ice-hockey/02-12-2026-los-angeles-kings-vegas-golden-knights",
+     "published_at": "2026-12-01T12:16:00+00:00",
+     "observed_at": "2026-12-01T12:28:52.406733+00:00",
+     "odds": 1.8,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/yura-oleinikov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/ice-hockey/02-12-2026-los-angeles-kings-vegas-golden-knights",
+     "published_at": "2026-12-01T12:33:00+00:00",
+     "observed_at": "2026-12-01T17:03:55.218794+00:00",
+     "odds": 1.8,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/vyacheslav-shemyrev",
+     "provider": null,
+     "source": "https://stavka.tv/matches/ice-hockey/02-12-2026-los-angeles-kings-vegas-golden-knights",
+     "published_at": "2026-12-01T14:51:00+00:00",
+     "observed_at": "2026-12-01T14:58:21.052085+00:00",
+     "odds": 1.8,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/valerii-alatarcev",
+     "provider": null,
+     "source": "https://stavka.tv/matches/ice-hockey/02-12-2026-los-angeles-kings-vegas-golden-knights",
+     "published_at": "2026-12-01T15:31:00+00:00",
+     "observed_at": "2026-12-01T15:41:30.988960+00:00",
+     "odds": 1.8,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/aleksandr-tkachenko-14",
+     "provider": null,
+     "source": "https://stavka.tv/matches/ice-hockey/02-12-2026-los-angeles-kings-vegas-golden-knights",
+     "published_at": "2026-12-01T16:08:00+00:00",
+     "observed_at": "2026-12-01T16:22:12.499961+00:00",
+     "odds": 1.8,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/andrei-chernoshei-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/ice-hockey/02-12-2026-los-angeles-kings-vegas-golden-knights",
+     "published_at": "2026-12-01T18:22:00+00:00",
+     "observed_at": "2026-12-01T18:26:26.499863+00:00",
+     "odds": 1.8,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/artem-bloxin",
+     "provider": null,
+     "source": "https://stavka.tv/matches/ice-hockey/02-12-2026-los-angeles-kings-vegas-golden-knights",
+     "published_at": "2026-12-01T19:29:00+00:00",
+     "observed_at": "2026-12-01T19:30:52.830228+00:00",
+     "odds": 1.8,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/real-madrid-cf-real-madrid-cf",
+     "provider": null,
+     "source": "https://stavka.tv/matches/ice-hockey/02-12-2026-los-angeles-kings-vegas-golden-knights",
+     "published_at": "2026-12-01T20:50:00+00:00",
+     "observed_at": "2026-12-01T20:58:20.333659+00:00",
+     "odds": 1.8,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/stas8-saint",
+     "provider": null,
+     "source": "https://stavka.tv/matches/ice-hockey/02-12-2026-los-angeles-kings-vegas-golden-knights",
+     "published_at": "2026-12-01T21:39:00+00:00",
+     "observed_at": "2026-12-01T21:39:19.784173+00:00",
+     "odds": 1.8,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/skayz999",
+     "provider": null,
+     "source": "https://stavka.tv/matches/ice-hockey/02-12-2026-los-angeles-kings-vegas-golden-knights",
+     "published_at": "2026-12-01T21:55:00+00:00",
+     "observed_at": "2026-12-01T22:05:04.488316+00:00",
+     "odds": 1.8,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/rossoverde-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/ice-hockey/02-12-2026-los-angeles-kings-vegas-golden-knights",
+     "published_at": "2026-12-01T22:43:00+00:00",
+     "observed_at": "2026-12-01T22:47:04.594220+00:00",
+     "odds": 1.8,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/viktor-kurnaev",
+     "provider": null,
+     "source": "https://stavka.tv/matches/ice-hockey/02-12-2026-los-angeles-kings-vegas-golden-knights",
+     "published_at": "2026-12-01T23:01:00+00:00",
+     "observed_at": "2026-12-01T23:07:47.208176+00:00",
+     "odds": 1.8,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/sveta-8",
+     "provider": null,
+     "source": "https://stavka.tv/matches/ice-hockey/02-12-2026-los-angeles-kings-vegas-golden-knights",
+     "published_at": "2026-12-01T23:06:00+00:00",
+     "observed_at": "2026-12-01T23:07:47.208176+00:00",
+     "odds": 1.8,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/zeka-xacikov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/ice-hockey/02-12-2026-los-angeles-kings-vegas-golden-knights",
+     "published_at": "2026-12-01T23:40:00+00:00",
+     "observed_at": "2026-12-01T23:49:47.583755+00:00",
+     "odds": 1.8,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/ilia-poltoryxin",
+     "provider": null,
+     "source": "https://stavka.tv/matches/ice-hockey/02-12-2026-los-angeles-kings-vegas-golden-knights",
+     "published_at": "2026-12-02T01:23:00+00:00",
+     "observed_at": "2026-12-02T01:35:47.979407+00:00",
+     "odds": 1.8,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/vasiliy-shabalin",
+     "provider": null,
+     "source": "https://stavka.tv/matches/ice-hockey/02-12-2026-los-angeles-kings-vegas-golden-knights",
+     "published_at": "2026-12-02T01:34:00+00:00",
+     "observed_at": "2026-12-02T01:57:48.037788+00:00",
+     "odds": 1.8,
+     "price_kind": "author_recorded"
+    }
+   ]
+  },
+  "bold": {},
+  "open": {
+   "HK_ML_A": 0.5325
+  },
+  "top": false,
+  "msg_id": 10668,
+  "btn": 2
  },
  "NBA|401910075": {
-  "status": "waiting_data",
-  "kickoff": "2026-12-02T06:00:00+03:00",
-  "sport": "basketball",
+  "id": "401910075",
   "div": "NBA",
-  "reason": "edge_below_minimum",
-  "retry_at": 1796179428.896289
+  "sport": "basketball",
+  "kickoff": "2026-12-02T06:00:00+03:00",
+  "state": "pre",
+  "completed": false,
+  "status": "reviewed",
+  "detail": "Tue, December 1st at 10:00 PM EST",
+  "clock": "0.0",
+  "period": 0,
+  "home": {
+   "id": "9",
+   "name": "Golden State Warriors",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
+   "color": "fdb927",
+   "score": "0",
+   "record": "11-9",
+   "periods": [],
+   "ru": "Голден Стэйт"
+  },
+  "away": {
+   "id": "26",
+   "name": "Utah Jazz",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
+   "color": "4e008e",
+   "score": "0",
+   "record": "4-17",
+   "periods": [],
+   "ru": "Юта Джаз"
+  },
+  "odds": {
+   "H": 1.524,
+   "A": 2.6,
+   "line": 216.5,
+   "over": 1.893,
+   "under": 1.926,
+   "spread": -4.5,
+   "sp_h": 1.926,
+   "sp_a": 1.893
+  },
+  "probs": {
+   "BB_ML_H": 0.6461697666727237,
+   "BB_ML_A": 0.35383023332727626,
+   "BB_SPR_H": 0.5,
+   "BB_SPR_A": 0.5,
+   "BB_O209.5": 0.6597440535491568,
+   "BB_U209.5": 0.3402559464508432,
+   "BB_O216.5": 0.5,
+   "BB_U216.5": 0.5,
+   "BB_O223.5": 0.3402559464508432,
+   "BB_U223.5": 0.6597440535491568
+  },
+  "labels": {
+   "BB_ML_H": "П1 (с ОТ)",
+   "BB_ML_A": "П2 (с ОТ)",
+   "BB_SPR_H": "Ф1 (-4.5)",
+   "BB_SPR_A": "Ф2 (+4.5)",
+   "BB_O209.5": "ТБ 209.5",
+   "BB_U209.5": "ТМ 209.5",
+   "BB_O216.5": "ТБ 216.5",
+   "BB_U216.5": "ТМ 216.5",
+   "BB_O223.5": "ТБ 223.5",
+   "BB_U223.5": "ТМ 223.5"
+  },
+  "real": {
+   "BB_ML_H": 1.524,
+   "BB_ML_A": 2.6,
+   "BB_SPR_H": 1.926,
+   "BB_SPR_A": 1.893,
+   "BB_O216.5": 1.893,
+   "BB_U216.5": 1.926
+  },
+  "center": "Ожидаемый счёт 110 : 106",
+  "bar": [
+   0.6461697666727237,
+   0,
+   0.35383023332727626
+  ],
+  "model": {
+   "mu": 4.5,
+   "T": 216.5
+  },
+  "stavka_signal": {
+   "status": "baseline_better",
+   "weight": 0.0,
+   "authors": 47,
+   "group": "basketball",
+   "snapshot": "NBA|401910075",
+   "source": "https://stavka.tv"
+  },
+  "research": {
+   "articles": [],
+   "dossier": null
+  },
+  "main": {
+   "key": "BB_ML_H",
+   "label": "П1 (с ОТ)",
+   "p": 0.6462,
+   "odds": 1.52,
+   "est": false,
+   "stake": 0.5,
+   "strategy": "external_trial",
+   "selection_mode": "external_fallback",
+   "trial_expires_at": null,
+   "probability_origin": "baseline_model",
+   "model_edge": -0.01782,
+   "source_count": 25,
+   "source_refs": [
+    {
+     "author": "/predictors/tanay-basket",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/02-12-2026-golden-state-warriors-utah-jazz",
+     "published_at": "2026-12-01T05:58:00+00:00",
+     "observed_at": "2026-12-01T06:05:32.029147+00:00",
+     "odds": 1.56,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/sergey-evtyukhin",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/02-12-2026-golden-state-warriors-utah-jazz",
+     "published_at": "2026-12-01T06:21:00+00:00",
+     "observed_at": "2026-12-01T06:27:31.171508+00:00",
+     "odds": 1.56,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/nas-nedogonyat",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/02-12-2026-golden-state-warriors-utah-jazz",
+     "published_at": "2026-12-01T07:09:00+00:00",
+     "observed_at": "2026-12-01T07:27:58.865811+00:00",
+     "odds": 1.58,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/pavel-sirokostup",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/02-12-2026-golden-state-warriors-utah-jazz",
+     "published_at": "2026-12-01T07:42:00+00:00",
+     "observed_at": "2026-12-01T07:49:58.662319+00:00",
+     "odds": 1.57,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/sergei-picuzkin",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/02-12-2026-golden-state-warriors-utah-jazz",
+     "published_at": "2026-12-01T08:34:00+00:00",
+     "observed_at": "2026-12-01T08:51:47.823635+00:00",
+     "odds": 1.57,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/ruslan-babaev-5",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/02-12-2026-golden-state-warriors-utah-jazz",
+     "published_at": "2026-12-01T08:54:00+00:00",
+     "observed_at": "2026-12-01T09:12:02.251711+00:00",
+     "odds": 1.57,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/fanat-mozgovogo",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/02-12-2026-golden-state-warriors-utah-jazz",
+     "published_at": "2026-12-01T09:42:00+00:00",
+     "observed_at": "2026-12-01T09:54:02.757751+00:00",
+     "odds": 1.57,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/evgenii-kalasnik",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/02-12-2026-golden-state-warriors-utah-jazz",
+     "published_at": "2026-12-01T12:12:00+00:00",
+     "observed_at": "2026-12-01T12:28:52.406733+00:00",
+     "odds": 1.55,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/romaldo",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/02-12-2026-golden-state-warriors-utah-jazz",
+     "published_at": "2026-12-01T12:31:00+00:00",
+     "observed_at": "2026-12-01T12:50:52.165684+00:00",
+     "odds": 1.56,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/aleksey-kovalenko-4",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/02-12-2026-golden-state-warriors-utah-jazz",
+     "published_at": "2026-12-01T13:12:00+00:00",
+     "observed_at": "2026-12-01T13:35:38.902551+00:00",
+     "odds": 1.54,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/mesok-lenivyi",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/02-12-2026-golden-state-warriors-utah-jazz",
+     "published_at": "2026-12-01T13:34:00+00:00",
+     "observed_at": "2026-12-01T13:56:21.402646+00:00",
+     "odds": 1.54,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/misa-steskin",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/02-12-2026-golden-state-warriors-utah-jazz",
+     "published_at": "2026-12-01T13:51:00+00:00",
+     "observed_at": "2026-12-01T13:56:21.402646+00:00",
+     "odds": 1.52,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/yuriy-plyatsko",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/02-12-2026-golden-state-warriors-utah-jazz",
+     "published_at": "2026-12-01T17:41:00+00:00",
+     "observed_at": "2026-12-01T17:46:04.994762+00:00",
+     "odds": 1.54,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/kravcnko-seryoga",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/02-12-2026-golden-state-warriors-utah-jazz",
+     "published_at": "2026-12-01T18:24:00+00:00",
+     "observed_at": "2026-12-01T18:26:26.499863+00:00",
+     "odds": 1.54,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/viktor-225",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/02-12-2026-golden-state-warriors-utah-jazz",
+     "published_at": "2026-12-01T18:56:00+00:00",
+     "observed_at": "2026-12-01T19:08:52.988754+00:00",
+     "odds": 1.54,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/roma-gladskix",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/02-12-2026-golden-state-warriors-utah-jazz",
+     "published_at": "2026-12-01T19:45:00+00:00",
+     "observed_at": "2026-12-01T19:52:20.861963+00:00",
+     "odds": 1.54,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/sergei-k-14",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/02-12-2026-golden-state-warriors-utah-jazz",
+     "published_at": "2026-12-01T20:17:00+00:00",
+     "observed_at": "2026-12-01T20:36:20.991259+00:00",
+     "odds": 1.54,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/miska-na-severe",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/02-12-2026-golden-state-warriors-utah-jazz",
+     "published_at": "2026-12-01T20:32:00+00:00",
+     "observed_at": "2026-12-01T20:36:20.991259+00:00",
+     "odds": 1.54,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/syao-yan",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/02-12-2026-golden-state-warriors-utah-jazz",
+     "published_at": "2026-12-01T20:39:00+00:00",
+     "observed_at": "2026-12-01T20:58:20.333659+00:00",
+     "odds": 1.54,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/maksimka-kaper",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/02-12-2026-golden-state-warriors-utah-jazz",
+     "published_at": "2026-12-01T21:31:00+00:00",
+     "observed_at": "2026-12-01T21:39:19.784173+00:00",
+     "odds": 1.54,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/aleksandr-sveckov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/02-12-2026-golden-state-warriors-utah-jazz",
+     "published_at": "2026-12-01T22:02:00+00:00",
+     "observed_at": "2026-12-01T22:05:04.488316+00:00",
+     "odds": 1.54,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/veronika-10",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/02-12-2026-golden-state-warriors-utah-jazz",
+     "published_at": "2026-12-01T23:05:00+00:00",
+     "observed_at": "2026-12-01T23:27:47.337177+00:00",
+     "odds": 1.54,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/cuk-cibo",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/02-12-2026-golden-state-warriors-utah-jazz",
+     "published_at": "2026-12-01T23:08:00+00:00",
+     "observed_at": "2026-12-01T23:27:47.337177+00:00",
+     "odds": 1.54,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/vitaliy-zakharov-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/02-12-2026-golden-state-warriors-utah-jazz",
+     "published_at": "2026-12-02T01:09:00+00:00",
+     "observed_at": "2026-12-02T01:13:48.818539+00:00",
+     "odds": 1.54,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/ferdinant-garifullin",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/02-12-2026-golden-state-warriors-utah-jazz",
+     "published_at": "2026-12-02T02:33:00+00:00",
+     "observed_at": "2026-12-02T02:37:49.227403+00:00",
+     "odds": 1.54,
+     "price_kind": "author_recorded"
+    }
+   ]
+  },
+  "bold": {},
+  "open": {
+   "BB_ML_H": 0.6462
+  },
+  "top": false,
+  "msg_id": 10670,
+  "btn": 2
  }
 }
