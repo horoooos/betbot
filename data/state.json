@@ -1712,7 +1712,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-02T08:26:50.931018+03:00",
+ "news_next": "2026-12-02T08:28:51.022531+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3443,7 +3443,7 @@
   "quote_matches": 329
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-02T08:24:50.931018+03:00",
+  "last_poll": "2026-12-02T08:26:51.022531+03:00",
   "cursor": "619",
   "posts": [
    {
@@ -77326,27 +77326,56 @@
   "usage_day": "2026-12-02",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 23,
-    "tokens": 22452,
-    "rate_limited": 5
+    "requests": 27,
+    "tokens": 26275,
+    "rate_limited": 6
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 13,
-    "tokens": 15749,
-    "rate_limited": 2
+    "requests": 22,
+    "tokens": 28658,
+    "rate_limited": 3
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 2,
+    "requests": 3,
     "tokens": 0,
-    "rate_limited": 2
+    "rate_limited": 3
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 5,
+    "requests": 6,
     "tokens": 11834,
+    "rate_limited": 0
+   },
+   "local_cpu/Qwen2.5-1.5B-Q4_K_M": {
+    "requests": 1,
+    "tokens": 1072,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1699
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1232
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 2092
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1763
+   },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
@@ -77360,62 +77389,22 @@
    {
     "provider": "OPENROUTER_KEY",
     "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 503
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-1.5B-Q4_K_M",
     "status": 200,
-    "tokens": 1823
+    "tokens": 1072
    },
    {
     "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 673
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1417
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 200,
-    "tokens": 1961
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 200,
-    "tokens": 1651
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 200,
-    "tokens": 2716
+    "tokens": 2292
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/tass-cska-ne-poluchal-predlozheniya-ot-galatasaraya-po-kislyaku-2480998/",
-    "at": "2026-12-01T06:00:39.939460+00:00",
-    "status": "editor_rejected",
-    "title": "ТАСС: ЦСКА не получал предложения от «Галатасарая» по Кисляку",
-    "review_reason": "В тексте присутствует орфографическая ошибка: название турецкого клуба написано как «Галатасарая», что является неверным написанием (правильно – «Галатасарай»). Ошибка не исправлена, поэтому материал не одобрен.",
-    "scores": null
-   },
-   {
-    "id": "https://www.sport-express.ru/hockey/nhl/news/reyndzhers-karolina-andrey-svechnikov-podralsya-s-aleksisom-lafrene-v-matche-nhl-1-dekabrya-2026-2480968/",
-    "at": "2026-12-01T06:06:55.856677+00:00",
-    "status": "editor_rejected",
-    "title": "Свечников подрался с Лафренье",
-    "review_reason": "Текст содержит языковую ошибку: слово «площадку» неверно в контексте хоккея (правильно «лед»). Кроме того, некоторые детали в теле статьи (например, «в гостевом матче» и «перед конфликтом») не полностью соответствуют формулировкам источника, где указано лишь «в гостевом матче» без уточнения «перед конфликтом». Поэтому материал не может быть одобрен.",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/tass-cska-ne-poluchal-predlozheniya-ot-galatasaraya-po-kislyaku-2480998/",
     "at": "2026-12-01T06:22:54.379515+00:00",
@@ -77995,22 +77984,38 @@
     "status": "published",
     "title": "Эксперты: Team Spirit разгромит Astralis на третьем этапе PGL Major Singapore 2026",
     "message_id": 10637
+   },
+   {
+    "id": "https://www.sport-express.ru/football/england/news/lempard-ponimayu-v-kakom-polozhenii-seychas-nahoditsya-manchester-yunayted-no-eto-vse-ravno-myu-2481341/",
+    "at": "2026-12-02T05:27:38.010449+00:00",
+    "status": "editor_rejected",
+    "title": "Лэмпард: «Понимаю, в каком положении сейчас находится «Манчестер Юнайтед», но это все равно «МЮ»",
+    "review_reason": "В тексте присутствует языковая ошибка: слово «манкунианцами» не существует, правильный вариант – «манчестерцами».",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/hockey/nhl/news/bezgolevaya-seriya-ovechkina-dostigla-20-matchey-2481355/",
+    "at": "2026-12-02T05:28:31.700239+00:00",
+    "status": "unverifiable_evidence",
+    "title": "Безголевая серия Овечкина достигла 20 матчей",
+    "review_reason": "",
+    "scores": null
    }
   ],
   "deferred": {
-   "55e663371d655bfc7733": "2026-12-02T08:26:50.036557+03:00",
-   "d2c41f30bc871b3ed723": "2026-12-02T08:26:50.036557+03:00",
-   "6a3b226c386918c5529f": "2026-12-02T08:26:50.036557+03:00",
-   "ba5422ffaada1acd862c": "2026-12-02T08:26:50.036557+03:00",
-   "b9b14cf4fa7f5f829155": "2026-12-02T08:26:50.036557+03:00",
-   "8dea1b5ebf1117b78e31": "2026-12-02T08:26:50.036557+03:00",
    "6163108ed3410e68a77a": "2026-12-02T08:32:50.329457+03:00",
    "ff544050ef2c1c52c8ee": "2026-12-02T08:44:50.931018+03:00",
    "cacff6d638fe56a88f22": "2026-12-02T08:44:50.931018+03:00",
    "95255ab2f7df64a89a40": "2026-12-02T08:44:50.931018+03:00",
    "10a79cc799b5250c0e9c": "2026-12-02T08:44:50.931018+03:00",
    "6dfd02ce6684183642d3": "2026-12-02T08:44:50.931018+03:00",
-   "101fc5d8026706766429": "2026-12-02T08:44:50.931018+03:00"
+   "101fc5d8026706766429": "2026-12-02T08:44:50.931018+03:00",
+   "56ae95c1d5446bb473b8": "2026-12-02T08:46:51.022531+03:00",
+   "f9a07427fa35a05f88ed": "2026-12-02T08:46:51.022531+03:00",
+   "e0f9926e38f5c755df2e": "2026-12-02T08:46:51.022531+03:00",
+   "f36bb1f783eedadbc1d1": "2026-12-02T08:46:51.022531+03:00",
+   "ef4bccb1c52076498793": "2026-12-02T08:46:51.022531+03:00",
+   "d2c41f30bc871b3ed723": "2026-12-02T08:46:51.022531+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
