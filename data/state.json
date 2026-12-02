@@ -1708,7 +1708,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-03T00:11:14.901565+03:00",
+ "news_next": "2026-12-03T00:15:14.138321+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3467,7 +3467,7 @@
   "quote_matches": 338
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-03T00:11:14.363841+03:00",
+  "last_poll": "2026-12-03T00:13:14.138321+03:00",
   "cursor": "632",
   "posts": [
    {
@@ -84955,67 +84955,76 @@
     ]
    }
   ],
-  "usage_day": "2026-12-02",
+  "usage_day": "2026-12-03",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 272,
-    "tokens": 232270,
-    "rate_limited": 100
+    "requests": 4,
+    "tokens": 4389,
+    "rate_limited": 1
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 202,
-    "tokens": 187481,
-    "rate_limited": 76
+    "requests": 7,
+    "tokens": 9233,
+    "rate_limited": 1
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 106,
+    "requests": 1,
     "tokens": 0,
-    "rate_limited": 106
+    "rate_limited": 1
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 122,
-    "tokens": 111559,
-    "rate_limited": 80
+    "requests": 1,
+    "tokens": 0,
+    "rate_limited": 1
    },
    "local_cpu/Qwen2.5-1.5B-Q4_K_M": {
-    "requests": 207,
-    "tokens": 270598,
+    "requests": 1,
+    "tokens": 1646,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
     "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1464
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 712
+    "tokens": 1591
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1656
+    "tokens": 808
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1761
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-1.5B-Q4_K_M",
+    "status": 200,
+    "tokens": 1646
    }
   ],
   "checks": [
-   {
-    "id": "team-vitality-debyutirovala-na-pgl-major-singapore-2026-s-porazheniya-ot-g2",
-    "at": "2026-12-02T16:44:39.756982+00:00",
-    "status": "no_valid_draft",
-    "title": "Team Vitality дебютировала на PGL Major Singapore 2026 с поражения от G2 Esports"
-   },
-   {
-    "id": "team-spirit-nachala-vystupleniye-na-dreamleague-s30-s-pobedy-nad-inner-circle",
-    "at": "2026-12-02T16:46:15.522819+00:00",
-    "status": "no_valid_draft",
-    "title": "Team Spirit начала выступление на DreamLeague S30 с победы над Inner Circle"
-   },
    {
     "id": "1w-team-okazalas-silneye-aurora-gaming-na-pgl-major-singapore-2026",
     "at": "2026-12-02T16:46:34.872084+00:00",
@@ -85508,6 +85517,22 @@
     "status": "published",
     "title": "Team Spirit или Nemiga Gaming — кто продолжит серию побед на третьем этапе PGL Major Singapore 2026?",
     "message_id": 10792
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/yakovlev-o-matche-spartaka-s-dinamo-motivaciya-budet-maksimalnaya-2481645/",
+    "at": "2026-12-02T21:14:05.088021+00:00",
+    "status": "unverifiable_evidence",
+    "title": "Яковлев о матче «Спартака» с «Динамо»: «Мотивация будет максимальная»",
+    "review_reason": "",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/guberniev-o-vozmozhnom-naznachenii-berdyeva-v-lokomotiv-huzhe-tochno-ne-budet-2481638/",
+    "at": "2026-12-02T21:14:43.369562+00:00",
+    "status": "paragraph_number_mismatch",
+    "title": "Губерниев о возможном назначении Бердыева в «Локомотив»: «Хуже точно не будет»",
+    "review_reason": "",
+    "scores": null
    }
   ],
   "deferred": {
@@ -85522,7 +85547,13 @@
    "093fd12afe1d97f0d599": "2026-12-03T00:29:14.901565+03:00",
    "965f3892bd0754a5e778": "2026-12-03T00:29:14.901565+03:00",
    "59fd39038058df323b8d": "2026-12-03T00:29:14.901565+03:00",
-   "f86e14410e119bb87061": "2026-12-03T00:29:14.901565+03:00"
+   "f86e14410e119bb87061": "2026-12-03T00:29:14.901565+03:00",
+   "e04d3b17b531e5c83654": "2026-12-03T00:33:14.138321+03:00",
+   "6f5ef4d13804219045fd": "2026-12-03T00:33:14.138321+03:00",
+   "162f3fc5828848f39f94": "2026-12-03T00:33:14.138321+03:00",
+   "5bf59ff17e5ef4facf24": "2026-12-03T00:33:14.138321+03:00",
+   "63f59055da2e8856d7e2": "2026-12-03T00:33:14.138321+03:00",
+   "016c50d2a274d06e3c66": "2026-12-03T00:33:14.138321+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
