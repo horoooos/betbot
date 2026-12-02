@@ -53,6 +53,11 @@ def openverse(query):
   return photos._commons_info(filenames)
  except (requests.RequestException,ValueError):return []
 
+def acceptable_metadata(p):
+ metadata=p.get('title','')+' '+p.get('description','')
+ return not re.search(r'\b(?:logo|crest|construction|demolition|render|ai.generated|uav|drone|unmanned|artillery|comic|cartoon|drawing|diagram|restaurant|cafe|cafeteria|shop|parking|turnstile)\b|строительств|логотип|беспилот|безпілот|артиллер|артилер|комикс|рисунок|ресторан|кафе|магазин|парков',metadata,re.I)
+
+
 def find(title,text,sport,state):
  candidates=[];entities=photos.names(title,text,singles=False)[:3]
  if not entities:entities=photos.names(title,'')[:2]
@@ -68,14 +73,19 @@ def find(title,text,sport,state):
    if not licensed(p) or p['url'] in state.get('img_used',[]):continue
    if sum(len(p.get(k,'')) for k in ('author','source_url','license_url','license'))>300:continue
    if not en and not all(w.lower()[:5] in p.get('title','').lower() for w in entity.split() if len(w)>3):continue
-   p={**p,'entity':entity,'query':en or entity,'role':'archive_subject_portrait'}
+   if not p.get('primary_portrait'):
+    words=[w.casefold() for w in re.findall(r'[A-Za-zА-Яа-яЁё]{4,}',en or entity)]
+    metadata=(p.get('title','')+' '+p.get('description','')).casefold()
+    if not words or not all(w in metadata for w in words):continue
+   role='archive_subject_portrait' if p.get('identity_kind')=='person' else 'archive_club_illustration'
+   p={**p,'entity':entity,'query':en or entity,'role':role}
    candidates.append(p)
   if len(candidates)>=4:break
  def choose(pool):
   pool.sort(key=lambda p: int(next(iter(re.findall(r'(?:19|20)\d{2}',p.get('captured_at') or '')),0)),reverse=True)
   for p in pool[:4]:
    if not licensed(p) or p['url'] in state.get('img_used',[]):continue
-   if re.search(r'\b(?:logo|crest|construction|demolition|render|ai.generated|uav|drone|unmanned|artillery)\b|строительств|логотип|беспилот|безпілот|артиллер|артилер',p.get('title','')+' '+p.get('description',''),re.I):continue
+   if not acceptable_metadata(p):continue
    raw=download(p['url'])
    if not raw:continue
    fingerprint=dhash(raw)

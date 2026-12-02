@@ -1,5 +1,5 @@
 """Prove primary stock licence verification and correct two recent photo posts."""
-import sys, json, re, io
+import sys, json, re, io, os
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 import requests
@@ -33,6 +33,7 @@ def public_post(channel,mid):
 
 
 def edit(channel,mid,png,caption):
+    if os.environ.get('NEWS_APPLY_REPAIRS')!='1':return
     try:
         value=telegram._call('editMessageMedia',chat_id='@'+channel,message_id=mid,
           media=json.dumps({'type':'photo','media':'attach://cover','caption':caption,'parse_mode':'HTML'},ensure_ascii=False),files={'cover':('news.png',png,'image/png')})
@@ -55,7 +56,7 @@ if __name__=='__main__':
             png=card.news_card(raw,'Архивная иллюстрация клуба «Галатасарай»','ФУТБОЛ','АИ СТАВИТ','football',credit=p['author']+' · '+p['license']+' · Архив')
             (OUT/'flickr-cover.png').write_bytes(png)
     # An unavailable host is not bypassed. Test a linked venue through the other source.
-    venue=next((v for v in __import__('betbot.photos',fromlist=['venue_photos']).venue_photos('Галатасарай','football') if news_photos.licensed(v)),None)
+    venue=next((v for v in __import__('betbot.photos',fromlist=['venue_photos']).venue_photos('Галатасарай','football') if news_photos.licensed(v) and news_photos.acceptable_metadata(v)),None)
     if venue:
         venue_raw=news_photos.download(venue['url'])
         if venue_raw:
@@ -70,6 +71,7 @@ if __name__=='__main__':
     if credit:
         image=requests.get(url,timeout=25);image.raise_for_status()
         png=attributed_image(image.content,credit)
+        (OUT/'medvedev-cover.png').write_bytes(png)
         main=re.sub(r'\n\n#[\s\S]*$', '\n\n#футбол',caption)
         edit('aistavvit',10739,png,main)
         edit('aistavvit_dzen',1114,png,caption)
@@ -89,5 +91,5 @@ if __name__=='__main__':
     main=re.sub(r'\n\n#[\s\S]*$', '\n\n#киберспорт',caption)
     edit('aistavvit',10768,png,main);edit('aistavvit_dzen',1116,png,caption)
     (OUT/'furia-caption.txt').write_text(caption,encoding='utf-8')
-    (OUT/'recent-repairs.json').write_text(json.dumps({'main':[10739,10768],'mirror':[1114,1116],'no_service_caption':True,'furia_visual':picture.get('source') if picture else 'original verified match infographic'},ensure_ascii=False),encoding='utf-8')
+    (OUT/'recent-repairs.json').write_text(json.dumps({'main':[10739,10768],'mirror':[1114,1116],'no_service_caption':True,'applied':os.environ.get('NEWS_APPLY_REPAIRS')=='1','furia_visual':picture.get('source') if picture else 'original verified match infographic','photo_metadata':{k:v for k,v in picture.items() if k!='bytes'} if picture else None},ensure_ascii=False),encoding='utf-8')
     print('Verified Flickr source and corrected recent posts without publishing duplicates')

@@ -136,7 +136,10 @@ def _wikidata(q: str, sport: str) -> tuple[list[dict], str]:
     entity,en=_wikidata_entity(q,sport)
     if not entity:return [], ""
     files=_commons_files(entity)
-    return [{**p,"identity_id":entity["identity_id"],"identity_description":entity["identity_description"],"identity_sport":sport}
+    primary={c.get('mainsnak',{}).get('datavalue',{}).get('value','').replace('_',' ') for c in entity.get('claims',{}).get('P18',[])}
+    is_person=any(c.get('mainsnak',{}).get('datavalue',{}).get('value',{}).get('id')=='Q5' for c in entity.get('claims',{}).get('P31',[]))
+    return [{**p,"identity_id":entity["identity_id"],"identity_description":entity["identity_description"],"identity_sport":sport,
+             "identity_kind":"person" if is_person else "organisation", "primary_portrait":p.get('title','').removeprefix('File:').replace('_',' ') in primary}
             for p in _commons_info(files,250,250)] if files else [],en
 
 

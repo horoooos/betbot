@@ -26,6 +26,10 @@ class FreeStockTests(unittest.TestCase):
         wrong={'title':'Arsenal celebrate','description':'London football match','license':'CC BY 2.0'}
         with patch.object(photos,'_wikidata_entity',return_value=({'identity_id':'Q1','identity_description':'football club'},'Galatasaray')),patch.object(news_stock.requests,'get',return_value=response),patch.object(news_stock,'flickr_verify',return_value=wrong):
             self.assertEqual(news_stock.club_candidates('Галатасарай','football'),[])
+    def test_sport_category_does_not_make_comics_or_restaurants_relevant(self):
+        for title in ('IDM-2023-comic-challenge-1176.jpg','Stadium restaurant cafe.jpg','A1 cm Furia UAV.jpg'):
+            self.assertFalse(news_photos.acceptable_metadata({'title':title}))
+        self.assertTrue(news_photos.acceptable_metadata({'title':'Rams Park stadium interior football match.jpg'}))
 
 
 class NewsCreditDeliveryTests(unittest.TestCase):

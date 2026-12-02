@@ -3,6 +3,11 @@ on:
   push:
     branches: [codex/news-accuracy, codex/news-photos]
   workflow_dispatch:
+    inputs:
+      apply_repairs:
+        description: Apply visually reviewed covers to existing Telegram posts
+        type: boolean
+        default: false
 permissions:
   contents: read
 jobs:
@@ -41,6 +46,7 @@ jobs:
       - name: Verify free stock photographs and remove service captions
         run: python tools/news_stock_proof.py
         env:
+          NEWS_APPLY_REPAIRS: ${{ github.event_name == 'workflow_dispatch' && inputs.apply_repairs && '1' || '0' }}
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
       - uses: actions/upload-artifact@v4

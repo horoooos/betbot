@@ -52,5 +52,6 @@ def verify(data,entity,sport,role=""):
   vectors=vectors/np.linalg.norm(vectors,axis=-1,keepdims=True)
   scores=(embedding@vectors.T)[0];positive=float(max(scores[:2]));negative=float(max(scores[2:]))
   # This is a conservative topic filter, not face recognition or a calibrated truth probability.
-  return {'passed':positive>=.18 and positive>negative,'subject_similarity':round(float(scores[0]),4),'sport_similarity':round(float(scores[1]),4),'negative_similarity':round(negative,4),'model_revision':REV}
+  margin=.035 if role in ('club_venue_illustration','archive_club_illustration') else 0
+  return {'passed':positive>=.18 and positive-negative>margin,'subject_similarity':round(float(scores[0]),4),'sport_similarity':round(float(scores[1]),4),'negative_similarity':round(negative,4),'model_revision':REV}
  except Exception as exc:return {'passed':False,'status':'unavailable','error':type(exc).__name__}
