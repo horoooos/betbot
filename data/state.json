@@ -1573,7 +1573,7 @@
  "value_day": "2026-12-02",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-02",
- "site_stamp": "1679|10756|2026-12-02 21|6|a11567bb6a158087",
+ "site_stamp": "1679|10758|2026-12-02 21|6|a955881501525ae9",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1742,7 +1742,7 @@
  "push_watch": {},
  "news_video": true,
  "vk_last": 5728,
- "dz_last": 10756,
+ "dz_last": 10758,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -3466,7 +3466,7 @@
   "quote_matches": 334
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-02T21:20:58.877681+03:00",
+  "last_poll": "2026-12-02T21:22:58.380311+03:00",
   "cursor": "630",
   "posts": [
    {
@@ -4289,7 +4289,7 @@
    "186853": "post",
    "186856": "post",
    "186854": "post",
-   "186873": "pre",
+   "186873": "in",
    "186861": "pre",
    "186874": "pre",
    "186855": "pre",
@@ -11809,7 +11809,7 @@
   },
   "esports|DOTA|1847851": {
    "reason": "no_real_odds",
-   "checked_at": "2026-12-02T18:12:07.327982+00:00",
+   "checked_at": "2026-12-02T18:23:37.991224+00:00",
    "kickoff": "2026-12-02T22:00:00+03:00",
    "sport": "esports",
    "id": "1847851",
@@ -11884,23 +11884,24 @@
    "estimated": false
   },
   "football|CDR|401936402": {
-   "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-02T18:12:03.896681+00:00",
+   "reason": "published",
+   "checked_at": "2026-12-02T18:23:34.539223+00:00",
    "kickoff": "2026-12-02T22:00:00+03:00",
    "sport": "football",
    "id": "401936402",
    "home": "CD Sabadell",
    "away": "Спортинг",
-   "priced_markets": 6,
    "market": "ТМ 2.5",
-   "probability": 0.655,
-   "odds": 1.42,
-   "edge": -0.0699,
-   "estimated": true
+   "strategy": "external_trial",
+   "source_count": 5,
+   "probability": 0.6076,
+   "odds": 1.56,
+   "edge": -0.05214,
+   "estimated": false
   },
   "football|CDR|401936433": {
    "reason": "edge_below_minimum",
-   "checked_at": "2026-12-02T18:12:04.586206+00:00",
+   "checked_at": "2026-12-02T18:23:35.256875+00:00",
    "kickoff": "2026-12-02T22:00:00+03:00",
    "sport": "football",
    "id": "401936433",
@@ -11908,9 +11909,9 @@
    "away": "Tenerife",
    "priced_markets": 6,
    "market": "ТМ 2.5",
-   "probability": 0.609,
-   "odds": 1.57,
-   "edge": -0.04387,
+   "probability": 0.5762,
+   "odds": 1.65,
+   "edge": -0.04927,
    "estimated": false
   }
  },
@@ -37490,6 +37491,76 @@
        "published_at": "2026-12-02T16:11:00+00:00",
        "observed_at": "2026-12-02T17:55:43.423164+00:00",
        "odds": 1.75,
+       "price_kind": "author_recorded"
+      }
+     ]
+    }
+   },
+   "football|CDR|401936402": {
+    "status": "open",
+    "id": "401936402",
+    "sport": "football",
+    "div": "CDR",
+    "kickoff": "2026-12-02T22:00:00+03:00",
+    "published_at": "2026-12-02T18:23:30.985675+00:00",
+    "msg_id": 10757,
+    "tip": {
+     "key": "U25",
+     "label": "ТМ 2.5",
+     "p": 0.6076,
+     "odds": 1.56,
+     "est": false,
+     "stake": 0.5,
+     "strategy": "external_trial",
+     "selection_mode": "external_fallback",
+     "trial_expires_at": null,
+     "probability_origin": "baseline_model",
+     "model_edge": -0.05209,
+     "source_count": 5,
+     "source_refs": [
+      {
+       "author": "/predictors/novyi-profi-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/02-12-2026-sabadell-sporting-gijon",
+       "published_at": "2026-12-01T07:38:00+00:00",
+       "observed_at": "2026-12-02T01:13:48.818539+00:00",
+       "odds": 1.7,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/yanis-bananis",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/02-12-2026-sabadell-sporting-gijon",
+       "published_at": "2026-12-01T13:13:00+00:00",
+       "observed_at": "2026-12-02T01:13:48.818539+00:00",
+       "odds": 1.7,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/roman-pavlov-21",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/02-12-2026-sabadell-sporting-gijon",
+       "published_at": "2026-12-01T22:11:00+00:00",
+       "observed_at": "2026-12-02T01:13:48.818539+00:00",
+       "odds": 1.7,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/maks-mel-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/02-12-2026-sabadell-sporting-gijon",
+       "published_at": "2026-12-01T23:26:00+00:00",
+       "observed_at": "2026-12-02T01:13:48.818539+00:00",
+       "odds": 1.7,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/mirroronelove",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/02-12-2026-sabadell-sporting-gijon",
+       "published_at": "2026-12-01T23:37:00+00:00",
+       "observed_at": "2026-12-02T01:13:48.818539+00:00",
+       "odds": 1.7,
        "price_kind": "author_recorded"
       }
      ]

@@ -15104,12 +15104,387 @@
   "btn": 2
  },
  "401936402": {
-  "status": "waiting_data",
-  "kickoff": "2026-12-02T22:00:00+03:00",
-  "sport": "football",
+  "id": "401936402",
   "div": "CDR",
-  "reason": "no_qualified_real_market",
-  "retry_at": 1796235688.078144
+  "slug": "esp.copa_del_rey",
+  "kickoff": "2026-12-02T22:00:00+03:00",
+  "state": "pre",
+  "completed": false,
+  "status": "reviewed",
+  "detail": "Scheduled",
+  "home": {
+   "id": "11487",
+   "name": "CD Sabadell",
+   "short": "CD Sabadell",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11487.png",
+   "color": "000000",
+   "alt": "C60000",
+   "form": "DDWLD",
+   "score": "0",
+   "ru": "CD Sabadell"
+  },
+  "away": {
+   "id": "3788",
+   "name": "Sporting Gijón",
+   "short": "Gijón",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3788.png",
+   "color": "C8142F",
+   "alt": "1a1a1a",
+   "form": "DLDLW",
+   "score": "0",
+   "ru": "Спортинг"
+  },
+  "odds": {
+   "H": 2.05,
+   "D": 3.2,
+   "A": 4.1,
+   "line": 2.5,
+   "over": 2.4,
+   "under": 1.556,
+   "spread_h": [
+    -0.5,
+    1.952
+   ],
+   "spread_a": [
+    0.5,
+    1.769
+   ]
+  },
+  "venue": "Estadi Municipal de la Nova Creu Alta",
+  "clock": "0'",
+  "goals": [],
+  "open": {
+   "U25": 0.6076
+  },
+  "top": false,
+  "lam": [
+   1.364428326544459,
+   0.8919729659418384
+  ],
+  "probs": {
+   "H": 0.4679404790075642,
+   "D": 0.29701801317406207,
+   "A": 0.23504150781837346,
+   "1X": 0.7649584921816264,
+   "12": 0.7029819868259377,
+   "X2": 0.5320595209924363,
+   "BTTS_Y": 0.44955007087148735,
+   "BTTS_N": 0.5504499291285125,
+   "O15": 0.6691642718590933,
+   "U15": 0.3308357281409068,
+   "O25": 0.39236779780638414,
+   "U25": 0.6076322021936157,
+   "O35": 0.1918489337073343,
+   "U35": 0.8081510662926654,
+   "H_O05": 0.7444732316772141,
+   "H_O15": 0.3958252707872411,
+   "A_O05": 0.5901536570367694,
+   "A_O15": 0.22458179892344018,
+   "H-1.5": 0.22875320280043543,
+   "A+1.5": 0.7712467971995649,
+   "A-1.5": 0.08220738461220241,
+   "H+1.5": 0.9177926153877977,
+   "H-2.5": 0.08519354124156454,
+   "A-2.5": 0.02085458917331588,
+   "H+2.5": 0.9791454108266842,
+   "A+2.5": 0.9148064587584358,
+   "O45": 0.07873617767708926,
+   "U45": 0.9212638223229105,
+   "H_O25": 0.15797269387211943,
+   "A_O25": 0.06154169165033279,
+   "H&O15": 0.335244857886419,
+   "A&O15": 0.15182458295611606,
+   "H&BTTS": 0.1730173182018377,
+   "A&BTTS": 0.09443792165309174,
+   "1X&U35": 0.6140425669731985,
+   "X2&U35": 0.4466840349981395,
+   "BTTS&O25": 0.31189771735031924,
+   "HT_H": 0.33532906446750826,
+   "HT_D": 0.47148281941569886,
+   "HT_A": 0.1931881161167928,
+   "HT_O05": 0.630593082711898,
+   "HT_U05": 0.36940691728810154,
+   "HT_O15": 0.2770414808924944,
+   "HT_U15": 0.7229585191075056
+  },
+  "scores": [
+   [
+    "1:1",
+    0.1376523535211682
+   ],
+   [
+    "1:0",
+    0.13269562112114516
+   ],
+   [
+    "0:0",
+    0.11492318215750427
+   ]
+  ],
+  "main": {
+   "key": "U25",
+   "label": "ТМ 2.5",
+   "p": 0.6076,
+   "odds": 1.56,
+   "est": false,
+   "stake": 0.5,
+   "strategy": "external_trial",
+   "selection_mode": "external_fallback",
+   "trial_expires_at": null,
+   "probability_origin": "baseline_model",
+   "model_edge": -0.05209,
+   "source_count": 5,
+   "source_refs": [
+    {
+     "author": "/predictors/novyi-profi-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-sabadell-sporting-gijon",
+     "published_at": "2026-12-01T07:38:00+00:00",
+     "observed_at": "2026-12-02T01:13:48.818539+00:00",
+     "odds": 1.7,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/yanis-bananis",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-sabadell-sporting-gijon",
+     "published_at": "2026-12-01T13:13:00+00:00",
+     "observed_at": "2026-12-02T01:13:48.818539+00:00",
+     "odds": 1.7,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/roman-pavlov-21",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-sabadell-sporting-gijon",
+     "published_at": "2026-12-01T22:11:00+00:00",
+     "observed_at": "2026-12-02T01:13:48.818539+00:00",
+     "odds": 1.7,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/maks-mel-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-sabadell-sporting-gijon",
+     "published_at": "2026-12-01T23:26:00+00:00",
+     "observed_at": "2026-12-02T01:13:48.818539+00:00",
+     "odds": 1.7,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/mirroronelove",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-sabadell-sporting-gijon",
+     "published_at": "2026-12-01T23:37:00+00:00",
+     "observed_at": "2026-12-02T01:13:48.818539+00:00",
+     "odds": 1.7,
+     "price_kind": "author_recorded"
+    }
+   ]
+  },
+  "bold": {},
+  "value": null,
+  "odds_src": "DraftKings",
+  "model_w": 0.0,
+  "learned_n": 1679,
+  "stavka_signal": {
+   "status": "baseline_better",
+   "weight": 0.0,
+   "authors": 6,
+   "votes": {
+    "U25": 5.0027326166433,
+    "O25": 1.0359852389566166
+   },
+   "source": "https://stavka.tv",
+   "snapshot": "CDR|401936402"
+  },
+  "research": {
+   "articles": [],
+   "dossier": {
+    "observed_at": "2026-12-02T18:09:46.248287+00:00",
+    "kickoff": "2026-12-02T19:00:00+00:00",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.copa_del_rey/summary?event=401936402",
+    "status": "available",
+    "facts": {
+     "last5": {
+      "11487": [
+       {
+        "res": "D",
+        "gf": 0,
+        "ga": 0,
+        "opp": "Real Sociedad II",
+        "home": true,
+        "date": "2026-11-09"
+       },
+       {
+        "res": "L",
+        "gf": 0,
+        "ga": 2,
+        "opp": "Eldense",
+        "home": false,
+        "date": "2026-11-15"
+       },
+       {
+        "res": "W",
+        "gf": 3,
+        "ga": 0,
+        "opp": "Utebo",
+        "home": false,
+        "date": "2026-11-18"
+       },
+       {
+        "res": "D",
+        "gf": 1,
+        "ga": 1,
+        "opp": "Granada",
+        "home": true,
+        "date": "2026-11-21"
+       },
+       {
+        "res": "D",
+        "gf": 0,
+        "ga": 0,
+        "opp": "Leganés",
+        "home": false,
+        "date": "2026-11-27"
+       }
+      ],
+      "3788": [
+       {
+        "res": "W",
+        "gf": 2,
+        "ga": 0,
+        "opp": "Ceuta",
+        "home": false,
+        "date": "2026-11-01"
+       },
+       {
+        "res": "L",
+        "gf": 1,
+        "ga": 2,
+        "opp": "Real Valladolid",
+        "home": true,
+        "date": "2026-11-08"
+       },
+       {
+        "res": "D",
+        "gf": 2,
+        "ga": 2,
+        "opp": "Real Sociedad II",
+        "home": false,
+        "date": "2026-11-14"
+       },
+       {
+        "res": "L",
+        "gf": 0,
+        "ga": 2,
+        "opp": "Las Palmas",
+        "home": true,
+        "date": "2026-11-22"
+       },
+       {
+        "res": "L",
+        "gf": 0,
+        "ga": 1,
+        "opp": "Almería",
+        "home": false,
+        "date": "2026-11-29"
+       }
+      ]
+     },
+     "h2h": [
+      {
+       "date": "2026-08-17",
+       "home_id": "3788",
+       "hs": "0",
+       "as": "0"
+      },
+      {
+       "date": "2021-03-20",
+       "home_id": "11487",
+       "hs": "1",
+       "as": "1"
+      },
+      {
+       "date": "2020-11-25",
+       "home_id": "3788",
+       "hs": "3",
+       "as": "1"
+      },
+      {
+       "date": "2015-05-31",
+       "home_id": "3788",
+       "hs": "2",
+       "as": "0"
+      },
+      {
+       "date": "2015-01-11",
+       "home_id": "11487",
+       "hs": "2",
+       "as": "2"
+      }
+     ],
+     "lineups": {
+      "11487": {
+       "formation": "4-4-2",
+       "starters": [
+        "Marc Vidal",
+        "Pipa",
+        "Edgar González",
+        "Eneko Aguilar",
+        "José Luis Català Vázquez",
+        "Miquel Codina",
+        "Óscar Sanz",
+        "Javi López",
+        "Ángel Baena",
+        "Gastón Valles",
+        "Joel Priego"
+       ]
+      }
+     },
+     "leaders": {
+      "11487": [
+       [
+        "Goals",
+        "Alain Ribeiro",
+        "Matches: 1, Goals: 1"
+       ],
+       [
+        "Assists",
+        "Yanis Rahmani",
+        "Matches: 1, Assists: 1"
+       ],
+       [
+        "Total Shots",
+        "",
+        ""
+       ]
+      ],
+      "3788": [
+       [
+        "Goals",
+        "Juan Otero",
+        "Matches: 1, Goals: 1"
+       ],
+       [
+        "Assists",
+        "Pablo Vázquez",
+        "Matches: 1, Assists: 1"
+       ],
+       [
+        "Total Shots",
+        "",
+        ""
+       ]
+      ]
+     },
+     "venue": "Estadi Municipal de la Nova Creu Alta",
+     "city": "Sabadell"
+    }
+   }
+  },
+  "msg_id": 10757,
+  "btn": 2
  },
  "401936433": {
   "status": "waiting_data",
@@ -15117,6 +15492,6 @@
   "sport": "football",
   "div": "CDR",
   "reason": "edge_below_minimum",
-  "retry_at": 1796235688.078144
+  "retry_at": 1796236378.380311
  }
 }
