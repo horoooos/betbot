@@ -94,6 +94,7 @@ def _commons_info(files: list[str], min_w: int = 600, min_h: int = 400) -> list[
                         "description": _strip(meta.get("ImageDescription", {}).get("value", "")),
                         "author": _strip(meta.get("Artist", {}).get("value", "")),
                         "source_url": ii.get("descriptionurl", ""),
+                        "source_short_url": "https://commons.wikimedia.org/?curid="+str(p["pageid"]) if p.get("pageid") else ii.get("descriptionurl", ""),
                         "captured_at": _strip(meta.get("DateTimeOriginal", {}).get("value", "")),
                         "uploaded_at": ii.get("timestamp", ""),
                         "license_url": meta.get("LicenseUrl", {}).get("value", ""),

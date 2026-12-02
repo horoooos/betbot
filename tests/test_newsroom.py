@@ -123,9 +123,10 @@ class CaptionRightsTests(unittest.TestCase):
   with patch.dict(os.environ,{'TELEGRAM_TOKEN':'test'}),patch.object(dzen.telegram,'_call',return_value={'message_id':9}) as api:
    dzen.post_news(JPEG,caption,77,state={},continuation='Последний абзац.',attribution=attribution)
   self.assertEqual(api.call_count,1)
-  photo=api.call_args.kwargs['caption'];self.assertNotIn('Фото:',photo);self.assertNotIn('creativecommons',photo)
+  photo=api.call_args.kwargs['caption'];self.assertNotIn('Фото:',photo);self.assertNotIn('creativecommons',dzen.unescape(__import__('re').sub(r'<[^>]+>','',photo)))
   self.assertIn('Последний абзац.',photo);self.assertNotIn('reply_markup',api.call_args.kwargs)
-  self.assertGreater(len(api.call_args.kwargs['files']['photo'][1]),len(JPEG))
+  self.assertEqual(api.call_args.kwargs['files']['photo'][1],JPEG)
+  self.assertIn('© Автор',photo)
  def test_language_editor_cannot_invent_new_numbers(self):
   draft={'title':'Команда победила в матче','text':'Команда выиграла со счётом 2:1. Затем футболисты поблагодарили зрителей на трибунах и отправились отдыхать.'}
   answer={'ready':True,'title':draft['title'],'text':draft['text'].replace('2:1','4:0')}

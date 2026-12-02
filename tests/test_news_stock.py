@@ -41,8 +41,8 @@ class NewsCreditDeliveryTests(unittest.TestCase):
         from test_newsroom import NewsPublicationIntegrationTests
         _,send,mirror=NewsPublicationIntegrationTests().exercise()
         caption=send.call_args.args[1]
-        self.assertNotIn('Фото:',caption);self.assertNotIn('creativecommons',caption)
-        self.assertNotIn('attribution',mirror.call_args.kwargs)
+        self.assertNotIn('Фото:',caption);self.assertNotIn('creativecommons',__import__('betbot.postimg',fromlist=['plain']).plain(caption))
+        self.assertIn('attribution',mirror.call_args.kwargs)
     def test_existing_story_uses_the_visually_reviewed_file_not_a_new_search_result(self):
         import sys,os,hashlib
         from pathlib import Path

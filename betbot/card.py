@@ -1016,8 +1016,7 @@ def news_card(photo_url: str | None, title: str, tag: str, brand: str = "", spor
     d = ImageDraw.Draw(img)
     d.text((70 + tw / 2, top_y - 38), tag.upper(), font=font(22, "ExtraBold"), fill=WHITE, anchor="mm")
     d.rectangle((44, top_y - 4, 50, top_y + step * len(lines[:4]) - 14), fill=RUBRIC["news"])
-    if credit:   # автор и лицензия фото — этого требуют свободные лицензии
-        d.text((W - 70, 44), credit[:70], font=font(15, "Medium"), fill=(200, 205, 220), anchor="ra")
+    # Image credits belong to the linked caption, never to the cover artwork.
     return _png(img, d, brand, sport or None)
 
 
