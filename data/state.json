@@ -1712,7 +1712,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-02T14:08:06.366418+03:00",
+ "news_next": "2026-12-02T14:11:55.585521+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3456,7 +3456,7 @@
   "quote_matches": 333
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-02T14:07:55.085959+03:00",
+  "last_poll": "2026-12-02T14:09:55.585521+03:00",
   "cursor": "623",
   "posts": [
    {
@@ -4270,7 +4270,7 @@
    "186869": "post",
    "186868": "post",
    "186867": "post",
-   "186866": "in",
+   "186866": "post",
    "186864": "post",
    "186862": "post",
    "186860": "post",
@@ -11878,7 +11878,7 @@
   },
   "esports|CS2|1817139": {
    "reason": "no_real_odds",
-   "checked_at": "2026-12-02T11:00:30.694438+00:00",
+   "checked_at": "2026-12-02T11:10:17.848432+00:00",
    "kickoff": "2026-12-02T14:30:00+03:00",
    "sport": "esports",
    "id": "1817139",
@@ -11893,7 +11893,7 @@
   },
   "esports|CS2|1817138": {
    "reason": "no_real_odds",
-   "checked_at": "2026-12-02T11:00:33.478458+00:00",
+   "checked_at": "2026-12-02T11:10:20.907309+00:00",
    "kickoff": "2026-12-02T15:00:00+03:00",
    "sport": "esports",
    "id": "1817138",
@@ -79085,13 +79085,13 @@
   "usage_day": "2026-12-02",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 86,
-    "tokens": 93231,
-    "rate_limited": 13
+    "requests": 90,
+    "tokens": 97454,
+    "rate_limited": 14
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 73,
-    "tokens": 102563,
+    "requests": 76,
+    "tokens": 107085,
     "rate_limited": 7
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -79113,65 +79113,47 @@
   "last_ai_events": [
    {
     "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1576
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 922
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 200,
-    "tokens": 3817
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-1.5B-Q4_K_M",
-    "status": 200,
-    "tokens": 1258
+    "tokens": 1667
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1499
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 700
+    "tokens": 819
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1391
+    "tokens": 1743
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1737
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 903
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1876
    }
   ],
   "checks": [
-   {
-    "id": "hltv-org-og-raspustila-sostav-po-cs2-i-ne-fakt-chto-soberet-novyi",
-    "at": "2026-12-01T12:18:47.065801+00:00",
-    "status": "published",
-    "title": "HLTV.org: OG распустила состав по CS2, и не факт, что соберёт новый",
-    "message_id": 10560
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/opta-krugovoy-odin-iz-dvuh-polevyh-igrokov-sygravshih-v-starte-vo-vseh-46-matchah-s-nachala-proshlogo-sezona-rpl-2481122/",
     "at": "2026-12-01T12:47:50.878587+00:00",
@@ -79738,17 +79720,23 @@
     "status": "published",
     "title": "Aurora Gaming или 1w Team — кто начнет третью стадию PGL Major Singapore 2026 с победы?",
     "message_id": 10715
+   },
+   {
+    "id": "https://www.sport-express.ru/football/turkey/news/v-turcii-schitayut-chto-batrakov-mozhet-stoit-bolee-50-millionov-evro-2481456/",
+    "at": "2026-12-02T11:10:45.371432+00:00",
+    "status": "unverifiable_evidence",
+    "title": "В Турции считают, что Батраков может стоить более 50 миллионов евро",
+    "review_reason": "",
+    "scores": null
    }
   ],
   "deferred": {
-   "554cb562f04c3aff3179": "2026-12-02T13:51:07.017142+03:00",
-   "37a76848ed471c9e773b": "2026-12-02T13:51:07.017142+03:00",
-   "6fcbd05ac27d13b31aac": "2026-12-02T13:51:07.017142+03:00",
-   "b9b14cf4fa7f5f829155": "2026-12-02T13:51:07.017142+03:00",
-   "3fd6b58df71962fa8247": "2026-12-02T13:51:07.017142+03:00",
-   "2c0cb91f29bca020a249": "2026-12-02T13:51:07.017142+03:00",
-   "6163108ed3410e68a77a": "2026-12-02T13:55:06.366418+03:00",
-   "a37493b49649232f21f5": "2026-12-02T13:55:06.366418+03:00"
+   "9554c0fd167714e9472a": "2026-12-02T14:29:55.585521+03:00",
+   "bd52be1ab1327ce9587d": "2026-12-02T14:29:55.585521+03:00",
+   "06726f2e35ec79c957e2": "2026-12-02T14:29:55.585521+03:00",
+   "eaef9149b2c99b0a0761": "2026-12-02T14:29:55.585521+03:00",
+   "1f9ad7b5c733ba4f5e90": "2026-12-02T14:29:55.585521+03:00",
+   "017f5e72105c092f771a": "2026-12-02T14:29:55.585521+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
