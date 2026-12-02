@@ -515,7 +515,8 @@
   "thorin-posle-pobedy-falcons-nad-100-thieves-dobro-pozhalovat-na-meidzhor-shou",
   "https://www.sport-express.ru/football/turkey/news/tureckiy-zhurnalist-nazval-interesnoy-ideey-shokolad-aleshka-s-batrakovym-2481461/",
   "nafany-posle-pobedy-nad-aurora-na-meidzhore-insult-zhopy-poimali",
-  "spirit-protiv-nemiga-i-navi-protiv-furia-opredelilis-pary-vtorogo-raunda-tretego"
+  "spirit-protiv-nemiga-i-navi-protiv-furia-opredelilis-pary-vtorogo-raunda-tretego",
+  "slukh-ence-mozhet-vernut-sya-na-sorevnovatelnuyu-stsenu-cs2"
  ],
  "news_i": 0,
  "oddspapi": {
@@ -1578,7 +1579,7 @@
  "value_day": "2026-12-02",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-02",
- "site_stamp": "1676|10735|2026-12-02 18|6|73e40275ee8fb5cb",
+ "site_stamp": "1676|10736|2026-12-02 18|6|73e40275ee8fb5cb",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1721,7 +1722,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-02T18:52:46.432089+03:00",
+ "news_next": "2026-12-02T18:54:46.869142+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -1751,7 +1752,7 @@
  "push_watch": {},
  "news_video": true,
  "vk_last": 5728,
- "dz_last": 10735,
+ "dz_last": 10736,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -3471,7 +3472,7 @@
   "quote_matches": 334
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-02T18:50:46.432089+03:00",
+  "last_poll": "2026-12-02T18:52:46.869142+03:00",
   "cursor": "628",
   "posts": [
    {
@@ -4299,7 +4300,7 @@
    "186874": "pre",
    "186855": "pre",
    "186857": "pre",
-   "186865": "pre",
+   "186865": "in",
    "186859": "post",
    "186863": "pre",
    "186877": "pre",
@@ -81762,54 +81763,80 @@
   "usage_day": "2026-12-02",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 200,
+    "requests": 201,
     "tokens": 194215,
-    "rate_limited": 56
+    "rate_limited": 57
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 137,
+    "requests": 138,
     "tokens": 152212,
-    "rate_limited": 37
+    "rate_limited": 38
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 56,
+    "requests": 58,
     "tokens": 0,
-    "rate_limited": 56
+    "rate_limited": 58
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 72,
+    "requests": 74,
     "tokens": 111559,
-    "rate_limited": 30
+    "rate_limited": 32
    },
    "local_cpu/Qwen2.5-1.5B-Q4_K_M": {
-    "requests": 81,
-    "tokens": 100304,
+    "requests": 89,
+    "tokens": 109774,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "provider": "local_cpu",
+    "model": "Qwen2.5-1.5B-Q4_K_M",
     "status": 200,
-    "tokens": 1442
+    "tokens": 1597
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-1.5B-Q4_K_M",
+    "status": 200,
+    "tokens": 410
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-1.5B-Q4_K_M",
+    "status": 200,
+    "tokens": 987
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-1.5B-Q4_K_M",
+    "status": 200,
+    "tokens": 1660
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-1.5B-Q4_K_M",
+    "status": 200,
+    "tokens": 426
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-1.5B-Q4_K_M",
+    "status": 200,
+    "tokens": 1031
    }
   ],
   "checks": [
-   {
-    "id": "b1ad3-o-forme-navi-vsyakii-raz-kogda-my-proigryvali-zachastuyu-delo-bylo-v",
-    "at": "2026-12-02T07:33:05.004668+00:00",
-    "status": "unverifiable_evidence",
-    "title": "B1ad3 о форме NAVI: «Всякий раз, когда мы проигрывали, зачастую дело было в нашем психологическом состоянии»",
-    "review_reason": "",
-    "scores": null
-   },
-   {
-    "id": "yest-li-u-g2-esports-shansy-nanesti-team-vitality-porazheniye-v-pervom-matche-na",
-    "at": "2026-12-02T07:34:19.014555+00:00",
-    "status": "no_valid_draft",
-    "title": "Есть ли у G2 Esports шансы нанести Team Vitality поражение в первом матче на PGL Major Singapore 2026?"
-   },
    {
     "id": "nemiga-gaming-obygrala-betboom-team-na-tretem-yetape-pgl-major-singapore-2026",
     "at": "2026-12-02T07:34:25.380537+00:00",
@@ -82353,10 +82380,21 @@
     "at": "2026-12-02T15:51:36.330514+00:00",
     "status": "no_valid_draft",
     "title": "FURIA Esports победила Ninjas in Pyjamas в первом раунде третьего этапа на PGL Major Singapore 2026"
+   },
+   {
+    "id": "donk-posle-pervoi-pobedy-spirit-na-meidzhore-vkatyvayemsya-nabirayem-formu",
+    "at": "2026-12-02T15:54:30.796291+00:00",
+    "status": "no_valid_draft",
+    "title": "Donk после первой победы Spirit на мейджоре: «Вкатываемся, набираем форму»"
+   },
+   {
+    "id": "team-vitality-debyutirovala-na-pgl-major-singapore-2026-s-porazheniya-ot-g2",
+    "at": "2026-12-02T15:54:53.381236+00:00",
+    "status": "no_valid_draft",
+    "title": "Team Vitality дебютировала на PGL Major Singapore 2026 с поражения от G2 Esports"
    }
   ],
   "deferred": {
-   "27edc356d5b52602c2ff": "2026-12-02T18:51:11.726039+03:00",
    "496efa76b8b5fa253e84": "2026-12-02T18:55:11.571586+03:00",
    "acc369ea725299c63cd2": "2026-12-02T18:55:11.571586+03:00",
    "de18c29670ad0fbeffa8": "2026-12-02T18:55:11.571586+03:00",
@@ -82370,8 +82408,6 @@
    "8373313baf8b43582457": "2026-12-02T18:59:11.705389+03:00",
    "cb11e3f2344fa38127da": "2026-12-02T19:01:30.297540+03:00",
    "ae2153e12790c9d13bf8": "2026-12-02T19:01:30.297540+03:00",
-   "b12b0a86d378484ff87d": "2026-12-02T18:51:30.297540+03:00",
-   "65837bc7d41635ca19b5": "2026-12-02T18:51:30.297540+03:00",
    "8e1ab9b210ae48b33e56": "2026-12-02T19:04:53.781697+03:00",
    "ae3519011f358dcc1349": "2026-12-02T18:54:53.781697+03:00",
    "45a56c65f54857628a3c": "2026-12-02T19:04:53.781697+03:00",
@@ -82388,7 +82424,10 @@
    "5741b847062c535188ab": "2026-12-02T19:10:46.432089+03:00",
    "ab9cd3c345132949fbfa": "2026-12-02T19:10:46.432089+03:00",
    "745e6daef00da336db04": "2026-12-02T19:10:46.432089+03:00",
-   "0a93f1a33f28d6293c60": "2026-12-02T19:00:46.432089+03:00"
+   "0a93f1a33f28d6293c60": "2026-12-02T19:00:46.432089+03:00",
+   "b12b0a86d378484ff87d": "2026-12-02T19:02:46.869142+03:00",
+   "65837bc7d41635ca19b5": "2026-12-02T19:02:46.869142+03:00",
+   "27edc356d5b52602c2ff": "2026-12-02T19:12:46.869142+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
