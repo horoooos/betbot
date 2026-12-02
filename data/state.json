@@ -1712,7 +1712,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-02T19:30:01.353714+03:00",
+ "news_next": "2026-12-02T19:32:26.810932+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3459,12 +3459,12 @@
   },
   "error": null,
   "tips": 28469,
-  "snapshots": 643,
+  "snapshots": 644,
   "unmapped_markets": 43146,
   "quote_matches": 334
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-02T19:28:26.867621+03:00",
+  "last_poll": "2026-12-02T19:30:26.810932+03:00",
   "cursor": "629",
   "posts": [
    {
@@ -82540,75 +82540,55 @@
   "usage_day": "2026-12-02",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 203,
-    "tokens": 195611,
-    "rate_limited": 58
+    "requests": 207,
+    "tokens": 199397,
+    "rate_limited": 59
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 140,
-    "tokens": 154630,
-    "rate_limited": 38
+    "requests": 143,
+    "tokens": 158061,
+    "rate_limited": 39
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 58,
+    "requests": 59,
     "tokens": 0,
-    "rate_limited": 58
+    "rate_limited": 59
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 74,
+    "requests": 75,
     "tokens": 111559,
-    "rate_limited": 32
+    "rate_limited": 33
    },
    "local_cpu/Qwen2.5-1.5B-Q4_K_M": {
-    "requests": 89,
-    "tokens": 109774,
+    "requests": 90,
+    "tokens": 111424,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
     "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1396
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "model": "openai/gpt-oss-120b",
     "status": 429
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 791
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-1.5B-Q4_K_M",
     "status": 200,
-    "tokens": 1627
+    "tokens": 1650
    }
   ],
   "checks": [
-   {
-    "id": "team-falcons-pereigrala-100-thieves-na-pgl-major-singapore-2026",
-    "at": "2026-12-02T07:42:28.037200+00:00",
-    "status": "no_valid_draft",
-    "title": "Team Falcons переиграла 100 Thieves на PGL Major Singapore 2026"
-   },
-   {
-    "id": "yest-li-u-g2-esports-shansy-nanesti-team-vitality-porazheniye-v-pervom-matche-na",
-    "at": "2026-12-02T07:50:06.781814+00:00",
-    "status": "no_valid_draft",
-    "title": "Есть ли у G2 Esports шансы нанести Team Vitality поражение в первом матче на PGL Major Singapore 2026?"
-   },
-   {
-    "id": "nemiga-gaming-obygrala-betboom-team-na-tretem-yetape-pgl-major-singapore-2026",
-    "at": "2026-12-02T07:50:13.437281+00:00",
-    "status": "no_valid_draft",
-    "title": "Nemiga Gaming обыграла BETBOOM TEAM на третьем этапе PGL Major Singapore 2026"
-   },
    {
     "id": "b1ad3-o-forme-navi-vsyakii-raz-kogda-my-proigryvali-zachastuyu-delo-bylo-v",
     "at": "2026-12-02T07:50:23.961129+00:00",
@@ -83147,41 +83127,32 @@
     "status": "published",
     "title": "Алексей Медведев назначен спортивным директором академии «Ростова»",
     "message_id": 10739
+   },
+   {
+    "id": "furia-esports-pobedila-ninjas-in-pyjamas-v-pervom-raunde-tretego-yetapa-na-pgl",
+    "at": "2026-12-02T16:31:12.179569+00:00",
+    "status": "no_valid_draft",
+    "title": "FURIA Esports победила Ninjas in Pyjamas в первом раунде третьего этапа на PGL Major Singapore 2026"
+   },
+   {
+    "id": "donk-posle-pervoi-pobedy-spirit-na-meidzhore-vkatyvayemsya-nabirayem-formu",
+    "at": "2026-12-02T16:31:20.758802+00:00",
+    "status": "unverifiable_evidence",
+    "title": "Donk после первой победы Spirit на мейджоре: «Вкатываемся, набираем форму»",
+    "review_reason": "",
+    "scores": null
+   },
+   {
+    "id": "team-vitality-debyutirovala-na-pgl-major-singapore-2026-s-porazheniya-ot-g2",
+    "at": "2026-12-02T16:31:50.775509+00:00",
+    "status": "no_valid_draft",
+    "title": "Team Vitality дебютировала на PGL Major Singapore 2026 с поражения от G2 Esports"
    }
   ],
   "deferred": {
-   "f1754e3514d132981cfd": "2026-12-02T18:59:11.705389+03:00",
-   "eef93402680fed82d9c0": "2026-12-02T18:59:11.705389+03:00",
-   "017f5e72105c092f771a": "2026-12-02T18:59:11.705389+03:00",
-   "7bb16f61f7a1ce90c184": "2026-12-02T18:59:11.705389+03:00",
-   "0dd340a45896494bf6b8": "2026-12-02T18:59:11.705389+03:00",
-   "8373313baf8b43582457": "2026-12-02T18:59:11.705389+03:00",
-   "cb11e3f2344fa38127da": "2026-12-02T19:01:30.297540+03:00",
-   "ae2153e12790c9d13bf8": "2026-12-02T19:01:30.297540+03:00",
-   "8e1ab9b210ae48b33e56": "2026-12-02T19:04:53.781697+03:00",
-   "45a56c65f54857628a3c": "2026-12-02T19:04:53.781697+03:00",
-   "d6223ce1b3360d5fc798": "2026-12-02T19:04:53.781697+03:00",
-   "6cb66825e65bfb3bc197": "2026-12-02T19:08:46.386329+03:00",
-   "a9ef37f39adf6d823584": "2026-12-02T19:08:46.386329+03:00",
-   "9554c0fd167714e9472a": "2026-12-02T19:08:46.386329+03:00",
-   "6b914ce69713764067dc": "2026-12-02T19:08:46.386329+03:00",
-   "bc67332df73f7061baf9": "2026-12-02T18:58:46.386329+03:00",
-   "6af9e9241a0630f2f7ce": "2026-12-02T19:08:46.386329+03:00",
-   "3db109a793066a5a4851": "2026-12-02T19:10:46.432089+03:00",
-   "578e4572e7326e356967": "2026-12-02T19:10:46.432089+03:00",
-   "5741b847062c535188ab": "2026-12-02T19:10:46.432089+03:00",
-   "ab9cd3c345132949fbfa": "2026-12-02T19:10:46.432089+03:00",
-   "745e6daef00da336db04": "2026-12-02T19:10:46.432089+03:00",
-   "0a93f1a33f28d6293c60": "2026-12-02T19:00:46.432089+03:00",
-   "b12b0a86d378484ff87d": "2026-12-02T19:02:46.869142+03:00",
-   "65837bc7d41635ca19b5": "2026-12-02T19:02:46.869142+03:00",
-   "27edc356d5b52602c2ff": "2026-12-02T19:12:46.869142+03:00",
-   "496efa76b8b5fa253e84": "2026-12-02T19:16:01.258316+03:00",
-   "acc369ea725299c63cd2": "2026-12-02T19:16:01.258316+03:00",
-   "ae3519011f358dcc1349": "2026-12-02T19:16:01.258316+03:00",
-   "de18c29670ad0fbeffa8": "2026-12-02T19:16:01.258316+03:00",
-   "06be02ce851be109464d": "2026-12-02T19:16:01.258316+03:00",
-   "1025e93e2f5fd460abfd": "2026-12-02T19:16:01.258316+03:00"
+   "0a93f1a33f28d6293c60": "2026-12-02T19:40:26.810932+03:00",
+   "b12b0a86d378484ff87d": "2026-12-02T19:50:26.810932+03:00",
+   "65837bc7d41635ca19b5": "2026-12-02T19:40:26.810932+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
