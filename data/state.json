@@ -1572,7 +1572,7 @@
  "value_day": "2026-12-02",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-02",
- "site_stamp": "1677|10748|2026-12-02 20|6|6a6e34cd9ad02f3a",
+ "site_stamp": "1677|10750|2026-12-02 20|6|6a6e34cd9ad02f3a",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1711,7 +1711,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-02T20:39:04.169769+03:00",
+ "news_next": "2026-12-02T20:41:04.172429+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -1741,7 +1741,7 @@
  "push_watch": {},
  "news_video": true,
  "vk_last": 5728,
- "dz_last": 10748,
+ "dz_last": 10750,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -3465,7 +3465,7 @@
   "quote_matches": 334
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-02T20:37:04.169769+03:00",
+  "last_poll": "2026-12-02T20:39:04.172429+03:00",
   "cursor": "630",
   "posts": [
    {
@@ -82687,32 +82687,37 @@
   "usage_day": "2026-12-02",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 231,
+    "requests": 232,
     "tokens": 209278,
-    "rate_limited": 76
+    "rate_limited": 77
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 166,
+    "requests": 167,
     "tokens": 168643,
-    "rate_limited": 54
+    "rate_limited": 55
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 79,
+    "requests": 80,
     "tokens": 0,
-    "rate_limited": 79
+    "rate_limited": 80
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 95,
+    "requests": 96,
     "tokens": 111559,
-    "rate_limited": 53
+    "rate_limited": 54
    },
    "local_cpu/Qwen2.5-1.5B-Q4_K_M": {
-    "requests": 139,
-    "tokens": 175034,
+    "requests": 140,
+    "tokens": 176940,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
@@ -82732,18 +82737,10 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-1.5B-Q4_K_M",
     "status": 200,
-    "tokens": 1539
+    "tokens": 1906
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/v-akademii-zenita-proydet-otkrytaya-lekciya-andreya-talalaeva-2481447/",
-    "at": "2026-12-02T12:40:10.619765+00:00",
-    "status": "paragraph_number_mismatch",
-    "title": "В академии «Зенита» пройдет открытая лекция Андрея Талалаева",
-    "review_reason": "",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/prokuratura-niderlandov-schitaet-promesa-vinovnym-v-narkotorgovle-2481490/",
     "at": "2026-12-02T12:48:25.428919+00:00",
@@ -83268,12 +83265,15 @@
     "at": "2026-12-02T17:34:50.314887+00:00",
     "status": "no_valid_draft",
     "title": "1w Team оказалась сильнее Aurora Gaming на PGL Major Singapore 2026"
+   },
+   {
+    "id": "xqc-o-bystrom-zavershenii-matchei-v-lol-v-sravnenii-s-dota-2-to-chto-ty-mozhesh",
+    "at": "2026-12-02T17:40:51.440391+00:00",
+    "status": "no_valid_draft",
+    "title": "XQc о быстром завершении матчей в LoL в сравнении с Dota 2: «То, что ты можешь закончить игру за 20 автоатак — это шутка. Дерьмовая мобилка»"
    }
   ],
   "deferred": {
-   "fd15df2f204267a46276": "2026-12-02T20:38:15.156116+03:00",
-   "27edc356d5b52602c2ff": "2026-12-02T20:38:15.156116+03:00",
-   "806e65b482de5e0a4ed5": "2026-12-02T20:38:15.156116+03:00",
    "60df8a7fcfde0d8ba305": "2026-12-02T20:40:15.890701+03:00",
    "33dea78f18dc9be8b5ec": "2026-12-02T20:40:15.890701+03:00",
    "d929de900b5ac38d1234": "2026-12-02T20:40:15.890701+03:00",
@@ -83287,9 +83287,6 @@
    "6cb66825e65bfb3bc197": "2026-12-02T20:44:15.785490+03:00",
    "acc369ea725299c63cd2": "2026-12-02T20:44:15.785490+03:00",
    "a9ef37f39adf6d823584": "2026-12-02T20:47:50.416740+03:00",
-   "63f59055da2e8856d7e2": "2026-12-02T20:37:50.416740+03:00",
-   "016c50d2a274d06e3c66": "2026-12-02T20:37:50.416740+03:00",
-   "a8e10c20145993ab428d": "2026-12-02T20:37:50.416740+03:00",
    "0a93f1a33f28d6293c60": "2026-12-02T20:43:04.134461+03:00",
    "65837bc7d41635ca19b5": "2026-12-02T20:43:04.134461+03:00",
    "c0480998db771ca9c1aa": "2026-12-02T20:43:04.134461+03:00",
@@ -83298,7 +83295,13 @@
    "b51d45fb1c046094f866": "2026-12-02T20:57:04.169769+03:00",
    "b6f6d416904f0ddabbe5": "2026-12-02T20:57:04.169769+03:00",
    "80d94bc40cb3929c0281": "2026-12-02T20:57:04.169769+03:00",
-   "31b7e2e0a7f3fa09b1bf": "2026-12-02T20:57:04.169769+03:00"
+   "31b7e2e0a7f3fa09b1bf": "2026-12-02T20:57:04.169769+03:00",
+   "e972a470c09e9bc8176f": "2026-12-02T20:49:04.172429+03:00",
+   "fd15df2f204267a46276": "2026-12-02T20:59:04.172429+03:00",
+   "27edc356d5b52602c2ff": "2026-12-02T20:59:04.172429+03:00",
+   "806e65b482de5e0a4ed5": "2026-12-02T20:59:04.172429+03:00",
+   "fa8caab51b4c86e388e7": "2026-12-02T20:59:04.172429+03:00",
+   "af8375e218777c15016c": "2026-12-02T20:59:04.172429+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
