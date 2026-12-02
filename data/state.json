@@ -1573,7 +1573,7 @@
  "value_day": "2026-12-02",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-02",
- "site_stamp": "1678|10751|2026-12-02 21|6|9020db664d58236f",
+ "site_stamp": "1678|10751|2026-12-02 21|6|fe852e0e113b8d3b",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1712,7 +1712,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-02T21:01:53.504261+03:00",
+ "news_next": "2026-12-02T21:05:53.241931+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3277,40 +3277,40 @@
   "external_sources": {
    "providers": {
     "legalbet": {
-     "at": "2026-12-02T17:33:04.134461+00:00",
+     "at": "2026-12-02T18:03:53.241931+00:00",
      "status": "ok",
-     "discovered": 5,
-     "pages": 5,
-     "opinions": 5,
-     "mapped": 0,
-     "articles_available": 20,
-     "next_offset": 7,
-     "contexts": 5
-    },
-    "livesport": {
-     "at": "2026-12-02T17:33:04.134461+00:00",
-     "status": "ok",
-     "discovered": 17,
+     "discovered": 6,
      "pages": 6,
      "opinions": 6,
-     "mapped": 3,
-     "articles_available": 29,
-     "next_offset": 18,
+     "mapped": 0,
+     "articles_available": 22,
+     "next_offset": 7,
+     "contexts": 6
+    },
+    "livesport": {
+     "at": "2026-12-02T18:03:53.241931+00:00",
+     "status": "ok",
+     "discovered": 16,
+     "pages": 6,
+     "opinions": 10,
+     "mapped": 4,
+     "articles_available": 27,
+     "next_offset": 8,
      "contexts": 6
     },
     "metaratings": {
-     "at": "2026-12-02T17:33:04.134461+00:00",
+     "at": "2026-12-02T18:03:53.241931+00:00",
      "status": "ok",
-     "discovered": 13,
+     "discovered": 12,
      "pages": 6,
      "opinions": 24,
      "mapped": 5,
      "articles_available": 39,
-     "next_offset": 17,
+     "next_offset": 11,
      "contexts": 6
     },
     "rb": {
-     "at": "2026-12-02T17:33:04.134461+00:00",
+     "at": "2026-12-02T18:03:53.241931+00:00",
      "status": "ok",
      "discovered": 0,
      "pages": 0,
@@ -3321,21 +3321,21 @@
      "contexts": 0
     },
     "vseprosport": {
-     "at": "2026-12-02T17:33:04.134461+00:00",
+     "at": "2026-12-02T18:03:53.241931+00:00",
      "status": "ok",
      "discovered": 8,
      "pages": 5,
      "opinions": 0,
      "mapped": 0,
      "articles_available": 10,
-     "next_offset": 6,
+     "next_offset": 12,
      "page_errors": 1,
      "contexts": 2
     }
    },
    "opinions": 132,
    "snapshots": 0,
-   "contexts": 391,
+   "contexts": 392,
    "model": {
     "weight": 0.0,
     "status": "collecting",
@@ -3466,7 +3466,7 @@
   "quote_matches": 334
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-02T21:01:53.265580+03:00",
+  "last_poll": "2026-12-02T21:03:53.241931+03:00",
   "cursor": "630",
   "posts": [
    {
@@ -4403,7 +4403,7 @@
    "401932936": "in",
    "401932917": "in",
    "401936412": "in",
-   "401882698": "pre",
+   "401882698": "in",
    "401936425": "pre",
    "401936402": "pre",
    "401936433": "pre",
@@ -36652,7 +36652,7 @@
     "profit_pct": -0.5
    },
    "tennis|WTA|186865": {
-    "status": "open",
+    "status": "settled",
     "id": "186865",
     "sport": "tennis",
     "div": "WTA",
@@ -36728,7 +36728,10 @@
        "price_kind": "author_recorded"
       }
      ]
-    }
+    },
+    "settled_at": "2026-12-02T18:03:53.241931+00:00",
+    "hit": false,
+    "profit_pct": -0.5
    },
    "tennis|WTA|186911": {
     "status": "open",
@@ -82682,28 +82685,28 @@
   "usage_day": "2026-12-02",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 240,
-    "tokens": 212227,
-    "rate_limited": 83
+    "requests": 242,
+    "tokens": 213762,
+    "rate_limited": 84
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 175,
-    "tokens": 171707,
-    "rate_limited": 61
+    "requests": 177,
+    "tokens": 172539,
+    "rate_limited": 62
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 87,
+    "requests": 88,
     "tokens": 0,
-    "rate_limited": 87
+    "rate_limited": 88
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 103,
+    "requests": 104,
     "tokens": 111559,
-    "rate_limited": 61
+    "rate_limited": 62
    },
    "local_cpu/Qwen2.5-1.5B-Q4_K_M": {
-    "requests": 155,
-    "tokens": 194788,
+    "requests": 159,
+    "tokens": 199155,
     "rate_limited": 0
    }
   },
@@ -82711,7 +82714,19 @@
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1535
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
     "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 832
    },
    {
     "provider": "GROQ_KEY",
@@ -82732,16 +82747,28 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-1.5B-Q4_K_M",
     "status": 200,
-    "tokens": 1814
+    "tokens": 1336
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-1.5B-Q4_K_M",
+    "status": 200,
+    "tokens": 1623
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-1.5B-Q4_K_M",
+    "status": 200,
+    "tokens": 390
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-1.5B-Q4_K_M",
+    "status": 200,
+    "tokens": 1018
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/semin-nazval-semaka-luchshim-trenerom-pervoy-chasti-sezona-rpl-2481446/",
-    "at": "2026-12-02T14:10:59.385237+00:00",
-    "status": "no_valid_draft",
-    "title": "Семин назвал Семака лучшим тренером первой части сезона РПЛ"
-   },
    {
     "id": "donk-posle-pervoi-pobedy-spirit-na-meidzhore-vkatyvayemsya-nabirayem-formu",
     "at": "2026-12-02T14:14:59.706592+00:00",
@@ -83256,15 +83283,17 @@
     "at": "2026-12-02T18:01:14.273824+00:00",
     "status": "no_valid_draft",
     "title": "Donk после первой победы Spirit на мейджоре: «Вкатываемся, набираем форму»"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/v-fakele-rasskazali-o-celyah-na-zimnee-transfernoe-okno-2481646/",
+    "at": "2026-12-02T18:06:45.966463+00:00",
+    "status": "unverifiable_evidence",
+    "title": "В «Факеле» рассказали о целях на зимнее трансферное окно",
+    "review_reason": "",
+    "scores": null
    }
   ],
   "deferred": {
-   "60df8a7fcfde0d8ba305": "2026-12-02T21:01:11.007530+03:00",
-   "33dea78f18dc9be8b5ec": "2026-12-02T21:01:11.007530+03:00",
-   "d929de900b5ac38d1234": "2026-12-02T21:01:11.007530+03:00",
-   "016ca23ac36a45df6954": "2026-12-02T21:01:11.007530+03:00",
-   "9e291cbf7abcdf89464f": "2026-12-02T21:01:11.007530+03:00",
-   "a007d9f4c1191fbd9500": "2026-12-02T21:01:11.007530+03:00",
    "c422e15da48f47535d0b": "2026-12-02T21:07:53.876692+03:00",
    "4881d9c986b2fdaf3eb1": "2026-12-02T21:07:53.876692+03:00",
    "9d3c76b2b246e7d2fc64": "2026-12-02T21:07:53.876692+03:00",
@@ -83288,7 +83317,13 @@
    "27edc356d5b52602c2ff": "2026-12-02T21:19:53.504261+03:00",
    "806e65b482de5e0a4ed5": "2026-12-02T21:19:53.504261+03:00",
    "fa8caab51b4c86e388e7": "2026-12-02T21:19:53.504261+03:00",
-   "411f87440e75918a8c2e": "2026-12-02T21:19:53.504261+03:00"
+   "411f87440e75918a8c2e": "2026-12-02T21:19:53.504261+03:00",
+   "60df8a7fcfde0d8ba305": "2026-12-02T21:23:53.241931+03:00",
+   "33dea78f18dc9be8b5ec": "2026-12-02T21:23:53.241931+03:00",
+   "d929de900b5ac38d1234": "2026-12-02T21:23:53.241931+03:00",
+   "016ca23ac36a45df6954": "2026-12-02T21:23:53.241931+03:00",
+   "9e291cbf7abcdf89464f": "2026-12-02T21:23:53.241931+03:00",
+   "a007d9f4c1191fbd9500": "2026-12-02T21:23:53.241931+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
