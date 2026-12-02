@@ -1712,7 +1712,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-02T21:08:54.594946+03:00",
+ "news_next": "2026-12-02T21:11:27.186523+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3466,7 +3466,7 @@
   "quote_matches": 334
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-02T21:06:54.594946+03:00",
+  "last_poll": "2026-12-02T21:09:27.186523+03:00",
   "cursor": "630",
   "posts": [
    {
@@ -11794,8 +11794,8 @@
   },
   "tennis|WTA|186873": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-02T17:58:16.673827+00:00",
-   "kickoff": "2026-12-02T21:10:00+03:00",
+   "checked_at": "2026-12-02T18:09:49.921568+00:00",
+   "kickoff": "2026-12-02T21:30:00+03:00",
    "sport": "tennis",
    "id": "186873",
    "home": "Сарах Илиев",
@@ -82685,48 +82685,60 @@
   "usage_day": "2026-12-02",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 243,
+    "requests": 244,
     "tokens": 213762,
-    "rate_limited": 85
+    "rate_limited": 86
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 178,
+    "requests": 179,
     "tokens": 172539,
-    "rate_limited": 63
+    "rate_limited": 64
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 89,
+    "requests": 90,
     "tokens": 0,
-    "rate_limited": 89
+    "rate_limited": 90
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 105,
+    "requests": 106,
     "tokens": 111559,
-    "rate_limited": 63
+    "rate_limited": 64
    },
    "local_cpu/Qwen2.5-1.5B-Q4_K_M": {
-    "requests": 162,
-    "tokens": 203833,
+    "requests": 163,
+    "tokens": 205973,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
     "provider": "local_cpu",
     "model": "Qwen2.5-1.5B-Q4_K_M",
     "status": 200,
-    "tokens": 1539
+    "tokens": 2140
    }
   ],
   "checks": [
-   {
-    "id": "thorin-posle-pobedy-falcons-nad-100-thieves-dobro-pozhalovat-na-meidzhor-shou",
-    "at": "2026-12-02T14:19:53.081821+00:00",
-    "status": "unverifiable_evidence",
-    "title": "Thorin после победы Falcons над 100 Thieves: «Добро пожаловать на мейджор — шоу karrigan начинается»",
-    "review_reason": "",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/advokat-promesa-potrebovala-ego-polnogo-opravdaniya-po-dvum-ugolovnym-delam-2481592/",
     "at": "2026-12-02T14:36:38.819655+00:00",
@@ -83237,13 +83249,15 @@
     "at": "2026-12-02T18:09:09.941288+00:00",
     "status": "no_valid_draft",
     "title": "1w Team оказалась сильнее Aurora Gaming на PGL Major Singapore 2026"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/yakovlev-o-matche-spartaka-s-dinamo-motivaciya-budet-maksimalnaya-2481645/",
+    "at": "2026-12-02T18:11:05.405010+00:00",
+    "status": "no_valid_draft",
+    "title": "Яковлев о матче «Спартака» с «Динамо»: «Мотивация будет максимальная»"
    }
   ],
   "deferred": {
-   "c422e15da48f47535d0b": "2026-12-02T21:07:53.876692+03:00",
-   "4881d9c986b2fdaf3eb1": "2026-12-02T21:07:53.876692+03:00",
-   "9d3c76b2b246e7d2fc64": "2026-12-02T21:07:53.876692+03:00",
-   "496efa76b8b5fa253e84": "2026-12-02T21:07:53.876692+03:00",
    "8e1ab9b210ae48b33e56": "2026-12-02T21:11:53.677465+03:00",
    "6cb66825e65bfb3bc197": "2026-12-02T21:11:53.677465+03:00",
    "acc369ea725299c63cd2": "2026-12-02T21:11:53.677465+03:00",
@@ -83269,7 +83283,13 @@
    "a007d9f4c1191fbd9500": "2026-12-02T21:23:53.241931+03:00",
    "0a93f1a33f28d6293c60": "2026-12-02T21:16:54.594946+03:00",
    "65837bc7d41635ca19b5": "2026-12-02T21:16:54.594946+03:00",
-   "c0480998db771ca9c1aa": "2026-12-02T21:16:54.594946+03:00"
+   "c0480998db771ca9c1aa": "2026-12-02T21:16:54.594946+03:00",
+   "c422e15da48f47535d0b": "2026-12-02T21:29:27.186523+03:00",
+   "4881d9c986b2fdaf3eb1": "2026-12-02T21:29:27.186523+03:00",
+   "9d3c76b2b246e7d2fc64": "2026-12-02T21:29:27.186523+03:00",
+   "496efa76b8b5fa253e84": "2026-12-02T21:29:27.186523+03:00",
+   "6f5ef4d13804219045fd": "2026-12-02T21:29:27.186523+03:00",
+   "63f59055da2e8856d7e2": "2026-12-02T21:19:27.186523+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
