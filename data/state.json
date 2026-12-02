@@ -1711,7 +1711,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-02T20:04:50.710613+03:00",
+ "news_next": "2026-12-02T20:09:45.825163+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3465,7 +3465,7 @@
   "quote_matches": 334
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-02T20:02:50.710613+03:00",
+  "last_poll": "2026-12-02T20:07:45.825163+03:00",
   "cursor": "629",
   "posts": [
    {
@@ -4406,7 +4406,6 @@
    "401936425": "pre",
    "401936402": "pre",
    "401936433": "pre",
-   "1847844": "in",
    "1847847": "in",
    "1847845": "in",
    "1847851": "pre",
@@ -36783,7 +36782,7 @@
     }
    },
    "tennis|WTA|186905": {
-    "status": "open",
+    "status": "settled",
     "id": "186905",
     "sport": "tennis",
     "div": "WTA",
@@ -36940,7 +36939,10 @@
        "price_kind": "author_recorded"
       }
      ]
-    }
+    },
+    "settled_at": "2026-12-02T17:07:45.825163+00:00",
+    "hit": true,
+    "profit_pct": 0.65
    },
    "football|DFB|401932936": {
     "status": "open",
@@ -82537,96 +82539,40 @@
   "usage_day": "2026-12-02",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 222,
+    "requests": 223,
     "tokens": 204649,
-    "rate_limited": 70
+    "rate_limited": 71
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 155,
+    "requests": 156,
     "tokens": 163939,
-    "rate_limited": 47
+    "rate_limited": 48
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 72,
+    "requests": 73,
     "tokens": 0,
-    "rate_limited": 72
+    "rate_limited": 73
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 88,
+    "requests": 89,
     "tokens": 111559,
-    "rate_limited": 46
+    "rate_limited": 47
    },
    "local_cpu/Qwen2.5-1.5B-Q4_K_M": {
-    "requests": 125,
-    "tokens": 158254,
+    "requests": 128,
+    "tokens": 162951,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1580
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
     "provider": "local_cpu",
     "model": "Qwen2.5-1.5B-Q4_K_M",
     "status": 200,
-    "tokens": 878
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-1.5B-Q4_K_M",
-    "status": 200,
-    "tokens": 1406
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-1.5B-Q4_K_M",
-    "status": 200,
-    "tokens": 1754
+    "tokens": 1539
    }
   ],
   "checks": [
-   {
-    "id": "thorin-posle-pobedy-falcons-nad-100-thieves-dobro-pozhalovat-na-meidzhor-shou",
-    "at": "2026-12-02T10:37:44.971302+00:00",
-    "status": "editor_rejected",
-    "title": "Thorin после победы Falcons над 100 Thieves: «Добро пожаловать на мейджор — шоу karrigan начинается»",
-    "review_reason": "Заголовок содержит утверждение «открыли счёт победам на мейджоре», которое не подтверждается предоставленным источником. В источнике говорится только о победе Falcons над 100 Thieves, но нет упоминания о том, что это «открывает счёт победам» для турнира. Поэтому материал не может быть одобрен.",
-    "scores": null
-   },
-   {
-    "id": "aurora-gaming-ili-1w-team-kto-nachnet-tretyu-stadiyu-pgl-major-singapore-2026-s",
-    "at": "2026-12-02T10:39:49.012090+00:00",
-    "status": "published",
-    "title": "Aurora Gaming или 1w Team — кто начнет третью стадию PGL Major Singapore 2026 с победы?",
-    "message_id": 10715
-   },
-   {
-    "id": "https://www.sport-express.ru/football/turkey/news/v-turcii-schitayut-chto-batrakov-mozhet-stoit-bolee-50-millionov-evro-2481456/",
-    "at": "2026-12-02T11:10:45.371432+00:00",
-    "status": "unverifiable_evidence",
-    "title": "В Турции считают, что Батраков может стоить более 50 миллионов евро",
-    "review_reason": "",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/kuzmichev-ne-verit-v-vylet-lokomotiva-sostav-silnyy-2481449/",
     "at": "2026-12-02T11:15:03.328854+00:00",
@@ -83151,35 +83097,37 @@
     "title": "Donk после первой победы Spirit на мейджоре: «Вкатываемся, набираем форму»",
     "review_reason": "",
     "scores": null
+   },
+   {
+    "id": "furia-esports-pobedila-ninjas-in-pyjamas-v-pervom-raunde-tretego-yetapa-na-pgl",
+    "at": "2026-12-02T17:08:41.241539+00:00",
+    "status": "no_valid_draft",
+    "title": "FURIA Esports победила Ninjas in Pyjamas в первом раунде третьего этапа на PGL Major Singapore 2026"
+   },
+   {
+    "id": "team-vitality-debyutirovala-na-pgl-major-singapore-2026-s-porazheniya-ot-g2",
+    "at": "2026-12-02T17:09:04.064801+00:00",
+    "status": "no_valid_draft",
+    "title": "Team Vitality дебютировала на PGL Major Singapore 2026 с поражения от G2 Esports"
+   },
+   {
+    "id": "1w-team-okazalas-silneye-aurora-gaming-na-pgl-major-singapore-2026",
+    "at": "2026-12-02T17:09:24.457602+00:00",
+    "status": "no_valid_draft",
+    "title": "1w Team оказалась сильнее Aurora Gaming на PGL Major Singapore 2026"
    }
   ],
   "deferred": {
-   "470c86d6c374ad17d5b5": "2026-12-02T20:03:34.907599+03:00",
-   "b51d45fb1c046094f866": "2026-12-02T20:03:34.907599+03:00",
-   "b6f6d416904f0ddabbe5": "2026-12-02T20:03:34.907599+03:00",
-   "80d94bc40cb3929c0281": "2026-12-02T20:03:34.907599+03:00",
-   "31b7e2e0a7f3fa09b1bf": "2026-12-02T20:05:34.944931+03:00",
-   "fa8caab51b4c86e388e7": "2026-12-02T20:05:34.944931+03:00",
-   "af8375e218777c15016c": "2026-12-02T20:07:35.009101+03:00",
-   "29f528822d8fa9a8e98e": "2026-12-02T20:07:35.009101+03:00",
-   "9e291cbf7abcdf89464f": "2026-12-02T20:07:35.009101+03:00",
-   "a007d9f4c1191fbd9500": "2026-12-02T20:07:35.009101+03:00",
-   "411f87440e75918a8c2e": "2026-12-02T20:07:35.009101+03:00",
-   "496efa76b8b5fa253e84": "2026-12-02T20:07:35.009101+03:00",
    "8e1ab9b210ae48b33e56": "2026-12-02T20:10:41.914340+03:00",
    "6cb66825e65bfb3bc197": "2026-12-02T20:10:41.914340+03:00",
    "acc369ea725299c63cd2": "2026-12-02T20:10:41.914340+03:00",
    "a9ef37f39adf6d823584": "2026-12-02T20:10:41.914340+03:00",
    "9554c0fd167714e9472a": "2026-12-02T20:10:41.914340+03:00",
-   "0a93f1a33f28d6293c60": "2026-12-02T20:04:41.427021+03:00",
-   "65837bc7d41635ca19b5": "2026-12-02T20:04:41.427021+03:00",
    "fd15df2f204267a46276": "2026-12-02T20:14:41.427021+03:00",
    "27edc356d5b52602c2ff": "2026-12-02T20:14:41.427021+03:00",
    "806e65b482de5e0a4ed5": "2026-12-02T20:14:41.427021+03:00",
    "33dea78f18dc9be8b5ec": "2026-12-02T20:14:41.427021+03:00",
-   "c0480998db771ca9c1aa": "2026-12-02T20:06:41.897599+03:00",
    "016ca23ac36a45df6954": "2026-12-02T20:16:41.897599+03:00",
-   "63f59055da2e8856d7e2": "2026-12-02T20:06:41.897599+03:00",
    "d929de900b5ac38d1234": "2026-12-02T20:19:20.462670+03:00",
    "016c50d2a274d06e3c66": "2026-12-02T20:19:20.462670+03:00",
    "a8e10c20145993ab428d": "2026-12-02T20:09:20.462670+03:00",
@@ -83190,7 +83138,10 @@
    "c422e15da48f47535d0b": "2026-12-02T20:22:50.710613+03:00",
    "458fead1ea7423520d79": "2026-12-02T20:22:50.710613+03:00",
    "4881d9c986b2fdaf3eb1": "2026-12-02T20:22:50.710613+03:00",
-   "9d3c76b2b246e7d2fc64": "2026-12-02T20:22:50.710613+03:00"
+   "9d3c76b2b246e7d2fc64": "2026-12-02T20:22:50.710613+03:00",
+   "0a93f1a33f28d6293c60": "2026-12-02T20:17:45.825163+03:00",
+   "65837bc7d41635ca19b5": "2026-12-02T20:17:45.825163+03:00",
+   "c0480998db771ca9c1aa": "2026-12-02T20:17:45.825163+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
