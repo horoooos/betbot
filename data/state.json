@@ -506,7 +506,9 @@
   "falcons-vpervyye-sygrala-na-cache-v-ofitsialnom-matche-yeto-proizoshlo-na",
   "https://www.sport-express.ru/football/rfpl/news/orenburg-rostov-i-fakel-proyavlyayut-interes-k-antonu-zabolotnomu-2481433/",
   "zorte-posle-porazheniya-betboom-team-ot-nemiga-na-meidzhore-norm-opravdaniye",
-  "aurora-gaming-ili-1w-team-kto-nachnet-tretyu-stadiyu-pgl-major-singapore-2026-s"
+  "aurora-gaming-ili-1w-team-kto-nachnet-tretyu-stadiyu-pgl-major-singapore-2026-s",
+  "https://www.sport-express.ru/football/rfpl/news/semin-nazval-glushenkova-luchshim-igrokom-pervoy-chasti-sezona-rpl-2481440/",
+  "team-spirit-nachala-vystupleniye-na-pgl-major-singapore-2026-s-pobedy-nad"
  ],
  "news_i": 0,
  "oddspapi": {
@@ -3456,7 +3458,7 @@
   "quote_matches": 333
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-02T14:16:10.382351+03:00",
+  "last_poll": "2026-12-02T14:18:10.496486+03:00",
   "cursor": "625",
   "posts": [
    {
@@ -79085,23 +79087,23 @@
   "usage_day": "2026-12-02",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 95,
-    "tokens": 103297,
-    "rate_limited": 15
+    "requests": 101,
+    "tokens": 109437,
+    "rate_limited": 16
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 85,
-    "tokens": 117074,
-    "rate_limited": 8
+    "requests": 88,
+    "tokens": 120641,
+    "rate_limited": 9
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 8,
+    "requests": 9,
     "tokens": 0,
-    "rate_limited": 8
+    "rate_limited": 9
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 11,
-    "tokens": 28499,
+    "requests": 13,
+    "tokens": 34053,
     "rate_limited": 0
    },
    "local_cpu/Qwen2.5-1.5B-Q4_K_M": {
@@ -79115,24 +79117,55 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1684
+    "tokens": 1633
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 825
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 2284
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 200,
+    "tokens": 2733
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 200,
+    "tokens": 2821
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1750
    }
   ],
   "checks": [
-   {
-    "id": "100-thieves-vyigrali-u-flyquest-i-zarabotali-slot-v-tretei-stadii-pgl-major",
-    "at": "2026-12-01T13:28:49.280599+00:00",
-    "status": "no_valid_draft",
-    "title": "100 Thieves выиграли у FlyQuest и заработали слот в третьей стадии PGL Major Singapore 2026"
-   },
-   {
-    "id": "betboom-premium-provel-zakrytyi-prosmotr-finala-blast-slam-ix-vmeste-s-travoman",
-    "at": "2026-12-01T13:38:22.558028+00:00",
-    "status": "paragraph_number_mismatch",
-    "title": "«BETBOOM ПРЕМИУМ» провел закрытый просмотр финала BLAST Slam IX вместе с ТраВоМаН",
-    "review_reason": "",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/predstavitel-mironova-na-dannyy-moment-ni-odnogo-predlozheniya-po-nemu-ne-postupalo-2481124/",
     "at": "2026-12-01T13:42:07.887584+00:00",
@@ -79694,6 +79727,21 @@
     "at": "2026-12-02T11:16:50.321003+00:00",
     "status": "no_valid_draft",
     "title": "Семин назвал Семака лучшим тренером первой части сезона РПЛ"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/semin-nazval-glushenkova-luchshim-igrokom-pervoy-chasti-sezona-rpl-2481440/",
+    "at": "2026-12-02T11:18:50.241012+00:00",
+    "status": "semantic_duplicate",
+    "title": "Семин назвал Глушенкова лучшим игроком первой части сезона РПЛ",
+    "message_id": 10625
+   },
+   {
+    "id": "thorin-posle-pobedy-falcons-nad-100-thieves-dobro-pozhalovat-na-meidzhor-shou",
+    "at": "2026-12-02T11:20:23.324878+00:00",
+    "status": "editor_rejected",
+    "title": "Thorin после победы Falcons над 100 Thieves: «Добро пожаловать на мейджор — шоу karrigan начинается»",
+    "review_reason": "В абзаце 1 часть утверждения «одна первая победа на PGL Major Singapore 2026» подтверждена, но в абзаце 3 фраза «вышел в старт» не найдена в источнике. Кроме того, заголовок «Falcons обыграли 100 Thieves на дебютной карте karrigan» использует формулировку «дебютной карте karrigan», которая в источнике не указана явно как название карты, а лишь говорится, что karrigan впервые сыграл на карте Cache.",
+    "scores": null
    }
   ],
   "deferred": {
@@ -79714,7 +79762,8 @@
    "a8809ff56ab14e0e39bc": "2026-12-02T14:36:10.382351+03:00",
    "fee9676f7c6245cb47c0": "2026-12-02T14:36:10.382351+03:00",
    "ae2153e12790c9d13bf8": "2026-12-02T14:36:10.382351+03:00",
-   "a3e254c888e62b1185d0": "2026-12-02T14:26:10.382351+03:00"
+   "a3e254c888e62b1185d0": "2026-12-02T14:26:10.382351+03:00",
+   "a37493b49649232f21f5": "2026-12-02T14:38:10.496486+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
