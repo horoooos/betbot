@@ -14158,12 +14158,1400 @@
   }
  },
  "401879223": {
-  "status": "waiting_data",
-  "kickoff": "2026-12-02T23:15:00+03:00",
-  "sport": "football",
+  "id": "401879223",
   "div": "E0",
-  "reason": "no_qualified_real_market",
-  "retry_at": 1796241463.7714
+  "slug": "eng.1",
+  "kickoff": "2026-12-02T23:15:00+03:00",
+  "state": "pre",
+  "completed": false,
+  "status": "reviewed",
+  "detail": "Scheduled",
+  "home": {
+   "id": "349",
+   "name": "AFC Bournemouth",
+   "short": "Bournemouth",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+   "color": "f42727",
+   "alt": "B57EDC",
+   "form": "WWWWW",
+   "score": "0",
+   "ru": "Борнмут"
+  },
+  "away": {
+   "id": "331",
+   "name": "Brighton & Hove Albion",
+   "short": "Brighton",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+   "color": "0606fa",
+   "alt": "005F60",
+   "form": "LWLWW",
+   "score": "0",
+   "ru": "Брайтон"
+  },
+  "odds": {
+   "H": 2.45,
+   "D": 3.45,
+   "A": 2.85,
+   "line": 2.5,
+   "over": 1.741,
+   "under": 2.1,
+   "spread_h": [
+    -0.5,
+    2.3
+   ],
+   "spread_a": [
+    0.5,
+    1.556
+   ]
+  },
+  "venue": "Vitality Stadium",
+  "clock": "0'",
+  "goals": [],
+  "open": {
+   "H": 0.393
+  },
+  "top": false,
+  "lam": [
+   1.6202634265237097,
+   1.303192484653824
+  ],
+  "probs": {
+   "H": 0.439567123839238,
+   "D": 0.26137988683922153,
+   "A": 0.29905298932154034,
+   "1X": 0.70094701067846,
+   "12": 0.7386201131607788,
+   "X2": 0.560432876160762,
+   "BTTS_Y": 0.5933168454308598,
+   "BTTS_N": 0.4066831545691405,
+   "O15": 0.7982024379040497,
+   "U15": 0.2017975620959508,
+   "O25": 0.5594434642507614,
+   "U25": 0.44055653574923903,
+   "O35": 0.3356238267664127,
+   "U35": 0.6643761732335873,
+   "H_O05": 0.8021531971719283,
+   "H_O15": 0.48158925849495504,
+   "A_O05": 0.7283368350473693,
+   "A_O15": 0.3743074401238282,
+   "H-1.5": 0.23092500723150533,
+   "A+1.5": 0.769074992768495,
+   "A-1.5": 0.13301695631617388,
+   "H+1.5": 0.8669830436838268,
+   "H-2.5": 0.09559435964853949,
+   "A-2.5": 0.04546980169079518,
+   "H+2.5": 0.9545301983092054,
+   "A+2.5": 0.9044056403514606,
+   "O45": 0.1720421162061053,
+   "U45": 0.8279578837938949,
+   "H_O25": 0.22189024564461116,
+   "A_O25": 0.14362321671837897,
+   "H&O15": 0.36156083426809976,
+   "A&O15": 0.23808853000829025,
+   "H&BTTS": 0.23073077209816964,
+   "A&BTTS": 0.1640329997050308,
+   "1X&U35": 0.46399657383896264,
+   "X2&U35": 0.385774594429832,
+   "BTTS&O25": 0.4707486636072144,
+   "HT_H": 0.336694106796765,
+   "HT_D": 0.4142760361630532,
+   "HT_A": 0.24902985704018168,
+   "HT_O05": 0.7224961994217544,
+   "HT_U05": 0.2775038005782465,
+   "HT_O15": 0.387856406230912,
+   "HT_U15": 0.612143593769088
+  },
+  "scores": [
+   [
+    "1:1",
+    0.12256818182364493
+   ],
+   [
+    "2:1",
+    0.09194108438164815
+   ],
+   [
+    "1:0",
+    0.07800628957113824
+   ]
+  ],
+  "main": {
+   "key": "H",
+   "label": "П1",
+   "p": 0.4396,
+   "odds": 2.13,
+   "est": false,
+   "stake": 0.5,
+   "strategy": "external_trial",
+   "selection_mode": "external_fallback",
+   "trial_expires_at": null,
+   "probability_origin": "baseline_model",
+   "model_edge": -0.06372,
+   "source_count": 59,
+   "source_refs": [
+    {
+     "author": "/predictors/sergei-rozkov-6",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-bournemouth-brighton-hove-albion",
+     "published_at": "2026-12-01T15:57:00+00:00",
+     "observed_at": "2026-12-01T16:02:07.963479+00:00",
+     "odds": 2.17,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/aleksei-borovkov-3",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-bournemouth-brighton-hove-albion",
+     "published_at": "2026-12-01T19:01:00+00:00",
+     "observed_at": "2026-12-01T19:08:52.988754+00:00",
+     "odds": 2.17,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/superman-vanda",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-bournemouth-brighton-hove-albion",
+     "published_at": "2026-12-01T20:19:00+00:00",
+     "observed_at": "2026-12-01T20:36:20.991259+00:00",
+     "odds": 2.17,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/mixail-tryncik",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-bournemouth-brighton-hove-albion",
+     "published_at": "2026-12-01T21:13:00+00:00",
+     "observed_at": "2026-12-01T21:19:19.364781+00:00",
+     "odds": 2.17,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/mark-kotov-2",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-bournemouth-brighton-hove-albion",
+     "published_at": "2026-12-01T21:17:00+00:00",
+     "observed_at": "2026-12-01T21:19:19.364781+00:00",
+     "odds": 2.17,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/rino-mino",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-bournemouth-brighton-hove-albion",
+     "published_at": "2026-12-01T21:29:00+00:00",
+     "observed_at": "2026-12-01T21:39:19.784173+00:00",
+     "odds": 2.17,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/vsevolod-kozyrev-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-bournemouth-brighton-hove-albion",
+     "published_at": "2026-12-01T21:31:00+00:00",
+     "observed_at": "2026-12-01T21:39:19.784173+00:00",
+     "odds": 2.17,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/rados-nikiforov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-bournemouth-brighton-hove-albion",
+     "published_at": "2026-12-01T22:18:00+00:00",
+     "observed_at": "2026-12-01T22:27:04.458052+00:00",
+     "odds": 2.17,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/kostia-s",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-bournemouth-brighton-hove-albion",
+     "published_at": "2026-12-01T22:39:00+00:00",
+     "observed_at": "2026-12-01T22:47:04.594220+00:00",
+     "odds": 2.17,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/sergei-b-k",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-bournemouth-brighton-hove-albion",
+     "published_at": "2026-12-01T23:57:00+00:00",
+     "observed_at": "2026-12-02T00:11:47.068161+00:00",
+     "odds": 2.17,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/sergei-sergei-22",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-bournemouth-brighton-hove-albion",
+     "published_at": "2026-12-02T00:24:00+00:00",
+     "observed_at": "2026-12-02T00:33:47.365675+00:00",
+     "odds": 2.17,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/alisalashova",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-bournemouth-brighton-hove-albion",
+     "published_at": "2026-12-02T00:54:00+00:00",
+     "observed_at": "2026-12-02T01:13:48.818539+00:00",
+     "odds": 2.17,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/sergei-rozkov-7",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-bournemouth-brighton-hove-albion",
+     "published_at": "2026-12-02T01:21:00+00:00",
+     "observed_at": "2026-12-02T01:35:47.979407+00:00",
+     "odds": 2.17,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/ameliya-mixailova",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-bournemouth-brighton-hove-albion",
+     "published_at": "2026-12-02T01:29:00+00:00",
+     "observed_at": "2026-12-02T01:35:47.979407+00:00",
+     "odds": 2.17,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/roman-yuzovickii",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-bournemouth-brighton-hove-albion",
+     "published_at": "2026-12-02T03:15:00+00:00",
+     "observed_at": "2026-12-02T03:19:49.167920+00:00",
+     "odds": 2.17,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/rustam-rustem",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-bournemouth-brighton-hove-albion",
+     "published_at": "2026-12-02T03:35:00+00:00",
+     "observed_at": "2026-12-02T03:40:33.965259+00:00",
+     "odds": 2.17,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/eduard-prokopev-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-bournemouth-brighton-hove-albion",
+     "published_at": "2026-12-02T03:58:00+00:00",
+     "observed_at": "2026-12-02T04:00:34.641177+00:00",
+     "odds": 2.17,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/kamila-rozhdestvenskaya",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-bournemouth-brighton-hove-albion",
+     "published_at": "2026-12-02T04:19:00+00:00",
+     "observed_at": "2026-12-02T12:29:25.407246+00:00",
+     "odds": 2.17,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/football-stavki",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-bournemouth-brighton-hove-albion",
+     "published_at": "2026-12-02T04:42:00+00:00",
+     "observed_at": "2026-12-02T04:42:34.576215+00:00",
+     "odds": 2.17,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/nikolay-rodin-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-bournemouth-brighton-hove-albion",
+     "published_at": "2026-12-02T05:30:00+00:00",
+     "observed_at": "2026-12-02T05:42:51.575370+00:00",
+     "odds": 2.17,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/vladimir-48",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-bournemouth-brighton-hove-albion",
+     "published_at": "2026-12-02T05:35:00+00:00",
+     "observed_at": "2026-12-02T05:42:51.575370+00:00",
+     "odds": 2.17,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/igor-batalov-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-bournemouth-brighton-hove-albion",
+     "published_at": "2026-12-02T06:00:00+00:00",
+     "observed_at": "2026-12-02T06:04:50.987852+00:00",
+     "odds": 2.17,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/andrey-baturin-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-bournemouth-brighton-hove-albion",
+     "published_at": "2026-12-02T07:04:00+00:00",
+     "observed_at": "2026-12-02T07:08:51.189853+00:00",
+     "odds": 2.17,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/terminator-stavok",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-bournemouth-brighton-hove-albion",
+     "published_at": "2026-12-02T07:06:00+00:00",
+     "observed_at": "2026-12-02T07:08:51.189853+00:00",
+     "odds": 2.17,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/sergei-kitaev-2-akk",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-bournemouth-brighton-hove-albion",
+     "published_at": "2026-12-02T07:21:00+00:00",
+     "observed_at": "2026-12-02T07:28:51.760119+00:00",
+     "odds": 2.17,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/atg-black-mamba",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-bournemouth-brighton-hove-albion",
+     "published_at": "2026-12-02T07:43:00+00:00",
+     "observed_at": "2026-12-02T07:49:18.419957+00:00",
+     "odds": 2.17,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/bulent-oncu",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-bournemouth-brighton-hove-albion",
+     "published_at": "2026-12-02T08:27:00+00:00",
+     "observed_at": "2026-12-02T08:31:18.486300+00:00",
+     "odds": 2.17,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/sergey-evtyukhin",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-bournemouth-brighton-hove-albion",
+     "published_at": "2026-12-02T08:47:00+00:00",
+     "observed_at": "2026-12-02T08:51:19.253612+00:00",
+     "odds": 2.17,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/denis-oleynik",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-bournemouth-brighton-hove-albion",
+     "published_at": "2026-12-02T09:06:00+00:00",
+     "observed_at": "2026-12-02T09:12:51.863280+00:00",
+     "odds": 2.17,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/alan-sirer",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-bournemouth-brighton-hove-albion",
+     "published_at": "2026-12-02T09:31:00+00:00",
+     "observed_at": "2026-12-02T09:34:52.016542+00:00",
+     "odds": 2.17,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/randnety",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-bournemouth-brighton-hove-albion",
+     "published_at": "2026-12-02T10:06:00+00:00",
+     "observed_at": "2026-12-02T10:17:06.805039+00:00",
+     "odds": 2.17,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/xgenius",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-bournemouth-brighton-hove-albion",
+     "published_at": "2026-12-02T10:31:00+00:00",
+     "observed_at": "2026-12-02T12:29:25.407246+00:00",
+     "odds": 2.17,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/stil-morskoi",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-bournemouth-brighton-hove-albion",
+     "published_at": "2026-12-02T10:33:00+00:00",
+     "observed_at": "2026-12-02T10:39:54.084333+00:00",
+     "odds": 2.17,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/gennadiy-evrost",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-bournemouth-brighton-hove-albion",
+     "published_at": "2026-12-02T10:51:00+00:00",
+     "observed_at": "2026-12-02T12:29:25.407246+00:00",
+     "odds": 2.17,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/vitaliy-kolyada-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-bournemouth-brighton-hove-albion",
+     "published_at": "2026-12-02T11:18:00+00:00",
+     "observed_at": "2026-12-02T11:23:38.825149+00:00",
+     "odds": 2.17,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/valar-doxaeris",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-bournemouth-brighton-hove-albion",
+     "published_at": "2026-12-02T11:36:00+00:00",
+     "observed_at": "2026-12-02T11:45:05.721500+00:00",
+     "odds": 2.17,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/vladimirmikhailovskii",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-bournemouth-brighton-hove-albion",
+     "published_at": "2026-12-02T12:01:00+00:00",
+     "observed_at": "2026-12-02T12:05:05.993463+00:00",
+     "odds": 2.17,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/petr-trotsenko",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-bournemouth-brighton-hove-albion",
+     "published_at": "2026-12-02T12:02:00+00:00",
+     "observed_at": "2026-12-02T12:05:05.993463+00:00",
+     "odds": 2.17,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/maksim-builov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-bournemouth-brighton-hove-albion",
+     "published_at": "2026-12-02T12:03:00+00:00",
+     "observed_at": "2026-12-02T12:29:25.407246+00:00",
+     "odds": 2.17,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/anatoliy-kochergin",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-bournemouth-brighton-hove-albion",
+     "published_at": "2026-12-02T12:28:00+00:00",
+     "observed_at": "2026-12-02T12:29:25.407246+00:00",
+     "odds": 2.17,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/luciferik",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-bournemouth-brighton-hove-albion",
+     "published_at": "2026-12-02T13:23:00+00:00",
+     "observed_at": "2026-12-02T19:21:36.956263+00:00",
+     "odds": 2.17,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/-304",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-bournemouth-brighton-hove-albion",
+     "published_at": "2026-12-02T13:47:00+00:00",
+     "observed_at": "2026-12-02T13:53:25.025733+00:00",
+     "odds": 2.17,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/siraz-33",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-bournemouth-brighton-hove-albion",
+     "published_at": "2026-12-02T13:49:00+00:00",
+     "observed_at": "2026-12-02T13:53:25.025733+00:00",
+     "odds": 2.17,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/aleksandr-koryakov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-bournemouth-brighton-hove-albion",
+     "published_at": "2026-12-02T13:55:00+00:00",
+     "observed_at": "2026-12-02T19:21:36.956263+00:00",
+     "odds": 2.17,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/aleksandr-kolesnikov-40",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-bournemouth-brighton-hove-albion",
+     "published_at": "2026-12-02T14:08:00+00:00",
+     "observed_at": "2026-12-02T14:15:15.513946+00:00",
+     "odds": 2.17,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/konstantin-bloxin",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-bournemouth-brighton-hove-albion",
+     "published_at": "2026-12-02T16:20:00+00:00",
+     "observed_at": "2026-12-02T19:21:36.956263+00:00",
+     "odds": 2.17,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/plohish",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-bournemouth-brighton-hove-albion",
+     "published_at": "2026-12-02T16:24:00+00:00",
+     "observed_at": "2026-12-02T16:32:26.174042+00:00",
+     "odds": 2.17,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/konstantin-dmitriev-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-bournemouth-brighton-hove-albion",
+     "published_at": "2026-12-02T16:25:00+00:00",
+     "observed_at": "2026-12-02T16:32:26.174042+00:00",
+     "odds": 2.17,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/sergey-belokon",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-bournemouth-brighton-hove-albion",
+     "published_at": "2026-12-02T16:48:00+00:00",
+     "observed_at": "2026-12-02T16:52:41.754031+00:00",
+     "odds": 2.17,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/luka-mudishhev",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-bournemouth-brighton-hove-albion",
+     "published_at": "2026-12-02T16:50:00+00:00",
+     "observed_at": "2026-12-02T16:52:41.754031+00:00",
+     "odds": 2.17,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/ilya-valerevich-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-bournemouth-brighton-hove-albion",
+     "published_at": "2026-12-02T17:28:00+00:00",
+     "observed_at": "2026-12-02T17:35:04.064788+00:00",
+     "odds": 2.17,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/oleg-zakharevskiy",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-bournemouth-brighton-hove-albion",
+     "published_at": "2026-12-02T17:30:00+00:00",
+     "observed_at": "2026-12-02T17:35:04.064788+00:00",
+     "odds": 2.17,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/denis-levykin",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-bournemouth-brighton-hove-albion",
+     "published_at": "2026-12-02T17:50:00+00:00",
+     "observed_at": "2026-12-02T17:55:43.423164+00:00",
+     "odds": 2.17,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/kecom-kecom",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-bournemouth-brighton-hove-albion",
+     "published_at": "2026-12-02T18:10:00+00:00",
+     "observed_at": "2026-12-02T18:16:54.629678+00:00",
+     "odds": 2.17,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/londonskiy",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-bournemouth-brighton-hove-albion",
+     "published_at": "2026-12-02T18:34:00+00:00",
+     "observed_at": "2026-12-02T18:38:44.086137+00:00",
+     "odds": 2.11,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/lev-matkin-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-bournemouth-brighton-hove-albion",
+     "published_at": "2026-12-02T18:53:00+00:00",
+     "observed_at": "2026-12-02T18:59:36.417075+00:00",
+     "odds": 2.11,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/r-r-5",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-bournemouth-brighton-hove-albion",
+     "published_at": "2026-12-02T19:20:00+00:00",
+     "observed_at": "2026-12-02T19:21:36.956263+00:00",
+     "odds": 2.28,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/aleksandr-gerasimov-21",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-bournemouth-brighton-hove-albion",
+     "published_at": "2026-12-02T19:20:00+00:00",
+     "observed_at": "2026-12-02T19:21:36.956263+00:00",
+     "odds": 2.28,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/ilya-doms-2",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-bournemouth-brighton-hove-albion",
+     "published_at": "2026-12-02T19:31:00+00:00",
+     "observed_at": "2026-12-02T19:41:43.329110+00:00",
+     "odds": 2.28,
+     "price_kind": "author_recorded"
+    }
+   ]
+  },
+  "bold": {},
+  "value": null,
+  "odds_src": "среднее по букмекерам",
+  "model_w": 0.0,
+  "learned_n": 1681,
+  "stavka_signal": {
+   "status": "baseline_better",
+   "weight": 0.0,
+   "authors": 94,
+   "votes": {
+    "H": 59.222581269394475,
+    "D": 10.005798126617977,
+    "A": 4.057505745590676,
+    "O25": 19.1013737329368,
+    "U25": 2.0445282838067795
+   },
+   "source": "https://stavka.tv",
+   "snapshot": "E0|401879223"
+  },
+  "research": {
+   "articles": [
+    {
+     "id": "935bb246e953073a118b8e67",
+     "kind": "context",
+     "provider": "metaratings",
+     "source": "https://metaratings.ru/prognozy/futbol/bornmut-brajton-prognoz-na-match-apl-2-dekabrya-2026-goda/",
+     "sport": "football",
+     "div": "E0",
+     "event_id": "401879223",
+     "kickoff": "2026-12-02T20:15:00+00:00",
+     "published_at": "2026-12-01T14:15:00+00:00",
+     "observed_at": "2026-12-01T14:28:49.237149+00:00",
+     "tables": []
+    },
+    {
+     "id": "e0f3de8cfa86b61a334e1523",
+     "kind": "context",
+     "provider": "livesport",
+     "source": "https://www.livesport.ru/tips/football/2026/12/02/bournemouth-brightnon-hove-albion/",
+     "sport": "football",
+     "div": "E0",
+     "event_id": "401879223",
+     "kickoff": "2026-12-02T20:15:00+00:00",
+     "published_at": "2026-12-01T19:15:00+00:00",
+     "observed_at": "2026-12-01T19:40:24.487583+00:00",
+     "tables": [
+      [
+       [
+        "",
+        "Букмекер",
+        "1",
+        "x",
+        "2",
+        "Новым игрокам",
+        ""
+       ],
+       [
+        "",
+        "",
+        "2.20",
+        "3.53",
+        "3.14",
+        "Фрибет",
+        "30 000 ₽"
+       ],
+       [
+        "",
+        "",
+        "2.20",
+        "3.55",
+        "3.15",
+        "Фрибет всем",
+        "10 000 ₽"
+       ],
+       [
+        "",
+        "",
+        "2.45",
+        "3.60",
+        "2.75",
+        "Фрибет",
+        "1000 ₽"
+       ]
+      ]
+     ]
+    }
+   ],
+   "dossier": {
+    "observed_at": "2026-12-02T19:52:03.723914+00:00",
+    "kickoff": "2026-12-02T20:15:00+00:00",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879223",
+    "status": "available",
+    "facts": {
+     "table": {
+      "359": {
+       "rank": "1",
+       "gp": "12",
+       "w": "9",
+       "d": "2",
+       "l": "1",
+       "gd": "+10",
+       "pts": "29",
+       "of": 20,
+       "raw": {
+        "GP": "12",
+        "L": "1",
+        "GD": "+10",
+        "P": "29",
+        "D": "2",
+        "W": "9",
+        "R": "1",
+        "Total": "9-2-1"
+       },
+       "group": "English Premier League Standings"
+      },
+      "382": {
+       "rank": "2",
+       "gp": "12",
+       "w": "7",
+       "d": "2",
+       "l": "3",
+       "gd": "+8",
+       "pts": "23",
+       "of": 20,
+       "raw": {
+        "GP": "12",
+        "L": "3",
+        "GD": "+8",
+        "P": "23",
+        "D": "2",
+        "W": "7",
+        "R": "2",
+        "Total": "7-2-3"
+       },
+       "group": "English Premier League Standings"
+      },
+      "331": {
+       "rank": "3",
+       "gp": "12",
+       "w": "7",
+       "d": "1",
+       "l": "4",
+       "gd": "+16",
+       "pts": "22",
+       "of": 20,
+       "raw": {
+        "GP": "12",
+        "L": "4",
+        "GD": "+16",
+        "P": "22",
+        "D": "1",
+        "W": "7",
+        "R": "3",
+        "Total": "7-1-4"
+       },
+       "group": "English Premier League Standings"
+      },
+      "364": {
+       "rank": "4",
+       "gp": "12",
+       "w": "6",
+       "d": "4",
+       "l": "2",
+       "gd": "+8",
+       "pts": "22",
+       "of": 20,
+       "raw": {
+        "GP": "12",
+        "L": "2",
+        "GD": "+8",
+        "P": "22",
+        "D": "4",
+        "W": "6",
+        "R": "4",
+        "Total": "6-4-2"
+       },
+       "group": "English Premier League Standings"
+      },
+      "349": {
+       "rank": "5",
+       "gp": "12",
+       "w": "6",
+       "d": "3",
+       "l": "3",
+       "gd": "+5",
+       "pts": "21",
+       "of": 20,
+       "raw": {
+        "GP": "12",
+        "L": "3",
+        "GD": "+5",
+        "P": "21",
+        "D": "3",
+        "W": "6",
+        "R": "5",
+        "Total": "6-3-3"
+       },
+       "group": "English Premier League Standings"
+      },
+      "337": {
+       "rank": "6",
+       "gp": "12",
+       "w": "5",
+       "d": "5",
+       "l": "2",
+       "gd": "+13",
+       "pts": "20",
+       "of": 20,
+       "raw": {
+        "GP": "12",
+        "L": "2",
+        "GD": "+13",
+        "P": "20",
+        "D": "5",
+        "W": "5",
+        "R": "6",
+        "Total": "5-5-2"
+       },
+       "group": "English Premier League Standings"
+      },
+      "357": {
+       "rank": "7",
+       "gp": "12",
+       "w": "5",
+       "d": "5",
+       "l": "2",
+       "gd": "+8",
+       "pts": "20",
+       "of": 20,
+       "raw": {
+        "GP": "12",
+        "L": "2",
+        "GD": "+8",
+        "P": "20",
+        "D": "5",
+        "W": "5",
+        "R": "7",
+        "Total": "5-5-2"
+       },
+       "group": "English Premier League Standings"
+      },
+      "367": {
+       "rank": "8",
+       "gp": "12",
+       "w": "5",
+       "d": "3",
+       "l": "4",
+       "gd": "+3",
+       "pts": "18",
+       "of": 20,
+       "raw": {
+        "GP": "12",
+        "L": "4",
+        "GD": "+3",
+        "P": "18",
+        "D": "3",
+        "W": "5",
+        "R": "8",
+        "Total": "5-3-4"
+       },
+       "group": "English Premier League Standings"
+      },
+      "306": {
+       "rank": "9",
+       "gp": "12",
+       "w": "4",
+       "d": "5",
+       "l": "3",
+       "gd": "+3",
+       "pts": "17",
+       "of": 20,
+       "raw": {
+        "GP": "12",
+        "L": "3",
+        "GD": "+3",
+        "P": "17",
+        "D": "5",
+        "W": "4",
+        "R": "9",
+        "Total": "4-5-3"
+       },
+       "group": "English Premier League Standings"
+      },
+      "368": {
+       "rank": "10",
+       "gp": "12",
+       "w": "4",
+       "d": "5",
+       "l": "3",
+       "gd": "-2",
+       "pts": "17",
+       "of": 20,
+       "raw": {
+        "GP": "12",
+        "L": "3",
+        "GD": "-2",
+        "P": "17",
+        "D": "5",
+        "W": "4",
+        "R": "10",
+        "Total": "4-5-3"
+       },
+       "group": "English Premier League Standings"
+      },
+      "363": {
+       "rank": "11",
+       "gp": "12",
+       "w": "5",
+       "d": "1",
+       "l": "6",
+       "gd": "-1",
+       "pts": "16",
+       "of": 20,
+       "raw": {
+        "GP": "12",
+        "L": "6",
+        "GD": "-1",
+        "P": "16",
+        "D": "1",
+        "W": "5",
+        "R": "11",
+        "Total": "5-1-6"
+       },
+       "group": "English Premier League Standings"
+      },
+      "361": {
+       "rank": "12",
+       "gp": "12",
+       "w": "4",
+       "d": "4",
+       "l": "4",
+       "gd": "-2",
+       "pts": "16",
+       "of": 20,
+       "raw": {
+        "GP": "12",
+        "L": "4",
+        "GD": "-2",
+        "P": "16",
+        "D": "4",
+        "W": "4",
+        "R": "12",
+        "Total": "4-4-4"
+       },
+       "group": "English Premier League Standings"
+      },
+      "362": {
+       "rank": "13",
+       "gp": "12",
+       "w": "3",
+       "d": "6",
+       "l": "3",
+       "gd": "-3",
+       "pts": "15",
+       "of": 20,
+       "raw": {
+        "GP": "12",
+        "L": "3",
+        "GD": "-3",
+        "P": "15",
+        "D": "6",
+        "W": "3",
+        "R": "13",
+        "Total": "3-6-3"
+       },
+       "group": "English Premier League Standings"
+      },
+      "388": {
+       "rank": "14",
+       "gp": "13",
+       "w": "5",
+       "d": "0",
+       "l": "8",
+       "gd": "-9",
+       "pts": "15",
+       "of": 20,
+       "raw": {
+        "GP": "13",
+        "L": "8",
+        "GD": "-9",
+        "P": "15",
+        "D": "0",
+        "W": "5",
+        "R": "14",
+        "Total": "5-0-8"
+       },
+       "group": "English Premier League Standings"
+      },
+      "393": {
+       "rank": "15",
+       "gp": "12",
+       "w": "3",
+       "d": "3",
+       "l": "6",
+       "gd": "-5",
+       "pts": "12",
+       "of": 20,
+       "raw": {
+        "GP": "12",
+        "L": "6",
+        "GD": "-5",
+        "P": "12",
+        "D": "3",
+        "W": "3",
+        "R": "15",
+        "Total": "3-3-6"
+       },
+       "group": "English Premier League Standings"
+      },
+      "373": {
+       "rank": "16",
+       "gp": "13",
+       "w": "3",
+       "d": "3",
+       "l": "7",
+       "gd": "-9",
+       "pts": "12",
+       "of": 20,
+       "raw": {
+        "GP": "13",
+        "L": "7",
+        "GD": "-9",
+        "P": "12",
+        "D": "3",
+        "W": "3",
+        "R": "16",
+        "Total": "3-3-7"
+       },
+       "group": "English Premier League Standings"
+      },
+      "370": {
+       "rank": "17",
+       "gp": "12",
+       "w": "2",
+       "d": "5",
+       "l": "5",
+       "gd": "-3",
+       "pts": "11",
+       "of": 20,
+       "raw": {
+        "GP": "12",
+        "L": "5",
+        "GD": "-3",
+        "P": "11",
+        "D": "5",
+        "W": "2",
+        "R": "17",
+        "Total": "2-5-5"
+       },
+       "group": "English Premier League Standings"
+      },
+      "366": {
+       "rank": "18",
+       "gp": "12",
+       "w": "2",
+       "d": "3",
+       "l": "7",
+       "gd": "-11",
+       "pts": "9",
+       "of": 20,
+       "raw": {
+        "GP": "12",
+        "L": "7",
+        "GD": "-11",
+        "P": "9",
+        "D": "3",
+        "W": "2",
+        "R": "18",
+        "Total": "2-3-7"
+       },
+       "group": "English Premier League Standings"
+      },
+      "360": {
+       "rank": "19",
+       "gp": "12",
+       "w": "1",
+       "d": "5",
+       "l": "6",
+       "gd": "-13",
+       "pts": "8",
+       "of": 20,
+       "raw": {
+        "GP": "12",
+        "L": "6",
+        "GD": "-13",
+        "P": "8",
+        "D": "5",
+        "W": "1",
+        "R": "19",
+        "Total": "1-5-6"
+       },
+       "group": "English Premier League Standings"
+      },
+      "384": {
+       "rank": "20",
+       "gp": "12",
+       "w": "2",
+       "d": "1",
+       "l": "9",
+       "gd": "-16",
+       "pts": "7",
+       "of": 20,
+       "raw": {
+        "GP": "12",
+        "L": "9",
+        "GD": "-16",
+        "P": "7",
+        "D": "1",
+        "W": "2",
+        "R": "20",
+        "Total": "2-1-9"
+       },
+       "group": "English Premier League Standings"
+      }
+     },
+     "last5": {
+      "349": [
+       {
+        "res": "W",
+        "gf": 3,
+        "ga": 1,
+        "opp": "Sparta Prague",
+        "home": false,
+        "date": "2026-11-05"
+       },
+       {
+        "res": "W",
+        "gf": 2,
+        "ga": 1,
+        "opp": "Ipswich Town",
+        "home": false,
+        "date": "2026-11-08"
+       },
+       {
+        "res": "W",
+        "gf": 2,
+        "ga": 0,
+        "opp": "Nottingham Forest",
+        "home": true,
+        "date": "2026-11-21"
+       },
+       {
+        "res": "W",
+        "gf": 2,
+        "ga": 1,
+        "opp": "Celta Vigo",
+        "home": false,
+        "date": "2026-11-26"
+       },
+       {
+        "res": "W",
+        "gf": 2,
+        "ga": 1,
+        "opp": "Fulham",
+        "home": false,
+        "date": "2026-11-29"
+       }
+      ],
+      "331": [
+       {
+        "res": "W",
+        "gf": 1,
+        "ga": 0,
+        "opp": "Getafe",
+        "home": false,
+        "date": "2026-11-05"
+       },
+       {
+        "res": "W",
+        "gf": 2,
+        "ga": 0,
+        "opp": "Brentford",
+        "home": true,
+        "date": "2026-11-08"
+       },
+       {
+        "res": "L",
+        "gf": 0,
+        "ga": 2,
+        "opp": "Hull City",
+        "home": false,
+        "date": "2026-11-22"
+       },
+       {
+        "res": "W",
+        "gf": 4,
+        "ga": 0,
+        "opp": "Universitatea Craiova",
+        "home": true,
+        "date": "2026-11-26"
+       },
+       {
+        "res": "L",
+        "gf": 0,
+        "ga": 1,
+        "opp": "Newcastle United",
+        "home": true,
+        "date": "2026-11-29"
+       }
+      ]
+     },
+     "h2h": [
+      {
+       "date": "2026-01-19",
+       "home_id": "331",
+       "hs": "1",
+       "as": "1"
+      },
+      {
+       "date": "2025-09-13",
+       "home_id": "349",
+       "hs": "2",
+       "as": "1"
+      },
+      {
+       "date": "2025-02-25",
+       "home_id": "331",
+       "hs": "2",
+       "as": "1"
+      },
+      {
+       "date": "2024-11-23",
+       "home_id": "349",
+       "hs": "1",
+       "as": "2"
+      },
+      {
+       "date": "2024-04-28",
+       "home_id": "349",
+       "hs": "3",
+       "as": "0"
+      }
+     ],
+     "lineups": {
+      "349": {
+       "formation": "4-2-3-1",
+       "starters": [
+        "Djordje Petrovic",
+        "James Hill",
+        "Adam Smith",
+        "António Silva",
+        "Adrien Truffert",
+        "Tyler Adams",
+        "Rayan",
+        "Alex Scott",
+        "Junior Kroupi",
+        "Amine Adli",
+        "Evanilson"
+       ]
+      },
+      "331": {
+       "formation": "4-2-3-1",
+       "starters": [
+        "Bart Verbruggen",
+        "Ferdi Kadioglu",
+        "Pascal Struijk",
+        "Luka Vuskovic",
+        "Costinha",
+        "Jack Hinshelwood",
+        "Maxim De Cuyper",
+        "Pascal Gross",
+        "Chema Andrés",
+        "Diego Gómez",
+        "Charalambos Kostoulas"
+       ]
+      }
+     },
+     "leaders": {
+      "349": [
+       [
+        "Goals",
+        "Marcus Tavernier",
+        "Matches: 12, Goals: 6"
+       ],
+       [
+        "Assists",
+        "Evanilson",
+        "Matches: 12, Assists: 5"
+       ],
+       [
+        "Total Shots",
+        "Rayan",
+        "36"
+       ]
+      ],
+      "331": [
+       [
+        "Goals",
+        "Pascal Gross",
+        "Matches: 12, Goals: 4"
+       ],
+       [
+        "Assists",
+        "Pascal Gross",
+        "Matches: 12, Assists: 4"
+       ],
+       [
+        "Total Shots",
+        "Diego Gómez",
+        "35"
+       ]
+      ]
+     },
+     "venue": "Vitality Stadium",
+     "city": "Bournemouth"
+    }
+   }
+  },
+  "extra": {
+   "corners": {
+    "home": 4.854798503861003,
+    "away": 4.549951737451737,
+    "total": 9.40475024131274,
+    "lines": {
+     "8.5": 0.5963584689474628,
+     "9.5": 0.4657620605521158,
+     "10.5": 0.3429394002150441
+    }
+   },
+   "cards": {
+    "total": 4.175,
+    "lines": {
+     "3.5": 0.5999510064686022,
+     "4.5": 0.4053096082924047,
+     "5.5": 0.24278404081527993
+    }
+   }
+  },
+  "msg_id": 10785,
+  "btn": 2
  },
  "401878751": {
   "status": "waiting_data",
@@ -14171,7 +15559,7 @@
   "sport": "football",
   "div": "E0",
   "reason": "no_qualified_real_market",
-  "retry_at": 1796241463.7714
+  "retry_at": 1796242064.060103
  },
  "401878750": {
   "status": "waiting_data",
@@ -14179,7 +15567,7 @@
   "sport": "football",
   "div": "E0",
   "reason": "no_qualified_real_market",
-  "retry_at": 1796241463.7714
+  "retry_at": 1796242064.060103
  },
  "401879217": {
   "status": "waiting_data",
@@ -14187,7 +15575,7 @@
   "sport": "football",
   "div": "E0",
   "reason": "no_qualified_real_market",
-  "retry_at": 1796241463.7714
+  "retry_at": 1796242064.060103
  },
  "401882700": {
   "status": "waiting_data",
