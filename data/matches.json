@@ -14719,20 +14719,413 @@
   }
  },
  "401936425": {
-  "status": "waiting_data",
-  "kickoff": "2026-12-02T22:00:00+03:00",
-  "sport": "football",
+  "id": "401936425",
   "div": "CDR",
-  "reason": "no_qualified_real_market",
-  "retry_at": 1796234993.504261
+  "slug": "esp.copa_del_rey",
+  "kickoff": "2026-12-02T22:00:00+03:00",
+  "state": "pre",
+  "completed": false,
+  "status": "reviewed",
+  "detail": "Scheduled",
+  "home": {
+   "id": "6832",
+   "name": "Almería",
+   "short": "Almería",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6832.png",
+   "color": "C8142F",
+   "alt": "1a1a1a",
+   "form": "DWWWD",
+   "score": "0",
+   "ru": "Almería"
+  },
+  "away": {
+   "id": "3747",
+   "name": "Granada",
+   "short": "Granada",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3747.png",
+   "color": "C8142F",
+   "alt": "3366CC",
+   "form": "WDWWW",
+   "score": "0",
+   "ru": "Granada"
+  },
+  "odds": {
+   "H": 1.87,
+   "D": 3.85,
+   "A": 4.0,
+   "line": 2.5,
+   "over": 1.714,
+   "under": 2.1,
+   "spread_h": [
+    -0.5,
+    1.769
+   ],
+   "spread_a": [
+    0.5,
+    1.909
+   ]
+  },
+  "venue": "Power Horse Stadium",
+  "clock": "0'",
+  "goals": [],
+  "open": {
+   "O25": 0.552
+  },
+  "top": false,
+  "lam": [
+   1.7566717973964494,
+   1.134621295999346
+  ],
+  "probs": {
+   "H": 0.5105340285748821,
+   "D": 0.2528170721502007,
+   "A": 0.23664889927491686,
+   "1X": 0.7633511007250827,
+   "12": 0.7471829278497989,
+   "X2": 0.4894659714251177,
+   "BTTS_Y": 0.5701921481836176,
+   "BTTS_N": 0.42980785181638204,
+   "O15": 0.7928659322546762,
+   "U15": 0.2071340677453233,
+   "O25": 0.5520184140729079,
+   "U25": 0.44798158592709164,
+   "O35": 0.328427802070657,
+   "U35": 0.671572197929343,
+   "H_O05": 0.8273811531241838,
+   "H_O15": 0.5241464931183427,
+   "A_O05": 0.6784561203033143,
+   "A_O15": 0.3136255868012037,
+   "H-1.5": 0.286499409227063,
+   "A+1.5": 0.7135005907729367,
+   "A-1.5": 0.0950805702046305,
+   "H+1.5": 0.9049194297953691,
+   "H-2.5": 0.12773509565461985,
+   "A-2.5": 0.028847712521447015,
+   "H+2.5": 0.9711522874785524,
+   "A+2.5": 0.87226490434538,
+   "O45": 0.1668113040130949,
+   "U45": 0.8331886959869049,
+   "H_O25": 0.25780460550566175,
+   "A_O25": 0.10665334043005477,
+   "H&O15": 0.4218811205609997,
+   "A&O15": 0.1825226142995949,
+   "H&BTTS": 0.25334502363431577,
+   "A&BTTS": 0.12838492715522012,
+   "1X&U35": 0.5054451212423057,
+   "X2&U35": 0.3499615552523193,
+   "BTTS&O25": 0.45071254437445457,
+   "HT_H": 0.3803879190634014,
+   "HT_D": 0.4112936364171265,
+   "HT_A": 0.20831844451947218,
+   "HT_O05": 0.7189725933777362,
+   "HT_U05": 0.2810274066222638,
+   "HT_O15": 0.3823504363889897,
+   "HT_U15": 0.6176495636110104
+  },
+  "scores": [
+   [
+    "1:1",
+    0.11947960380916331
+   ],
+   [
+    "2:1",
+    0.09716965295169379
+   ],
+   [
+    "1:0",
+    0.08865290801388254
+   ]
+  ],
+  "main": {
+   "key": "O25",
+   "label": "ТБ 2.5",
+   "p": 0.552,
+   "odds": 1.71,
+   "est": false,
+   "stake": 0.5,
+   "strategy": "external_trial",
+   "selection_mode": "external_fallback",
+   "trial_expires_at": null,
+   "probability_origin": "baseline_model",
+   "model_edge": -0.05605,
+   "source_count": 7,
+   "source_refs": [
+    {
+     "author": "/predictors/denis-rotermel",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-almeria-granada",
+     "published_at": "2026-12-01T06:10:00+00:00",
+     "observed_at": "2026-12-02T02:57:49.861488+00:00",
+     "odds": 1.84,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/novyi-profi-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-almeria-granada",
+     "published_at": "2026-12-01T07:38:00+00:00",
+     "observed_at": "2026-12-02T02:57:49.861488+00:00",
+     "odds": 1.84,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/artem-lasin",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-almeria-granada",
+     "published_at": "2026-12-01T18:58:00+00:00",
+     "observed_at": "2026-12-02T02:57:49.861488+00:00",
+     "odds": 1.84,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/sergey-osipov-2",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-almeria-granada",
+     "published_at": "2026-12-02T02:22:00+00:00",
+     "observed_at": "2026-12-02T02:57:49.861488+00:00",
+     "odds": 1.84,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/georgii-domnikov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-almeria-granada",
+     "published_at": "2026-12-02T10:22:00+00:00",
+     "observed_at": "2026-12-02T17:55:43.423164+00:00",
+     "odds": 1.75,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/vladimir-prikhodko",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-almeria-granada",
+     "published_at": "2026-12-02T11:42:00+00:00",
+     "observed_at": "2026-12-02T17:55:43.423164+00:00",
+     "odds": 1.75,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/sutorr",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-almeria-granada",
+     "published_at": "2026-12-02T16:11:00+00:00",
+     "observed_at": "2026-12-02T17:55:43.423164+00:00",
+     "odds": 1.75,
+     "price_kind": "author_recorded"
+    }
+   ]
+  },
+  "bold": {},
+  "value": null,
+  "odds_src": "DraftKings",
+  "model_w": 0.0,
+  "learned_n": 1678,
+  "stavka_signal": {
+   "status": "baseline_better",
+   "weight": 0.0,
+   "authors": 8,
+   "votes": {
+    "O25": 6.9442940390661585,
+    "U25": 1.0
+   },
+   "source": "https://stavka.tv",
+   "snapshot": "CDR|401936425"
+  },
+  "research": {
+   "articles": [],
+   "dossier": {
+    "observed_at": "2026-12-02T18:09:46.316069+00:00",
+    "kickoff": "2026-12-02T19:00:00+00:00",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.copa_del_rey/summary?event=401936425",
+    "status": "available",
+    "facts": {
+     "last5": {
+      "6832": [
+       {
+        "res": "D",
+        "gf": 1,
+        "ga": 1,
+        "opp": "Eibar",
+        "home": false,
+        "date": "2026-10-31"
+       },
+       {
+        "res": "W",
+        "gf": 1,
+        "ga": 0,
+        "opp": "Girona",
+        "home": false,
+        "date": "2026-11-08"
+       },
+       {
+        "res": "W",
+        "gf": 2,
+        "ga": 1,
+        "opp": "FC Andorra",
+        "home": true,
+        "date": "2026-11-14"
+       },
+       {
+        "res": "W",
+        "gf": 3,
+        "ga": 2,
+        "opp": "Ceuta",
+        "home": false,
+        "date": "2026-11-23"
+       },
+       {
+        "res": "W",
+        "gf": 1,
+        "ga": 0,
+        "opp": "Sporting Gijón",
+        "home": true,
+        "date": "2026-11-29"
+       }
+      ],
+      "3747": [
+       {
+        "res": "W",
+        "gf": 3,
+        "ga": 0,
+        "opp": "Cieza",
+        "home": false,
+        "date": "2026-10-29"
+       },
+       {
+        "res": "W",
+        "gf": 2,
+        "ga": 0,
+        "opp": "Eldense",
+        "home": false,
+        "date": "2026-11-01"
+       },
+       {
+        "res": "W",
+        "gf": 1,
+        "ga": 0,
+        "opp": "Las Palmas",
+        "home": true,
+        "date": "2026-11-15"
+       },
+       {
+        "res": "D",
+        "gf": 1,
+        "ga": 1,
+        "opp": "CD Sabadell",
+        "home": false,
+        "date": "2026-11-21"
+       },
+       {
+        "res": "W",
+        "gf": 3,
+        "ga": 1,
+        "opp": "Ceuta",
+        "home": true,
+        "date": "2026-11-29"
+       }
+      ]
+     },
+     "h2h": [
+      {
+       "date": "2026-04-26",
+       "home_id": "3747",
+       "hs": "2",
+       "as": "4"
+      },
+      {
+       "date": "2026-01-03",
+       "home_id": "6832",
+       "hs": "3",
+       "as": "2"
+      },
+      {
+       "date": "2025-04-05",
+       "home_id": "3747",
+       "hs": "3",
+       "as": "1"
+      },
+      {
+       "date": "2024-11-30",
+       "home_id": "6832",
+       "hs": "2",
+       "as": "1"
+      },
+      {
+       "date": "2024-02-18",
+       "home_id": "3747",
+       "hs": "1",
+       "as": "1"
+      }
+     ],
+     "lineups": {
+      "3747": {
+       "formation": null,
+       "starters": [
+        "Raúl Lizoain",
+        "Diego Hormigo",
+        "Rubén Alcaraz",
+        "Sergio Rodelas",
+        "Ángelo García Hidalgo",
+        "Mario Jiménez Gambin",
+        "Dylan Rodríguez Vellisca",
+        "Bourama Dembelé",
+        "José Arnaiz",
+        "Alejandro Marqués",
+        "Benedikt Gimber"
+       ]
+      }
+     },
+     "leaders": {
+      "6832": [
+       [
+        "Goals",
+        "Thalys",
+        "Matches: 1, Goals: 1"
+       ],
+       [
+        "Assists",
+        "Álex Sola",
+        "Matches: 1, Assists: 1"
+       ],
+       [
+        "Total Shots",
+        "",
+        ""
+       ]
+      ],
+      "3747": [
+       [
+        "Goals",
+        "Diego Hormigo",
+        "Matches: 1, Goals: 1"
+       ],
+       [
+        "Assists",
+        "",
+        ""
+       ],
+       [
+        "Total Shots",
+        "",
+        ""
+       ]
+      ]
+     },
+     "venue": "Power Horse Stadium",
+     "city": "Almería"
+    }
+   }
+  },
+  "msg_id": 10753,
+  "btn": 2
  },
  "401936402": {
   "status": "waiting_data",
   "kickoff": "2026-12-02T22:00:00+03:00",
   "sport": "football",
   "div": "CDR",
-  "reason": "edge_below_minimum",
-  "retry_at": 1796234993.504261
+  "reason": "no_qualified_real_market",
+  "retry_at": 1796235688.078144
  },
  "401936433": {
   "status": "waiting_data",
@@ -14740,6 +15133,6 @@
   "sport": "football",
   "div": "CDR",
   "reason": "edge_below_minimum",
-  "retry_at": 1796234993.504261
+  "retry_at": 1796235688.078144
  }
 }
