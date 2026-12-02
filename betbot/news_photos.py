@@ -58,28 +58,44 @@ def find(title,text,sport,state):
  if not entities:entities=photos.names(title,'')[:2]
  for entity in entities:
   matches,en=photos._wikidata(entity,sport)
-  if not matches and en:matches=photos._commons_search(en,must=(en.split()[-1].lower(),))
-  # Require subject terms in metadata when falling back to search.
-  if not matches and len(entity.split())>=2:matches=openverse(entity)
+  # A same-name global search is not proof of identity. Only files linked to
+  # a verified sport-specific Wikidata entity may represent a named subject.
   for p in matches:
+   if not p.get('identity_id') or p.get('identity_sport') != sport:continue
+   description=p.get('description','').lower()
+   conflicts={'football':r'фигурн|figure skating|ice skating','hockey':r'футбол|soccer|basketball','basketball':r'figure skating|ice hockey','tennis':r'table tennis|настольн','esports':r'figure skating'}
+   if re.search(conflicts.get(sport,r'(?!)'),description):continue
    if not licensed(p) or p['url'] in state.get('img_used',[]):continue
    if sum(len(p.get(k,'')) for k in ('author','source_url','license_url','license'))>300:continue
    if not en and not all(w.lower()[:5] in p.get('title','').lower() for w in entity.split() if len(w)>3):continue
    p={**p,'entity':entity,'query':en or entity,'role':'archive_subject_portrait'}
    candidates.append(p)
   if len(candidates)>=4:break
- candidates.sort(key=lambda p: int(next(iter(re.findall(r'(?:19|20)\d{2}',p.get('captured_at') or '')),0)),reverse=True)
- for p in candidates[:4]:
-  raw=download(p['url'])
-  if not raw:continue
-  fingerprint=dhash(raw)
-  if repeated(fingerprint,state.get('newsroom',{}).get('image_hashes',[])):continue
-  from .photo_clip import verify
-  clip=verify(raw,p['query'],sport)
-  if clip.get('status')=='unavailable':return None
-  if not clip.get('passed'):continue
-  return {**p,'hash':fingerprint,'clip':clip,'bytes':raw}
+ def choose(pool):
+  pool.sort(key=lambda p: int(next(iter(re.findall(r'(?:19|20)\d{2}',p.get('captured_at') or '')),0)),reverse=True)
+  for p in pool[:4]:
+   if not licensed(p) or p['url'] in state.get('img_used',[]):continue
+   if re.search(r'\b(?:logo|crest|construction|demolition|render|ai.generated|uav|drone|unmanned|artillery)\b|строительств|логотип|беспилот|безпілот|артиллер|артилер',p.get('title','')+' '+p.get('description',''),re.I):continue
+   raw=download(p['url'])
+   if not raw:continue
+   fingerprint=dhash(raw)
+   if repeated(fingerprint,state.get('newsroom',{}).get('image_hashes',[])):continue
+   from .photo_clip import verify
+   clip=verify(raw,p['query'],sport,role=p.get('role',''))
+   if not clip.get('passed'):continue
+   return {**p,'hash':fingerprint,'clip':clip,'bytes':raw}
+  return None
+ chosen=choose(candidates)
+ if chosen:return chosen
+ from .news_entities import clubs
+ from .news_stock import club_candidates
+ for club in clubs(title+' '+text[:900])[:2]:
+  chosen=choose(photos.venue_photos(club,sport))
+  if chosen:return chosen
+  chosen=choose(club_candidates(club,sport))
+  if chosen:return chosen
  return None
+
 
 def remember(state,p):
  photos.remember(state,p['url']);history=state.setdefault('newsroom',{}).setdefault('image_hashes',[])

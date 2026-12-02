@@ -1,0 +1,51 @@
+name: Verify news accuracy, free photo sources and publication repairs
+on:
+  push:
+    branches: [codex/news-accuracy, codex/news-photos]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - run: python -m unittest discover -s tests
+      - name: Confirm sport-specific identities against live Wikimedia metadata
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from betbot import photos
+          out=Path('work/news-accuracy-proof');out.mkdir(parents=True,exist_ok=True)
+          rows=[]
+          for name,sport in [('Александр Гришин','football'),('Дмитрий Булыкин','football')]:
+              pictures,label=photos._wikidata(name,sport)
+              for picture in pictures:
+                  assert photos.sport_identity(picture['identity_description'],sport)
+                  assert 'фигурн' not in picture['identity_description']
+              rows.append({'name':name,'label':label,'verified_pictures':len(pictures),'identities':list({p['identity_id'] for p in pictures})})
+          assert any(r['verified_pictures'] for r in rows), 'No positive live identity example'
+          (out/'identity.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2),encoding='utf-8')
+          PY
+      - name: Correct existing news in the main channel and Dzen mirror
+        run: python tools/repair_news_accuracy.py
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      - name: Verify free stock photographs and remove service captions
+        run: python tools/news_stock_proof.py
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: news-accuracy-proof
+          retention-days: 2
+          path: work/news-accuracy-proof

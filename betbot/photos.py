@@ -91,6 +91,7 @@ def _commons_info(files: list[str], min_w: int = 600, min_h: int = 400) -> list[
                 continue
             out.append({"url": ii.get("thumburl") or ii.get("url"), "w": ii.get("width"), "h": ii.get("height"),
                         "title": p.get("title", ""),
+                        "description": _strip(meta.get("ImageDescription", {}).get("value", "")),
                         "author": _strip(meta.get("Artist", {}).get("value", "")),
                         "source_url": ii.get("descriptionurl", ""),
                         "captured_at": _strip(meta.get("DateTimeOriginal", {}).get("value", "")),
@@ -101,15 +102,22 @@ def _commons_info(files: list[str], min_w: int = 600, min_h: int = 400) -> list[
     return out
 
 
-def _wikidata(q: str, sport: str) -> tuple[list[dict], str]:
-    """Фото человека/клуба по имени через Wikidata → Commons (только если это спорт) и его английское имя."""
+def sport_identity(description: str, sport: str) -> bool:
+    terms = {"football": r"football|soccer|футбол", "hockey": r"ice hockey|хокке|hockey player",
+             "basketball": r"basketball|баскетбол", "tennis": r"tennis|теннис",
+             "esports": r"esports|e-sports|киберспорт|counter.strike|dota|gamer"}
+    return bool(re.search(terms.get(sport, r"(?!)"), description, re.I))
+
+
+def _wikidata_entity(q: str, sport: str) -> tuple[dict, str]:
+    """Resolve a named entity to the requested sport before looking for a picture."""
     found = _get(WD, action="wbsearchentities", format="json", search=q, language="ru", uselang="ru", limit=6)
     ids = [x["id"] for x in found.get("search", [])]
     if not ids:
         found = _get(WD, action="wbsearchentities", format="json", search=q, language="en", limit=6)
         ids = [x["id"] for x in found.get("search", [])]
     if not ids:
-        return [], ""
+        return {}, ""
     ents = _get(WD, action="wbgetentities", format="json", ids="|".join(ids), props="claims|descriptions|labels",
                 languages="ru|en").get("entities", {})
     words = [w.lower()[:5] for w in re.findall(r"\w{3,}", q)]
@@ -117,12 +125,35 @@ def _wikidata(q: str, sport: str) -> tuple[list[dict], str]:
         e = ents.get(eid) or {}
         desc = " ".join(d.get("value", "") for d in e.get("descriptions", {}).values()).lower()
         label = " ".join(lb.get("value", "") for lb in e.get("labels", {}).values()).lower()
-        if not any(s in desc for s in SPORTY) or not all(w in label for w in words):
+        if not sport_identity(desc, sport) or not all(w in label for w in words):
             continue
         en = (e.get("labels", {}).get("en") or {}).get("value", "")
-        files = _commons_files(e)
-        return (_commons_info(files, 250, 250) if files else []), en   # портрет может быть небольшим — карточка покажет его рамкой
-    return [], ""
+        return {**e, "identity_id": eid, "identity_description": desc}, en
+    return {}, ""
+
+
+def _wikidata(q: str, sport: str) -> tuple[list[dict], str]:
+    entity,en=_wikidata_entity(q,sport)
+    if not entity:return [], ""
+    files=_commons_files(entity)
+    return [{**p,"identity_id":entity["identity_id"],"identity_description":entity["identity_description"],"identity_sport":sport}
+            for p in _commons_info(files,250,250)] if files else [],en
+
+
+def venue_photos(q: str, sport: str) -> list[dict]:
+    """A club's linked home venue is an illustration, never a portrait of a player."""
+    entity,en=_wikidata_entity(q,sport)
+    ids=[c.get('mainsnak',{}).get('datavalue',{}).get('value',{}).get('id') for c in entity.get('claims',{}).get('P115',[])]
+    ids=[v for v in ids if v][:2]
+    if not ids:return []
+    venues=_get(WD,action='wbgetentities',format='json',ids='|'.join(ids),props='claims|labels',languages='en|ru').get('entities',{})
+    result=[]
+    for eid,e in venues.items():
+        label=next((v.get('value','') for v in [e.get('labels',{}).get('en',{}),e.get('labels',{}).get('ru',{})] if v.get('value')),q)
+        for p in _commons_info(_commons_files(e),400,250):
+            result.append({**p,'identity_id':eid,'identity_sport':sport,'entity':q,'query':label,
+                           'role':'club_venue_illustration','identity_description':'Verified home venue of '+en})
+    return result
 
 
 def _commons_search(q: str, offset: int = 0, must: tuple = ()) -> list[dict]:

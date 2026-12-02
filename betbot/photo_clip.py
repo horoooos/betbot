@@ -31,11 +31,13 @@ def load():
  _models=vision,text,tokenizer,config
  return _models
 
-def verify(data,entity,sport):
+def verify(data,entity,sport,role=""):
  try:
   vision,text,tokenizer,cfg=load()
   labels=[f'a photograph of {entity}',f'a {dict(football="soccer",hockey="ice hockey").get(sport,sport)} sports photograph',
           'a screenshot with text or an advertisement','a cartoon illustration','a landscape without people']
+  if role in ('club_venue_illustration','archive_club_illustration'):
+   labels.append('a close-up portrait of a single person')
   encoded=tokenizer.encode_batch(labels)
   ids=np.array([v.ids for v in encoded],dtype=np.int64);mask=np.array([v.attention_mask for v in encoded],dtype=np.int64)
   feeds={v.name:ids if v.name=='input_ids' else mask for v in text.get_inputs()}
