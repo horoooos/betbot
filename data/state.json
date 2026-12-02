@@ -1572,7 +1572,7 @@
  "value_day": "2026-12-02",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-02",
- "site_stamp": "1677|10747|2026-12-02 20|6|178b8481fd0088f9",
+ "site_stamp": "1677|10748|2026-12-02 20|6|178b8481fd0088f9",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1711,7 +1711,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-02T20:26:15.785490+03:00",
+ "news_next": "2026-12-02T20:29:50.416740+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -1741,7 +1741,7 @@
  "push_watch": {},
  "news_video": true,
  "vk_last": 5728,
- "dz_last": 10747,
+ "dz_last": 10748,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -3465,7 +3465,7 @@
   "quote_matches": 334
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-02T20:24:15.785490+03:00",
+  "last_poll": "2026-12-02T20:27:50.416740+03:00",
   "cursor": "629",
   "posts": [
    {
@@ -82682,93 +82682,40 @@
   "usage_day": "2026-12-02",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 228,
+    "requests": 229,
     "tokens": 207815,
-    "rate_limited": 74
+    "rate_limited": 75
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 163,
+    "requests": 164,
     "tokens": 167119,
-    "rate_limited": 52
+    "rate_limited": 53
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 76,
+    "requests": 78,
     "tokens": 0,
-    "rate_limited": 76
+    "rate_limited": 78
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 92,
+    "requests": 94,
     "tokens": 111559,
-    "rate_limited": 50
+    "rate_limited": 52
    },
    "local_cpu/Qwen2.5-1.5B-Q4_K_M": {
-    "requests": 135,
-    "tokens": 169739,
+    "requests": 138,
+    "tokens": 173495,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1609
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 429
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 854
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
     "provider": "local_cpu",
     "model": "Qwen2.5-1.5B-Q4_K_M",
-    "status": "unavailable",
-    "error": "ReadTimeout"
+    "status": 200,
+    "tokens": 2043
    }
   ],
   "checks": [
-   {
-    "id": "yest-li-u-g2-esports-shansy-nanesti-team-vitality-porazheniye-v-pervom-matche-na",
-    "at": "2026-12-02T11:26:17.535934+00:00",
-    "status": "published",
-    "title": "Есть ли у G2 Esports шансы нанести Team Vitality поражение в первом матче на PGL Major Singapore 2026?",
-    "message_id": 10717
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/v-akademii-zenita-proydet-otkrytaya-lekciya-andreya-talalaeva-2481447/",
-    "at": "2026-12-02T12:14:42.788404+00:00",
-    "status": "editor_rejected",
-    "title": "В академии «Зенита» пройдет открытая лекция Андрея Талалаева",
-    "review_reason": "В последнем абзаце утверждается, что лекция пройдет в формате открытого доступа для всех желающих. В исходнике S1 указано только, что лекция «открытая» (в заголовке), но не содержится информации о том, что она доступна «для всех желающих» (это может быть лекция для сотрудников, студентов академии или по билетам). Это добавленный факт, не подтвержденный исходниками.",
-    "scores": null
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/semin-nazval-semaka-luchshim-trenerom-pervoy-chasti-sezona-rpl-2481446/",
-    "at": "2026-12-02T12:16:16.353751+00:00",
-    "status": "no_valid_draft",
-    "title": "Семин назвал Семака лучшим тренером первой части сезона РПЛ"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/prokuratura-niderlandov-schitaet-promesa-vinovnym-v-narkotorgovle-2481490/",
     "at": "2026-12-02T12:24:41.685421+00:00",
@@ -83287,6 +83234,24 @@
     "title": "Donk после первой победы Spirit на мейджоре: «Вкатываемся, набираем форму»",
     "review_reason": "",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/yakovlev-o-matche-spartaka-s-dinamo-motivaciya-budet-maksimalnaya-2481645/",
+    "at": "2026-12-02T17:31:52.579941+00:00",
+    "status": "no_valid_draft",
+    "title": "Яковлев о матче «Спартака» с «Динамо»: «Мотивация будет максимальная»"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/guberniev-o-vozmozhnom-naznachenii-berdyeva-v-lokomotiv-huzhe-tochno-ne-budet-2481638/",
+    "at": "2026-12-02T17:32:16.743304+00:00",
+    "status": "no_valid_draft",
+    "title": "Губерниев о возможном назначении Бердыева в «Локомотив»: «Хуже точно не будет»"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/tarasov-verit-chto-ovchinnikov-stanet-glavnym-trenerom-lokomotiva-2481636/",
+    "at": "2026-12-02T17:32:56.690002+00:00",
+    "status": "no_valid_draft",
+    "title": "Тарасов верит, что Овчинников станет главным тренером «Локомотива»"
    }
   ],
   "deferred": {
@@ -83319,7 +83284,11 @@
    "4881d9c986b2fdaf3eb1": "2026-12-02T20:44:15.785490+03:00",
    "9d3c76b2b246e7d2fc64": "2026-12-02T20:44:15.785490+03:00",
    "6cb66825e65bfb3bc197": "2026-12-02T20:44:15.785490+03:00",
-   "acc369ea725299c63cd2": "2026-12-02T20:44:15.785490+03:00"
+   "acc369ea725299c63cd2": "2026-12-02T20:44:15.785490+03:00",
+   "a9ef37f39adf6d823584": "2026-12-02T20:47:50.416740+03:00",
+   "63f59055da2e8856d7e2": "2026-12-02T20:37:50.416740+03:00",
+   "016c50d2a274d06e3c66": "2026-12-02T20:37:50.416740+03:00",
+   "a8e10c20145993ab428d": "2026-12-02T20:37:50.416740+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
