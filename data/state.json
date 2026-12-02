@@ -3467,7 +3467,7 @@
   "quote_matches": 336
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-02T23:56:37.431373+03:00",
+  "last_poll": "2026-12-02T23:58:39.920723+03:00",
   "cursor": "632",
   "posts": [
    {
@@ -4481,21 +4481,6 @@
   }
  },
  "forecast_decisions": {
-  "hockey|NHL|401892801": {
-   "reason": "no_qualified_real_market",
-   "checked_at": "2026-11-27T19:54:12.295102+00:00",
-   "kickoff": "2026-11-27T23:00:00+03:00",
-   "sport": "hockey",
-   "id": "401892801",
-   "home": "Вашингтон",
-   "away": "Флорида",
-   "priced_markets": 4,
-   "market": "ТБ 5.5",
-   "probability": 0.6395,
-   "odds": 1.45,
-   "edge": -0.07273,
-   "estimated": true
-  },
   "hockey|NHL|401892802": {
    "reason": "no_qualified_real_market",
    "checked_at": "2026-11-27T19:54:12.979578+00:00",
@@ -11914,6 +11899,21 @@
    "probability": 0.6603,
    "odds": 1.41,
    "edge": -0.06898,
+   "estimated": true
+  },
+  "football|PAR|401888551": {
+   "reason": "no_qualified_real_market",
+   "checked_at": "2026-12-02T20:59:07.143450+00:00",
+   "kickoff": "2026-12-03T01:00:00+03:00",
+   "sport": "football",
+   "id": "401888551",
+   "home": "Deportivo Recoleta",
+   "away": "Спортиво Лукеньо",
+   "priced_markets": 6,
+   "market": "Обе забьют — да",
+   "probability": 0.604,
+   "odds": 1.54,
+   "edge": -0.06984,
    "estimated": true
   }
  },
@@ -37417,7 +37417,7 @@
     "profit_pct": 0.215
    },
    "football|CDR|401936425": {
-    "status": "open",
+    "status": "settled",
     "id": "401936425",
     "sport": "football",
     "div": "CDR",
@@ -37502,10 +37502,13 @@
        "price_kind": "author_recorded"
       }
      ]
-    }
+    },
+    "settled_at": "2026-12-02T20:58:39.920723+00:00",
+    "hit": false,
+    "profit_pct": -0.5
    },
    "football|CDR|401936402": {
-    "status": "open",
+    "status": "settled",
     "id": "401936402",
     "sport": "football",
     "div": "CDR",
@@ -37572,7 +37575,10 @@
        "price_kind": "author_recorded"
       }
      ]
-    }
+    },
+    "settled_at": "2026-12-02T20:58:39.920723+00:00",
+    "hit": false,
+    "profit_pct": -0.5
    },
    "football|CIT|401912495": {
     "status": "open",
