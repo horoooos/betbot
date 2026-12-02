@@ -1712,7 +1712,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-02T10:30:51.760119+03:00",
+ "news_next": "2026-12-02T10:35:18.746010+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3256,40 +3256,40 @@
   "external_sources": {
    "providers": {
     "legalbet": {
-     "at": "2026-12-02T07:02:51.769996+00:00",
+     "at": "2026-12-02T07:33:18.746010+00:00",
      "status": "ok",
-     "discovered": 3,
-     "pages": 3,
-     "opinions": 3,
+     "discovered": 4,
+     "pages": 4,
+     "opinions": 4,
      "mapped": 0,
      "articles_available": 19,
-     "next_offset": 3,
-     "contexts": 3
+     "next_offset": 7,
+     "contexts": 4
     },
     "livesport": {
-     "at": "2026-12-02T07:02:51.769996+00:00",
+     "at": "2026-12-02T07:33:18.746010+00:00",
      "status": "ok",
      "discovered": 16,
      "pages": 6,
-     "opinions": 10,
-     "mapped": 3,
+     "opinions": 6,
+     "mapped": 4,
      "articles_available": 24,
-     "next_offset": 14,
+     "next_offset": 20,
      "contexts": 6
     },
     "metaratings": {
-     "at": "2026-12-02T07:02:51.769996+00:00",
+     "at": "2026-12-02T07:33:18.746010+00:00",
      "status": "ok",
      "discovered": 12,
      "pages": 6,
      "opinions": 24,
-     "mapped": 3,
+     "mapped": 2,
      "articles_available": 39,
-     "next_offset": 8,
+     "next_offset": 14,
      "contexts": 6
     },
     "rb": {
-     "at": "2026-12-02T07:02:51.769996+00:00",
+     "at": "2026-12-02T07:33:18.746010+00:00",
      "status": "ok",
      "discovered": 2,
      "pages": 2,
@@ -3300,21 +3300,21 @@
      "contexts": 1
     },
     "vseprosport": {
-     "at": "2026-12-02T07:02:51.769996+00:00",
+     "at": "2026-12-02T07:33:18.746010+00:00",
      "status": "ok",
-     "discovered": 8,
-     "pages": 5,
+     "discovered": 4,
+     "pages": 2,
      "opinions": 0,
      "mapped": 0,
-     "articles_available": 10,
+     "articles_available": 9,
      "next_offset": 6,
-     "page_errors": 1,
+     "page_errors": 2,
      "contexts": 1
     }
    },
    "opinions": 127,
    "snapshots": 0,
-   "contexts": 381,
+   "contexts": 382,
    "model": {
     "weight": 0.0,
     "status": "collecting",
@@ -3445,7 +3445,7 @@
   "quote_matches": 331
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-02T10:28:51.760119+03:00",
+  "last_poll": "2026-12-02T10:33:18.746010+03:00",
   "cursor": "619",
   "posts": [
    {
@@ -77437,8 +77437,8 @@
   "usage_day": "2026-12-02",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 38,
-    "tokens": 38134,
+    "requests": 40,
+    "tokens": 41009,
     "rate_limited": 8
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
@@ -77466,78 +77466,11 @@
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
-    "status": 429
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 2173
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 980
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 2239
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 2256
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1389
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 200,
-    "tokens": 4521
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-1.5B-Q4_K_M",
-    "status": "unavailable",
-    "error": "JSONDecodeError"
+    "tokens": 1472
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/tass-cska-ne-poluchal-predlozheniya-ot-galatasaraya-po-kislyaku-2480998/",
-    "at": "2026-12-01T07:58:59.374373+00:00",
-    "status": "unsupported_name",
-    "title": "ТАСС: ЦСКА не получал предложения от «Галатасарая» по Кисляку",
-    "review_reason": "",
-    "scores": null
-   },
-   {
-    "id": "andreyimmersion-dota-2-ne-umret-ona-milliardy-prinosit",
-    "at": "2026-12-01T07:59:59.649696+00:00",
-    "status": "paragraph_number_mismatch",
-    "title": "AndreyIMMERSION: «Dota 2 не умрёт, она миллиарды приносит»",
-    "review_reason": "",
-    "scores": null
-   },
    {
     "id": "nemiga-gaming-proshla-v-tretyu-stadiyu-pgl-major-singapore-2026-posle-pobedy-nad",
     "at": "2026-12-01T08:01:52.555833+00:00",
@@ -78112,30 +78045,34 @@
     "title": "B1ad3 о форме NAVI: «Всякий раз, когда мы проигрывали, зачастую дело было в нашем психологическом состоянии»",
     "review_reason": "",
     "scores": null
+   },
+   {
+    "id": "yest-li-u-g2-esports-shansy-nanesti-team-vitality-porazheniye-v-pervom-matche-na",
+    "at": "2026-12-02T07:34:19.014555+00:00",
+    "status": "no_valid_draft",
+    "title": "Есть ли у G2 Esports шансы нанести Team Vitality поражение в первом матче на PGL Major Singapore 2026?"
+   },
+   {
+    "id": "nemiga-gaming-obygrala-betboom-team-na-tretem-yetape-pgl-major-singapore-2026",
+    "at": "2026-12-02T07:34:25.380537+00:00",
+    "status": "no_valid_draft",
+    "title": "Nemiga Gaming обыграла BETBOOM TEAM на третьем этапе PGL Major Singapore 2026"
    }
   ],
   "deferred": {
-   "ff544050ef2c1c52c8ee": "2026-12-02T10:30:51.373694+03:00",
-   "cacff6d638fe56a88f22": "2026-12-02T10:30:51.373694+03:00",
-   "95255ab2f7df64a89a40": "2026-12-02T10:30:51.373694+03:00",
-   "56ae95c1d5446bb473b8": "2026-12-02T10:30:51.373694+03:00",
-   "f9a07427fa35a05f88ed": "2026-12-02T10:30:51.373694+03:00",
-   "e0f9926e38f5c755df2e": "2026-12-02T10:30:51.373694+03:00",
-   "6fcbd05ac27d13b31aac": "2026-12-02T10:32:51.792324+03:00",
-   "b9b14cf4fa7f5f829155": "2026-12-02T10:32:51.792324+03:00",
-   "3fd6b58df71962fa8247": "2026-12-02T10:32:51.792324+03:00",
-   "2c0cb91f29bca020a249": "2026-12-02T10:32:51.792324+03:00",
-   "6163108ed3410e68a77a": "2026-12-02T10:32:51.792324+03:00",
-   "8dea1b5ebf1117b78e31": "2026-12-02T10:32:51.792324+03:00",
-   "5a8742934fc775fa9738": "2026-12-02T10:30:51.731404+03:00",
-   "d10d12adb21a469ed917": "2026-12-02T10:30:51.731404+03:00",
    "1f9ad7b5c733ba4f5e90": "2026-12-02T10:40:51.731404+03:00",
    "e50ca2d8a8d215d56444": "2026-12-02T10:38:51.760119+03:00",
    "329f84bbf89dc45ea431": "2026-12-02T10:48:51.760119+03:00",
    "cece242847f7ca7a3751": "2026-12-02T10:48:51.760119+03:00",
    "ad648664358f14e95c5f": "2026-12-02T10:48:51.760119+03:00",
    "03b6c362ed5ed7d5ad32": "2026-12-02T10:48:51.760119+03:00",
-   "71b60db09bd8acf75b37": "2026-12-02T10:48:51.760119+03:00"
+   "71b60db09bd8acf75b37": "2026-12-02T10:48:51.760119+03:00",
+   "5a8742934fc775fa9738": "2026-12-02T10:43:18.746010+03:00",
+   "d10d12adb21a469ed917": "2026-12-02T10:43:18.746010+03:00",
+   "f4945734326faa02c861": "2026-12-02T10:53:18.746010+03:00",
+   "d2c41f30bc871b3ed723": "2026-12-02T10:53:18.746010+03:00",
+   "6a3b226c386918c5529f": "2026-12-02T10:53:18.746010+03:00",
+   "ff544050ef2c1c52c8ee": "2026-12-02T10:53:18.746010+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
