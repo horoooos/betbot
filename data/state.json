@@ -1711,7 +1711,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-02T20:13:45.357169+03:00",
+ "news_next": "2026-12-02T20:15:45.701910+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3443,11 +3443,11 @@
    }
   },
   "source": {
-   "last_success": "2026-12-02T16:52:41.754031+00:00",
-   "parsed": 389,
-   "added": 60,
+   "last_success": "2026-12-02T17:13:45.701910+00:00",
+   "parsed": 377,
+   "added": 87,
    "discovered_matches": 48,
-   "pages": 21,
+   "pages": 20,
    "errors": [],
    "parsed_by_sport": {
     "soccer": 50,
@@ -3459,13 +3459,13 @@
    }
   },
   "error": null,
-  "tips": 28538,
+  "tips": 28575,
   "snapshots": 648,
-  "unmapped_markets": 43239,
+  "unmapped_markets": 43289,
   "quote_matches": 334
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-02T20:11:45.357169+03:00",
+  "last_poll": "2026-12-02T20:13:45.701910+03:00",
   "cursor": "629",
   "posts": [
    {
@@ -11793,8 +11793,8 @@
   },
   "tennis|WTA|186914": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-02T17:03:27.623614+00:00",
-   "kickoff": "2026-12-02T20:15:00+03:00",
+   "checked_at": "2026-12-02T17:14:21.192300+00:00",
+   "kickoff": "2026-12-02T20:30:00+03:00",
    "sport": "tennis",
    "id": "186914",
    "home": "Татьяна Мария",
@@ -11808,7 +11808,7 @@
   },
   "football|CDR|401936412": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-02T17:03:22.037060+00:00",
+   "checked_at": "2026-12-02T17:14:20.250221+00:00",
    "kickoff": "2026-12-02T20:30:00+03:00",
    "sport": "football",
    "id": "401936412",
@@ -82682,48 +82682,95 @@
   "usage_day": "2026-12-02",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 223,
-    "tokens": 204649,
-    "rate_limited": 71
+    "requests": 225,
+    "tokens": 206206,
+    "rate_limited": 72
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 156,
-    "tokens": 163939,
-    "rate_limited": 48
+    "requests": 159,
+    "tokens": 164766,
+    "rate_limited": 50
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 73,
+    "requests": 74,
     "tokens": 0,
-    "rate_limited": 73
+    "rate_limited": 74
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 89,
+    "requests": 90,
     "tokens": 111559,
-    "rate_limited": 47
+    "rate_limited": 48
    },
    "local_cpu/Qwen2.5-1.5B-Q4_K_M": {
-    "requests": 128,
-    "tokens": 162951,
+    "requests": 132,
+    "tokens": 166590,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1557
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 827
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
     "provider": "local_cpu",
     "model": "Qwen2.5-1.5B-Q4_K_M",
     "status": 200,
-    "tokens": 1539
+    "tokens": 1510
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-1.5B-Q4_K_M",
+    "status": 200,
+    "tokens": 1661
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-1.5B-Q4_K_M",
+    "status": 200,
+    "tokens": 468
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-1.5B-Q4_K_M",
+    "status": "unavailable",
+    "error": "ValueError"
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/kuzmichev-ne-verit-v-vylet-lokomotiva-sostav-silnyy-2481449/",
-    "at": "2026-12-02T11:15:03.328854+00:00",
-    "status": "unverifiable_evidence",
-    "title": "Кузьмичев не верит в вылет «Локомотива»: «Состав сильный»",
-    "review_reason": "",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/v-akademii-zenita-proydet-otkrytaya-lekciya-andreya-talalaeva-2481447/",
     "at": "2026-12-02T11:16:03.535910+00:00",
@@ -83258,6 +83305,14 @@
     "at": "2026-12-02T17:09:24.457602+00:00",
     "status": "no_valid_draft",
     "title": "1w Team оказалась сильнее Aurora Gaming на PGL Major Singapore 2026"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/v-fakele-rasskazali-o-celyah-na-zimnee-transfernoe-okno-2481646/",
+    "at": "2026-12-02T17:18:06.160041+00:00",
+    "status": "unverifiable_evidence",
+    "title": "В «Факеле» рассказали о целях на зимнее трансферное окно",
+    "review_reason": "",
+    "scores": null
    }
   ],
   "deferred": {
@@ -83284,7 +83339,13 @@
    "b51d45fb1c046094f866": "2026-12-02T20:31:45.357169+03:00",
    "b6f6d416904f0ddabbe5": "2026-12-02T20:31:45.357169+03:00",
    "80d94bc40cb3929c0281": "2026-12-02T20:31:45.357169+03:00",
-   "31b7e2e0a7f3fa09b1bf": "2026-12-02T20:31:45.357169+03:00"
+   "31b7e2e0a7f3fa09b1bf": "2026-12-02T20:31:45.357169+03:00",
+   "fa8caab51b4c86e388e7": "2026-12-02T20:33:45.701910+03:00",
+   "af8375e218777c15016c": "2026-12-02T20:33:45.701910+03:00",
+   "29f528822d8fa9a8e98e": "2026-12-02T20:33:45.701910+03:00",
+   "9e291cbf7abcdf89464f": "2026-12-02T20:33:45.701910+03:00",
+   "a007d9f4c1191fbd9500": "2026-12-02T20:33:45.701910+03:00",
+   "411f87440e75918a8c2e": "2026-12-02T20:33:45.701910+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
