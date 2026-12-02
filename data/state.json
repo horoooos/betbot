@@ -1577,7 +1577,7 @@
  "value_day": "2026-12-02",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-02",
- "site_stamp": "1675|10733|2026-12-02 18|6|aea986dac5a67845",
+ "site_stamp": "1675|10734|2026-12-02 18|6|aea986dac5a67845",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1720,7 +1720,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-02T18:37:11.571586+03:00",
+ "news_next": "2026-12-02T18:41:11.705389+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -1750,7 +1750,7 @@
  "push_watch": {},
  "news_video": true,
  "vk_last": 5728,
- "dz_last": 10733,
+ "dz_last": 10734,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -3470,7 +3470,7 @@
   "quote_matches": 334
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-02T18:37:11.413455+03:00",
+  "last_poll": "2026-12-02T18:39:11.705389+03:00",
   "cursor": "628",
   "posts": [
    {
@@ -4331,7 +4331,7 @@
    "186910": "pre",
    "186909": "pre",
    "186908": "pre",
-   "186905": "pre",
+   "186905": "in",
    "186901": "pre",
    "186918": "pre",
    "186919": "pre",
@@ -81758,28 +81758,28 @@
   "usage_day": "2026-12-02",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 194,
-    "tokens": 191032,
-    "rate_limited": 52
+    "requests": 196,
+    "tokens": 192773,
+    "rate_limited": 53
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 131,
-    "tokens": 149598,
-    "rate_limited": 33
+    "requests": 133,
+    "tokens": 150578,
+    "rate_limited": 34
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 49,
+    "requests": 50,
     "tokens": 0,
-    "rate_limited": 49
+    "rate_limited": 50
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 65,
+    "requests": 66,
     "tokens": 111559,
-    "rate_limited": 23
+    "rate_limited": 24
    },
    "local_cpu/Qwen2.5-1.5B-Q4_K_M": {
-    "requests": 63,
-    "tokens": 76427,
+    "requests": 65,
+    "tokens": 79975,
     "rate_limited": 0
    }
   },
@@ -81787,7 +81787,19 @@
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1741
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
     "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 980
    },
    {
     "provider": "GROQ_KEY",
@@ -81808,18 +81820,16 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-1.5B-Q4_K_M",
     "status": 200,
-    "tokens": 1549
+    "tokens": 1656
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-1.5B-Q4_K_M",
+    "status": 200,
+    "tokens": 1892
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/hockey/nhl/news/bezgolevaya-seriya-ovechkina-dostigla-20-matchey-2481355/",
-    "at": "2026-12-02T05:28:31.700239+00:00",
-    "status": "unverifiable_evidence",
-    "title": "Безголевая серия Овечкина достигла 20 матчей",
-    "review_reason": "",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/v-fakele-obyasnili-svoyu-poziciyu-po-rasshireniyu-rpl-do-18-klubov-2481396/",
     "at": "2026-12-02T06:38:32.083488+00:00",
@@ -82374,20 +82384,17 @@
     "at": "2026-12-02T15:36:32.445767+00:00",
     "status": "no_valid_draft",
     "title": "FURIA Esports победила Ninjas in Pyjamas в первом раунде третьего этапа на PGL Major Singapore 2026"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/turkey/news/v-turcii-veryat-chto-batrakov-smozhet-pereyti-v-barselonu-2481455/",
+    "at": "2026-12-02T15:41:22.202854+00:00",
+    "status": "unverifiable_evidence",
+    "title": "В Турции верят, что Батраков сможет перейти в «Барселону»",
+    "review_reason": "",
+    "scores": null
    }
   ],
   "deferred": {
-   "f1754e3514d132981cfd": "2026-12-02T18:35:48.116282+03:00",
-   "eef93402680fed82d9c0": "2026-12-02T18:35:48.116282+03:00",
-   "017f5e72105c092f771a": "2026-12-02T18:35:48.116282+03:00",
-   "7bb16f61f7a1ce90c184": "2026-12-02T18:35:48.116282+03:00",
-   "0dd340a45896494bf6b8": "2026-12-02T18:35:48.116282+03:00",
-   "8373313baf8b43582457": "2026-12-02T18:35:48.116282+03:00",
-   "6b941dd25e5b53ea3b02": "2026-12-02T18:37:48.757660+03:00",
-   "cec041e076498cec1c88": "2026-12-02T18:37:48.757660+03:00",
-   "cb11e3f2344fa38127da": "2026-12-02T18:37:48.757660+03:00",
-   "ae2153e12790c9d13bf8": "2026-12-02T18:37:48.757660+03:00",
-   "4c217c42878552fb708a": "2026-12-02T18:37:48.757660+03:00",
    "ae3519011f358dcc1349": "2026-12-02T18:41:48.177426+03:00",
    "d6223ce1b3360d5fc798": "2026-12-02T18:41:48.177426+03:00",
    "6af9e9241a0630f2f7ce": "2026-12-02T18:41:48.177426+03:00",
@@ -82403,7 +82410,6 @@
    "9554c0fd167714e9472a": "2026-12-02T18:48:29.590572+03:00",
    "bc67332df73f7061baf9": "2026-12-02T18:48:29.590572+03:00",
    "745e6daef00da336db04": "2026-12-02T18:48:29.590572+03:00",
-   "b12b0a86d378484ff87d": "2026-12-02T18:38:29.590572+03:00",
    "65837bc7d41635ca19b5": "2026-12-02T18:41:11.726039+03:00",
    "27edc356d5b52602c2ff": "2026-12-02T18:51:11.726039+03:00",
    "44f8a6223434d6e92152": "2026-12-02T18:41:11.726039+03:00",
@@ -82413,7 +82419,13 @@
    "de18c29670ad0fbeffa8": "2026-12-02T18:55:11.571586+03:00",
    "06be02ce851be109464d": "2026-12-02T18:55:11.571586+03:00",
    "9ab022471b2697ec1a82": "2026-12-02T18:55:11.571586+03:00",
-   "0a93f1a33f28d6293c60": "2026-12-02T18:45:11.571586+03:00"
+   "0a93f1a33f28d6293c60": "2026-12-02T18:45:11.571586+03:00",
+   "f1754e3514d132981cfd": "2026-12-02T18:59:11.705389+03:00",
+   "eef93402680fed82d9c0": "2026-12-02T18:59:11.705389+03:00",
+   "017f5e72105c092f771a": "2026-12-02T18:59:11.705389+03:00",
+   "7bb16f61f7a1ce90c184": "2026-12-02T18:59:11.705389+03:00",
+   "0dd340a45896494bf6b8": "2026-12-02T18:59:11.705389+03:00",
+   "8373313baf8b43582457": "2026-12-02T18:59:11.705389+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
