@@ -1714,7 +1714,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-02T15:23:08.340525+03:00",
+ "news_next": "2026-12-02T15:25:08.852868+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3460,7 +3460,7 @@
   "quote_matches": 333
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-02T15:21:08.340525+03:00",
+  "last_poll": "2026-12-02T15:23:08.852868+03:00",
   "cursor": "626",
   "posts": [
    {
@@ -79328,28 +79328,28 @@
   "usage_day": "2026-12-02",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 109,
-    "tokens": 115845,
-    "rate_limited": 19
+    "requests": 119,
+    "tokens": 127587,
+    "rate_limited": 23
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 90,
-    "tokens": 120641,
-    "rate_limited": 11
-   },
-   "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 12,
-    "tokens": 0,
+    "requests": 92,
+    "tokens": 122811,
     "rate_limited": 12
    },
+   "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
+    "requests": 16,
+    "tokens": 0,
+    "rate_limited": 16
+   },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 18,
-    "tokens": 44838,
+    "requests": 25,
+    "tokens": 63832,
     "rate_limited": 0
    },
    "local_cpu/Qwen2.5-1.5B-Q4_K_M": {
-    "requests": 3,
-    "tokens": 2330,
+    "requests": 4,
+    "tokens": 2968,
     "rate_limited": 0
    }
   },
@@ -79357,33 +79357,33 @@
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 200,
-    "tokens": 1649
+    "tokens": 2541
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 200,
+    "tokens": 3358
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-1.5B-Q4_K_M",
+    "status": 200,
+    "tokens": 638
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/romancev-o-rossiyskih-trenerah-priyatno-chto-doveryayut-nashim-2481088/",
-    "at": "2026-12-01T13:51:37.211793+00:00",
-    "status": "published",
-    "title": "Романцев — о российских тренерах: «Приятно, что доверяют нашим»",
-    "message_id": 10564
-   },
-   {
-    "id": "betboom-premium-provel-zakrytyi-prosmotr-finala-blast-slam-ix-vmeste-s-travoman",
-    "at": "2026-12-01T14:25:19.068063+00:00",
-    "status": "unverifiable_evidence",
-    "title": "«BETBOOM ПРЕМИУМ» провел закрытый просмотр финала BLAST Slam IX вместе с ТраВоМаН",
-    "review_reason": "",
-    "scores": null
-   },
-   {
-    "id": "v-dota-2-ustranili-oshibku-s-fortune-s-end",
-    "at": "2026-12-01T14:27:26.344289+00:00",
-    "status": "published",
-    "title": "В Dota 2 устранили ошибку с Fortune’s End",
-    "message_id": 10566
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/mostovoy-ob-otnosheniyah-s-semakom-on-ne-ponimal-menya-a-ya-ego-2481167/",
     "at": "2026-12-01T15:05:10.400561+00:00",
@@ -79939,6 +79939,28 @@
     "at": "2026-12-02T12:16:16.353751+00:00",
     "status": "no_valid_draft",
     "title": "Семин назвал Семака лучшим тренером первой части сезона РПЛ"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/prokuratura-niderlandov-schitaet-promesa-vinovnym-v-narkotorgovle-2481490/",
+    "at": "2026-12-02T12:24:41.685421+00:00",
+    "status": "unverifiable_evidence",
+    "title": "Прокуратура Нидерландов считает Промеса виновным в наркоторговле",
+    "review_reason": "",
+    "scores": null
+   },
+   {
+    "id": "m0nesy-posle-pobedy-nad-100-thieves-na-meidzhore-a-vot-i-cache-priplyl-v-pul",
+    "at": "2026-12-02T12:27:33.042510+00:00",
+    "status": "editor_rejected",
+    "title": "M0NESY после победы над 100 Thieves на мейджоре: «А вот и Cache приплыл в пул карт»",
+    "review_reason": "В первом абзаце допущена фактическая ошибка: указано, что матч стал «первым официальным появлением команды на этом этапе чемпионата». Исходник (S1) утверждает, что матч был «дебютным для себя на PGL Major Singapore 2026» (т.е. первым матчем на турнире в целом), а не обязательно первым появлением на третьей стадии (хотя это совпадает, формулировка в тексте искажает смысл источника, который говорит ",
+    "scores": null
+   },
+   {
+    "id": "thorin-posle-pobedy-falcons-nad-100-thieves-dobro-pozhalovat-na-meidzhor-shou",
+    "at": "2026-12-02T12:29:22.072036+00:00",
+    "status": "no_valid_draft",
+    "title": "Thorin после победы Falcons над 100 Thieves: «Добро пожаловать на мейджор — шоу karrigan начинается»"
    }
   ],
   "deferred": {
@@ -79980,7 +80002,11 @@
    "3cff9618e92f7760f487": "2026-12-02T15:41:08.340525+03:00",
    "63396881998f14243186": "2026-12-02T15:41:08.340525+03:00",
    "f4945734326faa02c861": "2026-12-02T15:41:08.340525+03:00",
-   "ad648664358f14e95c5f": "2026-12-02T15:41:08.340525+03:00"
+   "ad648664358f14e95c5f": "2026-12-02T15:41:08.340525+03:00",
+   "a2bb1fcdea80d697e138": "2026-12-02T15:43:08.852868+03:00",
+   "90b2f55929a19547ae3a": "2026-12-02T15:43:08.852868+03:00",
+   "edb1b23ded049ca61132": "2026-12-02T15:43:08.852868+03:00",
+   "a37493b49649232f21f5": "2026-12-02T15:33:08.852868+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
