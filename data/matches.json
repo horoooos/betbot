@@ -15392,11 +15392,1009 @@
   "retry_at": 1796231570.710613
  },
  "401882698": {
-  "status": "waiting_data",
-  "kickoff": "2026-12-02T21:00:00+03:00",
-  "sport": "football",
+  "id": "401882698",
   "div": "SP1",
-  "reason": "no_qualified_real_market",
-  "retry_at": 1796231360.46267
+  "slug": "esp.1",
+  "kickoff": "2026-12-02T21:00:00+03:00",
+  "state": "pre",
+  "completed": false,
+  "status": "reviewed",
+  "detail": "Scheduled",
+  "home": {
+   "id": "89",
+   "name": "Real Sociedad",
+   "short": "Real Sociedad",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+   "color": "3366CC",
+   "alt": "000000",
+   "form": "LLLWD",
+   "score": "0",
+   "ru": "Реал Сосьедад"
+  },
+  "away": {
+   "id": "86",
+   "name": "Real Madrid",
+   "short": "Real Madrid",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+   "color": "ffffff",
+   "alt": "1B4D3E",
+   "form": "DWWWW",
+   "score": "0",
+   "ru": "Реал Мадрид"
+  },
+  "odds": {
+   "H": 6.5,
+   "D": 5.5,
+   "A": 1.408,
+   "line": 3.5,
+   "over": 1.714,
+   "under": 2.1,
+   "spread_h": [
+    1.5,
+    1.741
+   ],
+   "spread_a": [
+    -1.5,
+    1.952
+   ]
+  },
+  "venue": "Reale Arena",
+  "clock": "0'",
+  "goals": [],
+  "open": {
+   "A": 0.6789
+  },
+  "top": false,
+  "lam": [
+   1.212432628531031,
+   2.5418071312034423
+  ],
+  "probs": {
+   "H": 0.15802078517725543,
+   "D": 0.18595072538441598,
+   "A": 0.6560284894383286,
+   "1X": 0.3439715105616716,
+   "12": 0.8140492746155844,
+   "X2": 0.8419792148227445,
+   "BTTS_Y": 0.652991507960801,
+   "BTTS_N": 0.347008492039199,
+   "O15": 0.8944300822410356,
+   "U15": 0.10556991775896479,
+   "O25": 0.7236122398246243,
+   "U25": 0.2763877601753759,
+   "O35": 0.517074167620875,
+   "U35": 0.4829258323791251,
+   "H_O05": 0.7025272216734587,
+   "H_O15": 0.341861519130581,
+   "A_O05": 0.9212703854386605,
+   "A_O15": 0.7211548897097485,
+   "H-1.5": 0.06241395366716754,
+   "A+1.5": 0.9375860463328325,
+   "A-1.5": 0.4492624334178401,
+   "H+1.5": 0.5507375665821601,
+   "H-2.5": 0.019109810852435263,
+   "A-2.5": 0.2589358712339258,
+   "H+2.5": 0.7410641287660744,
+   "A+2.5": 0.9808901891475647,
+   "O45": 0.3232258069793185,
+   "U45": 0.6767741930206814,
+   "H_O25": 0.12322008625305507,
+   "A_O25": 0.46682739265571865,
+   "H&O15": 0.13539969709910263,
+   "A&O15": 0.6022735606061987,
+   "H&BTTS": 0.10848507146459795,
+   "A&BTTS": 0.3877496119604691,
+   "1X&U35": 0.19768762179334337,
+   "X2&U35": 0.39238089095979084,
+   "BTTS&O25": 0.5750427284354741,
+   "HT_H": 0.16674127435805686,
+   "HT_D": 0.3375552187177474,
+   "HT_A": 0.4957035069241959,
+   "HT_O05": 0.8061536477033355,
+   "HT_U05": 0.1938463522966645,
+   "HT_O15": 0.5126753304366023,
+   "HT_U15": 0.48732466956339776
+  },
+  "scores": [
+   [
+    "1:2",
+    0.09172720540096328
+   ],
+   [
+    "1:1",
+    0.07794877952532686
+   ],
+   [
+    "1:3",
+    0.07771762160451048
+   ]
+  ],
+  "main": {
+   "key": "A",
+   "label": "П2",
+   "p": 0.656,
+   "odds": 1.43,
+   "est": false,
+   "stake": 0.5,
+   "strategy": "external_trial",
+   "selection_mode": "external_fallback",
+   "trial_expires_at": null,
+   "probability_origin": "baseline_model",
+   "model_edge": -0.06188,
+   "source_count": 13,
+   "source_refs": [
+    {
+     "author": "/predictors/schastlivchik-veselyy",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-real-sociedad-real-madrid",
+     "published_at": "2026-12-01T23:42:00+00:00",
+     "observed_at": "2026-12-01T23:49:47.583755+00:00",
+     "odds": 1.43,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/saxrom-iusupov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-real-sociedad-real-madrid",
+     "published_at": "2026-12-02T00:22:00+00:00",
+     "observed_at": "2026-12-02T00:33:47.365675+00:00",
+     "odds": 1.43,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/mishka-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-real-sociedad-real-madrid",
+     "published_at": "2026-12-02T01:01:00+00:00",
+     "observed_at": "2026-12-02T01:13:48.818539+00:00",
+     "odds": 1.43,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/aleksandr-vanturin-7",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-real-sociedad-real-madrid",
+     "published_at": "2026-12-02T01:27:00+00:00",
+     "observed_at": "2026-12-02T01:35:47.979407+00:00",
+     "odds": 1.43,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/dmitry-fedotov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-real-sociedad-real-madrid",
+     "published_at": "2026-12-02T02:21:00+00:00",
+     "observed_at": "2026-12-02T02:37:49.227403+00:00",
+     "odds": 1.43,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/ramzil-khaybullin-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-real-sociedad-real-madrid",
+     "published_at": "2026-12-02T02:46:00+00:00",
+     "observed_at": "2026-12-02T02:57:49.861488+00:00",
+     "odds": 1.43,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/andrey-abramov-6",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-real-sociedad-real-madrid",
+     "published_at": "2026-12-02T04:59:00+00:00",
+     "observed_at": "2026-12-02T05:02:50.219165+00:00",
+     "odds": 1.43,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/dmitriy-barinov-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-real-sociedad-real-madrid",
+     "published_at": "2026-12-02T06:19:00+00:00",
+     "observed_at": "2026-12-02T06:24:51.595205+00:00",
+     "odds": 1.43,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/alpamys-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-real-sociedad-real-madrid",
+     "published_at": "2026-12-02T06:42:00+00:00",
+     "observed_at": "2026-12-02T06:46:51.769331+00:00",
+     "odds": 1.43,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/yanis-bananis",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-real-sociedad-real-madrid",
+     "published_at": "2026-12-02T11:39:00+00:00",
+     "observed_at": "2026-12-02T11:45:05.721500+00:00",
+     "odds": 1.43,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/maksim-ivanov-168",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-real-sociedad-real-madrid",
+     "published_at": "2026-12-02T11:42:00+00:00",
+     "observed_at": "2026-12-02T11:45:05.721500+00:00",
+     "odds": 1.43,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/aleksey-orlov-8",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-real-sociedad-real-madrid",
+     "published_at": "2026-12-02T14:08:00+00:00",
+     "observed_at": "2026-12-02T14:15:15.513946+00:00",
+     "odds": 1.43,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/ivan-ivanov-712",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/02-12-2026-real-sociedad-real-madrid",
+     "published_at": "2026-12-02T14:36:00+00:00",
+     "observed_at": "2026-12-02T14:43:28.140812+00:00",
+     "odds": 1.43,
+     "price_kind": "author_recorded"
+    }
+   ]
+  },
+  "bold": {},
+  "value": null,
+  "odds_src": "среднее по букмекерам",
+  "model_w": 0.0,
+  "learned_n": 1677,
+  "stavka_signal": {
+   "status": "baseline_better",
+   "weight": 0.0,
+   "authors": 17,
+   "votes": {
+    "A": 13.002486107448375,
+    "H": 2.978464746177525,
+    "D": 1.0345177884241925
+   },
+   "source": "https://stavka.tv",
+   "snapshot": "SP1|401882698"
+  },
+  "research": {
+   "articles": [
+    {
+     "id": "cc4c7580880a02b08de28434",
+     "kind": "context",
+     "provider": "livesport",
+     "source": "https://www.livesport.ru/tips/football/2026/12/02/sociedad-real/",
+     "sport": "football",
+     "div": "SP1",
+     "event_id": "401882698",
+     "kickoff": "2026-12-02T18:00:00+00:00",
+     "published_at": "2026-12-01T17:00:00+00:00",
+     "observed_at": "2026-12-01T17:06:27.282565+00:00",
+     "tables": [
+      [
+       [
+        "",
+        "Букмекер",
+        "1",
+        "x",
+        "2",
+        "Новым игрокам",
+        ""
+       ],
+       [
+        "",
+        "",
+        "5.82",
+        "5.42",
+        "1.46",
+        "Фрибет",
+        "30 000 ₽"
+       ],
+       [
+        "",
+        "",
+        "5.80",
+        "5.40",
+        "1.44",
+        "Фрибет всем",
+        "10 000 ₽"
+       ],
+       [
+        "",
+        "",
+        "6.40",
+        "5.40",
+        "1.42",
+        "Фрибет",
+        "1000 ₽"
+       ]
+      ]
+     ]
+    },
+    {
+     "id": "2428efd4dfe16d09b9693fc5",
+     "kind": "context",
+     "provider": "rb",
+     "source": "https://bookmaker-ratings.ru/tips/real-sosedad-real-madrid-prognoz-i-stavka-madridcy-legko-pobedyat/",
+     "sport": "football",
+     "div": "SP1",
+     "event_id": "401882698",
+     "kickoff": "2026-12-02T18:00:00+00:00",
+     "published_at": "2026-12-01T18:44:07+00:00",
+     "observed_at": "2026-12-01T19:07:14.249684+00:00",
+     "tables": []
+    },
+    {
+     "id": "a2d039f68e2a83b00caa226b",
+     "kind": "context",
+     "provider": "vseprosport",
+     "source": "https://www.vseprosport.ru/news/2026/12/01/real-sosedad-real-madrid-prognoz-kf-2-05-i-stavki-na-match-chempionata-ispanii-2-dekabrja-2026-goda",
+     "sport": "football",
+     "div": "SP1",
+     "event_id": "401882698",
+     "kickoff": "2026-12-02T18:00:00+00:00",
+     "published_at": "2026-12-01T17:47:52+00:00",
+     "observed_at": "2026-12-01T20:11:03.111538+00:00",
+     "tables": []
+    },
+    {
+     "id": "7be8a175c67c900fc2f772ac",
+     "kind": "context",
+     "provider": "metaratings",
+     "source": "https://metaratings.ru/prognozy/futbol/real-sosedad-real-madrid-prognoz-na-match-la-ligi-2-dekabrya-2026-goda/",
+     "sport": "football",
+     "div": "SP1",
+     "event_id": "401882698",
+     "kickoff": "2026-12-02T18:00:00+00:00",
+     "published_at": "2026-12-01T20:25:00+00:00",
+     "observed_at": "2026-12-01T20:42:50.854498+00:00",
+     "tables": []
+    }
+   ],
+   "dossier": {
+    "observed_at": "2026-12-02T17:08:05.806716+00:00",
+    "kickoff": "2026-12-02T18:00:00+00:00",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/summary?event=401882698",
+    "status": "available",
+    "facts": {
+     "table": {
+      "83": {
+       "rank": "1",
+       "gp": "14",
+       "w": "13",
+       "d": "0",
+       "l": "1",
+       "gd": "+40",
+       "pts": "39",
+       "of": 20,
+       "raw": {
+        "GP": "14",
+        "L": "1",
+        "GD": "+40",
+        "P": "39",
+        "D": "0",
+        "W": "13",
+        "R": "1",
+        "Total": "13-0-1"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "1068": {
+       "rank": "2",
+       "gp": "14",
+       "w": "11",
+       "d": "1",
+       "l": "2",
+       "gd": "+17",
+       "pts": "34",
+       "of": 20,
+       "raw": {
+        "GP": "14",
+        "L": "2",
+        "GD": "+17",
+        "P": "34",
+        "D": "1",
+        "W": "11",
+        "R": "2",
+        "Total": "11-1-2"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "86": {
+       "rank": "3",
+       "gp": "14",
+       "w": "11",
+       "d": "0",
+       "l": "3",
+       "gd": "+21",
+       "pts": "33",
+       "of": 20,
+       "raw": {
+        "GP": "14",
+        "L": "3",
+        "GD": "+21",
+        "P": "33",
+        "D": "0",
+        "W": "11",
+        "R": "3",
+        "Total": "11-0-3"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "244": {
+       "rank": "4",
+       "gp": "14",
+       "w": "8",
+       "d": "3",
+       "l": "3",
+       "gd": "+4",
+       "pts": "27",
+       "of": 20,
+       "raw": {
+        "GP": "14",
+        "L": "3",
+        "GD": "+4",
+        "P": "27",
+        "D": "3",
+        "W": "8",
+        "R": "4",
+        "Total": "8-3-3"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "243": {
+       "rank": "5",
+       "gp": "14",
+       "w": "6",
+       "d": "4",
+       "l": "4",
+       "gd": "0",
+       "pts": "22",
+       "of": 20,
+       "raw": {
+        "GP": "14",
+        "L": "4",
+        "GD": "0",
+        "P": "22",
+        "D": "4",
+        "W": "6",
+        "R": "5",
+        "Total": "6-4-4"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "89": {
+       "rank": "6",
+       "gp": "14",
+       "w": "7",
+       "d": "1",
+       "l": "6",
+       "gd": "-2",
+       "pts": "22",
+       "of": 20,
+       "raw": {
+        "GP": "14",
+        "L": "6",
+        "GD": "-2",
+        "P": "22",
+        "D": "1",
+        "W": "7",
+        "R": "6",
+        "Total": "7-1-6"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "87": {
+       "rank": "7",
+       "gp": "14",
+       "w": "6",
+       "d": "2",
+       "l": "6",
+       "gd": "-10",
+       "pts": "20",
+       "of": 20,
+       "raw": {
+        "GP": "14",
+        "L": "6",
+        "GD": "-10",
+        "P": "20",
+        "D": "2",
+        "W": "6",
+        "R": "7",
+        "Total": "6-2-6"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "93": {
+       "rank": "8",
+       "gp": "13",
+       "w": "5",
+       "d": "4",
+       "l": "4",
+       "gd": "+4",
+       "pts": "19",
+       "of": 20,
+       "raw": {
+        "GP": "13",
+        "L": "4",
+        "GD": "+4",
+        "P": "19",
+        "D": "4",
+        "W": "5",
+        "R": "8",
+        "Total": "5-4-4"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "96": {
+       "rank": "9",
+       "gp": "14",
+       "w": "5",
+       "d": "4",
+       "l": "5",
+       "gd": "+1",
+       "pts": "19",
+       "of": 20,
+       "raw": {
+        "GP": "14",
+        "L": "5",
+        "GD": "+1",
+        "P": "19",
+        "D": "4",
+        "W": "5",
+        "R": "9",
+        "Total": "5-4-5"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "102": {
+       "rank": "10",
+       "gp": "14",
+       "w": "5",
+       "d": "3",
+       "l": "6",
+       "gd": "+2",
+       "pts": "18",
+       "of": 20,
+       "raw": {
+        "GP": "14",
+        "L": "6",
+        "GD": "+2",
+        "P": "18",
+        "D": "3",
+        "W": "5",
+        "R": "10",
+        "Total": "5-3-6"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "88": {
+       "rank": "11",
+       "gp": "14",
+       "w": "4",
+       "d": "4",
+       "l": "6",
+       "gd": "0",
+       "pts": "16",
+       "of": 20,
+       "raw": {
+        "GP": "14",
+        "L": "6",
+        "GD": "0",
+        "P": "16",
+        "D": "4",
+        "W": "4",
+        "R": "11",
+        "Total": "4-4-6"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "97": {
+       "rank": "12",
+       "gp": "14",
+       "w": "4",
+       "d": "4",
+       "l": "6",
+       "gd": "-10",
+       "pts": "16",
+       "of": 20,
+       "raw": {
+        "GP": "14",
+        "L": "6",
+        "GD": "-10",
+        "P": "16",
+        "D": "4",
+        "W": "4",
+        "R": "12",
+        "Total": "4-4-6"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "90": {
+       "rank": "13",
+       "gp": "14",
+       "w": "3",
+       "d": "6",
+       "l": "5",
+       "gd": "-5",
+       "pts": "15",
+       "of": 20,
+       "raw": {
+        "GP": "14",
+        "L": "5",
+        "GD": "-5",
+        "P": "15",
+        "D": "6",
+        "W": "3",
+        "R": "13",
+        "Total": "3-6-5"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "101": {
+       "rank": "14",
+       "gp": "13",
+       "w": "4",
+       "d": "3",
+       "l": "6",
+       "gd": "-6",
+       "pts": "15",
+       "of": 20,
+       "raw": {
+        "GP": "13",
+        "L": "6",
+        "GD": "-6",
+        "P": "15",
+        "D": "3",
+        "W": "4",
+        "R": "14",
+        "Total": "4-3-6"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "85": {
+       "rank": "15",
+       "gp": "14",
+       "w": "2",
+       "d": "7",
+       "l": "5",
+       "gd": "-2",
+       "pts": "13",
+       "of": 20,
+       "raw": {
+        "GP": "14",
+        "L": "5",
+        "GD": "-2",
+        "P": "13",
+        "D": "7",
+        "W": "2",
+        "R": "15",
+        "Total": "2-7-5"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "94": {
+       "rank": "16",
+       "gp": "14",
+       "w": "3",
+       "d": "4",
+       "l": "7",
+       "gd": "-11",
+       "pts": "13",
+       "of": 20,
+       "raw": {
+        "GP": "14",
+        "L": "7",
+        "GD": "-11",
+        "P": "13",
+        "D": "4",
+        "W": "3",
+        "R": "16",
+        "Total": "3-4-7"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "2922": {
+       "rank": "17",
+       "gp": "14",
+       "w": "3",
+       "d": "4",
+       "l": "7",
+       "gd": "-13",
+       "pts": "13",
+       "of": 20,
+       "raw": {
+        "GP": "14",
+        "L": "7",
+        "GD": "-13",
+        "P": "13",
+        "D": "4",
+        "W": "3",
+        "R": "17",
+        "Total": "3-4-7"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "1538": {
+       "rank": "18",
+       "gp": "14",
+       "w": "2",
+       "d": "6",
+       "l": "6",
+       "gd": "-7",
+       "pts": "12",
+       "of": 20,
+       "raw": {
+        "GP": "14",
+        "L": "6",
+        "GD": "-7",
+        "P": "12",
+        "D": "6",
+        "W": "2",
+        "R": "18",
+        "Total": "2-6-6"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "3751": {
+       "rank": "19",
+       "gp": "14",
+       "w": "2",
+       "d": "5",
+       "l": "7",
+       "gd": "-7",
+       "pts": "11",
+       "of": 20,
+       "raw": {
+        "GP": "14",
+        "L": "7",
+        "GD": "-7",
+        "P": "11",
+        "D": "5",
+        "W": "2",
+        "R": "19",
+        "Total": "2-5-7"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "99": {
+       "rank": "20",
+       "gp": "14",
+       "w": "0",
+       "d": "5",
+       "l": "9",
+       "gd": "-16",
+       "pts": "5",
+       "of": 20,
+       "raw": {
+        "GP": "14",
+        "L": "9",
+        "GD": "-16",
+        "P": "5",
+        "D": "5",
+        "W": "0",
+        "R": "20",
+        "Total": "0-5-9"
+       },
+       "group": "Spanish LALIGA Standings"
+      }
+     },
+     "last5": {
+      "89": [
+       {
+        "res": "D",
+        "gf": 1,
+        "ga": 1,
+        "opp": "Lyon",
+        "home": true,
+        "date": "2026-11-05"
+       },
+       {
+        "res": "W",
+        "gf": 1,
+        "ga": 0,
+        "opp": "Rayo Vallecano",
+        "home": true,
+        "date": "2026-11-08"
+       },
+       {
+        "res": "L",
+        "gf": 2,
+        "ga": 3,
+        "opp": "Racing Santander",
+        "home": false,
+        "date": "2026-11-22"
+       },
+       {
+        "res": "L",
+        "gf": 1,
+        "ga": 2,
+        "opp": "Crystal Palace",
+        "home": false,
+        "date": "2026-11-26"
+       },
+       {
+        "res": "L",
+        "gf": 2,
+        "ga": 4,
+        "opp": "Sevilla",
+        "home": true,
+        "date": "2026-11-29"
+       }
+      ],
+      "86": [
+       {
+        "res": "W",
+        "gf": 3,
+        "ga": 2,
+        "opp": "AEK Athens",
+        "home": false,
+        "date": "2026-11-04"
+       },
+       {
+        "res": "W",
+        "gf": 3,
+        "ga": 0,
+        "opp": "Valencia",
+        "home": false,
+        "date": "2026-11-07"
+       },
+       {
+        "res": "W",
+        "gf": 2,
+        "ga": 1,
+        "opp": "Celta Vigo",
+        "home": true,
+        "date": "2026-11-21"
+       },
+       {
+        "res": "W",
+        "gf": 5,
+        "ga": 1,
+        "opp": "PSV Eindhoven",
+        "home": true,
+        "date": "2026-11-24"
+       },
+       {
+        "res": "L",
+        "gf": 1,
+        "ga": 2,
+        "opp": "Alavés",
+        "home": true,
+        "date": "2026-11-28"
+       }
+      ]
+     },
+     "h2h": [
+      {
+       "date": "2026-08-26",
+       "home_id": "86",
+       "hs": "4",
+       "as": "1"
+      },
+      {
+       "date": "2026-02-14",
+       "home_id": "86",
+       "hs": "4",
+       "as": "1"
+      },
+      {
+       "date": "2025-09-13",
+       "home_id": "89",
+       "hs": "1",
+       "as": "2"
+      },
+      {
+       "date": "2025-05-24",
+       "home_id": "86",
+       "hs": "2",
+       "as": "0"
+      },
+      {
+       "date": "2025-04-01",
+       "home_id": "86",
+       "hs": "4",
+       "as": "4"
+      }
+     ],
+     "lineups": {
+      "89": {
+       "formation": "4-2-3-1",
+       "starters": [
+        "Álex Remiro",
+        "Héctor Fort",
+        "Aihen Muñoz",
+        "Jon Martín",
+        "Mamadou Sarr",
+        "Luka Sucic",
+        "Job Ochieng",
+        "Beñat Turrientes",
+        "Carlos Soler",
+        "Pablo Marín",
+        "Mikel Oyarzabal"
+       ]
+      },
+      "86": {
+       "formation": "4-2-3-1",
+       "starters": [
+        "Thibaut Courtois",
+        "Marc Cucurella",
+        "Federico Valverde",
+        "Dean Huijsen",
+        "Antonio Rüdiger",
+        "Aurélien Tchouaméni",
+        "Yan Diomande",
+        "Arda Güler",
+        "Eduardo Camavinga",
+        "Vinícius Júnior",
+        "Kylian Mbappé"
+       ]
+      }
+     },
+     "leaders": {
+      "89": [
+       [
+        "Goals",
+        "Luka Sucic",
+        "Matches: 13, Goals: 5"
+       ],
+       [
+        "Assists",
+        "Mikel Oyarzabal",
+        "Matches: 13, Assists: 4"
+       ],
+       [
+        "Total Shots",
+        "Mikel Oyarzabal",
+        "33"
+       ]
+      ],
+      "86": [
+       [
+        "Goals",
+        "Kylian Mbappé",
+        "Matches: 14, Goals: 14"
+       ],
+       [
+        "Assists",
+        "Jude Bellingham",
+        "Matches: 14, Assists: 4"
+       ],
+       [
+        "Total Shots",
+        "Kylian Mbappé",
+        "73"
+       ]
+      ]
+     },
+     "venue": "Reale Arena",
+     "city": "San Sebastian"
+    }
+   }
+  },
+  "extra": {
+   "corners": {
+    "home": 4.637112195121952,
+    "away": 5.928760975609756,
+    "total": 10.565873170731708,
+    "lines": {
+     "8.5": 0.7271815215214074,
+     "9.5": 0.6105851348366207,
+     "10.5": 0.48739087144891546
+    }
+   },
+   "cards": {
+    "total": 4.7749999999999995,
+    "lines": {
+     "3.5": 0.7019600360620681,
+     "4.5": 0.5191811143656755,
+     "5.5": 0.3446272441456204
+    }
+   }
+  },
+  "msg_id": 10745,
+  "btn": 2
  }
 }

@@ -1572,7 +1572,7 @@
  "value_day": "2026-12-02",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-02",
- "site_stamp": "1677|10744|2026-12-02 20|6|c2ecf226ae6a8b39",
+ "site_stamp": "1677|10746|2026-12-02 20|6|178b8481fd0088f9",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1741,7 +1741,7 @@
  "push_watch": {},
  "news_video": true,
  "vk_last": 5728,
- "dz_last": 10744,
+ "dz_last": 10746,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -3465,7 +3465,7 @@
   "quote_matches": 334
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-02T20:07:45.825163+03:00",
+  "last_poll": "2026-12-02T20:09:45.315504+03:00",
   "cursor": "629",
   "posts": [
    {
@@ -11822,23 +11822,24 @@
    "estimated": true
   },
   "football|SP1|401882698": {
-   "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-02T17:00:09.654065+00:00",
+   "reason": "published",
+   "checked_at": "2026-12-02T17:10:20.150463+00:00",
    "kickoff": "2026-12-02T21:00:00+03:00",
    "sport": "football",
    "id": "401882698",
    "home": "Реал Сосьедад",
    "away": "Реал Мадрид",
-   "priced_markets": 5,
-   "market": "П2 и ТБ 1.5",
-   "probability": 0.6023,
-   "odds": 1.54,
-   "edge": -0.07246,
-   "estimated": true
+   "market": "П2",
+   "strategy": "external_trial",
+   "source_count": 13,
+   "probability": 0.656,
+   "odds": 1.43,
+   "edge": -0.06192,
+   "estimated": false
   },
   "tennis|WTA|186873": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-02T17:00:10.608380+00:00",
+   "checked_at": "2026-12-02T17:10:21.093532+00:00",
    "kickoff": "2026-12-02T21:00:00+03:00",
    "sport": "tennis",
    "id": "186873",
@@ -11853,7 +11854,7 @@
   },
   "esports|DOTA|1847851": {
    "reason": "no_real_odds",
-   "checked_at": "2026-12-02T17:00:14.086314+00:00",
+   "checked_at": "2026-12-02T17:10:24.353744+00:00",
    "kickoff": "2026-12-02T21:00:00+03:00",
    "sport": "esports",
    "id": "1847851",
@@ -11868,7 +11869,7 @@
   },
   "esports|DOTA|1847850": {
    "reason": "no_real_odds",
-   "checked_at": "2026-12-02T17:00:17.077795+00:00",
+   "checked_at": "2026-12-02T17:10:27.524115+00:00",
    "kickoff": "2026-12-02T21:00:00+03:00",
    "sport": "esports",
    "id": "1847850",
@@ -11883,7 +11884,7 @@
   },
   "esports|DOTA|1847849": {
    "reason": "no_real_odds",
-   "checked_at": "2026-12-02T17:00:19.530494+00:00",
+   "checked_at": "2026-12-02T17:10:30.100144+00:00",
    "kickoff": "2026-12-02T21:00:00+03:00",
    "sport": "esports",
    "id": "1847849",
@@ -11898,7 +11899,7 @@
   },
   "esports|DOTA|1847848": {
    "reason": "no_real_odds",
-   "checked_at": "2026-12-02T17:00:22.803355+00:00",
+   "checked_at": "2026-12-02T17:10:33.125941+00:00",
    "kickoff": "2026-12-02T21:00:00+03:00",
    "sport": "esports",
    "id": "1847848",
@@ -37252,6 +37253,148 @@
        "published_at": "2026-12-02T14:16:00+00:00",
        "observed_at": "2026-12-02T15:48:46.386329+00:00",
        "odds": 1.93,
+       "price_kind": "author_recorded"
+      }
+     ]
+    }
+   },
+   "football|SP1|401882698": {
+    "status": "open",
+    "id": "401882698",
+    "sport": "football",
+    "div": "SP1",
+    "kickoff": "2026-12-02T21:00:00+03:00",
+    "published_at": "2026-12-02T17:10:16.658018+00:00",
+    "msg_id": 10745,
+    "tip": {
+     "key": "A",
+     "label": "П2",
+     "p": 0.656,
+     "odds": 1.43,
+     "est": false,
+     "stake": 0.5,
+     "strategy": "external_trial",
+     "selection_mode": "external_fallback",
+     "trial_expires_at": null,
+     "probability_origin": "baseline_model",
+     "model_edge": -0.06188,
+     "source_count": 13,
+     "source_refs": [
+      {
+       "author": "/predictors/schastlivchik-veselyy",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/02-12-2026-real-sociedad-real-madrid",
+       "published_at": "2026-12-01T23:42:00+00:00",
+       "observed_at": "2026-12-01T23:49:47.583755+00:00",
+       "odds": 1.43,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/saxrom-iusupov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/02-12-2026-real-sociedad-real-madrid",
+       "published_at": "2026-12-02T00:22:00+00:00",
+       "observed_at": "2026-12-02T00:33:47.365675+00:00",
+       "odds": 1.43,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/mishka-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/02-12-2026-real-sociedad-real-madrid",
+       "published_at": "2026-12-02T01:01:00+00:00",
+       "observed_at": "2026-12-02T01:13:48.818539+00:00",
+       "odds": 1.43,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksandr-vanturin-7",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/02-12-2026-real-sociedad-real-madrid",
+       "published_at": "2026-12-02T01:27:00+00:00",
+       "observed_at": "2026-12-02T01:35:47.979407+00:00",
+       "odds": 1.43,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/dmitry-fedotov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/02-12-2026-real-sociedad-real-madrid",
+       "published_at": "2026-12-02T02:21:00+00:00",
+       "observed_at": "2026-12-02T02:37:49.227403+00:00",
+       "odds": 1.43,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/ramzil-khaybullin-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/02-12-2026-real-sociedad-real-madrid",
+       "published_at": "2026-12-02T02:46:00+00:00",
+       "observed_at": "2026-12-02T02:57:49.861488+00:00",
+       "odds": 1.43,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/andrey-abramov-6",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/02-12-2026-real-sociedad-real-madrid",
+       "published_at": "2026-12-02T04:59:00+00:00",
+       "observed_at": "2026-12-02T05:02:50.219165+00:00",
+       "odds": 1.43,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/dmitriy-barinov-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/02-12-2026-real-sociedad-real-madrid",
+       "published_at": "2026-12-02T06:19:00+00:00",
+       "observed_at": "2026-12-02T06:24:51.595205+00:00",
+       "odds": 1.43,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/alpamys-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/02-12-2026-real-sociedad-real-madrid",
+       "published_at": "2026-12-02T06:42:00+00:00",
+       "observed_at": "2026-12-02T06:46:51.769331+00:00",
+       "odds": 1.43,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/yanis-bananis",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/02-12-2026-real-sociedad-real-madrid",
+       "published_at": "2026-12-02T11:39:00+00:00",
+       "observed_at": "2026-12-02T11:45:05.721500+00:00",
+       "odds": 1.43,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/maksim-ivanov-168",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/02-12-2026-real-sociedad-real-madrid",
+       "published_at": "2026-12-02T11:42:00+00:00",
+       "observed_at": "2026-12-02T11:45:05.721500+00:00",
+       "odds": 1.43,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksey-orlov-8",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/02-12-2026-real-sociedad-real-madrid",
+       "published_at": "2026-12-02T14:08:00+00:00",
+       "observed_at": "2026-12-02T14:15:15.513946+00:00",
+       "odds": 1.43,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/ivan-ivanov-712",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/02-12-2026-real-sociedad-real-madrid",
+       "published_at": "2026-12-02T14:36:00+00:00",
+       "observed_at": "2026-12-02T14:43:28.140812+00:00",
+       "odds": 1.43,
        "price_kind": "author_recorded"
       }
      ]
