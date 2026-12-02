@@ -1569,7 +1569,7 @@
  "value_day": "2026-12-01",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-01",
- "site_stamp": "1665|10657|2026-12-02 05|6|fc08dc0519ad94ee",
+ "site_stamp": "1665|10657|2026-12-02 05|6|9d1c3b6a9f4ab867",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -3443,7 +3443,7 @@
   "quote_matches": 319
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-02T05:31:48.806867+03:00",
+  "last_poll": "2026-12-02T05:33:48.896289+03:00",
   "cursor": "619",
   "posts": [
    {
@@ -11840,23 +11840,24 @@
    "estimated": true
   },
   "hockey|NHL|401892837": {
-   "reason": "edge_below_minimum",
-   "checked_at": "2026-12-02T02:22:07.857765+00:00",
+   "reason": "published",
+   "checked_at": "2026-12-02T02:34:15.626336+00:00",
    "kickoff": "2026-12-02T05:40:00+03:00",
    "sport": "hockey",
    "id": "401892837",
    "home": "Сиэтл",
    "away": "Даллас",
-   "priced_markets": 4,
    "market": "П2 (с ОТ и буллитами)",
-   "probability": 0.6309,
-   "odds": 1.52,
-   "edge": -0.04103,
+   "strategy": "external_trial",
+   "source_count": 13,
+   "probability": 0.6447,
+   "odds": 1.49,
+   "edge": -0.0394,
    "estimated": false
   },
   "hockey|NHL|401892838": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-02T02:22:08.834613+00:00",
+   "checked_at": "2026-12-02T02:34:16.635335+00:00",
    "kickoff": "2026-12-02T06:00:00+03:00",
    "sport": "hockey",
    "id": "401892838",
@@ -11871,7 +11872,7 @@
   },
   "hockey|NHL|401892839": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-02T02:22:09.793588+00:00",
+   "checked_at": "2026-12-02T02:34:17.595361+00:00",
    "kickoff": "2026-12-02T06:00:00+03:00",
    "sport": "hockey",
    "id": "401892839",
@@ -11886,7 +11887,7 @@
   },
   "basketball|NBA|401910075": {
    "reason": "edge_below_minimum",
-   "checked_at": "2026-12-02T02:22:10.773727+00:00",
+   "checked_at": "2026-12-02T02:34:18.541556+00:00",
    "kickoff": "2026-12-02T06:00:00+03:00",
    "sport": "basketball",
    "id": "401910075",
@@ -35623,6 +35624,148 @@
     "settled_at": "2026-12-02T02:25:48.515303+00:00",
     "hit": false,
     "profit_pct": -0.5
+   },
+   "hockey|NHL|401892837": {
+    "status": "open",
+    "id": "401892837",
+    "sport": "hockey",
+    "div": "NHL",
+    "kickoff": "2026-12-02T05:40:00+03:00",
+    "published_at": "2026-12-02T02:34:12.193933+00:00",
+    "msg_id": 10658,
+    "tip": {
+     "key": "HK_ML_A",
+     "label": "П2 (с ОТ и буллитами)",
+     "p": 0.6447,
+     "odds": 1.49,
+     "est": false,
+     "stake": 0.5,
+     "strategy": "external_trial",
+     "selection_mode": "external_fallback",
+     "trial_expires_at": null,
+     "probability_origin": "baseline_model",
+     "model_edge": -0.0394,
+     "source_count": 13,
+     "source_refs": [
+      {
+       "author": "/predictors/aleksey-soldatov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/02-12-2026-seattle-kraken-dallas-stars",
+       "published_at": "2026-12-01T02:56:00+00:00",
+       "observed_at": "2026-12-01T03:15:33.302585+00:00",
+       "odds": 1.7,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/kamila-rozhdestvenskaya",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/02-12-2026-seattle-kraken-dallas-stars",
+       "published_at": "2026-12-01T04:49:00+00:00",
+       "observed_at": "2026-12-01T05:01:33.525143+00:00",
+       "odds": 1.7,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/sergey-evtyukhin",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/02-12-2026-seattle-kraken-dallas-stars",
+       "published_at": "2026-12-01T06:25:00+00:00",
+       "observed_at": "2026-12-01T06:27:31.171508+00:00",
+       "odds": 1.58,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksandr-kuznecov-19",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/02-12-2026-seattle-kraken-dallas-stars",
+       "published_at": "2026-12-01T10:06:00+00:00",
+       "observed_at": "2026-12-01T10:16:02.249192+00:00",
+       "odds": 1.57,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/ivan-brovkin-2",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/02-12-2026-seattle-kraken-dallas-stars",
+       "published_at": "2026-12-01T10:31:00+00:00",
+       "observed_at": "2026-12-01T10:36:56.374864+00:00",
+       "odds": 1.57,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksandr-kondrasov-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/02-12-2026-seattle-kraken-dallas-stars",
+       "published_at": "2026-12-01T12:56:00+00:00",
+       "observed_at": "2026-12-01T13:10:52.868146+00:00",
+       "odds": 1.57,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksandr-tkachenko-14",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/02-12-2026-seattle-kraken-dallas-stars",
+       "published_at": "2026-12-01T16:06:00+00:00",
+       "observed_at": "2026-12-01T16:22:12.499961+00:00",
+       "odds": 1.55,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/egor-derzavin",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/02-12-2026-seattle-kraken-dallas-stars",
+       "published_at": "2026-12-01T16:51:00+00:00",
+       "observed_at": "2026-12-01T17:03:55.218794+00:00",
+       "odds": 1.55,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/andrei-chernoshei-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/02-12-2026-seattle-kraken-dallas-stars",
+       "published_at": "2026-12-01T18:21:00+00:00",
+       "observed_at": "2026-12-01T18:26:26.499863+00:00",
+       "odds": 1.55,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/kruzhevnoe-bele",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/02-12-2026-seattle-kraken-dallas-stars",
+       "published_at": "2026-12-01T22:24:00+00:00",
+       "observed_at": "2026-12-01T22:27:04.458052+00:00",
+       "odds": 1.55,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/zeka-xacikov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/02-12-2026-seattle-kraken-dallas-stars",
+       "published_at": "2026-12-01T23:39:00+00:00",
+       "observed_at": "2026-12-01T23:49:47.583755+00:00",
+       "odds": 1.55,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/boss-nkvd",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/02-12-2026-seattle-kraken-dallas-stars",
+       "published_at": "2026-12-01T23:54:00+00:00",
+       "observed_at": "2026-12-02T00:11:47.068161+00:00",
+       "odds": 1.55,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/vasiliy-shabalin",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/02-12-2026-seattle-kraken-dallas-stars",
+       "published_at": "2026-12-02T01:33:00+00:00",
+       "observed_at": "2026-12-02T01:57:48.037788+00:00",
+       "odds": 1.52,
+       "price_kind": "author_recorded"
+      }
+     ]
+    }
    }
   }
  },
