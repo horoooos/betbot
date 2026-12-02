@@ -1714,7 +1714,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-02T15:09:05.461163+03:00",
+ "news_next": "2026-12-02T15:15:05.961460+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3460,7 +3460,7 @@
   "quote_matches": 333
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-02T15:11:05.405110+03:00",
+  "last_poll": "2026-12-02T15:13:05.961460+03:00",
   "cursor": "625",
   "posts": [
    {
@@ -79328,23 +79328,23 @@
   "usage_day": "2026-12-02",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 103,
-    "tokens": 109437,
-    "rate_limited": 18
+    "requests": 108,
+    "tokens": 114196,
+    "rate_limited": 19
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 89,
+    "requests": 90,
     "tokens": 120641,
-    "rate_limited": 10
-   },
-   "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 11,
-    "tokens": 0,
     "rate_limited": 11
    },
+   "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
+    "requests": 12,
+    "tokens": 0,
+    "rate_limited": 12
+   },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 16,
-    "tokens": 40813,
+    "requests": 18,
+    "tokens": 44838,
     "rate_limited": 0
    },
    "local_cpu/Qwen2.5-1.5B-Q4_K_M": {
@@ -79357,7 +79357,14 @@
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
-    "status": 429
+    "status": 200,
+    "tokens": 1386
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 697
    },
    {
     "provider": "GROQ_KEY",
@@ -79365,21 +79372,10 @@
     "status": 429
    },
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 2177
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 200,
-    "tokens": 2003
+    "tokens": 1431
    },
    {
     "provider": "GROQ_KEY",
@@ -79395,16 +79391,22 @@
     "provider": "OPENROUTER_KEY",
     "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 200,
-    "tokens": 2580
+    "tokens": 2145
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 200,
+    "tokens": 1880
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1245
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/romancev-o-rossiyskih-trenerah-priyatno-chto-doveryayut-nashim-2481088/",
-    "at": "2026-12-01T13:44:13.843289+00:00",
-    "status": "no_valid_draft",
-    "title": "Романцев — о российских тренерах: «Приятно, что доверяют нашим»"
-   },
    {
     "id": "100-thieves-vyigrali-u-flyquest-i-zarabotali-slot-v-tretei-stadii-pgl-major",
     "at": "2026-12-01T13:45:07.747488+00:00",
@@ -79974,6 +79976,14 @@
     "status": "published",
     "title": "Есть ли у G2 Esports шансы нанести Team Vitality поражение в первом матче на PGL Major Singapore 2026?",
     "message_id": 10717
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/v-akademii-zenita-proydet-otkrytaya-lekciya-andreya-talalaeva-2481447/",
+    "at": "2026-12-02T12:14:42.788404+00:00",
+    "status": "editor_rejected",
+    "title": "В академии «Зенита» пройдет открытая лекция Андрея Талалаева",
+    "review_reason": "В последнем абзаце утверждается, что лекция пройдет в формате открытого доступа для всех желающих. В исходнике S1 указано только, что лекция «открытая» (в заголовке), но не содержится информации о том, что она доступна «для всех желающих» (это может быть лекция для сотрудников, студентов академии или по билетам). Это добавленный факт, не подтвержденный исходниками.",
+    "scores": null
    }
   ],
   "deferred": {
@@ -80003,7 +80013,13 @@
    "017f5e72105c092f771a": "2026-12-02T15:31:05.405110+03:00",
    "7bb16f61f7a1ce90c184": "2026-12-02T15:31:05.405110+03:00",
    "8373313baf8b43582457": "2026-12-02T15:31:05.405110+03:00",
-   "6b941dd25e5b53ea3b02": "2026-12-02T15:31:05.405110+03:00"
+   "6b941dd25e5b53ea3b02": "2026-12-02T15:31:05.405110+03:00",
+   "cec041e076498cec1c88": "2026-12-02T15:33:05.961460+03:00",
+   "dcc4bd32ae5bbf27d10c": "2026-12-02T15:33:05.961460+03:00",
+   "1a78f8c9c6600421c520": "2026-12-02T15:33:05.961460+03:00",
+   "cb11e3f2344fa38127da": "2026-12-02T15:33:05.961460+03:00",
+   "a8809ff56ab14e0e39bc": "2026-12-02T15:33:05.961460+03:00",
+   "fee9676f7c6245cb47c0": "2026-12-02T15:33:05.961460+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
