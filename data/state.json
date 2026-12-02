@@ -512,7 +512,8 @@
   "https://www.sport-express.ru/football/rfpl/news/v-fakele-zayavili-chto-ne-obsuzhdali-podpisanie-zabolotnogo-2481565/",
   "https://www.sport-express.ru/football/rfpl/news/feduk-obyasnil-pochemu-prizval-vernut-bolelschikov-na-tribuny-spartaka-2481561/",
   "m0nesy-posle-pobedy-nad-100-thieves-na-meidzhore-a-vot-i-cache-priplyl-v-pul",
-  "thorin-posle-pobedy-falcons-nad-100-thieves-dobro-pozhalovat-na-meidzhor-shou"
+  "thorin-posle-pobedy-falcons-nad-100-thieves-dobro-pozhalovat-na-meidzhor-shou",
+  "https://www.sport-express.ru/football/turkey/news/tureckiy-zhurnalist-nazval-interesnoy-ideey-shokolad-aleshka-s-batrakovym-2481461/"
  ],
  "news_i": 0,
  "oddspapi": {
@@ -1575,7 +1576,7 @@
  "value_day": "2026-12-02",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-02",
- "site_stamp": "1675|10732|2026-12-02 18|6|a16c6ec8a5ffbfeb",
+ "site_stamp": "1675|10732|2026-12-02 18|6|aea986dac5a67845",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1718,7 +1719,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-02T18:05:21.409486+03:00",
+ "news_next": "2026-12-02T18:09:24.566765+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3446,9 +3447,9 @@
    }
   },
   "source": {
-   "last_success": "2026-12-02T14:43:28.140812+00:00",
+   "last_success": "2026-12-02T15:07:24.566765+00:00",
    "parsed": 380,
-   "added": 64,
+   "added": 60,
    "discovered_matches": 47,
    "pages": 20,
    "errors": [],
@@ -3462,13 +3463,13 @@
    }
   },
   "error": null,
-  "tips": 28348,
+  "tips": 28378,
   "snapshots": 641,
-  "unmapped_markets": 43020,
+  "unmapped_markets": 43050,
   "quote_matches": 334
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-02T18:03:21.409486+03:00",
+  "last_poll": "2026-12-02T18:07:24.566765+03:00",
   "cursor": "628",
   "posts": [
    {
@@ -4470,7 +4471,6 @@
    "401910089": "pre",
    "401900440": "pre",
    "401900864": "pre",
-   "1817138": "in",
    "401900867": "pre",
    "401878749": "pre",
    "401912261": "pre",
@@ -81751,37 +81751,71 @@
   "usage_day": "2026-12-02",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 183,
+    "requests": 184,
     "tokens": 187430,
-    "rate_limited": 44
+    "rate_limited": 45
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 120,
-    "tokens": 145277,
-    "rate_limited": 25
+    "requests": 122,
+    "tokens": 147007,
+    "rate_limited": 26
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 37,
+    "requests": 40,
     "tokens": 0,
-    "rate_limited": 37
+    "rate_limited": 40
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 53,
+    "requests": 56,
     "tokens": 111559,
-    "rate_limited": 11
+    "rate_limited": 14
    },
    "local_cpu/Qwen2.5-1.5B-Q4_K_M": {
-    "requests": 33,
-    "tokens": 34952,
+    "requests": 42,
+    "tokens": 46132,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
     "provider": "local_cpu",
     "model": "Qwen2.5-1.5B-Q4_K_M",
     "status": 200,
-    "tokens": 1701
+    "tokens": 1772
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-1.5B-Q4_K_M",
+    "status": 200,
+    "tokens": 480
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-1.5B-Q4_K_M",
+    "status": 200,
+    "tokens": 1256
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-1.5B-Q4_K_M",
+    "status": 200,
+    "tokens": 1832
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-1.5B-Q4_K_M",
+    "status": 200,
+    "tokens": 502
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -81797,41 +81831,10 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-1.5B-Q4_K_M",
     "status": 200,
-    "tokens": 506
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-1.5B-Q4_K_M",
-    "status": 200,
-    "tokens": 1200
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-1.5B-Q4_K_M",
-    "status": 200,
-    "tokens": 1757
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-1.5B-Q4_K_M",
-    "status": 200,
-    "tokens": 510
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-1.5B-Q4_K_M",
-    "status": 200,
-    "tokens": 1187
+    "tokens": 1252
    }
   ],
   "checks": [
-   {
-    "id": "na-fire-major-cs2-buenos-aires-2027-vystupyat-20-yevropeiskikh-komand",
-    "at": "2026-12-01T20:13:22.805148+00:00",
-    "status": "published",
-    "title": "На FiRe Major CS2 Buenos Aires 2027 выступят 20 европейских команд",
-    "message_id": 10620
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/tashuev-glavnaya-problema-cska-v-tom-chto-igdisamov-prodolzhaet-iskat-shemu-2481279/",
     "at": "2026-12-01T20:51:16.045893+00:00",
@@ -82396,21 +82399,17 @@
     "at": "2026-12-02T15:04:54.762109+00:00",
     "status": "no_valid_draft",
     "title": "Team Vitality дебютировала на PGL Major Singapore 2026 с поражения от G2 Esports"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/kislyak-o-vozmozhnom-uhode-iz-cska-seychas-mne-nechego-skazat-2481578/",
+    "at": "2026-12-02T15:10:07.821280+00:00",
+    "status": "unverifiable_evidence",
+    "title": "Кисляк — о возможном уходе из ЦСКА: «Сейчас мне нечего сказать»",
+    "review_reason": "",
+    "scores": null
    }
   ],
   "deferred": {
-   "6cb66825e65bfb3bc197": "2026-12-02T18:03:28.140812+03:00",
-   "bc67332df73f7061baf9": "2026-12-02T18:03:28.140812+03:00",
-   "1d66beeb47c40088ecf1": "2026-12-02T18:03:28.140812+03:00",
-   "745e6daef00da336db04": "2026-12-02T18:03:28.140812+03:00",
-   "eef93402680fed82d9c0": "2026-12-02T18:03:28.140812+03:00",
-   "017f5e72105c092f771a": "2026-12-02T18:03:28.140812+03:00",
-   "a9ef37f39adf6d823584": "2026-12-02T18:06:03.943747+03:00",
-   "9554c0fd167714e9472a": "2026-12-02T18:06:03.943747+03:00",
-   "7bb16f61f7a1ce90c184": "2026-12-02T18:06:03.943747+03:00",
-   "0dd340a45896494bf6b8": "2026-12-02T18:06:03.943747+03:00",
-   "8373313baf8b43582457": "2026-12-02T18:06:03.943747+03:00",
-   "6b941dd25e5b53ea3b02": "2026-12-02T18:06:03.943747+03:00",
    "acc369ea725299c63cd2": "2026-12-02T18:10:03.475968+03:00",
    "06be02ce851be109464d": "2026-12-02T18:10:03.475968+03:00",
    "1025e93e2f5fd460abfd": "2026-12-02T18:10:03.475968+03:00",
@@ -82421,8 +82420,6 @@
    "cb11e3f2344fa38127da": "2026-12-02T18:14:03.578400+03:00",
    "ae2153e12790c9d13bf8": "2026-12-02T18:14:03.578400+03:00",
    "4c217c42878552fb708a": "2026-12-02T18:14:03.578400+03:00",
-   "a3e254c888e62b1185d0": "2026-12-02T18:04:03.578400+03:00",
-   "b12b0a86d378484ff87d": "2026-12-02T18:04:03.578400+03:00",
    "d6223ce1b3360d5fc798": "2026-12-02T18:18:03.720527+03:00",
    "6af9e9241a0630f2f7ce": "2026-12-02T18:18:03.720527+03:00",
    "3db109a793066a5a4851": "2026-12-02T18:18:03.720527+03:00",
@@ -82430,7 +82427,12 @@
    "5741b847062c535188ab": "2026-12-02T18:18:03.720527+03:00",
    "ab9cd3c345132949fbfa": "2026-12-02T18:18:03.720527+03:00",
    "8e1ab9b210ae48b33e56": "2026-12-02T18:23:21.409486+03:00",
-   "65837bc7d41635ca19b5": "2026-12-02T18:13:21.409486+03:00"
+   "65837bc7d41635ca19b5": "2026-12-02T18:13:21.409486+03:00",
+   "6cb66825e65bfb3bc197": "2026-12-02T18:27:24.566765+03:00",
+   "a9ef37f39adf6d823584": "2026-12-02T18:27:24.566765+03:00",
+   "9554c0fd167714e9472a": "2026-12-02T18:27:24.566765+03:00",
+   "bc67332df73f7061baf9": "2026-12-02T18:27:24.566765+03:00",
+   "745e6daef00da336db04": "2026-12-02T18:27:24.566765+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
