@@ -1711,7 +1711,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-02T20:15:45.701910+03:00",
+ "news_next": "2026-12-02T20:20:15.156116+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3465,7 +3465,7 @@
   "quote_matches": 334
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-02T20:13:45.701910+03:00",
+  "last_poll": "2026-12-02T20:18:15.156116+03:00",
   "cursor": "629",
   "posts": [
    {
@@ -4321,7 +4321,7 @@
    "186891": "post",
    "186914": "pre",
    "186913": "pre",
-   "186912": "pre",
+   "186912": "in",
    "186911": "in",
    "186910": "pre",
    "186909": "pre",
@@ -82682,116 +82682,40 @@
   "usage_day": "2026-12-02",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 225,
+    "requests": 226,
     "tokens": 206206,
-    "rate_limited": 72
+    "rate_limited": 73
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 159,
-    "tokens": 164766,
-    "rate_limited": 50
+    "requests": 161,
+    "tokens": 166265,
+    "rate_limited": 51
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 74,
+    "requests": 75,
     "tokens": 0,
-    "rate_limited": 74
+    "rate_limited": 75
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 90,
+    "requests": 91,
     "tokens": 111559,
-    "rate_limited": 48
+    "rate_limited": 49
    },
    "local_cpu/Qwen2.5-1.5B-Q4_K_M": {
-    "requests": 132,
-    "tokens": 166590,
+    "requests": 134,
+    "tokens": 169739,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1557
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 429
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 827
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
     "provider": "local_cpu",
     "model": "Qwen2.5-1.5B-Q4_K_M",
     "status": 200,
-    "tokens": 1510
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-1.5B-Q4_K_M",
-    "status": 200,
-    "tokens": 1661
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-1.5B-Q4_K_M",
-    "status": 200,
-    "tokens": 468
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-1.5B-Q4_K_M",
-    "status": "unavailable",
-    "error": "ValueError"
+    "tokens": 1538
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/v-akademii-zenita-proydet-otkrytaya-lekciya-andreya-talalaeva-2481447/",
-    "at": "2026-12-02T11:16:03.535910+00:00",
-    "status": "unverifiable_evidence",
-    "title": "В академии «Зенита» пройдет открытая лекция Андрея Талалаева",
-    "review_reason": "",
-    "scores": null
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/semin-nazval-semaka-luchshim-trenerom-pervoy-chasti-sezona-rpl-2481446/",
-    "at": "2026-12-02T11:16:50.321003+00:00",
-    "status": "no_valid_draft",
-    "title": "Семин назвал Семака лучшим тренером первой части сезона РПЛ"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/semin-nazval-glushenkova-luchshim-igrokom-pervoy-chasti-sezona-rpl-2481440/",
-    "at": "2026-12-02T11:18:50.241012+00:00",
-    "status": "semantic_duplicate",
-    "title": "Семин назвал Глушенкова лучшим игроком первой части сезона РПЛ",
-    "message_id": 10625
-   },
    {
     "id": "thorin-posle-pobedy-falcons-nad-100-thieves-dobro-pozhalovat-na-meidzhor-shou",
     "at": "2026-12-02T11:20:23.324878+00:00",
@@ -83313,14 +83237,27 @@
     "title": "В «Факеле» рассказали о целях на зимнее трансферное окно",
     "review_reason": "",
     "scores": null
+   },
+   {
+    "id": "furia-esports-pobedila-ninjas-in-pyjamas-v-pervom-raunde-tretego-yetapa-na-pgl",
+    "at": "2026-12-02T17:19:02.571025+00:00",
+    "status": "no_valid_draft",
+    "title": "FURIA Esports победила Ninjas in Pyjamas в первом раунде третьего этапа на PGL Major Singapore 2026"
+   },
+   {
+    "id": "team-vitality-debyutirovala-na-pgl-major-singapore-2026-s-porazheniya-ot-g2",
+    "at": "2026-12-02T17:19:28.407012+00:00",
+    "status": "no_valid_draft",
+    "title": "Team Vitality дебютировала на PGL Major Singapore 2026 с поражения от G2 Esports"
+   },
+   {
+    "id": "1w-team-okazalas-silneye-aurora-gaming-na-pgl-major-singapore-2026",
+    "at": "2026-12-02T17:19:51.086253+00:00",
+    "status": "no_valid_draft",
+    "title": "1w Team оказалась сильнее Aurora Gaming на PGL Major Singapore 2026"
    }
   ],
   "deferred": {
-   "fd15df2f204267a46276": "2026-12-02T20:14:41.427021+03:00",
-   "27edc356d5b52602c2ff": "2026-12-02T20:14:41.427021+03:00",
-   "806e65b482de5e0a4ed5": "2026-12-02T20:14:41.427021+03:00",
-   "33dea78f18dc9be8b5ec": "2026-12-02T20:14:41.427021+03:00",
-   "016ca23ac36a45df6954": "2026-12-02T20:16:41.897599+03:00",
    "d929de900b5ac38d1234": "2026-12-02T20:19:20.462670+03:00",
    "016c50d2a274d06e3c66": "2026-12-02T20:19:20.462670+03:00",
    "6b914ce69713764067dc": "2026-12-02T20:19:20.462670+03:00",
@@ -83331,9 +83268,6 @@
    "458fead1ea7423520d79": "2026-12-02T20:22:50.710613+03:00",
    "4881d9c986b2fdaf3eb1": "2026-12-02T20:22:50.710613+03:00",
    "9d3c76b2b246e7d2fc64": "2026-12-02T20:22:50.710613+03:00",
-   "0a93f1a33f28d6293c60": "2026-12-02T20:17:45.825163+03:00",
-   "65837bc7d41635ca19b5": "2026-12-02T20:17:45.825163+03:00",
-   "c0480998db771ca9c1aa": "2026-12-02T20:17:45.825163+03:00",
    "9e41a5b8a22b85528903": "2026-12-02T20:31:45.357169+03:00",
    "470c86d6c374ad17d5b5": "2026-12-02T20:31:45.357169+03:00",
    "b51d45fb1c046094f866": "2026-12-02T20:31:45.357169+03:00",
@@ -83345,7 +83279,13 @@
    "29f528822d8fa9a8e98e": "2026-12-02T20:33:45.701910+03:00",
    "9e291cbf7abcdf89464f": "2026-12-02T20:33:45.701910+03:00",
    "a007d9f4c1191fbd9500": "2026-12-02T20:33:45.701910+03:00",
-   "411f87440e75918a8c2e": "2026-12-02T20:33:45.701910+03:00"
+   "411f87440e75918a8c2e": "2026-12-02T20:33:45.701910+03:00",
+   "0a93f1a33f28d6293c60": "2026-12-02T20:28:15.156116+03:00",
+   "65837bc7d41635ca19b5": "2026-12-02T20:28:15.156116+03:00",
+   "fd15df2f204267a46276": "2026-12-02T20:38:15.156116+03:00",
+   "27edc356d5b52602c2ff": "2026-12-02T20:38:15.156116+03:00",
+   "806e65b482de5e0a4ed5": "2026-12-02T20:38:15.156116+03:00",
+   "c0480998db771ca9c1aa": "2026-12-02T20:28:15.156116+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
