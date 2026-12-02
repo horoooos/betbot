@@ -30,6 +30,9 @@ class FreeStockTests(unittest.TestCase):
         for title in ('IDM-2023-comic-challenge-1176.jpg','Stadium restaurant cafe.jpg','A1 cm Furia UAV.jpg'):
             self.assertFalse(news_photos.acceptable_metadata({'title':title}))
         self.assertTrue(news_photos.acceptable_metadata({'title':'Rams Park stadium interior football match.jpg'}))
+    def test_former_single_player_is_not_a_current_club_illustration(self):
+        self.assertFalse(news_photos.acceptable_metadata({'role':'archive_club_illustration','title':'Allu NiP 2015.jpg','description':'Allu playing with Ninjas in Pyjamas in 2015.','captured_at':'2015-06-15'}))
+        self.assertFalse(news_photos.acceptable_metadata({'role':'archive_club_illustration','title':'Ninjas in Pyjamas team photo','captured_at':'2015-06-15'}))
 
 
 class NewsCreditDeliveryTests(unittest.TestCase):

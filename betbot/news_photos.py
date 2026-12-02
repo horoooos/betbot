@@ -55,7 +55,18 @@ def openverse(query):
 
 def acceptable_metadata(p):
  metadata=p.get('title','')+' '+p.get('description','')
- return not re.search(r'\b(?:logo|crest|construction|demolition|render|ai.generated|uav|drone|unmanned|artillery|comic|cartoon|drawing|diagram|restaurant|cafe|cafeteria|shop|parking|turnstile)\b|строительств|логотип|беспилот|безпілот|артиллер|артилер|комикс|рисунок|ресторан|кафе|магазин|парков',metadata,re.I)
+ if re.search(r'\b(?:logo|crest|construction|demolition|render|ai.generated|uav|drone|unmanned|artillery|comic|cartoon|drawing|diagram|restaurant|cafe|cafeteria|shop|parking|turnstile|ticket)\b|строительств|логотип|беспилот|безпілот|артиллер|артилер|комикс|рисунок|ресторан|кафе|магазин|парков',metadata,re.I):return False
+ if p.get('role')=='archive_club_illustration':
+  # A portrait of an unrelated former player is not a club illustration.
+  group=bool(re.search(r'\bteam\b|\bplayers\b|\broster\b|\bsquad\b|команд|состав|игроки',metadata,re.I))
+  venue=bool(re.search(r'\bstadium\b|\barena\b|\bcourt\b|стадион|арена',metadata,re.I))
+  if not group and not venue:return False
+  if group and not venue:
+   from datetime import datetime,timezone
+   years=re.findall(r'(?:19|20)\d{2}',p.get('captured_at',''))
+   if not years or int(years[0])<datetime.now(timezone.utc).year-2:return False
+ return True
+
 
 
 def find(title,text,sport,state):
