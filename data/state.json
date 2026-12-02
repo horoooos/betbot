@@ -1712,7 +1712,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-02T10:26:51.731404+03:00",
+ "news_next": "2026-12-02T10:30:51.760119+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3423,9 +3423,9 @@
    }
   },
   "source": {
-   "last_success": "2026-12-02T07:08:51.189853+00:00",
-   "parsed": 358,
-   "added": 77,
+   "last_success": "2026-12-02T07:28:51.760119+00:00",
+   "parsed": 365,
+   "added": 85,
    "discovered_matches": 58,
    "pages": 21,
    "errors": [],
@@ -3433,19 +3433,19 @@
     "soccer": 50,
     "ice-hockey": 50,
     "basketball": 50,
-    "tennis": 50,
-    "csgo": 43,
+    "tennis": 49,
+    "csgo": 46,
     "dota2": 50
    }
   },
   "error": null,
-  "tips": 27790,
+  "tips": 27821,
   "snapshots": 630,
-  "unmapped_markets": 42177,
+  "unmapped_markets": 42231,
   "quote_matches": 331
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-02T10:26:51.180743+03:00",
+  "last_poll": "2026-12-02T10:28:51.760119+03:00",
   "cursor": "619",
   "posts": [
    {
@@ -77437,27 +77437,27 @@
   "usage_day": "2026-12-02",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 36,
-    "tokens": 36612,
-    "rate_limited": 7
+    "requests": 38,
+    "tokens": 38134,
+    "rate_limited": 8
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 30,
-    "tokens": 42687,
-    "rate_limited": 4
+    "requests": 36,
+    "tokens": 51724,
+    "rate_limited": 5
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 4,
+    "requests": 5,
     "tokens": 0,
-    "rate_limited": 4
+    "rate_limited": 5
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 7,
-    "tokens": 15123,
+    "requests": 8,
+    "tokens": 19644,
     "rate_limited": 0
    },
    "local_cpu/Qwen2.5-1.5B-Q4_K_M": {
-    "requests": 1,
+    "requests": 2,
     "tokens": 1072,
     "rate_limited": 0
    }
@@ -77466,26 +77466,62 @@
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1428
+    "tokens": 2173
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 980
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 2239
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 2256
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1389
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 200,
+    "tokens": 4521
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-1.5B-Q4_K_M",
+    "status": "unavailable",
+    "error": "JSONDecodeError"
    }
   ],
   "checks": [
-   {
-    "id": "jame-posle-vyleta-s-meidzhora-s-odnoi-storony-my-otkryty-dlya-izmenenii-s-drugoi",
-    "at": "2026-12-01T07:27:31.210850+00:00",
-    "status": "published",
-    "title": "Jame после вылета с мейджора: «С одной стороны, мы открыты для изменений, с другой — лучше просто дать составу время»",
-    "message_id": 10539
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/guberniev-o-cska-u-armeycev-net-krizisa-no-za-chempionstvo-im-budet-tyazhelo-borotsya-2481022/",
-    "at": "2026-12-01T07:58:48.338003+00:00",
-    "status": "unverifiable_evidence",
-    "title": "Губерниев — о ЦСКА: «У армейцев нет кризиса, но за чемпионство им будет тяжело бороться»",
-    "review_reason": "",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/tass-cska-ne-poluchal-predlozheniya-ot-galatasaraya-po-kislyaku-2480998/",
     "at": "2026-12-01T07:58:59.374373+00:00",
@@ -78062,17 +78098,23 @@
     "at": "2026-12-02T07:21:37.411225+00:00",
     "status": "no_valid_draft",
     "title": "Nemiga Gaming обыграла BETBOOM TEAM на третьем этапе PGL Major Singapore 2026"
+   },
+   {
+    "id": "team-falcons-pereigrala-100-thieves-na-pgl-major-singapore-2026",
+    "at": "2026-12-02T07:29:40.790183+00:00",
+    "status": "no_valid_draft",
+    "title": "Team Falcons переиграла 100 Thieves на PGL Major Singapore 2026"
+   },
+   {
+    "id": "b1ad3-o-forme-navi-vsyakii-raz-kogda-my-proigryvali-zachastuyu-delo-bylo-v",
+    "at": "2026-12-02T07:33:05.004668+00:00",
+    "status": "unverifiable_evidence",
+    "title": "B1ad3 о форме NAVI: «Всякий раз, когда мы проигрывали, зачастую дело было в нашем психологическом состоянии»",
+    "review_reason": "",
+    "scores": null
    }
   ],
   "deferred": {
-   "e50ca2d8a8d215d56444": "2026-12-02T10:24:51.447332+03:00",
-   "329f84bbf89dc45ea431": "2026-12-02T10:24:51.447332+03:00",
-   "cece242847f7ca7a3751": "2026-12-02T10:28:51.189853+03:00",
-   "ad648664358f14e95c5f": "2026-12-02T10:28:51.189853+03:00",
-   "03b6c362ed5ed7d5ad32": "2026-12-02T10:28:51.189853+03:00",
-   "71b60db09bd8acf75b37": "2026-12-02T10:28:51.189853+03:00",
-   "d2c41f30bc871b3ed723": "2026-12-02T10:28:51.189853+03:00",
-   "6a3b226c386918c5529f": "2026-12-02T10:28:51.189853+03:00",
    "ff544050ef2c1c52c8ee": "2026-12-02T10:30:51.373694+03:00",
    "cacff6d638fe56a88f22": "2026-12-02T10:30:51.373694+03:00",
    "95255ab2f7df64a89a40": "2026-12-02T10:30:51.373694+03:00",
@@ -78087,7 +78129,13 @@
    "8dea1b5ebf1117b78e31": "2026-12-02T10:32:51.792324+03:00",
    "5a8742934fc775fa9738": "2026-12-02T10:30:51.731404+03:00",
    "d10d12adb21a469ed917": "2026-12-02T10:30:51.731404+03:00",
-   "1f9ad7b5c733ba4f5e90": "2026-12-02T10:40:51.731404+03:00"
+   "1f9ad7b5c733ba4f5e90": "2026-12-02T10:40:51.731404+03:00",
+   "e50ca2d8a8d215d56444": "2026-12-02T10:38:51.760119+03:00",
+   "329f84bbf89dc45ea431": "2026-12-02T10:48:51.760119+03:00",
+   "cece242847f7ca7a3751": "2026-12-02T10:48:51.760119+03:00",
+   "ad648664358f14e95c5f": "2026-12-02T10:48:51.760119+03:00",
+   "03b6c362ed5ed7d5ad32": "2026-12-02T10:48:51.760119+03:00",
+   "71b60db09bd8acf75b37": "2026-12-02T10:48:51.760119+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
