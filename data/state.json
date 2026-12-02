@@ -1720,7 +1720,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-02T18:30:29.590572+03:00",
+ "news_next": "2026-12-02T18:33:11.726039+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3470,7 +3470,7 @@
   "quote_matches": 334
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-02T18:28:29.590572+03:00",
+  "last_poll": "2026-12-02T18:31:11.726039+03:00",
   "cursor": "628",
   "posts": [
    {
@@ -81758,73 +81758,40 @@
   "usage_day": "2026-12-02",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 192,
+    "requests": 193,
     "tokens": 191032,
-    "rate_limited": 50
+    "rate_limited": 51
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 129,
+    "requests": 130,
     "tokens": 149598,
-    "rate_limited": 31
+    "rate_limited": 32
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 47,
+    "requests": 48,
     "tokens": 0,
-    "rate_limited": 47
+    "rate_limited": 48
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 63,
+    "requests": 64,
     "tokens": 111559,
-    "rate_limited": 21
+    "rate_limited": 22
    },
    "local_cpu/Qwen2.5-1.5B-Q4_K_M": {
-    "requests": 59,
-    "tokens": 70062,
+    "requests": 62,
+    "tokens": 74878,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
     "provider": "local_cpu",
     "model": "Qwen2.5-1.5B-Q4_K_M",
     "status": 200,
-    "tokens": 1811
+    "tokens": 1608
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/tashuev-glavnaya-problema-cska-v-tom-chto-igdisamov-prodolzhaet-iskat-shemu-2481279/",
-    "at": "2026-12-01T22:48:15.715924+00:00",
-    "status": "editor_rejected",
-    "title": "Ташуев: «Главная проблема ЦСКА в том, что Игдисамов продолжает искать схему»",
-    "review_reason": "Заголовок «Ташуев: Игдисамов тактически уступил Семаку в матче с «Зенитом»» не найден в предоставленном источнике S1. Все остальные утверждения в тексте соответствуют материалу источника, однако отсутствие подтверждения заголовка делает материал неприемлемым.",
-    "scores": null
-   },
-   {
-    "id": "bukmekery-obnovili-rasklady-na-pobeditelya-meidzhora-team-spirit-vne-dvoiki",
-    "at": "2026-12-01T22:51:55.005767+00:00",
-    "status": "unverifiable_evidence",
-    "title": "Букмекеры обновили расклады на победителя мейджора — Team Spirit вне двойки фаворитов",
-    "review_reason": "",
-    "scores": null
-   },
-   {
-    "id": "eksperty-team-spirit-razgromit-astralis-na-tretem-yetape-pgl-major-singapore",
-    "at": "2026-12-01T22:53:42.247628+00:00",
-    "status": "published",
-    "title": "Эксперты: Team Spirit разгромит Astralis на третьем этапе PGL Major Singapore 2026",
-    "message_id": 10637
-   },
    {
     "id": "https://www.sport-express.ru/football/england/news/lempard-ponimayu-v-kakom-polozhenii-seychas-nahoditsya-manchester-yunayted-no-eto-vse-ravno-myu-2481341/",
     "at": "2026-12-02T05:27:38.010449+00:00",
@@ -82371,6 +82338,24 @@
     "at": "2026-12-02T15:31:01.450803+00:00",
     "status": "no_valid_draft",
     "title": "Donk после первой победы Spirit на мейджоре: «Вкатываемся, набираем форму»"
+   },
+   {
+    "id": "team-vitality-debyutirovala-na-pgl-major-singapore-2026-s-porazheniya-ot-g2",
+    "at": "2026-12-02T15:32:10.508596+00:00",
+    "status": "no_valid_draft",
+    "title": "Team Vitality дебютировала на PGL Major Singapore 2026 с поражения от G2 Esports"
+   },
+   {
+    "id": "spirit-protiv-nemiga-i-navi-protiv-furia-opredelilis-pary-vtorogo-raunda-tretego",
+    "at": "2026-12-02T15:32:36.314969+00:00",
+    "status": "no_valid_draft",
+    "title": "Spirit против Nemiga и NAVI против FURIA — определились пары второго раунда третьего этапа PGL Major Singapore 2026"
+   },
+   {
+    "id": "slukh-ence-mozhet-vernut-sya-na-sorevnovatelnuyu-stsenu-cs2",
+    "at": "2026-12-02T15:32:51.544306+00:00",
+    "status": "no_valid_draft",
+    "title": "Слух: ENCE может вернуться на соревновательную сцену CS2"
    }
   ],
   "deferred": {
@@ -82406,7 +82391,11 @@
    "9554c0fd167714e9472a": "2026-12-02T18:48:29.590572+03:00",
    "bc67332df73f7061baf9": "2026-12-02T18:48:29.590572+03:00",
    "745e6daef00da336db04": "2026-12-02T18:48:29.590572+03:00",
-   "b12b0a86d378484ff87d": "2026-12-02T18:38:29.590572+03:00"
+   "b12b0a86d378484ff87d": "2026-12-02T18:38:29.590572+03:00",
+   "65837bc7d41635ca19b5": "2026-12-02T18:41:11.726039+03:00",
+   "27edc356d5b52602c2ff": "2026-12-02T18:51:11.726039+03:00",
+   "44f8a6223434d6e92152": "2026-12-02T18:41:11.726039+03:00",
+   "29b0eb9558d1a6981d5f": "2026-12-02T18:41:11.726039+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
