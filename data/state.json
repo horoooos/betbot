@@ -990,7 +990,7 @@
   "used": {
    "2026-10": 41,
    "2026-11": 230,
-   "2026-12": 58
+   "2026-12": 62
   },
   "tournaments": {
    "CS2": {
@@ -1005,16 +1005,16 @@
    }
   },
   "last": {
-   "tennis": "2026-12-02T10:17:30.457686+03:00",
+   "tennis": "2026-12-02T13:18:08.593945+03:00",
    "CS2": "2026-12-01T00:04:25.796438+03:00",
-   "DOTA": "2026-11-30T19:17:30.457686+03:00"
+   "DOTA": "2026-11-30T22:18:08.593945+03:00"
   },
   "ver": 3,
   "budget_status": {
    "month": "2026-12",
-   "used": 58,
+   "used": 62,
    "budget": 230,
-   "remaining": 172,
+   "remaining": 168,
    "status": "available"
   }
  },
@@ -1719,7 +1719,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-02T18:17:48.116282+03:00",
+ "news_next": "2026-12-02T18:19:48.757660+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3469,7 +3469,7 @@
   "quote_matches": 334
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-02T18:15:48.116282+03:00",
+  "last_poll": "2026-12-02T18:17:48.757660+03:00",
   "cursor": "628",
   "posts": [
    {
@@ -81757,81 +81757,40 @@
   "usage_day": "2026-12-02",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 185,
-    "tokens": 187430,
-    "rate_limited": 46
+    "requests": 188,
+    "tokens": 189393,
+    "rate_limited": 47
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 123,
-    "tokens": 147007,
-    "rate_limited": 27
+    "requests": 125,
+    "tokens": 148406,
+    "rate_limited": 28
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 41,
+    "requests": 42,
     "tokens": 0,
-    "rate_limited": 41
+    "rate_limited": 42
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 57,
+    "requests": 58,
     "tokens": 111559,
-    "rate_limited": 15
+    "rate_limited": 16
    },
    "local_cpu/Qwen2.5-1.5B-Q4_K_M": {
-    "requests": 44,
-    "tokens": 48801,
+    "requests": 46,
+    "tokens": 52071,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 429
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
     "provider": "local_cpu",
     "model": "Qwen2.5-1.5B-Q4_K_M",
     "status": 200,
-    "tokens": 1980
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-1.5B-Q4_K_M",
-    "status": 200,
-    "tokens": 689
+    "tokens": 1722
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/bulykin-schitaet-chto-ovchinnikov-mozhet-ostatsya-glavnym-trenerom-lokomotiva-2481276/",
-    "at": "2026-12-01T20:55:17.977491+00:00",
-    "status": "editor_rejected",
-    "title": "Булыкин считает, что Овчинников может остаться главным тренером «Локомотива»",
-    "review_reason": "В заголовке и первом абзаце присутствуют неточные формулировки, не подтверждённые источником. В статье Дмитрий Булыкин называется «бывшим футболистом сборной России», а не «бывшим нападающим». Кроме того, формулировка «может закрепиться на посту главного тренера» не соответствует дословной цитате из источника, где говорится о возможности «остаться главным тренером». Отсутствуют прямые подтверждени",
-    "scores": null
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/kanchelskis-nazval-glushenkova-luchshim-futbolistom-v-rpl-zabit-12-golov-ne-tak-uzh-i-prosto-2481227/",
-    "at": "2026-12-01T20:59:35.653340+00:00",
-    "status": "published",
-    "title": "Канчельскис назвал Глушенкова лучшим футболистом в РПЛ: «Забить 12 голов не так уж и просто»",
-    "message_id": 10625
-   },
    {
     "id": "bukmekery-obnovili-rasklady-na-pobeditelya-meidzhora-team-spirit-vne-dvoiki",
     "at": "2026-12-01T21:32:15.518265+00:00",
@@ -82387,6 +82346,20 @@
     "at": "2026-12-02T15:13:14.592570+00:00",
     "status": "no_valid_draft",
     "title": "КДК обязал «Торпедо» провести четыре домашних матча без зрителей из-за драки болельщиков"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/v-akademii-zenita-proydet-otkrytaya-lekciya-andreya-talalaeva-2481447/",
+    "at": "2026-12-02T15:18:49.485492+00:00",
+    "status": "unverifiable_evidence",
+    "title": "В академии «Зенита» пройдет открытая лекция Андрея Талалаева",
+    "review_reason": "",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/semin-nazval-semaka-luchshim-trenerom-pervoy-chasti-sezona-rpl-2481446/",
+    "at": "2026-12-02T15:19:08.800477+00:00",
+    "status": "no_valid_draft",
+    "title": "Семин назвал Семака лучшим тренером первой части сезона РПЛ"
    }
   ],
   "deferred": {
@@ -82413,7 +82386,13 @@
    "017f5e72105c092f771a": "2026-12-02T18:35:48.116282+03:00",
    "7bb16f61f7a1ce90c184": "2026-12-02T18:35:48.116282+03:00",
    "0dd340a45896494bf6b8": "2026-12-02T18:35:48.116282+03:00",
-   "8373313baf8b43582457": "2026-12-02T18:35:48.116282+03:00"
+   "8373313baf8b43582457": "2026-12-02T18:35:48.116282+03:00",
+   "6b941dd25e5b53ea3b02": "2026-12-02T18:37:48.757660+03:00",
+   "cec041e076498cec1c88": "2026-12-02T18:37:48.757660+03:00",
+   "cb11e3f2344fa38127da": "2026-12-02T18:37:48.757660+03:00",
+   "ae2153e12790c9d13bf8": "2026-12-02T18:37:48.757660+03:00",
+   "4c217c42878552fb708a": "2026-12-02T18:37:48.757660+03:00",
+   "a3e254c888e62b1185d0": "2026-12-02T18:27:48.757660+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
