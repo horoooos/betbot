@@ -1719,7 +1719,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-02T18:09:24.566765+03:00",
+ "news_next": "2026-12-02T18:13:49.030379+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3469,7 +3469,7 @@
   "quote_matches": 334
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-02T18:07:24.566765+03:00",
+  "last_poll": "2026-12-02T18:11:49.030379+03:00",
   "cursor": "628",
   "posts": [
    {
@@ -4410,7 +4410,7 @@
    "401936425": "pre",
    "401936402": "pre",
    "401936433": "pre",
-   "1847844": "pre",
+   "1847844": "in",
    "1847847": "in",
    "1847846": "in",
    "1847845": "in",
@@ -81751,71 +81751,41 @@
   "usage_day": "2026-12-02",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 184,
+    "requests": 185,
     "tokens": 187430,
-    "rate_limited": 45
+    "rate_limited": 46
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 122,
+    "requests": 123,
     "tokens": 147007,
-    "rate_limited": 26
+    "rate_limited": 27
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 40,
+    "requests": 41,
     "tokens": 0,
-    "rate_limited": 40
+    "rate_limited": 41
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 56,
+    "requests": 57,
     "tokens": 111559,
-    "rate_limited": 14
+    "rate_limited": 15
    },
    "local_cpu/Qwen2.5-1.5B-Q4_K_M": {
-    "requests": 42,
-    "tokens": 46132,
+    "requests": 44,
+    "tokens": 48801,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
     "status": 429
    },
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
     "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-1.5B-Q4_K_M",
-    "status": 200,
-    "tokens": 1772
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-1.5B-Q4_K_M",
-    "status": 200,
-    "tokens": 480
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-1.5B-Q4_K_M",
-    "status": 200,
-    "tokens": 1256
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-1.5B-Q4_K_M",
-    "status": 200,
-    "tokens": 1832
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-1.5B-Q4_K_M",
-    "status": 200,
-    "tokens": 502
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -81831,18 +81801,16 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-1.5B-Q4_K_M",
     "status": 200,
-    "tokens": 1252
+    "tokens": 1980
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-1.5B-Q4_K_M",
+    "status": 200,
+    "tokens": 689
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/tashuev-glavnaya-problema-cska-v-tom-chto-igdisamov-prodolzhaet-iskat-shemu-2481279/",
-    "at": "2026-12-01T20:51:16.045893+00:00",
-    "status": "editor_rejected",
-    "title": "Ташуев: «Главная проблема ЦСКА в том, что Игдисамов продолжает искать схему»",
-    "review_reason": "Заголовок не подтверждён источником: в тексте нет прямой цитаты «Ташуев: Игдисамов тактически проиграл Семаку», а лишь фраза «Семак тактически переиграл своего коллегу». Поэтому заголовок не может считаться подтверждённым.",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/bulykin-schitaet-chto-ovchinnikov-mozhet-ostatsya-glavnym-trenerom-lokomotiva-2481276/",
     "at": "2026-12-01T20:55:17.977491+00:00",
@@ -82407,15 +82375,15 @@
     "title": "Кисляк — о возможном уходе из ЦСКА: «Сейчас мне нечего сказать»",
     "review_reason": "",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rus_d1/news/kdk-obyazal-torpedo-provesti-chetyre-domashnih-matcha-bez-zriteley-iz-za-draki-bolelschikov-2481538/",
+    "at": "2026-12-02T15:13:14.592570+00:00",
+    "status": "no_valid_draft",
+    "title": "КДК обязал «Торпедо» провести четыре домашних матча без зрителей из-за драки болельщиков"
    }
   ],
   "deferred": {
-   "acc369ea725299c63cd2": "2026-12-02T18:10:03.475968+03:00",
-   "06be02ce851be109464d": "2026-12-02T18:10:03.475968+03:00",
-   "1025e93e2f5fd460abfd": "2026-12-02T18:10:03.475968+03:00",
-   "9ab022471b2697ec1a82": "2026-12-02T18:10:03.475968+03:00",
-   "cec041e076498cec1c88": "2026-12-02T18:10:03.475968+03:00",
-   "dcc4bd32ae5bbf27d10c": "2026-12-02T18:10:03.475968+03:00",
    "f1754e3514d132981cfd": "2026-12-02T18:14:03.578400+03:00",
    "cb11e3f2344fa38127da": "2026-12-02T18:14:03.578400+03:00",
    "ae2153e12790c9d13bf8": "2026-12-02T18:14:03.578400+03:00",
@@ -82432,7 +82400,13 @@
    "a9ef37f39adf6d823584": "2026-12-02T18:27:24.566765+03:00",
    "9554c0fd167714e9472a": "2026-12-02T18:27:24.566765+03:00",
    "bc67332df73f7061baf9": "2026-12-02T18:27:24.566765+03:00",
-   "745e6daef00da336db04": "2026-12-02T18:27:24.566765+03:00"
+   "745e6daef00da336db04": "2026-12-02T18:27:24.566765+03:00",
+   "496efa76b8b5fa253e84": "2026-12-02T18:31:49.030379+03:00",
+   "acc369ea725299c63cd2": "2026-12-02T18:31:49.030379+03:00",
+   "de18c29670ad0fbeffa8": "2026-12-02T18:31:49.030379+03:00",
+   "06be02ce851be109464d": "2026-12-02T18:31:49.030379+03:00",
+   "1025e93e2f5fd460abfd": "2026-12-02T18:21:49.030379+03:00",
+   "9ab022471b2697ec1a82": "2026-12-02T18:31:49.030379+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
