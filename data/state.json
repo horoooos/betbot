@@ -1712,7 +1712,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-02T17:10:20.354042+03:00",
+ "news_next": "2026-12-02T17:12:20.499959+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3462,7 +3462,7 @@
   "quote_matches": 334
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-02T17:08:20.354042+03:00",
+  "last_poll": "2026-12-02T17:10:20.499959+03:00",
   "cursor": "627",
   "posts": [
    {
@@ -81533,27 +81533,27 @@
   "usage_day": "2026-12-02",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 159,
-    "tokens": 168350,
-    "rate_limited": 33
+    "requests": 163,
+    "tokens": 173033,
+    "rate_limited": 34
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 107,
-    "tokens": 137549,
-    "rate_limited": 17
+    "requests": 109,
+    "tokens": 138340,
+    "rate_limited": 18
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 23,
+    "requests": 24,
     "tokens": 0,
-    "rate_limited": 23
+    "rate_limited": 24
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 38,
-    "tokens": 98769,
+    "requests": 39,
+    "tokens": 102667,
     "rate_limited": 0
    },
    "local_cpu/Qwen2.5-1.5B-Q4_K_M": {
-    "requests": 4,
+    "requests": 5,
     "tokens": 2968,
     "rate_limited": 0
    }
@@ -81563,78 +81563,10 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1362
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 429
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 700
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 200,
-    "tokens": 2788
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1379
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 609
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1244
+    "tokens": 1469
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/hockey/nhl/news/sundin-o-bobrovskom-dlya-menya-on-chempion-ego-vklad-v-komandu-vpechatlyaet-2481127/",
-    "at": "2026-12-01T16:07:59.907396+00:00",
-    "status": "unverifiable_evidence",
-    "title": "Сундин — о Бобровском: «Для меня он чемпион. Его вклад в команду впечатляет»",
-    "review_reason": "",
-    "scores": null
-   },
-   {
-    "id": "sh1ro-rasskazal-kak-proshla-podgotovka-team-spirit-k-pgl-major-singapore-2026",
-    "at": "2026-12-01T16:09:15.807857+00:00",
-    "status": "published",
-    "title": "Sh1ro рассказал, как прошла подготовка Team Spirit к PGL Major Singapore 2026",
-    "message_id": 10576
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/kanchelskis-schitaet-chto-sudya-oshibochno-ne-naznachil-penalti-v-matche-fakel-spartak-2481189/",
-    "at": "2026-12-01T16:46:49.523549+00:00",
-    "status": "paragraph_number_mismatch",
-    "title": "Канчельскис считает, что судья ошибочно не назначил пенальти в матче «Факел» — «Спартак»",
-    "review_reason": "",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/kanchelskis-o-potere-ochkov-spartaka-nehvatka-barko-a-chto-delayut-ostalnye-igroki-na-pole-2481210/",
     "at": "2026-12-01T16:52:54.245440+00:00",
@@ -82186,6 +82118,26 @@
     "title": "В академии «Зенита» пройдет открытая лекция Андрея Талалаева",
     "review_reason": "",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/semin-nazval-semaka-luchshim-trenerom-pervoy-chasti-sezona-rpl-2481446/",
+    "at": "2026-12-02T14:10:59.385237+00:00",
+    "status": "no_valid_draft",
+    "title": "Семин назвал Семака лучшим тренером первой части сезона РПЛ"
+   },
+   {
+    "id": "donk-posle-pervoi-pobedy-spirit-na-meidzhore-vkatyvayemsya-nabirayem-formu",
+    "at": "2026-12-02T14:14:59.706592+00:00",
+    "status": "editor_rejected",
+    "title": "Donk после первой победы Spirit на мейджоре: «Вкатываемся, набираем форму»",
+    "review_reason": "",
+    "scores": null
+   },
+   {
+    "id": "team-vitality-debyutirovala-na-pgl-major-singapore-2026-s-porazheniya-ot-g2",
+    "at": "2026-12-02T14:15:10.345479+00:00",
+    "status": "no_valid_draft",
+    "title": "Team Vitality дебютировала на PGL Major Singapore 2026 с поражения от G2 Esports"
    }
   ],
   "deferred": {
@@ -82212,7 +82164,13 @@
    "cec041e076498cec1c88": "2026-12-02T17:28:20.354042+03:00",
    "dcc4bd32ae5bbf27d10c": "2026-12-02T17:28:20.354042+03:00",
    "1a78f8c9c6600421c520": "2026-12-02T17:28:20.354042+03:00",
-   "cb11e3f2344fa38127da": "2026-12-02T17:28:20.354042+03:00"
+   "cb11e3f2344fa38127da": "2026-12-02T17:28:20.354042+03:00",
+   "a8809ff56ab14e0e39bc": "2026-12-02T17:30:20.499959+03:00",
+   "ae2153e12790c9d13bf8": "2026-12-02T17:30:20.499959+03:00",
+   "4c217c42878552fb708a": "2026-12-02T17:30:20.499959+03:00",
+   "a3e254c888e62b1185d0": "2026-12-02T17:20:20.499959+03:00",
+   "b12b0a86d378484ff87d": "2026-12-02T17:30:20.499959+03:00",
+   "65837bc7d41635ca19b5": "2026-12-02T17:20:20.499959+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
