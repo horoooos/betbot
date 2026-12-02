@@ -6955,5 +6955,202 @@
   "div": "CS2",
   "reason": "no_real_odds",
   "retry_at": 1796195931.189853
+ },
+ "CS2|1817142": {
+  "id": "1817142",
+  "div": "CS2",
+  "sport": "esports",
+  "streams": [
+   {
+    "provider": "twitch",
+    "channel": "pgl_cs2",
+    "url": "https://www.twitch.tv/pgl_cs2",
+    "language": "en",
+    "source": "PandaScore",
+    "official": false,
+    "status": "listed",
+    "access": "unknown"
+   },
+   {
+    "provider": "twitch",
+    "channel": "pgl",
+    "url": "https://www.twitch.tv/pgl",
+    "language": "en",
+    "source": "PandaScore",
+    "official": true,
+    "status": "listed",
+    "access": "unknown"
+   }
+  ],
+  "tournament": "PGL Major · Singapore 2026",
+  "bo": 3,
+  "kickoff": "2026-12-02T12:00:00+03:00",
+  "state": "pre",
+  "completed": false,
+  "tier": "s",
+  "status": "reviewed",
+  "home": {
+   "id": "133708",
+   "name": "Legacy",
+   "ru": "Legacy",
+   "logo": "https://cdn-api.pandascore.co/images/team/image/133708/593px_legacy_allmode.png",
+   "color": "3b4a7a",
+   "score": 0,
+   "winner": false
+  },
+  "away": {
+   "id": "3216",
+   "name": "Natus Vincere",
+   "ru": "Natus Vincere",
+   "logo": "https://cdn-api.pandascore.co/images/team/image/3216/1022px_natus_vincere_2021_lightmode.png",
+   "color": "3b4a7a",
+   "score": 0,
+   "winner": false
+  },
+  "odds": {
+   "H": 3.25,
+   "A": 1.35,
+   "src": "winline",
+   "source_url": "https://stavka.tv/matches/csgo/02-12-2026-legacy-natus-vincere",
+   "observed_at": "2026-12-02T07:59:37.710719+00:00",
+   "price_kind": "public_displayed"
+  },
+  "probs": {
+   "ES_W1": 0.29347826086956524,
+   "ES_W2": 0.7065217391304348,
+   "ES_FULL": 0.45998091199312807,
+   "ES_DRY": 0.5400190880068719,
+   "ES_S2:0": 0.128554448642979,
+   "ES_S0:2": 0.41146463936389294,
+   "ES_S2:1": 0.16492381222658611,
+   "ES_S1:2": 0.29505709976654193,
+   "ES_MAP1": 0.588535360636107,
+   "ES_MAP2": 0.871445551357021
+  },
+  "labels": {
+   "ES_W1": "Победа: Legacy",
+   "ES_W2": "Победа: Natus Vincere",
+   "ES_FULL": "Больше 2 карт",
+   "ES_DRY": "Всухую (2:0 или 0:2)",
+   "ES_S2:0": "Счёт по картам 2:0",
+   "ES_S0:2": "Счёт по картам 0:2",
+   "ES_S2:1": "Счёт по картам 2:1",
+   "ES_S1:2": "Счёт по картам 1:2",
+   "ES_MAP1": "Legacy возьмёт хотя бы карту",
+   "ES_MAP2": "Natus Vincere возьмёт хотя бы карту"
+  },
+  "real": {
+   "ES_W1": 3.25,
+   "ES_W2": 1.35
+  },
+  "center": "BO3 · линия winline · Эло 1588 : 1672",
+  "bar": [
+   0.29347826086956524,
+   0,
+   0.7065217391304348
+  ],
+  "model": {
+   "elo": [
+    1587.7214443798168,
+    1671.6402334249833
+   ],
+   "src": "winline"
+  },
+  "stavka_signal": {
+   "status": "collecting",
+   "weight": 0.0,
+   "authors": 15,
+   "group": "esports:CS2",
+   "snapshot": "CS2|1817142",
+   "source": "https://stavka.tv"
+  },
+  "research": {
+   "articles": [],
+   "dossier": null
+  },
+  "main": {
+   "key": "ES_W1",
+   "label": "Победа: Legacy",
+   "p": 0.2935,
+   "odds": 3.25,
+   "est": false,
+   "stake": 0.5,
+   "strategy": "external_trial",
+   "selection_mode": "external_fallback",
+   "trial_expires_at": null,
+   "probability_origin": "baseline_model",
+   "model_edge": -0.0462,
+   "source_count": 7,
+   "source_refs": [
+    {
+     "author": "/predictors/ame-vernulsya-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/csgo/02-12-2026-legacy-natus-vincere",
+     "published_at": "2026-12-01T19:52:00+00:00",
+     "observed_at": "2026-12-01T19:52:20.861963+00:00",
+     "odds": 3.28,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/black-panther-5",
+     "provider": null,
+     "source": "https://stavka.tv/matches/csgo/02-12-2026-legacy-natus-vincere",
+     "published_at": "2026-12-01T20:19:00+00:00",
+     "observed_at": "2026-12-01T20:36:20.991259+00:00",
+     "odds": 3.3,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/kirill-baranov-35",
+     "provider": null,
+     "source": "https://stavka.tv/matches/csgo/02-12-2026-legacy-natus-vincere",
+     "published_at": "2026-12-01T20:51:00+00:00",
+     "observed_at": "2026-12-01T20:58:20.333659+00:00",
+     "odds": 3.3,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/viktor-kurnaev",
+     "provider": null,
+     "source": "https://stavka.tv/matches/csgo/02-12-2026-legacy-natus-vincere",
+     "published_at": "2026-12-01T23:12:00+00:00",
+     "observed_at": "2026-12-01T23:27:47.337177+00:00",
+     "odds": 3.3,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/anton-prozorov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/csgo/02-12-2026-legacy-natus-vincere",
+     "published_at": "2026-12-02T01:41:00+00:00",
+     "observed_at": "2026-12-02T01:57:48.037788+00:00",
+     "odds": 3.24,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/cs-tips",
+     "provider": null,
+     "source": "https://stavka.tv/matches/csgo/02-12-2026-legacy-natus-vincere",
+     "published_at": "2026-12-02T03:18:00+00:00",
+     "observed_at": "2026-12-02T03:40:33.965259+00:00",
+     "odds": 3.22,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/bigboyabydaby",
+     "provider": null,
+     "source": "https://stavka.tv/matches/csgo/02-12-2026-legacy-natus-vincere",
+     "published_at": "2026-12-02T07:34:00+00:00",
+     "observed_at": "2026-12-02T07:49:18.419957+00:00",
+     "odds": 3.16,
+     "price_kind": "author_recorded"
+    }
+   ]
+  },
+  "bold": {},
+  "open": {},
+  "top": false,
+  "msg_id": 10702,
+  "btn": 2
  }
 }
