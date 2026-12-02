@@ -157,7 +157,10 @@ def hashtags(html: str, k: str | None, limit: int = 12) -> str:
         if m and pairs < 2:
             out += [_tag(x.strip()) for x in m.groups()]
             pairs += 1
-    if not pairs:   # новость: герои из заголовка — люди «Имя Фамилия» и клубы
+    if k == "новость":
+        from .news_entities import tags as entity_tags
+        out += [_tag(n) for n in entity_tags(lines[0] if lines else "")]
+    elif not pairs:
         out += [_tag(n) for n in photos.names(lines[0] if lines else "", singles=False)[:3]]
     out += KIND_TAGS.get(k or "", []) + ["#аиставит"]
     seen, res = set(), []
@@ -206,6 +209,8 @@ def crosspost(state: dict, checkpoint=None) -> int:
         if k == "новость" and 0 <= age <= max_age and not _seen(state, pid, key):
             try:
                 from . import postimg
+                if not post.get("photo"):
+                    raise RuntimeError("Исходная обложка новости пока недоступна")
                 img = postimg.image_for(post, k, posts)
                 if not img:
                     raise RuntimeError("Картинка публикации не получена")

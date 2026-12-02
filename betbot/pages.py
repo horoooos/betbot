@@ -136,6 +136,8 @@ def sync_channel(max_pages: int = 25) -> dict[int, dict]:
         if min(got) <= 1:
             complete = True
         time.sleep(0.6)
+    from .news_corrections import apply as apply_corrections
+    store=apply_corrections(store)
     CHANNEL_FILE.write_text(json.dumps({"complete": complete, "posts": {str(k): v for k, v in sorted(store.items())}}, ensure_ascii=False), encoding="utf-8")
     return store
 
@@ -242,6 +244,8 @@ def _crumbs(prefix: str, items: list[tuple[str, str | None]]) -> tuple[str, dict
 # ── новости ───────────────────────────────────────────────────────────────────
 
 def _news(store: dict[int, dict]) -> list[dict]:
+    from .news_corrections import apply as apply_corrections
+    store=apply_corrections(dict(store))
     out = []
     # длинная новость: продолжение выходит ответом «📖 Продолжение» — на сайте склеиваем в один текст
     conts, skip = {}, set()

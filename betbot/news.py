@@ -402,6 +402,10 @@ def run(state: dict, now: pd.Timestamp, brand: str) -> None:
             history=newsroom.history(state)
             if newsroom.duplicate(item['title'],item['body'],history):
                 newsroom.record(state,item,'duplicate_source');continue
+            from .news_checks import topic_limited
+            if topic_limited(item['title'],item['body'],history,now):
+                seen.remove(item['id']);newsroom.defer(state,item,now,60)
+                newsroom.record(state,item,'topic_cooldown');continue
             sources=newsroom.research(item,fresh,_article)
             item={**item,'body':'\n\n'.join('['+v['id']+'] '+v['title']+'\n'+v['text'] for v in sources)}
             tries += 1
@@ -434,7 +438,8 @@ def run(state: dict, now: pd.Timestamp, brand: str) -> None:
                 newsroom.record(state,item,'photo_unavailable')
                 # A suitable licensed photograph may become available on a later pass.
                 seen.remove(item['id']);newsroom.defer(state,item,now,20);continue
-            credit='Инфографика: АИ СТАВИТ' if ph.get('owned') else photos.credit(ph)+' · Архивное фото'
+            credit='АИ СТАВИТ' if ph.get('owned') else ph['author']+' · '+ph['license']+' · Архив'
+            if ph.get('role') in ('club_venue_illustration','archive_club_illustration'):credit+=' · '+ph.get('entity','')
             tag = TAGS[sport].lstrip("#").capitalize()
             png = ph['bytes'] if ph.get('owned') else card.news_card(ph['bytes'], news['title'], tag, brand, sport, "", credit=credit)
             from .vk_rss import image_valid
@@ -451,7 +456,10 @@ def run(state: dict, now: pd.Timestamp, brand: str) -> None:
                 attribution="Фото: "+ph["author"]+" · "+ph["license"]+"\n"+ph["source_url"]+"\n"+ph["license_url"]
                 attribution += "\nИзменения: кадрирование, оформление и заголовок."
                 if "BY-SA" in ph["license"].upper():attribution += " Обложка — "+ph["license"]+"."
-            body += "\n\n"+attribution
+            if not ph.get("owned"):
+                from .dzen_single import attributed_image
+                png=attributed_image(png,attribution)
+                if not image_valid(png):raise ValueError("Invalid attributed news cover")
             if body.startswith(emo):  # тот же эмодзи и в заголовке, и в начале текста — второй убираем
                 body = body[len(emo):].lstrip()
             # длинная новость: под картинкой/видео — сколько влезает в подпись (лимит Telegram 1024),
@@ -477,7 +485,7 @@ def run(state: dict, now: pd.Timestamp, brand: str) -> None:
                 print('  ! кнопки новости:',type(exc).__name__)
             try:
                 from . import dzen
-                dzen.post_news(png, caption, mid, state=state, continuation=rest, attribution=escape(attribution))
+                dzen.post_news(png, caption, mid, state=state, continuation=rest)
             except Exception as ex:
                 print(f"  ! Дзен-канал: новость не отправилась: {ex}")
             news_photos.remember(state,ph)

@@ -31,11 +31,13 @@ def load():
  _models=vision,text,tokenizer,config
  return _models
 
-def verify(data,entity,sport):
+def verify(data,entity,sport,role=""):
  try:
   vision,text,tokenizer,cfg=load()
   labels=[f'a photograph of {entity}',f'a {dict(football="soccer",hockey="ice hockey").get(sport,sport)} sports photograph',
           'a screenshot with text or an advertisement','a cartoon illustration','a landscape without people']
+  if role in ('club_venue_illustration','archive_club_illustration'):
+   labels.append('a close-up portrait of a single person')
   encoded=tokenizer.encode_batch(labels)
   ids=np.array([v.ids for v in encoded],dtype=np.int64);mask=np.array([v.attention_mask for v in encoded],dtype=np.int64)
   feeds={v.name:ids if v.name=='input_ids' else mask for v in text.get_inputs()}
@@ -50,5 +52,6 @@ def verify(data,entity,sport):
   vectors=vectors/np.linalg.norm(vectors,axis=-1,keepdims=True)
   scores=(embedding@vectors.T)[0];positive=float(max(scores[:2]));negative=float(max(scores[2:]))
   # This is a conservative topic filter, not face recognition or a calibrated truth probability.
-  return {'passed':positive>=.18 and positive>negative,'subject_similarity':round(float(scores[0]),4),'sport_similarity':round(float(scores[1]),4),'negative_similarity':round(negative,4),'model_revision':REV}
+  margin=.035 if role in ('club_venue_illustration','archive_club_illustration') else 0
+  return {'passed':positive>=.18 and positive-negative>margin,'subject_similarity':round(float(scores[0]),4),'sport_similarity':round(float(scores[1]),4),'negative_similarity':round(negative,4),'model_revision':REV}
  except Exception as exc:return {'passed':False,'status':'unavailable','error':type(exc).__name__}
