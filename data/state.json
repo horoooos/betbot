@@ -1716,7 +1716,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-02T17:12:20.499959+03:00",
+ "news_next": "2026-12-02T17:36:04.875800+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3461,12 +3461,12 @@
   },
   "error": null,
   "tips": 28315,
-  "snapshots": 639,
+  "snapshots": 641,
   "unmapped_markets": 42989,
   "quote_matches": 334
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-02T17:29:34.632364+03:00",
+  "last_poll": "2026-12-02T17:34:04.875800+03:00",
   "cursor": "628",
   "posts": [
    {
@@ -11842,8 +11842,8 @@
   },
   "esports|DOTA|1847846": {
    "reason": "no_real_odds",
-   "checked_at": "2026-12-02T14:15:49.626483+00:00",
-   "kickoff": "2026-12-02T17:30:00+03:00",
+   "checked_at": "2026-12-02T14:34:29.023441+00:00",
+   "kickoff": "2026-12-02T17:40:00+03:00",
    "sport": "esports",
    "id": "1847846",
    "home": "Team Spirit",
@@ -81749,28 +81749,28 @@
   "usage_day": "2026-12-02",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 171,
-    "tokens": 181016,
-    "rate_limited": 36
+    "requests": 174,
+    "tokens": 183108,
+    "rate_limited": 38
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 111,
-    "tokens": 140045,
-    "rate_limited": 19
+    "requests": 113,
+    "tokens": 141789,
+    "rate_limited": 20
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 26,
+    "requests": 28,
     "tokens": 0,
-    "rate_limited": 26
+    "rate_limited": 28
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 42,
+    "requests": 44,
     "tokens": 111559,
-    "rate_limited": 0
+    "rate_limited": 2
    },
    "local_cpu/Qwen2.5-1.5B-Q4_K_M": {
-    "requests": 5,
-    "tokens": 2968,
+    "requests": 9,
+    "tokens": 7781,
     "rate_limited": 0
    }
   },
@@ -81781,6 +81781,17 @@
     "status": 429
    },
    {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1744
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
     "provider": "OPENROUTER_KEY",
     "model": "google/gemma-4-31b-it:free",
     "status": 429
@@ -81788,37 +81799,55 @@
    {
     "provider": "OPENROUTER_KEY",
     "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 200,
-    "tokens": 2071
+    "status": 429
    },
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "local_cpu",
+    "model": "Qwen2.5-1.5B-Q4_K_M",
     "status": 200,
-    "tokens": 3346
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1705
+    "tokens": 1077
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1658
+    "tokens": 2092
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-1.5B-Q4_K_M",
+    "status": 200,
+    "tokens": 2004
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-1.5B-Q4_K_M",
+    "status": 200,
+    "tokens": 486
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-1.5B-Q4_K_M",
+    "status": 200,
+    "tokens": 1246
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/kanchelskis-schitaet-chto-sudya-oshibochno-ne-naznachil-penalti-v-matche-fakel-spartak-2481189/",
-    "at": "2026-12-01T17:49:04.049644+00:00",
-    "status": "unverifiable_evidence",
-    "title": "Канчельскис считает, что судья ошибочно не назначил пенальти в матче «Факел» — «Спартак»",
-    "review_reason": "",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/kanchelskis-nazval-glushenkova-luchshim-futbolistom-v-rpl-zabit-12-golov-ne-tak-uzh-i-prosto-2481227/",
     "at": "2026-12-01T17:56:56.506073+00:00",
@@ -82384,13 +82413,17 @@
     "title": "Thorin после победы Falcons над 100 Thieves: «Добро пожаловать на мейджор — шоу karrigan начинается»",
     "review_reason": "",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/advokat-promesa-potrebovala-ego-polnogo-opravdaniya-po-dvum-ugolovnym-delam-2481592/",
+    "at": "2026-12-02T14:36:38.819655+00:00",
+    "status": "editor_rejected",
+    "title": "Адвокат Промеса потребовала его полного оправдания по двум уголовным делам",
+    "review_reason": "В заголовке и первом абзаце утверждается, что адвокат «потребовала» (настоящее время) оправдания. Однако в исходнике (S1) указано, что она «потребовала» (прошедшее время) в ходе уже состоявшегося слушания. Использование настоящего времени для описания действия, которое произошло в прошлом, является фактической неточностью относительно хода событий, подтверждённых источником. Кроме того, в 4-м абза",
+    "scores": null
    }
   ],
   "deferred": {
-   "a8809ff56ab14e0e39bc": "2026-12-02T17:30:20.499959+03:00",
-   "ae2153e12790c9d13bf8": "2026-12-02T17:30:20.499959+03:00",
-   "4c217c42878552fb708a": "2026-12-02T17:30:20.499959+03:00",
-   "b12b0a86d378484ff87d": "2026-12-02T17:30:20.499959+03:00",
    "eef93402680fed82d9c0": "2026-12-02T17:35:15.513946+03:00",
    "edb1b23ded049ca61132": "2026-12-02T17:35:15.513946+03:00",
    "a37493b49649232f21f5": "2026-12-02T17:35:15.513946+03:00",
@@ -82398,7 +82431,13 @@
    "9554c0fd167714e9472a": "2026-12-02T17:44:27.501349+03:00",
    "06be02ce851be109464d": "2026-12-02T17:49:34.632364+03:00",
    "1025e93e2f5fd460abfd": "2026-12-02T17:49:34.632364+03:00",
-   "9ab022471b2697ec1a82": "2026-12-02T17:49:34.632364+03:00"
+   "9ab022471b2697ec1a82": "2026-12-02T17:49:34.632364+03:00",
+   "d6223ce1b3360d5fc798": "2026-12-02T17:54:04.875800+03:00",
+   "6af9e9241a0630f2f7ce": "2026-12-02T17:54:04.875800+03:00",
+   "3db109a793066a5a4851": "2026-12-02T17:54:04.875800+03:00",
+   "578e4572e7326e356967": "2026-12-02T17:54:04.875800+03:00",
+   "5741b847062c535188ab": "2026-12-02T17:54:04.875800+03:00",
+   "ab9cd3c345132949fbfa": "2026-12-02T17:54:04.875800+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
