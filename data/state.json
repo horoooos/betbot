@@ -1569,7 +1569,7 @@
  "value_day": "2026-12-01",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-01",
- "site_stamp": "1666|10661|2026-12-02 05|6|fa80b2efc16f5ad1",
+ "site_stamp": "1667|10663|2026-12-02 05|6|d3b8d209c492e513",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1741,7 +1741,7 @@
  "push_watch": {},
  "news_video": true,
  "vk_last": 5728,
- "dz_last": 10661,
+ "dz_last": 10663,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -3375,22 +3375,22 @@
    "hockey": {
     "status": "baseline_better",
     "weight": 0.0,
-    "settled_matches": 104,
+    "settled_matches": 105,
     "required_matches": 100,
-    "trained_at": "2026-12-02T02:35:49.778101+00:00",
+    "trained_at": "2026-12-02T02:37:49.227403+00:00",
     "candidate_weight": 0.0,
     "train_matches": 81,
-    "validation_matches": 22,
+    "validation_matches": 23,
     "validation_from": "2026-11-28T00:00:00+00:00",
-    "validation_logloss": 0.6579763645599214,
-    "validation_baseline_logloss": 0.6579763645599214
+    "validation_logloss": 0.6414649740411132,
+    "validation_baseline_logloss": 0.6414649740411132
    },
    "basketball": {
     "status": "baseline_better",
     "weight": 0.0,
     "settled_matches": 109,
     "required_matches": 100,
-    "trained_at": "2026-12-02T02:35:49.778101+00:00",
+    "trained_at": "2026-12-02T02:37:49.227403+00:00",
     "candidate_weight": 0.0,
     "train_matches": 76,
     "validation_matches": 33,
@@ -3403,28 +3403,28 @@
     "weight": 0.0,
     "settled_matches": 12,
     "required_matches": 100,
-    "trained_at": "2026-12-02T02:35:49.778101+00:00"
+    "trained_at": "2026-12-02T02:37:49.227403+00:00"
    },
    "esports:CS2": {
     "status": "collecting",
     "weight": 0.0,
     "settled_matches": 0,
     "required_matches": 100,
-    "trained_at": "2026-12-02T02:35:49.778101+00:00"
+    "trained_at": "2026-12-02T02:37:49.227403+00:00"
    },
    "esports:DOTA": {
     "status": "collecting",
     "weight": 0.0,
     "settled_matches": 0,
     "required_matches": 100,
-    "trained_at": "2026-12-02T02:35:49.778101+00:00"
+    "trained_at": "2026-12-02T02:37:49.227403+00:00"
    }
   },
   "source": {
-   "last_success": "2026-12-02T02:17:48.614470+00:00",
-   "parsed": 354,
-   "added": 42,
-   "discovered_matches": 56,
+   "last_success": "2026-12-02T02:37:49.227403+00:00",
+   "parsed": 346,
+   "added": 56,
+   "discovered_matches": 53,
    "pages": 21,
    "errors": [],
    "parsed_by_sport": {
@@ -3432,18 +3432,18 @@
     "ice-hockey": 50,
     "basketball": 50,
     "tennis": 50,
-    "csgo": 39,
+    "csgo": 37,
     "dota2": 50
    }
   },
   "error": null,
-  "tips": 27422,
+  "tips": 27456,
   "snapshots": 626,
-  "unmapped_markets": 41737,
-  "quote_matches": 319
+  "unmapped_markets": 41759,
+  "quote_matches": 320
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-02T05:35:49.778101+03:00",
+  "last_poll": "2026-12-02T05:37:49.227403+03:00",
   "cursor": "619",
   "posts": [
    {
@@ -4314,7 +4314,7 @@
    "186916": "pre",
    "186917": "pre",
    "401892831": "in",
-   "401892833": "in",
+   "401892833": "post",
    "401892834": "post",
    "401892832": "in",
    "401892835": "in",
@@ -35150,7 +35150,7 @@
     }
    },
    "hockey|NHL|401892834": {
-    "status": "open",
+    "status": "settled",
     "id": "401892834",
     "sport": "hockey",
     "div": "NHL",
@@ -35325,7 +35325,10 @@
        "price_kind": "author_recorded"
       }
      ]
-    }
+    },
+    "settled_at": "2026-12-02T02:37:49.227403+00:00",
+    "hit": false,
+    "profit_pct": -0.5
    },
    "basketball|NBA|401910068": {
     "status": "settled",
