@@ -509,7 +509,8 @@
   "https://www.sport-express.ru/football/rfpl/news/aleksey-medvedev-naznachen-sportivnym-direktorom-akademii-rostova-2481628/",
   "issledovaniye-v-cs2-stalo-znachitelno-menshe-chiterov-posle-izmenenii-v-rabote",
   "team-spirit-nachala-vystupleniye-na-dreamleague-s30-s-pobedy-nad-inner-circle",
-  "https://www.sport-express.ru/cybersport/esports/news/ozempeek-stala-chempionkoy-zhenskoy-kiberbitvy-po-cs2-s-prizovym-fondom-1-mln-rubley-2481639/"
+  "https://www.sport-express.ru/cybersport/esports/news/ozempeek-stala-chempionkoy-zhenskoy-kiberbitvy-po-cs2-s-prizovym-fondom-1-mln-rubley-2481639/",
+  "xqc-o-bystrom-zavershenii-matchei-v-lol-v-sravnenii-s-dota-2-to-chto-ty-mozhesh"
  ],
  "news_i": 1,
  "oddspapi": {
@@ -1711,7 +1712,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-02T20:49:53.876692+03:00",
+ "news_next": "2026-12-02T20:53:53.677465+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3465,7 +3466,7 @@
   "quote_matches": 334
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-02T20:49:53.861780+03:00",
+  "last_poll": "2026-12-02T20:51:53.677465+03:00",
   "cursor": "630",
   "posts": [
    {
@@ -82682,43 +82683,69 @@
   "usage_day": "2026-12-02",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 236,
+    "requests": 237,
     "tokens": 210738,
-    "rate_limited": 80
+    "rate_limited": 81
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 171,
+    "requests": 172,
     "tokens": 170186,
-    "rate_limited": 58
+    "rate_limited": 59
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 84,
+    "requests": 85,
     "tokens": 0,
-    "rate_limited": 84
+    "rate_limited": 85
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 100,
+    "requests": 101,
     "tokens": 111559,
-    "rate_limited": 58
+    "rate_limited": 59
    },
    "local_cpu/Qwen2.5-1.5B-Q4_K_M": {
-    "requests": 150,
-    "tokens": 189083,
+    "requests": 153,
+    "tokens": 191420,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-1.5B-Q4_K_M",
-    "status": 200,
-    "tokens": 1707
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-1.5B-Q4_K_M",
     "status": 200,
-    "tokens": 503
+    "tokens": 1860
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-1.5B-Q4_K_M",
+    "status": 200,
+    "tokens": 477
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-1.5B-Q4_K_M",
+    "status": "unavailable",
+    "error": "JSONDecodeError"
    }
   ],
   "checks": [
@@ -83256,7 +83283,6 @@
    "b6f6d416904f0ddabbe5": "2026-12-02T20:57:04.169769+03:00",
    "80d94bc40cb3929c0281": "2026-12-02T20:57:04.169769+03:00",
    "31b7e2e0a7f3fa09b1bf": "2026-12-02T20:57:04.169769+03:00",
-   "e972a470c09e9bc8176f": "2026-12-02T20:49:04.172429+03:00",
    "fd15df2f204267a46276": "2026-12-02T20:59:04.172429+03:00",
    "27edc356d5b52602c2ff": "2026-12-02T20:59:04.172429+03:00",
    "806e65b482de5e0a4ed5": "2026-12-02T20:59:04.172429+03:00",
@@ -83276,7 +83302,12 @@
    "4881d9c986b2fdaf3eb1": "2026-12-02T21:07:53.876692+03:00",
    "9d3c76b2b246e7d2fc64": "2026-12-02T21:07:53.876692+03:00",
    "411f87440e75918a8c2e": "2026-12-02T20:57:53.876692+03:00",
-   "496efa76b8b5fa253e84": "2026-12-02T21:07:53.876692+03:00"
+   "496efa76b8b5fa253e84": "2026-12-02T21:07:53.876692+03:00",
+   "8e1ab9b210ae48b33e56": "2026-12-02T21:11:53.677465+03:00",
+   "6cb66825e65bfb3bc197": "2026-12-02T21:11:53.677465+03:00",
+   "acc369ea725299c63cd2": "2026-12-02T21:11:53.677465+03:00",
+   "a9ef37f39adf6d823584": "2026-12-02T21:11:53.677465+03:00",
+   "162f3fc5828848f39f94": "2026-12-02T21:11:53.677465+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
