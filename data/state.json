@@ -1716,7 +1716,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-02T17:56:03.578400+03:00",
+ "news_next": "2026-12-02T18:00:03.720527+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3466,7 +3466,7 @@
   "quote_matches": 334
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-02T17:56:03.242116+03:00",
+  "last_poll": "2026-12-02T17:58:03.720527+03:00",
   "cursor": "628",
   "posts": [
    {
@@ -81749,41 +81749,65 @@
   "usage_day": "2026-12-02",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 180,
+    "requests": 181,
     "tokens": 185957,
-    "rate_limited": 42
+    "rate_limited": 43
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 117,
-    "tokens": 143499,
-    "rate_limited": 23
+    "requests": 119,
+    "tokens": 145277,
+    "rate_limited": 24
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 32,
+    "requests": 35,
     "tokens": 0,
-    "rate_limited": 32
+    "rate_limited": 35
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 48,
+    "requests": 51,
     "tokens": 111559,
-    "rate_limited": 6
+    "rate_limited": 9
    },
    "local_cpu/Qwen2.5-1.5B-Q4_K_M": {
-    "requests": 16,
-    "tokens": 17479,
+    "requests": 24,
+    "tokens": 24884,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
     "status": 429
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-1.5B-Q4_K_M",
+    "status": 200,
+    "tokens": 1621
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-1.5B-Q4_K_M",
+    "status": 200,
+    "tokens": 708
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-1.5B-Q4_K_M",
+    "status": 200,
+    "tokens": 960
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-1.5B-Q4_K_M",
+    "status": 200,
+    "tokens": 1563
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -81799,25 +81823,16 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-1.5B-Q4_K_M",
     "status": 200,
-    "tokens": 1811
+    "tokens": 488
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-1.5B-Q4_K_M",
+    "status": 200,
+    "tokens": 984
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/kanchelskis-schitaet-chto-sudya-oshibochno-ne-naznachil-penalti-v-matche-fakel-spartak-2481189/",
-    "at": "2026-12-01T19:04:26.109037+00:00",
-    "status": "published",
-    "title": "Канчельскис считает, что судья ошибочно не назначил пенальти в матче «Факел» — «Спартак»",
-    "message_id": 10607
-   },
-   {
-    "id": "https://www.sport-express.ru/cybersport/esports/news/betboom-streamers-battle-cs-7-proydet-v-moskve-vosem-komand-razygrayut-4-mln-rubley-2481155/",
-    "at": "2026-12-01T19:36:55.966099+00:00",
-    "status": "unsupported_number",
-    "title": "BETBOOM Streamers Battle CS #7: даты, призовой фонд и LAN-финал",
-    "review_reason": "",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/tashuev-o-spade-krasnodara-net-toy-izyuminki-kotoraya-byla-u-komandy-neskolko-let-nazad-2481282/",
     "at": "2026-12-01T19:41:46.130540+00:00",
@@ -82374,15 +82389,25 @@
     "at": "2026-12-02T14:55:18.525902+00:00",
     "status": "no_valid_draft",
     "title": "Donk после первой победы Spirit на мейджоре: «Вкатываемся, набираем форму»"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/advokat-promesa-potrebovala-ego-polnogo-opravdaniya-po-dvum-ugolovnym-delam-2481592/",
+    "at": "2026-12-02T15:01:42.979475+00:00",
+    "status": "editor_rejected",
+    "title": "Адвокат Промеса потребовала его полного оправдания по двум уголовным делам",
+    "review_reason": "",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/kazakhstan/football/news/zhenis-oproverg-interes-k-denisu-cheryshevu-2481496/",
+    "at": "2026-12-02T15:03:10.448075+00:00",
+    "status": "unverifiable_evidence",
+    "title": "«Женис» опроверг интерес к Денису Черышеву",
+    "review_reason": "",
+    "scores": null
    }
   ],
   "deferred": {
-   "d6223ce1b3360d5fc798": "2026-12-02T17:54:04.875800+03:00",
-   "6af9e9241a0630f2f7ce": "2026-12-02T17:54:04.875800+03:00",
-   "3db109a793066a5a4851": "2026-12-02T17:54:04.875800+03:00",
-   "578e4572e7326e356967": "2026-12-02T17:54:04.875800+03:00",
-   "5741b847062c535188ab": "2026-12-02T17:54:04.875800+03:00",
-   "ab9cd3c345132949fbfa": "2026-12-02T17:54:04.875800+03:00",
    "6cb66825e65bfb3bc197": "2026-12-02T18:03:28.140812+03:00",
    "bc67332df73f7061baf9": "2026-12-02T18:03:28.140812+03:00",
    "1d66beeb47c40088ecf1": "2026-12-02T18:03:28.140812+03:00",
@@ -82406,7 +82431,13 @@
    "ae2153e12790c9d13bf8": "2026-12-02T18:14:03.578400+03:00",
    "4c217c42878552fb708a": "2026-12-02T18:14:03.578400+03:00",
    "a3e254c888e62b1185d0": "2026-12-02T18:04:03.578400+03:00",
-   "b12b0a86d378484ff87d": "2026-12-02T18:04:03.578400+03:00"
+   "b12b0a86d378484ff87d": "2026-12-02T18:04:03.578400+03:00",
+   "d6223ce1b3360d5fc798": "2026-12-02T18:18:03.720527+03:00",
+   "6af9e9241a0630f2f7ce": "2026-12-02T18:18:03.720527+03:00",
+   "3db109a793066a5a4851": "2026-12-02T18:18:03.720527+03:00",
+   "578e4572e7326e356967": "2026-12-02T18:18:03.720527+03:00",
+   "5741b847062c535188ab": "2026-12-02T18:18:03.720527+03:00",
+   "ab9cd3c345132949fbfa": "2026-12-02T18:18:03.720527+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
