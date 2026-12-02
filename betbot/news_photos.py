@@ -70,9 +70,12 @@ def acceptable_metadata(p):
 
 
 def find(title,text,sport,state):
- candidates=[];entities=photos.names(title,text,singles=False)[:3]
+ import time
+ search_until=time.monotonic()+120
+ candidates=[];entities=photos.names(title,text,singles=False)[:6]
  if not entities:entities=photos.names(title,'')[:2]
  for entity in entities:
+  if time.monotonic()>search_until:break
   matches,en=photos._wikidata(entity,sport)
   # A same-name global search is not proof of identity. Only files linked to
   # a verified sport-specific Wikidata entity may represent a named subject.
@@ -94,7 +97,8 @@ def find(title,text,sport,state):
   if len(candidates)>=4:break
  def choose(pool):
   pool.sort(key=lambda p: int(next(iter(re.findall(r'(?:19|20)\d{2}',p.get('captured_at') or '')),0)),reverse=True)
-  for p in pool[:4]:
+  for p in pool[:6]:
+   if time.monotonic()>search_until:break
    if not licensed(p) or p['url'] in state.get('img_used',[]):continue
    if not acceptable_metadata(p):continue
    raw=download(p['url'])
@@ -110,7 +114,10 @@ def find(title,text,sport,state):
  if chosen:return chosen
  from .news_entities import clubs
  from .news_stock import club_candidates
- for club in clubs(title+' '+text[:900])[:2]:
+ venues=[entity for entity in entities if re.search(r'major|masters|\bopen\b|\batp\b|\bwta\b|stadium|arena|стадион|арен|турнир|чемпионат',entity,re.I)]
+ contexts=list(dict.fromkeys(clubs(title+' '+text[:900])+venues))
+ for club in contexts[:6]:
+  if time.monotonic()>search_until:break
   chosen=choose(photos.venue_photos(club,sport))
   if chosen:return chosen
   chosen=choose(club_candidates(club,sport))

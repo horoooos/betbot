@@ -441,7 +441,7 @@ def run(state: dict, now: pd.Timestamp, brand: str) -> None:
             credit='АИ СТАВИТ' if ph.get('owned') else ph['author']+' · '+ph['license']+' · Архив'
             if ph.get('role') in ('club_venue_illustration','archive_club_illustration'):credit+=' · '+ph.get('entity','')
             tag = TAGS[sport].lstrip("#").capitalize()
-            png = ph['bytes'] if ph.get('owned') else card.news_card(ph['bytes'], news['title'], tag, brand, sport, "", credit=credit)
+            png = ph['bytes'] if ph.get('owned') else card.news_card(ph['bytes'], news['title'], tag, brand, sport, "", credit="")
             from .vk_rss import image_valid
             if not image_valid(png):
                 seen.remove(item['id'])
@@ -453,18 +453,16 @@ def run(state: dict, now: pd.Timestamp, brand: str) -> None:
             if ph.get("owned"):
                 attribution="Инфографика: АИ СТАВИТ · по данным материала."
             else:
-                attribution="Фото: "+ph["author"]+" · "+ph["license"]+"\n"+ph["source_url"]+"\n"+ph["license_url"]
+                attribution="Фото: "+ph["author"]+" · "+ph["license"]+"\n"+ph.get("source_short_url",ph["source_url"])+"\n"+ph["license_url"]
                 attribution += "\nИзменения: кадрирование, оформление и заголовок."
                 if "BY-SA" in ph["license"].upper():attribution += " Обложка — "+ph["license"]+"."
-            if not ph.get("owned"):
-                from .dzen_single import attributed_image
-                png=attributed_image(png,attribution)
-                if not image_valid(png):raise ValueError("Invalid attributed news cover")
+            from .dzen_single import credit_caption
+            rights=credit_caption(attribution) if not ph.get('owned') else ''
             if body.startswith(emo):  # тот же эмодзи и в заголовке, и в начале текста — второй убираем
                 body = body[len(emo):].lstrip()
             # длинная новость: под картинкой/видео — сколько влезает в подпись (лимит Telegram 1024),
             # остальное — продолжением сразу ответом на пост
-            head, rest = _split(f"{emo} <b>{escape(news['title'])}</b>", body, TAGS[sport])
+            head, rest = _split(f"{emo} <b>{escape(news['title'])}</b>", body, (rights+"\n\n" if rights else "")+TAGS[sport])
             caption = head
             # по очереди: видео-новость (наш ролик с водяным знаком @aistavvit) и новость с картинкой
             mp4 = None
@@ -485,7 +483,7 @@ def run(state: dict, now: pd.Timestamp, brand: str) -> None:
                 print('  ! кнопки новости:',type(exc).__name__)
             try:
                 from . import dzen
-                dzen.post_news(png, caption, mid, state=state, continuation=rest)
+                dzen.post_news(png, caption, mid, state=state, continuation=rest, attribution=attribution if not ph.get("owned") else "")
             except Exception as ex:
                 print(f"  ! Дзен-канал: новость не отправилась: {ex}")
             news_photos.remember(state,ph)

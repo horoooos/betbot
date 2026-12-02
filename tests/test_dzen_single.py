@@ -7,13 +7,21 @@ from betbot.postimg import plain
 
 
 class SingleNewsTests(unittest.TestCase):
+    def test_credit_stays_off_image_and_is_not_duplicated_on_retry(self):
+        attribution='Фото: Автор · CC BY 4.0\nhttps://commons.wikimedia.org/file\nhttps://creativecommons.org/licenses/by/4.0/'
+        first,_=compose('⚽ Заголовок\n\nПолный текст новости.\n\n#футбол',attribution=attribution)
+        again,_=compose(first)
+        self.assertEqual(plain(again).count('© Автор'),1)
+        self.assertNotIn('https://',plain(again))
+        from betbot.dzen_single import attributed_image
+        self.assertEqual(attributed_image(b'exact original bytes',attribution),b'exact original bytes')
     def test_merge_all_paragraphs_and_remove_credit_and_continuation_label(self):
         credit = 'Фото: Автор · CC BY 4.0\nhttps://commons.wikimedia.org/file\nhttps://creativecommons.org/licenses/by/4.0/'
         cap = '⚽ <b>Заголовок</b>\n\nПервый абзац.\n\n' + credit + '\n\n#футбол\n\n👇 Продолжение — в ответе'
         text, rights = compose(cap, '📖 <b>Продолжение</b>\n\nПоследний абзац.\n\n#футбол')
         self.assertIn('Первый абзац.', text); self.assertIn('Последний абзац.', text)
         self.assertNotIn('Продолжение', text); self.assertNotIn('Фото:', text)
-        self.assertNotIn('commons', text); self.assertEqual(text.count('#футбол'), 1)
+        self.assertNotIn('commons', plain(text)); self.assertEqual(text.count('#футбол'), 1)
         self.assertIn('CC BY 4.0', rights)
 
     def test_long_story_ends_at_complete_sentence_under_utf16_limit(self):
@@ -35,5 +43,6 @@ class SingleNewsTests(unittest.TestCase):
         im = Image.new('RGB', (800, 450), 'red'); b = io.BytesIO(); im.save(b, 'PNG')
         png = attributed_image(b.getvalue(), 'Фото: Автор · CC BY-SA 3.0\nhttps://example.test/' + 'a' * 180)
         out = Image.open(io.BytesIO(png))
-        self.assertEqual(out.width, 800); self.assertGreater(out.height, 450)
+        self.assertEqual(out.size, (800,450))
+        self.assertEqual(out.getpixel((200,449)),(255,0,0))
         self.assertEqual(out.getpixel((200, 200)), (255, 0, 0))

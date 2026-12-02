@@ -12,6 +12,7 @@ def units(text):
 
 def clean(text):
     text = plain(text)
+    text = re.sub(r'(?m)^\s*©[^\n]*', '', text)
     text = re.sub(r'(?:👇\s*)?Продолжение\s*—\s*в ответе', '', text)
     text = re.sub(r'^\s*📖\s*Продолжение\s*\n*', '', text)
     return text.strip()
@@ -26,6 +27,31 @@ def separate_credit(text):
     tags = re.findall(r'#[\wА-Яа-яЁё]+', tail)
     credit = re.sub(r'#[\wА-Яа-яЁё]+', '', tail).strip()
     return body + ('\n\n' + ' '.join(tags) if tags else ''), credit
+
+
+def credit_caption(credit):
+    """A short linked copyright line outside the image; no printed long URLs."""
+    lines=[line.strip() for line in plain(credit).splitlines() if line.strip()]
+    if not lines or lines[0].startswith('Инфографика:'):return ''
+    author=re.sub(r'^Фото:\s*','',lines[0]).split(' · ',1)[0]
+    licence=lines[0].split(' · ',1)[1] if ' · ' in lines[0] else ''
+    urls=[line for line in lines[1:] if line.startswith('https://')]
+    source=next((url for url in urls if 'creativecommons.org' not in url),'')
+    license_url=next((url for url in urls if 'creativecommons.org' in url),'')
+    if not source or not license_url or not licence:raise ValueError('Incomplete photo attribution')
+    return '<a href="'+escape(source,quote=True)+'">© '+escape(author)+'</a> · <a href="'+escape(license_url,quote=True)+'">'+escape(licence)+'</a> · оформление'
+
+
+def existing_credit(caption):
+    from bs4 import BeautifulSoup
+    for line in caption.splitlines():
+        if not plain(line).strip().startswith('©'):continue
+        soup=BeautifulSoup(line,'html.parser')
+        for tag in list(soup.find_all(True)):
+            if tag.name!='a' or not str(tag.get('href','')).startswith('https://'):tag.unwrap()
+            else:tag.attrs={'href':tag['href']}
+        return str(soup)
+    return ''
 
 
 def compose(caption, continuation='', attribution=''):
@@ -54,8 +80,10 @@ def compose(caption, continuation='', attribution=''):
     if not paras:
         raise ValueError('Empty mirror article')
     title = paras.pop(0)
-    footer = ' '.join(tags)
-    budget = 1024 - units(title + '\n\n' + footer) - 2
+    rights=supplied or '\n\n'.join(credits)
+    copyright_line=credit_caption(rights) if rights else existing_credit(caption)
+    footer=(copyright_line+'\n\n' if copyright_line else '')+' '.join(tags)
+    budget = 1024 - units(title + '\n\n' + plain(footer)) - 2
     selected = []
     for para in paras:
         if units('\n\n'.join(selected + [para])) <= budget:
@@ -84,33 +112,9 @@ def compose(caption, continuation='', attribution=''):
     if footer:
         text += '\n\n' + footer
     assert units(plain(text)) <= 1024
-    return text, supplied or '\n\n'.join(credits)
+    return text, rights
 
 
 def attributed_image(png, credit):
-    """Move necessary licence information onto the image, out of the story text."""
-    from PIL import Image, ImageDraw
-    from . import card
-    image = Image.open(io.BytesIO(png)).convert('RGB')
-    size = max(13, round(image.width / 80))
-    font = card.font(size)
-    probe = ImageDraw.Draw(image)
-    lines = []
-    credit = re.sub(r'^(?:Фото|Инфографика):\s*', '', plain(credit).strip())
-    for paragraph in credit.splitlines():
-        line = ''
-        # Character wrapping also handles long Commons URLs without clipping.
-        for char in paragraph:
-            if probe.textlength(line + char, font=font) > image.width - 40:
-                lines.append(line); line = ''
-            line += char
-        if line:
-            lines.append(line)
-    height = 20 + len(lines) * (size + 5)
-    canvas = Image.new('RGB', (image.width, image.height + height), '#0c1228')
-    canvas.paste(image)
-    draw = ImageDraw.Draw(canvas)
-    for i, line in enumerate(lines):
-        draw.text((20, image.height + 10 + i * (size + 5)), line, font=font, fill='#aeb8d0')
-    out = io.BytesIO(); canvas.save(out, 'PNG')
-    return out.getvalue()
+    """Compatibility helper: attribution belongs to the caption, never on the image."""
+    return png
