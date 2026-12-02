@@ -1712,7 +1712,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-02T10:47:18.400142+03:00",
+ "news_next": "2026-12-02T10:51:18.419957+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3423,10 +3423,10 @@
    }
   },
   "source": {
-   "last_success": "2026-12-02T07:28:51.760119+00:00",
-   "parsed": 365,
-   "added": 85,
-   "discovered_matches": 58,
+   "last_success": "2026-12-02T07:49:18.419957+00:00",
+   "parsed": 364,
+   "added": 77,
+   "discovered_matches": 56,
    "pages": 21,
    "errors": [],
    "parsed_by_sport": {
@@ -3439,13 +3439,13 @@
    }
   },
   "error": null,
-  "tips": 27821,
+  "tips": 27855,
   "snapshots": 630,
-  "unmapped_markets": 42231,
+  "unmapped_markets": 42274,
   "quote_matches": 331
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-02T10:47:18.267356+03:00",
+  "last_poll": "2026-12-02T10:49:18.419957+03:00",
   "cursor": "619",
   "posts": [
    {
@@ -77437,13 +77437,13 @@
   "usage_day": "2026-12-02",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 41,
-    "tokens": 42554,
-    "rate_limited": 8
+    "requests": 45,
+    "tokens": 47592,
+    "rate_limited": 9
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 36,
-    "tokens": 51724,
+    "requests": 40,
+    "tokens": 58814,
     "rate_limited": 5
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -77467,34 +77467,39 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1545
+    "tokens": 2137
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1146
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 2745
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 2222
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 977
    }
   ],
   "checks": [
-   {
-    "id": "the-mongolz-ili-navi-kto-ostanet-sya-na-meidzhore",
-    "at": "2026-12-01T08:02:25.772316+00:00",
-    "status": "unverifiable_evidence",
-    "title": "The Mongolz или NAVI — кто останется на мейджоре?",
-    "review_reason": "",
-    "scores": null
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/guberniev-o-cska-u-armeycev-net-krizisa-no-za-chempionstvo-im-budet-tyazhelo-borotsya-2481022/",
-    "at": "2026-12-01T08:19:31.148878+00:00",
-    "status": "unverifiable_evidence",
-    "title": "Губерниев — о ЦСКА: «У армейцев нет кризиса, но за чемпионство им будет тяжело бороться»",
-    "review_reason": "",
-    "scores": null
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/tass-cska-ne-poluchal-predlozheniya-ot-galatasaraya-po-kislyaku-2480998/",
-    "at": "2026-12-01T08:19:43.002780+00:00",
-    "status": "editor_rejected",
-    "title": "ТАСС: ЦСКА не получал предложения от «Галатасарая» по Кисляку",
-    "review_reason": "Заголовок статьи не подтверждён ни в одном из предоставленных источников. Требуется дословная цитата из источника для заголовка, которой здесь нет.",
-    "scores": null
-   },
    {
     "id": "andreyimmersion-dota-2-ne-umret-ona-milliardy-prinosit",
     "at": "2026-12-01T08:21:21.544330+00:00",
@@ -78055,16 +78060,29 @@
     "at": "2026-12-02T07:42:28.037200+00:00",
     "status": "no_valid_draft",
     "title": "Team Falcons переиграла 100 Thieves на PGL Major Singapore 2026"
+   },
+   {
+    "id": "yest-li-u-g2-esports-shansy-nanesti-team-vitality-porazheniye-v-pervom-matche-na",
+    "at": "2026-12-02T07:50:06.781814+00:00",
+    "status": "no_valid_draft",
+    "title": "Есть ли у G2 Esports шансы нанести Team Vitality поражение в первом матче на PGL Major Singapore 2026?"
+   },
+   {
+    "id": "nemiga-gaming-obygrala-betboom-team-na-tretem-yetape-pgl-major-singapore-2026",
+    "at": "2026-12-02T07:50:13.437281+00:00",
+    "status": "no_valid_draft",
+    "title": "Nemiga Gaming обыграла BETBOOM TEAM на третьем этапе PGL Major Singapore 2026"
+   },
+   {
+    "id": "b1ad3-o-forme-navi-vsyakii-raz-kogda-my-proigryvali-zachastuyu-delo-bylo-v",
+    "at": "2026-12-02T07:50:23.961129+00:00",
+    "status": "unverifiable_evidence",
+    "title": "B1ad3 о форме NAVI: «Всякий раз, когда мы проигрывали, зачастую дело было в нашем психологическом состоянии»",
+    "review_reason": "",
+    "scores": null
    }
   ],
   "deferred": {
-   "329f84bbf89dc45ea431": "2026-12-02T10:48:51.760119+03:00",
-   "cece242847f7ca7a3751": "2026-12-02T10:48:51.760119+03:00",
-   "ad648664358f14e95c5f": "2026-12-02T10:48:51.760119+03:00",
-   "03b6c362ed5ed7d5ad32": "2026-12-02T10:48:51.760119+03:00",
-   "71b60db09bd8acf75b37": "2026-12-02T10:48:51.760119+03:00",
-   "5a8742934fc775fa9738": "2026-12-02T10:43:18.746010+03:00",
-   "d10d12adb21a469ed917": "2026-12-02T10:43:18.746010+03:00",
    "f4945734326faa02c861": "2026-12-02T10:53:18.746010+03:00",
    "d2c41f30bc871b3ed723": "2026-12-02T10:53:18.746010+03:00",
    "6a3b226c386918c5529f": "2026-12-02T10:53:18.746010+03:00",
@@ -78079,7 +78097,10 @@
    "1f9ad7b5c733ba4f5e90": "2026-12-02T11:01:18.400142+03:00",
    "2c0cb91f29bca020a249": "2026-12-02T11:01:18.400142+03:00",
    "6163108ed3410e68a77a": "2026-12-02T11:01:18.400142+03:00",
-   "8dea1b5ebf1117b78e31": "2026-12-02T11:01:18.400142+03:00"
+   "8dea1b5ebf1117b78e31": "2026-12-02T11:01:18.400142+03:00",
+   "5a8742934fc775fa9738": "2026-12-02T10:59:18.419957+03:00",
+   "d10d12adb21a469ed917": "2026-12-02T10:59:18.419957+03:00",
+   "329f84bbf89dc45ea431": "2026-12-02T11:09:18.419957+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
