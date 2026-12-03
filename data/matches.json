@@ -17019,11 +17019,386 @@
   }
  },
  "401933715": {
-  "status": "waiting_data",
-  "kickoff": "2026-12-03T06:00:00+03:00",
-  "sport": "football",
+  "id": "401933715",
   "div": "USA",
-  "reason": "no_qualified_real_market",
-  "retry_at": 1796265670.945869
+  "slug": "usa.1",
+  "kickoff": "2026-12-03T06:00:00+03:00",
+  "state": "pre",
+  "completed": false,
+  "status": "reviewed",
+  "detail": "Scheduled",
+  "home": {
+   "id": "191",
+   "name": "San Jose Earthquakes",
+   "short": "San Jose",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/191.png",
+   "color": "003da6",
+   "alt": "ffffff",
+   "form": "LWLWD",
+   "score": "0",
+   "ru": "Сан-Хосе Эртквейкс"
+  },
+  "away": {
+   "id": "6077",
+   "name": "Houston Dynamo FC",
+   "short": "Houston",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6077.png",
+   "color": "ff6b00",
+   "alt": "101820",
+   "form": "WLLLW",
+   "score": "0",
+   "ru": "Хьюстон Динамо"
+  },
+  "odds": {
+   "H": 2.0,
+   "D": 3.3,
+   "A": 3.65,
+   "line": 2.5,
+   "over": 1.952,
+   "under": 1.833,
+   "spread_h": [
+    -0.5,
+    1.909
+   ],
+   "spread_a": [
+    0.5,
+    1.769
+   ]
+  },
+  "venue": "PayPal Park",
+  "clock": "0'",
+  "goals": [],
+  "open": {
+   "H": 0.4665
+  },
+  "top": false,
+  "lam": [
+   1.5992875367079646,
+   1.178982739331363
+  ],
+  "probs": {
+   "H": 0.46177751240675485,
+   "D": 0.26635288415068925,
+   "A": 0.27186960344255573,
+   "1X": 0.728130396557444,
+   "12": 0.7336471158493109,
+   "X2": 0.5382224875932451,
+   "BTTS_Y": 0.5618881209829831,
+   "BTTS_N": 0.43811187901701704,
+   "O15": 0.7745699647560361,
+   "U15": 0.22543003524396388,
+   "O25": 0.5253499667793031,
+   "U25": 0.47465003322069677,
+   "O35": 0.30323120538279763,
+   "U35": 0.6967687946172021,
+   "H_O05": 0.7979593806991597,
+   "H_O15": 0.4748383363425671,
+   "A_O05": 0.6924085037150187,
+   "A_O15": 0.32976343882991827,
+   "H-1.5": 0.2435239583967883,
+   "A+1.5": 0.756476041603212,
+   "A-1.5": 0.11343835162608092,
+   "H+1.5": 0.8865616483739189,
+   "H-2.5": 0.10072054551750947,
+   "A-2.5": 0.03583144462207329,
+   "H+2.5": 0.9641685553779267,
+   "A+2.5": 0.8992794544824907,
+   "O45": 0.14895471724815243,
+   "U45": 0.8510452827518479,
+   "H_O25": 0.2164566067987877,
+   "A_O25": 0.1159873028283009,
+   "H&O15": 0.3717624870596598,
+   "A&O15": 0.20797483011449175,
+   "H&BTTS": 0.22570625269057845,
+   "A&BTTS": 0.14134922071052025,
+   "1X&U35": 0.5036329936373443,
+   "X2&U35": 0.3912085498128154,
+   "BTTS&O25": 0.43533560871883004,
+   "HT_H": 0.34699024496264685,
+   "HT_D": 0.4242029482711821,
+   "HT_A": 0.22880680676617074,
+   "HT_O05": 0.7048091636651147,
+   "HT_U05": 0.29519083633488474,
+   "HT_O15": 0.36419310431007484,
+   "HT_U15": 0.6358068956899247
+  },
+  "scores": [
+   [
+    "1:1",
+    0.12655251226415282
+   ],
+   [
+    "2:1",
+    0.0937008590755284
+   ],
+   [
+    "1:0",
+    0.09001502534709509
+   ]
+  ],
+  "main": {
+   "key": "H",
+   "label": "П1",
+   "p": 0.4618,
+   "odds": 1.99,
+   "est": false,
+   "stake": 0.5,
+   "strategy": "external_trial",
+   "selection_mode": "external_fallback",
+   "trial_expires_at": null,
+   "probability_origin": "baseline_model",
+   "model_edge": -0.08106,
+   "source_count": 3,
+   "source_refs": [
+    {
+     "author": "/predictors/capitano-tony",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/03-12-2026-san-jose-earthquakes-houston-dynamo",
+     "published_at": "2026-12-03T01:59:00+00:00",
+     "observed_at": "2026-12-03T02:19:10.828611+00:00",
+     "odds": 2.01,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/andrejf78",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/03-12-2026-san-jose-earthquakes-houston-dynamo",
+     "published_at": "2026-12-03T02:21:00+00:00",
+     "observed_at": "2026-12-03T02:41:10.368222+00:00",
+     "odds": 2.01,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/vyaceslav-myasnikov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/03-12-2026-san-jose-earthquakes-houston-dynamo",
+     "published_at": "2026-12-03T02:30:00+00:00",
+     "observed_at": "2026-12-03T02:41:10.368222+00:00",
+     "odds": 2.01,
+     "price_kind": "author_recorded"
+    }
+   ]
+  },
+  "bold": {},
+  "value": null,
+  "odds_src": "среднее по букмекерам",
+  "model_w": 0.0,
+  "learned_n": 1689,
+  "stavka_signal": {
+   "status": "baseline_better",
+   "weight": 0.0,
+   "authors": 8,
+   "votes": {
+    "D": 1.0424014231209742,
+    "H": 2.981065723884281,
+    "O25": 3.9533550322911397
+   },
+   "source": "https://stavka.tv",
+   "snapshot": "USA|401933715"
+  },
+  "research": {
+   "articles": [],
+   "dossier": {
+    "observed_at": "2026-12-03T02:37:28.658491+00:00",
+    "kickoff": "2026-12-03T03:00:00+00:00",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/usa.1/summary?event=401933715",
+    "status": "available",
+    "facts": {
+     "last5": {
+      "191": [
+       {
+        "res": "D",
+        "gf": 2,
+        "ga": 2,
+        "opp": "Colorado Rapids",
+        "home": true,
+        "date": "2026-10-29"
+       },
+       {
+        "res": "W",
+        "gf": 2,
+        "ga": 1,
+        "opp": "Real Salt Lake",
+        "home": true,
+        "date": "2026-10-31"
+       },
+       {
+        "res": "L",
+        "gf": 1,
+        "ga": 3,
+        "opp": "Minnesota United FC",
+        "home": false,
+        "date": "2026-11-08"
+       },
+       {
+        "res": "W",
+        "gf": 2,
+        "ga": 1,
+        "opp": "Houston Dynamo FC",
+        "home": true,
+        "date": "2026-11-25"
+       },
+       {
+        "res": "L",
+        "gf": 2,
+        "ga": 3,
+        "opp": "Houston Dynamo FC",
+        "home": false,
+        "date": "2026-11-28"
+       }
+      ],
+      "6077": [
+       {
+        "res": "W",
+        "gf": 1,
+        "ga": 0,
+        "opp": "Seattle Sounders FC",
+        "home": false,
+        "date": "2026-10-29"
+       },
+       {
+        "res": "L",
+        "gf": 1,
+        "ga": 3,
+        "opp": "Portland Timbers",
+        "home": false,
+        "date": "2026-11-02"
+       },
+       {
+        "res": "L",
+        "gf": 0,
+        "ga": 1,
+        "opp": "St. Louis CITY SC",
+        "home": true,
+        "date": "2026-11-08"
+       },
+       {
+        "res": "L",
+        "gf": 1,
+        "ga": 2,
+        "opp": "San Jose Earthquakes",
+        "home": false,
+        "date": "2026-11-25"
+       },
+       {
+        "res": "W",
+        "gf": 3,
+        "ga": 2,
+        "opp": "San Jose Earthquakes",
+        "home": true,
+        "date": "2026-11-28"
+       }
+      ]
+     },
+     "h2h": [
+      {
+       "date": "2026-11-28",
+       "home_id": "6077",
+       "hs": "3",
+       "as": "2"
+      },
+      {
+       "date": "2026-11-25",
+       "home_id": "191",
+       "hs": "2",
+       "as": "1"
+      },
+      {
+       "date": "2026-09-13",
+       "home_id": "191",
+       "hs": "1",
+       "as": "0"
+      },
+      {
+       "date": "2026-08-30",
+       "home_id": "6077",
+       "hs": "0",
+       "as": "0"
+      },
+      {
+       "date": "2025-08-24",
+       "home_id": "6077",
+       "hs": "1",
+       "as": "2"
+      }
+     ],
+     "lineups": {
+      "191": {
+       "formation": "4-2-3-1",
+       "starters": [
+        "Earl Edwards",
+        "Jack Jasinski",
+        "Jamar Ricketts",
+        "Daniel Munie",
+        "Reid Roberts",
+        "Niko Tsakiris",
+        "Beau Leroux",
+        "Ousseni Bouda",
+        "Ronaldo Vieira",
+        "Timo Werner",
+        "Preston Judd"
+       ]
+      },
+      "6077": {
+       "formation": "4-2-3-1",
+       "starters": [
+        "Jonathan Bond",
+        "Lucas Halter",
+        "Antônio Carlos",
+        "Felipe Andrade",
+        "Franco Negri",
+        "Mateusz Bogusz",
+        "Artur",
+        "Héctor Herrera",
+        "Guilherme Augusto",
+        "Ibrahim Aliyu",
+        "Duncan McGuire"
+       ]
+      }
+     },
+     "leaders": {
+      "191": [
+       [
+        "Goals",
+        "Preston Judd",
+        "Matches: 34, Goals: 17"
+       ],
+       [
+        "Assists",
+        "Niko Tsakiris",
+        "Matches: 25, Assists: 15"
+       ],
+       [
+        "Total Shots",
+        "Preston Judd",
+        "91"
+       ]
+      ],
+      "6077": [
+       [
+        "Goals",
+        "Guilherme Augusto",
+        "Matches: 33, Goals: 16"
+       ],
+       [
+        "Assists",
+        "Guilherme Augusto",
+        "Matches: 33, Assists: 10"
+       ],
+       [
+        "Total Shots",
+        "Mateusz Bogusz",
+        "100"
+       ]
+      ]
+     },
+     "venue": "PayPal Park",
+     "city": "San Jose, California"
+    }
+   }
+  },
+  "extra": null,
+  "msg_id": 10846,
+  "btn": 2
  }
 }
