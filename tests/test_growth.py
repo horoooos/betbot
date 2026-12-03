@@ -80,6 +80,7 @@ class GrowthTests(unittest.TestCase):
         self.assertEqual(r['events']['follow'],1)
 
     def test_launch_video_sends_once_even_off_schedule(self):
+        legacy=patch("betbot.news_policy.PHOTO_ONLY_NEWS",False);legacy.start();self.addCleanup(legacy.stop)
         from betbot import telegram,pages,news_video
         with tempfile.TemporaryDirectory() as tmp,patch.object(pages,'DOCS',Path(tmp)),patch.object(campaigns,'_news',return_value=[news(1)]),patch.object(news_video,'render',return_value=b'video'),patch.object(telegram,'send_video',return_value=1) as send:
             state={'growth':{'digest_day':NOW.strftime('%Y-%m-%d')}}
@@ -95,6 +96,7 @@ class GrowthTests(unittest.TestCase):
             self.assertEqual(pages._news({1:{'id':1,'html':text,'t':NOW.isoformat()}}),[])
 
     def test_digest_ambiguous_send_does_not_repeat(self):
+        legacy=patch("betbot.news_policy.PHOTO_ONLY_NEWS",False);legacy.start();self.addCleanup(legacy.stop)
         from betbot import telegram,pages
         with tempfile.TemporaryDirectory() as tmp,patch.object(campaigns,'DIGEST',Path(tmp)/'digest.json'),patch.object(pages,'DOCS',Path(tmp)),patch.object(campaigns,'_news',return_value=[news(1),news(2),news(3)]),patch.object(telegram,'send_photo',side_effect=TimeoutError) as send:
             state={};campaigns.run(state,NOW);campaigns.run(state,NOW)

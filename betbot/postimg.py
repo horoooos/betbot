@@ -147,6 +147,8 @@ def image_for(post: dict, kind: str, posts: dict | None = None) -> bytes | None:
         jpg = _get(post["photo"])   # своя картинка поста — только если это действительно картинка
         if jpg:
             return jpg
+    if kind == "новость":
+        return None  # Retry the original photograph; never generate a news placeholder.
     try:
         return as_jpeg(_card(post.get("html", ""), kind))
     except Exception as e:

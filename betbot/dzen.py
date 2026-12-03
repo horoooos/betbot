@@ -100,6 +100,9 @@ def post_news(png: bytes, caption: str, source_id: int | None = None, *, state: 
     """Новость — в канал для Дзена сразу картинкой (видео @zen_sync_bot не берёт, пост в Дзене был бы пустым)."""
     if not os.environ.get("TELEGRAM_TOKEN"):
         return
+    if attribution:
+        # Do not silently drop required credit for legacy CC BY media.
+        return
     if delivery_kind(caption) != "новость":
         return
     state = state if state is not None else {}
@@ -207,6 +210,9 @@ def crosspost(state: dict, checkpoint=None) -> int:
         max_age = 1200 if k == "начало" else 86400 if k in {"статистика", "сводка", "матчи"} else 21600
         key = _delivery_key(html, k or "skip", day)
         if k == "новость" and 0 <= age <= max_age and not _seen(state, pid, key):
+            from .news_policy import no_credit_photo,from_history
+            if not no_credit_photo(from_history(state,pid)):
+                state["dz_last"]=pid;checkpoint();continue
             try:
                 from . import postimg
                 if not post.get("photo"):

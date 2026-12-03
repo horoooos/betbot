@@ -25,4 +25,5 @@ def clean(text):
     text=re.sub(r'\A(?:Вот (?:более человечный|переписанный|отредактированный) (?:вариант|текст):)\s*','',text,flags=re.I)
     text=re.sub(r'\bбезголов(?=[а-яё]*\s+ничь)',lambda m:'Безголев' if m[0][0].isupper() else 'безголев',text,flags=re.I)
     text=re.sub(r'замыкает турнирную сетку','замыкает турнирную таблицу',text,flags=re.I)
+    text=re.sub(r'\bПуте(?=\s+(?:РПЛ|Регионов)\b)','Пути',text)
     return re.sub(r'\n{3,}','\n\n',text).strip()

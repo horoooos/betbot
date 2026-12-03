@@ -30,6 +30,11 @@ class CuratedChannelTests(unittest.TestCase):
                 self.assertEqual(dzen.delivery_kind(text), expected)
 
     def _run(self, entries, state, fail=False):
+        # These fixtures represent already verified CC0 photographs from the publisher.
+        history=state.setdefault('newsroom',{}).setdefault('published',[])
+        for pid in entries:
+            if not any(str(p.get('message_id'))==pid for p in history):
+                history.append({'message_id':int(pid),'photo':{'license':'CC0 1.0','license_url':'https://creativecommons.org/publicdomain/zero/1.0/'}})
         with tempfile.TemporaryDirectory() as directory:
             channel = Path(directory) / "channel.json"
             channel.write_text(json.dumps({"posts": entries}), encoding="utf-8")
