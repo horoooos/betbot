@@ -1685,7 +1685,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-03T23:24:34.707738+03:00",
+ "news_next": "2026-12-03T23:26:34.788724+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3482,7 +3482,7 @@
   "quote_matches": 364
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-03T23:22:34.707738+03:00",
+  "last_poll": "2026-12-03T23:24:34.788724+03:00",
   "cursor": "650",
   "posts": [
    {
@@ -91521,46 +91521,90 @@
   "usage_day": "2026-12-03",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 273,
+    "requests": 274,
     "tokens": 196599,
-    "rate_limited": 125
+    "rate_limited": 126
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 235,
+    "requests": 236,
     "tokens": 200684,
-    "rate_limited": 98
+    "rate_limited": 99
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 135,
+    "requests": 136,
     "tokens": 1459,
-    "rate_limited": 134
+    "rate_limited": 135
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 151,
+    "requests": 152,
     "tokens": 115553,
-    "rate_limited": 108
+    "rate_limited": 109
    },
    "local_cpu/Qwen2.5-1.5B-Q4_K_M": {
-    "requests": 312,
-    "tokens": 451064,
+    "requests": 318,
+    "tokens": 457198,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
     "provider": "local_cpu",
     "model": "Qwen2.5-1.5B-Q4_K_M",
     "status": 200,
-    "tokens": 1934
+    "tokens": 1682
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-1.5B-Q4_K_M",
+    "status": 200,
+    "tokens": 638
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-1.5B-Q4_K_M",
+    "status": 200,
+    "tokens": 1423
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-1.5B-Q4_K_M",
+    "status": 200,
+    "tokens": 1741
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-1.5B-Q4_K_M",
+    "status": 200,
+    "tokens": 650
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-1.5B-Q4_K_M",
+    "status": "unavailable",
+    "error": "JSONDecodeError"
    }
   ],
   "checks": [
-   {
-    "id": "natus-vincere-okazalis-slabeye-furia-esports-na-tretem-yetape-pgl-major",
-    "at": "2026-12-03T17:29:51.385899+00:00",
-    "status": "no_valid_draft",
-    "title": "Natus Vincere оказались слабее FURIA Esports на третьем этапе PGL Major Singapore 2026"
-   },
    {
     "id": "team-vitality-spravilas-s-astralis-na-pgl-major-singapore-2026",
     "at": "2026-12-03T17:29:58.200680+00:00",
@@ -92072,6 +92116,14 @@
     "at": "2026-12-03T20:22:07.926870+00:00",
     "status": "no_valid_draft",
     "title": "YEKINDAR о матче против NAVI на мейджоре: «На Inferno были просто невероятные качели, обе команды выдавали безумные раунды»"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/smorodskaya-nazvala-glushenkova-luchshim-igrokom-rpl-2482066/",
+    "at": "2026-12-03T20:27:38.583911+00:00",
+    "status": "unverifiable_evidence",
+    "title": "Смородская: «Глушенков расцветает на глазах, сейчас он — лучший игрок РПЛ»",
+    "review_reason": "",
+    "scores": null
    }
   ],
   "deferred": {
@@ -92093,7 +92145,13 @@
    "d89f0d145e828369bcd8": "2026-12-03T23:42:34.707738+03:00",
    "730f019f6342404f7202": "2026-12-03T23:42:34.707738+03:00",
    "401b41066c7ace82f66b": "2026-12-03T23:42:34.707738+03:00",
-   "717710dafb7e221fa6ea": "2026-12-03T23:42:34.707738+03:00"
+   "717710dafb7e221fa6ea": "2026-12-03T23:42:34.707738+03:00",
+   "9ae9abf434b0934fa42d": "2026-12-03T23:44:34.788724+03:00",
+   "ed6fa50a9bb080d459bc": "2026-12-03T23:44:34.788724+03:00",
+   "df7f887af957a9c4025a": "2026-12-03T23:44:34.788724+03:00",
+   "8fa5389e518b71b361a5": "2026-12-03T23:44:34.788724+03:00",
+   "0c5ca48055bec6ed0aab": "2026-12-03T23:44:34.788724+03:00",
+   "a27a14fcd03f1e2f3a89": "2026-12-03T23:44:34.788724+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
