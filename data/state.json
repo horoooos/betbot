@@ -1693,7 +1693,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-03T11:39:42.013384+03:00",
+ "news_next": "2026-12-03T11:43:41.275336+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3442,10 +3442,10 @@
    }
   },
   "source": {
-   "last_success": "2026-12-03T08:21:41.177615+00:00",
-   "parsed": 387,
-   "added": 57,
-   "discovered_matches": 39,
+   "last_success": "2026-12-03T08:41:41.275336+00:00",
+   "parsed": 389,
+   "added": 62,
+   "discovered_matches": 41,
    "pages": 21,
    "errors": [],
    "parsed_by_sport": {
@@ -3458,13 +3458,13 @@
    }
   },
   "error": null,
-  "tips": 29678,
+  "tips": 29700,
   "snapshots": 689,
-  "unmapped_markets": 45109,
+  "unmapped_markets": 45149,
   "quote_matches": 354
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-03T11:39:41.737602+03:00",
+  "last_poll": "2026-12-03T11:41:41.275336+03:00",
   "cursor": "637",
   "posts": [
    {
@@ -11874,7 +11874,7 @@
   },
   "esports|CS2|1817145": {
    "reason": "no_real_odds",
-   "checked_at": "2026-12-03T08:30:04.254496+00:00",
+   "checked_at": "2026-12-03T08:42:13.174917+00:00",
    "kickoff": "2026-12-03T12:30:00+03:00",
    "sport": "esports",
    "id": "1817145",
@@ -87870,13 +87870,13 @@
   "usage_day": "2026-12-03",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 54,
-    "tokens": 59022,
-    "rate_limited": 9
+    "requests": 57,
+    "tokens": 61423,
+    "rate_limited": 10
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 46,
-    "tokens": 73676,
+    "requests": 50,
+    "tokens": 79492,
     "rate_limited": 1
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -87898,30 +87898,47 @@
   "last_ai_events": [
    {
     "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1599
+    "tokens": 1602
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 799
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 931
+    "tokens": 2063
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1818
+    "tokens": 1659
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 752
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1342
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/tarasov-verit-chto-ovchinnikov-stanet-glavnym-trenerom-lokomotiva-2481636/",
-    "at": "2026-12-02T17:32:56.690002+00:00",
-    "status": "no_valid_draft",
-    "title": "Тарасов верит, что Овчинников станет главным тренером «Локомотива»"
-   },
    {
     "id": "furia-esports-pobedila-ninjas-in-pyjamas-v-pervom-raunde-tretego-yetapa-na-pgl",
     "at": "2026-12-02T17:34:24.059346+00:00",
@@ -88434,6 +88451,14 @@
     "status": "published",
     "title": "Эксперты: Astralis будет в шаге от вылета из мейджора после матча против Vitality",
     "message_id": 10868
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/larin-nazval-zenit-favoritom-chempionskoy-gonki-a-dinamo-i-krasnodar-ego-glavnymi-konkurentami-2481863/",
+    "at": "2026-12-03T08:42:42.412777+00:00",
+    "status": "unverifiable_evidence",
+    "title": "Ларин назвал «Зенит» фаворитом чемпионской гонки, а «Динамо» и «Краснодар» — его главными конкурентами",
+    "review_reason": "",
+    "scores": null
    }
   ],
   "deferred": {
@@ -88448,7 +88473,13 @@
    "1bc28efef3ad61d50321": "2026-12-03T11:57:42.013384+03:00",
    "3e5f9e1602c2ab0d5630": "2026-12-03T11:57:42.013384+03:00",
    "ec86eed5b8bdc53ce390": "2026-12-03T11:57:42.013384+03:00",
-   "5d81d50bbc5abf0de2b9": "2026-12-03T11:57:42.013384+03:00"
+   "5d81d50bbc5abf0de2b9": "2026-12-03T11:57:42.013384+03:00",
+   "71ecf7bf53c47a687952": "2026-12-03T12:01:41.275336+03:00",
+   "7963d2d00b0cc9030f0a": "2026-12-03T12:01:41.275336+03:00",
+   "5dd29fd8e9a0ecf70f3e": "2026-12-03T12:01:41.275336+03:00",
+   "44b4da55e77b046f0844": "2026-12-03T12:01:41.275336+03:00",
+   "1b72c24daef67e597dbf": "2026-12-03T12:01:41.275336+03:00",
+   "308a6f271be501c4fa66": "2026-12-03T12:01:41.275336+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
