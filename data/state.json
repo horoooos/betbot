@@ -1546,7 +1546,7 @@
  "value_day": "2026-12-03",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-03",
- "site_stamp": "1696|10893|2026-12-03 19|6|cce3a038a1e6a58c",
+ "site_stamp": "1697|10894|2026-12-03 19|6|7a3fd288e15cd9b8",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1693,7 +1693,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-03T19:43:18.686519+03:00",
+ "news_next": "2026-12-03T19:47:18.696133+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -1724,7 +1724,7 @@
  "push_watch": {},
  "news_video": true,
  "vk_last": 5728,
- "dz_last": 10893,
+ "dz_last": 10894,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -3403,15 +3403,15 @@
   "model": {
    "weight": 0.0,
    "status": "baseline_better",
-   "settled_matches": 301,
+   "settled_matches": 302,
    "required_matches": 100,
-   "trained_at": "2026-12-03T16:36:49.017101+00:00",
+   "trained_at": "2026-12-03T16:45:18.696133+00:00",
    "candidate_weight": 0.0,
    "train_matches": 223,
-   "validation_matches": 78,
+   "validation_matches": 79,
    "validation_from": "2026-11-29T00:00:00+00:00",
-   "validation_logloss": 2.893376033859511,
-   "validation_baseline_logloss": 2.893376033859511
+   "validation_logloss": 2.891317134406056,
+   "validation_baseline_logloss": 2.891317134406056
   },
   "sport_models": {
    "hockey": {
@@ -3485,7 +3485,7 @@
   "quote_matches": 360
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-03T19:43:18.592536+03:00",
+  "last_poll": "2026-12-03T19:45:18.696133+03:00",
   "cursor": "649",
   "posts": [
    {
@@ -4433,7 +4433,7 @@
    "401936535": "pre",
    "401931999": "pre",
    "401900440": "post",
-   "401900864": "in",
+   "401900864": "post",
    "401900867": "pre",
    "1847883": "in",
    "1847882": "in",
@@ -90294,78 +90294,40 @@
   "usage_day": "2026-12-03",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 198,
+    "requests": 199,
     "tokens": 168346,
-    "rate_limited": 73
+    "rate_limited": 74
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 168,
+    "requests": 169,
     "tokens": 171913,
-    "rate_limited": 53
+    "rate_limited": 54
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 79,
+    "requests": 80,
     "tokens": 1459,
-    "rate_limited": 78
+    "rate_limited": 79
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 95,
+    "requests": 96,
     "tokens": 115553,
-    "rate_limited": 52
+    "rate_limited": 53
    },
    "local_cpu/Qwen2.5-1.5B-Q4_K_M": {
-    "requests": 152,
-    "tokens": 220823,
+    "requests": 155,
+    "tokens": 225221,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 429
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
     "provider": "local_cpu",
     "model": "Qwen2.5-1.5B-Q4_K_M",
     "status": 200,
-    "tokens": 1504
+    "tokens": 1419
    }
   ],
   "checks": [
-   {
-    "id": "analitiki-uvereny-chto-navi-proigrayut-furia-v-matche-na-pgl-major-singapore",
-    "at": "2026-12-03T14:40:42.718045+00:00",
-    "status": "no_valid_draft",
-    "title": "Аналитики уверены, что NAVI проиграют FURIA в матче на PGL Major Singapore 2026"
-   },
-   {
-    "id": "mauisnake-o-fut-na-meidzhore-poka-chto-samyi-individualno-silnyi-sostav",
-    "at": "2026-12-03T14:41:02.276097+00:00",
-    "status": "no_valid_draft",
-    "title": "Mauisnake о FUT на мейджоре: «Пока что самый индивидуально сильный состав»"
-   },
-   {
-    "id": "d1ledez-o-porazhenii-ot-legacy-na-meidzhore-anlaki",
-    "at": "2026-12-03T14:42:40.085655+00:00",
-    "status": "no_valid_draft",
-    "title": "D1Ledez о поражении от Legacy на мейджоре: «Анлаки»"
-   },
    {
     "id": "boombl4-posle-vtorogo-porazheniya-na-meidzhore-bol",
     "at": "2026-12-03T14:42:57.293053+00:00",
@@ -90854,6 +90816,24 @@
     "at": "2026-12-03T16:42:08.373984+00:00",
     "status": "no_valid_draft",
     "title": "1w Team выиграла у Team Falcons в третьей стадии PGL Major Singapore 2026"
+   },
+   {
+    "id": "aurora-gaming-proigrala-ninjas-in-pyjamas-na-pgl-major-singapore-2026",
+    "at": "2026-12-03T16:46:45.756339+00:00",
+    "status": "no_valid_draft",
+    "title": "Aurora Gaming проиграла Ninjas in Pyjamas на PGL Major Singapore 2026"
+   },
+   {
+    "id": "team-vitality-spravilas-s-astralis-na-pgl-major-singapore-2026",
+    "at": "2026-12-03T16:47:05.078767+00:00",
+    "status": "no_valid_draft",
+    "title": "Team Vitality справилась с Astralis на PGL Major Singapore 2026"
+   },
+   {
+    "id": "team-spirit-vyigrala-u-team-nemesis-na-dreamleague-season-30",
+    "at": "2026-12-03T16:47:21.545731+00:00",
+    "status": "no_valid_draft",
+    "title": "Team Spirit выиграла у Team Nemesis на DreamLeague Season 30"
    }
   ],
   "deferred": {
@@ -90862,8 +90842,6 @@
    "a7305d343763504f9728": "2026-12-03T19:48:34.886367+03:00",
    "ee6b1288587a16357a6b": "2026-12-03T19:48:34.886367+03:00",
    "06ba94e46ce778d8077b": "2026-12-03T19:52:35.122690+03:00",
-   "1f7a780db103201feacc": "2026-12-03T19:42:35.122690+03:00",
-   "377885607b1449a2477a": "2026-12-03T19:42:35.122690+03:00",
    "36d934a7a7dd61bd7444": "2026-12-03T19:54:48.268090+03:00",
    "cf9a41b01caaa31545cc": "2026-12-03T19:54:48.268090+03:00",
    "005a19bf0545345c3837": "2026-12-03T19:54:48.268090+03:00",
@@ -90881,7 +90859,10 @@
    "ae52de4892aff57e3121": "2026-12-03T20:01:18.686519+03:00",
    "81964ad8585388168dc7": "2026-12-03T20:01:18.686519+03:00",
    "f814142f42795c3a0108": "2026-12-03T20:01:18.686519+03:00",
-   "fc98fd3275999d5ec969": "2026-12-03T20:01:18.686519+03:00"
+   "fc98fd3275999d5ec969": "2026-12-03T20:01:18.686519+03:00",
+   "93b7a49b5e63f035bdf7": "2026-12-03T19:55:18.696133+03:00",
+   "1f7a780db103201feacc": "2026-12-03T19:55:18.696133+03:00",
+   "377885607b1449a2477a": "2026-12-03T19:55:18.696133+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
