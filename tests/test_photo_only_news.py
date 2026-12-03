@@ -155,3 +155,9 @@ class LocalReviewSchemaTests(unittest.TestCase):
         self.assertEqual(schema['properties']['paragraphs']['required'],['0','1'])
         self.assertFalse(schema['properties']['paragraphs']['additionalProperties'])
         self.assertEqual(schema['properties']['headline']['items']['enum'],['S1.0','S1.1'])
+
+
+class CupLanguageTests(unittest.TestCase):
+    def test_cup_path_name_has_correct_prepositional_case(self):
+        from betbot.editorial import clean
+        self.assertEqual(clean('В Путе РПЛ и в Путе Регионов.'),'В Пути РПЛ и в Пути Регионов.')
