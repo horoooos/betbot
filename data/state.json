@@ -1693,7 +1693,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-03T19:38:49.017101+03:00",
+ "news_next": "2026-12-03T19:41:06.658983+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3485,7 +3485,7 @@
   "quote_matches": 360
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-03T19:36:49.017101+03:00",
+  "last_poll": "2026-12-03T19:39:06.658983+03:00",
   "cursor": "649",
   "posts": [
    {
@@ -4484,7 +4484,9 @@
    "1817160": "pre",
    "1817159": "pre",
    "1817162": "pre",
-   "1817163": "pre"
+   "1817163": "pre",
+   "1817161": "pre",
+   "1817164": "pre"
   },
   "daily": {
    "day": "2026-12-03"
@@ -11904,7 +11906,7 @@
   },
   "football|KSA|401900867": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-03T16:28:52.661294+00:00",
+   "checked_at": "2026-12-03T16:39:24.401083+00:00",
    "kickoff": "2026-12-03T20:30:00+03:00",
    "sport": "football",
    "id": "401900867",
@@ -11912,9 +11914,9 @@
    "away": "Дирия",
    "priced_markets": 7,
    "market": "Обе забьют — да",
-   "probability": 0.4856,
-   "odds": 1.92,
-   "edge": -0.06765,
+   "probability": 0.4871,
+   "odds": 1.91,
+   "edge": -0.06964,
    "estimated": true
   }
  },
@@ -38734,7 +38736,7 @@
     "profit_pct": 0.495
    },
    "football|KSA|401900440": {
-    "status": "open",
+    "status": "settled",
     "id": "401900440",
     "sport": "football",
     "div": "KSA",
@@ -38810,7 +38812,10 @@
        "price_kind": "author_recorded"
       }
      ]
-    }
+    },
+    "settled_at": "2026-12-03T16:39:06.658983+00:00",
+    "hit": true,
+    "profit_pct": 0.475
    },
    "football|KSA|401900864": {
     "status": "open",
@@ -90291,60 +90296,50 @@
   "usage_day": "2026-12-03",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 195,
-    "tokens": 166878,
-    "rate_limited": 71
+    "requests": 197,
+    "tokens": 168346,
+    "rate_limited": 72
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 165,
-    "tokens": 170957,
-    "rate_limited": 51
+    "requests": 167,
+    "tokens": 171913,
+    "rate_limited": 52
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 76,
+    "requests": 78,
     "tokens": 1459,
-    "rate_limited": 75
+    "rate_limited": 77
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 92,
+    "requests": 94,
     "tokens": 115553,
-    "rate_limited": 49
+    "rate_limited": 51
    },
    "local_cpu/Qwen2.5-1.5B-Q4_K_M": {
-    "requests": 147,
-    "tokens": 212883,
+    "requests": 151,
+    "tokens": 219319,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
     "provider": "local_cpu",
     "model": "Qwen2.5-1.5B-Q4_K_M",
     "status": 200,
-    "tokens": 1632
+    "tokens": 1934
    }
   ],
   "checks": [
-   {
-    "id": "chopper-o-vystuplenii-1w-team-na-meidzhore-dalshe-bolshe",
-    "at": "2026-12-03T14:38:16.929241+00:00",
-    "status": "unverifiable_evidence",
-    "title": "Chopper о выступлении 1w Team на мейджоре: «Дальше — больше!»",
-    "review_reason": "",
-    "scores": null
-   },
-   {
-    "id": "chto-my-znayem-o-blob-vozmozhnom-novom-geroye-dota-2",
-    "at": "2026-12-03T14:38:58.173958+00:00",
-    "status": "no_valid_draft",
-    "title": "Что мы знаем о Bex (Blob) — новом герое Dota 2?"
-   },
-   {
-    "id": "1w-team-vyigrala-u-team-falcons-v-tretei-stadii-pgl-major-singapore-2026",
-    "at": "2026-12-03T14:39:21.272258+00:00",
-    "status": "no_valid_draft",
-    "title": "1w Team выиграла у Team Falcons в третьей стадии PGL Major Singapore 2026"
-   },
    {
     "id": "betboom-team-ustupila-legacy-na-pgl-major-singapore-2026",
     "at": "2026-12-03T14:40:23.189285+00:00",
@@ -90831,13 +90826,29 @@
     "at": "2026-12-03T16:38:49.846167+00:00",
     "status": "no_valid_draft",
     "title": "Chopper о выступлении 1w Team на мейджоре: «Дальше — больше!»"
+   },
+   {
+    "id": "topson-rasskazal-kak-nakhodit-novyye-idei-dlya-geroyev-v-dota-2",
+    "at": "2026-12-03T16:40:20.845298+00:00",
+    "status": "unverifiable_evidence",
+    "title": "Topson рассказал, как находит новые идеи для героев в Dota 2",
+    "review_reason": "",
+    "scores": null
+   },
+   {
+    "id": "team-spirit-protiv-fut-esports-i-1w-team-protiv-furia-opredelilis-pary-v",
+    "at": "2026-12-03T16:40:40.751947+00:00",
+    "status": "no_valid_draft",
+    "title": "Team Spirit против FUT Esports и 1w Team против FURIA — определились пары в матчах за выход в плей-офф PGL Major Singapore 2026"
+   },
+   {
+    "id": "yekindar-o-matche-protiv-navi-na-meidzhore-na-inferno-byli-prosto-neveroyatnyye",
+    "at": "2026-12-03T16:41:11.892627+00:00",
+    "status": "no_valid_draft",
+    "title": "YEKINDAR о матче против NAVI на мейджоре: «На Inferno были просто невероятные качели, обе команды выдавали безумные раунды»"
    }
   ],
   "deferred": {
-   "a920723ba0ec3dfb2877": "2026-12-03T19:37:01.221689+03:00",
-   "1a9c8b393f37f6413999": "2026-12-03T19:37:01.221689+03:00",
-   "5d398647479e82ac0137": "2026-12-03T19:38:34.886367+03:00",
-   "3be2856fb6f78a9d0eeb": "2026-12-03T19:38:34.886367+03:00",
    "8200a231295f8be29d8b": "2026-12-03T19:48:34.886367+03:00",
    "02f250ce27e0cbde5b45": "2026-12-03T19:48:34.886367+03:00",
    "a7305d343763504f9728": "2026-12-03T19:48:34.886367+03:00",
@@ -90853,7 +90864,10 @@
    "4ad3c9f881339110ef42": "2026-12-03T19:54:48.268090+03:00",
    "0f156277e6f4357e07ac": "2026-12-03T19:46:49.017101+03:00",
    "6e030c6a9eb20b5583fb": "2026-12-03T19:46:49.017101+03:00",
-   "4c8049dbb04b6d117e4c": "2026-12-03T19:46:49.017101+03:00"
+   "4c8049dbb04b6d117e4c": "2026-12-03T19:46:49.017101+03:00",
+   "a920723ba0ec3dfb2877": "2026-12-03T19:59:06.658983+03:00",
+   "1a9c8b393f37f6413999": "2026-12-03T19:49:06.658983+03:00",
+   "5d398647479e82ac0137": "2026-12-03T19:49:06.658983+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
