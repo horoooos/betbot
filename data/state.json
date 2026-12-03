@@ -1685,7 +1685,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-04T00:45:49.287146+03:00",
+ "news_next": "2026-12-04T00:50:05.488033+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3486,7 +3486,7 @@
   "quote_matches": 368
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-04T00:43:49.287146+03:00",
+  "last_poll": "2026-12-04T00:48:05.488033+03:00",
   "cursor": "652",
   "posts": [
    {
@@ -4437,7 +4437,6 @@
    "401900864": "post",
    "401900867": "post",
    "1847885": "in",
-   "1847887": "in",
    "401892855": "pre",
    "401892856": "pre",
    "401892857": "pre",
@@ -91808,85 +91807,45 @@
   "usage_day": "2026-12-04",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 10,
+    "requests": 12,
     "tokens": 6526,
-    "rate_limited": 4
+    "rate_limited": 6
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 9,
+    "requests": 10,
     "tokens": 7431,
-    "rate_limited": 4
+    "rate_limited": 5
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 5,
+    "requests": 6,
     "tokens": 0,
-    "rate_limited": 5
+    "rate_limited": 6
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 5,
+    "requests": 6,
     "tokens": 0,
-    "rate_limited": 5
+    "rate_limited": 6
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 11,
-    "tokens": 15575,
+    "requests": 13,
+    "tokens": 18769,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1614
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 719
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1710
-   },
-   {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 586
+    "tokens": 1565
    }
   ],
   "checks": [
-   {
-    "id": "team-spirit-protiv-fut-esports-i-1w-team-protiv-furia-opredelilis-pary-v",
-    "at": "2026-12-03T17:58:58.714862+00:00",
-    "status": "no_valid_draft",
-    "title": "Team Spirit против FUT Esports и 1w Team против FURIA — определились пары в матчах за выход в плей-офф PGL Major Singapore 2026"
-   },
-   {
-    "id": "yekindar-o-matche-protiv-navi-na-meidzhore-na-inferno-byli-prosto-neveroyatnyye",
-    "at": "2026-12-03T17:59:23.217928+00:00",
-    "status": "no_valid_draft",
-    "title": "YEKINDAR о матче против NAVI на мейджоре: «На Inferno были просто невероятные качели, обе команды выдавали безумные раунды»"
-   },
    {
     "id": "team-vitality-spravilas-s-astralis-na-pgl-major-singapore-2026",
     "at": "2026-12-03T17:59:40.479890+00:00",
@@ -92395,20 +92354,21 @@
     "title": "G2 Esports закрыла молодежный состав по CS2 из-за низких продаж стикеров",
     "review_reason": "Материал слишком сухой: нужны минимум 3 разных содержательных абзаца и 550 знаков. Используй детали и контекст исходников без выдумок и повторов.",
     "scores": null
+   },
+   {
+    "id": "team-falcons-ili-ninjas-in-pyjamas-kto-oderzhit-vtoruyu-pobedu-na-pgl-major",
+    "at": "2026-12-03T21:49:18.967163+00:00",
+    "status": "no_valid_draft",
+    "title": "Team Falcons или Ninjas in Pyjamas — кто одержит вторую победу на PGL Major Singapore 2026?"
+   },
+   {
+    "id": "aurora-gaming-proigrala-ninjas-in-pyjamas-na-pgl-major-singapore-2026",
+    "at": "2026-12-03T21:49:45.555379+00:00",
+    "status": "no_valid_draft",
+    "title": "Aurora Gaming проиграла Ninjas in Pyjamas на PGL Major Singapore 2026"
    }
   ],
   "deferred": {
-   "fc98fd3275999d5ec969": "2026-12-04T00:43:49.856556+03:00",
-   "68371ef308f1a2b49ef8": "2026-12-04T00:43:49.856556+03:00",
-   "a75987be87fab8cc834d": "2026-12-04T00:43:49.856556+03:00",
-   "b3f6676c78160f146cf3": "2026-12-04T00:43:49.856556+03:00",
-   "d89f0d145e828369bcd8": "2026-12-04T00:43:49.856556+03:00",
-   "730f019f6342404f7202": "2026-12-04T00:45:49.921525+03:00",
-   "401b41066c7ace82f66b": "2026-12-04T00:45:49.921525+03:00",
-   "717710dafb7e221fa6ea": "2026-12-04T00:45:49.921525+03:00",
-   "9ae9abf434b0934fa42d": "2026-12-04T00:45:49.921525+03:00",
-   "df7f887af957a9c4025a": "2026-12-04T00:45:49.921525+03:00",
-   "8fa5389e518b71b361a5": "2026-12-04T00:45:49.921525+03:00",
    "fb32c50fc457f32744be": "2026-12-04T00:49:49.263028+03:00",
    "c46d453fc6389d900589": "2026-12-04T00:49:49.263028+03:00",
    "36d3bebd3a8eb719fa3f": "2026-12-04T00:49:49.263028+03:00",
@@ -92418,14 +92378,18 @@
    "0165757c790ec4e5a955": "2026-12-04T00:55:49.538085+03:00",
    "a977fa05c3a6e998327a": "2026-12-04T00:55:49.538085+03:00",
    "6bd2d9facf2a6176ef9b": "2026-12-04T00:55:49.538085+03:00",
-   "6941c5b4eee9a482927f": "2026-12-04T00:45:49.538085+03:00",
-   "93b7a49b5e63f035bdf7": "2026-12-04T00:45:49.538085+03:00",
    "6c4bf513b96cc8c6af6e": "2026-12-04T01:03:49.287146+03:00",
    "414365bdabcc1f2f1c0a": "2026-12-04T01:03:49.287146+03:00",
    "c31b8b12849037563ba0": "2026-12-04T01:03:49.287146+03:00",
    "02f320072204f92cc4d1": "2026-12-04T01:03:49.287146+03:00",
    "82aa837556bfe5909d5d": "2026-12-04T01:03:49.287146+03:00",
-   "19bdaf7527cbefcd70eb": "2026-12-04T01:03:49.287146+03:00"
+   "19bdaf7527cbefcd70eb": "2026-12-04T01:03:49.287146+03:00",
+   "6941c5b4eee9a482927f": "2026-12-04T00:58:05.488033+03:00",
+   "93b7a49b5e63f035bdf7": "2026-12-04T00:58:05.488033+03:00",
+   "fc98fd3275999d5ec969": "2026-12-04T01:08:05.488033+03:00",
+   "68371ef308f1a2b49ef8": "2026-12-04T01:08:05.488033+03:00",
+   "a75987be87fab8cc834d": "2026-12-04T01:08:05.488033+03:00",
+   "b3f6676c78160f146cf3": "2026-12-04T01:08:05.488033+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
