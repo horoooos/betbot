@@ -126,13 +126,16 @@ def review(news,sources,ask,require_depth=False):
  if re.search(r'промокод|фрибет|ставк[аи] без риска|гарантированн[а-я]* заработ',text,re.I):return {'passed':False,'reason':'promotion_policy'}
  sentences=re.split(r'(?<=[.!?…])\s+',text)
  clickbait=bool(re.search(r'шок|взорвал интернет|вы не поверите|срочно!!!|никто не ожидал',news['title'],re.I))
- copied=sum(len(s) for s in sentences if len(s)>70 and s in source)/max(1,len(text))
+ copied=sum(len(s) for s in sentences if len(s)>70 and normalized(s) in normalized(source))/max(1,len(text))
  checks={'evidence_anchored':True,'names_supported':True,'numbers_supported':True,
          'quantity_relations_supported':True,'headline_clear':15<=len(news['title'])<=110 and not clickbait,
          'not_long_copy':copied<=.25,'paragraphs_readable':max(map(len,paragraphs),default=0)<=650,
-         'paragraph_structure':len(paragraphs)>=2 or len(text)<450}
+         'paragraph_structure':len(paragraphs)>=2 or len(text)<450,
+         'complete_sentences':all(re.search(r'[.!?…][»”\"\)]*$',p) for p in paragraphs),
+         'balanced_quotes':text.count('«')==text.count('»')}
  passed=all(checks.values())
  return {'passed':passed,'reason':'ready' if passed else 'quality_threshold','checks':checks,
+         'review':{'reason':'Исправь замечания: '+', '.join(k for k,v in checks.items() if not v)+'. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки. Факты не меняй.'},
          'metrics':{'long_verbatim_fraction':round(copied,3),'source_count':len(sources),'paragraph_count':len(paragraphs)},
          'evidence':result,'source_count':len(sources)}
 

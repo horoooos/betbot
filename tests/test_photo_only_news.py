@@ -109,3 +109,21 @@ class PhotoFailureTests(unittest.TestCase):
         with patch.object(postimg,'_get',return_value=None), patch.object(postimg,'_card') as fallback:
             self.assertIsNone(postimg.image_for({'photo':'https://example.org/broken.jpg'},'новость'))
         fallback.assert_not_called()
+
+
+class QualityRegressionTests(unittest.TestCase):
+    def test_nonbreaking_spaces_do_not_hide_a_copied_article(self):
+        text='Команда одержала победу в решающей встрече турнира и продолжит подготовку на домашней базе.'
+        source={'id':'S1','title':'Команда победила в решающем матче','text':text.replace(' ','\u00a0')}
+        draft={'title':'Команда победила в решающем матче','text':text}
+        answer={'approved':True,'risks':[],'headline':['S1.0'],'paragraphs':[{'index':0,'evidence':['S1.1']}]}
+        result=newsroom.review(draft,[source],lambda _: (answer,True))
+        self.assertFalse(result['passed']);self.assertFalse(result['checks']['not_long_copy'])
+
+    def test_unclosed_quote_and_unfinished_paragraph_are_rejected(self):
+        text='«После напряжённой игры команда вернулась на базу, чтобы продолжить подготовку'
+        source={'id':'S1','title':'Команда готовится к следующему матчу','text':text+'.'}
+        draft={'title':source['title'],'text':text}
+        answer={'approved':True,'risks':[],'headline':['S1.0'],'paragraphs':[{'index':0,'evidence':['S1.1']}]}
+        result=newsroom.review(draft,[source],lambda _: (answer,True))
+        self.assertFalse(result['passed']);self.assertFalse(result['checks']['complete_sentences']);self.assertFalse(result['checks']['balanced_quotes'])
