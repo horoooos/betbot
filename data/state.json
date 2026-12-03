@@ -1693,7 +1693,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-03T19:10:50.208038+03:00",
+ "news_next": "2026-12-03T19:12:50.868816+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3485,7 +3485,7 @@
   "quote_matches": 359
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-03T19:08:50.208038+03:00",
+  "last_poll": "2026-12-03T19:10:50.868816+03:00",
   "cursor": "648",
   "posts": [
    {
@@ -10642,7 +10642,7 @@
   },
   "tennis|WTA|186914": {
    "reason": "no_real_odds",
-   "checked_at": "2026-12-03T16:01:15.444882+00:00",
+   "checked_at": "2026-12-03T16:11:09.420409+00:00",
    "kickoff": "2026-12-03T19:30:00+03:00",
    "sport": "tennis",
    "id": "186914",
@@ -90291,36 +90291,37 @@
   "usage_day": "2026-12-03",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 183,
+    "requests": 184,
     "tokens": 163985,
-    "rate_limited": 61
+    "rate_limited": 62
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 153,
+    "requests": 154,
     "tokens": 166215,
-    "rate_limited": 43
+    "rate_limited": 44
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 64,
+    "requests": 67,
     "tokens": 1459,
-    "rate_limited": 63
+    "rate_limited": 66
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 80,
+    "requests": 83,
     "tokens": 115553,
-    "rate_limited": 37
+    "rate_limited": 40
    },
    "local_cpu/Qwen2.5-1.5B-Q4_K_M": {
-    "requests": 113,
-    "tokens": 163888,
+    "requests": 121,
+    "tokens": 174868,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 429
+    "provider": "local_cpu",
+    "model": "Qwen2.5-1.5B-Q4_K_M",
+    "status": 200,
+    "tokens": 1730
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -90336,32 +90337,44 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-1.5B-Q4_K_M",
     "status": 200,
-    "tokens": 1632
+    "tokens": 594
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-1.5B-Q4_K_M",
+    "status": 200,
+    "tokens": 1469
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-1.5B-Q4_K_M",
+    "status": 200,
+    "tokens": 1873
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-1.5B-Q4_K_M",
+    "status": 200,
+    "tokens": 772
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-1.5B-Q4_K_M",
+    "status": 200,
+    "tokens": 1496
    }
   ],
   "checks": [
-   {
-    "id": "v-dota-2-ispravili-ryad-oshibok-i-izmenili-rabotu-spellblock",
-    "at": "2026-12-03T12:47:16.535194+00:00",
-    "status": "editor_rejected",
-    "title": "В Dota 2 исправили ряд ошибок и изменили работу Spellblock",
-    "review_reason": "В абзаце 4 (index 4) допущена фактическая ошибка: утверждается, что баг с нейтральными крипами, бегущими через всю карту, был «убран» (исправлен) в данном патче. Однако в исходнике (S1) прямо указано: «Баг с нейтралами, которые бегут через всю карту сначала пофиксили, а потом зачем-то вернули обратно». Это означает, что баг присутствует в текущей версии игры, а не был исправлен в описываемом обнов",
-    "scores": null
-   },
-   {
-    "id": "1w-team-vyigrala-u-team-falcons-v-tretei-stadii-pgl-major-singapore-2026",
-    "at": "2026-12-03T12:47:45.216390+00:00",
-    "status": "no_valid_draft",
-    "title": "1w Team выиграла у Team Falcons в третьей стадии PGL Major Singapore 2026"
-   },
-   {
-    "id": "betboom-team-ustupila-legacy-na-pgl-major-singapore-2026",
-    "at": "2026-12-03T12:48:18.357634+00:00",
-    "status": "paragraph_number_mismatch",
-    "title": "BETBOOM TEAM уступила Legacy на PGL Major Singapore 2026",
-    "review_reason": "",
-    "scores": null
-   },
    {
     "id": "1w-team-ili-navi-kto-pobedit-vo-vtorom-matche-podryad-na-dreamleague-s30",
     "at": "2026-12-03T12:57:41.615703+00:00",
@@ -90856,12 +90869,31 @@
     "at": "2026-12-03T16:09:55.406640+00:00",
     "status": "no_valid_draft",
     "title": "Chopper о выступлении 1w Team на мейджоре: «Дальше — больше!»"
+   },
+   {
+    "id": "1w-team-vyigrala-u-team-falcons-v-tretei-stadii-pgl-major-singapore-2026",
+    "at": "2026-12-03T16:11:44.026300+00:00",
+    "status": "no_valid_draft",
+    "title": "1w Team выиграла у Team Falcons в третьей стадии PGL Major Singapore 2026"
+   },
+   {
+    "id": "betboom-team-ustupila-legacy-na-pgl-major-singapore-2026",
+    "at": "2026-12-03T16:12:00.273541+00:00",
+    "status": "no_valid_draft",
+    "title": "BETBOOM TEAM уступила Legacy на PGL Major Singapore 2026"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/kobelev-o-krasnodare-v-komande-yavno-chto-to-slomalos-im-nuzhny-transfery-2482036/",
+    "at": "2026-12-03T16:14:15.788800+00:00",
+    "status": "unverifiable_evidence",
+    "title": "Кобелев — о «Краснодаре»: «В команде явно что-то сломалось — им нужны трансферы»",
+    "review_reason": "",
+    "scores": null
    }
   ],
   "deferred": {
    "0f156277e6f4357e07ac": "2026-12-03T19:12:44.459882+03:00",
    "6e030c6a9eb20b5583fb": "2026-12-03T19:12:44.459882+03:00",
-   "aad62e9cad5fef527ad2": "2026-12-03T19:08:50.592673+03:00",
    "8200a231295f8be29d8b": "2026-12-03T19:18:50.592673+03:00",
    "02f250ce27e0cbde5b45": "2026-12-03T19:18:50.592673+03:00",
    "a7305d343763504f9728": "2026-12-03T19:18:50.592673+03:00",
@@ -90878,7 +90910,13 @@
    "06ba94e46ce778d8077b": "2026-12-03T19:14:51.054569+03:00",
    "1f7a780db103201feacc": "2026-12-03T19:18:50.208038+03:00",
    "377885607b1449a2477a": "2026-12-03T19:18:50.208038+03:00",
-   "4c8049dbb04b6d117e4c": "2026-12-03T19:18:50.208038+03:00"
+   "4c8049dbb04b6d117e4c": "2026-12-03T19:18:50.208038+03:00",
+   "3be2856fb6f78a9d0eeb": "2026-12-03T19:20:50.868816+03:00",
+   "aad62e9cad5fef527ad2": "2026-12-03T19:20:50.868816+03:00",
+   "f814142f42795c3a0108": "2026-12-03T19:30:50.868816+03:00",
+   "0f6c82c0027883d8ddfa": "2026-12-03T19:30:50.868816+03:00",
+   "b1853b909cf779d2a7ef": "2026-12-03T19:30:50.868816+03:00",
+   "0805ebc125919bf33689": "2026-12-03T19:30:50.868816+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
