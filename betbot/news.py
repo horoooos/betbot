@@ -451,7 +451,6 @@ def run(state: dict, now: pd.Timestamp, brand: str) -> None:
             # остальное — продолжением сразу ответом на пост
             head, rest = _split(f"{emo} <b>{escape(news['title'])}</b>", body, TAGS[sport])
             caption = head
-            mp4 = None
             mid = telegram.send_photo(png, caption)
             if rest:
                 telegram.send(f"📖 <b>Продолжение</b>\n\n{rest}\n\n{TAGS[sport]}", reply_to=mid, silent=True)
@@ -468,10 +467,10 @@ def run(state: dict, now: pd.Timestamp, brand: str) -> None:
                 print(f"  ! Дзен-канал: новость не отправилась: {ex}")
             news_photos.remember(state,ph)
             newsroom.published(state,item,news,mid,{k:v for k,v in ph.items() if k!='bytes'},quality)
-            state["news_video"] = not state.get("news_video", True) if mp4 or not state.get("news_video", True) else True
+            state["news_video"] = False
             state["news_i"] = (i + shift + 1) % len(ORDER)
             state["news_next"] = (now + pd.Timedelta(minutes=random.randint(27, 33))).isoformat()  # каждые ~30 минут
             del seen[:-500]
-            print(f"Новость ({sport}, {'видео' if mp4 else 'картинка'}): {news['title']}")
+            print(f"Новость ({sport}, фотография): {news['title']}")
             return
     state["news_next"] = (now + pd.Timedelta(minutes=6)).isoformat()  # не вышло — пробуем снова через несколько минут

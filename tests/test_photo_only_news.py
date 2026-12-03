@@ -35,6 +35,16 @@ class PhotoOnlyPolicyTests(unittest.TestCase):
 
 
 class RichNewsTests(unittest.TestCase):
+    def test_evidence_ids_resolve_to_exact_original_fragments(self):
+        source={'id':'S1','title':'Команда победила в матче со счётом 2:1',
+                'text':'Команда победила соперника со счётом 2:1. Затем футболисты отправились отдыхать после напряжённого матча.'}
+        draft={'title':'Команда выиграла встречу со счётом 2:1','text':'Команда выиграла у соперника со счётом 2:1.'}
+        answer={'approved':True,'risks':[],'headline':['S1.0'],'paragraphs':[{'index':0,'evidence':['S1.1']}]}
+        result=newsroom.review(draft,[source],lambda _: (answer,True))
+        self.assertTrue(result['passed'])
+        self.assertEqual(result['evidence']['paragraphs'][0]['evidence'][0]['quote'],'Команда победила соперника со счётом 2:1.')
+        answer['paragraphs'][0]['evidence']=['S1.missing']
+        self.assertEqual(newsroom.review(draft,[source],lambda _: (answer,True))['reason'],'unverifiable_evidence')
     def test_writer_joins_all_structured_paragraphs(self):
         parts=['Команда сообщила о продлении соглашения с главным тренером после обсуждения итогов сезона.',
                'Наставник продолжит работу с молодыми футболистами и проведёт подготовку на домашней базе.',
