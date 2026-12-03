@@ -1693,7 +1693,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-03T19:06:51.054569+03:00",
+ "news_next": "2026-12-03T19:10:50.208038+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3485,7 +3485,7 @@
   "quote_matches": 359
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-03T19:06:50.365574+03:00",
+  "last_poll": "2026-12-03T19:08:50.208038+03:00",
   "cursor": "648",
   "posts": [
    {
@@ -90291,62 +90291,55 @@
   "usage_day": "2026-12-03",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 181,
-    "tokens": 162583,
-    "rate_limited": 60
+    "requests": 183,
+    "tokens": 163985,
+    "rate_limited": 61
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 151,
-    "tokens": 164833,
-    "rate_limited": 42
+    "requests": 153,
+    "tokens": 166215,
+    "rate_limited": 43
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 63,
+    "requests": 64,
     "tokens": 1459,
-    "rate_limited": 62
+    "rate_limited": 63
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 79,
+    "requests": 80,
     "tokens": 115553,
-    "rate_limited": 36
+    "rate_limited": 37
    },
    "local_cpu/Qwen2.5-1.5B-Q4_K_M": {
-    "requests": 112,
-    "tokens": 162256,
+    "requests": 113,
+    "tokens": 163888,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
     "provider": "local_cpu",
     "model": "Qwen2.5-1.5B-Q4_K_M",
     "status": 200,
-    "tokens": 1552
+    "tokens": 1632
    }
   ],
   "checks": [
-   {
-    "id": "tn1r-posle-pobedy-nad-nemiga-na-meidzhore-mezhdu-pervoi-i-vtoroi-pereryvchik",
-    "at": "2026-12-03T12:41:57.043561+00:00",
-    "status": "editor_rejected",
-    "title": "TN1R после победы над Nemiga на мейджоре: «\"Между первой и второй — перерывчик небольшой\"»",
-    "review_reason": "Цитата в теле материала не воспроизведена дословно: в источнике используется запятая и раздельное написание «не большой», в материале — тире и слитное «небольшой». Это нарушает требование дословности для прямых цитат.",
-    "scores": null
-   },
-   {
-    "id": "mouz-oderzhala-pervuyu-pobedu-na-pgl-major-singapore-2026-obygrav-100-thieves",
-    "at": "2026-12-03T12:42:03.971995+00:00",
-    "status": "no_valid_draft",
-    "title": "MOUZ одержала первую победу на PGL Major Singapore 2026, обыграв 100 Thieves"
-   },
-   {
-    "id": "chto-my-znayem-o-blob-vozmozhnom-novom-geroye-dota-2",
-    "at": "2026-12-03T12:44:35.319144+00:00",
-    "status": "editor_rejected",
-    "title": "Что мы знаем о Bex (Blob) — новом герое Dota 2?",
-    "review_reason": "В заголовке и первом абзаце утверждается, что датамайнеры «подтвердили» или данные «указывают на скорый релиз» нового героя. Исходник (S1) содержит лишь предположения и теории: «возможно, новый персонаж все-таки скоро выйдет», «мы предполагали, что под именем Blob скрывается именно Bex», «вероятно, придется ждать Bex уже в 2027-м». Факт о том, что Bex станет героем, не является установленным факто",
-    "scores": null
-   },
    {
     "id": "v-dota-2-ispravili-ryad-oshibok-i-izmenili-rabotu-spellblock",
     "at": "2026-12-03T12:47:16.535194+00:00",
@@ -90845,14 +90838,29 @@
     "at": "2026-12-03T16:06:33.576287+00:00",
     "status": "no_valid_draft",
     "title": "Natus Vincere оказались слабее FURIA Esports на третьем этапе PGL Major Singapore 2026"
+   },
+   {
+    "id": "team-vitality-spravilas-s-astralis-na-pgl-major-singapore-2026",
+    "at": "2026-12-03T16:09:29.873258+00:00",
+    "status": "no_valid_draft",
+    "title": "Team Vitality справилась с Astralis на PGL Major Singapore 2026"
+   },
+   {
+    "id": "team-spirit-vyigrala-u-team-nemesis-na-dreamleague-season-30",
+    "at": "2026-12-03T16:09:35.875994+00:00",
+    "status": "no_valid_draft",
+    "title": "Team Spirit выиграла у Team Nemesis на DreamLeague Season 30"
+   },
+   {
+    "id": "chopper-o-vystuplenii-1w-team-na-meidzhore-dalshe-bolshe",
+    "at": "2026-12-03T16:09:55.406640+00:00",
+    "status": "no_valid_draft",
+    "title": "Chopper о выступлении 1w Team на мейджоре: «Дальше — больше!»"
    }
   ],
   "deferred": {
    "0f156277e6f4357e07ac": "2026-12-03T19:12:44.459882+03:00",
    "6e030c6a9eb20b5583fb": "2026-12-03T19:12:44.459882+03:00",
-   "377885607b1449a2477a": "2026-12-03T19:06:50.383570+03:00",
-   "4c8049dbb04b6d117e4c": "2026-12-03T19:06:50.383570+03:00",
-   "3be2856fb6f78a9d0eeb": "2026-12-03T19:06:50.383570+03:00",
    "aad62e9cad5fef527ad2": "2026-12-03T19:08:50.592673+03:00",
    "8200a231295f8be29d8b": "2026-12-03T19:18:50.592673+03:00",
    "02f250ce27e0cbde5b45": "2026-12-03T19:18:50.592673+03:00",
@@ -90867,7 +90875,10 @@
    "81964ad8585388168dc7": "2026-12-03T19:20:50.707995+03:00",
    "1a9c8b393f37f6413999": "2026-12-03T19:14:51.054569+03:00",
    "5d398647479e82ac0137": "2026-12-03T19:14:51.054569+03:00",
-   "06ba94e46ce778d8077b": "2026-12-03T19:14:51.054569+03:00"
+   "06ba94e46ce778d8077b": "2026-12-03T19:14:51.054569+03:00",
+   "1f7a780db103201feacc": "2026-12-03T19:18:50.208038+03:00",
+   "377885607b1449a2477a": "2026-12-03T19:18:50.208038+03:00",
+   "4c8049dbb04b6d117e4c": "2026-12-03T19:18:50.208038+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
