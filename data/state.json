@@ -1685,7 +1685,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-03T22:54:36.264611+03:00",
+ "news_next": "2026-12-03T22:56:36.347653+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3482,7 +3482,7 @@
   "quote_matches": 364
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-03T22:52:36.264611+03:00",
+  "last_poll": "2026-12-03T22:54:36.347653+03:00",
   "cursor": "650",
   "posts": [
    {
@@ -11869,8 +11869,8 @@
   },
   "tennis|WTA|186857": {
    "reason": "no_real_odds",
-   "checked_at": "2026-12-03T19:43:02.278408+00:00",
-   "kickoff": "2026-12-03T22:50:00+03:00",
+   "checked_at": "2026-12-03T19:55:02.512800+00:00",
+   "kickoff": "2026-12-03T23:00:00+03:00",
    "sport": "tennis",
    "id": "186857",
    "home": "Эльза Жакмо",
@@ -91521,32 +91521,43 @@
   "usage_day": "2026-12-03",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 264,
-    "tokens": 193791,
-    "rate_limited": 118
+    "requests": 266,
+    "tokens": 195194,
+    "rate_limited": 119
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 226,
+    "requests": 227,
     "tokens": 198559,
-    "rate_limited": 91
+    "rate_limited": 92
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 128,
+    "requests": 129,
     "tokens": 1459,
-    "rate_limited": 127
+    "rate_limited": 128
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 144,
+    "requests": 145,
     "tokens": 115553,
-    "rate_limited": 101
+    "rate_limited": 102
    },
    "local_cpu/Qwen2.5-1.5B-Q4_K_M": {
-    "requests": 289,
-    "tokens": 419728,
+    "requests": 292,
+    "tokens": 423133,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1403
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
@@ -91566,16 +91577,22 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-1.5B-Q4_K_M",
     "status": 200,
-    "tokens": 1555
+    "tokens": 710
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-1.5B-Q4_K_M",
+    "status": 200,
+    "tokens": 1112
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-1.5B-Q4_K_M",
+    "status": 200,
+    "tokens": 1583
    }
   ],
   "checks": [
-   {
-    "id": "natus-vincere-okazalis-slabeye-furia-esports-na-tretem-yetape-pgl-major",
-    "at": "2026-12-03T17:08:17.482768+00:00",
-    "status": "no_valid_draft",
-    "title": "Natus Vincere оказались слабее FURIA Esports на третьем этапе PGL Major Singapore 2026"
-   },
    {
     "id": "aurora-gaming-proigrala-ninjas-in-pyjamas-na-pgl-major-singapore-2026",
     "at": "2026-12-03T17:11:54.904225+00:00",
@@ -92083,15 +92100,21 @@
     "at": "2026-12-03T19:53:34.348619+00:00",
     "status": "no_valid_draft",
     "title": "Natus Vincere оказались слабее FURIA Esports на третьем этапе PGL Major Singapore 2026"
+   },
+   {
+    "id": "team-spirit-protiv-fut-esports-i-1w-team-protiv-furia-opredelilis-pary-v",
+    "at": "2026-12-03T19:55:51.100795+00:00",
+    "status": "unverifiable_evidence",
+    "title": "Team Spirit против FUT Esports и 1w Team против FURIA — определились пары в матчах за выход в плей-офф PGL Major Singapore 2026",
+    "review_reason": "",
+    "scores": null
    }
   ],
   "deferred": {
    "be848e4e45b096e28c30": "2026-12-03T22:54:36.587806+03:00",
    "fab5481df7900785ae48": "2026-12-03T22:54:36.587806+03:00",
    "0ba144ff3450c87f56fc": "2026-12-03T22:54:36.587806+03:00",
-   "1a9c8b393f37f6413999": "2026-12-03T22:52:36.718988+03:00",
    "36d3bebd3a8eb719fa3f": "2026-12-03T23:02:36.718988+03:00",
-   "7491b58076e6c5cd8fd0": "2026-12-03T22:52:36.718988+03:00",
    "6c4bf513b96cc8c6af6e": "2026-12-03T23:02:36.718988+03:00",
    "414365bdabcc1f2f1c0a": "2026-12-03T23:02:36.718988+03:00",
    "c31b8b12849037563ba0": "2026-12-03T23:02:36.718988+03:00",
@@ -92103,7 +92126,13 @@
    "c46d453fc6389d900589": "2026-12-03T23:12:36.264611+03:00",
    "64c86b524ff31e2b9bf2": "2026-12-03T23:12:36.264611+03:00",
    "8200a231295f8be29d8b": "2026-12-03T23:12:36.264611+03:00",
-   "02f250ce27e0cbde5b45": "2026-12-03T23:12:36.264611+03:00"
+   "02f250ce27e0cbde5b45": "2026-12-03T23:12:36.264611+03:00",
+   "1a9c8b393f37f6413999": "2026-12-03T23:14:36.347653+03:00",
+   "c7c5d4645c7bc305f1bc": "2026-12-03T23:14:36.347653+03:00",
+   "fc98fd3275999d5ec969": "2026-12-03T23:14:36.347653+03:00",
+   "d89f0d145e828369bcd8": "2026-12-03T23:14:36.347653+03:00",
+   "730f019f6342404f7202": "2026-12-03T23:14:36.347653+03:00",
+   "401b41066c7ace82f66b": "2026-12-03T23:14:36.347653+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
