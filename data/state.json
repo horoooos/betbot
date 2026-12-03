@@ -1685,7 +1685,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-03T23:37:58.568958+03:00",
+ "news_next": "2026-12-03T23:44:37.847474+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3462,11 +3462,11 @@
    }
   },
   "source": {
-   "last_success": "2026-12-03T20:18:33.976082+00:00",
-   "parsed": 340,
-   "added": 94,
-   "discovered_matches": 25,
-   "pages": 16,
+   "last_success": "2026-12-03T20:38:37.847474+00:00",
+   "parsed": 344,
+   "added": 78,
+   "discovered_matches": 28,
+   "pages": 18,
    "errors": [],
    "parsed_by_sport": {
     "soccer": 50,
@@ -3478,13 +3478,13 @@
    }
   },
   "error": null,
-  "tips": 30583,
+  "tips": 30606,
   "snapshots": 706,
-  "unmapped_markets": 46356,
-  "quote_matches": 364
+  "unmapped_markets": 46411,
+  "quote_matches": 365
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-03T23:36:37.071638+03:00",
+  "last_poll": "2026-12-03T23:38:37.847474+03:00",
   "cursor": "650",
   "posts": [
    {
@@ -91523,24 +91523,24 @@
   "usage_day": "2026-12-03",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 278,
-    "tokens": 197962,
-    "rate_limited": 129
+    "requests": 281,
+    "tokens": 199273,
+    "rate_limited": 131
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 240,
-    "tokens": 201561,
-    "rate_limited": 102
+    "requests": 243,
+    "tokens": 203026,
+    "rate_limited": 104
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 139,
+    "requests": 142,
     "tokens": 1459,
-    "rate_limited": 138
+    "rate_limited": 141
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 155,
+    "requests": 158,
     "tokens": 115553,
-    "rate_limited": 112
+    "rate_limited": 115
    },
    "local_cpu/Qwen2.5-1.5B-Q4_K_M": {
     "requests": 323,
@@ -91548,34 +91548,35 @@
     "rate_limited": 0
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 2,
-    "tokens": 3552,
+    "requests": 7,
+    "tokens": 10153,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1919
+    "tokens": 1570
    }
   ],
   "checks": [
-   {
-    "id": "chopper-o-vystuplenii-1w-team-na-meidzhore-dalshe-bolshe",
-    "at": "2026-12-03T17:36:23.581047+00:00",
-    "status": "no_valid_draft",
-    "title": "Chopper о выступлении 1w Team на мейджоре: «Дальше — больше!»"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/kobelev-o-krasnodare-v-komande-yavno-chto-to-slomalos-im-nuzhny-transfery-2482036/",
-    "at": "2026-12-03T17:39:53.422773+00:00",
-    "status": "editor_rejected",
-    "title": "Кобелев — о «Краснодаре»: «В команде явно что-то сломалось — им нужны трансферы»",
-    "review_reason": "",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/eschenko-prizval-igrokov-spartaka-vygryzat-pobedy-radi-borby-za-chempionstvo-2481982/",
     "at": "2026-12-03T17:41:33.021200+00:00",
@@ -92083,6 +92084,18 @@
     "at": "2026-12-03T20:34:06.027064+00:00",
     "status": "no_valid_draft",
     "title": "YEKINDAR о матче против NAVI на мейджоре: «На Inferno были просто невероятные качели, обе команды выдавали безумные раунды»"
+   },
+   {
+    "id": "g2-esports-zakryla-molodezhnyi-sostav-po-cs2-iz-za-nizkikh-prodazh-stikerov",
+    "at": "2026-12-03T20:41:50.897308+00:00",
+    "status": "photo_unavailable",
+    "title": "G2 Esports закрыла молодежный состав по CS2 из-за низких продаж стикеров"
+   },
+   {
+    "id": "aurora-gaming-proigrala-ninjas-in-pyjamas-na-pgl-major-singapore-2026",
+    "at": "2026-12-03T20:42:21.030147+00:00",
+    "status": "no_valid_draft",
+    "title": "Aurora Gaming проиграла Ninjas in Pyjamas на PGL Major Singapore 2026"
    }
   ],
   "deferred": {
@@ -92103,9 +92116,6 @@
    "8fa5389e518b71b361a5": "2026-12-03T23:44:34.788724+03:00",
    "0c5ca48055bec6ed0aab": "2026-12-03T23:44:34.788724+03:00",
    "a27a14fcd03f1e2f3a89": "2026-12-03T23:44:34.788724+03:00",
-   "0f156277e6f4357e07ac": "2026-12-03T23:37:46.515121+03:00",
-   "02f320072204f92cc4d1": "2026-12-03T23:37:46.515121+03:00",
-   "93b7a49b5e63f035bdf7": "2026-12-03T23:37:46.515121+03:00",
    "36d3bebd3a8eb719fa3f": "2026-12-03T23:49:58.299464+03:00",
    "be848e4e45b096e28c30": "2026-12-03T23:49:58.299464+03:00",
    "f28752abf44f20be189b": "2026-12-03T23:49:58.299464+03:00",
@@ -92113,7 +92123,10 @@
    "414365bdabcc1f2f1c0a": "2026-12-03T23:49:58.299464+03:00",
    "c31b8b12849037563ba0": "2026-12-03T23:49:58.299464+03:00",
    "6941c5b4eee9a482927f": "2026-12-03T23:41:58.568958+03:00",
-   "5d398647479e82ac0137": "2026-12-03T23:41:58.568958+03:00"
+   "5d398647479e82ac0137": "2026-12-03T23:41:58.568958+03:00",
+   "02f320072204f92cc4d1": "2026-12-03T23:58:37.847474+03:00",
+   "93b7a49b5e63f035bdf7": "2026-12-03T23:48:37.847474+03:00",
+   "68371ef308f1a2b49ef8": "2026-12-03T23:58:37.847474+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
