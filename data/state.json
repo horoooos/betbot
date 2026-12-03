@@ -1693,7 +1693,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-03T14:57:26.955012+03:00",
+ "news_next": "2026-12-03T15:00:42.777237+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3477,7 +3477,7 @@
   "quote_matches": 356
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-03T14:56:42.737370+03:00",
+  "last_poll": "2026-12-03T14:58:42.777237+03:00",
   "cursor": "644",
   "posts": [
    {
@@ -89257,28 +89257,28 @@
   "usage_day": "2026-12-03",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 93,
-    "tokens": 98971,
-    "rate_limited": 16
+    "requests": 98,
+    "tokens": 104855,
+    "rate_limited": 18
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 84,
-    "tokens": 126897,
-    "rate_limited": 4
+    "requests": 90,
+    "tokens": 132352,
+    "rate_limited": 6
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 4,
+    "requests": 7,
     "tokens": 0,
-    "rate_limited": 4
+    "rate_limited": 7
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 5,
-    "tokens": 11314,
+    "requests": 11,
+    "tokens": 27600,
     "rate_limited": 1
    },
    "local_cpu/Qwen2.5-1.5B-Q4_K_M": {
-    "requests": 1,
-    "tokens": 1646,
+    "requests": 2,
+    "tokens": 3116,
     "rate_limited": 0
    }
   },
@@ -89286,12 +89286,25 @@
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
-    "status": 429
+    "status": 200,
+    "tokens": 1449
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 707
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 3728
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -89302,34 +89315,38 @@
     "provider": "OPENROUTER_KEY",
     "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 200,
-    "tokens": 2845
+    "tokens": 3199
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 690
+    "status": 429
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 200,
-    "tokens": 1639
+    "tokens": 2383
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 200,
+    "tokens": 2099
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 200,
+    "tokens": 2805
    }
   ],
   "checks": [
-   {
-    "id": "team-vitality-debyutirovala-na-pgl-major-singapore-2026-s-porazheniya-ot-g2",
-    "at": "2026-12-02T18:08:50.400216+00:00",
-    "status": "no_valid_draft",
-    "title": "Team Vitality дебютировала на PGL Major Singapore 2026 с поражения от G2 Esports"
-   },
-   {
-    "id": "1w-team-okazalas-silneye-aurora-gaming-na-pgl-major-singapore-2026",
-    "at": "2026-12-02T18:09:09.941288+00:00",
-    "status": "no_valid_draft",
-    "title": "1w Team оказалась сильнее Aurora Gaming на PGL Major Singapore 2026"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/yakovlev-o-matche-spartaka-s-dinamo-motivaciya-budet-maksimalnaya-2481645/",
     "at": "2026-12-02T18:11:05.405010+00:00",
@@ -89852,14 +89869,31 @@
     "status": "published",
     "title": "Gizmy о поражении от MOUZ на мейджоре: «Возможно, результат был бы другим, если бы мы забрали лёгкие раунды на Dust2»",
     "message_id": 10881
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/vratar-volkov-zayavil-chto-rodina-hochet-vyyti-iz-zony-stykovyh-matchey-do-konca-goda-2481937/",
+    "at": "2026-12-03T12:02:07.593262+00:00",
+    "status": "editor_rejected",
+    "title": "Вратарь «Родины» Волков: «Хотим выйти из зоны стыков. Мы не на том месте, где должны быть»",
+    "review_reason": "В тексте присутствует орфографическая ошибка: слово «матчем» написано как «матчем». Кроме того, в первом абзаце тела используется слово «настройке», которое в данном контексте некорректно; правильно «настрое». Ошибки в русском языке делают материал неприемлемым.",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/alba-rasskazal-o-podgotovke-rodiny-k-matchu-s-cska-2481935/",
+    "at": "2026-12-03T12:04:33.850854+00:00",
+    "status": "paragraph_number_mismatch",
+    "title": "Тренер «Родины» Альба — о матче с ЦСКА: «Знаем, что будет тяжело»",
+    "review_reason": "",
+    "scores": null
    }
   ],
   "deferred": {
-   "df9aff918ff2b7da4191": "2026-12-03T14:44:26.955012+03:00",
-   "06f2dc3dcdf70dff7f57": "2026-12-03T14:44:26.955012+03:00",
-   "04b5f1652e648aaf0ef5": "2026-12-03T14:44:26.955012+03:00",
-   "e463c2572a7ba3949bc0": "2026-12-03T14:44:26.955012+03:00",
-   "3cb80e548a30f6a801d8": "2026-12-03T14:44:26.955012+03:00"
+   "5d81d50bbc5abf0de2b9": "2026-12-03T15:18:42.777237+03:00",
+   "71ecf7bf53c47a687952": "2026-12-03T15:18:42.777237+03:00",
+   "14af94e1e3cdf9559108": "2026-12-03T15:18:42.777237+03:00",
+   "9b235608a694634948b1": "2026-12-03T15:18:42.777237+03:00",
+   "233f4771dc351b92a2c4": "2026-12-03T15:18:42.777237+03:00",
+   "ec82fd9b7f852bb99373": "2026-12-03T15:18:42.777237+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
