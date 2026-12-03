@@ -1546,7 +1546,7 @@
  "value_day": "2026-12-03",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-03",
- "site_stamp": "1697|10914|2026-12-04 00|6|1373d7284e8c8882",
+ "site_stamp": "1697|10916|2026-12-04 00|6|858b6441114c309c",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1685,7 +1685,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-04T00:23:39.495641+03:00",
+ "news_next": "2026-12-04T00:25:49.856556+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -1716,7 +1716,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 10914,
+ "dz_last": 10916,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -3486,7 +3486,7 @@
   "quote_matches": 368
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-04T00:21:39.495641+03:00",
+  "last_poll": "2026-12-04T00:23:49.856556+03:00",
   "cursor": "650",
   "posts": [
    {
@@ -11903,19 +11903,20 @@
    "estimated": false
   },
   "football|PAR|401888642": {
-   "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-03T21:12:05.787615+00:00",
+   "reason": "published",
+   "checked_at": "2026-12-03T21:24:40.145492+00:00",
    "kickoff": "2026-12-04T01:00:00+03:00",
    "sport": "football",
    "id": "401888642",
    "home": "Рубио Нью",
    "away": "Cerro Porteño",
-   "priced_markets": 7,
-   "market": "П2 и ТБ 1.5",
-   "probability": 0.5228,
-   "odds": 1.78,
-   "edge": -0.06942,
-   "estimated": true
+   "market": "П2",
+   "strategy": "external_trial",
+   "source_count": 2,
+   "probability": 0.6209,
+   "odds": 1.49,
+   "edge": -0.07486,
+   "estimated": false
   }
  },
  "source_trial": {
@@ -40121,6 +40122,49 @@
        "published_at": "2026-12-03T10:13:00+00:00",
        "observed_at": "2026-12-03T10:22:27.038762+00:00",
        "odds": 1.63,
+       "price_kind": "author_recorded"
+      }
+     ]
+    }
+   },
+   "football|PAR|401888642": {
+    "status": "open",
+    "id": "401888642",
+    "sport": "football",
+    "div": "PAR",
+    "kickoff": "2026-12-04T01:00:00+03:00",
+    "published_at": "2026-12-03T21:24:36.519233+00:00",
+    "msg_id": 10915,
+    "tip": {
+     "key": "A",
+     "label": "П2",
+     "p": 0.6209,
+     "odds": 1.49,
+     "est": false,
+     "stake": 0.5,
+     "strategy": "external_trial",
+     "selection_mode": "external_fallback",
+     "trial_expires_at": null,
+     "probability_origin": "baseline_model",
+     "model_edge": -0.07491,
+     "source_count": 2,
+     "source_refs": [
+      {
+       "author": "/predictors/valek-valek",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/04-12-2026-rubio-nu-cerro-porteno",
+       "published_at": "2026-12-02T20:35:00+00:00",
+       "observed_at": "2026-12-03T20:59:43.821641+00:00",
+       "odds": 1.48,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/lecha-baisarov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/04-12-2026-rubio-nu-cerro-porteno",
+       "published_at": "2026-12-03T21:15:00+00:00",
+       "observed_at": "2026-12-03T21:21:39.495641+00:00",
+       "odds": 1.44,
        "price_kind": "author_recorded"
       }
      ]
@@ -91765,13 +91809,13 @@
   "usage_day": "2026-12-04",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 4,
+    "requests": 5,
     "tokens": 3427,
-    "rate_limited": 1
+    "rate_limited": 2
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 4,
-    "tokens": 3811,
+    "requests": 5,
+    "tokens": 5375,
     "rate_limited": 1
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -91792,19 +91836,18 @@
   },
   "last_ai_events": [
    {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1571
+    "tokens": 1564
    }
   ],
   "checks": [
-   {
-    "id": "yekindar-o-matche-protiv-navi-na-meidzhore-na-inferno-byli-prosto-neveroyatnyye",
-    "at": "2026-12-03T17:47:20.681140+00:00",
-    "status": "no_valid_draft",
-    "title": "YEKINDAR о матче против NAVI на мейджоре: «На Inferno были просто невероятные качели, обе команды выдавали безумные раунды»"
-   },
    {
     "id": "chopper-o-vystuplenii-1w-team-na-meidzhore-dalshe-bolshe",
     "at": "2026-12-03T17:47:38.817436+00:00",
@@ -92317,6 +92360,12 @@
     "at": "2026-12-03T21:23:40.749016+00:00",
     "status": "no_valid_draft",
     "title": "Aurora Gaming проиграла Ninjas in Pyjamas на PGL Major Singapore 2026"
+   },
+   {
+    "id": "team-spirit-protiv-fut-esports-i-1w-team-protiv-furia-opredelilis-pary-v",
+    "at": "2026-12-03T21:25:31.691563+00:00",
+    "status": "no_valid_draft",
+    "title": "Team Spirit против FUT Esports и 1w Team против FURIA — определились пары в матчах за выход в плей-офф PGL Major Singapore 2026"
    }
   ],
   "deferred": {
@@ -92325,7 +92374,13 @@
    "c31b8b12849037563ba0": "2026-12-04T00:41:39.495641+03:00",
    "6941c5b4eee9a482927f": "2026-12-04T00:31:39.495641+03:00",
    "02f320072204f92cc4d1": "2026-12-04T00:41:39.495641+03:00",
-   "93b7a49b5e63f035bdf7": "2026-12-04T00:31:39.495641+03:00"
+   "93b7a49b5e63f035bdf7": "2026-12-04T00:31:39.495641+03:00",
+   "1a9c8b393f37f6413999": "2026-12-04T00:33:49.856556+03:00",
+   "fc98fd3275999d5ec969": "2026-12-04T00:43:49.856556+03:00",
+   "68371ef308f1a2b49ef8": "2026-12-04T00:43:49.856556+03:00",
+   "a75987be87fab8cc834d": "2026-12-04T00:43:49.856556+03:00",
+   "b3f6676c78160f146cf3": "2026-12-04T00:43:49.856556+03:00",
+   "d89f0d145e828369bcd8": "2026-12-04T00:43:49.856556+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
