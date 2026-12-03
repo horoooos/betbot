@@ -1546,7 +1546,7 @@
  "value_day": "2026-12-03",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-03",
- "site_stamp": "1697|10898|2026-12-03 21|6|67c7bbc0ca5236f1",
+ "site_stamp": "1697|10902|2026-12-03 21|6|09f736cf36793aa0",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1716,7 +1716,7 @@
  "push_watch": {},
  "news_video": true,
  "vk_last": 5728,
- "dz_last": 10898,
+ "dz_last": 10902,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -3481,7 +3481,7 @@
   "quote_matches": 364
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-03T21:56:05.556274+03:00",
+  "last_poll": "2026-12-03T21:58:05.284537+03:00",
   "cursor": "650",
   "posts": [
    {
@@ -4485,36 +4485,6 @@
   }
  },
  "forecast_decisions": {
-  "football|E2|401880725": {
-   "reason": "no_qualified_real_market",
-   "checked_at": "2026-11-28T12:21:19.842768+00:00",
-   "kickoff": "2026-11-28T15:30:00+03:00",
-   "sport": "football",
-   "id": "401880725",
-   "home": "Милтон Кинс Донс",
-   "away": "Ноттс Каунти",
-   "priced_markets": 6,
-   "market": "Обе забьют — да",
-   "probability": 0.5707,
-   "odds": 1.63,
-   "edge": -0.06976,
-   "estimated": true
-  },
-  "football|E2|401880724": {
-   "reason": "no_qualified_real_market",
-   "checked_at": "2026-11-28T12:21:20.252041+00:00",
-   "kickoff": "2026-11-28T15:30:00+03:00",
-   "sport": "football",
-   "id": "401880724",
-   "home": "Питерборо",
-   "away": "Кембридж Юнайтед",
-   "priced_markets": 5,
-   "market": "Обе забьют — да",
-   "probability": 0.6243,
-   "odds": 1.49,
-   "edge": -0.06979,
-   "estimated": true
-  },
   "football|E3|401881252": {
    "reason": "no_qualified_real_market",
    "checked_at": "2026-11-28T12:21:20.657996+00:00",
@@ -11909,6 +11879,38 @@
    "odds": 1.75,
    "edge": -0.06848,
    "estimated": true
+  },
+  "football|E0|401878749": {
+   "reason": "published",
+   "checked_at": "2026-12-03T18:58:42.605538+00:00",
+   "kickoff": "2026-12-03T23:00:00+03:00",
+   "sport": "football",
+   "id": "401878749",
+   "home": "Тоттенхэм",
+   "away": "Фулхэм",
+   "market": "П1",
+   "strategy": "external_trial",
+   "source_count": 68,
+   "probability": 0.5457,
+   "odds": 1.71,
+   "edge": -0.06685,
+   "estimated": false
+  },
+  "football|CIT|401912261": {
+   "reason": "published",
+   "checked_at": "2026-12-03T18:58:53.831200+00:00",
+   "kickoff": "2026-12-03T23:00:00+03:00",
+   "sport": "football",
+   "id": "401912261",
+   "home": "Ювентус",
+   "away": "Сассуоло",
+   "market": "ТМ 3.5",
+   "strategy": "external_trial",
+   "source_count": 4,
+   "probability": 0.5734,
+   "odds": 1.62,
+   "edge": -0.07109,
+   "estimated": false
   }
  },
  "source_trial": {
@@ -39420,6 +39422,704 @@
     "settled_at": "2026-12-03T16:47:42.433298+00:00",
     "hit": true,
     "profit_pct": 0.455
+   },
+   "football|E0|401878749": {
+    "status": "open",
+    "id": "401878749",
+    "sport": "football",
+    "div": "E0",
+    "kickoff": "2026-12-03T23:00:00+03:00",
+    "published_at": "2026-12-03T18:58:38.910651+00:00",
+    "msg_id": 10899,
+    "tip": {
+     "key": "H",
+     "label": "П1",
+     "p": 0.5457,
+     "odds": 1.71,
+     "est": false,
+     "stake": 0.5,
+     "strategy": "external_trial",
+     "selection_mode": "external_fallback",
+     "trial_expires_at": null,
+     "probability_origin": "baseline_model",
+     "model_edge": -0.0669,
+     "source_count": 68,
+     "source_refs": [
+      {
+       "author": "/predictors/alan-sirer",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-02T09:43:00+00:00",
+       "observed_at": "2026-12-03T01:17:14.470310+00:00",
+       "odds": 1.77,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/maks-volman-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-02T16:05:00+00:00",
+       "observed_at": "2026-12-02T16:10:26.861735+00:00",
+       "odds": 1.77,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/nikita-subin",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-02T16:08:00+00:00",
+       "observed_at": "2026-12-02T16:10:26.861735+00:00",
+       "odds": 1.77,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/easy-street",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-02T17:08:00+00:00",
+       "observed_at": "2026-12-02T17:13:45.701910+00:00",
+       "odds": 1.77,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/sergei-kravcenko-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-02T17:28:00+00:00",
+       "observed_at": "2026-12-02T17:35:04.064788+00:00",
+       "odds": 1.77,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksandr-taktasev",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-02T19:34:00+00:00",
+       "observed_at": "2026-12-02T19:41:43.329110+00:00",
+       "odds": 1.77,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/devin-buker-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-02T19:59:00+00:00",
+       "observed_at": "2026-12-02T20:03:43.156226+00:00",
+       "odds": 1.77,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/ayder-resutov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-02T20:14:00+00:00",
+       "observed_at": "2026-12-02T20:24:59.146193+00:00",
+       "odds": 1.77,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/germankohno",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-02T20:35:00+00:00",
+       "observed_at": "2026-12-02T20:46:38.032770+00:00",
+       "odds": 1.77,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/dmitry-fedotov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-02T20:35:00+00:00",
+       "observed_at": "2026-12-02T20:46:38.032770+00:00",
+       "odds": 1.77,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/lecha-baisarov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-02T21:23:00+00:00",
+       "observed_at": "2026-12-02T21:27:14.983942+00:00",
+       "odds": 1.77,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksandr-nichaev-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-02T21:23:00+00:00",
+       "observed_at": "2026-12-02T21:27:14.983942+00:00",
+       "odds": 1.77,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/ameliya-mixailova",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-02T22:31:00+00:00",
+       "observed_at": "2026-12-02T22:51:14.911657+00:00",
+       "odds": 1.77,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksandr-tkacenko-5",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-02T22:38:00+00:00",
+       "observed_at": "2026-12-02T22:51:14.911657+00:00",
+       "odds": 1.77,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/nikolay-mantyshev",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-02T22:42:00+00:00",
+       "observed_at": "2026-12-02T22:51:14.911657+00:00",
+       "odds": 1.77,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/bender-ostap",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-02T23:30:00+00:00",
+       "observed_at": "2026-12-02T23:35:14.273521+00:00",
+       "odds": 1.77,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/deniska-rediska",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-02T23:33:00+00:00",
+       "observed_at": "2026-12-02T23:35:14.273521+00:00",
+       "odds": 1.77,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/platon-mokhov-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-03T00:41:00+00:00",
+       "observed_at": "2026-12-03T00:57:14.390664+00:00",
+       "odds": 1.77,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/ruslan-babaev-5",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-03T00:52:00+00:00",
+       "observed_at": "2026-12-03T00:57:14.390664+00:00",
+       "odds": 1.77,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/antoxa-fart",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-03T01:39:00+00:00",
+       "observed_at": "2026-12-03T01:58:59.636236+00:00",
+       "odds": 1.77,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksandr-vanturin-7",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-03T01:42:00+00:00",
+       "observed_at": "2026-12-03T01:58:59.636236+00:00",
+       "odds": 1.77,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/denis-oleynik",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-03T01:46:00+00:00",
+       "observed_at": "2026-12-03T01:58:59.636236+00:00",
+       "odds": 1.77,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/maks-mel-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-03T01:48:00+00:00",
+       "observed_at": "2026-12-03T01:58:59.636236+00:00",
+       "odds": 1.77,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/admin-your-money",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-03T02:12:00+00:00",
+       "observed_at": "2026-12-03T02:19:10.828611+00:00",
+       "odds": 1.77,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/svetlana-siniakina-birliukova",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-03T02:16:00+00:00",
+       "observed_at": "2026-12-03T02:19:10.828611+00:00",
+       "odds": 1.77,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/trezvyi-master",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-03T02:29:00+00:00",
+       "observed_at": "2026-12-03T02:41:10.368222+00:00",
+       "odds": 1.77,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/grigorii-fartovyi",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-03T02:43:00+00:00",
+       "observed_at": "2026-12-03T03:03:10.509784+00:00",
+       "odds": 1.77,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/artem-iakovlev",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-03T03:36:00+00:00",
+       "observed_at": "2026-12-03T03:43:11.066323+00:00",
+       "odds": 1.77,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/oleg-kovanev",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-03T04:53:00+00:00",
+       "observed_at": "2026-12-03T05:06:03.543529+00:00",
+       "odds": 1.77,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/evgenii-kalasnik",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-03T05:02:00+00:00",
+       "observed_at": "2026-12-03T05:06:03.543529+00:00",
+       "odds": 1.77,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/gurat",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-03T05:27:00+00:00",
+       "observed_at": "2026-12-03T05:28:04.030250+00:00",
+       "odds": 1.77,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/sergei-zukov-9",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-03T05:42:00+00:00",
+       "observed_at": "2026-12-03T05:50:03.850352+00:00",
+       "odds": 1.77,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/vladimir-48",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-03T06:04:00+00:00",
+       "observed_at": "2026-12-03T06:10:03.956629+00:00",
+       "odds": 1.78,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/igor-batalov-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-03T06:48:00+00:00",
+       "observed_at": "2026-12-03T06:52:03.985874+00:00",
+       "odds": 1.78,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/sektor-gaza-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-03T07:54:00+00:00",
+       "observed_at": "2026-12-03T07:59:40.732333+00:00",
+       "odds": 1.78,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/tauruz-sport",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-03T07:57:00+00:00",
+       "observed_at": "2026-12-03T07:59:40.732333+00:00",
+       "odds": 1.78,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/leonid-zemliakov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-03T08:10:00+00:00",
+       "observed_at": "2026-12-03T08:21:41.177615+00:00",
+       "odds": 1.78,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/sergio-leone-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-03T08:12:00+00:00",
+       "observed_at": "2026-12-03T08:21:41.177615+00:00",
+       "odds": 1.78,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/spartak-moskva-13",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-03T08:16:00+00:00",
+       "observed_at": "2026-12-03T08:21:41.177615+00:00",
+       "odds": 1.78,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/vitalii-mixeev-3",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-03T08:53:00+00:00",
+       "observed_at": "2026-12-03T09:01:41.435960+00:00",
+       "odds": 1.78,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/attila-gunn",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-03T09:38:00+00:00",
+       "observed_at": "2026-12-03T09:41:59.504018+00:00",
+       "odds": 1.78,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/foot-ball",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-03T09:55:00+00:00",
+       "observed_at": "2026-12-03T10:01:59.842810+00:00",
+       "odds": 1.78,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/vladimir-440",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-03T10:12:00+00:00",
+       "observed_at": "2026-12-03T10:22:27.038762+00:00",
+       "odds": 1.78,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/luciferik",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-03T10:13:00+00:00",
+       "observed_at": "2026-12-03T10:22:27.038762+00:00",
+       "odds": 1.78,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/igor-maksyutin-4",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-03T10:19:00+00:00",
+       "observed_at": "2026-12-03T10:22:27.038762+00:00",
+       "odds": 1.78,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/nikolay-anatolev",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-03T11:22:00+00:00",
+       "observed_at": "2026-12-03T11:26:43.015516+00:00",
+       "odds": 1.78,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksei-nesterov-7",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-03T11:23:00+00:00",
+       "observed_at": "2026-12-03T11:26:43.015516+00:00",
+       "odds": 1.78,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/sergey-rozhkov-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-03T11:43:00+00:00",
+       "observed_at": "2026-12-03T11:46:43.138429+00:00",
+       "odds": 1.78,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/arhangel-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-03T11:56:00+00:00",
+       "observed_at": "2026-12-03T12:07:14.973058+00:00",
+       "odds": 1.78,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/vitalii-bucminskii",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-03T11:57:00+00:00",
+       "observed_at": "2026-12-03T12:07:14.973058+00:00",
+       "odds": 1.78,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/arina-rufeeva",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-03T12:01:00+00:00",
+       "observed_at": "2026-12-03T12:07:14.973058+00:00",
+       "odds": 1.78,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/denis-putrov-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-03T12:22:00+00:00",
+       "observed_at": "2026-12-03T12:29:14.482556+00:00",
+       "odds": 1.78,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/vadim-konovalcikov-vatnik",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-03T12:27:00+00:00",
+       "observed_at": "2026-12-03T12:29:14.482556+00:00",
+       "odds": 1.78,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/misel-kostyl",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-03T13:04:00+00:00",
+       "observed_at": "2026-12-03T13:17:40.240615+00:00",
+       "odds": 1.78,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/-498",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-03T13:33:00+00:00",
+       "observed_at": "2026-12-03T13:39:23.902469+00:00",
+       "odds": 1.78,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/holeim6",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-03T13:52:00+00:00",
+       "observed_at": "2026-12-03T13:59:24.339752+00:00",
+       "odds": 1.78,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/mesok-lenivyi",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-03T13:53:00+00:00",
+       "observed_at": "2026-12-03T13:59:24.339752+00:00",
+       "odds": 1.78,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/ruslan-afandiyev",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-03T14:16:00+00:00",
+       "observed_at": "2026-12-03T14:19:55.521306+00:00",
+       "odds": 1.78,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/moisa-rabinovic-kap",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-03T14:35:00+00:00",
+       "observed_at": "2026-12-03T14:41:26.911669+00:00",
+       "odds": 1.78,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/sergei-nikitaev",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-03T15:36:00+00:00",
+       "observed_at": "2026-12-03T15:44:44.860582+00:00",
+       "odds": 1.78,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/kj-meels-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-03T15:57:00+00:00",
+       "observed_at": "2026-12-03T16:04:51.054569+00:00",
+       "odds": 1.78,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/kirill-amurskii-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-03T16:13:00+00:00",
+       "observed_at": "2026-12-03T16:26:28.302156+00:00",
+       "odds": 1.78,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/lol-4",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-03T16:14:00+00:00",
+       "observed_at": "2026-12-03T16:26:28.302156+00:00",
+       "odds": 1.78,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/vladimir-petrusenko",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-03T16:20:00+00:00",
+       "observed_at": "2026-12-03T16:26:28.302156+00:00",
+       "odds": 1.78,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/vovan41k-mykhaylyk",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-03T16:23:00+00:00",
+       "observed_at": "2026-12-03T16:26:28.302156+00:00",
+       "odds": 1.78,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/dmitriy-borodin-2",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-03T17:05:00+00:00",
+       "observed_at": "2026-12-03T17:09:39.936157+00:00",
+       "odds": 1.78,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/ainur-xasanov-4",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-03T18:42:00+00:00",
+       "observed_at": "2026-12-03T18:54:05.563161+00:00",
+       "odds": 1.78,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/vasyukov-aleksandr",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-tottenham-hotspur-fulham",
+       "published_at": "2026-12-03T18:45:00+00:00",
+       "observed_at": "2026-12-03T18:54:05.563161+00:00",
+       "odds": 1.78,
+       "price_kind": "author_recorded"
+      }
+     ]
+    }
+   },
+   "football|CIT|401912261": {
+    "status": "open",
+    "id": "401912261",
+    "sport": "football",
+    "div": "CIT",
+    "kickoff": "2026-12-03T23:00:00+03:00",
+    "published_at": "2026-12-03T18:58:50.154449+00:00",
+    "msg_id": 10901,
+    "tip": {
+     "key": "U35",
+     "label": "ТМ 3.5",
+     "p": 0.5734,
+     "odds": 1.62,
+     "est": false,
+     "stake": 0.5,
+     "strategy": "external_trial",
+     "selection_mode": "external_fallback",
+     "trial_expires_at": null,
+     "probability_origin": "baseline_model",
+     "model_edge": -0.07113,
+     "source_count": 4,
+     "source_refs": [
+      {
+       "author": "/predictors/mazay206",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-juventus-turin-sassuolo-calcio",
+       "published_at": "2026-12-02T20:41:00+00:00",
+       "observed_at": "2026-12-02T20:46:38.032770+00:00",
+       "odds": 1.63,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksandr-rukhlyadev",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-juventus-turin-sassuolo-calcio",
+       "published_at": "2026-12-03T02:17:00+00:00",
+       "observed_at": "2026-12-03T02:19:10.828611+00:00",
+       "odds": 1.63,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/slavik-nezdanov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-juventus-turin-sassuolo-calcio",
+       "published_at": "2026-12-03T04:39:00+00:00",
+       "observed_at": "2026-12-03T04:45:10.472356+00:00",
+       "odds": 1.63,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/vitalii-mixeev-3",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-juventus-turin-sassuolo-calcio",
+       "published_at": "2026-12-03T10:13:00+00:00",
+       "observed_at": "2026-12-03T10:22:27.038762+00:00",
+       "odds": 1.63,
+       "price_kind": "author_recorded"
+      }
+     ]
+    }
    }
   }
  },
