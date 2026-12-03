@@ -1534,7 +1534,9 @@
      "000000",
      "0fa653"
     ],
-    "label": "Победа: Ювентус"
+    "label": "Победа: Ювентус",
+    "win": true,
+    "score": "2:1"
    }
   ],
   "odds": 1.6140599999999998,
@@ -1546,7 +1548,7 @@
  "value_day": "2026-12-03",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-03",
- "site_stamp": "1697|10916|2026-12-04 00|6|858b6441114c309c",
+ "site_stamp": "1699|10916|2026-12-04 00|6|5d5a937dad4b3aa2",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1685,7 +1687,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-04T00:54:05.117940+03:00",
+ "news_next": "2026-12-04T00:56:05.602176+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3404,15 +3406,15 @@
   "model": {
    "weight": 0.0,
    "status": "baseline_better",
-   "settled_matches": 302,
+   "settled_matches": 303,
    "required_matches": 100,
-   "trained_at": "2026-12-03T16:45:18.696133+00:00",
+   "trained_at": "2026-12-03T21:54:05.602176+00:00",
    "candidate_weight": 0.0,
    "train_matches": 223,
-   "validation_matches": 79,
+   "validation_matches": 80,
    "validation_from": "2026-11-29T00:00:00+00:00",
-   "validation_logloss": 2.891317134406056,
-   "validation_baseline_logloss": 2.891317134406056
+   "validation_logloss": 2.884652408145113,
+   "validation_baseline_logloss": 2.884652408145113
   },
   "sport_models": {
    "hockey": {
@@ -3486,7 +3488,7 @@
   "quote_matches": 368
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-04T00:52:05.117940+03:00",
+  "last_poll": "2026-12-04T00:54:05.602176+03:00",
   "cursor": "652",
   "posts": [
    {
@@ -4428,8 +4430,8 @@
    "401910086": "pre",
    "401910087": "pre",
    "401910089": "pre",
-   "401878749": "in",
-   "401912261": "in",
+   "401878749": "post",
+   "401912261": "post",
    "401888642": "pre",
    "401936535": "pre",
    "401931999": "pre",
@@ -91807,28 +91809,28 @@
   "usage_day": "2026-12-04",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 12,
-    "tokens": 6526,
-    "rate_limited": 6
+    "requests": 15,
+    "tokens": 8517,
+    "rate_limited": 7
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 10,
-    "tokens": 7431,
-    "rate_limited": 5
+    "requests": 12,
+    "tokens": 9059,
+    "rate_limited": 6
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 6,
+    "requests": 7,
     "tokens": 0,
-    "rate_limited": 6
+    "rate_limited": 7
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 6,
+    "requests": 7,
     "tokens": 0,
-    "rate_limited": 6
+    "rate_limited": 7
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 13,
-    "tokens": 18769,
+    "requests": 15,
+    "tokens": 21049,
     "rate_limited": 0
    }
   },
@@ -91836,22 +91838,55 @@
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1337
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 654
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1628
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 429
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1565
+    "tokens": 956
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1324
    }
   ],
   "checks": [
-   {
-    "id": "team-vitality-spravilas-s-astralis-na-pgl-major-singapore-2026",
-    "at": "2026-12-03T17:59:40.479890+00:00",
-    "status": "no_valid_draft",
-    "title": "Team Vitality справилась с Astralis на PGL Major Singapore 2026"
-   },
    {
     "id": "d1ledez-o-porazhenii-ot-legacy-na-meidzhore-anlaki",
     "at": "2026-12-03T18:03:54.611793+00:00",
@@ -92366,6 +92401,14 @@
     "at": "2026-12-03T21:49:45.555379+00:00",
     "status": "no_valid_draft",
     "title": "Aurora Gaming проиграла Ninjas in Pyjamas на PGL Major Singapore 2026"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/mamaev-nazval-glushenkova-luchshim-igrokom-sezona-molchit-i-delaet-rezultat-2482053/",
+    "at": "2026-12-03T21:56:52.990560+00:00",
+    "status": "body_too_thin",
+    "title": "Мамаев назвал Глушенкова лучшим игроком сезона: «Молчит и делает результат»",
+    "review_reason": "Материал слишком сухой: нужны минимум 3 разных содержательных абзаца и 550 знаков. Используй детали и контекст исходников без выдумок и повторов.",
+    "scores": null
    }
   ],
   "deferred": {
@@ -92390,7 +92433,13 @@
    "730f019f6342404f7202": "2026-12-04T01:12:05.117940+03:00",
    "401b41066c7ace82f66b": "2026-12-04T01:12:05.117940+03:00",
    "717710dafb7e221fa6ea": "2026-12-04T01:12:05.117940+03:00",
-   "9ae9abf434b0934fa42d": "2026-12-04T01:12:05.117940+03:00"
+   "9ae9abf434b0934fa42d": "2026-12-04T01:12:05.117940+03:00",
+   "ebc2e942cddcb340a2b5": "2026-12-04T01:14:05.602176+03:00",
+   "df7f887af957a9c4025a": "2026-12-04T01:14:05.602176+03:00",
+   "f28752abf44f20be189b": "2026-12-04T01:14:05.602176+03:00",
+   "c46d453fc6389d900589": "2026-12-04T01:14:05.602176+03:00",
+   "36d3bebd3a8eb719fa3f": "2026-12-04T01:14:05.602176+03:00",
+   "ee2b1d6efcfe4c310a44": "2026-12-04T01:14:05.602176+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
@@ -92453,14 +92502,5 @@
    "2d2626a76583138f",
    "43c19b27953812e3"
   ]
- },
- "mod_poll": {
-  "key": "E0|401878749",
-  "id": "401878749",
-  "poll": 10885,
-  "post": 10884,
-  "home": "Тоттенхэм",
-  "away": "Фулхэм",
-  "kickoff": "2026-12-03T23:00:00+03:00"
  }
 }
