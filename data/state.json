@@ -1685,7 +1685,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-03T23:49:23.395334+03:00",
+ "news_next": "2026-12-03T23:51:23.463428+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3484,7 +3484,7 @@
   "quote_matches": 365
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-03T23:47:23.395334+03:00",
+  "last_poll": "2026-12-03T23:49:23.463428+03:00",
   "cursor": "650",
   "posts": [
    {
@@ -91522,24 +91522,24 @@
   "usage_day": "2026-12-03",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 282,
+    "requests": 283,
     "tokens": 199273,
-    "rate_limited": 132
+    "rate_limited": 133
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 246,
+    "requests": 247,
     "tokens": 204563,
-    "rate_limited": 106
+    "rate_limited": 107
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 143,
+    "requests": 144,
     "tokens": 1459,
-    "rate_limited": 142
+    "rate_limited": 143
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 159,
+    "requests": 160,
     "tokens": 115553,
-    "rate_limited": 116
+    "rate_limited": 117
    },
    "local_cpu/Qwen2.5-1.5B-Q4_K_M": {
     "requests": 323,
@@ -91547,31 +91547,40 @@
     "rate_limited": 0
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 9,
-    "tokens": 13699,
+    "requests": 10,
+    "tokens": 15269,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
     "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 429
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1916
+    "tokens": 1570
    }
   ],
   "checks": [
-   {
-    "id": "team-vitality-spravilas-s-astralis-na-pgl-major-singapore-2026",
-    "at": "2026-12-03T17:43:56.895995+00:00",
-    "status": "no_valid_draft",
-    "title": "Team Vitality справилась с Astralis на PGL Major Singapore 2026"
-   },
    {
     "id": "g2-esports-zakryla-molodezhnyi-sostav-po-cs2-iz-za-nizkikh-prodazh-stikerov",
     "at": "2026-12-03T17:44:56.119256+00:00",
@@ -92081,6 +92090,12 @@
     "at": "2026-12-03T20:47:12.491543+00:00",
     "status": "no_valid_draft",
     "title": "YEKINDAR о матче против NAVI на мейджоре: «На Inferno были просто невероятные качели, обе команды выдавали безумные раунды»"
+   },
+   {
+    "id": "aurora-gaming-proigrala-ninjas-in-pyjamas-na-pgl-major-singapore-2026",
+    "at": "2026-12-03T20:50:29.120809+00:00",
+    "status": "no_valid_draft",
+    "title": "Aurora Gaming проиграла Ninjas in Pyjamas на PGL Major Singapore 2026"
    }
   ],
   "deferred": {
@@ -92091,7 +92106,6 @@
    "414365bdabcc1f2f1c0a": "2026-12-03T23:49:58.299464+03:00",
    "c31b8b12849037563ba0": "2026-12-03T23:49:58.299464+03:00",
    "02f320072204f92cc4d1": "2026-12-03T23:58:37.847474+03:00",
-   "93b7a49b5e63f035bdf7": "2026-12-03T23:48:37.847474+03:00",
    "68371ef308f1a2b49ef8": "2026-12-03T23:58:37.847474+03:00",
    "6941c5b4eee9a482927f": "2026-12-03T23:54:51.617404+03:00",
    "1a9c8b393f37f6413999": "2026-12-03T23:54:51.617404+03:00",
@@ -92101,7 +92115,13 @@
    "c7c5d4645c7bc305f1bc": "2026-12-04T00:07:23.395334+03:00",
    "fc98fd3275999d5ec969": "2026-12-04T00:07:23.395334+03:00",
    "a75987be87fab8cc834d": "2026-12-04T00:07:23.395334+03:00",
-   "b3f6676c78160f146cf3": "2026-12-04T00:07:23.395334+03:00"
+   "b3f6676c78160f146cf3": "2026-12-04T00:07:23.395334+03:00",
+   "93b7a49b5e63f035bdf7": "2026-12-03T23:59:23.463428+03:00",
+   "d89f0d145e828369bcd8": "2026-12-04T00:09:23.463428+03:00",
+   "730f019f6342404f7202": "2026-12-04T00:09:23.463428+03:00",
+   "401b41066c7ace82f66b": "2026-12-04T00:09:23.463428+03:00",
+   "717710dafb7e221fa6ea": "2026-12-04T00:09:23.463428+03:00",
+   "9ae9abf434b0934fa42d": "2026-12-04T00:09:23.463428+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
