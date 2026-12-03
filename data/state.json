@@ -1685,7 +1685,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-03T23:31:58.299464+03:00",
+ "news_next": "2026-12-03T23:37:58.568958+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3482,7 +3482,7 @@
   "quote_matches": 364
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-03T23:29:58.299464+03:00",
+  "last_poll": "2026-12-03T23:31:58.568958+03:00",
   "cursor": "650",
   "posts": [
    {
@@ -4277,10 +4277,10 @@
    "desc": "Главные спортивные новости за последние 24 часа. Полные материалы и источники внутри."
   },
   "digest_day": "2026-12-03",
-  "digest_status": "published",
+  "digest_status": "disabled_photo_only",
   "digest_message": 10896,
   "video_day": "2026-12-03",
-  "video_status": "published",
+  "video_status": "disabled_photo_only",
   "video_launch": "news-video-launch-2026-11-22",
   "video_message": 10880,
   "youtube_status": "requires_authorization"
@@ -91521,90 +91521,45 @@
   "usage_day": "2026-12-03",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 277,
+    "requests": 278,
     "tokens": 197962,
-    "rate_limited": 128
+    "rate_limited": 129
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 239,
+    "requests": 240,
     "tokens": 201561,
-    "rate_limited": 101
+    "rate_limited": 102
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 138,
+    "requests": 139,
     "tokens": 1459,
-    "rate_limited": 137
+    "rate_limited": 138
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 154,
+    "requests": 155,
     "tokens": 115553,
-    "rate_limited": 111
+    "rate_limited": 112
    },
    "local_cpu/Qwen2.5-1.5B-Q4_K_M": {
     "requests": 323,
     "tokens": 464658,
     "rate_limited": 0
+   },
+   "local_cpu/Qwen2.5-3B-Q4_K_M": {
+    "requests": 2,
+    "tokens": 3552,
+    "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1363
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 429
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 877
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
     "provider": "local_cpu",
-    "model": "Qwen2.5-1.5B-Q4_K_M",
+    "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1225
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-1.5B-Q4_K_M",
-    "status": 200,
-    "tokens": 1632
+    "tokens": 1919
    }
   ],
   "checks": [
-   {
-    "id": "team-spirit-protiv-fut-esports-i-1w-team-protiv-furia-opredelilis-pary-v",
-    "at": "2026-12-03T17:35:43.511894+00:00",
-    "status": "no_valid_draft",
-    "title": "Team Spirit против FUT Esports и 1w Team против FURIA — определились пары в матчах за выход в плей-офф PGL Major Singapore 2026"
-   },
-   {
-    "id": "yekindar-o-matche-protiv-navi-na-meidzhore-na-inferno-byli-prosto-neveroyatnyye",
-    "at": "2026-12-03T17:36:06.682771+00:00",
-    "status": "no_valid_draft",
-    "title": "YEKINDAR о матче против NAVI на мейджоре: «На Inferno были просто невероятные качели, обе команды выдавали безумные раунды»"
-   },
    {
     "id": "chopper-o-vystuplenii-1w-team-na-meidzhore-dalshe-bolshe",
     "at": "2026-12-03T17:36:23.581047+00:00",
@@ -92114,11 +92069,22 @@
     "title": "Мамаев назвал Глушенкова лучшим игроком сезона: «Молчит и делает результат»",
     "review_reason": "",
     "scores": null
+   },
+   {
+    "id": "team-falcons-ili-ninjas-in-pyjamas-kto-oderzhit-vtoruyu-pobedu-na-pgl-major",
+    "at": "2026-12-03T20:33:31.621646+00:00",
+    "status": "no_valid_draft",
+    "title": "Team Falcons или Ninjas in Pyjamas — кто одержит вторую победу на PGL Major Singapore 2026?"
+   },
+   {
+    "id": "yekindar-o-matche-protiv-navi-na-meidzhore-na-inferno-byli-prosto-neveroyatnyye",
+    "at": "2026-12-03T20:34:06.027064+00:00",
+    "status": "no_valid_draft",
+    "title": "YEKINDAR о матче против NAVI на мейджоре: «На Inferno были просто невероятные качели, обе команды выдавали безумные раунды»"
    }
   ],
   "deferred": {
    "1a9c8b393f37f6413999": "2026-12-03T23:40:34.462313+03:00",
-   "5d398647479e82ac0137": "2026-12-03T23:30:34.462313+03:00",
    "c46d453fc6389d900589": "2026-12-03T23:40:34.462313+03:00",
    "02f250ce27e0cbde5b45": "2026-12-03T23:40:34.462313+03:00",
    "c7c5d4645c7bc305f1bc": "2026-12-03T23:40:34.462313+03:00",
@@ -92143,7 +92109,9 @@
    "f28752abf44f20be189b": "2026-12-03T23:49:58.299464+03:00",
    "6c4bf513b96cc8c6af6e": "2026-12-03T23:49:58.299464+03:00",
    "414365bdabcc1f2f1c0a": "2026-12-03T23:49:58.299464+03:00",
-   "c31b8b12849037563ba0": "2026-12-03T23:49:58.299464+03:00"
+   "c31b8b12849037563ba0": "2026-12-03T23:49:58.299464+03:00",
+   "6941c5b4eee9a482927f": "2026-12-03T23:41:58.568958+03:00",
+   "5d398647479e82ac0137": "2026-12-03T23:41:58.568958+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
