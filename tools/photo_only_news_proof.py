@@ -11,11 +11,17 @@ report={'at':pd.Timestamp.now(tz='UTC').isoformat(),'attempts':[],'public_posts_
 try:
     # This is explicitly a venue test, not a misleading cover for an unrelated article.
     photo=news_photos.find('Taube Family Tennis Stadium','Taube Family Tennis Stadium — теннисный стадион.','tennis',{})
-    assert photo and news_policy.no_credit_photo(photo) and not photo.get('owned'),'No verified no-credit photograph'
-    cover=card.news_card(photo['bytes'],'Теннисный стадион Taube Family Tennis Stadium','ТЕННИС','АИ СТАВИТ','tennis',credit='',require_photo=True)
-    assert Image.open(io.BytesIO(cover)).size==(1280,720)
-    (OUT/'photo.png').write_bytes(cover)
-    report['photo']={k:v for k,v in photo.items() if k!='bytes'}
+    report['live_photo_search_available']=bool(photo)
+    if photo:
+        assert news_policy.no_credit_photo(photo) and not photo.get('owned')
+        cover=card.news_card(photo['bytes'],'Теннисный стадион Taube Family Tennis Stadium','ТЕННИС','АИ СТАВИТ','tennis',credit='',require_photo=True)
+        assert Image.open(io.BytesIO(cover)).size==(1280,720)
+        (OUT/'photo.png').write_bytes(cover)
+        report['photo']={k:v for k,v in photo.items() if k!='bytes'}
+    else:
+        # External search availability is reported separately from writing quality.
+        # The production policy defers news rather than inventing a replacement.
+        report['photo_status']='external_search_unavailable; production would defer'
     original_ask=news._ask
     report['response_shapes']=[]
     def traced_ask(messages):
