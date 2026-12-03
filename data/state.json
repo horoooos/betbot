@@ -1721,7 +1721,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-03T08:28:03.550786+03:00",
+ "news_next": "2026-12-03T08:30:04.030250+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3462,10 +3462,10 @@
    }
   },
   "source": {
-   "last_success": "2026-12-03T05:06:03.543529+00:00",
-   "parsed": 382,
-   "added": 45,
-   "discovered_matches": 41,
+   "last_success": "2026-12-03T05:28:04.030250+00:00",
+   "parsed": 386,
+   "added": 49,
+   "discovered_matches": 38,
    "pages": 21,
    "errors": [],
    "parsed_by_sport": {
@@ -3478,13 +3478,13 @@
    }
   },
   "error": null,
-  "tips": 29458,
+  "tips": 29476,
   "snapshots": 686,
-  "unmapped_markets": 44817,
-  "quote_matches": 351
+  "unmapped_markets": 44848,
+  "quote_matches": 352
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-03T08:26:03.492672+03:00",
+  "last_poll": "2026-12-03T08:28:04.030250+03:00",
   "cursor": "635",
   "posts": [
    {
@@ -4467,37 +4467,6 @@
   }
  },
  "forecast_decisions": {
-  "esports|CS2|1817025": {
-   "reason": "no_real_odds",
-   "checked_at": "2026-11-28T03:53:18.068154+00:00",
-   "kickoff": "2026-11-28T07:00:00+03:00",
-   "sport": "esports",
-   "id": "1817025",
-   "home": "FUT Esports",
-   "away": "FlyQuest",
-   "priced_markets": 0,
-   "market": "Победа: FUT Esports",
-   "probability": 0.7012,
-   "odds": 1.33,
-   "edge": -0.0674,
-   "estimated": true
-  },
-  "football|JPN|401877537": {
-   "reason": "published",
-   "checked_at": "2026-11-28T03:59:26.221936+00:00",
-   "kickoff": "2026-11-28T08:00:00+03:00",
-   "sport": "football",
-   "id": "401877537",
-   "home": "Киото Санга",
-   "away": "Сересо Осака",
-   "market": "П1",
-   "strategy": "external_trial",
-   "source_count": 8,
-   "probability": 0.3812,
-   "odds": 2.41,
-   "edge": -0.08131,
-   "estimated": false
-  },
   "football|JPN|401877539": {
    "reason": "no_qualified_real_market",
    "checked_at": "2026-11-28T04:55:15.864386+00:00",
@@ -11907,6 +11876,36 @@
    "probability": 0.5656,
    "odds": 1.64,
    "edge": -0.07242,
+   "estimated": true
+  },
+  "esports|CS2|1817155": {
+   "reason": "no_real_odds",
+   "checked_at": "2026-12-03T05:28:35.073528+00:00",
+   "kickoff": "2026-12-03T09:30:00+03:00",
+   "sport": "esports",
+   "id": "1817155",
+   "home": "FUT Esports",
+   "away": "G2",
+   "priced_markets": 0,
+   "market": "Победа: G2",
+   "probability": 0.6075,
+   "odds": 1.53,
+   "edge": -0.07052,
+   "estimated": true
+  },
+  "esports|CS2|1817146": {
+   "reason": "no_real_odds",
+   "checked_at": "2026-12-03T05:28:38.330133+00:00",
+   "kickoff": "2026-12-03T09:30:00+03:00",
+   "sport": "esports",
+   "id": "1817146",
+   "home": "BetBoom Team",
+   "away": "Legacy",
+   "priced_markets": 0,
+   "market": "Всухую (2:0 или 0:2)",
+   "probability": 0.5049,
+   "odds": 1.84,
+   "edge": -0.07098,
    "estimated": true
   }
  },
@@ -87191,13 +87190,13 @@
   "usage_day": "2026-12-03",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 24,
-    "tokens": 27642,
-    "rate_limited": 3
+    "requests": 28,
+    "tokens": 32667,
+    "rate_limited": 4
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 17,
-    "tokens": 28464,
+    "requests": 20,
+    "tokens": 34448,
     "rate_limited": 1
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -87221,46 +87220,45 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1666
+    "tokens": 2100
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 751
+    "tokens": 849
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 2207
+    "tokens": 2520
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1873
+    "tokens": 2076
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 751
+    "status": 429
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 2235
+    "tokens": 880
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 2584
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/yakovlev-o-matche-spartaka-s-dinamo-motivaciya-budet-maksimalnaya-2481645/",
-    "at": "2026-12-02T16:59:10.689013+00:00",
-    "status": "no_valid_draft",
-    "title": "Яковлев о матче «Спартака» с «Динамо»: «Мотивация будет максимальная»"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/guberniev-o-vozmozhnom-naznachenii-berdyeva-v-lokomotiv-huzhe-tochno-ne-budet-2481638/",
     "at": "2026-12-02T17:02:00.385969+00:00",
@@ -87767,20 +87765,17 @@
     "title": "Всё о новом PvE-режиме «Балаган безумия» в Dota 2 — прохождение, механики, награды",
     "review_reason": "Заголовок не подтверждён источником. В первом абзаце текста есть подтверждение выпуска режима в ночь на 3 декабря вместе со вторым актом «Темного карнавала». Во втором абзаце присутствует часть информации о прогрессии и пяти уровнях сложности, однако в источнике нет упоминания о «клоунском» уровне сложности, поэтому часть утверждения не подтверждена. Остальные абзацы содержат частично подтверждённ",
     "scores": null
+   },
+   {
+    "id": "v-dota-2-startoval-vtoroi-akt-temnogo-karnavala-s-kooperativnym-rezhimom-na",
+    "at": "2026-12-03T05:29:13.977832+00:00",
+    "status": "unverifiable_evidence",
+    "title": "В Dota 2 стартовал второй акт «Тёмного карнавала» с кооперативным режимом на четырёх человек",
+    "review_reason": "",
+    "scores": null
    }
   ],
   "deferred": {
-   "21fa9a2796c3c05dab7c": "2026-12-03T08:24:03.667398+03:00",
-   "5dd29fd8e9a0ecf70f3e": "2026-12-03T08:24:03.667398+03:00",
-   "f64d4013594c29cf1659": "2026-12-03T08:24:03.667398+03:00",
-   "0269a0105390d06375af": "2026-12-03T08:24:03.667398+03:00",
-   "35feb1f8233196ca0c8e": "2026-12-03T08:24:03.667398+03:00",
-   "95b748926d1f8e7e274f": "2026-12-03T08:28:03.183269+03:00",
-   "eae91f11b69262983d4c": "2026-12-03T08:28:03.183269+03:00",
-   "bb9f42cf9bd796e9e153": "2026-12-03T08:28:03.183269+03:00",
-   "7543062f10f0fd81f89a": "2026-12-03T08:28:03.183269+03:00",
-   "760581d428d579c07941": "2026-12-03T08:28:03.183269+03:00",
-   "24d20f7cf8666951ea40": "2026-12-03T08:28:03.183269+03:00",
    "e46413ab77d8f86b43f4": "2026-12-03T08:32:03.829373+03:00",
    "61312d5940edec1f351e": "2026-12-03T08:32:03.829373+03:00",
    "7e12ebb3a3f4374d6967": "2026-12-03T08:32:03.829373+03:00",
@@ -87796,7 +87791,13 @@
    "8baa58c8dab68a510854": "2026-12-03T08:42:03.550786+03:00",
    "6cb9174e14219e225cc7": "2026-12-03T08:42:03.550786+03:00",
    "dd59795f904bcbef0e31": "2026-12-03T08:42:03.550786+03:00",
-   "261a6bdc98e8841742ed": "2026-12-03T08:42:03.550786+03:00"
+   "261a6bdc98e8841742ed": "2026-12-03T08:42:03.550786+03:00",
+   "21fa9a2796c3c05dab7c": "2026-12-03T08:48:04.030250+03:00",
+   "5dd29fd8e9a0ecf70f3e": "2026-12-03T08:48:04.030250+03:00",
+   "f64d4013594c29cf1659": "2026-12-03T08:48:04.030250+03:00",
+   "0269a0105390d06375af": "2026-12-03T08:48:04.030250+03:00",
+   "35feb1f8233196ca0c8e": "2026-12-03T08:48:04.030250+03:00",
+   "95b748926d1f8e7e274f": "2026-12-03T08:48:04.030250+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
