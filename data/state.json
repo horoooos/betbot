@@ -1700,7 +1700,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-03T18:19:15.959396+03:00",
+ "news_next": "2026-12-03T18:21:17.490049+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3490,7 +3490,7 @@
   "quote_matches": 358
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-03T18:17:15.959396+03:00",
+  "last_poll": "2026-12-03T18:19:17.490049+03:00",
   "cursor": "648",
   "posts": [
    {
@@ -4441,7 +4441,6 @@
    "401900440": "in",
    "401900864": "in",
    "401900867": "pre",
-   "1847877": "in",
    "1847883": "in",
    "1847882": "pre",
    "1847881": "in",
@@ -11806,8 +11805,8 @@
   },
   "esports|DOTA|1847882": {
    "reason": "no_real_odds",
-   "checked_at": "2026-12-03T15:09:10.207428+00:00",
-   "kickoff": "2026-12-03T18:20:00+03:00",
+   "checked_at": "2026-12-03T15:19:36.126459+00:00",
+   "kickoff": "2026-12-03T18:45:00+03:00",
    "sport": "esports",
    "id": "1847882",
    "home": "Team Liquid",
@@ -90225,61 +90224,40 @@
   "usage_day": "2026-12-03",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 168,
+    "requests": 169,
     "tokens": 154666,
-    "rate_limited": 54
-   },
-   "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 140,
-    "tokens": 158148,
-    "rate_limited": 36
-   },
-   "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 56,
-    "tokens": 1459,
     "rate_limited": 55
    },
+   "GROQ_KEY/openai/gpt-oss-120b": {
+    "requests": 142,
+    "tokens": 159538,
+    "rate_limited": 37
+   },
+   "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
+    "requests": 57,
+    "tokens": 1459,
+    "rate_limited": 56
+   },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 72,
+    "requests": 73,
     "tokens": 115553,
-    "rate_limited": 29
+    "rate_limited": 30
    },
    "local_cpu/Qwen2.5-1.5B-Q4_K_M": {
-    "requests": 91,
-    "tokens": 131389,
+    "requests": 93,
+    "tokens": 134783,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-1.5B-Q4_K_M",
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1692
+    "tokens": 1390
    }
   ],
   "checks": [
-   {
-    "id": "mouz-oderzhala-pervuyu-pobedu-na-pgl-major-singapore-2026-obygrav-100-thieves",
-    "at": "2026-12-03T09:17:01.382940+00:00",
-    "status": "editor_rejected",
-    "title": "MOUZ одержала первую победу на PGL Major Singapore 2026, обыграв 100 Thieves",
-    "review_reason": "В тексте тела присутствуют неточные сведения, не соответствующие источнику: в оригинальном источнике указано «Дориан xertioN Бермана», а в теле статьи написано «Дориан xertioN Берман», что является ошибкой. Кроме того, в тексте тела присутствует опечатка в имени игрока, что нарушает правила русского языка.",
-    "scores": null
-   },
-   {
-    "id": "xertion-posle-matcha-protiv-100-thieves-na-meidzhore-ochen-vazhno-bylo-nakonets",
-    "at": "2026-12-03T09:17:08.583511+00:00",
-    "status": "no_valid_draft",
-    "title": "XertioN после матча против 100 Thieves на мейджоре: «Очень важно было наконец начать побеждать»"
-   },
-   {
-    "id": "v-failakh-dota-2-nashli-vozmozhnoye-nazvaniye-sleduyushchego-yetapa-temnogo",
-    "at": "2026-12-03T09:19:08.030719+00:00",
-    "status": "published",
-    "title": "В файлах Dota 2 нашли возможное название следующего этапа «Темного карнавала»",
-    "message_id": 10872
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/napadayuschiy-zenita-pedro-propustit-match-s-baltikoy-iz-za-travmy-2481878/",
     "at": "2026-12-03T09:46:59.343984+00:00",
@@ -90792,6 +90770,24 @@
     "at": "2026-12-03T15:19:07.097077+00:00",
     "status": "no_valid_draft",
     "title": "Mauisnake о FUT на мейджоре: «Пока что самый индивидуально сильный состав»"
+   },
+   {
+    "id": "yekindar-o-matche-protiv-navi-na-meidzhore-na-inferno-byli-prosto-neveroyatnyye",
+    "at": "2026-12-03T15:20:22.771148+00:00",
+    "status": "no_valid_draft",
+    "title": "YEKINDAR о матче против NAVI на мейджоре: «На Inferno были просто невероятные качели, обе команды выдавали безумные раунды»"
+   },
+   {
+    "id": "team-vitality-spravilas-s-astralis-na-pgl-major-singapore-2026",
+    "at": "2026-12-03T15:20:41.343762+00:00",
+    "status": "no_valid_draft",
+    "title": "Team Vitality справилась с Astralis на PGL Major Singapore 2026"
+   },
+   {
+    "id": "team-spirit-vyigrala-u-team-nemesis-na-dreamleague-season-30",
+    "at": "2026-12-03T15:20:47.278053+00:00",
+    "status": "no_valid_draft",
+    "title": "Team Spirit выиграла у Team Nemesis на DreamLeague Season 30"
    }
   ],
   "deferred": {
@@ -90800,9 +90796,6 @@
    "2fe9fa560adfb8256d6f": "2026-12-03T18:24:12.014366+03:00",
    "bfee3928e18271e3cfdd": "2026-12-03T18:28:50.632044+03:00",
    "e463c2572a7ba3949bc0": "2026-12-03T18:28:50.632044+03:00",
-   "5d398647479e82ac0137": "2026-12-03T18:18:50.632044+03:00",
-   "1f7a780db103201feacc": "2026-12-03T18:18:50.632044+03:00",
-   "377885607b1449a2477a": "2026-12-03T18:18:50.632044+03:00",
    "0f156277e6f4357e07ac": "2026-12-03T18:32:51.072080+03:00",
    "3be2856fb6f78a9d0eeb": "2026-12-03T18:22:51.072080+03:00",
    "aad62e9cad5fef527ad2": "2026-12-03T18:22:51.072080+03:00",
@@ -90813,7 +90806,10 @@
    "044921c026f2c9557008": "2026-12-03T18:37:15.959396+03:00",
    "893ee3746980e75c5689": "2026-12-03T18:37:15.959396+03:00",
    "be848e4e45b096e28c30": "2026-12-03T18:37:15.959396+03:00",
-   "fab5481df7900785ae48": "2026-12-03T18:37:15.959396+03:00"
+   "fab5481df7900785ae48": "2026-12-03T18:37:15.959396+03:00",
+   "5d398647479e82ac0137": "2026-12-03T18:29:17.490049+03:00",
+   "1f7a780db103201feacc": "2026-12-03T18:29:17.490049+03:00",
+   "377885607b1449a2477a": "2026-12-03T18:29:17.490049+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
