@@ -1693,7 +1693,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-03T19:28:28.302156+03:00",
+ "news_next": "2026-12-03T19:30:34.886367+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3485,7 +3485,7 @@
   "quote_matches": 360
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-03T19:26:28.302156+03:00",
+  "last_poll": "2026-12-03T19:28:34.886367+03:00",
   "cursor": "649",
   "posts": [
    {
@@ -4343,7 +4343,7 @@
    "186913": "in",
    "186912": "post",
    "186911": "post",
-   "186910": "in",
+   "186910": "post",
    "186909": "in",
    "186908": "in",
    "186905": "post",
@@ -4504,21 +4504,6 @@
    "probability": 0.5419,
    "odds": 1.72,
    "edge": -0.06793,
-   "estimated": true
-  },
-  "football|D2|401885044": {
-   "reason": "no_qualified_real_market",
-   "checked_at": "2026-11-28T11:47:20.352647+00:00",
-   "kickoff": "2026-11-28T15:00:00+03:00",
-   "sport": "football",
-   "id": "401885044",
-   "home": "Динамо",
-   "away": "St. Pauli",
-   "priced_markets": 5,
-   "market": "Обе забьют — да",
-   "probability": 0.5964,
-   "odds": 1.56,
-   "edge": -0.06962,
    "estimated": true
   },
   "football|D2|401885046": {
@@ -11916,6 +11901,21 @@
    "id": "186909",
    "home": "Фернанда Лабрана",
    "away": "Дарья Семенистая"
+  },
+  "football|KSA|401900867": {
+   "reason": "no_qualified_real_market",
+   "checked_at": "2026-12-03T16:28:52.661294+00:00",
+   "kickoff": "2026-12-03T20:30:00+03:00",
+   "sport": "football",
+   "id": "401900867",
+   "home": "Аль-Хиляль",
+   "away": "Дирия",
+   "priced_markets": 7,
+   "market": "Обе забьют — да",
+   "probability": 0.4856,
+   "odds": 1.92,
+   "edge": -0.06765,
+   "estimated": true
   }
  },
  "source_trial": {
@@ -90291,28 +90291,28 @@
   "usage_day": "2026-12-03",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 190,
+    "requests": 191,
     "tokens": 165380,
-    "rate_limited": 67
+    "rate_limited": 68
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 160,
+    "requests": 161,
     "tokens": 168676,
-    "rate_limited": 48
+    "rate_limited": 49
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 73,
+    "requests": 74,
     "tokens": 1459,
-    "rate_limited": 72
+    "rate_limited": 73
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 89,
+    "requests": 90,
     "tokens": 115553,
-    "rate_limited": 46
+    "rate_limited": 47
    },
    "local_cpu/Qwen2.5-1.5B-Q4_K_M": {
-    "requests": 139,
-    "tokens": 200105,
+    "requests": 141,
+    "tokens": 203551,
     "rate_limited": 0
    }
   },
@@ -90321,24 +90321,10 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-1.5B-Q4_K_M",
     "status": 200,
-    "tokens": 1629
+    "tokens": 1543
    }
   ],
   "checks": [
-   {
-    "id": "polzovatel-bk-betboom-vyigral-boleye-4-1-mln-postaviv-na-pobedu-team-liquid-v",
-    "at": "2026-12-03T14:28:37.873764+00:00",
-    "status": "unverifiable_evidence",
-    "title": "Пользователь БК BETBOOM выиграл более ₽4,1 млн, поставив на победу Team Liquid в гранд-финале BLAST Slam IX",
-    "review_reason": "",
-    "scores": null
-   },
-   {
-    "id": "chopper-o-vystuplenii-1w-team-na-meidzhore-dalshe-bolshe",
-    "at": "2026-12-03T14:28:56.943124+00:00",
-    "status": "no_valid_draft",
-    "title": "Chopper о выступлении 1w Team на мейджоре: «Дальше — больше!»"
-   },
    {
     "id": "chto-my-znayem-o-blob-vozmozhnom-novom-geroye-dota-2",
     "at": "2026-12-03T14:30:03.991417+00:00",
@@ -90831,6 +90817,18 @@
     "at": "2026-12-03T16:28:26.686791+00:00",
     "status": "no_valid_draft",
     "title": "Chopper о выступлении 1w Team на мейджоре: «Дальше — больше!»"
+   },
+   {
+    "id": "yekindar-o-matche-protiv-navi-na-meidzhore-na-inferno-byli-prosto-neveroyatnyye",
+    "at": "2026-12-03T16:29:35.021874+00:00",
+    "status": "no_valid_draft",
+    "title": "YEKINDAR о матче против NAVI на мейджоре: «На Inferno были просто невероятные качели, обе команды выдавали безумные раунды»"
+   },
+   {
+    "id": "1w-team-vyigrala-u-team-falcons-v-tretei-stadii-pgl-major-singapore-2026",
+    "at": "2026-12-03T16:29:57.130062+00:00",
+    "status": "no_valid_draft",
+    "title": "1w Team выиграла у Team Falcons в третьей стадии PGL Major Singapore 2026"
    }
   ],
   "deferred": {
@@ -90842,13 +90840,18 @@
    "2fe9fa560adfb8256d6f": "2026-12-03T19:34:22.775166+03:00",
    "a920723ba0ec3dfb2877": "2026-12-03T19:37:01.221689+03:00",
    "1a9c8b393f37f6413999": "2026-12-03T19:37:01.221689+03:00",
-   "5d398647479e82ac0137": "2026-12-03T19:27:01.221689+03:00",
    "06ba94e46ce778d8077b": "2026-12-03T19:32:29.092523+03:00",
    "1f7a780db103201feacc": "2026-12-03T19:32:29.092523+03:00",
    "377885607b1449a2477a": "2026-12-03T19:32:29.092523+03:00",
    "0f156277e6f4357e07ac": "2026-12-03T19:36:28.302156+03:00",
    "6e030c6a9eb20b5583fb": "2026-12-03T19:36:28.302156+03:00",
-   "4c8049dbb04b6d117e4c": "2026-12-03T19:36:28.302156+03:00"
+   "4c8049dbb04b6d117e4c": "2026-12-03T19:36:28.302156+03:00",
+   "5d398647479e82ac0137": "2026-12-03T19:38:34.886367+03:00",
+   "3be2856fb6f78a9d0eeb": "2026-12-03T19:38:34.886367+03:00",
+   "8200a231295f8be29d8b": "2026-12-03T19:48:34.886367+03:00",
+   "02f250ce27e0cbde5b45": "2026-12-03T19:48:34.886367+03:00",
+   "a7305d343763504f9728": "2026-12-03T19:48:34.886367+03:00",
+   "ee6b1288587a16357a6b": "2026-12-03T19:48:34.886367+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
