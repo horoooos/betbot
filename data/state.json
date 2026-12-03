@@ -1721,7 +1721,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-03T08:22:03.425029+03:00",
+ "news_next": "2026-12-03T08:28:03.550786+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3484,7 +3484,7 @@
   "quote_matches": 351
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-03T08:20:03.704057+03:00",
+  "last_poll": "2026-12-03T08:22:03.550786+03:00",
   "cursor": "635",
   "posts": [
    {
@@ -38671,7 +38671,7 @@
     "profit_pct": -0.5
    },
    "football|USA|401933715": {
-    "status": "open",
+    "status": "settled",
     "id": "401933715",
     "sport": "football",
     "div": "USA",
@@ -38720,7 +38720,10 @@
        "price_kind": "author_recorded"
       }
      ]
-    }
+    },
+    "settled_at": "2026-12-03T05:22:03.550786+00:00",
+    "hit": true,
+    "profit_pct": 0.495
    }
   }
  },
@@ -87188,13 +87191,13 @@
   "usage_day": "2026-12-03",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 20,
-    "tokens": 22601,
+    "requests": 24,
+    "tokens": 27642,
     "rate_limited": 3
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 15,
-    "tokens": 24022,
+    "requests": 17,
+    "tokens": 28464,
     "rate_limited": 1
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -87218,22 +87221,40 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1769
+    "tokens": 1666
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 627
+    "tokens": 751
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 2207
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1873
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 751
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 2235
    }
   ],
   "checks": [
-   {
-    "id": "1w-team-okazalas-silneye-aurora-gaming-na-pgl-major-singapore-2026",
-    "at": "2026-12-02T16:58:44.794513+00:00",
-    "status": "no_valid_draft",
-    "title": "1w Team оказалась сильнее Aurora Gaming на PGL Major Singapore 2026"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/yakovlev-o-matche-spartaka-s-dinamo-motivaciya-budet-maksimalnaya-2481645/",
     "at": "2026-12-02T16:59:10.689013+00:00",
@@ -87738,12 +87759,17 @@
     "at": "2026-12-03T05:05:17.976508+00:00",
     "status": "no_valid_draft",
     "title": "Алонсо: «Челси» нуждался в такой победе»"
+   },
+   {
+    "id": "vse-o-novom-pve-rezhime-balagan-bezumiya-v-dota-2-prokhozhdeniye-mekhaniki",
+    "at": "2026-12-03T05:23:03.254271+00:00",
+    "status": "editor_rejected",
+    "title": "Всё о новом PvE-режиме «Балаган безумия» в Dota 2 — прохождение, механики, награды",
+    "review_reason": "Заголовок не подтверждён источником. В первом абзаце текста есть подтверждение выпуска режима в ночь на 3 декабря вместе со вторым актом «Темного карнавала». Во втором абзаце присутствует часть информации о прогрессии и пяти уровнях сложности, однако в источнике нет упоминания о «клоунском» уровне сложности, поэтому часть утверждения не подтверждена. Остальные абзацы содержат частично подтверждённ",
+    "scores": null
    }
   ],
   "deferred": {
-   "8baa58c8dab68a510854": "2026-12-03T08:21:10.519391+03:00",
-   "6cb9174e14219e225cc7": "2026-12-03T08:21:10.519391+03:00",
-   "dd59795f904bcbef0e31": "2026-12-03T08:21:10.519391+03:00",
    "21fa9a2796c3c05dab7c": "2026-12-03T08:24:03.667398+03:00",
    "5dd29fd8e9a0ecf70f3e": "2026-12-03T08:24:03.667398+03:00",
    "f64d4013594c29cf1659": "2026-12-03T08:24:03.667398+03:00",
@@ -87766,7 +87792,11 @@
    "1bc28efef3ad61d50321": "2026-12-03T08:36:03.425029+03:00",
    "3e5f9e1602c2ab0d5630": "2026-12-03T08:36:03.425029+03:00",
    "ec86eed5b8bdc53ce390": "2026-12-03T08:36:03.425029+03:00",
-   "6dc5abe6127512490a9b": "2026-12-03T08:36:03.425029+03:00"
+   "6dc5abe6127512490a9b": "2026-12-03T08:36:03.425029+03:00",
+   "8baa58c8dab68a510854": "2026-12-03T08:42:03.550786+03:00",
+   "6cb9174e14219e225cc7": "2026-12-03T08:42:03.550786+03:00",
+   "dd59795f904bcbef0e31": "2026-12-03T08:42:03.550786+03:00",
+   "261a6bdc98e8841742ed": "2026-12-03T08:42:03.550786+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
