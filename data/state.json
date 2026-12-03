@@ -3461,9 +3461,9 @@
    }
   },
   "source": {
-   "last_success": "2026-12-03T13:39:23.902469+00:00",
+   "last_success": "2026-12-03T13:59:24.339752+00:00",
    "parsed": 380,
-   "added": 76,
+   "added": 58,
    "discovered_matches": 34,
    "pages": 20,
    "errors": [],
@@ -3477,13 +3477,13 @@
    }
   },
   "error": null,
-  "tips": 30074,
+  "tips": 30101,
   "snapshots": 699,
-  "unmapped_markets": 45565,
+  "unmapped_markets": 45596,
   "quote_matches": 357
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-03T16:57:24.981459+03:00",
+  "last_poll": "2026-12-03T16:59:24.339752+03:00",
   "cursor": "646",
   "posts": [
    {
@@ -4496,36 +4496,6 @@
    "edge": -0.06793,
    "estimated": true
   },
-  "esports|CS2|1817110": {
-   "reason": "edge_below_minimum",
-   "checked_at": "2026-11-28T11:25:23.753976+00:00",
-   "kickoff": "2026-11-28T14:40:00+03:00",
-   "sport": "esports",
-   "id": "1817110",
-   "home": "FUT Esports",
-   "away": "100 Thieves",
-   "priced_markets": 2,
-   "market": "Победа: FUT Esports",
-   "probability": 0.6341,
-   "odds": 1.5,
-   "edge": -0.04885,
-   "estimated": false
-  },
-  "esports|DOTA|1816497": {
-   "reason": "no_real_odds",
-   "checked_at": "2026-11-28T11:25:19.365055+00:00",
-   "kickoff": "2026-11-28T14:30:00+03:00",
-   "sport": "esports",
-   "id": "1816497",
-   "home": "Team Yandex",
-   "away": "Team Liquid",
-   "priced_markets": 0,
-   "market": "Всухую (2:0 или 0:2)",
-   "probability": 0.6807,
-   "odds": 1.37,
-   "edge": -0.06744,
-   "estimated": true
-  },
   "football|D2|401885044": {
    "reason": "no_qualified_real_market",
    "checked_at": "2026-11-28T11:47:20.352647+00:00",
@@ -4554,22 +4524,6 @@
    "probability": 0.6538,
    "odds": 1.4,
    "edge": -0.08468,
-   "estimated": false
-  },
-  "football|D2|401885043": {
-   "reason": "published",
-   "checked_at": "2026-11-28T10:59:36.553887+00:00",
-   "kickoff": "2026-11-28T15:00:00+03:00",
-   "sport": "football",
-   "id": "401885043",
-   "home": "Хольштайн Киль",
-   "away": "Кайзерслаутерн",
-   "market": "ТМ 2.5",
-   "strategy": "external_trial",
-   "source_count": 2,
-   "probability": 0.4481,
-   "odds": 2.08,
-   "edge": -0.06795,
    "estimated": false
   },
   "football|KSA|401900442": {
@@ -4601,22 +4555,6 @@
    "odds": 1.76,
    "edge": -0.0716,
    "estimated": true
-  },
-  "football|E1|401880133": {
-   "reason": "published",
-   "checked_at": "2026-11-28T11:29:29.498685+00:00",
-   "kickoff": "2026-11-28T15:30:00+03:00",
-   "sport": "football",
-   "id": "401880133",
-   "home": "Линкольн Сити",
-   "away": "Вулверхэмптон",
-   "market": "ТБ 2.5",
-   "strategy": "external_trial",
-   "source_count": 12,
-   "probability": 0.5349,
-   "odds": 1.75,
-   "edge": -0.06392,
-   "estimated": false
   },
   "football|E1|401880131": {
    "reason": "no_qualified_real_market",
@@ -11926,6 +11864,48 @@
    "odds": 1.91,
    "edge": -0.05474,
    "estimated": false
+  },
+  "tennis|WTA|186913": {
+   "reason": "insufficient_history_or_odds",
+   "checked_at": "2026-12-03T13:59:51.104882+00:00",
+   "kickoff": "2026-12-03T18:00:00+03:00",
+   "sport": "tennis",
+   "id": "186913",
+   "home": "Мари Вогт",
+   "away": "Мириана Тона"
+  },
+  "tennis|WTA|186910": {
+   "reason": "insufficient_history_or_odds",
+   "checked_at": "2026-12-03T13:59:52.533007+00:00",
+   "kickoff": "2026-12-03T18:00:00+03:00",
+   "sport": "tennis",
+   "id": "186910",
+   "home": "Абигаил Ренчели",
+   "away": "Дилетта Черубини"
+  },
+  "tennis|WTA|186908": {
+   "reason": "no_real_odds",
+   "checked_at": "2026-12-03T13:59:54.604422+00:00",
+   "kickoff": "2026-12-03T18:00:00+03:00",
+   "sport": "tennis",
+   "id": "186908",
+   "home": "Валерия Страхова",
+   "away": "Мелл Реаско Гонзалез",
+   "priced_markets": 0,
+   "market": "Будет 2 сета",
+   "probability": 0.5013,
+   "odds": 1.86,
+   "edge": -0.06758,
+   "estimated": true
+  },
+  "tennis|WTA|186909": {
+   "reason": "insufficient_history_or_odds",
+   "checked_at": "2026-12-03T13:59:56.094207+00:00",
+   "kickoff": "2026-12-03T18:00:00+03:00",
+   "sport": "tennis",
+   "id": "186909",
+   "home": "Фернанда Лабрана",
+   "away": "Дарья Семенистая"
   }
  },
  "source_trial": {
