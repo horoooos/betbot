@@ -127,3 +127,20 @@ class QualityRegressionTests(unittest.TestCase):
         answer={'approved':True,'risks':[],'headline':['S1.0'],'paragraphs':[{'index':0,'evidence':['S1.1']}]}
         result=newsroom.review(draft,[source],lambda _: (answer,True))
         self.assertFalse(result['passed']);self.assertFalse(result['checks']['complete_sentences']);self.assertFalse(result['checks']['balanced_quotes'])
+
+
+class QuoteRegressionTests(unittest.TestCase):
+    def test_mirror_never_splits_a_multisentence_quote(self):
+        from betbot.dzen_single import compose,plain
+        caption='⚽ <b>Тренер поделился ожиданиями от следующей игры</b>\n\nКоманда готовится к важному матчу.\n\n«'+('Тренер оценил подготовку игроков и рассказал о занятиях. '*18)+'», — сообщил клуб.\n\nСледующий матч состоится на домашнем стадионе.\n\n#футбол'
+        text,_=compose(caption)
+        self.assertEqual(plain(text).count('«'),plain(text).count('»'))
+        self.assertIn('Следующий матч',text)
+
+    def test_paraphrase_cannot_be_presented_as_a_direct_quote(self):
+        text='«После напряжённой игры команда вернулась на базу и продолжит подготовку к следующему матчу».'
+        source={'id':'S1','title':'Команда готовится к следующему матчу','text':'После трудной встречи футболисты отправились на базу для подготовки к очередной игре.'}
+        draft={'title':source['title'],'text':text}
+        answer={'approved':True,'risks':[],'headline':['S1.0'],'paragraphs':[{'index':0,'evidence':['S1.1']}]}
+        result=newsroom.review(draft,[source],lambda _: (answer,True))
+        self.assertFalse(result['passed']);self.assertFalse(result['checks']['quotes_exact'])

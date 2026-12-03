@@ -132,10 +132,11 @@ def review(news,sources,ask,require_depth=False):
          'not_long_copy':copied<=.25,'paragraphs_readable':max(map(len,paragraphs),default=0)<=650,
          'paragraph_structure':len(paragraphs)>=2 or len(text)<450,
          'complete_sentences':all(re.search(r'[.!?…][»”\"\)]*$',p) for p in paragraphs),
-         'balanced_quotes':text.count('«')==text.count('»')}
+         'balanced_quotes':text.count('«')==text.count('»'),
+         'quotes_exact':all(normalized(q) in normalized(source) for q in re.findall(r'«([^«»]{60,})»',text))}
  passed=all(checks.values())
  return {'passed':passed,'reason':'ready' if passed else 'quality_threshold','checks':checks,
-         'review':{'reason':'Исправь замечания: '+', '.join(k for k,v in checks.items() if not v)+'. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки. Факты не меняй.'},
+         'review':{'reason':'Исправь замечания: '+', '.join(k for k,v in checks.items() if not v)+'. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, например: По мнению Геркуса, ... . Факты не меняй.'},
          'metrics':{'long_verbatim_fraction':round(copied,3),'source_count':len(sources),'paragraph_count':len(paragraphs)},
          'evidence':result,'source_count':len(sources)}
 

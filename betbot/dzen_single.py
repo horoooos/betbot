@@ -93,8 +93,12 @@ def compose(caption, continuation='', attribution=''):
         chunks=[]
         for para in paras:
             sentences=re.split(r'(?<=[.!?…])\s+(?=[А-ЯЁA-Z«\d\U0001F000-\U0001FFFF⚽])',para)
-            sentences=[v for v in sentences if re.search(r'[.!?…][»”"]?$',v)]
-            if sentences:chunks.append(sentences)
+            balanced=[];pending=''
+            for sentence in sentences:
+                pending=(pending+' '+sentence).strip()
+                if pending.count('«')==pending.count('»') and re.search(r'[.!?…][»”"]?$',pending):
+                    balanced.append(pending);pending=''
+            if balanced:chunks.append(balanced)
         indexes=[]
         for i,sentences in enumerate(chunks[:6]):
             if units('\n\n'.join(selected+[sentences[0]]))<=budget:
