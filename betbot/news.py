@@ -293,11 +293,11 @@ def _ask(messages: list[dict]) -> tuple[dict | None, bool]:
     from . import local_writer
     if local_writer.enabled() and deadline-time.monotonic()>10:
         try:
-            answer,usage=local_writer.complete(messages,timeout=min(150,max(10,deadline-time.monotonic())))
-            _AI_EVENTS.append({'provider':'local_cpu','model':'Qwen2.5-1.5B-Q4_K_M','status':200,'tokens':usage.get('total_tokens',0)})
+            answer,usage=local_writer.complete(messages,timeout=min(180,max(10,deadline-time.monotonic())))
+            _AI_EVENTS.append({'provider':'local_cpu','model':'Qwen2.5-3B-Q4_K_M','status':200,'tokens':usage.get('total_tokens',0)})
             return answer,False
         except Exception as exc:
-            _AI_EVENTS.append({'provider':'local_cpu','model':'Qwen2.5-1.5B-Q4_K_M','status':'unavailable','error':type(exc).__name__})
+            _AI_EVENTS.append({'provider':'local_cpu','model':'Qwen2.5-3B-Q4_K_M','status':'unavailable','error':type(exc).__name__})
     return None,False
 
 

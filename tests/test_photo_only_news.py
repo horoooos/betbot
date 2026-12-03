@@ -144,3 +144,14 @@ class QuoteRegressionTests(unittest.TestCase):
         answer={'approved':True,'risks':[],'headline':['S1.0'],'paragraphs':[{'index':0,'evidence':['S1.1']}]}
         result=newsroom.review(draft,[source],lambda _: (answer,True))
         self.assertFalse(result['passed']);self.assertFalse(result['checks']['quotes_exact'])
+
+
+class LocalReviewSchemaTests(unittest.TestCase):
+    def test_cpu_schema_requires_each_actual_paragraph_and_only_known_evidence_ids(self):
+        import json
+        from betbot.local_writer import review_schema
+        request={'evidence':[{'id':'S1.0','text':'Заголовок'},{'id':'S1.1','text':'Подробности'}], 'body':[{'index':0,'text':'Первый абзац'},{'index':1,'text':'Второй абзац'}]}
+        schema=review_schema([{'role':'system','content':'Ты главный редактор'},{'role':'user','content':json.dumps(request)}])
+        self.assertEqual(schema['properties']['paragraphs']['required'],['0','1'])
+        self.assertFalse(schema['properties']['paragraphs']['additionalProperties'])
+        self.assertEqual(schema['properties']['headline']['items']['enum'],['S1.0','S1.1'])
