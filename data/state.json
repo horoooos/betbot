@@ -1685,7 +1685,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-04T00:35:49.263028+03:00",
+ "news_next": "2026-12-04T00:41:49.538085+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3297,7 +3297,7 @@
   "external_sources": {
    "providers": {
     "legalbet": {
-     "at": "2026-12-03T21:05:39.460007+00:00",
+     "at": "2026-12-03T21:35:49.538085+00:00",
      "status": "ok",
      "discovered": 3,
      "pages": 3,
@@ -3308,29 +3308,29 @@
      "contexts": 3
     },
     "livesport": {
-     "at": "2026-12-03T21:05:39.460007+00:00",
+     "at": "2026-12-03T21:35:49.538085+00:00",
      "status": "ok",
      "discovered": 8,
      "pages": 6,
      "opinions": 6,
-     "mapped": 3,
+     "mapped": 2,
      "articles_available": 15,
-     "next_offset": 8,
+     "next_offset": 6,
      "contexts": 6
     },
     "metaratings": {
-     "at": "2026-12-03T21:05:39.460007+00:00",
+     "at": "2026-12-03T21:35:49.538085+00:00",
      "status": "ok",
      "discovered": 11,
      "pages": 6,
      "opinions": 24,
      "mapped": 0,
      "articles_available": 37,
-     "next_offset": 15,
+     "next_offset": 10,
      "contexts": 6
     },
     "rb": {
-     "at": "2026-12-03T21:05:39.460007+00:00",
+     "at": "2026-12-03T21:35:49.538085+00:00",
      "status": "ok",
      "discovered": 0,
      "pages": 0,
@@ -3341,7 +3341,7 @@
      "contexts": 0
     },
     "vseprosport": {
-     "at": "2026-12-03T21:05:39.460007+00:00",
+     "at": "2026-12-03T21:35:49.538085+00:00",
      "status": "ok",
      "discovered": 3,
      "pages": 2,
@@ -3486,7 +3486,7 @@
   "quote_matches": 368
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-04T00:33:49.851500+03:00",
+  "last_poll": "2026-12-04T00:35:49.538085+03:00",
   "cursor": "652",
   "posts": [
    {
@@ -91809,8 +91809,8 @@
   "usage_day": "2026-12-04",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 6,
-    "tokens": 3427,
+    "requests": 8,
+    "tokens": 5940,
     "rate_limited": 3
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
@@ -91838,51 +91838,11 @@
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
-    "status": 429
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1632
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 798
+    "tokens": 1347
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/hockey/nhl/news/byvshiy-zaschitnik-cska-nikita-sedov-podpisal-probnyy-kontrakt-s-klubom-ahl-chikago-vulvz-3-dekabrya-2026-2482044/",
-    "at": "2026-12-03T17:51:14.902435+00:00",
-    "status": "no_valid_draft",
-    "title": "Бывший защитник ЦСКА Седов подписал пробный контракт с «Чикаго Вулвз»"
-   },
-   {
-    "id": "g2-esports-zakryla-molodezhnyi-sostav-po-cs2-iz-za-nizkikh-prodazh-stikerov",
-    "at": "2026-12-03T17:55:02.839350+00:00",
-    "status": "paragraph_number_mismatch",
-    "title": "G2 Esports закрыла молодежный состав по CS2 из-за низких продаж стикеров",
-    "review_reason": "",
-    "scores": null
-   },
    {
     "id": "aurora-gaming-proigrala-ninjas-in-pyjamas-na-pgl-major-singapore-2026",
     "at": "2026-12-03T17:55:19.088690+00:00",
@@ -92387,16 +92347,25 @@
     "at": "2026-12-03T21:31:28.199821+00:00",
     "status": "no_valid_draft",
     "title": "Мамаев назвал Глушенкова лучшим игроком сезона: «Молчит и делает результат»"
+   },
+   {
+    "id": "team-falcons-ili-ninjas-in-pyjamas-kto-oderzhit-vtoruyu-pobedu-na-pgl-major",
+    "at": "2026-12-03T21:36:58.105219+00:00",
+    "status": "no_valid_draft",
+    "title": "Team Falcons или Ninjas in Pyjamas — кто одержит вторую победу на PGL Major Singapore 2026?"
+   },
+   {
+    "id": "aurora-gaming-proigrala-ninjas-in-pyjamas-na-pgl-major-singapore-2026",
+    "at": "2026-12-03T21:37:04.096386+00:00",
+    "status": "no_valid_draft",
+    "title": "Aurora Gaming проиграла Ninjas in Pyjamas на PGL Major Singapore 2026"
    }
   ],
   "deferred": {
    "6c4bf513b96cc8c6af6e": "2026-12-04T00:41:39.495641+03:00",
    "414365bdabcc1f2f1c0a": "2026-12-04T00:41:39.495641+03:00",
    "c31b8b12849037563ba0": "2026-12-04T00:41:39.495641+03:00",
-   "6941c5b4eee9a482927f": "2026-12-04T00:31:39.495641+03:00",
    "02f320072204f92cc4d1": "2026-12-04T00:41:39.495641+03:00",
-   "93b7a49b5e63f035bdf7": "2026-12-04T00:31:39.495641+03:00",
-   "1a9c8b393f37f6413999": "2026-12-04T00:33:49.856556+03:00",
    "fc98fd3275999d5ec969": "2026-12-04T00:43:49.856556+03:00",
    "68371ef308f1a2b49ef8": "2026-12-04T00:43:49.856556+03:00",
    "a75987be87fab8cc834d": "2026-12-04T00:43:49.856556+03:00",
@@ -92413,7 +92382,13 @@
    "c46d453fc6389d900589": "2026-12-04T00:49:49.263028+03:00",
    "36d3bebd3a8eb719fa3f": "2026-12-04T00:49:49.263028+03:00",
    "ee2b1d6efcfe4c310a44": "2026-12-04T00:49:49.263028+03:00",
-   "103aaa8bbf64ee44a9f0": "2026-12-04T00:49:49.263028+03:00"
+   "103aaa8bbf64ee44a9f0": "2026-12-04T00:49:49.263028+03:00",
+   "4ddaa103f0773990fc27": "2026-12-04T00:55:49.538085+03:00",
+   "0165757c790ec4e5a955": "2026-12-04T00:55:49.538085+03:00",
+   "a977fa05c3a6e998327a": "2026-12-04T00:55:49.538085+03:00",
+   "6bd2d9facf2a6176ef9b": "2026-12-04T00:55:49.538085+03:00",
+   "6941c5b4eee9a482927f": "2026-12-04T00:45:49.538085+03:00",
+   "93b7a49b5e63f035bdf7": "2026-12-04T00:45:49.538085+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
