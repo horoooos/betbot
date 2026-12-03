@@ -1573,7 +1573,7 @@
  "value_day": "2026-12-02",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-02",
- "site_stamp": "1686|10830|2026-12-03 04|6|0576498b5b9b9299",
+ "site_stamp": "1686|10832|2026-12-03 04|6|b2aec01c46a98dfc",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1748,7 +1748,7 @@
  "push_watch": {},
  "news_video": true,
  "vk_last": 5728,
- "dz_last": 10830,
+ "dz_last": 10832,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -3481,7 +3481,7 @@
   "quote_matches": 344
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-03T04:03:14.495966+03:00",
+  "last_poll": "2026-12-03T04:05:14.158724+03:00",
   "cursor": "635",
   "posts": [
    {
@@ -11844,23 +11844,24 @@
    "estimated": true
   },
   "football|USA|401933735": {
-   "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-03T00:53:40.201692+00:00",
+   "reason": "published",
+   "checked_at": "2026-12-03T01:05:49.973527+00:00",
    "kickoff": "2026-12-03T04:30:00+03:00",
    "sport": "football",
    "id": "401933735",
    "home": "Сент-Луис Сити",
    "away": "Лос-Анджелес",
-   "priced_markets": 6,
-   "market": "Обе забьют — да",
-   "probability": 0.5691,
-   "odds": 1.63,
-   "edge": -0.07237,
-   "estimated": true
+   "market": "ТБ 2.5",
+   "strategy": "external_trial",
+   "source_count": 2,
+   "probability": 0.5222,
+   "odds": 1.8,
+   "edge": -0.06004,
+   "estimated": false
   },
   "football|COL|401936042": {
    "reason": "edge_below_minimum",
-   "checked_at": "2026-12-03T00:53:40.712126+00:00",
+   "checked_at": "2026-12-03T01:05:50.483631+00:00",
    "kickoff": "2026-12-03T04:30:00+03:00",
    "sport": "football",
    "id": "401936042",
@@ -11868,9 +11869,9 @@
    "away": "Индепендьенте Санта-Фе",
    "priced_markets": 7,
    "market": "П1",
-   "probability": 0.6183,
-   "odds": 1.5,
-   "edge": -0.07255,
+   "probability": 0.6364,
+   "odds": 1.46,
+   "edge": -0.07086,
    "estimated": false
   },
   "football|MEX|401931984": {
@@ -38558,6 +38559,49 @@
        "published_at": "2026-12-02T22:35:00+00:00",
        "observed_at": "2026-12-02T22:51:14.911657+00:00",
        "odds": 1.97,
+       "price_kind": "author_recorded"
+      }
+     ]
+    }
+   },
+   "football|USA|401933735": {
+    "status": "open",
+    "id": "401933735",
+    "sport": "football",
+    "div": "USA",
+    "kickoff": "2026-12-03T04:30:00+03:00",
+    "published_at": "2026-12-03T01:05:46.507422+00:00",
+    "msg_id": 10831,
+    "tip": {
+     "key": "O25",
+     "label": "ТБ 2.5",
+     "p": 0.5222,
+     "odds": 1.8,
+     "est": false,
+     "stake": 0.5,
+     "strategy": "external_trial",
+     "selection_mode": "external_fallback",
+     "trial_expires_at": null,
+     "probability_origin": "baseline_model",
+     "model_edge": -0.06012,
+     "source_count": 2,
+     "source_refs": [
+      {
+       "author": "/predictors/dmitry-fedotov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-saint-louis-city-los-angeles-",
+       "published_at": "2026-12-02T20:41:00+00:00",
+       "observed_at": "2026-12-02T20:46:38.032770+00:00",
+       "odds": 1.77,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/igor-ce",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-saint-louis-city-los-angeles-",
+       "published_at": "2026-12-02T21:38:00+00:00",
+       "observed_at": "2026-12-02T21:49:14.515010+00:00",
+       "odds": 1.77,
        "price_kind": "author_recorded"
       }
      ]
