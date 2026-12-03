@@ -1687,7 +1687,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-03T20:26:55.100694+03:00",
+ "news_next": "2026-12-03T20:30:55.011139+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3293,7 +3293,7 @@
   "external_sources": {
    "providers": {
     "legalbet": {
-     "at": "2026-12-03T16:58:10.026966+00:00",
+     "at": "2026-12-03T17:28:55.011139+00:00",
      "status": "ok",
      "discovered": 3,
      "pages": 3,
@@ -3304,29 +3304,29 @@
      "contexts": 3
     },
     "livesport": {
-     "at": "2026-12-03T16:58:10.026966+00:00",
+     "at": "2026-12-03T17:28:55.011139+00:00",
      "status": "ok",
      "discovered": 11,
      "pages": 6,
-     "opinions": 0,
-     "mapped": 0,
+     "opinions": 4,
+     "mapped": 2,
      "articles_available": 12,
-     "next_offset": 8,
-     "contexts": 4
+     "next_offset": 14,
+     "contexts": 3
     },
     "metaratings": {
-     "at": "2026-12-03T16:58:10.026966+00:00",
+     "at": "2026-12-03T17:28:55.011139+00:00",
      "status": "ok",
      "discovered": 7,
      "pages": 6,
      "opinions": 24,
      "mapped": 0,
      "articles_available": 33,
-     "next_offset": 11,
+     "next_offset": 10,
      "contexts": 6
     },
     "rb": {
-     "at": "2026-12-03T16:58:10.026966+00:00",
+     "at": "2026-12-03T17:28:55.011139+00:00",
      "status": "ok",
      "discovered": 0,
      "pages": 0,
@@ -3337,7 +3337,7 @@
      "contexts": 0
     },
     "vseprosport": {
-     "at": "2026-12-03T16:58:10.026966+00:00",
+     "at": "2026-12-03T17:28:55.011139+00:00",
      "status": "ok",
      "discovered": 5,
      "pages": 5,
@@ -3481,7 +3481,7 @@
   "quote_matches": 362
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-03T20:26:54.863441+03:00",
+  "last_poll": "2026-12-03T20:28:55.011139+03:00",
   "cursor": "649",
   "posts": [
    {
@@ -90292,13 +90292,13 @@
   "usage_day": "2026-12-03",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 218,
-    "tokens": 175315,
-    "rate_limited": 87
+    "requests": 220,
+    "tokens": 176768,
+    "rate_limited": 88
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 185,
-    "tokens": 177181,
+    "requests": 186,
+    "tokens": 178616,
     "rate_limited": 65
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -90319,25 +90319,18 @@
   },
   "last_ai_events": [
    {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-1.5B-Q4_K_M",
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1900
+    "tokens": 1435
    }
   ],
   "checks": [
-   {
-    "id": "yekindar-o-matche-protiv-navi-na-meidzhore-na-inferno-byli-prosto-neveroyatnyye",
-    "at": "2026-12-03T15:20:22.771148+00:00",
-    "status": "no_valid_draft",
-    "title": "YEKINDAR о матче против NAVI на мейджоре: «На Inferno были просто невероятные качели, обе команды выдавали безумные раунды»"
-   },
-   {
-    "id": "team-vitality-spravilas-s-astralis-na-pgl-major-singapore-2026",
-    "at": "2026-12-03T15:20:41.343762+00:00",
-    "status": "no_valid_draft",
-    "title": "Team Vitality справилась с Astralis на PGL Major Singapore 2026"
-   },
    {
     "id": "team-spirit-vyigrala-u-team-nemesis-na-dreamleague-season-30",
     "at": "2026-12-03T15:20:47.278053+00:00",
@@ -90834,20 +90827,25 @@
     "at": "2026-12-03T17:25:58.066027+00:00",
     "status": "no_valid_draft",
     "title": "YEKINDAR о матче против NAVI на мейджоре: «На Inferno были просто невероятные качели, обе команды выдавали безумные раунды»"
+   },
+   {
+    "id": "natus-vincere-okazalis-slabeye-furia-esports-na-tretem-yetape-pgl-major",
+    "at": "2026-12-03T17:29:51.385899+00:00",
+    "status": "no_valid_draft",
+    "title": "Natus Vincere оказались слабее FURIA Esports на третьем этапе PGL Major Singapore 2026"
+   },
+   {
+    "id": "team-vitality-spravilas-s-astralis-na-pgl-major-singapore-2026",
+    "at": "2026-12-03T17:29:58.200680+00:00",
+    "status": "no_valid_draft",
+    "title": "Team Vitality справилась с Astralis на PGL Major Singapore 2026"
    }
   ],
   "deferred": {
-   "41d36692784998cc0f39": "2026-12-03T20:27:39.451862+03:00",
-   "fc9abaedcf508db6b924": "2026-12-03T20:27:39.451862+03:00",
-   "4ad3c9f881339110ef42": "2026-12-03T20:27:39.451862+03:00",
-   "ae52de4892aff57e3121": "2026-12-03T20:27:39.451862+03:00",
-   "81964ad8585388168dc7": "2026-12-03T20:27:39.451862+03:00",
    "fc98fd3275999d5ec969": "2026-12-03T20:29:39.936157+03:00",
    "7b6c0f426bb83ea5f921": "2026-12-03T20:29:39.936157+03:00",
    "2fe9fa560adfb8256d6f": "2026-12-03T20:29:39.936157+03:00",
    "0f156277e6f4357e07ac": "2026-12-03T20:38:14.778418+03:00",
-   "06ba94e46ce778d8077b": "2026-12-03T20:28:14.778418+03:00",
-   "1f7a780db103201feacc": "2026-12-03T20:28:14.778418+03:00",
    "93b7a49b5e63f035bdf7": "2026-12-03T20:30:54.766997+03:00",
    "377885607b1449a2477a": "2026-12-03T20:30:54.766997+03:00",
    "4c8049dbb04b6d117e4c": "2026-12-03T20:30:54.766997+03:00",
@@ -90856,7 +90854,13 @@
    "64c86b524ff31e2b9bf2": "2026-12-03T20:44:55.100694+03:00",
    "8200a231295f8be29d8b": "2026-12-03T20:44:55.100694+03:00",
    "02f250ce27e0cbde5b45": "2026-12-03T20:44:55.100694+03:00",
-   "c7c5d4645c7bc305f1bc": "2026-12-03T20:44:55.100694+03:00"
+   "c7c5d4645c7bc305f1bc": "2026-12-03T20:44:55.100694+03:00",
+   "06ba94e46ce778d8077b": "2026-12-03T20:38:55.011139+03:00",
+   "1f7a780db103201feacc": "2026-12-03T20:38:55.011139+03:00",
+   "a7305d343763504f9728": "2026-12-03T20:48:55.011139+03:00",
+   "ee6b1288587a16357a6b": "2026-12-03T20:48:55.011139+03:00",
+   "36d934a7a7dd61bd7444": "2026-12-03T20:48:55.011139+03:00",
+   "cf9a41b01caaa31545cc": "2026-12-03T20:48:55.011139+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
