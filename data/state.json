@@ -1693,7 +1693,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-03T12:14:00.156828+03:00",
+ "news_next": "2026-12-03T12:17:59.299659+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3466,7 +3466,7 @@
   "quote_matches": 354
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-03T12:13:59.746590+03:00",
+  "last_poll": "2026-12-03T12:15:59.299659+03:00",
   "cursor": "639",
   "posts": [
    {
@@ -4441,7 +4441,8 @@
    "401909451": "pre",
    "401877522": "pre",
    "401900863": "pre",
-   "401900866": "pre"
+   "401900866": "pre",
+   "401900869": "pre"
   },
   "daily": {
    "day": "2026-12-03"
@@ -87972,13 +87973,13 @@
   "usage_day": "2026-12-03",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 63,
-    "tokens": 68133,
-    "rate_limited": 10
+    "requests": 69,
+    "tokens": 73711,
+    "rate_limited": 11
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 53,
-    "tokens": 84262,
+    "requests": 60,
+    "tokens": 94142,
     "rate_limited": 1
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -88000,62 +88001,18 @@
   "last_ai_events": [
    {
     "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1574
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 707
+    "tokens": 1717
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1599
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1575
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 717
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1706
+    "tokens": 972
    }
   ],
   "checks": [
-   {
-    "id": "1w-team-okazalas-silneye-aurora-gaming-na-pgl-major-singapore-2026",
-    "at": "2026-12-02T17:34:50.314887+00:00",
-    "status": "no_valid_draft",
-    "title": "1w Team оказалась сильнее Aurora Gaming на PGL Major Singapore 2026"
-   },
-   {
-    "id": "xqc-o-bystrom-zavershenii-matchei-v-lol-v-sravnenii-s-dota-2-to-chto-ty-mozhesh",
-    "at": "2026-12-02T17:40:51.440391+00:00",
-    "status": "no_valid_draft",
-    "title": "XQc о быстром завершении матчей в LoL в сравнении с Dota 2: «То, что ты можешь закончить игру за 20 автоатак — это шутка. Дерьмовая мобилка»"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/v-fakele-rasskazali-o-celyah-na-zimnee-transfernoe-okno-2481646/",
-    "at": "2026-12-02T17:43:47.050258+00:00",
-    "status": "unverifiable_evidence",
-    "title": "В «Факеле» рассказали о целях на зимнее трансферное окно",
-    "review_reason": "",
-    "scores": null
-   },
    {
     "id": "furia-esports-pobedila-ninjas-in-pyjamas-v-pervom-raunde-tretego-yetapa-na-pgl",
     "at": "2026-12-02T17:44:48.923164+00:00",
@@ -88559,6 +88516,28 @@
     "title": "Gizmy о поражении от MOUZ на мейджоре: «Возможно, результат был бы другим, если бы мы забрали лёгкие раунды на Dust2»",
     "review_reason": "",
     "scores": null
+   },
+   {
+    "id": "tn1r-posle-pobedy-nad-nemiga-na-meidzhore-mezhdu-pervoi-i-vtoroi-pereryvchik",
+    "at": "2026-12-03T09:16:50.691821+00:00",
+    "status": "paragraph_number_mismatch",
+    "title": "TN1R после победы над Nemiga на мейджоре: «\"Между первой и второй — перерывчик небольшой\"»",
+    "review_reason": "",
+    "scores": null
+   },
+   {
+    "id": "mouz-oderzhala-pervuyu-pobedu-na-pgl-major-singapore-2026-obygrav-100-thieves",
+    "at": "2026-12-03T09:17:01.382940+00:00",
+    "status": "editor_rejected",
+    "title": "MOUZ одержала первую победу на PGL Major Singapore 2026, обыграв 100 Thieves",
+    "review_reason": "В тексте тела присутствуют неточные сведения, не соответствующие источнику: в оригинальном источнике указано «Дориан xertioN Бермана», а в теле статьи написано «Дориан xertioN Берман», что является ошибкой. Кроме того, в тексте тела присутствует опечатка в имени игрока, что нарушает правила русского языка.",
+    "scores": null
+   },
+   {
+    "id": "xertion-posle-matcha-protiv-100-thieves-na-meidzhore-ochen-vazhno-bylo-nakonets",
+    "at": "2026-12-03T09:17:08.583511+00:00",
+    "status": "no_valid_draft",
+    "title": "XertioN после матча против 100 Thieves на мейджоре: «Очень важно было наконец начать побеждать»"
    }
   ],
   "deferred": {
@@ -88567,7 +88546,10 @@
    "04b5f1652e648aaf0ef5": "2026-12-03T12:32:00.156828+03:00",
    "8baa58c8dab68a510854": "2026-12-03T12:32:00.156828+03:00",
    "6cb9174e14219e225cc7": "2026-12-03T12:32:00.156828+03:00",
-   "f42e1459a465f400aab7": "2026-12-03T12:32:00.156828+03:00"
+   "f42e1459a465f400aab7": "2026-12-03T12:32:00.156828+03:00",
+   "d71e9cb96b1fdcdf0145": "2026-12-03T12:35:59.299659+03:00",
+   "c4ca4825425504509f72": "2026-12-03T12:35:59.299659+03:00",
+   "47cee43fe0df515944f8": "2026-12-03T12:25:59.299659+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
