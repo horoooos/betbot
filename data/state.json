@@ -1685,7 +1685,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-04T00:41:49.538085+03:00",
+ "news_next": "2026-12-04T00:45:49.287146+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3486,7 +3486,7 @@
   "quote_matches": 368
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-04T00:41:49.183050+03:00",
+  "last_poll": "2026-12-04T00:43:49.287146+03:00",
   "cursor": "652",
   "posts": [
    {
@@ -91808,52 +91808,73 @@
   "usage_day": "2026-12-04",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 8,
-    "tokens": 5940,
-    "rate_limited": 3
+    "requests": 10,
+    "tokens": 6526,
+    "rate_limited": 4
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 6,
-    "tokens": 5375,
-    "rate_limited": 2
+    "requests": 9,
+    "tokens": 7431,
+    "rate_limited": 4
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 2,
+    "requests": 5,
     "tokens": 0,
-    "rate_limited": 2
+    "rate_limited": 5
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 2,
+    "requests": 5,
     "tokens": 0,
-    "rate_limited": 2
+    "rate_limited": 5
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 4,
-    "tokens": 5374,
+    "requests": 11,
+    "tokens": 15575,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1614
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 719
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1710
+   },
+   {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1347
+    "tokens": 586
    }
   ],
   "checks": [
-   {
-    "id": "aurora-gaming-proigrala-ninjas-in-pyjamas-na-pgl-major-singapore-2026",
-    "at": "2026-12-03T17:55:19.088690+00:00",
-    "status": "no_valid_draft",
-    "title": "Aurora Gaming проиграла Ninjas in Pyjamas на PGL Major Singapore 2026"
-   },
-   {
-    "id": "natus-vincere-okazalis-slabeye-furia-esports-na-tretem-yetape-pgl-major",
-    "at": "2026-12-03T17:55:35.784592+00:00",
-    "status": "no_valid_draft",
-    "title": "Natus Vincere оказались слабее FURIA Esports на третьем этапе PGL Major Singapore 2026"
-   },
    {
     "id": "team-spirit-protiv-fut-esports-i-1w-team-protiv-furia-opredelilis-pary-v",
     "at": "2026-12-03T17:58:58.714862+00:00",
@@ -92358,13 +92379,25 @@
     "at": "2026-12-03T21:37:04.096386+00:00",
     "status": "no_valid_draft",
     "title": "Aurora Gaming проиграла Ninjas in Pyjamas на PGL Major Singapore 2026"
+   },
+   {
+    "id": "https://www.sport-express.ru/tennis/wta/news/mirra-andreeva-voshla-v-top-10-samyh-vysokooplachivaemyh-sportsmenok-2026-goda-po-versii-sportico-polnyy-reyting-2482051/",
+    "at": "2026-12-03T21:46:45.680095+00:00",
+    "status": "paragraph_number_mismatch",
+    "title": "Мирра Андреева вошла в топ-10 самых высокооплачиваемых спортсменок 2026 года по версии Sportico",
+    "review_reason": "",
+    "scores": null
+   },
+   {
+    "id": "g2-esports-zakryla-molodezhnyi-sostav-po-cs2-iz-za-nizkikh-prodazh-stikerov",
+    "at": "2026-12-03T21:47:55.514744+00:00",
+    "status": "body_too_thin",
+    "title": "G2 Esports закрыла молодежный состав по CS2 из-за низких продаж стикеров",
+    "review_reason": "Материал слишком сухой: нужны минимум 3 разных содержательных абзаца и 550 знаков. Используй детали и контекст исходников без выдумок и повторов.",
+    "scores": null
    }
   ],
   "deferred": {
-   "6c4bf513b96cc8c6af6e": "2026-12-04T00:41:39.495641+03:00",
-   "414365bdabcc1f2f1c0a": "2026-12-04T00:41:39.495641+03:00",
-   "c31b8b12849037563ba0": "2026-12-04T00:41:39.495641+03:00",
-   "02f320072204f92cc4d1": "2026-12-04T00:41:39.495641+03:00",
    "fc98fd3275999d5ec969": "2026-12-04T00:43:49.856556+03:00",
    "68371ef308f1a2b49ef8": "2026-12-04T00:43:49.856556+03:00",
    "a75987be87fab8cc834d": "2026-12-04T00:43:49.856556+03:00",
@@ -92377,7 +92410,6 @@
    "df7f887af957a9c4025a": "2026-12-04T00:45:49.921525+03:00",
    "8fa5389e518b71b361a5": "2026-12-04T00:45:49.921525+03:00",
    "fb32c50fc457f32744be": "2026-12-04T00:49:49.263028+03:00",
-   "f28752abf44f20be189b": "2026-12-04T00:39:49.263028+03:00",
    "c46d453fc6389d900589": "2026-12-04T00:49:49.263028+03:00",
    "36d3bebd3a8eb719fa3f": "2026-12-04T00:49:49.263028+03:00",
    "ee2b1d6efcfe4c310a44": "2026-12-04T00:49:49.263028+03:00",
@@ -92387,7 +92419,13 @@
    "a977fa05c3a6e998327a": "2026-12-04T00:55:49.538085+03:00",
    "6bd2d9facf2a6176ef9b": "2026-12-04T00:55:49.538085+03:00",
    "6941c5b4eee9a482927f": "2026-12-04T00:45:49.538085+03:00",
-   "93b7a49b5e63f035bdf7": "2026-12-04T00:45:49.538085+03:00"
+   "93b7a49b5e63f035bdf7": "2026-12-04T00:45:49.538085+03:00",
+   "6c4bf513b96cc8c6af6e": "2026-12-04T01:03:49.287146+03:00",
+   "414365bdabcc1f2f1c0a": "2026-12-04T01:03:49.287146+03:00",
+   "c31b8b12849037563ba0": "2026-12-04T01:03:49.287146+03:00",
+   "02f320072204f92cc4d1": "2026-12-04T01:03:49.287146+03:00",
+   "82aa837556bfe5909d5d": "2026-12-04T01:03:49.287146+03:00",
+   "19bdaf7527cbefcd70eb": "2026-12-04T01:03:49.287146+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
