@@ -509,7 +509,9 @@
   "https://www.sport-express.ru/football/rfpl/news/alba-otmetil-progress-igrokov-rodiny-pod-svoim-rukovodstvom-2481978/",
   "1w-team-ili-navi-kto-pobedit-vo-vtorom-matche-podryad-na-dreamleague-s30",
   "v-dota-2-ispravili-ryad-oshibok-i-izmenili-rabotu-spellblock",
-  "fallen-vyigral-klatch-1v3-protiv-navi-imeya-13-hp"
+  "fallen-vyigral-klatch-1v3-protiv-navi-imeya-13-hp",
+  "polzovatel-bk-betboom-vyigral-boleye-4-1-mln-postaviv-na-pobedu-team-liquid-v",
+  "chto-my-znayem-o-blob-vozmozhnom-novom-geroye-dota-2"
  ],
  "news_i": 4,
  "oddspapi": {
@@ -1696,7 +1698,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-03T17:47:26.728029+03:00",
+ "news_next": "2026-12-03T17:49:45.723430+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3486,7 +3488,7 @@
   "quote_matches": 358
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-03T17:45:26.728029+03:00",
+  "last_poll": "2026-12-03T17:47:45.723430+03:00",
   "cursor": "648",
   "posts": [
    {
@@ -4435,7 +4437,7 @@
    "401936535": "pre",
    "401931999": "pre",
    "401900440": "in",
-   "401900864": "pre",
+   "401900864": "in",
    "401900867": "pre",
    "1847877": "in",
    "1847883": "in",
@@ -90221,32 +90223,55 @@
   "usage_day": "2026-12-03",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 152,
-    "tokens": 148945,
-    "rate_limited": 43
+    "requests": 155,
+    "tokens": 149458,
+    "rate_limited": 45
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 127,
+    "requests": 128,
     "tokens": 154947,
-    "rate_limited": 26
+    "rate_limited": 27
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 40,
+    "requests": 43,
     "tokens": 1459,
-    "rate_limited": 39
+    "rate_limited": 42
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 56,
+    "requests": 59,
     "tokens": 115553,
-    "rate_limited": 13
+    "rate_limited": 16
    },
    "local_cpu/Qwen2.5-1.5B-Q4_K_M": {
-    "requests": 44,
-    "tokens": 62268,
+    "requests": 54,
+    "tokens": 78128,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-1.5B-Q4_K_M",
+    "status": 200,
+    "tokens": 2790
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 513
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-1.5B-Q4_K_M",
+    "status": 200,
+    "tokens": 2415
+   },
    {
     "provider": "OPENROUTER_KEY",
     "model": "google/gemma-4-31b-it:free",
@@ -90261,17 +90286,10 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-1.5B-Q4_K_M",
     "status": 200,
-    "tokens": 1477
+    "tokens": 2775
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/tarasov-verit-chto-ovchinnikov-stanet-glavnym-trenerom-lokomotiva-2481636/",
-    "at": "2026-12-02T21:16:22.593598+00:00",
-    "status": "published",
-    "title": "Тарасов верит, что Овчинников станет главным тренером «Локомотива»",
-    "message_id": 10799
-   },
    {
     "id": "https://www.sport-express.ru/football/england/news/liverpul-sanderlend-schet-i-rezultat-matcha-13-tura-apl-2-dekabrya-2026-2481751/",
     "at": "2026-12-02T21:52:46.209961+00:00",
@@ -90817,15 +90835,16 @@
     "at": "2026-12-03T14:47:42.284454+00:00",
     "status": "no_valid_draft",
     "title": "Team Vitality справилась с Astralis на PGL Major Singapore 2026"
+   },
+   {
+    "id": "team-spirit-vyigrala-u-team-nemesis-na-dreamleague-season-30",
+    "at": "2026-12-03T14:49:57.484150+00:00",
+    "status": "no_valid_draft",
+    "title": "Team Spirit выиграла у Team Nemesis на DreamLeague Season 30"
    }
   ],
   "deferred": {
-   "bfee3928e18271e3cfdd": "2026-12-03T17:46:23.157493+03:00",
-   "e463c2572a7ba3949bc0": "2026-12-03T17:46:23.157493+03:00",
-   "5a12711e2d4508573895": "2026-12-03T17:46:23.157493+03:00",
    "4c8049dbb04b6d117e4c": "2026-12-03T17:56:40.971471+03:00",
-   "b74854f965a5beeeafa4": "2026-12-03T17:46:40.971471+03:00",
-   "3be2856fb6f78a9d0eeb": "2026-12-03T17:46:40.971471+03:00",
    "aad62e9cad5fef527ad2": "2026-12-03T17:49:26.346591+03:00",
    "53a7a5c55993aea42267": "2026-12-03T17:49:26.346591+03:00",
    "795fd01532c584be751c": "2026-12-03T17:49:26.346591+03:00",
@@ -90833,7 +90852,10 @@
    "6e030c6a9eb20b5583fb": "2026-12-03T17:51:26.911669+03:00",
    "06ba94e46ce778d8077b": "2026-12-03T17:51:26.911669+03:00",
    "5d398647479e82ac0137": "2026-12-03T17:55:26.728029+03:00",
-   "1f7a780db103201feacc": "2026-12-03T17:55:26.728029+03:00"
+   "1f7a780db103201feacc": "2026-12-03T17:55:26.728029+03:00",
+   "bfee3928e18271e3cfdd": "2026-12-03T18:07:45.723430+03:00",
+   "e463c2572a7ba3949bc0": "2026-12-03T18:07:45.723430+03:00",
+   "377885607b1449a2477a": "2026-12-03T17:57:45.723430+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
