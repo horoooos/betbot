@@ -1546,7 +1546,7 @@
  "value_day": "2026-12-03",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-03",
- "site_stamp": "1695|10885|2026-12-03 16|6|21beb1d8817e2dc9",
+ "site_stamp": "1695|10888|2026-12-03 16|6|9d1fa84ba9deae59",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1724,7 +1724,7 @@
  "push_watch": {},
  "news_video": true,
  "vk_last": 5728,
- "dz_last": 10885,
+ "dz_last": 10888,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -2065,14 +2065,14 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 10872,
- "vk_story_err": "VK stories: сервер не вернул upload_result",
+ "vk_story_last": 10873,
+ "vk_story_err": null,
  "push_weekly": "2026-48",
- "vk_story_at": 1796296857.0100973,
- "vk_story_url": "https://vk.com/story-228963529_456239273",
+ "vk_story_at": 1796305251.7676282,
+ "vk_story_url": "https://vk.com/story-228963529_456239274",
  "vk_story_day": {
   "date": "2026-12-03",
-  "count": 10
+  "count": 11
  },
  "vk_legacy_pending": [
   {
@@ -3461,10 +3461,10 @@
    }
   },
   "source": {
-   "last_success": "2026-12-03T13:17:40.240615+00:00",
+   "last_success": "2026-12-03T13:39:23.902469+00:00",
    "parsed": 380,
-   "added": 41,
-   "discovered_matches": 33,
+   "added": 76,
+   "discovered_matches": 34,
    "pages": 20,
    "errors": [],
    "parsed_by_sport": {
@@ -3477,13 +3477,13 @@
    }
   },
   "error": null,
-  "tips": 30042,
+  "tips": 30074,
   "snapshots": 697,
-  "unmapped_markets": 45521,
+  "unmapped_markets": 45565,
   "quote_matches": 357
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-03T16:35:40.985734+03:00",
+  "last_poll": "2026-12-03T16:39:23.902469+03:00",
   "cursor": "646",
   "posts": [
    {
@@ -4478,21 +4478,6 @@
   }
  },
  "forecast_decisions": {
-  "esports|CS2|1817109": {
-   "reason": "no_real_odds",
-   "checked_at": "2026-11-28T10:03:23.145948+00:00",
-   "kickoff": "2026-11-28T13:10:00+03:00",
-   "sport": "esports",
-   "id": "1817109",
-   "home": "Liquid",
-   "away": "Eternal Fire",
-   "priced_markets": 0,
-   "market": "Победа: Liquid",
-   "probability": 0.6848,
-   "odds": 1.36,
-   "edge": -0.06867,
-   "estimated": true
-  },
   "esports|CS2|1817108": {
    "reason": "insufficient_history_or_odds",
    "checked_at": "2026-11-28T10:25:21.568406+00:00",
@@ -11915,6 +11900,22 @@
    "odds": 1.89,
    "edge": -0.07144,
    "estimated": true
+  },
+  "football|KSA|401900440": {
+   "reason": "published",
+   "checked_at": "2026-12-03T13:40:01.229572+00:00",
+   "kickoff": "2026-12-03T17:40:00+03:00",
+   "sport": "football",
+   "id": "401900440",
+   "home": "Аш-Шабаб",
+   "away": "Аль-Иттифак",
+   "market": "П1",
+   "strategy": "external_trial",
+   "source_count": 6,
+   "probability": 0.4855,
+   "odds": 1.95,
+   "edge": -0.05328,
+   "estimated": false
   }
  },
  "source_trial": {
@@ -38731,6 +38732,85 @@
     "settled_at": "2026-12-03T05:22:03.550786+00:00",
     "hit": true,
     "profit_pct": 0.495
+   },
+   "football|KSA|401900440": {
+    "status": "open",
+    "id": "401900440",
+    "sport": "football",
+    "div": "KSA",
+    "kickoff": "2026-12-03T17:40:00+03:00",
+    "published_at": "2026-12-03T13:39:57.661700+00:00",
+    "msg_id": 10887,
+    "tip": {
+     "key": "H",
+     "label": "П1",
+     "p": 0.4855,
+     "odds": 1.95,
+     "est": false,
+     "stake": 0.5,
+     "strategy": "external_trial",
+     "selection_mode": "external_fallback",
+     "trial_expires_at": null,
+     "probability_origin": "baseline_model",
+     "model_edge": -0.05322,
+     "source_count": 6,
+     "source_refs": [
+      {
+       "author": "/predictors/artemiy-rudenko",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-al-shabab-al-ettifaq",
+       "published_at": "2026-12-02T11:06:00+00:00",
+       "observed_at": "2026-12-03T03:03:10.509784+00:00",
+       "odds": 1.81,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/artem-lasin",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-al-shabab-al-ettifaq",
+       "published_at": "2026-12-02T17:48:00+00:00",
+       "observed_at": "2026-12-03T03:03:10.509784+00:00",
+       "odds": 1.81,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksei-egorov-26",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-al-shabab-al-ettifaq",
+       "published_at": "2026-12-03T07:51:00+00:00",
+       "observed_at": "2026-12-03T07:59:40.732333+00:00",
+       "odds": 1.79,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/vasylenko-jr",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-al-shabab-al-ettifaq",
+       "published_at": "2026-12-03T08:29:00+00:00",
+       "observed_at": "2026-12-03T09:41:59.504018+00:00",
+       "odds": 1.79,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/vitalii-mixeev-3",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-al-shabab-al-ettifaq",
+       "published_at": "2026-12-03T10:02:00+00:00",
+       "observed_at": "2026-12-03T12:56:55.581176+00:00",
+       "odds": 1.79,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/dmitrii-reznikov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-al-shabab-al-ettifaq",
+       "published_at": "2026-12-03T12:06:00+00:00",
+       "observed_at": "2026-12-03T12:56:55.581176+00:00",
+       "odds": 1.85,
+       "price_kind": "author_recorded"
+      }
+     ]
+    }
    }
   }
  },
@@ -90244,7 +90324,6 @@
    "6d1e1ed6ae51e13c"
   ]
  },
- "vk_story_retry_at": 1796305155.6702626,
  "mod_poll": {
   "key": "E0|401878749",
   "id": "401878749",
