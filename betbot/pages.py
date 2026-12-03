@@ -244,6 +244,10 @@ def _crumbs(prefix: str, items: list[tuple[str, str | None]]) -> tuple[str, dict
 # ── новости ───────────────────────────────────────────────────────────────────
 
 def _news(store: dict[int, dict]) -> list[dict]:
+    from .news_policy import no_credit_photo
+    try: provenance=json.loads((DATA/'state.json').read_text(encoding='utf-8')).get('newsroom',{}).get('published',[])
+    except (OSError,ValueError): provenance=[]
+    eligible={int(p['message_id']) for p in provenance if p.get('message_id') and no_credit_photo(p.get('photo'))}
     from .news_corrections import apply as apply_corrections
     store=apply_corrections(dict(store))
     out = []
@@ -281,7 +285,7 @@ def _news(store: dict[int, dict]) -> list[dict]:
             body_html += "\n\n" + conts[p["id"]]
         t = pd.Timestamp(p["t"]).tz_convert("Europe/Moscow")
         out.append({"id": p["id"], "title": title, "sport": NEWS_TAGS[tail], "t": t, "photo": p.get("photo"),
-                    "body": body_html.strip(), "complete": complete, "desc": " ".join(lines[1:3])[:240],
+                    "photo_publishable":int(p["id"]) in eligible, "body": body_html.strip(), "complete": complete, "desc": " ".join(lines[1:3])[:240],
                     "url": f"news/{p['id']}-{slug(title)}.html"})
     return sorted(out, key=lambda x: x["t"], reverse=True)
 
@@ -830,19 +834,19 @@ def _vk_rss(news: list[dict], now: pd.Timestamp, *, article=False) -> str:
     if digest:
         news=[n for n in news if n['title']!=digest['title']]+[digest]
     from .vk_rss import is_news
-    selected = [n for n in news if is_news(n) and n.get("photo") and n.get("complete", True) and since <= pd.Timestamp(n["t"]) <= now
+    selected = [n for n in news if is_news(n) and n.get("photo_publishable",True) and n.get("photo") and n.get("complete", True) and since <= pd.Timestamp(n["t"]) <= now
                 and now - pd.Timestamp(n["t"]) <= pd.Timedelta(hours=24)]
     probe = DATA / "vk_rss_probe.json"
     if probe.exists():
         entry = json.loads(probe.read_text(encoding="utf-8"))
         published = pd.Timestamp(entry["t"])
-        if since <= published <= now and now - published <= pd.Timedelta(hours=24):
+        if entry.get("photo_publishable") is True and since <= published <= now and now - published <= pd.Timedelta(hours=24):
             selected.append(entry)
     seed = DATA / "vk_rss_article_seed.json"
     if seed.exists():
         entry = json.loads(seed.read_text(encoding="utf-8"))
         published = pd.Timestamp(entry["t"])
-        if since <= published <= now and now - published <= pd.Timedelta(hours=24):
+        if entry.get("photo_publishable") is True and since <= published <= now and now - published <= pd.Timedelta(hours=24):
             selected.append(entry)
     illustrated = []
     transport_file = DATA / 'vk_rss_ascii_since.txt'

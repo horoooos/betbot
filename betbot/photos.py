@@ -99,6 +99,7 @@ def _commons_info(files: list[str], min_w: int = 600, min_h: int = 400) -> list[
                         "uploaded_at": ii.get("timestamp", ""),
                         "license_url": meta.get("LicenseUrl", {}).get("value", ""),
                         "license": _strip(meta.get("LicenseShortName", {}).get("value", "")),
+                        "attribution_required": _strip(meta.get("AttributionRequired", {}).get("value", "")),
                         "source": "Wikimedia Commons"})
     return out
 
@@ -119,13 +120,13 @@ def _wikidata_entity(q: str, sport: str) -> tuple[dict, str]:
         ids = [x["id"] for x in found.get("search", [])]
     if not ids:
         return {}, ""
-    ents = _get(WD, action="wbgetentities", format="json", ids="|".join(ids), props="claims|descriptions|labels",
+    ents = _get(WD, action="wbgetentities", format="json", ids="|".join(ids), props="claims|descriptions|labels|aliases",
                 languages="ru|en").get("entities", {})
     words = [w.lower()[:5] for w in re.findall(r"\w{3,}", q)]
     for eid in ids:   # по порядку релевантности поиска
         e = ents.get(eid) or {}
         desc = " ".join(d.get("value", "") for d in e.get("descriptions", {}).values()).lower()
-        label = " ".join(lb.get("value", "") for lb in e.get("labels", {}).values()).lower()
+        label = " ".join([lb.get("value", "") for lb in e.get("labels", {}).values()]+[alias.get("value", "") for values in e.get("aliases",{}).values() for alias in values]).lower()
         if not sport_identity(desc, sport) or not all(w in label for w in words):
             continue
         en = (e.get("labels", {}).get("en") or {}).get("value", "")
@@ -147,6 +148,15 @@ def _wikidata(q: str, sport: str) -> tuple[list[dict], str]:
 def venue_photos(q: str, sport: str) -> list[dict]:
     """A club's linked home venue is an illustration, never a portrait of a player."""
     entity,en=_wikidata_entity(q,sport)
+    if not entity and re.search(r'stadium|arena|court|стадион|арена',q,re.I):
+        words=[w.casefold() for w in re.findall(r'[A-Za-zА-Яа-яЁё]{4,}',q)]
+        result=[]
+        for p in _commons_search(q):
+            metadata=(p.get('title','')+' '+p.get('description','')).casefold()
+            if len(words)>=3 and all(w in metadata for w in words) and sport_identity(metadata,sport):
+                result.append({**p,'entity':q,'query':q,'role':'club_venue_illustration',
+                               'identity_proof':'exact named venue in primary Commons metadata','identity_sport':sport})
+        return result
     ids=[c.get('mainsnak',{}).get('datavalue',{}).get('value',{}).get('id') for c in entity.get('claims',{}).get('P115',[])]
     ids=[v for v in ids if v][:2]
     if not ids:return []

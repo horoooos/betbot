@@ -85,25 +85,29 @@ def compose(caption, continuation='', attribution=''):
     footer=(copyright_line+'\n\n' if copyright_line else '')+' '.join(tags)
     budget = 1024 - units(title + '\n\n' + plain(footer)) - 2
     selected = []
-    for para in paras:
-        if units('\n\n'.join(selected + [para])) <= budget:
-            selected.append(para)
-            continue
-        # Extractive shortening uses existing complete sentences only.
-        sentences = re.split(r'(?<=[.!?…])\s+(?=[А-ЯЁA-Z«\d\U0001F000-\U0001FFFF⚽])', para)
-        fit = []
-        for sentence in sentences:
-            if not re.search(r'[.!?…][»”"]?$', sentence):
-                continue
-            candidate = '\n\n'.join(selected + [' '.join(fit + [sentence])])
-            if units(candidate) <= budget:
-                fit.append(sentence)
-            else:
-                break
-        if fit:
-            selected.append(' '.join(fit))
-        # Keep a coherent prefix: later paragraphs may depend on omitted context.
-        break
+    if units('\n\n'.join(paras))<=budget:
+        selected=paras
+    else:
+        # Preserve the event, details AND context instead of spending the entire
+        # caption on the first long paragraph and losing all following facts.
+        chunks=[]
+        for para in paras:
+            sentences=re.split(r'(?<=[.!?…])\s+(?=[А-ЯЁA-Z«\d\U0001F000-\U0001FFFF⚽])',para)
+            sentences=[v for v in sentences if re.search(r'[.!?…][»”"]?$',v)]
+            if sentences:chunks.append(sentences)
+        indexes=[]
+        for i,sentences in enumerate(chunks[:6]):
+            if units('\n\n'.join(selected+[sentences[0]]))<=budget:
+                selected.append(sentences[0]);indexes.append(i);sentences.pop(0)
+            elif i==0:break
+        changed=True
+        while changed:
+            changed=False
+            for position,i in enumerate(indexes):
+                if not chunks[i]:continue
+                candidate=list(selected);candidate[position]+=' '+chunks[i][0]
+                if units('\n\n'.join(candidate))<=budget:
+                    selected=candidate;chunks[i].pop(0);changed=True
     if paras and not selected:
         raise ValueError('No complete lead fits the mirror photo caption')
     text = '<b>' + escape(title) + '</b>'

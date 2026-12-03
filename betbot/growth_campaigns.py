@@ -12,6 +12,8 @@ from . import growth
 DIGEST=growth.ROOT/'data/state.json'
 
 def saved_digest():
+    from .news_policy import PHOTO_ONLY_NEWS
+    if PHOTO_ONLY_NEWS:return None
     if not DIGEST.exists():return None
     data=json.loads(DIGEST.read_text(encoding='utf-8'));n=(data.get('growth') or {}).get('digest')
     if not n:return None
@@ -26,6 +28,10 @@ def _news():
 def run(state,now,checkpoint=lambda:None,force_video=""):
     from . import telegram,pages,promotion
     now=pd.Timestamp(now).tz_convert('Europe/Moscow');day=now.strftime('%Y-%m-%d');record=state.setdefault('growth',{})
+    from .news_policy import PHOTO_ONLY_NEWS
+    if PHOTO_ONLY_NEWS:
+        record.update(digest_status="disabled_photo_only",video_status="disabled_photo_only")
+        return
     news=_news()
     if now.hour>=20 and record.get('digest_day')!=day:
         item=growth.digest_item(news,now)

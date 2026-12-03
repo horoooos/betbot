@@ -19,6 +19,7 @@ class EditorialDeliveryTests(unittest.TestCase):
                         "html": '📖 Продолжение\n\nЗаключительный абзац, который нельзя потерять.\n\n<a>#футбол</a>'}
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
+            (root / 'state.json').write_text(json.dumps({'newsroom':{'published':[{'message_id':100,'photo':{'license':'CC0','license_url':'https://creativecommons.org/publicdomain/zero/1.0/'}}]}}))
             (root / 'vk_rss_since.txt').write_text('2026-11-14T09:00:00Z')
             image = root / 'docs/rss-images/100.jpg'
             image.parent.mkdir(parents=True)

@@ -1,0 +1,76 @@
+import unittest,os
+from unittest.mock import patch
+from betbot import news_policy,news,newsroom,dzen,news_photos,growth_campaigns
+
+ZERO={'license':'CC0 1.0','license_url':'https://creativecommons.org/publicdomain/zero/1.0/'}
+
+
+class PhotoOnlyPolicyTests(unittest.TestCase):
+    def test_only_confirmed_no_credit_licences_are_accepted(self):
+        self.assertTrue(news_policy.no_credit_photo(ZERO))
+        for value in ({**ZERO,'owned':True},{**ZERO,'attribution_required':True},
+                      {'license':'CC BY 4.0','license_url':'https://creativecommons.org/licenses/by/4.0/'},
+                      {**ZERO,'license_url':'https://unverified.test/cc0'}):
+            self.assertFalse(news_policy.no_credit_photo(value))
+    def test_no_picture_does_not_turn_into_our_infographic(self):
+        from test_newsroom import NewsPublicationIntegrationTests
+        probe=NewsPublicationIntegrationTests()
+        state,send,_=probe.exercise(photo=False)
+        send.assert_not_called();self.assertNotIn('fresh-one',state.get('news_seen',[]))
+    def test_successful_photo_post_has_no_author_or_video(self):
+        from test_newsroom import NewsPublicationIntegrationTests
+        with patch.object(news.telegram,'send_video') as video:
+            _,send,mirror=NewsPublicationIntegrationTests().exercise()
+        send.assert_called_once();video.assert_not_called()
+        for value in ['©','Фото:','CC0','лицензи']:self.assertNotIn(value,send.call_args.args[1])
+        self.assertNotIn('attribution',mirror.call_args.kwargs)
+    def test_generated_news_campaigns_are_disabled(self):
+        import pandas as pd
+        state={}
+        with patch.object(growth_campaigns,'_news') as fetch:
+            growth_campaigns.run(state,pd.Timestamp('2026-12-03T20:00:00+03:00'))
+        fetch.assert_not_called();self.assertEqual(state['growth']['digest_status'],'disabled_photo_only')
+    def test_unknown_or_attributed_backlog_does_not_reach_mirror(self):
+        self.assertFalse(news_policy.no_credit_photo(news_policy.from_history({},123)))
+
+
+class RichNewsTests(unittest.TestCase):
+    def test_copy_editor_cannot_replace_the_full_article_with_an_intro(self):
+        text=('Команда выиграла матч и прошла в следующий этап соревнований. '*5+'\n\n'+
+              'Тренер рассказал о работе игроков на тренировках и оценил подготовку к следующей встрече. '*5)
+        draft={'title':'Команда победила и продолжит борьбу за кубок','text':text,'sport':'football'}
+        shortened={'ready':True,'title':draft['title'],'text':text[:160]}
+        result=newsroom.copyedit(draft,lambda _: (shortened,True))
+        self.assertGreaterEqual(len(result['text']),len(text))
+    def test_one_sentence_stub_cannot_pass_even_if_editor_would_approve(self):
+        draft={'title':'Тренер поделился ожиданиями от матча','text':'Тренер рассказал о предстоящей игре и назвал своего соперника.'}
+        with patch.object(news,'_ask') as ask:
+            result=newsroom.review(draft,[],ask,require_depth=True)
+        self.assertEqual(result['reason'],'body_too_thin');ask.assert_not_called()
+    def test_draft_is_not_silently_cut_before_full_evidence_review(self):
+        text=('Команда продлила соглашение с наставником после обсуждения итогов сезона. '+
+              'Это решение приняли на заседании руководства клуба, где обсудили подготовку игроков.\n\n'+
+              'Тренер рассказал о занятиях и отметил работу молодых футболистов в основной группе.\n\n'+
+              'В следующем матче команда сыграет на домашнем стадионе перед своими болельщиками.')
+        data={'sport':'football','title':'Клуб сохранил наставника после обсуждения сезона','text':text}
+        item={'title':'Команда сообщила о решении руководства','desc':text,'body':text}
+        with patch.object(news,'_ask',return_value=(data,False)):
+            result=news._rewrite(item)
+        self.assertEqual(result['text'],text)
+    def test_repeated_filler_does_not_make_a_rich_article(self):
+        para='Тренер команды рассказал о подготовке игроков к предстоящему матчу и оценил работу своей команды. '*3
+        self.assertFalse(news_policy.depth('\n\n'.join([para]*3))['passed'])
+    def test_mirror_keeps_context_from_later_paragraphs(self):
+        from betbot.dzen_single import compose
+        paras=['Команда выиграла матч со счётом 2:1. '+'Первый тайм проходил в упорной борьбе. '*12,
+               'Решающий гол был забит после перерыва. '+'Хозяева активно атаковали через фланги. '*12,
+               'Теперь команда занимает третье место в таблице. '+'Следующая встреча пройдёт на домашнем стадионе. '*8]
+        result,_=compose('⚽ Заголовок новости\n\n'+'\n\n'.join(paras)+'\n\n#футбол')
+        self.assertIn('Решающий гол',result);self.assertIn('третье место',result)
+    def test_two_secondary_sources_have_unique_ids(self):
+        import pandas as pd
+        now=pd.Timestamp('2026-12-03T12:00:00Z');title='Команда Спартак победила Зенит в матче Кубка'
+        item={'title':title,'link':'https://one.test/a','when':now,'body':'Сведения о матче. '*30}
+        candidates=[{**item,'link':'https://two.test/a'},{**item,'link':'https://three.test/a'}]
+        rows=newsroom.research(item,candidates,lambda _:('Сведения о матче. '*30,None))
+        self.assertEqual([r['id'] for r in rows],['S1','S2','S3'])
