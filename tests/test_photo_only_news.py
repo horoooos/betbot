@@ -94,3 +94,18 @@ class RichNewsTests(unittest.TestCase):
         candidates=[{**item,'link':'https://two.test/a'},{**item,'link':'https://three.test/a'}]
         rows=newsroom.research(item,candidates,lambda _:('Сведения о матче. '*30,None))
         self.assertEqual([r['id'] for r in rows],['S1','S2','S3'])
+
+
+class PhotoFailureTests(unittest.TestCase):
+    def test_strict_cover_rejects_broken_photo_without_generating_art(self):
+        from betbot import card
+        with patch.object(card,'ai_card') as fallback:
+            with self.assertRaises(ValueError):
+                card.news_card(b'broken','Заголовок','Футбол',require_photo=True)
+        fallback.assert_not_called()
+
+    def test_broken_mirror_photo_never_generates_a_placeholder(self):
+        from betbot import postimg
+        with patch.object(postimg,'_get',return_value=None), patch.object(postimg,'_card') as fallback:
+            self.assertIsNone(postimg.image_for({'photo':'https://example.org/broken.jpg'},'новость'))
+        fallback.assert_not_called()

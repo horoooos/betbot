@@ -313,9 +313,7 @@ def _rewrite(item: dict) -> dict | None:
     title, text = editorial_clean(data.get("title", "")).translate(fix), editorial_clean(body).translate(fix)
     if not (10 <= len(title) <= 110 and 40 <= len(text) <= 3200):
         return None
-    if title.lower() == item["title"].lower():  # нейросеть просто повторила заголовок — не годится
-        return None
-    # «вода» и домыслы: в длинном тексте такие предложения выкидывает _grounded ниже, а не всю новость целиком
+    # Reject an empty retelling, but never silently remove substantive paragraphs.
     words = lambda s: set(re.findall(r"\w{3,}", s.lower()))  # noqa: E731
     if len(words(text) - words(title)) < 6:  # текст — тот же заголовок другими словами, читать нечего
         return None
@@ -436,7 +434,11 @@ def run(state: dict, now: pd.Timestamp, brand: str) -> None:
                 # A suitable licensed photograph may become available on a later pass.
                 seen.remove(item['id']);newsroom.defer(state,item,now,20);continue
             tag = TAGS[sport].lstrip("#").capitalize()
-            png = card.news_card(ph['bytes'], news['title'], tag, brand, sport, "", credit="")
+            try:
+                png = card.news_card(ph['bytes'], news['title'], tag, brand, sport, "", credit="", require_photo=True)
+            except Exception as exc:
+                newsroom.record(state,item,"photo_render_failed",error=type(exc).__name__)
+                seen.remove(item["id"]);newsroom.defer(state,item,now,20);continue
             from .vk_rss import image_valid
             if not image_valid(png):
                 seen.remove(item['id'])

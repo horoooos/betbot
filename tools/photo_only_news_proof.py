@@ -12,7 +12,7 @@ try:
     # This is explicitly a venue test, not a misleading cover for an unrelated article.
     photo=news_photos.find('Taube Family Tennis Stadium','Taube Family Tennis Stadium — теннисный стадион.','tennis',{})
     assert photo and news_policy.no_credit_photo(photo) and not photo.get('owned'),'No verified no-credit photograph'
-    cover=card.news_card(photo['bytes'],'Теннисный стадион Taube Family Tennis Stadium','ТЕННИС','АИ СТАВИТ','tennis',credit='')
+    cover=card.news_card(photo['bytes'],'Теннисный стадион Taube Family Tennis Stadium','ТЕННИС','АИ СТАВИТ','tennis',credit='',require_photo=True)
     assert Image.open(io.BytesIO(cover)).size==(1280,720)
     (OUT/'photo.png').write_bytes(cover)
     report['photo']={k:v for k,v in photo.items() if k!='bytes'}
@@ -22,11 +22,11 @@ try:
         answer,strong=original_ask(messages)
         if isinstance(answer,dict):
             report['response_shapes'].append({'role':messages[0]['content'][:45],
-                'keys':list(answer),'text_characters':len(str(answer.get('text',''))),
+                'keys':list(answer),'answer':answer,'text_characters':len(str(answer.get('text',''))),
                 'paragraph_lengths':[len(str(v)) for v in answer.get('paragraphs',[]) if isinstance(v,str)]})
         return answer,strong
     news._ask=traced_ask
-    deadline=time.monotonic()+540
+    deadline=time.monotonic()+900
     now=pd.Timestamp.now(tz='UTC')
     candidates=news._items('football',deadline=deadline)
     for item in candidates[:24]:
@@ -37,7 +37,7 @@ try:
         enriched={**item,'body':'\n\n'.join('['+s['id']+'] '+s['title']+'\n'+s['text'] for s in sources)}
         news._EDITORIAL_DEADLINE=deadline
         draft,quality=newsroom.prepare(enriched,sources,news._rewrite,news._ask)
-        record={'source':item['link'],'source_characters':len(body),'status':quality['reason']}
+        record={'source':item['link'],'source_characters':len(body),'status':quality['reason'],'quality':quality}
         if draft:record.update(title=draft['title'],characters=len(draft['text']),paragraphs=len(draft['text'].split('\n\n')))
         report['attempts'].append(record)
         if quality['passed']:

@@ -932,7 +932,7 @@ def top_card(picks: list[dict], day: str, brand: str = "") -> bytes:
 
 
 def news_card(photo_url: str | None, title: str, tag: str, brand: str = "", sport: str = "", fallback_prompt: str = "",
-              credit: str = "") -> bytes:
+              credit: str = "", require_photo: bool = False) -> bytes:
     """Новость: фото из источника на весь кадр + наше оформление поверх (плашка рубрики, заголовок, градиент).
 
     Если фото нет или оно не скачалось — картинка от нейросети, а если и она недоступна — наш фирменный фон.
@@ -951,6 +951,8 @@ def news_card(photo_url: str | None, title: str, tag: str, brand: str = "", spor
         except Exception:
             photo = None
     if photo is None:
+        if require_photo:
+            raise ValueError("News photograph is missing or invalid")
         return ai_card(fallback_prompt, title, tag, brand, sport=sport)   # пустой prompt — фирменный фон без нейросети
     src = photo
     # кадрирование «cover»: заполняем 1280×720 без полей, чуть выше центра — там обычно лица и мяч
