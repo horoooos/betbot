@@ -35,6 +35,16 @@ class PhotoOnlyPolicyTests(unittest.TestCase):
 
 
 class RichNewsTests(unittest.TestCase):
+    def test_writer_joins_all_structured_paragraphs(self):
+        parts=['Команда сообщила о продлении соглашения с главным тренером после обсуждения итогов сезона.',
+               'Наставник продолжит работу с молодыми футболистами и проведёт подготовку на домашней базе.',
+               'Руководство обсудило выступление команды и поддержало предложенную тренером программу занятий.',
+               'Следующую встречу футболисты проведут на своём стадионе, а тренировки начнутся после отдыха.']
+        item={'title':'Клуб сообщил о решении руководства','desc':'\n\n'.join(parts),'body':'\n\n'.join(parts)}
+        data={'sport':'football','title':'Клуб сохранил тренера после обсуждения сезона','paragraphs':parts}
+        with patch.object(news,'_ask',return_value=(data,False)):
+            result=news._rewrite(item)
+        self.assertEqual(result['text'].split('\n\n'),parts)
     def test_copy_editor_cannot_replace_the_full_article_with_an_intro(self):
         text=('Команда выиграла матч и прошла в следующий этап соревнований. '*5+'\n\n'+
               'Тренер рассказал о работе игроков на тренировках и оценил подготовку к следующей встрече. '*5)

@@ -16,10 +16,20 @@ try:
     assert Image.open(io.BytesIO(cover)).size==(1280,720)
     (OUT/'photo.png').write_bytes(cover)
     report['photo']={k:v for k,v in photo.items() if k!='bytes'}
+    original_ask=news._ask
+    report['response_shapes']=[]
+    def traced_ask(messages):
+        answer,strong=original_ask(messages)
+        if isinstance(answer,dict):
+            report['response_shapes'].append({'role':messages[0]['content'][:45],
+                'keys':list(answer),'text_characters':len(str(answer.get('text',''))),
+                'paragraph_lengths':[len(str(v)) for v in answer.get('paragraphs',[]) if isinstance(v,str)]})
+        return answer,strong
+    news._ask=traced_ask
     deadline=time.monotonic()+540
     now=pd.Timestamp.now(tz='UTC')
     candidates=news._items('football',deadline=deadline)
-    for item in candidates[:12]:
+    for item in candidates[:24]:
         if time.monotonic()>deadline-70 or len(report['attempts'])>=3:break
         body,_=news._article(item)
         if len(body)<900:continue
