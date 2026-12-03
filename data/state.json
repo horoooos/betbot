@@ -1573,7 +1573,7 @@
  "value_day": "2026-12-02",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-02",
- "site_stamp": "1687|10834|2026-12-03 04|6|e9d33ecb9f567744",
+ "site_stamp": "1687|10836|2026-12-03 04|6|dadd5e20b7cf2abb",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1748,7 +1748,7 @@
  "push_watch": {},
  "news_video": true,
  "vk_last": 5728,
- "dz_last": 10834,
+ "dz_last": 10836,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -3481,7 +3481,7 @@
   "quote_matches": 345
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-03T04:21:14.346993+03:00",
+  "last_poll": "2026-12-03T04:23:14.381458+03:00",
   "cursor": "635",
   "posts": [
    {
@@ -11875,34 +11875,35 @@
    "estimated": false
   },
   "football|MEX|401931984": {
-   "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-03T01:11:40.886964+00:00",
+   "reason": "published",
+   "checked_at": "2026-12-03T01:23:50.546632+00:00",
    "kickoff": "2026-12-03T05:00:00+03:00",
    "sport": "football",
    "id": "401931984",
    "home": "Толука",
    "away": "Крус Асуль",
-   "priced_markets": 3,
-   "market": "Обе забьют — да",
-   "probability": 0.6147,
-   "odds": 1.51,
-   "edge": -0.0718,
-   "estimated": true
+   "market": "Ничья",
+   "strategy": "external_trial",
+   "source_count": 2,
+   "probability": 0.2549,
+   "odds": 3.6,
+   "edge": -0.08236,
+   "estimated": false
   },
   "basketball|NBA|401910083": {
-   "reason": "edge_below_minimum",
-   "checked_at": "2026-12-03T01:11:41.836277+00:00",
+   "reason": "no_qualified_real_market",
+   "checked_at": "2026-12-03T01:23:51.508020+00:00",
    "kickoff": "2026-12-03T05:00:00+03:00",
    "sport": "basketball",
    "id": "401910083",
    "home": "Финикс Санз",
    "away": "Сакраменто Кингз",
    "priced_markets": 6,
-   "market": "ТМ 221.5",
-   "probability": 0.5,
-   "odds": 1.88,
-   "edge": -0.06,
-   "estimated": false
+   "market": "ТМ 227.5",
+   "probability": 0.6597,
+   "odds": 1.41,
+   "edge": -0.06982,
+   "estimated": true
   }
  },
  "source_trial": {
@@ -38605,6 +38606,49 @@
        "published_at": "2026-12-02T21:38:00+00:00",
        "observed_at": "2026-12-02T21:49:14.515010+00:00",
        "odds": 1.77,
+       "price_kind": "author_recorded"
+      }
+     ]
+    }
+   },
+   "football|MEX|401931984": {
+    "status": "open",
+    "id": "401931984",
+    "sport": "football",
+    "div": "MEX",
+    "kickoff": "2026-12-03T05:00:00+03:00",
+    "published_at": "2026-12-03T01:23:47.022836+00:00",
+    "msg_id": 10835,
+    "tip": {
+     "key": "D",
+     "label": "Ничья",
+     "p": 0.2549,
+     "odds": 3.6,
+     "est": false,
+     "stake": 0.5,
+     "strategy": "external_trial",
+     "selection_mode": "external_fallback",
+     "trial_expires_at": null,
+     "probability_origin": "baseline_model",
+     "model_edge": -0.08243,
+     "source_count": 2,
+     "source_refs": [
+      {
+       "author": "/predictors/aleksei-kalinin-12",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-cf-monterrey-toluca",
+       "published_at": "2026-12-02T23:24:00+00:00",
+       "observed_at": "2026-12-02T23:35:14.273521+00:00",
+       "odds": 3.48,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/oleg-nikitin-17",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/03-12-2026-cf-monterrey-toluca",
+       "published_at": "2026-12-03T00:11:00+00:00",
+       "observed_at": "2026-12-03T00:17:14.053100+00:00",
+       "odds": 3.48,
        "price_kind": "author_recorded"
       }
      ]

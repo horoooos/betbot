@@ -16633,7 +16633,10 @@
    }
   },
   "msg_id": 10831,
-  "btn": 2
+  "btn": 2,
+  "close": {
+   "O25": 0.5222
+  }
  },
  "401936042": {
   "status": "waiting_data",
@@ -16644,11 +16647,369 @@
   "retry_at": 1796261114.782941
  },
  "401931984": {
-  "status": "waiting_data",
-  "kickoff": "2026-12-03T05:00:00+03:00",
-  "sport": "football",
+  "id": "401931984",
   "div": "MEX",
-  "reason": "no_qualified_real_market",
-  "retry_at": 1796260874.738391
+  "slug": "mex.1",
+  "kickoff": "2026-12-03T05:00:00+03:00",
+  "state": "pre",
+  "completed": false,
+  "status": "reviewed",
+  "detail": "Scheduled",
+  "home": {
+   "id": "223",
+   "name": "Toluca",
+   "short": "Toluca",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/223.png",
+   "color": "EF0107",
+   "alt": "ffffff",
+   "form": "DWLWD",
+   "score": "0",
+   "ru": "Толука"
+  },
+  "away": {
+   "id": "218",
+   "name": "Cruz Azul",
+   "short": "Cruz Azul",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/218.png",
+   "color": "0000ff",
+   "alt": "ffffff",
+   "form": "DWLWW",
+   "score": "0",
+   "ru": "Крус Асуль"
+  },
+  "odds": {
+   "H": 2.25,
+   "D": 3.6,
+   "A": 3.0,
+   "line": 2.5,
+   "over": 1.645,
+   "under": 2.15,
+   "spread_h": [
+    -0.5,
+    2.15
+   ],
+   "spread_a": [
+    0.5,
+    1.625
+   ]
+  },
+  "venue": "Estadio Nemesio Díez Riega",
+  "clock": "0'",
+  "goals": [],
+  "open": {
+   "D": 0.2615
+  },
+  "top": false,
+  "lam": [
+   1.6864709954451247,
+   1.3612830026904619
+  ],
+  "probs": {
+   "H": 0.4432797925998662,
+   "D": 0.2548793004833743,
+   "A": 0.3018409069167596,
+   "1X": 0.6981590930832404,
+   "12": 0.7451206995166261,
+   "X2": 0.5567202074001343,
+   "BTTS_Y": 0.6146791666719775,
+   "BTTS_N": 0.38532083332802275,
+   "O15": 0.8165888904436219,
+   "U15": 0.18341110955637852,
+   "O25": 0.587422436266739,
+   "U25": 0.41257756373326115,
+   "O35": 0.3634644453822243,
+   "U35": 0.6365355546177759,
+   "H_O05": 0.814827842320263,
+   "H_O15": 0.5025403692293942,
+   "A_O05": 0.7436682531971139,
+   "A_O15": 0.39472820322438895,
+   "H-1.5": 0.23734177552093239,
+   "A+1.5": 0.7626582244790683,
+   "A-1.5": 0.13729311783590079,
+   "H+1.5": 0.8627068821640993,
+   "H-2.5": 0.10086235962727703,
+   "A-2.5": 0.04837172720552346,
+   "H+2.5": 0.9516282727944767,
+   "A+2.5": 0.8991376403727236,
+   "O45": 0.19282222984905104,
+   "U45": 0.8071777701509492,
+   "H_O25": 0.2392084864250944,
+   "A_O25": 0.15722512373147385,
+   "H&O15": 0.37194816763511923,
+   "A&O15": 0.24594449347972946,
+   "H&BTTS": 0.24313111695158107,
+   "A&BTTS": 0.17285182039162345,
+   "1X&U35": 0.44253501109164434,
+   "X2&U35": 0.36787078966421116,
+   "BTTS&O25": 0.49699199168849917,
+   "HT_H": 0.34179084982178853,
+   "HT_D": 0.40499679224676344,
+   "HT_A": 0.2532123579314481,
+   "HT_O05": 0.7368346752477996,
+   "HT_U05": 0.2631653247522003,
+   "HT_O15": 0.40772139030346827,
+   "HT_U15": 0.5922786096965318
+  },
+  "scores": [
+   [
+    "1:1",
+    0.11768717498347821
+   ],
+   [
+    "2:1",
+    0.09188704034514401
+   ],
+   [
+    "1:2",
+    0.07416923654614213
+   ]
+  ],
+  "main": {
+   "key": "D",
+   "label": "Ничья",
+   "p": 0.2549,
+   "odds": 3.6,
+   "est": false,
+   "stake": 0.5,
+   "strategy": "external_trial",
+   "selection_mode": "external_fallback",
+   "trial_expires_at": null,
+   "probability_origin": "baseline_model",
+   "model_edge": -0.08243,
+   "source_count": 2,
+   "source_refs": [
+    {
+     "author": "/predictors/aleksei-kalinin-12",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/03-12-2026-cf-monterrey-toluca",
+     "published_at": "2026-12-02T23:24:00+00:00",
+     "observed_at": "2026-12-02T23:35:14.273521+00:00",
+     "odds": 3.48,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/oleg-nikitin-17",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/03-12-2026-cf-monterrey-toluca",
+     "published_at": "2026-12-03T00:11:00+00:00",
+     "observed_at": "2026-12-03T00:17:14.053100+00:00",
+     "odds": 3.48,
+     "price_kind": "author_recorded"
+    }
+   ]
+  },
+  "bold": {},
+  "value": null,
+  "odds_src": "среднее по букмекерам",
+  "model_w": 0.0,
+  "learned_n": 1687,
+  "stavka_signal": {
+   "status": "insufficient_opinions",
+   "weight": 0.0
+  },
+  "research": {
+   "articles": [],
+   "dossier": {
+    "observed_at": "2026-12-03T01:21:36.057800+00:00",
+    "kickoff": "2026-12-03T02:00:00+00:00",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/mex.1/summary?event=401931984",
+    "status": "available",
+    "facts": {
+     "last5": {
+      "223": [
+       {
+        "res": "D",
+        "gf": 2,
+        "ga": 2,
+        "opp": "América",
+        "home": false,
+        "date": "2026-11-01"
+       },
+       {
+        "res": "W",
+        "gf": 4,
+        "ga": 0,
+        "opp": "Monterrey",
+        "home": true,
+        "date": "2026-11-08"
+       },
+       {
+        "res": "L",
+        "gf": 0,
+        "ga": 2,
+        "opp": "Pachuca",
+        "home": false,
+        "date": "2026-11-21"
+       },
+       {
+        "res": "W",
+        "gf": 2,
+        "ga": 0,
+        "opp": "Atlas",
+        "home": true,
+        "date": "2026-11-26"
+       },
+       {
+        "res": "D",
+        "gf": 2,
+        "ga": 2,
+        "opp": "Atlas",
+        "home": false,
+        "date": "2026-11-29"
+       }
+      ],
+      "218": [
+       {
+        "res": "W",
+        "gf": 2,
+        "ga": 1,
+        "opp": "León",
+        "home": true,
+        "date": "2026-11-02"
+       },
+       {
+        "res": "W",
+        "gf": 3,
+        "ga": 2,
+        "opp": "Tigres UANL",
+        "home": false,
+        "date": "2026-11-08"
+       },
+       {
+        "res": "L",
+        "gf": 0,
+        "ga": 1,
+        "opp": "Guadalajara",
+        "home": false,
+        "date": "2026-11-22"
+       },
+       {
+        "res": "W",
+        "gf": 4,
+        "ga": 0,
+        "opp": "León",
+        "home": false,
+        "date": "2026-11-27"
+       },
+       {
+        "res": "D",
+        "gf": 2,
+        "ga": 2,
+        "opp": "León",
+        "home": true,
+        "date": "2026-11-30"
+       }
+      ]
+     },
+     "h2h": [
+      {
+       "date": "2026-09-26",
+       "home_id": "218",
+       "hs": "3",
+       "as": "3"
+      },
+      {
+       "date": "2026-07-26",
+       "home_id": "223",
+       "hs": "1",
+       "as": "3"
+      },
+      {
+       "date": "2026-02-07",
+       "home_id": "223",
+       "hs": "1",
+       "as": "1"
+      },
+      {
+       "date": "2025-08-24",
+       "home_id": "218",
+       "hs": "1",
+       "as": "0"
+      },
+      {
+       "date": "2025-04-20",
+       "home_id": "223",
+       "hs": "2",
+       "as": "2"
+      }
+     ],
+     "lineups": {
+      "223": {
+       "formation": "4-2-3-1",
+       "starters": [
+        "Luis García",
+        "Federico Pereira",
+        "Bruno Méndez",
+        "Jesús Gallardo",
+        "Santiago Simón",
+        "Nicolás Castro",
+        "Érick Gutiérrez",
+        "Franco Romero",
+        "Paulinho",
+        "Alexis Vega",
+        "Helinho"
+       ]
+      },
+      "218": {
+       "formation": "5-3-2",
+       "starters": [
+        "Andrés Gudiño",
+        "Willer Ditta",
+        "Érik Lira",
+        "Jesús Orozco",
+        "Omar Campos",
+        "Ángel Márquez",
+        "Gonzalo Piovi",
+        "Agustín Palavecino",
+        "José Paradela",
+        "Gabriel Fernandez",
+        "Carlos Rodríguez"
+       ]
+      }
+     },
+     "leaders": {
+      "223": [
+       [
+        "Goals",
+        "Federico Viñas",
+        "Matches: 16, Goals: 8"
+       ],
+       [
+        "Assists",
+        "Helinho",
+        "Matches: 17, Assists: 8"
+       ],
+       [
+        "Total Shots",
+        "Helinho",
+        "47"
+       ]
+      ],
+      "218": [
+       [
+        "Goals",
+        "Nicolás Ibáñez",
+        "Matches: 18, Goals: 7"
+       ],
+       [
+        "Assists",
+        "Carlos Rodríguez",
+        "Matches: 19, Assists: 6"
+       ],
+       [
+        "Total Shots",
+        "Nicolás Ibáñez",
+        "48"
+       ]
+      ]
+     },
+     "venue": "Estadio Nemesio Díez Riega",
+     "city": "Toluca"
+    }
+   }
+  },
+  "extra": null,
+  "msg_id": 10835,
+  "btn": 2
  }
 }
