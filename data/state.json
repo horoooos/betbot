@@ -1685,7 +1685,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-03T22:50:36.832850+03:00",
+ "news_next": "2026-12-03T22:54:36.264611+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3482,7 +3482,7 @@
   "quote_matches": 364
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-03T22:50:36.789146+03:00",
+  "last_poll": "2026-12-03T22:52:36.264611+03:00",
   "cursor": "650",
   "posts": [
    {
@@ -4312,7 +4312,7 @@
    "186857": "pre",
    "186865": "post",
    "186859": "post",
-   "186863": "in",
+   "186863": "post",
    "186877": "pre",
    "186878": "pre",
    "186879": "pre",
@@ -91521,52 +91521,55 @@
   "usage_day": "2026-12-03",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 263,
+    "requests": 264,
     "tokens": 193791,
-    "rate_limited": 117
+    "rate_limited": 118
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 224,
-    "tokens": 196603,
-    "rate_limited": 90
+    "requests": 226,
+    "tokens": 198559,
+    "rate_limited": 91
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 127,
+    "requests": 128,
     "tokens": 1459,
-    "rate_limited": 126
+    "rate_limited": 127
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 143,
+    "requests": 144,
     "tokens": 115553,
-    "rate_limited": 100
+    "rate_limited": 101
    },
    "local_cpu/Qwen2.5-1.5B-Q4_K_M": {
-    "requests": 288,
-    "tokens": 418173,
+    "requests": 289,
+    "tokens": 419728,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
     "provider": "local_cpu",
     "model": "Qwen2.5-1.5B-Q4_K_M",
     "status": 200,
-    "tokens": 1499
+    "tokens": 1555
    }
   ],
   "checks": [
-   {
-    "id": "team-spirit-vyigrala-u-team-nemesis-na-dreamleague-season-30",
-    "at": "2026-12-03T17:04:58.816175+00:00",
-    "status": "no_valid_draft",
-    "title": "Team Spirit выиграла у Team Nemesis на DreamLeague Season 30"
-   },
-   {
-    "id": "chopper-o-vystuplenii-1w-team-na-meidzhore-dalshe-bolshe",
-    "at": "2026-12-03T17:05:19.070057+00:00",
-    "status": "no_valid_draft",
-    "title": "Chopper о выступлении 1w Team на мейджоре: «Дальше — больше!»"
-   },
    {
     "id": "natus-vincere-okazalis-slabeye-furia-esports-na-tretem-yetape-pgl-major",
     "at": "2026-12-03T17:08:17.482768+00:00",
@@ -92068,15 +92071,21 @@
     "at": "2026-12-03T19:49:49.850055+00:00",
     "status": "no_valid_draft",
     "title": "Aurora Gaming проиграла Ninjas in Pyjamas на PGL Major Singapore 2026"
+   },
+   {
+    "id": "yekindar-o-matche-protiv-navi-na-meidzhore-na-inferno-byli-prosto-neveroyatnyye",
+    "at": "2026-12-03T19:53:18.609256+00:00",
+    "status": "no_valid_draft",
+    "title": "YEKINDAR о матче против NAVI на мейджоре: «На Inferno были просто невероятные качели, обе команды выдавали безумные раунды»"
+   },
+   {
+    "id": "natus-vincere-okazalis-slabeye-furia-esports-na-tretem-yetape-pgl-major",
+    "at": "2026-12-03T19:53:34.348619+00:00",
+    "status": "no_valid_draft",
+    "title": "Natus Vincere оказались слабее FURIA Esports на третьем этапе PGL Major Singapore 2026"
    }
   ],
   "deferred": {
-   "9ae9abf434b0934fa42d": "2026-12-03T22:50:36.692783+03:00",
-   "ed6fa50a9bb080d459bc": "2026-12-03T22:50:36.692783+03:00",
-   "df7f887af957a9c4025a": "2026-12-03T22:50:36.692783+03:00",
-   "8fa5389e518b71b361a5": "2026-12-03T22:50:36.692783+03:00",
-   "0c5ca48055bec6ed0aab": "2026-12-03T22:50:36.692783+03:00",
-   "a27a14fcd03f1e2f3a89": "2026-12-03T22:50:36.692783+03:00",
    "be848e4e45b096e28c30": "2026-12-03T22:54:36.587806+03:00",
    "fab5481df7900785ae48": "2026-12-03T22:54:36.587806+03:00",
    "0ba144ff3450c87f56fc": "2026-12-03T22:54:36.587806+03:00",
@@ -92088,7 +92097,13 @@
    "c31b8b12849037563ba0": "2026-12-03T23:02:36.718988+03:00",
    "0f156277e6f4357e07ac": "2026-12-03T22:58:36.832850+03:00",
    "02f320072204f92cc4d1": "2026-12-03T22:58:36.832850+03:00",
-   "93b7a49b5e63f035bdf7": "2026-12-03T22:58:36.832850+03:00"
+   "93b7a49b5e63f035bdf7": "2026-12-03T22:58:36.832850+03:00",
+   "5d398647479e82ac0137": "2026-12-03T23:02:36.264611+03:00",
+   "06ba94e46ce778d8077b": "2026-12-03T23:02:36.264611+03:00",
+   "c46d453fc6389d900589": "2026-12-03T23:12:36.264611+03:00",
+   "64c86b524ff31e2b9bf2": "2026-12-03T23:12:36.264611+03:00",
+   "8200a231295f8be29d8b": "2026-12-03T23:12:36.264611+03:00",
+   "02f250ce27e0cbde5b45": "2026-12-03T23:12:36.264611+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
