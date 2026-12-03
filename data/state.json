@@ -1693,7 +1693,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-03T19:02:50.707995+03:00",
+ "news_next": "2026-12-03T19:06:51.054569+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3463,10 +3463,10 @@
    }
   },
   "source": {
-   "last_success": "2026-12-03T15:44:44.860582+00:00",
-   "parsed": 363,
-   "added": 85,
-   "discovered_matches": 33,
+   "last_success": "2026-12-03T16:04:51.054569+00:00",
+   "parsed": 364,
+   "added": 54,
+   "discovered_matches": 28,
    "pages": 19,
    "errors": [],
    "parsed_by_sport": {
@@ -3479,13 +3479,13 @@
    }
   },
   "error": null,
-  "tips": 30234,
+  "tips": 30262,
   "snapshots": 699,
-  "unmapped_markets": 45804,
+  "unmapped_markets": 45830,
   "quote_matches": 359
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-03T19:02:50.543156+03:00",
+  "last_poll": "2026-12-03T19:04:51.054569+03:00",
   "cursor": "648",
   "posts": [
    {
@@ -90291,61 +90291,40 @@
   "usage_day": "2026-12-03",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 180,
+    "requests": 181,
     "tokens": 162583,
-    "rate_limited": 59
+    "rate_limited": 60
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 150,
+    "requests": 151,
     "tokens": 164833,
-    "rate_limited": 41
+    "rate_limited": 42
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 62,
+    "requests": 63,
     "tokens": 1459,
-    "rate_limited": 61
+    "rate_limited": 62
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 78,
+    "requests": 79,
     "tokens": 115553,
-    "rate_limited": 35
+    "rate_limited": 36
    },
    "local_cpu/Qwen2.5-1.5B-Q4_K_M": {
-    "requests": 109,
-    "tokens": 157257,
+    "requests": 112,
+    "tokens": 162256,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "provider": "local_cpu",
+    "model": "Qwen2.5-1.5B-Q4_K_M",
     "status": 200,
-    "tokens": 1405
+    "tokens": 1552
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/rpl-predstavila-novogo-talismana-medvedya-topchika-2481917/",
-    "at": "2026-12-03T12:05:56.125034+00:00",
-    "status": "no_valid_draft",
-    "title": "РПЛ представила нового талисмана — медведя Топчика"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/smorodskaya-o-zenite-semak-pytaetsya-igrat-v-sovremennyy-futbol-on-vsem-uzhe-vse-dokazal-2481916/",
-    "at": "2026-12-03T12:07:07.466378+00:00",
-    "status": "published",
-    "title": "Смородская — о «Зените»: «Семак пытается играть в современный футбол, он всем уже все доказал»",
-    "message_id": 10882
-   },
-   {
-    "id": "boombl4-posle-vtorogo-porazheniya-na-meidzhore-bol",
-    "at": "2026-12-03T12:35:59.625463+00:00",
-    "status": "editor_rejected",
-    "title": "Boombl4 после второго поражения на мейджоре: «Боль…»",
-    "review_reason": "В тексте тела статьи содержатся неточные сведения о результатах карт, которые не соответствуют данным источника. В источнике указано: 11:13 на карте Cache, 13:9 на карте Nuke и 10:13 на карте Ancient. В статье же указано обратное соотношение счётов на Cache (13:11) и Ancient (13:10), что противоречит источнику. Кроме того, в тексте указано, что «на карте Nuke BETBOOM TEAM взяла верх 13:9», что соо",
-    "scores": null
-   },
    {
     "id": "tn1r-posle-pobedy-nad-nemiga-na-meidzhore-mezhdu-pervoi-i-vtoroi-pereryvchik",
     "at": "2026-12-03T12:41:57.043561+00:00",
@@ -90848,15 +90827,29 @@
     "at": "2026-12-03T15:59:25.995763+00:00",
     "status": "no_valid_draft",
     "title": "BETBOOM TEAM уступила Legacy на PGL Major Singapore 2026"
+   },
+   {
+    "id": "team-spirit-protiv-fut-esports-i-1w-team-protiv-furia-opredelilis-pary-v",
+    "at": "2026-12-03T16:05:49.247316+00:00",
+    "status": "no_valid_draft",
+    "title": "Team Spirit против FUT Esports и 1w Team против FURIA — определились пары в матчах за выход в плей-офф PGL Major Singapore 2026"
+   },
+   {
+    "id": "yekindar-o-matche-protiv-navi-na-meidzhore-na-inferno-byli-prosto-neveroyatnyye",
+    "at": "2026-12-03T16:06:14.875986+00:00",
+    "status": "no_valid_draft",
+    "title": "YEKINDAR о матче против NAVI на мейджоре: «На Inferno были просто невероятные качели, обе команды выдавали безумные раунды»"
+   },
+   {
+    "id": "natus-vincere-okazalis-slabeye-furia-esports-na-tretem-yetape-pgl-major",
+    "at": "2026-12-03T16:06:33.576287+00:00",
+    "status": "no_valid_draft",
+    "title": "Natus Vincere оказались слабее FURIA Esports на третьем этапе PGL Major Singapore 2026"
    }
   ],
   "deferred": {
    "0f156277e6f4357e07ac": "2026-12-03T19:12:44.459882+03:00",
    "6e030c6a9eb20b5583fb": "2026-12-03T19:12:44.459882+03:00",
-   "1a9c8b393f37f6413999": "2026-12-03T19:02:44.459882+03:00",
-   "5d398647479e82ac0137": "2026-12-03T19:04:44.845977+03:00",
-   "06ba94e46ce778d8077b": "2026-12-03T19:04:44.845977+03:00",
-   "1f7a780db103201feacc": "2026-12-03T19:04:44.845977+03:00",
    "377885607b1449a2477a": "2026-12-03T19:06:50.383570+03:00",
    "4c8049dbb04b6d117e4c": "2026-12-03T19:06:50.383570+03:00",
    "3be2856fb6f78a9d0eeb": "2026-12-03T19:06:50.383570+03:00",
@@ -90871,7 +90864,10 @@
    "fc9abaedcf508db6b924": "2026-12-03T19:20:50.707995+03:00",
    "4ad3c9f881339110ef42": "2026-12-03T19:20:50.707995+03:00",
    "ae52de4892aff57e3121": "2026-12-03T19:20:50.707995+03:00",
-   "81964ad8585388168dc7": "2026-12-03T19:20:50.707995+03:00"
+   "81964ad8585388168dc7": "2026-12-03T19:20:50.707995+03:00",
+   "1a9c8b393f37f6413999": "2026-12-03T19:14:51.054569+03:00",
+   "5d398647479e82ac0137": "2026-12-03T19:14:51.054569+03:00",
+   "06ba94e46ce778d8077b": "2026-12-03T19:14:51.054569+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
