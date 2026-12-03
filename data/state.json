@@ -2089,8 +2089,8 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 10799,
- "vk_story_err": null,
+ "vk_story_last": 10805,
+ "vk_story_err": "VK stories: сервер не вернул upload_result",
  "push_weekly": "2026-48",
  "vk_story_at": 1796258866.6890035,
  "vk_story_url": "https://vk.com/story-228963529_456239267",
@@ -3481,7 +3481,7 @@
   "quote_matches": 344
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-03T04:01:14.697519+03:00",
+  "last_poll": "2026-12-03T04:03:14.495966+03:00",
   "cursor": "635",
   "posts": [
    {
@@ -38245,7 +38245,7 @@
     "profit_pct": -0.5
    },
    "football|ARGC|401932277": {
-    "status": "open",
+    "status": "settled",
     "id": "401932277",
     "sport": "football",
     "div": "ARGC",
@@ -38285,7 +38285,10 @@
        "price_kind": "author_recorded"
       }
      ]
-    }
+    },
+    "settled_at": "2026-12-03T01:03:14.495966+00:00",
+    "hit": true,
+    "profit_pct": 0.7
    },
    "football|COL|401936043": {
     "status": "open",
@@ -87267,5 +87270,6 @@
    "cfc74327e7e11a48",
    "ca911f66fb354625"
   ]
- }
+ },
+ "vk_story_retry_at": 1796263426.4818273
 }
