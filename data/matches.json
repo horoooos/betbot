@@ -18749,12 +18749,814 @@
   "retry_at": 1796403656.89102
  },
  "401885031": {
-  "status": "waiting_data",
-  "kickoff": "2026-12-04T20:30:00+03:00",
-  "sport": "football",
+  "id": "401885031",
   "div": "D2",
-  "reason": "no_qualified_real_market",
-  "retry_at": 1796405005.521559
+  "slug": "ger.2",
+  "kickoff": "2026-12-04T20:30:00+03:00",
+  "state": "pre",
+  "completed": false,
+  "status": "reviewed",
+  "detail": "Scheduled",
+  "home": {
+   "id": "2506",
+   "name": "Arminia Bielefeld",
+   "short": "Bielefeld",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2506.png",
+   "color": "00599f",
+   "alt": "2c2d37",
+   "form": "DLWWL",
+   "score": "0",
+   "ru": "Арминия"
+  },
+  "away": {
+   "id": "7017",
+   "name": "Dynamo Dresden",
+   "short": "D Dresden",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7017.png",
+   "color": "f2a71d",
+   "alt": "962807",
+   "form": "DWDWL",
+   "score": "0",
+   "ru": "Динамо"
+  },
+  "odds": {
+   "H": 1.667,
+   "D": 4.0,
+   "A": 4.9,
+   "line": 2.5,
+   "over": 1.769,
+   "under": 1.952,
+   "spread_h": [
+    -0.5,
+    1.625
+   ],
+   "spread_a": [
+    0.5,
+    2.15
+   ]
+  },
+  "venue": "SchücoArena",
+  "clock": "0'",
+  "goals": [],
+  "open": {
+   "H": 0.567
+  },
+  "top": false,
+  "lam": [
+   1.7618518110855355,
+   1.1418001347511728
+  ],
+  "probs": {
+   "H": 0.5101082055501274,
+   "D": 0.25230880205102485,
+   "A": 0.2375829923988481,
+   "1X": 0.762417007601152,
+   "12": 0.7476911979489753,
+   "X2": 0.489891794449873,
+   "BTTS_Y": 0.5726748334586654,
+   "BTTS_N": 0.4273251665413348,
+   "O15": 0.7948138052992361,
+   "U15": 0.20518619470076413,
+   "O25": 0.5548801285872201,
+   "U25": 0.44511987141278014,
+   "O35": 0.33119169413700095,
+   "U35": 0.6688083058629992,
+   "H_O05": 0.8282729972201492,
+   "H_O15": 0.5257154663601783,
+   "A_O05": 0.6807561655213673,
+   "A_O15": 0.3162435122951834,
+   "H-1.5": 0.28656525148995854,
+   "A+1.5": 0.7134347485100416,
+   "A-1.5": 0.09581696555953552,
+   "H+1.5": 0.9041830344404647,
+   "H-2.5": 0.12797737909118007,
+   "A-2.5": 0.029211265376842932,
+   "H+2.5": 0.9707887346231572,
+   "A+2.5": 0.8720226209088201,
+   "O45": 0.16881335464886452,
+   "U45": 0.8311866453511355,
+   "H_O25": 0.25918469950857426,
+   "A_O25": 0.10814321400910094,
+   "H&O15": 0.42234146311418924,
+   "A&O15": 0.18380921085117083,
+   "H&BTTS": 0.25451004178864334,
+   "A&BTTS": 0.1295016603361461,
+   "1X&U35": 0.5027344805320629,
+   "X2&U35": 0.3488284282416028,
+   "BTTS&O25": 0.45356590126514784,
+   "HT_H": 0.3804271534806255,
+   "HT_D": 0.41041098843007445,
+   "HT_A": 0.20916185808930013,
+   "HT_O05": 0.7204499362485169,
+   "HT_U05": 0.2795500637514832,
+   "HT_O15": 0.3843515531348547,
+   "HT_U15": 0.6156484468651453
+  },
+  "scores": [
+   [
+    "1:1",
+    0.11910893219351763
+   ],
+   [
+    "2:1",
+    0.0971538369914876
+   ],
+   [
+    "1:0",
+    0.08776674243593796
+   ]
+  ],
+  "main": {
+   "key": "H",
+   "label": "П1",
+   "p": 0.5101,
+   "odds": 1.8,
+   "est": false,
+   "stake": 0.5,
+   "strategy": "external_trial",
+   "selection_mode": "external_fallback",
+   "trial_expires_at": null,
+   "probability_origin": "baseline_model",
+   "model_edge": -0.08181,
+   "source_count": 6,
+   "source_refs": [
+    {
+     "author": "/predictors/koefficient-200",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/04-12-2026-arminia-bielefeld-dynamo-dresden",
+     "published_at": "2026-12-03T06:51:00+00:00",
+     "observed_at": "2026-12-04T16:04:29.201814+00:00",
+     "odds": 1.82,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/artem-lasin",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/04-12-2026-arminia-bielefeld-dynamo-dresden",
+     "published_at": "2026-12-03T18:45:00+00:00",
+     "observed_at": "2026-12-04T16:04:29.201814+00:00",
+     "odds": 1.82,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/anton-filin-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/04-12-2026-arminia-bielefeld-dynamo-dresden",
+     "published_at": "2026-12-03T19:56:00+00:00",
+     "observed_at": "2026-12-04T16:04:29.201814+00:00",
+     "odds": 1.82,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/kamila-rozhdestvenskaya",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/04-12-2026-arminia-bielefeld-dynamo-dresden",
+     "published_at": "2026-12-04T05:00:00+00:00",
+     "observed_at": "2026-12-04T16:04:29.201814+00:00",
+     "odds": 1.82,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/kot-v-sapogax-4akk-avtor",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/04-12-2026-arminia-bielefeld-dynamo-dresden",
+     "published_at": "2026-12-04T16:10:00+00:00",
+     "observed_at": "2026-12-04T16:27:24.696162+00:00",
+     "odds": 1.82,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/sasha-k",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/04-12-2026-arminia-bielefeld-dynamo-dresden",
+     "published_at": "2026-12-04T16:32:00+00:00",
+     "observed_at": "2026-12-04T16:48:53.888026+00:00",
+     "odds": 1.82,
+     "price_kind": "author_recorded"
+    }
+   ]
+  },
+  "bold": {},
+  "value": null,
+  "odds_src": "среднее по букмекерам",
+  "model_w": 0.0,
+  "learned_n": 1713,
+  "stavka_signal": {
+   "status": "baseline_better",
+   "weight": 0.0,
+   "authors": 6,
+   "votes": {
+    "H": 5.979265237792306
+   },
+   "source": "https://stavka.tv",
+   "snapshot": "D2|401885031"
+  },
+  "research": {
+   "articles": [],
+   "dossier": {
+    "observed_at": "2026-12-04T17:23:42.830400+00:00",
+    "kickoff": "2026-12-04T17:30:00+00:00",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/summary?event=401885031",
+    "status": "available",
+    "facts": {
+     "table": {
+      "129": {
+       "rank": "1",
+       "gp": "13",
+       "w": "12",
+       "d": "1",
+       "l": "0",
+       "gd": "+24",
+       "pts": "37",
+       "of": 18,
+       "raw": {
+        "GP": "13",
+        "L": "0",
+        "GD": "+24",
+        "P": "37",
+        "D": "1",
+        "W": "12",
+        "R": "1",
+        "Total": "12-1-0"
+       },
+       "group": "German 2. Bundesliga Standings"
+      },
+      "10382": {
+       "rank": "2",
+       "gp": "13",
+       "w": "8",
+       "d": "2",
+       "l": "3",
+       "gd": "+13",
+       "pts": "26",
+       "of": 18,
+       "raw": {
+        "GP": "13",
+        "L": "3",
+        "GD": "+13",
+        "P": "26",
+        "D": "2",
+        "W": "8",
+        "R": "2",
+        "Total": "8-2-3"
+       },
+       "group": "German 2. Bundesliga Standings"
+      },
+      "269": {
+       "rank": "3",
+       "gp": "13",
+       "w": "7",
+       "d": "3",
+       "l": "3",
+       "gd": "+10",
+       "pts": "24",
+       "of": 18,
+       "raw": {
+        "GP": "13",
+        "L": "3",
+        "GD": "+10",
+        "P": "24",
+        "D": "3",
+        "W": "7",
+        "R": "3",
+        "Total": "7-3-3"
+       },
+       "group": "German 2. Bundesliga Standings"
+      },
+      "138": {
+       "rank": "4",
+       "gp": "13",
+       "w": "6",
+       "d": "5",
+       "l": "2",
+       "gd": "+13",
+       "pts": "23",
+       "of": 18,
+       "raw": {
+        "GP": "13",
+        "L": "2",
+        "GD": "+13",
+        "P": "23",
+        "D": "5",
+        "W": "6",
+        "R": "4",
+        "Total": "6-5-2"
+       },
+       "group": "German 2. Bundesliga Standings"
+      },
+      "130": {
+       "rank": "5",
+       "gp": "13",
+       "w": "6",
+       "d": "4",
+       "l": "3",
+       "gd": "0",
+       "pts": "22",
+       "of": 18,
+       "raw": {
+        "GP": "13",
+        "L": "3",
+        "GD": "0",
+        "P": "22",
+        "D": "4",
+        "W": "6",
+        "R": "5",
+        "Total": "6-4-3"
+       },
+       "group": "German 2. Bundesliga Standings"
+      },
+      "6418": {
+       "rank": "6",
+       "gp": "13",
+       "w": "5",
+       "d": "4",
+       "l": "4",
+       "gd": "-1",
+       "pts": "19",
+       "of": 18,
+       "raw": {
+        "GP": "13",
+        "L": "4",
+        "GD": "-1",
+        "P": "19",
+        "D": "4",
+        "W": "5",
+        "R": "6",
+        "Total": "5-4-4"
+       },
+       "group": "German 2. Bundesliga Standings"
+      },
+      "2506": {
+       "rank": "7",
+       "gp": "13",
+       "w": "5",
+       "d": "3",
+       "l": "5",
+       "gd": "+1",
+       "pts": "18",
+       "of": 18,
+       "raw": {
+        "GP": "13",
+        "L": "5",
+        "GD": "+1",
+        "P": "18",
+        "D": "3",
+        "W": "5",
+        "R": "7",
+        "Total": "5-3-5"
+       },
+       "group": "German 2. Bundesliga Standings"
+      },
+      "2428": {
+       "rank": "8",
+       "gp": "13",
+       "w": "5",
+       "d": "3",
+       "l": "5",
+       "gd": "-4",
+       "pts": "18",
+       "of": 18,
+       "raw": {
+        "GP": "13",
+        "L": "5",
+        "GD": "-4",
+        "P": "18",
+        "D": "3",
+        "W": "5",
+        "R": "8",
+        "Total": "5-3-5"
+       },
+       "group": "German 2. Bundesliga Standings"
+      },
+      "121": {
+       "rank": "9",
+       "gp": "13",
+       "w": "5",
+       "d": "2",
+       "l": "6",
+       "gd": "-2",
+       "pts": "17",
+       "of": 18,
+       "raw": {
+        "GP": "13",
+        "L": "6",
+        "GD": "-2",
+        "P": "17",
+        "D": "2",
+        "W": "5",
+        "R": "9",
+        "Total": "5-2-6"
+       },
+       "group": "German 2. Bundesliga Standings"
+      },
+      "3067": {
+       "rank": "10",
+       "gp": "13",
+       "w": "4",
+       "d": "3",
+       "l": "6",
+       "gd": "-1",
+       "pts": "15",
+       "of": 18,
+       "raw": {
+        "GP": "13",
+        "L": "6",
+        "GD": "-1",
+        "P": "15",
+        "D": "3",
+        "W": "4",
+        "R": "10",
+        "Total": "4-3-6"
+       },
+       "group": "German 2. Bundesliga Standings"
+      },
+      "270": {
+       "rank": "11",
+       "gp": "13",
+       "w": "3",
+       "d": "6",
+       "l": "4",
+       "gd": "-2",
+       "pts": "15",
+       "of": 18,
+       "raw": {
+        "GP": "13",
+        "L": "4",
+        "GD": "-2",
+        "P": "15",
+        "D": "6",
+        "W": "3",
+        "R": "11",
+        "Total": "3-6-4"
+       },
+       "group": "German 2. Bundesliga Standings"
+      },
+      "7017": {
+       "rank": "12",
+       "gp": "13",
+       "w": "4",
+       "d": "3",
+       "l": "6",
+       "gd": "-4",
+       "pts": "15",
+       "of": 18,
+       "raw": {
+        "GP": "13",
+        "L": "6",
+        "GD": "-4",
+        "P": "15",
+        "D": "3",
+        "W": "4",
+        "R": "12",
+        "Total": "4-3-6"
+       },
+       "group": "German 2. Bundesliga Standings"
+      },
+      "3070": {
+       "rank": "13",
+       "gp": "13",
+       "w": "3",
+       "d": "4",
+       "l": "6",
+       "gd": "-7",
+       "pts": "13",
+       "of": 18,
+       "raw": {
+        "GP": "13",
+        "L": "6",
+        "GD": "-7",
+        "P": "13",
+        "D": "4",
+        "W": "3",
+        "R": "13",
+        "Total": "3-4-6"
+       },
+       "group": "German 2. Bundesliga Standings"
+      },
+      "7013": {
+       "rank": "14",
+       "gp": "13",
+       "w": "3",
+       "d": "3",
+       "l": "7",
+       "gd": "-5",
+       "pts": "12",
+       "of": 18,
+       "raw": {
+        "GP": "13",
+        "L": "7",
+        "GD": "-5",
+        "P": "12",
+        "D": "3",
+        "W": "3",
+        "R": "14",
+        "Total": "3-3-7"
+       },
+       "group": "German 2. Bundesliga Standings"
+      },
+      "3812": {
+       "rank": "15",
+       "gp": "13",
+       "w": "3",
+       "d": "3",
+       "l": "7",
+       "gd": "-12",
+       "pts": "12",
+       "of": 18,
+       "raw": {
+        "GP": "13",
+        "L": "7",
+        "GD": "-12",
+        "P": "12",
+        "D": "3",
+        "W": "3",
+        "R": "15",
+        "Total": "3-3-7"
+       },
+       "group": "German 2. Bundesliga Standings"
+      },
+      "4471": {
+       "rank": "16",
+       "gp": "13",
+       "w": "3",
+       "d": "3",
+       "l": "7",
+       "gd": "-13",
+       "pts": "12",
+       "of": 18,
+       "raw": {
+        "GP": "13",
+        "L": "7",
+        "GD": "-13",
+        "P": "12",
+        "D": "3",
+        "W": "3",
+        "R": "16",
+        "Total": "3-3-7"
+       },
+       "group": "German 2. Bundesliga Standings"
+      },
+      "7884": {
+       "rank": "17",
+       "gp": "13",
+       "w": "2",
+       "d": "5",
+       "l": "6",
+       "gd": "-3",
+       "pts": "11",
+       "of": 18,
+       "raw": {
+        "GP": "13",
+        "L": "6",
+        "GD": "-3",
+        "P": "11",
+        "D": "5",
+        "W": "2",
+        "R": "17",
+        "Total": "2-5-6"
+       },
+       "group": "German 2. Bundesliga Standings"
+      },
+      "123": {
+       "rank": "18",
+       "gp": "13",
+       "w": "2",
+       "d": "5",
+       "l": "6",
+       "gd": "-7",
+       "pts": "11",
+       "of": 18,
+       "raw": {
+        "GP": "13",
+        "L": "6",
+        "GD": "-7",
+        "P": "11",
+        "D": "5",
+        "W": "2",
+        "R": "18",
+        "Total": "2-5-6"
+       },
+       "group": "German 2. Bundesliga Standings"
+      }
+     },
+     "last5": {
+      "2506": [
+       {
+        "res": "W",
+        "gf": 3,
+        "ga": 1,
+        "opp": "TSV Eintracht Braunschweig",
+        "home": true,
+        "date": "2026-10-30"
+       },
+       {
+        "res": "W",
+        "gf": 2,
+        "ga": 1,
+        "opp": "Holstein Kiel",
+        "home": false,
+        "date": "2026-11-07"
+       },
+       {
+        "res": "W",
+        "gf": 2,
+        "ga": 1,
+        "opp": "SV Meppen",
+        "home": true,
+        "date": "2026-11-12"
+       },
+       {
+        "res": "L",
+        "gf": 1,
+        "ga": 2,
+        "opp": "1. FC Magdeburg",
+        "home": true,
+        "date": "2026-11-20"
+       },
+       {
+        "res": "D",
+        "gf": 0,
+        "ga": 0,
+        "opp": "SpVgg Greuther Fürth",
+        "home": false,
+        "date": "2026-11-29"
+       }
+      ],
+      "7017": [
+       {
+        "res": "W",
+        "gf": 3,
+        "ga": 0,
+        "opp": "SpVgg Greuther Fürth",
+        "home": true,
+        "date": "2026-11-06"
+       },
+       {
+        "res": "W",
+        "gf": 2,
+        "ga": 0,
+        "opp": "Dukla Prague",
+        "home": true,
+        "date": "2026-11-13"
+       },
+       {
+        "res": "D",
+        "gf": 2,
+        "ga": 2,
+        "opp": "Kaiserslautern",
+        "home": false,
+        "date": "2026-11-22"
+       },
+       {
+        "res": "W",
+        "gf": 2,
+        "ga": 1,
+        "opp": "St. Pauli",
+        "home": true,
+        "date": "2026-11-28"
+       },
+       {
+        "res": "L",
+        "gf": 1,
+        "ga": 2,
+        "opp": "VfB Stuttgart",
+        "home": false,
+        "date": "2026-12-01"
+       }
+      ]
+     },
+     "h2h": [
+      {
+       "date": "2026-02-01",
+       "home_id": "7017",
+       "hs": "1",
+       "as": "1"
+      },
+      {
+       "date": "2025-08-24",
+       "home_id": "2506",
+       "hs": "1",
+       "as": "2"
+      },
+      {
+       "date": "2020-06-15",
+       "home_id": "2506",
+       "hs": "4",
+       "as": "0"
+      },
+      {
+       "date": "2019-10-26",
+       "home_id": "7017",
+       "hs": "0",
+       "as": "1"
+      },
+      {
+       "date": "2019-01-30",
+       "home_id": "7017",
+       "hs": "3",
+       "as": "4"
+      }
+     ],
+     "lineups": {
+      "2506": {
+       "formation": "4-1-4-1",
+       "starters": [
+        "Stefano Russo",
+        "Benjamin Boakye",
+        "Jonas Kersken",
+        "Marius Worl",
+        "Henri Koudossou",
+        "Maximilian Grober",
+        "Leon Jensen",
+        "Jannik Rochelt",
+        "Maximilian Bauer",
+        "Arne Sicker",
+        "Monju Momuluh"
+       ]
+      },
+      "7017": {
+       "formation": "4-2-3-1",
+       "starters": [
+        "Lennart Grill",
+        "Simon Straudi",
+        "Friedrich Müller",
+        "Alexander Rossipal",
+        "Thomas Keller",
+        "Kaan Inanoglu",
+        "Patrice Covic",
+        "Jakob Lemmer",
+        "Robert Wagner",
+        "Lukas Boeder",
+        "Christoph Daferner"
+       ]
+      }
+     },
+     "leaders": {
+      "2506": [
+       [
+        "Goals",
+        "Joel Grodowski",
+        "Matches: 13, Goals: 7"
+       ],
+       [
+        "Assists",
+        "Joel Grodowski",
+        "Matches: 13, Assists: 2"
+       ],
+       [
+        "Total Shots",
+        "Joel Grodowski",
+        "32"
+       ]
+      ],
+      "7017": [
+       [
+        "Goals",
+        "Ben Bobzien",
+        "Matches: 13, Goals: 3"
+       ],
+       [
+        "Assists",
+        "Vincent Vermeij",
+        "Matches: 13, Assists: 4"
+       ],
+       [
+        "Total Shots",
+        "Vincent Vermeij",
+        "25"
+       ]
+      ]
+     },
+     "venue": "SchücoArena",
+     "city": "Bielefeld"
+    }
+   }
+  },
+  "extra": {
+   "corners": {
+    "home": 5.6880715705765414,
+    "away": 4.842658335700086,
+    "total": 10.530729906276626,
+    "lines": {
+     "8.5": 0.7236763246699889,
+     "9.5": 0.6064769363713063,
+     "10.5": 0.48305742603587976
+    }
+   },
+   "cards": {
+    "total": 3.8749999999999996,
+    "lines": {
+     "3.5": 0.541735842346703,
+     "4.5": 0.3467583554951301,
+     "5.5": 0.1956508031851606
+    }
+   }
+  },
+  "msg_id": 11023,
+  "btn": 2,
+  "close": {
+   "H": 0.567
+  }
  },
  "401885030": {
   "status": "waiting_data",
@@ -18762,7 +19564,7 @@
   "sport": "football",
   "div": "D2",
   "reason": "no_qualified_real_market",
-  "retry_at": 1796405005.521559
+  "retry_at": 1796405605.715771
  },
  "401900441": {
   "status": "waiting_data",
@@ -18770,7 +19572,7 @@
   "sport": "football",
   "div": "KSA",
   "reason": "edge_below_minimum",
-  "retry_at": 1796405005.521559
+  "retry_at": 1796405605.715771
  },
  "401902000": {
   "status": "waiting_data",
@@ -18778,7 +19580,7 @@
   "sport": "football",
   "div": "RSA",
   "reason": "no_qualified_real_market",
-  "retry_at": 1796405005.521559
+  "retry_at": 1796405605.715771
  },
  "401843502": {
   "status": "waiting_data",
@@ -18786,6 +19588,6 @@
   "sport": "football",
   "div": "NOR",
   "reason": "no_qualified_real_market",
-  "retry_at": 1796405005.521559
+  "retry_at": 1796405605.715771
  }
 }
