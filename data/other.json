@@ -7621,6 +7621,217 @@
   "sport": "esports",
   "div": "CS2",
   "reason": "no_real_odds",
-  "retry_at": 1796378154.954177
+  "retry_at": 1796378939.123053
+ },
+ "DOTA|1847891": {
+  "status": "waiting_data",
+  "kickoff": "2026-12-04T14:00:00+03:00",
+  "sport": "esports",
+  "div": "DOTA",
+  "reason": "insufficient_history_or_odds",
+  "retry_at": 1796378939.123053
+ },
+ "DOTA|1847890": {
+  "status": "waiting_data",
+  "kickoff": "2026-12-04T14:00:00+03:00",
+  "sport": "esports",
+  "div": "DOTA",
+  "reason": "no_real_odds",
+  "retry_at": 1796378939.123053
+ },
+ "DOTA|1847889": {
+  "status": "waiting_data",
+  "kickoff": "2026-12-04T14:00:00+03:00",
+  "sport": "esports",
+  "div": "DOTA",
+  "reason": "no_real_odds",
+  "retry_at": 1796378939.123053
+ },
+ "DOTA|1847888": {
+  "id": "1847888",
+  "div": "DOTA",
+  "sport": "esports",
+  "streams": [
+   {
+    "provider": "twitch",
+    "channel": "esl_dota2earth",
+    "url": "https://www.twitch.tv/esl_dota2earth",
+    "language": "en",
+    "source": "PandaScore",
+    "official": true,
+    "status": "listed",
+    "access": "unknown"
+   }
+  ],
+  "tournament": "DreamLeague · Season 30 2026",
+  "bo": 3,
+  "kickoff": "2026-12-04T14:00:00+03:00",
+  "state": "pre",
+  "completed": false,
+  "tier": "s",
+  "status": "reviewed",
+  "home": {
+   "id": "136531",
+   "name": "Team Lynx",
+   "ru": "Team Lynx",
+   "logo": "https://cdn-api.pandascore.co/images/team/image/136531/109px_team_lynx_lightmode.png",
+   "color": "3b4a7a",
+   "score": 0,
+   "winner": false
+  },
+  "away": {
+   "id": "138842",
+   "name": "HULIGANI",
+   "ru": "HULIGANI",
+   "logo": "https://cdn-api.pandascore.co/images/team/image/138842/800px_huligani_lightmode.png",
+   "color": "3b4a7a",
+   "score": 0,
+   "winner": false
+  },
+  "odds": {
+   "H": 2.75,
+   "A": 1.46,
+   "src": "winline",
+   "source_url": "https://stavka.tv/matches/dota2/04-12-2026-team-lynx-huligani",
+   "observed_at": "2026-12-04T09:59:49.055592+00:00",
+   "price_kind": "public_displayed"
+  },
+  "probs": {
+   "ES_W1": 0.3467933491686461,
+   "ES_W2": 0.6532066508313539,
+   "ES_FULL": 0.4785252690904084,
+   "ES_DRY": 0.5214747309095916,
+   "ES_S2:0": 0.15711610578866447,
+   "ES_S0:2": 0.36435862512092715,
+   "ES_S2:1": 0.1896772433799816,
+   "ES_S1:2": 0.2888480257104268,
+   "ES_MAP1": 0.6356413748790728,
+   "ES_MAP2": 0.8428838942113355
+  },
+  "labels": {
+   "ES_W1": "Победа: Team Lynx",
+   "ES_W2": "Победа: HULIGANI",
+   "ES_FULL": "Больше 2 карт",
+   "ES_DRY": "Всухую (2:0 или 0:2)",
+   "ES_S2:0": "Счёт по картам 2:0",
+   "ES_S0:2": "Счёт по картам 0:2",
+   "ES_S2:1": "Счёт по картам 2:1",
+   "ES_S1:2": "Счёт по картам 1:2",
+   "ES_MAP1": "Team Lynx возьмёт хотя бы карту",
+   "ES_MAP2": "HULIGANI возьмёт хотя бы карту"
+  },
+  "real": {
+   "ES_W1": 2.75,
+   "ES_W2": 1.46
+  },
+  "center": "BO3 · линия winline · Эло 1565 : 1519",
+  "bar": [
+   0.3467933491686461,
+   0,
+   0.6532066508313539
+  ],
+  "model": {
+   "elo": [
+    1564.8834560831895,
+    1518.9733722032418
+   ],
+   "src": "winline"
+  },
+  "stavka_signal": {
+   "status": "collecting",
+   "weight": 0.0,
+   "authors": 7,
+   "group": "esports:DOTA",
+   "snapshot": "DOTA|1847888",
+   "source": "https://stavka.tv"
+  },
+  "research": {
+   "articles": [],
+   "dossier": null
+  },
+  "main": {
+   "key": "ES_W2",
+   "label": "Победа: HULIGANI",
+   "p": 0.6532,
+   "odds": 1.46,
+   "est": false,
+   "stake": 0.5,
+   "strategy": "external_trial",
+   "selection_mode": "external_fallback",
+   "trial_expires_at": null,
+   "probability_origin": "baseline_model",
+   "model_edge": -0.04632,
+   "source_count": 7,
+   "source_refs": [
+    {
+     "author": "/predictors/ilnar-raxmatullin-7",
+     "provider": null,
+     "source": "https://stavka.tv/matches/dota2/04-12-2026-team-lynx-huligani",
+     "published_at": "2026-12-04T00:22:00+00:00",
+     "observed_at": "2026-12-04T03:56:17.163963+00:00",
+     "odds": 1.42,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/john-malkovich",
+     "provider": null,
+     "source": "https://stavka.tv/matches/dota2/04-12-2026-team-lynx-huligani",
+     "published_at": "2026-12-04T02:12:00+00:00",
+     "observed_at": "2026-12-04T03:56:17.163963+00:00",
+     "odds": 1.42,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/stavki-na-sport-7",
+     "provider": null,
+     "source": "https://stavka.tv/matches/dota2/04-12-2026-team-lynx-huligani",
+     "published_at": "2026-12-04T04:48:00+00:00",
+     "observed_at": "2026-12-04T07:43:24.927350+00:00",
+     "odds": 1.45,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/osibki-bukmekera",
+     "provider": null,
+     "source": "https://stavka.tv/matches/dota2/04-12-2026-team-lynx-huligani",
+     "published_at": "2026-12-04T05:05:00+00:00",
+     "observed_at": "2026-12-04T07:43:24.927350+00:00",
+     "odds": 1.45,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/-1951",
+     "provider": null,
+     "source": "https://stavka.tv/matches/dota2/04-12-2026-team-lynx-huligani",
+     "published_at": "2026-12-04T06:05:00+00:00",
+     "observed_at": "2026-12-04T07:43:24.927350+00:00",
+     "odds": 1.45,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/kizumadu",
+     "provider": null,
+     "source": "https://stavka.tv/matches/dota2/04-12-2026-team-lynx-huligani",
+     "published_at": "2026-12-04T06:11:00+00:00",
+     "observed_at": "2026-12-04T07:43:24.927350+00:00",
+     "odds": 1.45,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/dima-siriaev",
+     "provider": null,
+     "source": "https://stavka.tv/matches/dota2/04-12-2026-team-lynx-huligani",
+     "published_at": "2026-12-04T07:40:00+00:00",
+     "observed_at": "2026-12-04T07:43:24.927350+00:00",
+     "odds": 1.45,
+     "price_kind": "author_recorded"
+    }
+   ]
+  },
+  "bold": {},
+  "open": {},
+  "top": false,
+  "msg_id": 10979,
+  "btn": 2
  }
 }
