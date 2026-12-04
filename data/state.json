@@ -1712,7 +1712,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-04T13:42:13.096609+03:00",
+ "news_next": "2026-12-04T13:46:38.218018+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3514,7 +3514,7 @@
   "quote_matches": 387
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-04T13:40:13.096609+03:00",
+  "last_poll": "2026-12-04T13:44:38.218018+03:00",
   "cursor": "653",
   "posts": [
    {
@@ -4444,7 +4444,6 @@
    "401888552": "pre",
    "1817158": "pre",
    "1817157": "pre",
-   "1817160": "in",
    "1817163": "in",
    "1817164": "pre",
    "401888550": "pre",
@@ -93232,37 +93231,64 @@
   "usage_day": "2026-12-04",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 148,
+    "requests": 149,
     "tokens": 115127,
-    "rate_limited": 56
+    "rate_limited": 57
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 124,
-    "tokens": 119437,
-    "rate_limited": 42
+    "requests": 127,
+    "tokens": 120805,
+    "rate_limited": 44
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 82,
+    "requests": 85,
     "tokens": 2341,
-    "rate_limited": 80
+    "rate_limited": 83
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 93,
+    "requests": 96,
     "tokens": 95060,
-    "rate_limited": 62
+    "rate_limited": 65
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 133,
-    "tokens": 209823,
+    "requests": 140,
+    "tokens": 220465,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1681
+    "tokens": 1786
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 864
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1368
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -93278,40 +93304,22 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 755
+    "tokens": 1911
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1762
+    "tokens": 870
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 703
+    "tokens": 1387
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/musaev-dopustil-vozvraschenie-krivcova-na-pole-v-konce-zimnego-kubka-rpl-v-fevrale-2027-goda-2482269/",
-    "at": "2026-12-04T07:30:46.141591+00:00",
-    "status": "photo_unavailable",
-    "title": "Мусаев допустил возвращение Кривцова на поле в конце Зимнего кубка РПЛ в феврале 2027 года"
-   },
-   {
-    "id": "mouz-okazalas-silneye-nemiga-gaming-na-pgl-major-singapore-2026",
-    "at": "2026-12-04T07:44:21.132774+00:00",
-    "status": "no_valid_draft",
-    "title": "MOUZ оказалась сильнее Nemiga Gaming на PGL Major Singapore 2026"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/musaev-zayavil-chto-krasnodar-rasschityvaet-podpisat-treh-futbolistov-zimoy-2482265/",
-    "at": "2026-12-04T07:44:37.450940+00:00",
-    "status": "photo_unavailable",
-    "title": "Мусаев заявил, что «Краснодар» рассчитывает подписать трех футболистов зимой"
-   },
    {
     "id": "smozhet-li-spirit-pobedit-fut-esports-i-proiti-v-plei-off-pgl-major-singapore",
     "at": "2026-12-04T07:48:11.528180+00:00",
@@ -93831,11 +93839,27 @@
     "title": "Газизов — об игре махачкалинского «Динамо» с «Крыльями»: «Чемоданного настроения нет — нам нужны очки»",
     "review_reason": "Материал слишком сухой: нужны минимум 3 разных содержательных абзаца и 550 знаков. Используй детали и контекст исходников без выдумок и повторов.",
     "scores": null
+   },
+   {
+    "id": "ropz-o-vitality-zabavno-chto-mozhno-provesti-uzhasnyi-sezon-vyigrat-meidzhor-i",
+    "at": "2026-12-04T10:46:07.980167+00:00",
+    "status": "no_valid_draft",
+    "title": "Ropz о Vitality: «Забавно, что можно провести ужасный сезон, выиграть мейджор — и всё остальное уже не имеет значения»"
+   },
+   {
+    "id": "team-vitality-obygrala-natus-vincere-na-pgl-major-singapore-2026",
+    "at": "2026-12-04T10:46:37.433357+00:00",
+    "status": "no_valid_draft",
+    "title": "Team Vitality обыграла Natus Vincere на PGL Major Singapore 2026"
+   },
+   {
+    "id": "pimp-pro-nip-na-meidzhore-komanda-pokazyvayet-chertovski-krepkuyu-igru",
+    "at": "2026-12-04T10:49:15.857352+00:00",
+    "status": "photo_unavailable",
+    "title": "Pimp про NIP на мейджоре: «Команда показывает чертовски крепкую игру!»"
    }
   ],
   "deferred": {
-   "4a8003187b9b8d26373d": "2026-12-04T13:41:07.419237+03:00",
-   "0f2fcffc9d7150622aca": "2026-12-04T13:41:07.419237+03:00",
    "299826a4ff99d54f72aa": "2026-12-04T13:50:05.056638+03:00",
    "ed65696bf56020ad56e2": "2026-12-04T13:50:05.056638+03:00",
    "0f32662f734946e864da": "2026-12-04T13:50:05.056638+03:00",
@@ -93850,7 +93874,10 @@
    "c0b57354220628b0d698": "2026-12-04T13:50:13.096609+03:00",
    "a69acd35fff0cfeef9ef": "2026-12-04T14:00:13.096609+03:00",
    "ed10602eb854f216fcf0": "2026-12-04T14:00:13.096609+03:00",
-   "386aa15b47037658a026": "2026-12-04T14:00:13.096609+03:00"
+   "386aa15b47037658a026": "2026-12-04T14:00:13.096609+03:00",
+   "8e15c29a07a93ba55c84": "2026-12-04T13:54:38.218018+03:00",
+   "241e99e001e4eb922375": "2026-12-04T13:54:38.218018+03:00",
+   "4a8003187b9b8d26373d": "2026-12-04T14:04:38.218018+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
