@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/nino-rasskazal-o-chem-futbolisty-zenita-govorili-v-razdevalke-posle-porazheniya-ot-rubina-2482451/",
   "https://www.sport-express.ru/football/turkey/news/galatasaray-rizespor-schet-i-rezultat-matcha-14-tura-chempionata-turcii-4-dekabrya-2026-2482568/"
  ],
- "news_i": 1,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1712,7 +1712,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-05T01:10:58.786341+03:00",
+ "news_next": "2026-12-05T01:14:58.762738+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3530,7 +3530,7 @@
   "quote_matches": 399
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-05T01:10:58.327670+03:00",
+  "last_poll": "2026-12-05T01:12:58.762738+03:00",
   "cursor": "661",
   "posts": [
    {
@@ -96346,28 +96346,28 @@
   "usage_day": "2026-12-05",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 20,
+    "requests": 21,
     "tokens": 9052,
-    "rate_limited": 14
+    "rate_limited": 15
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 20,
+    "requests": 21,
     "tokens": 9833,
-    "rate_limited": 12
+    "rate_limited": 13
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 24,
+    "requests": 26,
     "tokens": 0,
-    "rate_limited": 24
+    "rate_limited": 26
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 24,
+    "requests": 26,
     "tokens": 0,
-    "rate_limited": 24
+    "rate_limited": 26
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 48,
-    "tokens": 99924,
+    "requests": 51,
+    "tokens": 109073,
     "rate_limited": 0
    }
   },
@@ -96380,19 +96380,48 @@
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1456
+    "tokens": 3741
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 968
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 4440
    }
   ],
   "checks": [
-   {
-    "id": "zorte-posle-pobedy-nad-astralis-na-meidzhore-samyi-opasnyi-khishchnik-yeto",
-    "at": "2026-12-04T16:02:11.005066+00:00",
-    "status": "quality_threshold",
-    "title": "Zorte после победы над Astralis на мейджоре: «Самый опасный хищник — это загнанный в угол»",
-    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/nino-rasskazal-o-chem-futbolisty-zenita-govorili-v-razdevalke-posle-porazheniya-ot-rubina-2482451/",
     "at": "2026-12-04T16:04:05.080081+00:00",
@@ -96920,15 +96949,15 @@
     "at": "2026-12-04T22:09:40.707932+00:00",
     "status": "no_valid_draft",
     "title": "PARIVISION против 1w Team и Team Yandex против NAVI — определились пары четвертого раунда групповой стадии на DreamLeague Season 30"
+   },
+   {
+    "id": "pochemu-kapsuly-so-stikerami-v-cs2-nikogda-ne-vernut-sya-i-kak-yeto-povliyayet",
+    "at": "2026-12-04T22:15:25.123958+00:00",
+    "status": "photo_unavailable",
+    "title": "Почему капсулы со стикерами в CS2 никогда не вернутся и как это повлияет на сцену?"
    }
   ],
   "deferred": {
-   "97973203f1aa946d0d9d": "2026-12-05T01:11:15.034848+03:00",
-   "0b2ccbfe8e3f46fe2f4f": "2026-12-05T01:11:15.034848+03:00",
-   "b5b8edd43191d9fc6a4e": "2026-12-05T01:11:15.034848+03:00",
-   "09e76e3da38159d34473": "2026-12-05T01:11:15.034848+03:00",
-   "ed65f36b0d3a5f8fddc2": "2026-12-05T01:11:15.034848+03:00",
-   "25915f23ba4b246f8190": "2026-12-05T01:11:15.034848+03:00",
    "fbd3301111041cd25e79": "2026-12-05T01:14:30.405354+03:00",
    "1decd00e7f695c9b41a4": "2026-12-05T01:14:30.405354+03:00",
    "031540d500ff92ce3f2a": "2026-12-05T01:14:30.405354+03:00",
@@ -96945,7 +96974,13 @@
    "65c48f2e93c795273238": "2026-12-05T01:28:58.786341+03:00",
    "9d7cd3dcfe2ba4b3a377": "2026-12-05T01:28:58.786341+03:00",
    "0bcc38dbc866444f213e": "2026-12-05T01:18:58.786341+03:00",
-   "385f9048f53af2b73212": "2026-12-05T01:28:58.786341+03:00"
+   "385f9048f53af2b73212": "2026-12-05T01:28:58.786341+03:00",
+   "0f2fcffc9d7150622aca": "2026-12-05T01:32:58.762738+03:00",
+   "2ffeb86ebf2805cdff44": "2026-12-05T01:32:58.762738+03:00",
+   "eb24d8e1d0cf856e8182": "2026-12-05T01:32:58.762738+03:00",
+   "8068dbce403ac14686f3": "2026-12-05T01:32:58.762738+03:00",
+   "137e199c8f78344240af": "2026-12-05T01:32:58.762738+03:00",
+   "614de72f7f95200cbe70": "2026-12-05T01:32:58.762738+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
