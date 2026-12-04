@@ -1565,7 +1565,7 @@
  "value_day": "2026-12-04",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-04",
- "site_stamp": "1715|11032|2026-12-04 21|6|e675c64d7d7e3c49",
+ "site_stamp": "1715|11034|2026-12-04 21|6|91f099a18ce255e8",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1736,7 +1736,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 11032,
+ "dz_last": 11034,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -3518,7 +3518,7 @@
   "quote_matches": 392
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-04T21:25:23.122034+03:00",
+  "last_poll": "2026-12-04T21:27:23.596798+03:00",
   "cursor": "659",
   "posts": [
    {
@@ -11907,7 +11907,7 @@
   },
   "football|F2|401876682": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-04T18:16:27.402079+00:00",
+   "checked_at": "2026-12-04T18:27:42.652610+00:00",
    "kickoff": "2026-12-04T22:00:00+03:00",
    "sport": "football",
    "id": "401876682",
@@ -11922,7 +11922,7 @@
   },
   "football|F2|401876681": {
    "reason": "edge_below_minimum",
-   "checked_at": "2026-12-04T18:16:28.138853+00:00",
+   "checked_at": "2026-12-04T18:27:43.364078+00:00",
    "kickoff": "2026-12-04T22:00:00+03:00",
    "sport": "football",
    "id": "401876681",
@@ -11937,7 +11937,7 @@
   },
   "football|F2|401876680": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-04T18:16:28.827261+00:00",
+   "checked_at": "2026-12-04T18:27:44.040346+00:00",
    "kickoff": "2026-12-04T22:00:00+03:00",
    "sport": "football",
    "id": "401876680",
@@ -11967,23 +11967,24 @@
    "estimated": false
   },
   "football|F2|401876677": {
-   "reason": "edge_below_minimum",
-   "checked_at": "2026-12-04T18:16:29.548605+00:00",
+   "reason": "published",
+   "checked_at": "2026-12-04T18:27:55.971740+00:00",
    "kickoff": "2026-12-04T22:00:00+03:00",
    "sport": "football",
    "id": "401876677",
    "home": "Гренобль",
    "away": "Генгам",
-   "priced_markets": 6,
-   "market": "ТМ 2.5",
-   "probability": 0.5243,
-   "odds": 1.77,
-   "edge": -0.07199,
+   "market": "1X",
+   "strategy": "external_trial",
+   "source_count": 2,
+   "probability": 0.5508,
+   "odds": 1.72,
+   "edge": -0.05262,
    "estimated": false
   },
   "football|F2|401876676": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-04T18:16:30.286670+00:00",
+   "checked_at": "2026-12-04T18:27:56.742261+00:00",
    "kickoff": "2026-12-04T22:00:00+03:00",
    "sport": "football",
    "id": "401876676",
@@ -11998,7 +11999,7 @@
   },
   "football|N1|401875522": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-04T18:16:31.635604+00:00",
+   "checked_at": "2026-12-04T18:27:58.087632+00:00",
    "kickoff": "2026-12-04T22:00:00+03:00",
    "sport": "football",
    "id": "401875522",
@@ -12013,7 +12014,7 @@
   },
   "tennis|WTA|186879": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-04T18:16:36.172744+00:00",
+   "checked_at": "2026-12-04T18:27:59.543419+00:00",
    "kickoff": "2026-12-04T22:00:00+03:00",
    "sport": "tennis",
    "id": "186879",
@@ -42351,6 +42352,49 @@
        "published_at": "2026-12-04T00:57:00+00:00",
        "observed_at": "2026-12-04T01:10:15.111301+00:00",
        "odds": 1.83,
+       "price_kind": "author_recorded"
+      }
+     ]
+    }
+   },
+   "football|F2|401876677": {
+    "status": "open",
+    "id": "401876677",
+    "sport": "football",
+    "div": "F2",
+    "kickoff": "2026-12-04T22:00:00+03:00",
+    "published_at": "2026-12-04T18:27:52.472056+00:00",
+    "msg_id": 11033,
+    "tip": {
+     "key": "1X",
+     "label": "1X",
+     "p": 0.5508,
+     "odds": 1.72,
+     "est": false,
+     "stake": 0.5,
+     "strategy": "external_trial",
+     "selection_mode": "external_fallback",
+     "trial_expires_at": null,
+     "probability_origin": "baseline_model",
+     "model_edge": -0.05256,
+     "source_count": 2,
+     "source_refs": [
+      {
+       "author": "/predictors/ivan-448",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/04-12-2026-grenoble-guingamp",
+       "published_at": "2026-12-03T06:59:00+00:00",
+       "observed_at": "2026-12-03T22:03:14.994181+00:00",
+       "odds": 1.67,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/slavik-nezdanov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/04-12-2026-grenoble-guingamp",
+       "published_at": "2026-12-04T08:38:00+00:00",
+       "observed_at": "2026-12-04T08:47:11.163747+00:00",
+       "odds": 1.71,
        "price_kind": "author_recorded"
       }
      ]
