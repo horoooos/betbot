@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/nino-rasskazal-o-chem-futbolisty-zenita-govorili-v-razdevalke-posle-porazheniya-ot-rubina-2482451/",
   "https://www.sport-express.ru/football/turkey/news/galatasaray-rizespor-schet-i-rezultat-matcha-14-tura-chempionata-turcii-4-dekabrya-2026-2482568/"
  ],
- "news_i": 2,
+ "news_i": 6,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1565,7 +1565,7 @@
  "value_day": "2026-12-04",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-04",
- "site_stamp": "1717|11049|2026-12-04 23|6|187866874a697615",
+ "site_stamp": "1717|11050|2026-12-04 23|6|187866874a697615",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1706,7 +1706,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-04T23:05:48.315432+03:00",
+ "news_next": "2026-12-04T23:12:22.704548+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -1738,7 +1738,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 11049,
+ "dz_last": 11050,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -2079,7 +2079,7 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 11049,
+ "vk_story_last": 11050,
  "vk_story_err": null,
  "push_weekly": "2026-49",
  "vk_story_at": 1796412353.195176,
@@ -3522,7 +3522,7 @@
   "quote_matches": 393
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-04T23:03:48.315432+03:00",
+  "last_poll": "2026-12-04T23:10:22.704548+03:00",
   "cursor": "660",
   "posts": [
    {
@@ -4356,7 +4356,7 @@
    "186877": "post",
    "186878": "post",
    "186879": "pre",
-   "186880": "in",
+   "186880": "post",
    "186875": "pre",
    "186876": "pre",
    "186890": "post",
@@ -96331,28 +96331,28 @@
   "usage_day": "2026-12-04",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 270,
+    "requests": 271,
     "tokens": 196113,
-    "rate_limited": 117
+    "rate_limited": 118
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 240,
-    "tokens": 196989,
-    "rate_limited": 105
+    "requests": 242,
+    "tokens": 198530,
+    "rate_limited": 106
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 222,
+    "requests": 225,
     "tokens": 2341,
-    "rate_limited": 220
+    "rate_limited": 223
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 233,
+    "requests": 236,
     "tokens": 95060,
-    "rate_limited": 202
+    "rate_limited": 205
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 403,
-    "tokens": 698037,
+    "requests": 409,
+    "tokens": 707034,
     "rate_limited": 0
    }
   },
@@ -96360,19 +96360,87 @@
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1466
+    "tokens": 1541
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 920
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1744
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1724
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1855
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 962
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1792
    }
   ],
   "checks": [
-   {
-    "id": "apex-posle-pobedy-nad-navi-dazhe-kogda-ya-sosu-oni-ne-mogut-nas-obygrat",
-    "at": "2026-12-04T12:20:05.730196+00:00",
-    "status": "body_too_thin",
-    "title": "ApEX после победы над NAVI: «Даже когда я сосу, они не могут нас обыграть»",
-    "review_reason": "Материал слишком сухой: нужны минимум 3 разных содержательных абзаца и 550 знаков. Используй детали и контекст исходников без выдумок и повторов.",
-    "scores": null
-   },
    {
     "id": "team-vitality-obygrala-natus-vincere-na-pgl-major-singapore-2026",
     "at": "2026-12-04T12:20:31.965116+00:00",
@@ -96900,15 +96968,17 @@
     "at": "2026-12-04T20:10:09.289004+00:00",
     "status": "no_valid_draft",
     "title": "100 Thieves уступили Aurora Gaming и вылетели из PGL Major Singapore 2026"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/zenit-opublikoval-epigrammu-pered-matchem-s-baltikoy-2482574/",
+    "at": "2026-12-04T20:14:57.495077+00:00",
+    "status": "editor_rejected",
+    "title": "«Зенит» опубликовал эпиграмму перед матчем с «Балтикой»",
+    "review_reason": "В абзаце 1 числа 17:30 не подтверждены.",
+    "scores": null
    }
   ],
   "deferred": {
-   "b5b8edd43191d9fc6a4e": "2026-12-04T23:09:02.151814+03:00",
-   "09e76e3da38159d34473": "2026-12-04T23:09:02.151814+03:00",
-   "ed65f36b0d3a5f8fddc2": "2026-12-04T23:09:02.151814+03:00",
-   "25915f23ba4b246f8190": "2026-12-04T23:09:02.151814+03:00",
-   "65c48f2e93c795273238": "2026-12-04T23:09:02.151814+03:00",
-   "9d7cd3dcfe2ba4b3a377": "2026-12-04T23:09:02.151814+03:00",
    "fbd3301111041cd25e79": "2026-12-04T23:11:02.326637+03:00",
    "0b2ccbfe8e3f46fe2f4f": "2026-12-04T23:11:02.326637+03:00",
    "fabdf378c81b541c58f1": "2026-12-04T23:11:02.326637+03:00",
@@ -96920,7 +96990,6 @@
    "a27e03293924cedc431e": "2026-12-04T23:14:42.446566+03:00",
    "4075d8b89e15cdaf9c24": "2026-12-04T23:18:42.401996+03:00",
    "b9d1b9730c8986e84d9b": "2026-12-04T23:18:42.401996+03:00",
-   "730eee081921298fc69b": "2026-12-04T23:08:42.401996+03:00",
    "2216e11449dc1a099151": "2026-12-04T23:18:42.401996+03:00",
    "1b5c360f3937c2522308": "2026-12-04T23:18:42.401996+03:00",
    "4b70083d6ccd0035104a": "2026-12-04T23:18:42.401996+03:00",
@@ -96935,7 +97004,13 @@
    "031540d500ff92ce3f2a": "2026-12-04T23:23:48.315432+03:00",
    "8d06b66fe5ae9ad3a528": "2026-12-04T23:13:48.315432+03:00",
    "412ad259d35533ece11a": "2026-12-04T23:23:48.315432+03:00",
-   "10aed28896163a1c0a10": "2026-12-04T23:13:48.315432+03:00"
+   "10aed28896163a1c0a10": "2026-12-04T23:13:48.315432+03:00",
+   "89cf3438616f29a61565": "2026-12-04T23:30:22.704548+03:00",
+   "26d19c8dbd5d81122ffe": "2026-12-04T23:30:22.704548+03:00",
+   "b5b8edd43191d9fc6a4e": "2026-12-04T23:30:22.704548+03:00",
+   "09e76e3da38159d34473": "2026-12-04T23:30:22.704548+03:00",
+   "ed65f36b0d3a5f8fddc2": "2026-12-04T23:30:22.704548+03:00",
+   "25915f23ba4b246f8190": "2026-12-04T23:30:22.704548+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
