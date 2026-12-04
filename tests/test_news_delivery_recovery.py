@@ -67,3 +67,18 @@ class RichCpuWriterTests(unittest.TestCase):
   answer={'ready':True,'title':draft['title'],'text':' '.join(parts)}
   result=newsroom.copyedit(draft,lambda _: (answer,True))
   self.assertGreaterEqual(len(result['text'].split('\n\n')),4)
+
+
+class PublishedNewsRegressionTests(unittest.TestCase):
+ def test_model_emoji_cannot_override_the_actual_sport(self):
+  from test_newsroom import NewsPublicationIntegrationTests
+  _,send,_=NewsPublicationIntegrationTests().exercise(emoji='🎮')
+  self.assertTrue(send.call_args.args[1].startswith('⚽'))
+ def test_previous_record_is_not_presented_as_current_after_second_win(self):
+  draft={'title':'Команда одержала вторую победу','text':'Команда одержала вторую победу.\n\nТаким образом, команда пока имеет одну победу и одно поражение.'}
+  result=newsroom.review(draft,[],lambda _: self.fail('Contradiction must be detected before the model call'))
+  self.assertEqual(result['reason'],'temporal_record_conflict')
+ def test_report_link_boilerplate_does_not_pad_news(self):
+  from betbot.editorial import clean
+  text='Команда победила и продолжит выступление на турнире.\n\n📌 Подробные результаты доступны в репортаже на официальном сайте турнира.'
+  self.assertEqual(clean(text),'Команда победила и продолжит выступление на турнире.')

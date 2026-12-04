@@ -79,6 +79,8 @@ def review(news,sources,ask,require_depth=False,feedback=""):
   from .news_policy import depth
   content=depth(news["text"])
   if not content["passed"]:return {"passed":False,"reason":content["reason"],"review":{"reason":"Материал слишком сухой: нужны минимум 3 разных содержательных абзаца и 550 знаков. Используй детали и контекст исходников без выдумок и повторов."},"depth":content}
+ if re.search(r'(?:втор\w+|трет\w+|треть\w+)\s+побед',news['text'],re.I) and re.search(r'\b(?:команда|коллектив|клуб)\s+(?:(?:пока|теперь|сейчас)\s+)?име[ею]т\s+(?:лишь\s+|всего\s+)?одн[уа]\s+побед',news['text'],re.I):
+  return {'passed':False,'reason':'temporal_record_conflict','review':{'reason':'Новая вторая/третья победа противоречит утверждению, что команда сейчас имеет одну победу. Раздели прежнее положение ДО матча и текущее ПОСЛЕ матча, строго по источнику. Не выдавай прежний баланс за текущий.'}}
  import json
  catalog=evidence_catalog(sources)
  paragraphs=[p.strip() for p in news['text'].split('\n\n') if p.strip()]

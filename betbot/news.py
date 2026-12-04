@@ -453,7 +453,7 @@ def run(state: dict, now: pd.Timestamp, brand: str) -> None:
                 state['news_next']=(now+pd.Timedelta(minutes=6)).isoformat()
                 print('  ! Новость отложена: готовая картинка повреждена или отсутствует')
                 return
-            emo = news["emoji"] or EMOJI[sport]
+            emo = EMOJI[sport]
             body = news["text"]
             if body.startswith(emo):  # тот же эмодзи и в заголовке, и в начале текста — второй убираем
                 body = body[len(emo):].lstrip()

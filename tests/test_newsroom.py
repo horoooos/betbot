@@ -91,11 +91,11 @@ class EditorialRegressionTests(unittest.TestCase):
   self.assertFalse(desk.deferred(state,item,now+pd.Timedelta(minutes=11)))
 
 class NewsPublicationIntegrationTests(unittest.TestCase):
- def exercise(self,photo=True,approved=True):
+ def exercise(self,photo=True,approved=True,emoji="⚽"):
   from image_fixture import JPEG
   now=pd.Timestamp('2026-12-01T10:00:00+03:00')
   item={'id':'fresh-one','title':'Дмитрий Булыкин рассказал о матче','desc':'Данные о матче.','when':now.tz_convert('UTC'),'link':'https://example.test/a','photo':None}
-  draft={'sport':'football','title':'Булыкин оценил игру команды в матче','text':'⚽ Команда сыграла вничью в прошедшем матче.\n\nТренер поделился мнением о действиях футболистов.','emoji':'⚽'}
+  draft={'sport':'football','title':'Булыкин оценил игру команды в матче','text':'⚽ Команда сыграла вничью в прошедшем матче.\n\nТренер поделился мнением о действиях футболистов.','emoji':emoji}
   picture={'bytes':JPEG,'url':'https://upload.wikimedia.org/p.jpg','source_url':'https://commons.wikimedia.org/wiki/File:p.jpg','license_url':'https://creativecommons.org/publicdomain/zero/1.0/','author':'Автор','license':'CC0 1.0','hash':'0123456789abcdef'} if photo else None
   state={}
   with patch.object(news,'_items',return_value=[item]),patch.object(news,'_article',return_value=('Подробный материал о матче и его участниках. '*20,None)),patch.object(desk,'history',return_value=[]),patch.object(desk,'prepare',return_value=(draft,{'passed':approved,'reason':'ready' if approved else 'unsupported_name'})),patch.object(desk,'semantic_check',return_value={'duplicate':False,'embedding':[1.,0.]}),patch.object(ph,'find',return_value=picture),patch('betbot.news_visual.make',return_value=None),patch.object(news.card,'news_card',return_value=JPEG),patch.object(news.telegram,'send_photo',return_value=77) as send,patch('betbot.promotion.attach_news_links'),patch.object(dzen,'post_news') as mirror:
