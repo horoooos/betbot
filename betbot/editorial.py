@@ -26,4 +26,6 @@ def clean(text):
     text=re.sub(r'\bбезголов(?=[а-яё]*\s+ничь)',lambda m:'Безголев' if m[0][0].isupper() else 'безголев',text,flags=re.I)
     text=re.sub(r'замыкает турнирную сетку','замыкает турнирную таблицу',text,flags=re.I)
     text=re.sub(r'\bПуте(?=\s+(?:РПЛ|Регионов)\b)','Пути',text)
-    return re.sub(r'\n{3,}','\n\n',text).strip()
+    paragraphs=re.split(r'\n\s*\n',text)
+    paragraphs=[p for p in paragraphs if not (re.match(r'^\W*(?:Подробн|Подробнее|Читайте)',p,re.I) and re.search(r'доступн|ознакомиться|читайте',p,re.I) and re.search(r'репортаже|сайте|ссылке|материале',p,re.I))]
+    return re.sub(r'\n{3,}','\n\n','\n\n'.join(paragraphs)).strip()

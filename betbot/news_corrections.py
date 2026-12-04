@@ -11,5 +11,5 @@ def apply(store):
     for key,correction in corrections.items():
         pid=int(key)
         if pid not in store:continue
-        store[pid]={**store[pid],'html':correction['html'],'photo':correction['photo']}
+        store[pid]={**store[pid],'html':correction['html'],**({'photo':correction['photo']} if 'photo' in correction else {})}
     return store
