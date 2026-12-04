@@ -508,7 +508,7 @@
   "apex-posle-pobedy-nad-navi-dazhe-kogda-ya-sosu-oni-ne-mogut-nas-obygrat",
   "https://www.sport-express.ru/football/rfpl/news/shamil-gazizov-podelilsya-ozhidaniyami-ot-matcha-mahachkalinskogo-dinamo-s-krylyami-sovetov-v-rpl-2482339/"
  ],
- "news_i": 1,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1706,7 +1706,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-04T19:08:29.812286+03:00",
+ "news_next": "2026-12-04T19:12:29.532595+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3516,7 +3516,7 @@
   "quote_matches": 392
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-04T19:08:29.769504+03:00",
+  "last_poll": "2026-12-04T19:10:29.532595+03:00",
   "cursor": "657",
   "posts": [
    {
@@ -94879,28 +94879,28 @@
   "usage_day": "2026-12-04",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 219,
+    "requests": 220,
     "tokens": 162069,
-    "rate_limited": 92
+    "rate_limited": 93
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 192,
+    "requests": 193,
     "tokens": 164008,
-    "rate_limited": 80
+    "rate_limited": 81
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 174,
+    "requests": 177,
     "tokens": 2341,
-    "rate_limited": 172
+    "rate_limited": 175
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 185,
+    "requests": 188,
     "tokens": 95060,
-    "rate_limited": 154
+    "rate_limited": 157
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 323,
-    "tokens": 549718,
+    "requests": 330,
+    "tokens": 561107,
     "rate_limited": 0
    }
   },
@@ -94908,17 +94908,87 @@
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1501
+    "tokens": 1823
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 900
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1814
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1815
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1953
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1152
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1932
    }
   ],
   "checks": [
-   {
-    "id": "pimp-pro-nip-na-meidzhore-komanda-pokazyvayet-chertovski-krepkuyu-igru",
-    "at": "2026-12-04T11:13:19.478628+00:00",
-    "status": "no_valid_draft",
-    "title": "Pimp про NIP на мейджоре: «Команда показывает чертовски крепкую игру!»"
-   },
    {
     "id": "eksperty-team-spirit-favorit-v-matche-protiv-navi-na-dreamleague-s30",
     "at": "2026-12-04T11:13:47.443241+00:00",
@@ -95454,21 +95524,17 @@
     "at": "2026-12-04T16:07:10.467105+00:00",
     "status": "no_valid_draft",
     "title": "FUT Esports прошла в плей-офф PGL Major Singapore 2026 после победы над Team Spirit"
+   },
+   {
+    "id": "karrigan-posle-porazheniya-ot-nip-na-meidzhore-my-snova-zagnany-v-ugol",
+    "at": "2026-12-04T16:14:51.918828+00:00",
+    "status": "editor_rejected",
+    "title": "Karrigan после поражения от NIP на мейджоре: «Мы снова загнаны в угол»",
+    "review_reason": "В абзаце 3 числа не подтверждены",
+    "scores": null
    }
   ],
   "deferred": {
-   "90a911aea5165a03b42e": "2026-12-04T19:07:48.831518+03:00",
-   "67e12894c4e3bdfda640": "2026-12-04T19:07:48.831518+03:00",
-   "c507e8b1710111b9d814": "2026-12-04T19:07:48.831518+03:00",
-   "956b54dc8cc1280d283a": "2026-12-04T19:07:48.831518+03:00",
-   "dcf4014657ea53b1c7a9": "2026-12-04T19:07:48.831518+03:00",
-   "14522e26f738941ae797": "2026-12-04T19:07:48.831518+03:00",
-   "ad3e6af6e403fb039d53": "2026-12-04T19:09:48.871693+03:00",
-   "cfb72f624ea7ae305f57": "2026-12-04T19:09:48.871693+03:00",
-   "86d262e177dbbed00af4": "2026-12-04T19:09:48.871693+03:00",
-   "593032db943fce17838c": "2026-12-04T19:09:48.871693+03:00",
-   "01f4c87ce772c5e12907": "2026-12-04T19:09:48.871693+03:00",
-   "9e40b7cca26369c49054": "2026-12-04T19:09:48.871693+03:00",
    "1b5c360f3937c2522308": "2026-12-04T19:15:01.172341+03:00",
    "67bd1ad5dd7366f09682": "2026-12-04T19:15:01.172341+03:00",
    "31475ff165a0cc4cf7b4": "2026-12-04T19:15:01.172341+03:00",
@@ -95484,7 +95550,13 @@
    "c3e227088e067919970c": "2026-12-04T19:16:29.812286+03:00",
    "4b70083d6ccd0035104a": "2026-12-04T19:26:29.812286+03:00",
    "1135a5d25f54a71663c5": "2026-12-04T19:26:29.812286+03:00",
-   "cc99230f571de20d6b73": "2026-12-04T19:26:29.812286+03:00"
+   "cc99230f571de20d6b73": "2026-12-04T19:26:29.812286+03:00",
+   "d4e53beaf91b55407fb1": "2026-12-04T19:30:29.532595+03:00",
+   "90a911aea5165a03b42e": "2026-12-04T19:30:29.532595+03:00",
+   "67e12894c4e3bdfda640": "2026-12-04T19:30:29.532595+03:00",
+   "c507e8b1710111b9d814": "2026-12-04T19:30:29.532595+03:00",
+   "956b54dc8cc1280d283a": "2026-12-04T19:30:29.532595+03:00",
+   "5e95047a14bb3355651e": "2026-12-04T19:30:29.532595+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
