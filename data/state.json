@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/nino-rasskazal-o-chem-futbolisty-zenita-govorili-v-razdevalke-posle-porazheniya-ot-rubina-2482451/",
   "https://www.sport-express.ru/football/turkey/news/galatasaray-rizespor-schet-i-rezultat-matcha-14-tura-chempionata-turcii-4-dekabrya-2026-2482568/"
  ],
- "news_i": 4,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1569,7 +1569,7 @@
  "value_day": "2026-12-04",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-04",
- "site_stamp": "1721|11062|2026-12-05 01|6|f1b3669b2a963c01",
+ "site_stamp": "1721|11062|2026-12-05 01|6|d0ed49802ffd8386",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1714,7 +1714,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-05T01:55:47.704121+03:00",
+ "news_next": "2026-12-05T02:00:49.904276+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3532,7 +3532,7 @@
   "quote_matches": 400
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-05T01:49:47.704121+03:00",
+  "last_poll": "2026-12-05T01:58:49.904276+03:00",
   "cursor": "661",
   "posts": [
    {
@@ -4615,36 +4615,6 @@
   }
  },
  "forecast_decisions": {
-  "football|D1|401884726": {
-   "reason": "edge_below_minimum",
-   "checked_at": "2026-11-28T17:23:50.328688+00:00",
-   "kickoff": "2026-11-28T20:30:00+03:00",
-   "sport": "football",
-   "id": "401884726",
-   "home": "Штутгарт",
-   "away": "Eintracht Frankfurt",
-   "priced_markets": 6,
-   "market": "П1",
-   "probability": 0.5216,
-   "odds": 1.8,
-   "edge": -0.06112,
-   "estimated": false
-  },
-  "football|USA|401933737": {
-   "reason": "no_qualified_real_market",
-   "checked_at": "2026-11-28T17:23:50.698442+00:00",
-   "kickoff": "2026-11-28T20:30:00+03:00",
-   "sport": "football",
-   "id": "401933737",
-   "home": "Шарлотт",
-   "away": "Чикаго Файр",
-   "priced_markets": 3,
-   "market": "ТБ 2.5",
-   "probability": 0.649,
-   "odds": 1.43,
-   "edge": -0.07193,
-   "estimated": true
-  },
   "football|KSA|401900876": {
    "reason": "no_qualified_real_market",
    "checked_at": "2026-11-28T17:23:51.049995+00:00",
@@ -12048,6 +12018,36 @@
    "odds": 1.69,
    "edge": -0.07118,
    "estimated": true
+  },
+  "hockey|NHL|401892855": {
+   "reason": "published",
+   "checked_at": "2026-12-04T22:59:18.519271+00:00",
+   "kickoff": "2026-12-05T03:00:00+03:00",
+   "sport": "hockey",
+   "id": "401892855",
+   "home": "Айлендерс",
+   "away": "Сан-Хосе",
+   "market": "П1 (с ОТ и буллитами)",
+   "strategy": "external_trial",
+   "source_count": 17,
+   "probability": 0.5934,
+   "odds": 1.62,
+   "edge": -0.03869,
+   "estimated": false
+  },
+  "basketball|NBA|401909450": {
+   "reason": "published",
+   "checked_at": "2026-12-04T22:59:32.294895+00:00",
+   "kickoff": "2026-12-05T03:00:00+03:00",
+   "sport": "basketball",
+   "id": "401909450",
+   "home": "Атланта Хокс",
+   "away": "Филадельфия Сиксерс",
+   "market": "П2 (с ОТ)",
+   "probability": 0.5699,
+   "odds": 1.91,
+   "edge": 0.08851,
+   "estimated": false
   }
  },
  "source_trial": {
@@ -42831,6 +42831,184 @@
     "settled_at": "2026-12-04T21:40:00.761722+00:00",
     "hit": false,
     "profit_pct": -0.5
+   },
+   "hockey|NHL|401892855": {
+    "status": "open",
+    "id": "401892855",
+    "sport": "hockey",
+    "div": "NHL",
+    "kickoff": "2026-12-05T03:00:00+03:00",
+    "published_at": "2026-12-04T22:59:15.061776+00:00",
+    "msg_id": 11063,
+    "tip": {
+     "key": "HK_ML_H",
+     "label": "П1 (с ОТ и буллитами)",
+     "p": 0.5934,
+     "odds": 1.62,
+     "est": false,
+     "stake": 0.5,
+     "strategy": "external_trial",
+     "selection_mode": "external_fallback",
+     "trial_expires_at": null,
+     "probability_origin": "baseline_model",
+     "model_edge": -0.03866,
+     "source_count": 17,
+     "source_refs": [
+      {
+       "author": "/predictors/aleksandr-tkachenko-14",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/05-12-2026-new-york-islanders-san-jose-sharks-1",
+       "published_at": "2026-12-04T00:55:00+00:00",
+       "observed_at": "2026-12-04T01:10:15.111301+00:00",
+       "odds": 1.57,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/optimist-fsj6827",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/05-12-2026-new-york-islanders-san-jose-sharks-1",
+       "published_at": "2026-12-04T04:25:00+00:00",
+       "observed_at": "2026-12-04T04:38:17.266945+00:00",
+       "odds": 1.57,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/sergey-evtyukhin",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/05-12-2026-new-york-islanders-san-jose-sharks-1",
+       "published_at": "2026-12-04T05:16:00+00:00",
+       "observed_at": "2026-12-04T05:18:47.744783+00:00",
+       "odds": 1.57,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksandr-kuznecov-63",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/05-12-2026-new-york-islanders-san-jose-sharks-1",
+       "published_at": "2026-12-04T06:06:00+00:00",
+       "observed_at": "2026-12-04T07:01:25.409750+00:00",
+       "odds": 1.57,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/sergei-exp",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/05-12-2026-new-york-islanders-san-jose-sharks-1",
+       "published_at": "2026-12-04T09:57:00+00:00",
+       "observed_at": "2026-12-04T13:31:13.037662+00:00",
+       "odds": 1.57,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/sergei-davladov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/05-12-2026-new-york-islanders-san-jose-sharks-1",
+       "published_at": "2026-12-04T18:05:00+00:00",
+       "observed_at": "2026-12-04T18:15:51.818120+00:00",
+       "odds": 1.6,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/andrei-chernoshei-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/05-12-2026-new-york-islanders-san-jose-sharks-1",
+       "published_at": "2026-12-04T18:37:00+00:00",
+       "observed_at": "2026-12-04T18:57:36.755502+00:00",
+       "odds": 1.6,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/roma-gladskix",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/05-12-2026-new-york-islanders-san-jose-sharks-1",
+       "published_at": "2026-12-04T20:30:00+00:00",
+       "observed_at": "2026-12-04T20:51:52.893468+00:00",
+       "odds": 1.62,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/artur-gatsenbiler-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/05-12-2026-new-york-islanders-san-jose-sharks-1",
+       "published_at": "2026-12-04T20:53:00+00:00",
+       "observed_at": "2026-12-04T21:36:00.438530+00:00",
+       "odds": 1.62,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/karabas-barabas-4",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/05-12-2026-new-york-islanders-san-jose-sharks-1",
+       "published_at": "2026-12-04T21:06:00+00:00",
+       "observed_at": "2026-12-04T21:13:10.584816+00:00",
+       "odds": 1.62,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/vanya-mcdonald",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/05-12-2026-new-york-islanders-san-jose-sharks-1",
+       "published_at": "2026-12-04T21:07:00+00:00",
+       "observed_at": "2026-12-04T21:13:10.584816+00:00",
+       "odds": 1.62,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/denis-elyuskin-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/05-12-2026-new-york-islanders-san-jose-sharks-1",
+       "published_at": "2026-12-04T21:14:00+00:00",
+       "observed_at": "2026-12-04T21:36:00.438530+00:00",
+       "odds": 1.62,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/artem-kalinin-5",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/05-12-2026-new-york-islanders-san-jose-sharks-1",
+       "published_at": "2026-12-04T21:29:00+00:00",
+       "observed_at": "2026-12-04T21:36:00.438530+00:00",
+       "odds": 1.62,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/alex-gleb",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/05-12-2026-new-york-islanders-san-jose-sharks-1",
+       "published_at": "2026-12-04T21:32:00+00:00",
+       "observed_at": "2026-12-04T21:36:00.438530+00:00",
+       "odds": 1.62,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/artur-kolesnikov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/05-12-2026-new-york-islanders-san-jose-sharks-1",
+       "published_at": "2026-12-04T21:58:00+00:00",
+       "observed_at": "2026-12-04T22:04:58.212167+00:00",
+       "odds": 1.6,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/viktor-kurnaev",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/05-12-2026-new-york-islanders-san-jose-sharks-1",
+       "published_at": "2026-12-04T21:59:00+00:00",
+       "observed_at": "2026-12-04T22:04:58.212167+00:00",
+       "odds": 1.6,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/ekaterina-filippova-2",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/05-12-2026-new-york-islanders-san-jose-sharks-1",
+       "published_at": "2026-12-04T21:59:00+00:00",
+       "observed_at": "2026-12-04T22:04:58.212167+00:00",
+       "odds": 1.6,
+       "price_kind": "author_recorded"
+      }
+     ]
+    }
    }
   }
  },
@@ -96360,75 +96538,53 @@
   "usage_day": "2026-12-05",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 37,
-    "tokens": 15625,
-    "rate_limited": 27
+    "requests": 39,
+    "tokens": 16960,
+    "rate_limited": 28
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 33,
-    "tokens": 15403,
-    "rate_limited": 21
+    "requests": 35,
+    "tokens": 16336,
+    "rate_limited": 22
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 48,
+    "requests": 49,
     "tokens": 0,
-    "rate_limited": 48
+    "rate_limited": 49
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 48,
+    "requests": 49,
     "tokens": 0,
-    "rate_limited": 48
+    "rate_limited": 49
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 91,
-    "tokens": 183369,
+    "requests": 92,
+    "tokens": 185151,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1335
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
     "status": 429
    },
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 933
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
     "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2086
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1393
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2026
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1861
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -96444,23 +96600,10 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 962
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1759
+    "tokens": 1782
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rus_cup/news/esk-podderzhala-reshenie-cyganka-otmenit-penalti-v-vorota-orenburga-v-kubkovom-matche-so-spartakom-2482457/",
-    "at": "2026-12-04T17:03:02.271025+00:00",
-    "status": "published",
-    "title": "ЭСК поддержала решение Цыганка отменить пенальти в ворота «Оренбурга» в кубковом матче со «Спартаком»",
-    "message_id": 11017
-   },
    {
     "id": "fut-esports-proshla-v-plei-off-pgl-major-singapore-2026-posle-pobedy-nad-team",
     "at": "2026-12-04T17:26:04.419481+00:00",
@@ -96983,17 +97126,15 @@
     "title": "«Зенит» опубликовал эпиграмму перед матчем с «Балтикой»",
     "review_reason": "Информация о последних действиях команд и контексте матча не подтверждена в исходных данных. В тексте приведены только дата, время и эпиграмма.",
     "scores": null
+   },
+   {
+    "id": "parivision-protiv-1w-team-i-team-yandex-protiv-navi-opredelilis-pary-chetvertogo",
+    "at": "2026-12-04T23:01:11.333205+00:00",
+    "status": "photo_unavailable",
+    "title": "PARIVISION против 1w Team и Team Yandex против NAVI — определились пары четвертого раунда групповой стадии на DreamLeague Season 30"
    }
   ],
   "deferred": {
-   "e7effc43b8b6578ba05b": "2026-12-05T01:50:56.166601+03:00",
-   "18ca9524bcd8f0b61ab4": "2026-12-05T01:50:56.166601+03:00",
-   "65c48f2e93c795273238": "2026-12-05T01:50:56.166601+03:00",
-   "9d7cd3dcfe2ba4b3a377": "2026-12-05T01:50:56.166601+03:00",
-   "385f9048f53af2b73212": "2026-12-05T01:50:56.166601+03:00",
-   "3e18af44290a59989117": "2026-12-05T01:52:56.584570+03:00",
-   "031540d500ff92ce3f2a": "2026-12-05T01:52:56.584570+03:00",
-   "8d06b66fe5ae9ad3a528": "2026-12-05T01:52:56.584570+03:00",
    "fbd3301111041cd25e79": "2026-12-05T01:59:00.376105+03:00",
    "2ffeb86ebf2805cdff44": "2026-12-05T01:59:00.376105+03:00",
    "eb24d8e1d0cf856e8182": "2026-12-05T01:59:00.376105+03:00",
@@ -97003,10 +97144,8 @@
    "09e76e3da38159d34473": "2026-12-05T02:02:14.190267+03:00",
    "ed65f36b0d3a5f8fddc2": "2026-12-05T02:02:14.190267+03:00",
    "25915f23ba4b246f8190": "2026-12-05T02:02:14.190267+03:00",
-   "730eee081921298fc69b": "2026-12-05T01:52:14.190267+03:00",
    "e9a7ea240b917f2c7eac": "2026-12-05T02:02:14.190267+03:00",
    "0b2ccbfe8e3f46fe2f4f": "2026-12-05T02:02:14.190267+03:00",
-   "0bcc38dbc866444f213e": "2026-12-05T01:57:46.963263+03:00",
    "5fa6ecd9c81d216545ff": "2026-12-05T02:07:46.963263+03:00",
    "13e4f85068070ad15195": "2026-12-05T02:07:46.963263+03:00",
    "233860b2659781aa87aa": "2026-12-05T02:07:46.963263+03:00",
@@ -97017,7 +97156,13 @@
    "1decd00e7f695c9b41a4": "2026-12-05T02:09:47.704121+03:00",
    "0b29912521f232614d4a": "2026-12-05T02:09:47.704121+03:00",
    "89cf3438616f29a61565": "2026-12-05T02:09:47.704121+03:00",
-   "26d19c8dbd5d81122ffe": "2026-12-05T02:09:47.704121+03:00"
+   "26d19c8dbd5d81122ffe": "2026-12-05T02:09:47.704121+03:00",
+   "e7effc43b8b6578ba05b": "2026-12-05T02:18:49.904276+03:00",
+   "18ca9524bcd8f0b61ab4": "2026-12-05T02:18:49.904276+03:00",
+   "65c48f2e93c795273238": "2026-12-05T02:18:49.904276+03:00",
+   "9d7cd3dcfe2ba4b3a377": "2026-12-05T02:18:49.904276+03:00",
+   "0bcc38dbc866444f213e": "2026-12-05T02:18:49.904276+03:00",
+   "385f9048f53af2b73212": "2026-12-05T02:18:49.904276+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
