@@ -1712,7 +1712,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-04T13:23:07.419237+03:00",
+ "news_next": "2026-12-04T13:32:05.056638+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3325,7 +3325,7 @@
   "external_sources": {
    "providers": {
     "legalbet": {
-     "at": "2026-12-04T09:58:59.123053+00:00",
+     "at": "2026-12-04T10:30:05.056638+00:00",
      "status": "ok",
      "discovered": 0,
      "pages": 0,
@@ -3336,40 +3336,40 @@
      "contexts": 0
     },
     "livesport": {
-     "at": "2026-12-04T09:58:59.123053+00:00",
+     "at": "2026-12-04T10:30:05.056638+00:00",
      "status": "ok",
      "discovered": 13,
      "pages": 6,
-     "opinions": 8,
-     "mapped": 4,
+     "opinions": 6,
+     "mapped": 3,
      "articles_available": 20,
-     "next_offset": 13,
-     "contexts": 6
+     "next_offset": 6,
+     "contexts": 3
     },
     "metaratings": {
-     "at": "2026-12-04T09:58:59.123053+00:00",
+     "at": "2026-12-04T10:30:05.056638+00:00",
      "status": "ok",
      "discovered": 8,
      "pages": 6,
-     "opinions": 24,
+     "opinions": 20,
      "mapped": 5,
      "articles_available": 35,
-     "next_offset": 9,
-     "contexts": 6
+     "next_offset": 7,
+     "contexts": 5
     },
     "rb": {
-     "at": "2026-12-04T09:58:59.123053+00:00",
+     "at": "2026-12-04T10:30:05.056638+00:00",
      "status": "ok",
      "discovered": 1,
      "pages": 1,
      "opinions": 0,
      "mapped": 0,
-     "articles_available": 3,
+     "articles_available": 2,
      "next_offset": 1,
      "contexts": 1
     },
     "vseprosport": {
-     "at": "2026-12-04T09:58:59.123053+00:00",
+     "at": "2026-12-04T10:30:05.056638+00:00",
      "status": "ok",
      "discovered": 5,
      "pages": 4,
@@ -3514,7 +3514,7 @@
   "quote_matches": 387
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-04T13:21:07.419237+03:00",
+  "last_poll": "2026-12-04T13:30:05.056638+03:00",
   "cursor": "653",
   "posts": [
    {
@@ -4559,21 +4559,6 @@
   }
  },
  "forecast_decisions": {
-  "football|E2|401880730": {
-   "reason": "no_qualified_real_market",
-   "checked_at": "2026-11-28T14:53:26.289919+00:00",
-   "kickoff": "2026-11-28T18:00:00+03:00",
-   "sport": "football",
-   "id": "401880730",
-   "home": "Уимблдон",
-   "away": "Барнсли",
-   "priced_markets": 5,
-   "market": "Обе забьют — да",
-   "probability": 0.6343,
-   "odds": 1.47,
-   "edge": -0.06758,
-   "estimated": true
-  },
   "football|E2|401880729": {
    "reason": "no_qualified_real_market",
    "checked_at": "2026-11-28T14:53:26.706625+00:00",
@@ -11979,6 +11964,21 @@
    "odds": 1.46,
    "edge": -0.04633,
    "estimated": false
+  },
+  "esports|CS2|1817158": {
+   "reason": "no_real_odds",
+   "checked_at": "2026-12-04T10:30:46.135929+00:00",
+   "kickoff": "2026-12-04T14:30:00+03:00",
+   "sport": "esports",
+   "id": "1817158",
+   "home": "FURIA",
+   "away": "THE ONE",
+   "priced_markets": 0,
+   "market": "Всухую (2:0 или 0:2)",
+   "probability": 0.5028,
+   "odds": 1.85,
+   "edge": -0.06982,
+   "estimated": true
   }
  },
  "source_trial": {
@@ -93232,36 +93232,53 @@
   "usage_day": "2026-12-04",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 140,
-    "tokens": 111750,
-    "rate_limited": 51
+    "requests": 144,
+    "tokens": 114476,
+    "rate_limited": 53
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 120,
+    "requests": 122,
     "tokens": 117964,
-    "rate_limited": 39
+    "rate_limited": 41
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 75,
+    "requests": 79,
     "tokens": 2341,
-    "rate_limited": 73
+    "rate_limited": 77
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 86,
+    "requests": 90,
     "tokens": 95060,
-    "rate_limited": 55
+    "rate_limited": 59
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 115,
-    "tokens": 185350,
+    "requests": 125,
+    "tokens": 199015,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
     "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1860
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 715
    },
    {
     "provider": "GROQ_KEY",
@@ -93269,42 +93286,10 @@
     "status": 429
    },
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 3608
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 843
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 4279
+    "tokens": 2018
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -93320,28 +93305,16 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 4789
+    "tokens": 878
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1734
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/hockey/nhl/news/ilyu-sorokina-priznali-pervoy-zvezdoy-matcha-filadelfiya-aylenders-matveya-michkova-vtoroy-2482208/",
-    "at": "2026-12-04T06:56:46.234701+00:00",
-    "status": "photo_unavailable",
-    "title": "Сорокина признали первой звездой матча «Филадельфия» — «Айлендерс», Мичкова — второй"
-   },
-   {
-    "id": "mouz-okazalas-silneye-nemiga-gaming-na-pgl-major-singapore-2026",
-    "at": "2026-12-04T07:08:19.416516+00:00",
-    "status": "no_valid_draft",
-    "title": "MOUZ оказалась сильнее Nemiga Gaming на PGL Major Singapore 2026"
-   },
-   {
-    "id": "mouz-okazalas-silneye-nemiga-gaming-na-pgl-major-singapore-2026",
-    "at": "2026-12-04T07:18:15.261036+00:00",
-    "status": "no_valid_draft",
-    "title": "MOUZ оказалась сильнее Nemiga Gaming на PGL Major Singapore 2026"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/musaev-zayavil-chto-krasnodar-rasschityvaet-podpisat-treh-futbolistov-zimoy-2482265/",
     "at": "2026-12-04T07:18:34.214068+00:00",
@@ -93857,12 +93830,31 @@
     "title": "Почему капсулы со стикерами в CS2 никогда не вернутся и как это повлияет на сцену?",
     "review_reason": "",
     "scores": null
+   },
+   {
+    "id": "smozhet-li-spirit-pobedit-fut-esports-i-proiti-v-plei-off-pgl-major-singapore",
+    "at": "2026-12-04T10:31:10.957898+00:00",
+    "status": "no_valid_draft",
+    "title": "Сможет ли Spirit победить FUT Esports и пройти в плей-офф PGL Major Singapore 2026?"
+   },
+   {
+    "id": "m0nesy-sygral-khudshuyu-kartu-na-meidzhore-v-svoyei-karere",
+    "at": "2026-12-04T10:33:48.728129+00:00",
+    "status": "paragraph_number_mismatch",
+    "title": "M0NESY сыграл худшую карту на мейджоре в своей карьере",
+    "review_reason": "",
+    "scores": null
+   },
+   {
+    "id": "hally-o-podgotovke-k-meidzhoru-my-mnogo-rabotali-nad-mappulom-nad",
+    "at": "2026-12-04T10:36:07.014335+00:00",
+    "status": "body_too_thin",
+    "title": "Hally о подготовке к мейджору: «Мы много работали над маппулом, над взаимопониманием»",
+    "review_reason": "Материал слишком сухой: нужны минимум 3 разных содержательных абзаца и 550 знаков. Используй детали и контекст исходников без выдумок и повторов.",
+    "scores": null
    }
   ],
   "deferred": {
-   "3776ef609fa62413dc99": "2026-12-04T13:29:18.053653+03:00",
-   "6e79a15a605aee51064e": "2026-12-04T13:29:18.053653+03:00",
-   "59e07a52b33ba6ea3089": "2026-12-04T13:29:18.053653+03:00",
    "5af7f500899f100b3eb7": "2026-12-04T13:34:44.108998+03:00",
    "e1ade5cef91483240e36": "2026-12-04T13:34:44.108998+03:00",
    "b0f91431716a11babd4f": "2026-12-04T13:34:44.108998+03:00",
@@ -93871,13 +93863,16 @@
    "9fdb4596b025f7863eb2": "2026-12-04T13:34:44.108998+03:00",
    "ead707d22a1532e63558": "2026-12-04T13:36:44.330338+03:00",
    "83485c6ec0532b05d5ac": "2026-12-04T13:36:44.330338+03:00",
-   "c0b57354220628b0d698": "2026-12-04T13:26:44.330338+03:00",
    "a69acd35fff0cfeef9ef": "2026-12-04T13:36:44.330338+03:00",
    "ed10602eb854f216fcf0": "2026-12-04T13:36:44.330338+03:00",
    "ee1dec4d7f3dace8aa05": "2026-12-04T13:36:44.330338+03:00",
    "c0b72da0a1bf8d23f183": "2026-12-04T13:31:07.419237+03:00",
    "4a8003187b9b8d26373d": "2026-12-04T13:41:07.419237+03:00",
-   "0f2fcffc9d7150622aca": "2026-12-04T13:41:07.419237+03:00"
+   "0f2fcffc9d7150622aca": "2026-12-04T13:41:07.419237+03:00",
+   "c0b57354220628b0d698": "2026-12-04T13:40:05.056638+03:00",
+   "299826a4ff99d54f72aa": "2026-12-04T13:50:05.056638+03:00",
+   "ed65696bf56020ad56e2": "2026-12-04T13:50:05.056638+03:00",
+   "0f32662f734946e864da": "2026-12-04T13:50:05.056638+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
