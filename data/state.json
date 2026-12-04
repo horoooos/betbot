@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/nino-rasskazal-o-chem-futbolisty-zenita-govorili-v-razdevalke-posle-porazheniya-ot-rubina-2482451/",
   "https://www.sport-express.ru/football/turkey/news/galatasaray-rizespor-schet-i-rezultat-matcha-14-tura-chempionata-turcii-4-dekabrya-2026-2482568/"
  ],
- "news_i": 4,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1714,7 +1714,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-05T01:41:00.376105+03:00",
+ "news_next": "2026-12-05T01:44:14.190267+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3532,7 +3532,7 @@
   "quote_matches": 400
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-05T01:39:00.376105+03:00",
+  "last_poll": "2026-12-05T01:42:14.190267+03:00",
   "cursor": "661",
   "posts": [
    {
@@ -96360,43 +96360,72 @@
   "usage_day": "2026-12-05",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 32,
-    "tokens": 13910,
-    "rate_limited": 23
+    "requests": 35,
+    "tokens": 15625,
+    "rate_limited": 25
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 30,
+    "requests": 31,
     "tokens": 13962,
-    "rate_limited": 19
+    "rate_limited": 20
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 39,
+    "requests": 42,
     "tokens": 0,
-    "rate_limited": 39
+    "rate_limited": 42
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 39,
+    "requests": 42,
     "tokens": 0,
-    "rate_limited": 39
+    "rate_limited": 42
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 73,
-    "tokens": 148750,
+    "requests": 79,
+    "tokens": 159486,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2603
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1132
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1792
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1715
+   },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 429
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 429
-   },
-   {
     "provider": "OPENROUTER_KEY",
     "model": "google/gemma-4-31b-it:free",
     "status": 429
@@ -96410,52 +96439,16 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1895
+    "tokens": 1124
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1011
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1789
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1854
+    "tokens": 1906
    }
   ],
   "checks": [
-   {
-    "id": "karrigan-posle-porazheniya-ot-nip-na-meidzhore-my-snova-zagnany-v-ugol",
-    "at": "2026-12-04T16:37:51.328777+00:00",
-    "status": "copyeditor_unavailable",
-    "title": "Karrigan после поражения от NIP на мейджоре: «Мы снова загнаны в угол»"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/shvarc-otvetil-na-slova-arshavina-o-tom-chto-dinamo-ne-stanet-chempionom-eto-svoboda-v-svoih-vyskazyvaniyah-2482505/",
-    "at": "2026-12-04T16:46:37.544351+00:00",
-    "status": "quality_threshold",
-    "title": "Шварц ответил на слова Аршавина о том, что «Динамо» не станет чемпионом: «Это свобода в своих высказываниях»",
-    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
-    "scores": null
-   },
    {
     "id": "fut-esports-proshla-v-plei-off-pgl-major-singapore-2026-posle-pobedy-nad-team",
     "at": "2026-12-04T16:47:39.815515+00:00",
@@ -96971,6 +96964,20 @@
     "title": "Maelstorm о поражении Spirit от NAVI: «Это второй звоночек»",
     "review_reason": "Текст содержит мнение спикера, но не подтверждает утверждение о том, что 25 плюс 5 бонусов не равно 25 включая 5.",
     "scores": null
+   },
+   {
+    "id": "magixx-nazval-prichiny-porazheniya-ot-fut-esports-na-pgl-major-singapore-2026",
+    "at": "2026-12-04T22:43:46.795556+00:00",
+    "status": "no_valid_draft",
+    "title": "Magixx назвал причины поражения от FUT Esports на PGL Major Singapore 2026"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/dinamo-mahachkala-krylya-sovetov-schet-i-rezultat-matcha-17-tura-rpl-4-dekabrya-2026-2482563/",
+    "at": "2026-12-04T22:47:39.754695+00:00",
+    "status": "quality_threshold",
+    "title": "«Крылья Советов» одержали волевую победу над махачкалинским «Динамо»",
+    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
    }
   ],
   "deferred": {
@@ -96984,7 +96991,6 @@
    "18ca9524bcd8f0b61ab4": "2026-12-05T01:50:56.166601+03:00",
    "65c48f2e93c795273238": "2026-12-05T01:50:56.166601+03:00",
    "9d7cd3dcfe2ba4b3a377": "2026-12-05T01:50:56.166601+03:00",
-   "0bcc38dbc866444f213e": "2026-12-05T01:40:56.166601+03:00",
    "385f9048f53af2b73212": "2026-12-05T01:50:56.166601+03:00",
    "3e18af44290a59989117": "2026-12-05T01:52:56.584570+03:00",
    "b9d1b9730c8986e84d9b": "2026-12-05T01:42:56.584570+03:00",
@@ -96995,7 +97001,13 @@
    "eb24d8e1d0cf856e8182": "2026-12-05T01:59:00.376105+03:00",
    "8068dbce403ac14686f3": "2026-12-05T01:59:00.376105+03:00",
    "137e199c8f78344240af": "2026-12-05T01:59:00.376105+03:00",
-   "97973203f1aa946d0d9d": "2026-12-05T01:59:00.376105+03:00"
+   "97973203f1aa946d0d9d": "2026-12-05T01:59:00.376105+03:00",
+   "09e76e3da38159d34473": "2026-12-05T02:02:14.190267+03:00",
+   "ed65f36b0d3a5f8fddc2": "2026-12-05T02:02:14.190267+03:00",
+   "25915f23ba4b246f8190": "2026-12-05T02:02:14.190267+03:00",
+   "730eee081921298fc69b": "2026-12-05T01:52:14.190267+03:00",
+   "e9a7ea240b917f2c7eac": "2026-12-05T02:02:14.190267+03:00",
+   "0b2ccbfe8e3f46fe2f4f": "2026-12-05T02:02:14.190267+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
