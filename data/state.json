@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/nino-rasskazal-o-chem-futbolisty-zenita-govorili-v-razdevalke-posle-porazheniya-ot-rubina-2482451/",
   "https://www.sport-express.ru/football/turkey/news/galatasaray-rizespor-schet-i-rezultat-matcha-14-tura-chempionata-turcii-4-dekabrya-2026-2482568/"
  ],
- "news_i": 6,
+ "news_i": 2,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1704,7 +1704,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-04T22:51:02.151814+03:00",
+ "news_next": "2026-12-04T22:53:02.326637+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3520,7 +3520,7 @@
   "quote_matches": 392
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-04T22:49:02.151814+03:00",
+  "last_poll": "2026-12-04T22:51:02.326637+03:00",
   "cursor": "660",
   "posts": [
    {
@@ -12001,7 +12001,7 @@
   },
   "football|P1|401885376": {
    "reason": "edge_below_minimum",
-   "checked_at": "2026-12-04T19:39:24.157717+00:00",
+   "checked_at": "2026-12-04T19:51:21.146246+00:00",
    "kickoff": "2026-12-04T23:15:00+03:00",
    "sport": "football",
    "id": "401885376",
@@ -12016,7 +12016,7 @@
   },
   "football|PAR|401888552": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-04T19:39:24.842700+00:00",
+   "checked_at": "2026-12-04T19:51:21.832183+00:00",
    "kickoff": "2026-12-04T23:30:00+03:00",
    "sport": "football",
    "id": "401888552",
@@ -96328,92 +96328,40 @@
   "usage_day": "2026-12-04",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 261,
-    "tokens": 189313,
-    "rate_limited": 113
+    "requests": 265,
+    "tokens": 193242,
+    "rate_limited": 114
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 231,
-    "tokens": 191741,
-    "rate_limited": 100
+    "requests": 236,
+    "tokens": 196049,
+    "rate_limited": 102
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 215,
+    "requests": 217,
     "tokens": 2341,
-    "rate_limited": 213
+    "rate_limited": 215
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 226,
+    "requests": 228,
     "tokens": 95060,
-    "rate_limited": 195
+    "rate_limited": 197
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 393,
-    "tokens": 681740,
+    "requests": 397,
+    "tokens": 688045,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 429
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1621
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 942
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1832
+    "tokens": 1788
    }
   ],
   "checks": [
-   {
-    "id": "ropz-o-vitality-zabavno-chto-mozhno-provesti-uzhasnyi-sezon-vyigrat-meidzhor-i",
-    "at": "2026-12-04T12:07:44.809226+00:00",
-    "status": "no_valid_draft",
-    "title": "Ropz о Vitality: «Забавно, что можно провести ужасный сезон, выиграть мейджор — и всё остальное уже не имеет значения»"
-   },
-   {
-    "id": "apex-posle-pobedy-nad-navi-dazhe-kogda-ya-sosu-oni-ne-mogut-nas-obygrat",
-    "at": "2026-12-04T12:09:45.523000+00:00",
-    "status": "no_valid_draft",
-    "title": "ApEX после победы над NAVI: «Даже когда я сосу, они не могут нас обыграть»"
-   },
-   {
-    "id": "karrigan-posle-porazheniya-ot-nip-na-meidzhore-my-snova-zagnany-v-ugol",
-    "at": "2026-12-04T12:11:03.181667+00:00",
-    "status": "quality_threshold",
-    "title": "Karrigan после поражения от NIP на мейджоре: «Мы снова загнаны в угол»",
-    "review_reason": "Исправь замечания: not_long_copy, complete_sentences. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, например: По мнению Геркуса, ... . Факты не меняй.",
-    "scores": null
-   },
    {
     "id": "team-vitality-obygrala-natus-vincere-na-pgl-major-singapore-2026",
     "at": "2026-12-04T12:11:32.736252+00:00",
@@ -96933,6 +96881,24 @@
     "status": "published",
     "title": "«Галатасарай» победил «Ризеспор», Батраков сыграл в первом тайме",
     "message_id": 11042
+   },
+   {
+    "id": "maelstorm-o-porazhenii-spirit-ot-navi-eto-vtoroi-zvonochek",
+    "at": "2026-12-04T19:52:33.637079+00:00",
+    "status": "photo_unavailable",
+    "title": "Maelstorm о поражении Spirit от NAVI: «Это второй звоночек»"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/dinamo-mahachkala-krylya-sovetov-schet-i-rezultat-matcha-17-tura-rpl-4-dekabrya-2026-2482563/",
+    "at": "2026-12-04T19:53:50.499914+00:00",
+    "status": "photo_unavailable",
+    "title": "«Крылья Советов» одержали волевую победу над махачкалинским «Динамо»"
+   },
+   {
+    "id": "fut-esports-proshla-v-plei-off-pgl-major-singapore-2026-posle-pobedy-nad-team",
+    "at": "2026-12-04T19:54:34.461747+00:00",
+    "status": "no_valid_draft",
+    "title": "FUT Esports прошла в плей-офф PGL Major Singapore 2026 после победы над Team Spirit"
    }
   ],
   "deferred": {
@@ -96941,7 +96907,11 @@
    "ed65f36b0d3a5f8fddc2": "2026-12-04T23:09:02.151814+03:00",
    "25915f23ba4b246f8190": "2026-12-04T23:09:02.151814+03:00",
    "65c48f2e93c795273238": "2026-12-04T23:09:02.151814+03:00",
-   "9d7cd3dcfe2ba4b3a377": "2026-12-04T23:09:02.151814+03:00"
+   "9d7cd3dcfe2ba4b3a377": "2026-12-04T23:09:02.151814+03:00",
+   "fbd3301111041cd25e79": "2026-12-04T23:11:02.326637+03:00",
+   "0b2ccbfe8e3f46fe2f4f": "2026-12-04T23:11:02.326637+03:00",
+   "fabdf378c81b541c58f1": "2026-12-04T23:11:02.326637+03:00",
+   "c3e227088e067919970c": "2026-12-04T23:01:02.326637+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
