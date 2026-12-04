@@ -19607,7 +19607,7 @@
   "sport": "football",
   "div": "F2",
   "reason": "no_qualified_real_market",
-  "retry_at": 1796409443.596798
+  "retry_at": 1796410163.106199
  },
  "401876681": {
   "status": "waiting_data",
@@ -19615,7 +19615,7 @@
   "sport": "football",
   "div": "F2",
   "reason": "edge_below_minimum",
-  "retry_at": 1796409443.596798
+  "retry_at": 1796410163.106199
  },
  "401876680": {
   "status": "waiting_data",
@@ -19623,7 +19623,7 @@
   "sport": "football",
   "div": "F2",
   "reason": "no_qualified_real_market",
-  "retry_at": 1796409443.596798
+  "retry_at": 1796410163.106199
  },
  "401876679": {
   "id": "401876679",
@@ -21100,15 +21100,773 @@
   "sport": "football",
   "div": "F2",
   "reason": "no_qualified_real_market",
-  "retry_at": 1796409443.596798
+  "retry_at": 1796410163.106199
  },
  "401875522": {
-  "status": "waiting_data",
-  "kickoff": "2026-12-04T22:00:00+03:00",
-  "sport": "football",
+  "id": "401875522",
   "div": "N1",
-  "reason": "no_qualified_real_market",
-  "retry_at": 1796409443.596798
+  "slug": "ned.1",
+  "kickoff": "2026-12-04T22:00:00+03:00",
+  "state": "pre",
+  "completed": false,
+  "status": "reviewed",
+  "detail": "Scheduled",
+  "home": {
+   "id": "3735",
+   "name": "Telstar",
+   "short": "Telstar",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
+   "color": "C60000",
+   "alt": "FCEE33",
+   "form": "LLDWL",
+   "score": "0",
+   "ru": "Telstar"
+  },
+  "away": {
+   "id": "145",
+   "name": "FC Groningen",
+   "short": "FC Groningen",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
+   "color": "ffffff",
+   "alt": "30565c",
+   "form": "DLLLL",
+   "score": "0",
+   "ru": "Гронинген"
+  },
+  "odds": {
+   "H": 3.15,
+   "D": 3.8,
+   "A": 2.1,
+   "line": 3.5,
+   "over": 2.3,
+   "under": 1.588,
+   "spread_h": [
+    0.5,
+    1.714
+   ],
+   "spread_a": [
+    -0.5,
+    2.0
+   ]
+  },
+  "venue": "711 Stadion",
+  "clock": "0'",
+  "goals": [],
+  "open": {
+   "A": 0.4523
+  },
+  "top": false,
+  "lam": [
+   1.4300508106458596,
+   1.7225333688719244
+  ],
+  "probs": {
+   "H": 0.3120607905297901,
+   "D": 0.25047821966750206,
+   "A": 0.4374609898027079,
+   "1X": 0.5625390101972917,
+   "12": 0.7495217803324974,
+   "X2": 0.6879392094702098,
+   "BTTS_Y": 0.6332542113689912,
+   "BTTS_N": 0.36674578863100854,
+   "O15": 0.8309346337772465,
+   "U15": 0.1690653662227529,
+   "O25": 0.6101117559156677,
+   "U25": 0.3898882440843318,
+   "O35": 0.38690879052875926,
+   "U35": 0.6130912094712408,
+   "H_O05": 0.7607031536917236,
+   "H_O15": 0.4184965046435768,
+   "A_O05": 0.8213865496508617,
+   "A_O15": 0.5137189212951232,
+   "H-1.5": 0.14597763759959967,
+   "A+1.5": 0.8540223624004,
+   "A-1.5": 0.23568681917756343,
+   "H+1.5": 0.7643131808224362,
+   "H-2.5": 0.053323244581906175,
+   "A-2.5": 0.10125614832337132,
+   "H+2.5": 0.8987438516766281,
+   "A+2.5": 0.9466767554180935,
+   "O45": 0.2109922561537026,
+   "U45": 0.789007743846297,
+   "H_O25": 0.17381005670372313,
+   "A_O25": 0.2487350431129004,
+   "H&O15": 0.25936095286050054,
+   "A&O15": 0.3722599692756496,
+   "H&BTTS": 0.18461184820705712,
+   "A&BTTS": 0.24932865152083716,
+   "1X&U35": 0.357392635105223,
+   "X2&U35": 0.42057186316224787,
+   "BTTS&O25": 0.5195454305991664,
+   "HT_H": 0.2616383953590049,
+   "HT_D": 0.39800499315389093,
+   "HT_A": 0.3403566114871045,
+   "HT_O05": 0.7483039109796523,
+   "HT_U05": 0.2516960890203474,
+   "HT_O15": 0.4242516985446476,
+   "HT_U15": 0.5757483014553528
+  },
+  "scores": [
+   [
+    "1:1",
+    0.1137087807698248
+   ],
+   [
+    "1:2",
+    0.09067924500452103
+   ],
+   [
+    "2:1",
+    0.07528209912844457
+   ]
+  ],
+  "main": {
+   "key": "A",
+   "label": "П2",
+   "p": 0.4375,
+   "odds": 2.13,
+   "est": false,
+   "stake": 0.5,
+   "strategy": "external_trial",
+   "selection_mode": "external_fallback",
+   "trial_expires_at": null,
+   "probability_origin": "baseline_model",
+   "model_edge": -0.06821,
+   "source_count": 2,
+   "source_refs": [
+    {
+     "author": "/predictors/kot-v-sapogax-4akk-avtor",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/04-12-2026-telstar-groningen",
+     "published_at": "2026-12-04T16:12:00+00:00",
+     "observed_at": "2026-12-04T17:49:27.119855+00:00",
+     "odds": 2.11,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/seryoza-voronin",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/04-12-2026-telstar-groningen",
+     "published_at": "2026-12-04T17:02:00+00:00",
+     "observed_at": "2026-12-04T17:49:27.119855+00:00",
+     "odds": 2.11,
+     "price_kind": "author_recorded"
+    }
+   ]
+  },
+  "bold": {},
+  "value": null,
+  "odds_src": "среднее по букмекерам",
+  "model_w": 0.0,
+  "learned_n": 1716,
+  "stavka_signal": {
+   "status": "baseline_better",
+   "weight": 0.0,
+   "authors": 3,
+   "votes": {
+    "H": 1.0,
+    "A": 1.9802967407153784
+   },
+   "source": "https://stavka.tv",
+   "snapshot": "N1|401875522"
+  },
+  "research": {
+   "articles": [],
+   "dossier": {
+    "observed_at": "2026-12-04T18:33:39.557417+00:00",
+    "kickoff": "2026-12-04T19:00:00+00:00",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/summary?event=401875522",
+    "status": "available",
+    "facts": {
+     "table": {
+      "148": {
+       "rank": "1",
+       "gp": "14",
+       "w": "10",
+       "d": "2",
+       "l": "2",
+       "gd": "+32",
+       "pts": "32",
+       "of": 18,
+       "raw": {
+        "GP": "14",
+        "L": "2",
+        "GD": "+32",
+        "P": "32",
+        "D": "2",
+        "W": "10",
+        "R": "1",
+        "Total": "10-2-2"
+       },
+       "group": "Dutch Eredivisie Standings"
+      },
+      "152": {
+       "rank": "2",
+       "gp": "14",
+       "w": "9",
+       "d": "3",
+       "l": "2",
+       "gd": "+20",
+       "pts": "30",
+       "of": 18,
+       "raw": {
+        "GP": "14",
+        "L": "2",
+        "GD": "+20",
+        "P": "30",
+        "D": "3",
+        "W": "9",
+        "R": "2",
+        "Total": "9-3-2"
+       },
+       "group": "Dutch Eredivisie Standings"
+      },
+      "139": {
+       "rank": "3",
+       "gp": "14",
+       "w": "8",
+       "d": "5",
+       "l": "1",
+       "gd": "+20",
+       "pts": "29",
+       "of": 18,
+       "raw": {
+        "GP": "14",
+        "L": "1",
+        "GD": "+20",
+        "P": "29",
+        "D": "5",
+        "W": "8",
+        "R": "3",
+        "Total": "8-5-1"
+       },
+       "group": "Dutch Eredivisie Standings"
+      },
+      "140": {
+       "rank": "4",
+       "gp": "14",
+       "w": "8",
+       "d": "3",
+       "l": "3",
+       "gd": "+12",
+       "pts": "27",
+       "of": 18,
+       "raw": {
+        "GP": "14",
+        "L": "3",
+        "GD": "+12",
+        "P": "27",
+        "D": "3",
+        "W": "8",
+        "R": "4",
+        "Total": "8-3-3"
+       },
+       "group": "Dutch Eredivisie Standings"
+      },
+      "146": {
+       "rank": "5",
+       "gp": "14",
+       "w": "8",
+       "d": "3",
+       "l": "3",
+       "gd": "+11",
+       "pts": "27",
+       "of": 18,
+       "raw": {
+        "GP": "14",
+        "L": "3",
+        "GD": "+11",
+        "P": "27",
+        "D": "3",
+        "W": "8",
+        "R": "5",
+        "Total": "8-3-3"
+       },
+       "group": "Dutch Eredivisie Standings"
+      },
+      "142": {
+       "rank": "6",
+       "gp": "14",
+       "w": "7",
+       "d": "5",
+       "l": "2",
+       "gd": "+18",
+       "pts": "26",
+       "of": 18,
+       "raw": {
+        "GP": "14",
+        "L": "2",
+        "GD": "+18",
+        "P": "26",
+        "D": "5",
+        "W": "7",
+        "R": "6",
+        "Total": "7-5-2"
+       },
+       "group": "Dutch Eredivisie Standings"
+      },
+      "143": {
+       "rank": "7",
+       "gp": "14",
+       "w": "6",
+       "d": "5",
+       "l": "3",
+       "gd": "0",
+       "pts": "23",
+       "of": 18,
+       "raw": {
+        "GP": "14",
+        "L": "3",
+        "GD": "0",
+        "P": "23",
+        "D": "5",
+        "W": "6",
+        "R": "7",
+        "Total": "6-5-3"
+       },
+       "group": "Dutch Eredivisie Standings"
+      },
+      "3736": {
+       "rank": "8",
+       "gp": "14",
+       "w": "5",
+       "d": "4",
+       "l": "5",
+       "gd": "-1",
+       "pts": "19",
+       "of": 18,
+       "raw": {
+        "GP": "14",
+        "L": "5",
+        "GD": "-1",
+        "P": "19",
+        "D": "4",
+        "W": "5",
+        "R": "8",
+        "Total": "5-4-5"
+       },
+       "group": "Dutch Eredivisie Standings"
+      },
+      "3706": {
+       "rank": "9",
+       "gp": "14",
+       "w": "4",
+       "d": "5",
+       "l": "5",
+       "gd": "-8",
+       "pts": "17",
+       "of": 18,
+       "raw": {
+        "GP": "14",
+        "L": "5",
+        "GD": "-8",
+        "P": "17",
+        "D": "5",
+        "W": "4",
+        "R": "9",
+        "Total": "4-5-5"
+       },
+       "group": "Dutch Eredivisie Standings"
+      },
+      "2566": {
+       "rank": "10",
+       "gp": "14",
+       "w": "5",
+       "d": "2",
+       "l": "7",
+       "gd": "-11",
+       "pts": "17",
+       "of": 18,
+       "raw": {
+        "GP": "14",
+        "L": "7",
+        "GD": "-11",
+        "P": "17",
+        "D": "2",
+        "W": "5",
+        "R": "10",
+        "Total": "5-2-7"
+       },
+       "group": "Dutch Eredivisie Standings"
+      },
+      "145": {
+       "rank": "11",
+       "gp": "14",
+       "w": "4",
+       "d": "4",
+       "l": "6",
+       "gd": "-1",
+       "pts": "16",
+       "of": 18,
+       "raw": {
+        "GP": "14",
+        "L": "6",
+        "GD": "-1",
+        "P": "16",
+        "D": "4",
+        "W": "4",
+        "R": "11",
+        "Total": "4-4-6"
+       },
+       "group": "Dutch Eredivisie Standings"
+      },
+      "2565": {
+       "rank": "12",
+       "gp": "14",
+       "w": "4",
+       "d": "4",
+       "l": "6",
+       "gd": "-9",
+       "pts": "16",
+       "of": 18,
+       "raw": {
+        "GP": "14",
+        "L": "6",
+        "GD": "-9",
+        "P": "16",
+        "D": "4",
+        "W": "4",
+        "R": "12",
+        "Total": "4-4-6"
+       },
+       "group": "Dutch Eredivisie Standings"
+      },
+      "153": {
+       "rank": "13",
+       "gp": "14",
+       "w": "4",
+       "d": "3",
+       "l": "7",
+       "gd": "-13",
+       "pts": "15",
+       "of": 18,
+       "raw": {
+        "GP": "14",
+        "L": "7",
+        "GD": "-13",
+        "P": "15",
+        "D": "3",
+        "W": "4",
+        "R": "13",
+        "Total": "4-3-7"
+       },
+       "group": "Dutch Eredivisie Standings"
+      },
+      "147": {
+       "rank": "14",
+       "gp": "14",
+       "w": "3",
+       "d": "5",
+       "l": "6",
+       "gd": "-5",
+       "pts": "14",
+       "of": 18,
+       "raw": {
+        "GP": "14",
+        "L": "6",
+        "GD": "-5",
+        "P": "14",
+        "D": "5",
+        "W": "3",
+        "R": "14",
+        "Total": "3-5-6"
+       },
+       "group": "Dutch Eredivisie Standings"
+      },
+      "151": {
+       "rank": "15",
+       "gp": "14",
+       "w": "3",
+       "d": "4",
+       "l": "7",
+       "gd": "-12",
+       "pts": "13",
+       "of": 18,
+       "raw": {
+        "GP": "14",
+        "L": "7",
+        "GD": "-12",
+        "P": "13",
+        "D": "4",
+        "W": "3",
+        "R": "15",
+        "Total": "3-4-7"
+       },
+       "group": "Dutch Eredivisie Standings"
+      },
+      "3735": {
+       "rank": "16",
+       "gp": "14",
+       "w": "2",
+       "d": "4",
+       "l": "8",
+       "gd": "-10",
+       "pts": "10",
+       "of": 18,
+       "raw": {
+        "GP": "14",
+        "L": "8",
+        "GD": "-10",
+        "P": "10",
+        "D": "4",
+        "W": "2",
+        "R": "16",
+        "Total": "2-4-8"
+       },
+       "group": "Dutch Eredivisie Standings"
+      },
+      "2726": {
+       "rank": "17",
+       "gp": "14",
+       "w": "2",
+       "d": "3",
+       "l": "9",
+       "gd": "-13",
+       "pts": "9",
+       "of": 18,
+       "raw": {
+        "GP": "14",
+        "L": "9",
+        "GD": "-13",
+        "P": "9",
+        "D": "3",
+        "W": "2",
+        "R": "17",
+        "Total": "2-3-9"
+       },
+       "group": "Dutch Eredivisie Standings"
+      },
+      "156": {
+       "rank": "18",
+       "gp": "14",
+       "w": "0",
+       "d": "4",
+       "l": "10",
+       "gd": "-30",
+       "pts": "4",
+       "of": 18,
+       "raw": {
+        "GP": "14",
+        "L": "10",
+        "GD": "-30",
+        "P": "4",
+        "D": "4",
+        "W": "0",
+        "R": "18",
+        "Total": "0-4-10"
+       },
+       "group": "Dutch Eredivisie Standings"
+      }
+     },
+     "last5": {
+      "3735": [
+       {
+        "res": "L",
+        "gf": 0,
+        "ga": 2,
+        "opp": "Almere City",
+        "home": true,
+        "date": "2026-10-27"
+       },
+       {
+        "res": "W",
+        "gf": 4,
+        "ga": 2,
+        "opp": "FC Utrecht",
+        "home": true,
+        "date": "2026-11-01"
+       },
+       {
+        "res": "D",
+        "gf": 2,
+        "ga": 2,
+        "opp": "Fortuna Sittard",
+        "home": false,
+        "date": "2026-11-07"
+       },
+       {
+        "res": "L",
+        "gf": 1,
+        "ga": 3,
+        "opp": "PEC Zwolle",
+        "home": true,
+        "date": "2026-11-21"
+       },
+       {
+        "res": "L",
+        "gf": 0,
+        "ga": 1,
+        "opp": "Excelsior",
+        "home": false,
+        "date": "2026-11-28"
+       }
+      ],
+      "145": [
+       {
+        "res": "L",
+        "gf": 0,
+        "ga": 2,
+        "opp": "FC Emmen",
+        "home": true,
+        "date": "2026-10-29"
+       },
+       {
+        "res": "L",
+        "gf": 2,
+        "ga": 3,
+        "opp": "Sparta Rotterdam",
+        "home": true,
+        "date": "2026-11-01"
+       },
+       {
+        "res": "L",
+        "gf": 3,
+        "ga": 4,
+        "opp": "AZ Alkmaar",
+        "home": false,
+        "date": "2026-11-08"
+       },
+       {
+        "res": "L",
+        "gf": 1,
+        "ga": 3,
+        "opp": "Heerenveen",
+        "home": true,
+        "date": "2026-11-21"
+       },
+       {
+        "res": "D",
+        "gf": 1,
+        "ga": 1,
+        "opp": "Willem II",
+        "home": true,
+        "date": "2026-11-27"
+       }
+      ]
+     },
+     "h2h": [
+      {
+       "date": "2026-04-04",
+       "home_id": "3735",
+       "hs": "0",
+       "as": "2"
+      },
+      {
+       "date": "2025-09-20",
+       "home_id": "145",
+       "hs": "2",
+       "as": "0"
+      },
+      {
+       "date": "2024-05-03",
+       "home_id": "3735",
+       "hs": "1",
+       "as": "1"
+      },
+      {
+       "date": "2023-12-08",
+       "home_id": "145",
+       "hs": "2",
+       "as": "0"
+      }
+     ],
+     "lineups": {
+      "3735": {
+       "formation": "3-4-2-1",
+       "starters": [
+        "Ronald Koeman",
+        "Sem Valk",
+        "Marvin Peersman",
+        "Abdelnour Soualhia",
+        "Nils Rossen",
+        "Isaiah Ahmed",
+        "Jeff Hardeveld",
+        "Gerald Alders",
+        "Nökkvi Thórisson",
+        "Patrick Brouwer",
+        "Ar'jany Martha"
+       ]
+      },
+      "145": {
+       "formation": "4-2-3-1",
+       "starters": [
+        "Etienne Vaessen",
+        "Hans Hateboer",
+        "Thijmen Blokzijl",
+        "Wouter Prins",
+        "Jorg Schreuders",
+        "Thom Van Bergen",
+        "Tika De Jonge",
+        "Tygo Land",
+        "Brynjólfur Willumsson",
+        "Pelle Clement",
+        "David Van Der Werff"
+       ]
+      }
+     },
+     "leaders": {
+      "3735": [
+       [
+        "Goals",
+        "Tyrone Owusu",
+        "Matches: 13, Goals: 5"
+       ],
+       [
+        "Assists",
+        "Patrick Brouwer",
+        "Matches: 13, Assists: 3"
+       ],
+       [
+        "Total Shots",
+        "Tyrone Owusu",
+        "22"
+       ]
+      ],
+      "145": [
+       [
+        "Goals",
+        "Thom Van Bergen",
+        "Matches: 14, Goals: 10"
+       ],
+       [
+        "Assists",
+        "Thom Van Bergen",
+        "Matches: 14, Assists: 3"
+       ],
+       [
+        "Total Shots",
+        "Thom Van Bergen",
+        "60"
+       ]
+      ]
+     },
+     "venue": "711 Stadion",
+     "city": "Velsen-Zuid"
+    }
+   }
+  },
+  "extra": {
+   "corners": {
+    "home": 4.553346994535519,
+    "away": 6.2885245901639335,
+    "total": 10.841871584699453,
+    "lines": {
+     "8.5": 0.7536709391356471,
+     "9.5": 0.6420847886214223,
+     "10.5": 0.5211045171708052
+    }
+   },
+   "cards": {
+    "total": 2.775,
+    "lines": {
+     "3.5": 0.3025056592730695,
+     "4.5": 0.14845146714810542,
+     "5.5": 0.06295139051875032
+    }
+   }
+  },
+  "msg_id": 11037,
+  "btn": 2
  },
  "401899511": {
   "status": "waiting_data",
@@ -21116,7 +21874,7 @@
   "sport": "football",
   "div": "I2",
   "reason": "no_qualified_real_market",
-  "retry_at": 1796409563.02522
+  "retry_at": 1796410163.106199
  },
  "401884718": {
   "status": "waiting_data",
@@ -21124,7 +21882,7 @@
   "sport": "football",
   "div": "D1",
   "reason": "no_qualified_real_market",
-  "retry_at": 1796409563.02522
+  "retry_at": 1796410163.106199
  },
  "401878515": {
   "status": "waiting_data",
@@ -21132,6 +21890,6 @@
   "sport": "football",
   "div": "SC1",
   "reason": "edge_below_minimum",
-  "retry_at": 1796409563.02522
+  "retry_at": 1796410163.106199
  }
 }
