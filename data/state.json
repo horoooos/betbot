@@ -1711,7 +1711,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-04T12:09:47.109239+03:00",
+ "news_next": "2026-12-04T12:11:47.122310+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3512,7 +3512,7 @@
   "quote_matches": 387
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-04T12:07:47.109239+03:00",
+  "last_poll": "2026-12-04T12:09:47.122310+03:00",
   "cursor": "652",
   "posts": [
    {
@@ -93137,23 +93137,23 @@
   "usage_day": "2026-12-04",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 115,
-    "tokens": 101700,
-    "rate_limited": 34
+    "requests": 118,
+    "tokens": 103372,
+    "rate_limited": 36
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 93,
+    "requests": 94,
     "tokens": 104691,
-    "rate_limited": 21
+    "rate_limited": 22
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 32,
+    "requests": 36,
     "tokens": 2341,
-    "rate_limited": 30
+    "rate_limited": 34
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 40,
-    "tokens": 72351,
+    "requests": 46,
+    "tokens": 89925,
     "rate_limited": 17
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
@@ -93166,32 +93166,21 @@
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 200,
-    "tokens": 1219
+    "tokens": 2476
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/smorodskaya-nazvala-glushenkova-luchshim-igrokom-rpl-2482066/",
-    "at": "2026-12-03T20:53:39.176702+00:00",
-    "status": "published",
-    "title": "Смородская: «Глушенков расцветает на глазах, сейчас он — лучший игрок РПЛ»",
-    "message_id": 10913
-   },
-   {
-    "id": "team-falcons-ili-ninjas-in-pyjamas-kto-oderzhit-vtoruyu-pobedu-na-pgl-major",
-    "at": "2026-12-03T21:22:41.593554+00:00",
-    "status": "no_valid_draft",
-    "title": "Team Falcons или Ninjas in Pyjamas — кто одержит вторую победу на PGL Major Singapore 2026?"
-   },
-   {
-    "id": "g2-esports-zakryla-molodezhnyi-sostav-po-cs2-iz-za-nizkikh-prodazh-stikerov",
-    "at": "2026-12-03T21:23:20.196761+00:00",
-    "status": "editor_rejected",
-    "title": "G2 Esports закрыла молодежный состав по CS2 из-за низких продаж стикеров",
-    "review_reason": "Последний абзац содержит обобщения о «общем кризисе в киберспортивной индустрии» и о том, что «будущее молодежных проектов в CS2 выглядит неопределенным», которые не подтверждены ни одним из предоставленных фрагментов evidence.",
-    "scores": null
-   },
    {
     "id": "aurora-gaming-proigrala-ninjas-in-pyjamas-na-pgl-major-singapore-2026",
     "at": "2026-12-03T21:23:40.749016+00:00",
@@ -93689,6 +93678,24 @@
     "at": "2026-12-04T09:03:51.218257+00:00",
     "status": "no_valid_draft",
     "title": "Сможет ли Spirit победить FUT Esports и пройти в плей-офф PGL Major Singapore 2026?"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/kamancev-rasskazal-o-sozdanii-vserossiyskoy-federacii-sudey-2482295/",
+    "at": "2026-12-04T09:12:55.622342+00:00",
+    "status": "photo_unavailable",
+    "title": "Каманцев рассказал о создании Всероссийской федерации судей"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/napadayuschiy-krasnodara-vorobev-match-s-rubinom-ochen-vazhnyy-s-tochki-zreniya-turnirnoy-tablicy-2482293/",
+    "at": "2026-12-04T09:14:19.458600+00:00",
+    "status": "photo_unavailable",
+    "title": "Нападающий «Краснодара» Воробьев: «Матч с «Рубином» — очень важный с точки зрения турнирной таблицы»"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/trener-krasnodara-musaev-byla-by-moya-volya-ya-by-ni-na-odnu-press-konferenciyu-ne-prihodil-2482292/",
+    "at": "2026-12-04T09:14:39.379616+00:00",
+    "status": "no_valid_draft",
+    "title": "Тренер «Краснодара» Мусаев: «Была бы моя воля, я бы ни на одну пресс-конференцию не приходил»"
    }
   ],
   "deferred": {
@@ -93705,7 +93712,11 @@
    "6e79a15a605aee51064e": "2026-12-04T12:27:47.109239+03:00",
    "b7ccfa44b9cc690210c7": "2026-12-04T12:27:47.109239+03:00",
    "694a2fa56a578d85d726": "2026-12-04T12:27:47.109239+03:00",
-   "970e629491a288e3dcaf": "2026-12-04T12:27:47.109239+03:00"
+   "970e629491a288e3dcaf": "2026-12-04T12:27:47.109239+03:00",
+   "693978afc91cb1fb322d": "2026-12-04T12:29:47.122310+03:00",
+   "25fb4e4332dc67b7f1b7": "2026-12-04T12:29:47.122310+03:00",
+   "2fc00020be5940ce53fa": "2026-12-04T12:29:47.122310+03:00",
+   "4c0466a4f6544f1d47a5": "2026-12-04T12:19:47.122310+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
