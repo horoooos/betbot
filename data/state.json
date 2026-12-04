@@ -1569,7 +1569,7 @@
  "value_day": "2026-12-04",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-04",
- "site_stamp": "1708|10983|2026-12-04 14|6|a672223b2dd301aa",
+ "site_stamp": "1709|10984|2026-12-04 14|6|583fccc950dab678",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1712,7 +1712,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-04T14:24:38.486482+03:00",
+ "news_next": "2026-12-04T14:28:21.776528+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -1744,7 +1744,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 10983,
+ "dz_last": 10984,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -2085,7 +2085,7 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 10983,
+ "vk_story_last": 10984,
  "vk_story_err": null,
  "push_weekly": "2026-48",
  "vk_story_at": 1796344372.9884264,
@@ -3432,15 +3432,15 @@
   "model": {
    "weight": 0.0,
    "status": "baseline_better",
-   "settled_matches": 306,
+   "settled_matches": 307,
    "required_matches": 100,
-   "trained_at": "2026-12-04T05:04:31.507590+00:00",
+   "trained_at": "2026-12-04T11:26:21.776528+00:00",
    "candidate_weight": 0.0,
    "train_matches": 223,
-   "validation_matches": 83,
+   "validation_matches": 84,
    "validation_from": "2026-11-29T00:00:00+00:00",
-   "validation_logloss": 2.8763736173488557,
-   "validation_baseline_logloss": 2.8763736173488557
+   "validation_logloss": 2.8708030768439428,
+   "validation_baseline_logloss": 2.8708030768439428
   },
   "sport_models": {
    "hockey": {
@@ -3492,29 +3492,29 @@
    }
   },
   "source": {
-   "last_success": "2026-12-04T11:05:39.931258+00:00",
-   "parsed": 386,
-   "added": 73,
-   "discovered_matches": 49,
+   "last_success": "2026-12-04T11:26:21.776528+00:00",
+   "parsed": 388,
+   "added": 57,
+   "discovered_matches": 51,
    "pages": 21,
    "errors": [],
    "parsed_by_sport": {
     "soccer": 50,
     "ice-hockey": 50,
     "basketball": 50,
-    "tennis": 49,
+    "tennis": 48,
     "csgo": 50,
     "dota2": 50
    }
   },
   "error": null,
-  "tips": 31497,
+  "tips": 31531,
   "snapshots": 730,
-  "unmapped_markets": 47676,
+  "unmapped_markets": 47699,
   "quote_matches": 387
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-04T14:22:38.486482+03:00",
+  "last_poll": "2026-12-04T14:26:21.776528+03:00",
   "cursor": "653",
   "posts": [
    {
@@ -4413,7 +4413,7 @@
    "401892858": "pre",
    "401909450": "pre",
    "401909451": "pre",
-   "401877522": "in",
+   "401877522": "post",
    "401900863": "pre",
    "401900866": "pre",
    "401900869": "pre",
@@ -93234,28 +93234,28 @@
   "usage_day": "2026-12-04",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 162,
+    "requests": 163,
     "tokens": 120946,
-    "rate_limited": 65
+    "rate_limited": 66
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 138,
-    "tokens": 124925,
-    "rate_limited": 52
+    "requests": 141,
+    "tokens": 126488,
+    "rate_limited": 54
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 103,
+    "requests": 106,
     "tokens": 2341,
-    "rate_limited": 101
+    "rate_limited": 104
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 114,
+    "requests": 117,
     "tokens": 95060,
-    "rate_limited": 83
+    "rate_limited": 86
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 173,
-    "tokens": 287690,
+    "requests": 182,
+    "tokens": 300200,
     "rate_limited": 0
    }
   },
@@ -93264,72 +93264,10 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1667
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 665
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1867
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 875
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1574
+    "tokens": 1905
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/trener-krasnodara-musaev-byla-by-moya-volya-ya-by-ni-na-odnu-press-konferenciyu-ne-prihodil-2482292/",
-    "at": "2026-12-04T08:15:00.877305+00:00",
-    "status": "no_valid_draft",
-    "title": "Тренер «Краснодара» Мусаев: «Была бы моя воля, я бы ни на одну пресс-конференцию не приходил»"
-   },
-   {
-    "id": "smozhet-li-spirit-pobedit-fut-esports-i-proiti-v-plei-off-pgl-major-singapore",
-    "at": "2026-12-04T08:18:35.059441+00:00",
-    "status": "no_valid_draft",
-    "title": "Сможет ли Spirit победить FUT Esports и пройти в плей-офф PGL Major Singapore 2026?"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/musaev-dopustil-vozvraschenie-krivcova-na-pole-v-konce-zimnego-kubka-rpl-v-fevrale-2027-goda-2482269/",
-    "at": "2026-12-04T08:18:51.366232+00:00",
-    "status": "photo_unavailable",
-    "title": "Мусаев допустил возвращение Кривцова на поле в конце Зимнего кубка РПЛ"
-   },
    {
     "id": "g2-esports-pereigrala-legacy-na-pgl-major-singapore-2026",
     "at": "2026-12-04T08:22:42.158688+00:00",
@@ -93847,12 +93785,31 @@
     "title": "Pimp про NIP на мейджоре: «Команда показывает чертовски крепкую игру!»",
     "review_reason": "Материал слишком сухой: нужны минимум 3 разных содержательных абзаца и 550 знаков. Используй детали и контекст исходников без выдумок и повторов.",
     "scores": null
+   },
+   {
+    "id": "karrigan-posle-porazheniya-ot-nip-na-meidzhore-my-snova-zagnany-v-ugol",
+    "at": "2026-12-04T11:29:56.817655+00:00",
+    "status": "paragraph_number_mismatch",
+    "title": "Karrigan после поражения от NIP на мейджоре: «Мы снова загнаны в угол»",
+    "review_reason": "",
+    "scores": null
+   },
+   {
+    "id": "eksperty-team-spirit-favorit-v-matche-protiv-navi-na-dreamleague-s30",
+    "at": "2026-12-04T11:31:03.169297+00:00",
+    "status": "body_too_thin",
+    "title": "Эксперты: Team Spirit — фаворит в матче против NAVI на DreamLeague S30",
+    "review_reason": "Материал слишком сухой: нужны минимум 3 разных содержательных абзаца и 550 знаков. Используй детали и контекст исходников без выдумок и повторов.",
+    "scores": null
+   },
+   {
+    "id": "hally-o-podgotovke-k-meidzhoru-my-mnogo-rabotali-nad-mappulom-nad",
+    "at": "2026-12-04T11:31:37.484165+00:00",
+    "status": "no_valid_draft",
+    "title": "Hally о подготовке к мейджору: «Мы много работали над маппулом, над взаимопониманием»"
    }
   ],
   "deferred": {
-   "ead707d22a1532e63558": "2026-12-04T14:25:39.931258+03:00",
-   "d4e53beaf91b55407fb1": "2026-12-04T14:25:39.931258+03:00",
-   "83485c6ec0532b05d5ac": "2026-12-04T14:25:39.931258+03:00",
    "332f5dea971abaa6dedc": "2026-12-04T14:30:04.223500+03:00",
    "e0df183e5224068a6f78": "2026-12-04T14:30:04.223500+03:00",
    "299826a4ff99d54f72aa": "2026-12-04T14:30:04.223500+03:00",
@@ -93864,7 +93821,12 @@
    "b0da254130ca404f557d": "2026-12-04T14:42:38.486482+03:00",
    "8e15c29a07a93ba55c84": "2026-12-04T14:32:38.486482+03:00",
    "241e99e001e4eb922375": "2026-12-04T14:32:38.486482+03:00",
-   "4a8003187b9b8d26373d": "2026-12-04T14:42:38.486482+03:00"
+   "4a8003187b9b8d26373d": "2026-12-04T14:42:38.486482+03:00",
+   "ead707d22a1532e63558": "2026-12-04T14:46:21.776528+03:00",
+   "d4e53beaf91b55407fb1": "2026-12-04T14:46:21.776528+03:00",
+   "83485c6ec0532b05d5ac": "2026-12-04T14:46:21.776528+03:00",
+   "ed10602eb854f216fcf0": "2026-12-04T14:46:21.776528+03:00",
+   "0f32662f734946e864da": "2026-12-04T14:36:21.776528+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
