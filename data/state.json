@@ -3,7 +3,7 @@
   "1X2": 0.0,
   "OU25": 0.0
  },
- "learned": "2026-12-04",
+ "learned": "2026-12-05",
  "schedule_day": "2026-12-04",
  "content_slot": "2026-12-04-23",
  "news_seen": [
@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/nino-rasskazal-o-chem-futbolisty-zenita-govorili-v-razdevalke-posle-porazheniya-ot-rubina-2482451/",
   "https://www.sport-express.ru/football/turkey/news/galatasaray-rizespor-schet-i-rezultat-matcha-14-tura-chempionata-turcii-4-dekabrya-2026-2482568/"
  ],
- "news_i": 0,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1565,7 +1565,7 @@
  "value_day": "2026-12-04",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-04",
- "site_stamp": "1720|11058|2026-12-04 23|6|3b3bb36843c2a1a5",
+ "site_stamp": "1720|11058|2026-12-05 00|6|3b3bb36843c2a1a5",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1576,7 +1576,7 @@
    "NBA|401909450"
   ]
  },
- "value_check": "2026-12-04-7",
+ "value_check": "2026-12-05-0",
  "express_risk": {
   "msg": 11018,
   "legs": [
@@ -1710,7 +1710,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-04T23:59:47.785221+03:00",
+ "news_next": "2026-12-05T00:05:51.469577+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -2049,7 +2049,7 @@
   "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Gazprom_Arena_From_Audience%2C_Sector_A.jpg/1280px-Gazprom_Arena_From_Audience%2C_Sector_A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "https://upload.wikimedia.org/wikipedia/commons/a/a2/Ali_Sami_Yen_Spor_Kompleksi_T%C3%BCrk_Telekom_Arena4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
  ],
- "indexnow_day": "2026-12-04",
+ "indexnow_day": "2026-12-05",
  "vk_wall_err": null,
  "shorts_day": "2026-12-04",
  "shorts_err": {
@@ -3316,22 +3316,22 @@
   "message_id": 1146,
   "kind": "новость"
  },
- "learn_attempt_day": "2026-12-04",
+ "learn_attempt_day": "2026-12-05",
  "learn_diagnostics": {
   "objective": "shared_lambda_1X2_OU25",
   "rows": 8000,
-  "train_rows": 6058,
-  "validation_rows": 1942,
-  "validation_from": "2026-10-13",
+  "train_rows": 6057,
+  "validation_rows": 1943,
+  "validation_from": "2026-10-15",
   "history_from": "2026-03-07",
-  "history_until": "2026-12-02",
+  "history_until": "2026-12-04",
   "candidate_weight": 0.0,
   "weight": 0.0,
-  "train_logloss": 0.8413072334680957,
-  "validation_logloss": 0.8231232314118602,
-  "validation_market_logloss": 0.8231232314118602
+  "train_logloss": 0.8410762881429155,
+  "validation_logloss": 0.8232410586115337,
+  "validation_market_logloss": 0.8232410586115337
  },
- "learned_at": "2026-12-04T00:01:43.264739+03:00",
+ "learned_at": "2026-12-05T00:03:51.469577+03:00",
  "learn_version": "shared-lambda-v2",
  "learn_error": null,
  "learn_retry_at": 0,
@@ -3528,7 +3528,7 @@
   "quote_matches": 395
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-04T23:57:47.785221+03:00",
+  "last_poll": "2026-12-05T00:03:51.469577+03:00",
   "cursor": "661",
   "posts": [
    {
@@ -4593,10 +4593,11 @@
    "401937616": "pre",
    "401937615": "pre",
    "401937601": "pre",
-   "401892131": "pre"
+   "401892131": "pre",
+   "401931985": "pre"
   },
   "daily": {
-   "day": "2026-12-04"
+   "day": "2026-12-05"
   }
  },
  "forecast_decisions": {
@@ -42374,7 +42375,7 @@
     "profit_pct": -0.5
    },
    "football|F2|401876677": {
-    "status": "open",
+    "status": "settled",
     "id": "401876677",
     "sport": "football",
     "div": "F2",
@@ -42414,7 +42415,10 @@
        "price_kind": "author_recorded"
       }
      ]
-    }
+    },
+    "settled_at": "2026-12-04T21:03:51.469577+00:00",
+    "hit": false,
+    "profit_pct": -0.5
    },
    "football|N1|401875522": {
     "status": "settled",
@@ -96336,31 +96340,31 @@
     ]
    }
   ],
-  "usage_day": "2026-12-04",
+  "usage_day": "2026-12-05",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 290,
-    "tokens": 203861,
-    "rate_limited": 131
+    "requests": 3,
+    "tokens": 840,
+    "rate_limited": 2
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 258,
-    "tokens": 205238,
-    "rate_limited": 117
+    "requests": 3,
+    "tokens": 1483,
+    "rate_limited": 2
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 250,
-    "tokens": 2341,
-    "rate_limited": 248
+    "requests": 4,
+    "tokens": 0,
+    "rate_limited": 4
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 261,
-    "tokens": 95060,
-    "rate_limited": 230
+    "requests": 4,
+    "tokens": 0,
+    "rate_limited": 4
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 446,
-    "tokens": 779818,
+    "requests": 10,
+    "tokens": 15227,
     "rate_limited": 0
    }
   },
@@ -96379,18 +96383,19 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1862
+    "tokens": 1782
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1055
+    "tokens": 1000
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 429
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1716
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -96406,22 +96411,43 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1847
+    "tokens": 1784
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1862
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1050
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1748
    }
   ],
   "checks": [
-   {
-    "id": "team-falcons-poterpela-porazheniye-ot-ninjas-in-pyjamas-na-pgl-major-singapore",
-    "at": "2026-12-04T15:04:10.493816+00:00",
-    "status": "no_valid_draft",
-    "title": "Team Falcons потерпела поражение от Ninjas in Pyjamas на PGL Major Singapore 2026"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/nino-rasskazal-o-chem-futbolisty-zenita-govorili-v-razdevalke-posle-porazheniya-ot-rubina-2482451/",
-    "at": "2026-12-04T15:04:20.304227+00:00",
-    "status": "copyeditor_unavailable",
-    "title": "Нино рассказал, о чем футболисты «Зенита» говорили в раздевалке после поражения от «Рубина»"
-   },
    {
     "id": "zorte-posle-pobedy-nad-astralis-na-meidzhore-samyi-opasnyi-khishchnik-yeto",
     "at": "2026-12-04T15:08:22.120955+00:00",
@@ -96945,22 +96971,27 @@
     "at": "2026-12-04T21:03:41.832176+00:00",
     "status": "photo_unavailable",
     "title": "Эксперты: Ninjas in Pyjamas не справятся с Team Vitality на PGL Major Singapore 2026"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/dinamo-mahachkala-krylya-sovetov-bozhin-poluchil-zhutkuyu-travmu-ruki-2482538/",
+    "at": "2026-12-04T21:09:02.176777+00:00",
+    "status": "photo_unavailable",
+    "title": "«Динамо» Махачкала — «Крылья Советов»: Божин получил жуткую травму руки"
+   },
+   {
+    "id": "maelstorm-o-porazhenii-spirit-ot-navi-eto-vtoroi-zvonochek",
+    "at": "2026-12-04T21:12:54.937223+00:00",
+    "status": "editor_rejected",
+    "title": "Maelstorm о поражении Spirit от NAVI: «Это второй звоночек»",
+    "review_reason": "В абзаце 2 числа не подтверждены",
+    "scores": null
    }
   ],
   "deferred": {
-   "67bd1ad5dd7366f09682": "2026-12-05T00:01:40.427781+03:00",
-   "4b70083d6ccd0035104a": "2026-12-05T00:02:00.110579+03:00",
-   "031540d500ff92ce3f2a": "2026-12-05T00:02:00.110579+03:00",
-   "8d06b66fe5ae9ad3a528": "2026-12-05T00:02:00.110579+03:00",
-   "0f2fcffc9d7150622aca": "2026-12-05T00:02:00.110579+03:00",
-   "89cf3438616f29a61565": "2026-12-05T00:02:00.110579+03:00",
-   "26d19c8dbd5d81122ffe": "2026-12-05T00:02:00.110579+03:00",
    "65c48f2e93c795273238": "2026-12-05T00:11:52.893468+03:00",
    "9d7cd3dcfe2ba4b3a377": "2026-12-05T00:11:52.893468+03:00",
-   "fbd3301111041cd25e79": "2026-12-05T00:01:52.893468+03:00",
    "e9a7ea240b917f2c7eac": "2026-12-05T00:11:52.893468+03:00",
    "4075d8b89e15cdaf9c24": "2026-12-05T00:11:52.893468+03:00",
-   "b9d1b9730c8986e84d9b": "2026-12-05T00:01:52.893468+03:00",
    "730eee081921298fc69b": "2026-12-05T00:05:47.071725+03:00",
    "2ffeb86ebf2805cdff44": "2026-12-05T00:15:47.071725+03:00",
    "eb24d8e1d0cf856e8182": "2026-12-05T00:15:47.071725+03:00",
@@ -96972,7 +97003,13 @@
    "09e76e3da38159d34473": "2026-12-05T00:17:47.785221+03:00",
    "ed65f36b0d3a5f8fddc2": "2026-12-05T00:17:47.785221+03:00",
    "25915f23ba4b246f8190": "2026-12-05T00:17:47.785221+03:00",
-   "3e18af44290a59989117": "2026-12-05T00:17:47.785221+03:00"
+   "3e18af44290a59989117": "2026-12-05T00:17:47.785221+03:00",
+   "b9d1b9730c8986e84d9b": "2026-12-05T00:23:51.469577+03:00",
+   "fbd3301111041cd25e79": "2026-12-05T00:23:51.469577+03:00",
+   "5fa6ecd9c81d216545ff": "2026-12-05T00:23:51.469577+03:00",
+   "13e4f85068070ad15195": "2026-12-05T00:23:51.469577+03:00",
+   "233860b2659781aa87aa": "2026-12-05T00:23:51.469577+03:00",
+   "a27e03293924cedc431e": "2026-12-05T00:23:51.469577+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
