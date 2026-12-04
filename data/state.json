@@ -1712,7 +1712,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-04T12:27:07.293687+03:00",
+ "news_next": "2026-12-04T12:33:20.433116+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3491,10 +3491,10 @@
    }
   },
   "source": {
-   "last_success": "2026-12-04T09:07:47.109239+00:00",
-   "parsed": 385,
-   "added": 59,
-   "discovered_matches": 51,
+   "last_success": "2026-12-04T09:31:20.433116+00:00",
+   "parsed": 390,
+   "added": 64,
+   "discovered_matches": 55,
    "pages": 21,
    "errors": [],
    "parsed_by_sport": {
@@ -3507,13 +3507,13 @@
    }
   },
   "error": null,
-  "tips": 31354,
+  "tips": 31386,
   "snapshots": 727,
-  "unmapped_markets": 47532,
+  "unmapped_markets": 47564,
   "quote_matches": 387
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-04T12:25:07.293687+03:00",
+  "last_poll": "2026-12-04T12:31:20.433116+03:00",
   "cursor": "652",
   "posts": [
    {
@@ -4543,7 +4543,9 @@
    "401933796": "pre",
    "401933800": "pre",
    "401882779": "pre",
-   "401882291": "pre"
+   "401882291": "pre",
+   "401875521": "pre",
+   "401885379": "pre"
   },
   "daily": {
    "day": "2026-12-04"
@@ -11947,8 +11949,8 @@
   },
   "esports|CS2|1817157": {
    "reason": "no_real_odds",
-   "checked_at": "2026-12-04T09:15:09.698430+00:00",
-   "kickoff": "2026-12-04T12:30:00+03:00",
+   "checked_at": "2026-12-04T09:31:51.910187+00:00",
+   "kickoff": "2026-12-04T13:30:00+03:00",
    "sport": "esports",
    "id": "1817157",
    "home": "FUT Esports",
@@ -93140,43 +93142,53 @@
   "usage_day": "2026-12-04",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 122,
+    "requests": 123,
     "tokens": 104931,
-    "rate_limited": 39
+    "rate_limited": 40
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 101,
+    "requests": 102,
     "tokens": 108306,
-    "rate_limited": 26
+    "rate_limited": 27
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 45,
+    "requests": 50,
     "tokens": 2341,
-    "rate_limited": 43
+    "rate_limited": 48
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 56,
+    "requests": 61,
     "tokens": 95060,
-    "rate_limited": 25
+    "rate_limited": 30
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 50,
-    "tokens": 73485,
+    "requests": 60,
+    "tokens": 89409,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1762
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 755
+    "tokens": 1833
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 923
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -93192,41 +93204,22 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1804
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 838
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 429
+    "tokens": 1472
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1818
+    "tokens": 1665
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 606
    }
   ],
   "checks": [
-   {
-    "id": "g2-esports-zakryla-molodezhnyi-sostav-po-cs2-iz-za-nizkikh-prodazh-stikerov",
-    "at": "2026-12-03T21:47:55.514744+00:00",
-    "status": "body_too_thin",
-    "title": "G2 Esports закрыла молодежный состав по CS2 из-за низких продаж стикеров",
-    "review_reason": "Материал слишком сухой: нужны минимум 3 разных содержательных абзаца и 550 знаков. Используй детали и контекст исходников без выдумок и повторов.",
-    "scores": null
-   },
-   {
-    "id": "team-falcons-ili-ninjas-in-pyjamas-kto-oderzhit-vtoruyu-pobedu-na-pgl-major",
-    "at": "2026-12-03T21:49:18.967163+00:00",
-    "status": "no_valid_draft",
-    "title": "Team Falcons или Ninjas in Pyjamas — кто одержит вторую победу на PGL Major Singapore 2026?"
-   },
    {
     "id": "aurora-gaming-proigrala-ninjas-in-pyjamas-na-pgl-major-singapore-2026",
     "at": "2026-12-03T21:49:45.555379+00:00",
@@ -93734,18 +93727,25 @@
     "title": "Тренер «Краснодара» Мусаев: «Была бы моя воля, я бы ни на одну пресс-конференцию не приходил»",
     "review_reason": "Материал слишком сухой: нужны минимум 3 разных содержательных абзаца и 550 знаков. Используй детали и контекст исходников без выдумок и повторов.",
     "scores": null
+   },
+   {
+    "id": "pochemu-kapsuly-so-stikerami-v-cs2-nikogda-ne-vernut-sya-i-kak-yeto-povliyayet",
+    "at": "2026-12-04T09:38:21.061399+00:00",
+    "status": "body_too_thin",
+    "title": "Почему капсулы со стикерами в CS2 никогда не вернутся и как это повлияет на сцену?",
+    "review_reason": "Материал слишком сухой: нужны минимум 3 разных содержательных абзаца и 550 знаков. Используй детали и контекст исходников без выдумок и повторов.",
+    "scores": null
+   },
+   {
+    "id": "m0nesy-sygral-khudshuyu-kartu-na-meidzhore-v-svoyei-karere",
+    "at": "2026-12-04T09:40:37.113969+00:00",
+    "status": "paragraph_number_mismatch",
+    "title": "M0NESY сыграл худшую карту на мейджоре в своей карьере",
+    "review_reason": "",
+    "scores": null
    }
   ],
   "deferred": {
-   "ead707d22a1532e63558": "2026-12-04T12:27:47.109239+03:00",
-   "3776ef609fa62413dc99": "2026-12-04T12:27:47.109239+03:00",
-   "6e79a15a605aee51064e": "2026-12-04T12:27:47.109239+03:00",
-   "b7ccfa44b9cc690210c7": "2026-12-04T12:27:47.109239+03:00",
-   "694a2fa56a578d85d726": "2026-12-04T12:27:47.109239+03:00",
-   "970e629491a288e3dcaf": "2026-12-04T12:27:47.109239+03:00",
-   "693978afc91cb1fb322d": "2026-12-04T12:29:47.122310+03:00",
-   "25fb4e4332dc67b7f1b7": "2026-12-04T12:29:47.122310+03:00",
-   "2fc00020be5940ce53fa": "2026-12-04T12:29:47.122310+03:00",
    "9efda86466cd435796ac": "2026-12-04T12:38:15.017364+03:00",
    "acb4e8c3c37e2f3067e3": "2026-12-04T12:38:15.017364+03:00",
    "0f32662f734946e864da": "2026-12-04T12:38:15.017364+03:00",
@@ -93755,7 +93755,13 @@
    "c0b57354220628b0d698": "2026-12-04T12:35:07.293687+03:00",
    "a27e00a6243484f75cd5": "2026-12-04T12:45:07.293687+03:00",
    "f339f37f3a603efe1cda": "2026-12-04T12:45:07.293687+03:00",
-   "4c0466a4f6544f1d47a5": "2026-12-04T12:45:07.293687+03:00"
+   "4c0466a4f6544f1d47a5": "2026-12-04T12:45:07.293687+03:00",
+   "ead707d22a1532e63558": "2026-12-04T12:51:20.433116+03:00",
+   "0f2fcffc9d7150622aca": "2026-12-04T12:51:20.433116+03:00",
+   "ed65696bf56020ad56e2": "2026-12-04T12:51:20.433116+03:00",
+   "3776ef609fa62413dc99": "2026-12-04T12:51:20.433116+03:00",
+   "6e79a15a605aee51064e": "2026-12-04T12:51:20.433116+03:00",
+   "5a62db7c41e3084bf840": "2026-12-04T12:51:20.433116+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
