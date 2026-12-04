@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/nino-rasskazal-o-chem-futbolisty-zenita-govorili-v-razdevalke-posle-porazheniya-ot-rubina-2482451/",
   "https://www.sport-express.ru/football/turkey/news/galatasaray-rizespor-schet-i-rezultat-matcha-14-tura-chempionata-turcii-4-dekabrya-2026-2482568/"
  ],
- "news_i": 1,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1565,7 +1565,7 @@
  "value_day": "2026-12-04",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-04",
- "site_stamp": "1717|11053|2026-12-04 23|6|187866874a697615",
+ "site_stamp": "1719|11057|2026-12-04 23|6|5da8bd99b27fab8a",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1651,7 +1651,9 @@
      "ef2f24",
      "ffff00"
     ],
-    "label": "Победа: Дижон"
+    "label": "Победа: Дижон",
+    "win": false,
+    "score": "0:0"
    },
    {
     "sport": "football",
@@ -1703,12 +1705,12 @@
   "odds": 17.53171805798556,
   "day": "2026-12-04",
   "stake_pct": 0.5,
-  "done": false
+  "done": true
  },
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-04T23:53:52.893468+03:00",
+ "news_next": "2026-12-04T23:57:47.071725+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -1740,7 +1742,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 11053,
+ "dz_last": 11057,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -2081,7 +2083,7 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 11053,
+ "vk_story_last": 11057,
  "vk_story_err": null,
  "push_weekly": "2026-49",
  "vk_story_at": 1796412353.195176,
@@ -3444,15 +3446,15 @@
   "model": {
    "weight": 0.0,
    "status": "baseline_better",
-   "settled_matches": 311,
+   "settled_matches": 312,
    "required_matches": 100,
-   "trained_at": "2026-12-04T19:56:42.424384+00:00",
+   "trained_at": "2026-12-04T20:55:47.071725+00:00",
    "candidate_weight": 0.0,
    "train_matches": 223,
-   "validation_matches": 88,
+   "validation_matches": 89,
    "validation_from": "2026-11-29T00:00:00+00:00",
-   "validation_logloss": 2.8620002422162325,
-   "validation_baseline_logloss": 2.8620002422162325
+   "validation_logloss": 2.881827715366973,
+   "validation_baseline_logloss": 2.881827715366973
   },
   "sport_models": {
    "hockey": {
@@ -3526,7 +3528,7 @@
   "quote_matches": 395
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-04T23:51:52.893468+03:00",
+  "last_poll": "2026-12-04T23:55:47.071725+03:00",
   "cursor": "661",
   "posts": [
    {
@@ -4436,12 +4438,12 @@
    "401843502": "post",
    "401881732": "post",
    "401876682": "in",
-   "401876681": "in",
-   "401876680": "in",
-   "401876679": "in",
+   "401876681": "post",
+   "401876680": "post",
+   "401876679": "post",
    "401876677": "in",
-   "401876676": "in",
-   "401875522": "in",
+   "401876676": "post",
+   "401875522": "post",
    "401899511": "in",
    "401884718": "in",
    "401878515": "in",
@@ -96331,13 +96333,13 @@
   "usage_day": "2026-12-04",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 287,
+    "requests": 288,
     "tokens": 202298,
-    "rate_limited": 129
+    "rate_limited": 130
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 255,
-    "tokens": 203450,
+    "requests": 256,
+    "tokens": 205238,
     "rate_limited": 115
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -96358,29 +96360,18 @@
   },
   "last_ai_events": [
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
     "status": 429
    },
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 2369
+    "tokens": 1788
    }
   ],
   "checks": [
-   {
-    "id": "karrigan-posle-porazheniya-ot-nip-na-meidzhore-my-snova-zagnany-v-ugol",
-    "at": "2026-12-04T15:00:01.137364+00:00",
-    "status": "copyeditor_unavailable",
-    "title": "Karrigan после поражения от NIP на мейджоре: «Мы снова загнаны в угол»"
-   },
    {
     "id": "fut-esports-proshla-v-plei-off-pgl-major-singapore-2026-posle-pobedy-nad-team",
     "at": "2026-12-04T15:02:28.117306+00:00",
@@ -96908,15 +96899,16 @@
     "at": "2026-12-04T20:55:34.040925+00:00",
     "status": "no_valid_draft",
     "title": "«Динамо» Махачкала — «Крылья Советов»: Божин получил жуткую травму руки"
+   },
+   {
+    "id": "magixx-nazval-prichiny-porazheniya-ot-fut-esports-na-pgl-major-singapore-2026",
+    "at": "2026-12-04T20:57:08.134889+00:00",
+    "status": "no_valid_draft",
+    "title": "Magixx назвал причины поражения от FUT Esports на PGL Major Singapore 2026"
    }
   ],
   "deferred": {
    "67bd1ad5dd7366f09682": "2026-12-05T00:01:40.427781+03:00",
-   "b5b8edd43191d9fc6a4e": "2026-12-04T23:54:21.006650+03:00",
-   "09e76e3da38159d34473": "2026-12-04T23:54:21.006650+03:00",
-   "ed65f36b0d3a5f8fddc2": "2026-12-04T23:54:21.006650+03:00",
-   "25915f23ba4b246f8190": "2026-12-04T23:54:21.006650+03:00",
-   "1b5c360f3937c2522308": "2026-12-04T23:54:21.006650+03:00",
    "0b2ccbfe8e3f46fe2f4f": "2026-12-04T23:56:21.903283+03:00",
    "4b70083d6ccd0035104a": "2026-12-05T00:02:00.110579+03:00",
    "031540d500ff92ce3f2a": "2026-12-05T00:02:00.110579+03:00",
@@ -96929,7 +96921,13 @@
    "fbd3301111041cd25e79": "2026-12-05T00:01:52.893468+03:00",
    "e9a7ea240b917f2c7eac": "2026-12-05T00:11:52.893468+03:00",
    "4075d8b89e15cdaf9c24": "2026-12-05T00:11:52.893468+03:00",
-   "b9d1b9730c8986e84d9b": "2026-12-05T00:01:52.893468+03:00"
+   "b9d1b9730c8986e84d9b": "2026-12-05T00:01:52.893468+03:00",
+   "730eee081921298fc69b": "2026-12-05T00:05:47.071725+03:00",
+   "2ffeb86ebf2805cdff44": "2026-12-05T00:15:47.071725+03:00",
+   "eb24d8e1d0cf856e8182": "2026-12-05T00:15:47.071725+03:00",
+   "8068dbce403ac14686f3": "2026-12-05T00:15:47.071725+03:00",
+   "137e199c8f78344240af": "2026-12-05T00:15:47.071725+03:00",
+   "614de72f7f95200cbe70": "2026-12-05T00:15:47.071725+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
