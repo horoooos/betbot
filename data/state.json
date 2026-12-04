@@ -1706,7 +1706,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-04T11:23:47.503567+03:00",
+ "news_next": "2026-12-04T11:27:47.824187+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3485,10 +3485,10 @@
    }
   },
   "source": {
-   "last_success": "2026-12-04T08:03:47.270852+00:00",
-   "parsed": 366,
-   "added": 34,
-   "discovered_matches": 44,
+   "last_success": "2026-12-04T08:25:47.824187+00:00",
+   "parsed": 376,
+   "added": 41,
+   "discovered_matches": 47,
    "pages": 21,
    "errors": [],
    "parsed_by_sport": {
@@ -3501,13 +3501,13 @@
    }
   },
   "error": null,
-  "tips": 31274,
+  "tips": 31294,
   "snapshots": 726,
-  "unmapped_markets": 47462,
+  "unmapped_markets": 47483,
   "quote_matches": 387
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-04T11:23:47.164867+03:00",
+  "last_poll": "2026-12-04T11:25:47.824187+03:00",
   "cursor": "652",
   "posts": [
    {
@@ -93022,23 +93022,23 @@
   "usage_day": "2026-12-04",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 98,
-    "tokens": 90353,
-    "rate_limited": 26
+    "requests": 105,
+    "tokens": 96852,
+    "rate_limited": 28
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 84,
+    "requests": 85,
     "tokens": 99639,
-    "rate_limited": 15
+    "rate_limited": 16
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 18,
+    "requests": 19,
     "tokens": 0,
-    "rate_limited": 18
+    "rate_limited": 19
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 18,
-    "tokens": 2843,
+    "requests": 20,
+    "tokens": 10358,
     "rate_limited": 17
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
@@ -93052,44 +93052,27 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1787
+    "tokens": 1552
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 884
+    "tokens": 855
    },
    {
     "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 200,
-    "tokens": 1896
+    "tokens": 3859
    }
   ],
   "checks": [
-   {
-    "id": "team-spirit-protiv-fut-esports-i-1w-team-protiv-furia-opredelilis-pary-v",
-    "at": "2026-12-03T20:21:48.227333+00:00",
-    "status": "unverifiable_evidence",
-    "title": "Team Spirit против FUT Esports и 1w Team против FURIA — определились пары в матчах за выход в плей-офф PGL Major Singapore 2026",
-    "review_reason": "",
-    "scores": null
-   },
-   {
-    "id": "yekindar-o-matche-protiv-navi-na-meidzhore-na-inferno-byli-prosto-neveroyatnyye",
-    "at": "2026-12-03T20:22:07.926870+00:00",
-    "status": "no_valid_draft",
-    "title": "YEKINDAR о матче против NAVI на мейджоре: «На Inferno были просто невероятные качели, обе команды выдавали безумные раунды»"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/smorodskaya-nazvala-glushenkova-luchshim-igrokom-rpl-2482066/",
-    "at": "2026-12-03T20:27:38.583911+00:00",
-    "status": "unverifiable_evidence",
-    "title": "Смородская: «Глушенков расцветает на глазах, сейчас он — лучший игрок РПЛ»",
-    "review_reason": "",
-    "scores": null
-   },
    {
     "id": "d1ledez-o-porazhenii-ot-legacy-na-meidzhore-anlaki",
     "at": "2026-12-03T20:29:21.891153+00:00",
@@ -93590,21 +93573,27 @@
     "at": "2026-12-04T08:22:52.176815+00:00",
     "status": "photo_unavailable",
     "title": "Каманцев рассказал о создании Всероссийской федерации судей"
+   },
+   {
+    "id": "mouz-okazalas-silneye-nemiga-gaming-na-pgl-major-singapore-2026",
+    "at": "2026-12-04T08:26:45.067092+00:00",
+    "status": "no_valid_draft",
+    "title": "MOUZ оказалась сильнее Nemiga Gaming на PGL Major Singapore 2026"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/kamancev-rasskazal-o-razrabotke-novoy-sistemy-premirovaniya-futbolnyh-arbitrov-2482303/",
+    "at": "2026-12-04T08:27:49.688145+00:00",
+    "status": "photo_unavailable",
+    "title": "Каманцев рассказал о разработке новой системы премирования футбольных арбитров"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/trener-krasnodara-musaev-byla-by-moya-volya-ya-by-ni-na-odnu-press-konferenciyu-ne-prihodil-2482292/",
+    "at": "2026-12-04T08:28:59.389753+00:00",
+    "status": "photo_unavailable",
+    "title": "Тренер «Краснодара» Мусаев: «Была бы моя воля, я бы ни на одну пресс-конференцию не приходил»"
    }
   ],
   "deferred": {
-   "0fb3a0eee7684c07a4b3": "2026-12-04T11:23:47.270852+03:00",
-   "96a118be1b9ecb3d5ce8": "2026-12-04T11:23:47.270852+03:00",
-   "90a104ecd5ad821ae332": "2026-12-04T11:23:47.270852+03:00",
-   "0818b4f6222d38f3ff31": "2026-12-04T11:23:47.270852+03:00",
-   "1eaf695d2b43dbfca614": "2026-12-04T11:23:47.270852+03:00",
-   "a7513ba8d6a35479bda5": "2026-12-04T11:23:47.270852+03:00",
-   "568c45caf48e4ac6cc2f": "2026-12-04T11:25:47.718473+03:00",
-   "3cb79b90cb9b81cf9dfb": "2026-12-04T11:25:47.718473+03:00",
-   "d24b0aaccb56d7f51de0": "2026-12-04T11:25:47.718473+03:00",
-   "f28a15eb644ac4ff6b26": "2026-12-04T11:25:47.718473+03:00",
-   "df5a23dc8f785f60a3a6": "2026-12-04T11:25:47.718473+03:00",
-   "bf395f1cd1d0cd250092": "2026-12-04T11:25:47.718473+03:00",
    "9efda86466cd435796ac": "2026-12-04T11:29:47.608042+03:00",
    "acb4e8c3c37e2f3067e3": "2026-12-04T11:29:47.608042+03:00",
    "8d2c1652dcf4c6e6325f": "2026-12-04T11:29:47.608042+03:00",
@@ -93614,7 +93603,6 @@
    "00b04b369a6fb7883454": "2026-12-04T11:33:47.694502+03:00",
    "59e07a52b33ba6ea3089": "2026-12-04T11:33:47.694502+03:00",
    "693978afc91cb1fb322d": "2026-12-04T11:33:47.694502+03:00",
-   "4c0466a4f6544f1d47a5": "2026-12-04T11:23:47.694502+03:00",
    "c0b57354220628b0d698": "2026-12-04T11:27:47.389546+03:00",
    "f3daa05a52409870b7e0": "2026-12-04T11:37:47.389546+03:00",
    "7e9760bc83faa87a0973": "2026-12-04T11:37:47.389546+03:00",
@@ -93626,7 +93614,11 @@
    "25fb4e4332dc67b7f1b7": "2026-12-04T11:41:47.503567+03:00",
    "17a51a00b049a9bfa8e8": "2026-12-04T11:41:47.503567+03:00",
    "5bed3d1a6272fd82d3d5": "2026-12-04T11:41:47.503567+03:00",
-   "c3e11fc2024899da33ce": "2026-12-04T11:41:47.503567+03:00"
+   "c3e11fc2024899da33ce": "2026-12-04T11:41:47.503567+03:00",
+   "ead707d22a1532e63558": "2026-12-04T11:45:47.824187+03:00",
+   "0fb3a0eee7684c07a4b3": "2026-12-04T11:35:47.824187+03:00",
+   "f339f37f3a603efe1cda": "2026-12-04T11:45:47.824187+03:00",
+   "4c0466a4f6544f1d47a5": "2026-12-04T11:45:47.824187+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
