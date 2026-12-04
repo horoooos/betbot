@@ -1712,7 +1712,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-04T12:47:54.954177+03:00",
+ "news_next": "2026-12-04T12:49:55.598576+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3513,7 +3513,7 @@
   "quote_matches": 387
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-04T12:45:54.954177+03:00",
+  "last_poll": "2026-12-04T12:47:55.598576+03:00",
   "cursor": "652",
   "posts": [
    {
@@ -93141,42 +93141,42 @@
   "usage_day": "2026-12-04",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 125,
-    "tokens": 106376,
-    "rate_limited": 41
+    "requests": 130,
+    "tokens": 107596,
+    "rate_limited": 44
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 105,
-    "tokens": 111589,
-    "rate_limited": 28
+    "requests": 108,
+    "tokens": 112926,
+    "rate_limited": 30
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 52,
+    "requests": 56,
     "tokens": 2341,
-    "rate_limited": 50
+    "rate_limited": 54
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 63,
+    "requests": 67,
     "tokens": 95060,
-    "rate_limited": 32
+    "rate_limited": 36
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 65,
-    "tokens": 97579,
+    "requests": 74,
+    "tokens": 113615,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
     "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1725
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 429
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2076
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -93192,64 +93192,22 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 928
+    "tokens": 743
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1785
+    "tokens": 2157
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2170
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1292
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1995
+    "tokens": 709
    }
   ],
   "checks": [
-   {
-    "id": "aurora-gaming-proigrala-ninjas-in-pyjamas-na-pgl-major-singapore-2026",
-    "at": "2026-12-03T22:05:30.444080+00:00",
-    "status": "no_valid_draft",
-    "title": "Aurora Gaming проиграла Ninjas in Pyjamas на PGL Major Singapore 2026"
-   },
-   {
-    "id": "g2-esports-zakryla-molodezhnyi-sostav-po-cs2-iz-za-nizkikh-prodazh-stikerov",
-    "at": "2026-12-03T22:12:30.956995+00:00",
-    "status": "paragraph_number_mismatch",
-    "title": "G2 Esports закрыла молодежный состав по CS2 из-за низких продаж стикеров",
-    "review_reason": "",
-    "scores": null
-   },
-   {
-    "id": "aurora-gaming-proigrala-ninjas-in-pyjamas-na-pgl-major-singapore-2026",
-    "at": "2026-12-03T22:17:56.005854+00:00",
-    "status": "no_valid_draft",
-    "title": "Aurora Gaming проиграла Ninjas in Pyjamas на PGL Major Singapore 2026"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/mamaev-nazval-glushenkova-luchshim-igrokom-sezona-molchit-i-delaet-rezultat-2482053/",
     "at": "2026-12-03T22:20:25.813542+00:00",
@@ -93751,6 +93709,30 @@
     "title": "Hally о подготовке к мейджору: «Мы много работали над маппулом, над взаимопониманием»",
     "review_reason": "",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/kamancev-obyasnil-neobhodimost-privlecheniya-inostrannyh-specialistov-v-rossiyskoe-sudeystvo-2482308/",
+    "at": "2026-12-04T09:50:52.748346+00:00",
+    "status": "body_too_thin",
+    "title": "Каманцев объяснил необходимость привлечения иностранных специалистов в российское судейство",
+    "review_reason": "Материал слишком сухой: нужны минимум 3 разных содержательных абзаца и 550 знаков. Используй детали и контекст исходников без выдумок и повторов.",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/kamancev-rasskazal-o-razrabotke-novoy-sistemy-premirovaniya-futbolnyh-arbitrov-2482303/",
+    "at": "2026-12-04T09:53:01.719621+00:00",
+    "status": "repeated_paragraphs",
+    "title": "Каманцев рассказал о разработке новой системы премирования футбольных арбитров",
+    "review_reason": "Материал слишком сухой: нужны минимум 3 разных содержательных абзаца и 550 знаков. Используй детали и контекст исходников без выдумок и повторов.",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/kamancev-rasskazal-o-sozdanii-vserossiyskoy-federacii-sudey-2482295/",
+    "at": "2026-12-04T09:54:42.140993+00:00",
+    "status": "body_too_thin",
+    "title": "Каманцев рассказал о создании Всероссийской федерации судей",
+    "review_reason": "Материал слишком сухой: нужны минимум 3 разных содержательных абзаца и 550 знаков. Используй детали и контекст исходников без выдумок и повторов.",
+    "scores": null
    }
   ],
   "deferred": {
@@ -93769,7 +93751,13 @@
    "9fdb4596b025f7863eb2": "2026-12-04T13:05:54.954177+03:00",
    "ee1dec4d7f3dace8aa05": "2026-12-04T13:05:54.954177+03:00",
    "b7ccfa44b9cc690210c7": "2026-12-04T13:05:54.954177+03:00",
-   "694a2fa56a578d85d726": "2026-12-04T13:05:54.954177+03:00"
+   "694a2fa56a578d85d726": "2026-12-04T13:05:54.954177+03:00",
+   "63caa62af4804f97f11f": "2026-12-04T13:07:55.598576+03:00",
+   "970e629491a288e3dcaf": "2026-12-04T13:07:55.598576+03:00",
+   "a27e00a6243484f75cd5": "2026-12-04T13:07:55.598576+03:00",
+   "f339f37f3a603efe1cda": "2026-12-04T13:07:55.598576+03:00",
+   "693978afc91cb1fb322d": "2026-12-04T13:07:55.598576+03:00",
+   "25fb4e4332dc67b7f1b7": "2026-12-04T13:07:55.598576+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
