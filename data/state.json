@@ -509,7 +509,8 @@
   "https://www.sport-express.ru/football/rfpl/news/smorodskaya-nazvala-glushenkova-luchshim-igrokom-rpl-2482066/",
   "nafany-ob-igre-na-pgl-major-singapore-2026-v-2021-ili-2022-godu-meidzhor",
   "mouz-okazalas-silneye-nemiga-gaming-na-pgl-major-singapore-2026",
-  "https://www.sport-express.ru/football/rfpl/news/musaev-o-kontrakte-kordoby-my-hotim-chtoby-dzhon-byl-s-nami-2482283/"
+  "https://www.sport-express.ru/football/rfpl/news/musaev-o-kontrakte-kordoby-my-hotim-chtoby-dzhon-byl-s-nami-2482283/",
+  "g2-esports-pereigrala-legacy-na-pgl-major-singapore-2026"
  ],
  "news_i": 4,
  "oddspapi": {
@@ -3321,7 +3322,7 @@
   "external_sources": {
    "providers": {
     "legalbet": {
-     "at": "2026-12-04T08:23:47.164867+00:00",
+     "at": "2026-12-04T08:55:02.564815+00:00",
      "status": "ok",
      "discovered": 0,
      "pages": 0,
@@ -3332,29 +3333,29 @@
      "contexts": 0
     },
     "livesport": {
-     "at": "2026-12-04T08:23:47.164867+00:00",
+     "at": "2026-12-04T08:55:02.564815+00:00",
      "status": "ok",
      "discovered": 11,
      "pages": 6,
-     "opinions": 8,
+     "opinions": 6,
      "mapped": 3,
      "articles_available": 17,
-     "next_offset": 8,
-     "contexts": 5
+     "next_offset": 14,
+     "contexts": 4
     },
     "metaratings": {
-     "at": "2026-12-04T08:23:47.164867+00:00",
+     "at": "2026-12-04T08:55:02.564815+00:00",
      "status": "ok",
-     "discovered": 7,
+     "discovered": 8,
      "pages": 6,
      "opinions": 20,
-     "mapped": 5,
+     "mapped": 2,
      "articles_available": 33,
-     "next_offset": 7,
+     "next_offset": 13,
      "contexts": 5
     },
     "rb": {
-     "at": "2026-12-04T08:23:47.164867+00:00",
+     "at": "2026-12-04T08:55:02.564815+00:00",
      "status": "ok",
      "discovered": 1,
      "pages": 1,
@@ -3365,21 +3366,21 @@
      "contexts": 1
     },
     "vseprosport": {
-     "at": "2026-12-04T08:23:47.164867+00:00",
+     "at": "2026-12-04T08:55:02.564815+00:00",
      "status": "ok",
-     "discovered": 5,
-     "pages": 4,
+     "discovered": 2,
+     "pages": 1,
      "opinions": 0,
      "mapped": 0,
      "articles_available": 10,
-     "next_offset": 7,
+     "next_offset": 3,
      "page_errors": 1,
-     "contexts": 0
+     "contexts": 1
     }
    },
-   "opinions": 145,
+   "opinions": 146,
    "snapshots": 0,
-   "contexts": 447,
+   "contexts": 450,
    "model": {
     "weight": 0.0,
     "status": "collecting",
@@ -3510,7 +3511,7 @@
   "quote_matches": 387
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-04T11:50:08.223067+03:00",
+  "last_poll": "2026-12-04T11:55:02.564815+03:00",
   "cursor": "652",
   "posts": [
    {
@@ -93103,23 +93104,23 @@
   "usage_day": "2026-12-04",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 111,
-    "tokens": 99596,
-    "rate_limited": 32
+    "requests": 114,
+    "tokens": 100481,
+    "rate_limited": 34
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 91,
-    "tokens": 102978,
-    "rate_limited": 20
+    "requests": 93,
+    "tokens": 104691,
+    "rate_limited": 21
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 29,
-    "tokens": 1577,
-    "rate_limited": 28
+    "requests": 32,
+    "tokens": 2341,
+    "rate_limited": 30
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 37,
-    "tokens": 61786,
+    "requests": 40,
+    "tokens": 72351,
     "rate_limited": 17
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
@@ -93130,16 +93131,26 @@
   },
   "last_ai_events": [
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 2561
+    "tokens": 1713
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
    },
    {
     "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "model": "google/gemma-4-31b-it:free",
     "status": 200,
-    "tokens": 2914
+    "tokens": 764
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -93150,16 +93161,38 @@
     "provider": "OPENROUTER_KEY",
     "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 200,
-    "tokens": 3267
+    "tokens": 4117
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 200,
+    "tokens": 2606
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 885
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 200,
+    "tokens": 3842
    }
   ],
   "checks": [
-   {
-    "id": "yekindar-o-matche-protiv-navi-na-meidzhore-na-inferno-byli-prosto-neveroyatnyye",
-    "at": "2026-12-03T20:47:12.491543+00:00",
-    "status": "no_valid_draft",
-    "title": "YEKINDAR о матче против NAVI на мейджоре: «На Inferno были просто невероятные качели, обе команды выдавали безумные раунды»"
-   },
    {
     "id": "aurora-gaming-proigrala-ninjas-in-pyjamas-na-pgl-major-singapore-2026",
     "at": "2026-12-03T20:50:29.120809+00:00",
@@ -93672,24 +93705,25 @@
     "at": "2026-12-04T08:54:54.565358+00:00",
     "status": "photo_unavailable",
     "title": "Каманцев рассказал о разработке новой системы премирования футбольных арбитров"
+   },
+   {
+    "id": "hally-o-podgotovke-k-meidzhoru-my-mnogo-rabotali-nad-mappulom-nad",
+    "at": "2026-12-04T08:58:19.759515+00:00",
+    "status": "photo_unavailable",
+    "title": "Hally о подготовке к мейджору: «Мы много работали над маппулом, над взаимопониманием»"
    }
   ],
   "deferred": {
-   "9efda86466cd435796ac": "2026-12-04T11:51:23.844214+03:00",
-   "acb4e8c3c37e2f3067e3": "2026-12-04T11:51:23.844214+03:00",
-   "8d2c1652dcf4c6e6325f": "2026-12-04T11:51:23.844214+03:00",
-   "6e79a15a605aee51064e": "2026-12-04T11:51:23.844214+03:00",
-   "970e629491a288e3dcaf": "2026-12-04T11:51:23.844214+03:00",
-   "2fc00020be5940ce53fa": "2026-12-04T11:51:23.844214+03:00",
-   "0f32662f734946e864da": "2026-12-04T11:53:46.357730+03:00",
    "3776ef609fa62413dc99": "2026-12-04T12:03:46.357730+03:00",
-   "e69d4612f5ee3b88b1ef": "2026-12-04T11:53:46.357730+03:00",
    "ead707d22a1532e63558": "2026-12-04T12:07:11.163747+03:00",
    "c0b57354220628b0d698": "2026-12-04T12:00:08.223067+03:00",
    "59e07a52b33ba6ea3089": "2026-12-04T12:10:08.223067+03:00",
    "63caa62af4804f97f11f": "2026-12-04T12:10:08.223067+03:00",
    "a27e00a6243484f75cd5": "2026-12-04T12:10:08.223067+03:00",
-   "f339f37f3a603efe1cda": "2026-12-04T12:10:08.223067+03:00"
+   "f339f37f3a603efe1cda": "2026-12-04T12:10:08.223067+03:00",
+   "9efda86466cd435796ac": "2026-12-04T12:15:02.564815+03:00",
+   "acb4e8c3c37e2f3067e3": "2026-12-04T12:15:02.564815+03:00",
+   "0f32662f734946e864da": "2026-12-04T12:15:02.564815+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
