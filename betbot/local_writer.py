@@ -68,11 +68,25 @@ def review_schema(messages):
     'required':['approved','reason','risks','headline','paragraphs'],'additionalProperties':False}
 
 
+def draft_schema(messages):
+ if not messages or 'полноценную спортивную новость' not in messages[0].get('content',''):return None
+ return {'anyOf':[
+  {'type':'object','properties':{'ready':{'enum':[False]}},'required':['ready'],'additionalProperties':False},
+  {'type':'object','properties':{'ready':{'enum':[True]},
+   'sport':{'type':'string','enum':['football','hockey','basketball','tennis','esports','other']},
+   'title':{'type':'string','minLength':15,'maxLength':100},
+   'paragraphs':{'type':'array','minItems':4,'maxItems':6,'items':{'type':'string','minLength':150,'maxLength':450}},
+   'emoji':{'type':'string','enum':['⚽','🏒','🏀','🎾','🎮']}},
+   'required':['ready','sport','title','paragraphs','emoji'],'additionalProperties':False}
+ ]}
+
+
 def complete(messages,timeout=180):
  start()
- schema=review_schema(messages)
+ review=review_schema(messages)
+ schema=review or draft_schema(messages)
  fmt={'type':'json_schema','json_schema':{'name':'editorial_review','strict':True,'schema':schema}} if schema else {'type':'json_object'}
- if schema:
+ if review:
   messages=[dict(m) for m in messages]
   messages[0]['content']+=' Ответ paragraphs — объект с ключами номеров абзацев, например {"0":{"evidence":["S1.1"]}}. Для каждого абзаца выбери все подтверждающие фрагменты. headline — только номера фрагментов, не цитаты.'
  r=requests.post(URL+'/v1/chat/completions',json={'messages':messages,'temperature':.25,'max_tokens':1800,'response_format':fmt},timeout=timeout)
