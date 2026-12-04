@@ -508,7 +508,7 @@
   "apex-posle-pobedy-nad-navi-dazhe-kogda-ya-sosu-oni-ne-mogut-nas-obygrat",
   "https://www.sport-express.ru/football/rfpl/news/shamil-gazizov-podelilsya-ozhidaniyami-ot-matcha-mahachkalinskogo-dinamo-s-krylyami-sovetov-v-rpl-2482339/"
  ],
- "news_i": 3,
+ "news_i": 5,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1706,7 +1706,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-04T19:50:53.888026+03:00",
+ "news_next": "2026-12-04T19:52:56.891020+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3514,7 +3514,7 @@
   "quote_matches": 392
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-04T19:48:53.888026+03:00",
+  "last_poll": "2026-12-04T19:50:56.891020+03:00",
   "cursor": "657",
   "posts": [
    {
@@ -11926,7 +11926,7 @@
   },
   "football|T1|401888231": {
    "reason": "edge_below_minimum",
-   "checked_at": "2026-12-04T16:39:35.791436+00:00",
+   "checked_at": "2026-12-04T16:51:18.095849+00:00",
    "kickoff": "2026-12-04T20:00:00+03:00",
    "sport": "football",
    "id": "401888231",
@@ -94874,28 +94874,28 @@
   "usage_day": "2026-12-04",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 232,
-    "tokens": 167360,
-    "rate_limited": 101
+    "requests": 235,
+    "tokens": 168331,
+    "rate_limited": 103
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 205,
+    "requests": 206,
     "tokens": 170467,
-    "rate_limited": 88
+    "rate_limited": 89
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 192,
+    "requests": 195,
     "tokens": 2341,
-    "rate_limited": 190
+    "rate_limited": 193
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 203,
+    "requests": 206,
     "tokens": 95060,
-    "rate_limited": 172
+    "rate_limited": 175
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 360,
-    "tokens": 618554,
+    "requests": 364,
+    "tokens": 628344,
     "rate_limited": 0
    }
   },
@@ -94904,12 +94904,6 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 429
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1543
    },
    {
     "provider": "GROQ_KEY",
@@ -94930,22 +94924,59 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 911
+    "tokens": 2660
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1679
+    "tokens": 1909
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2993
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2228
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 971
    }
   ],
   "checks": [
-   {
-    "id": "hally-o-podgotovke-k-meidzhoru-my-mnogo-rabotali-nad-mappulom-nad",
-    "at": "2026-12-04T11:31:37.484165+00:00",
-    "status": "no_valid_draft",
-    "title": "Hally о подготовке к мейджору: «Мы много работали над маппулом, над взаимопониманием»"
-   },
    {
     "id": "team-falcons-poterpela-porazheniye-ot-ninjas-in-pyjamas-na-pgl-major-singapore",
     "at": "2026-12-04T11:32:35.512252+00:00",
@@ -95485,6 +95516,14 @@
     "at": "2026-12-04T16:50:42.943778+00:00",
     "status": "photo_unavailable",
     "title": "Zorte после победы над Astralis на мейджоре: «Самый опасный хищник — это загнанный в угол»"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/kuzmichev-v-lyubom-sezone-zenit-favorit-v-borbe-za-chempionstvo-2482458/",
+    "at": "2026-12-04T16:56:05.063230+00:00",
+    "status": "quality_threshold",
+    "title": "Кузьмичев: «В любом сезоне «Зенит» — фаворит в борьбе за чемпионство»",
+    "review_reason": "Исправь замечания: complete_sentences. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
    }
   ],
   "deferred": {
@@ -95515,7 +95554,13 @@
    "137e199c8f78344240af": "2026-12-04T20:08:53.888026+03:00",
    "614de72f7f95200cbe70": "2026-12-04T20:08:53.888026+03:00",
    "a27e03293924cedc431e": "2026-12-04T20:08:53.888026+03:00",
-   "783041c475294e50c247": "2026-12-04T20:08:53.888026+03:00"
+   "783041c475294e50c247": "2026-12-04T20:08:53.888026+03:00",
+   "4b70083d6ccd0035104a": "2026-12-04T20:10:56.891020+03:00",
+   "67bd1ad5dd7366f09682": "2026-12-04T20:10:56.891020+03:00",
+   "25ecedee24b9a29ec337": "2026-12-04T20:10:56.891020+03:00",
+   "09e76e3da38159d34473": "2026-12-04T20:10:56.891020+03:00",
+   "ed65f36b0d3a5f8fddc2": "2026-12-04T20:10:56.891020+03:00",
+   "50723efdf79c03db9a5d": "2026-12-04T20:10:56.891020+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
