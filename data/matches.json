@@ -21273,12 +21273,1193 @@
   "retry_at": 1796412718.374361
  },
  "401874984": {
-  "status": "waiting_data",
-  "kickoff": "2026-12-04T22:45:00+03:00",
-  "sport": "football",
+  "id": "401874984",
   "div": "I1",
-  "reason": "edge_below_minimum",
-  "retry_at": 1796412718.374361
+  "slug": "ita.1",
+  "kickoff": "2026-12-04T22:45:00+03:00",
+  "state": "pre",
+  "completed": false,
+  "status": "reviewed",
+  "detail": "Scheduled",
+  "home": {
+   "id": "107",
+   "name": "Bologna",
+   "short": "Bologna",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
+   "color": "04043d",
+   "alt": "ffffff",
+   "form": "DDWWW",
+   "score": "0",
+   "ru": "Болонья"
+  },
+  "away": {
+   "id": "104",
+   "name": "AS Roma",
+   "short": "AS Roma",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+   "color": "990a2c",
+   "alt": "F5F3E5",
+   "form": "WDWWL",
+   "score": "0",
+   "ru": "Рома"
+  },
+  "odds": {
+   "H": 3.9,
+   "D": 3.35,
+   "A": 1.909,
+   "line": 2.5,
+   "over": 1.909,
+   "under": 1.87,
+   "spread_h": [
+    0.5,
+    1.833
+   ],
+   "spread_a": [
+    -0.5,
+    1.87
+   ]
+  },
+  "venue": "Renato Dall'Ara",
+  "clock": "0'",
+  "goals": [],
+  "open": {
+   "A": 0.4881
+  },
+  "top": false,
+  "lam": [
+   1.0021882479339554,
+   1.742140173225666
+  ],
+  "probs": {
+   "H": 0.20741167266003152,
+   "D": 0.25411575848002144,
+   "A": 0.5384725688599472,
+   "1X": 0.46152743114005296,
+   "12": 0.7458842415199787,
+   "X2": 0.7925883273399686,
+   "BTTS_Y": 0.5310507447821161,
+   "BTTS_N": 0.46894925521788394,
+   "O15": 0.768251098813838,
+   "U15": 0.23174890118616218,
+   "O25": 0.5171701468236322,
+   "U25": 0.4828298531763676,
+   "O35": 0.2957019792685111,
+   "U35": 0.7042980207314888,
+   "H_O05": 0.6329246863449298,
+   "H_O15": 0.26504612089314766,
+   "A_O05": 0.8248544392614825,
+   "A_O15": 0.5197263217367748,
+   "H-1.5": 0.07674189380198852,
+   "A+1.5": 0.9232581061980116,
+   "A-1.5": 0.3046942886608121,
+   "H+1.5": 0.695305711339188,
+   "H-2.5": 0.021050207316331074,
+   "A-2.5": 0.13640442859119756,
+   "H+2.5": 0.8635955714088025,
+   "A+2.5": 0.978949792683669,
+   "O45": 0.14375663261759605,
+   "U45": 0.8562433673824039,
+   "H_O25": 0.08070433341185852,
+   "A_O25": 0.2539383459765168,
+   "H&O15": 0.15195938256261707,
+   "A&O15": 0.43544757694690317,
+   "H&BTTS": 0.10553773109721776,
+   "A&BTTS": 0.24466887438058066,
+   "1X&U35": 0.3492742849312788,
+   "X2&U35": 0.5495254566622254,
+   "BTTS&O25": 0.40982064309580435,
+   "HT_H": 0.1862016157884083,
+   "HT_D": 0.41958877865029365,
+   "HT_A": 0.394209605561298,
+   "HT_O05": 0.7009235276727882,
+   "HT_U05": 0.29907647232721135,
+   "HT_O15": 0.3581920771537096,
+   "HT_U15": 0.6418079228462904
+  },
+  "scores": [
+   [
+    "1:1",
+    0.12123010168631158
+   ],
+   [
+    "0:1",
+    0.1030249919130438
+   ],
+   [
+    "1:2",
+    0.09777769923701662
+   ]
+  ],
+  "main": {
+   "key": "A",
+   "label": "П2",
+   "p": 0.5385,
+   "odds": 1.75,
+   "est": false,
+   "stake": 0.5,
+   "strategy": "external_trial",
+   "selection_mode": "external_fallback",
+   "trial_expires_at": null,
+   "probability_origin": "baseline_model",
+   "model_edge": -0.05767,
+   "source_count": 36,
+   "source_refs": [
+    {
+     "author": "/predictors/holeim6",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+     "published_at": "2026-12-03T13:55:00+00:00",
+     "observed_at": "2026-12-03T13:59:24.339752+00:00",
+     "odds": 1.7,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/egor-ponomarev-5",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+     "published_at": "2026-12-03T16:40:00+00:00",
+     "observed_at": "2026-12-03T16:47:42.433298+00:00",
+     "odds": 1.7,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/anton-filin-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+     "published_at": "2026-12-03T20:33:00+00:00",
+     "observed_at": "2026-12-03T20:38:37.847474+00:00",
+     "odds": 1.7,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/mixail-tryncik",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+     "published_at": "2026-12-03T21:21:00+00:00",
+     "observed_at": "2026-12-03T21:21:39.495641+00:00",
+     "odds": 1.7,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/artem-kalinin-5",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+     "published_at": "2026-12-03T21:59:00+00:00",
+     "observed_at": "2026-12-03T22:03:14.994181+00:00",
+     "odds": 1.7,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/aleksandr-lebed-8",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+     "published_at": "2026-12-03T22:24:00+00:00",
+     "observed_at": "2026-12-03T22:24:43.037289+00:00",
+     "odds": 1.7,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/someone",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+     "published_at": "2026-12-03T22:55:00+00:00",
+     "observed_at": "2026-12-03T23:06:39.940611+00:00",
+     "odds": 1.7,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/nas-nedogonyat",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+     "published_at": "2026-12-03T23:09:00+00:00",
+     "observed_at": "2026-12-03T23:26:40.924100+00:00",
+     "odds": 1.7,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/andrey-zakozhurnikov-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+     "published_at": "2026-12-03T23:39:00+00:00",
+     "observed_at": "2026-12-03T23:46:41.712996+00:00",
+     "odds": 1.7,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/maks-mel-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+     "published_at": "2026-12-04T01:39:00+00:00",
+     "observed_at": "2026-12-04T01:50:16.076269+00:00",
+     "odds": 1.7,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/katy-perk",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+     "published_at": "2026-12-04T02:21:00+00:00",
+     "observed_at": "2026-12-04T02:32:16.552548+00:00",
+     "odds": 1.7,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/aleksandr-vanturin-7",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+     "published_at": "2026-12-04T03:22:00+00:00",
+     "observed_at": "2026-12-04T03:36:16.893940+00:00",
+     "odds": 1.7,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/bigben621",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+     "published_at": "2026-12-04T04:08:00+00:00",
+     "observed_at": "2026-12-04T04:18:16.942000+00:00",
+     "odds": 1.7,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/igor-miskin",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+     "published_at": "2026-12-04T05:57:00+00:00",
+     "observed_at": "2026-12-04T05:59:25.535020+00:00",
+     "odds": 1.75,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/maguk55",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+     "published_at": "2026-12-04T06:37:00+00:00",
+     "observed_at": "2026-12-04T06:41:25.036197+00:00",
+     "odds": 1.75,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/tesen-ehmedov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+     "published_at": "2026-12-04T08:40:00+00:00",
+     "observed_at": "2026-12-04T08:47:11.163747+00:00",
+     "odds": 1.81,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/vitaliy-belov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+     "published_at": "2026-12-04T10:12:00+00:00",
+     "observed_at": "2026-12-04T10:16:44.330338+00:00",
+     "odds": 1.81,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/bolse-cem-rynok",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+     "published_at": "2026-12-04T10:12:00+00:00",
+     "observed_at": "2026-12-04T10:16:44.330338+00:00",
+     "odds": 1.81,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/den-koze",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+     "published_at": "2026-12-04T10:33:00+00:00",
+     "observed_at": "2026-12-04T10:38:12.962143+00:00",
+     "odds": 1.81,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/iastrebov-artem",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+     "published_at": "2026-12-04T11:04:00+00:00",
+     "observed_at": "2026-12-04T11:05:39.931258+00:00",
+     "odds": 1.81,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/podkat-spensa",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+     "published_at": "2026-12-04T11:16:00+00:00",
+     "observed_at": "2026-12-04T11:26:21.776528+00:00",
+     "odds": 1.81,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/sergei-lapsin",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+     "published_at": "2026-12-04T11:41:00+00:00",
+     "observed_at": "2026-12-04T11:47:17.015654+00:00",
+     "odds": 1.81,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/andrei-andreev-90",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+     "published_at": "2026-12-04T12:02:00+00:00",
+     "observed_at": "2026-12-04T12:07:54.843514+00:00",
+     "odds": 1.81,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/roman-tretyakov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+     "published_at": "2026-12-04T12:02:00+00:00",
+     "observed_at": "2026-12-04T12:07:54.843514+00:00",
+     "odds": 1.81,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/mishka-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+     "published_at": "2026-12-04T12:23:00+00:00",
+     "observed_at": "2026-12-04T12:28:16.593933+00:00",
+     "odds": 1.81,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/vladimir-nosov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+     "published_at": "2026-12-04T12:24:00+00:00",
+     "observed_at": "2026-12-04T12:28:16.593933+00:00",
+     "odds": 1.81,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/sergei-davladov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+     "published_at": "2026-12-04T12:44:00+00:00",
+     "observed_at": "2026-12-04T12:49:13.096384+00:00",
+     "odds": 1.81,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/aleks-demidov-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+     "published_at": "2026-12-04T13:06:00+00:00",
+     "observed_at": "2026-12-04T13:09:13.216271+00:00",
+     "odds": 1.81,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/aleksandr-nevskii-10",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+     "published_at": "2026-12-04T13:46:00+00:00",
+     "observed_at": "2026-12-04T13:51:13.198186+00:00",
+     "odds": 1.81,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/artem-astaskov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+     "published_at": "2026-12-04T14:50:00+00:00",
+     "observed_at": "2026-12-04T14:53:13.193379+00:00",
+     "odds": 1.81,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/anastasiya-doc",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+     "published_at": "2026-12-04T15:17:00+00:00",
+     "observed_at": "2026-12-04T15:21:24.490128+00:00",
+     "odds": 1.76,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/mixail-gunin-3",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+     "published_at": "2026-12-04T15:39:00+00:00",
+     "observed_at": "2026-12-04T15:42:47.332332+00:00",
+     "odds": 1.76,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/dimon-grad",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+     "published_at": "2026-12-04T15:39:00+00:00",
+     "observed_at": "2026-12-04T15:42:47.332332+00:00",
+     "odds": 1.76,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/vyaceslav-zukovskii",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+     "published_at": "2026-12-04T16:48:00+00:00",
+     "observed_at": "2026-12-04T16:48:53.888026+00:00",
+     "odds": 1.76,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/sergey-sumarokov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+     "published_at": "2026-12-04T18:30:00+00:00",
+     "observed_at": "2026-12-04T18:37:23.518967+00:00",
+     "odds": 1.83,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/alex-el-nino",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+     "published_at": "2026-12-04T18:54:00+00:00",
+     "observed_at": "2026-12-04T18:57:36.755502+00:00",
+     "odds": 1.83,
+     "price_kind": "author_recorded"
+    }
+   ]
+  },
+  "bold": {},
+  "value": null,
+  "odds_src": "среднее по букмекерам",
+  "model_w": 0.0,
+  "learned_n": 1717,
+  "stavka_signal": {
+   "status": "baseline_better",
+   "weight": 0.0,
+   "authors": 50,
+   "votes": {
+    "A": 36.07190154765869,
+    "H": 2.963061205620196,
+    "D": 5.025466908148117,
+    "U25": 1.9564121856014305,
+    "O25": 4.006033079301627
+   },
+   "source": "https://stavka.tv",
+   "snapshot": "I1|401874984"
+  },
+  "research": {
+   "articles": [
+    {
+     "id": "98f1a261e321beacb623c4fa",
+     "kind": "context",
+     "provider": "metaratings",
+     "source": "https://metaratings.ru/prognozy/futbol/bolonya-roma-prognoz-na-match-serii-a-4-dekabrya-2026-goda/",
+     "sport": "football",
+     "div": "I1",
+     "event_id": "401874984",
+     "kickoff": "2026-12-04T19:45:00+00:00",
+     "published_at": "2026-12-03T17:35:04+00:00",
+     "observed_at": "2026-12-03T18:00:31.831289+00:00",
+     "tables": []
+    },
+    {
+     "id": "6821a44e28bb71b657616001",
+     "kind": "context",
+     "provider": "livesport",
+     "source": "https://www.livesport.ru/tips/football/2026/12/04/bologna-roma/",
+     "sport": "football",
+     "div": "I1",
+     "event_id": "401874984",
+     "kickoff": "2026-12-04T19:45:00+00:00",
+     "published_at": "2026-12-03T18:45:00+00:00",
+     "observed_at": "2026-12-03T19:02:40.430934+00:00",
+     "tables": [
+      [
+       [
+        "",
+        "Букмекер",
+        "1",
+        "x",
+        "2",
+        "Новым игрокам",
+        ""
+       ],
+       [
+        "",
+        "",
+        "4.58",
+        "4.08",
+        "1.70",
+        "Фрибет",
+        "30 000 ₽"
+       ],
+       [
+        "",
+        "",
+        "4.60",
+        "4.10",
+        "1.71",
+        "Фрибет всем",
+        "10 000 ₽"
+       ],
+       [
+        "",
+        "",
+        "4.10",
+        "3.85",
+        "1.85",
+        "Фрибет",
+        "1000 ₽"
+       ]
+      ]
+     ]
+    }
+   ],
+   "dossier": {
+    "observed_at": "2026-12-04T19:22:23.360373+00:00",
+    "kickoff": "2026-12-04T19:45:00+00:00",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401874984",
+    "status": "available",
+    "facts": {
+     "table": {
+      "112": {
+       "rank": "1",
+       "gp": "13",
+       "w": "11",
+       "d": "2",
+       "l": "0",
+       "gd": "+20",
+       "pts": "35",
+       "of": 20,
+       "raw": {
+        "GP": "13",
+        "L": "0",
+        "GD": "+20",
+        "P": "35",
+        "D": "2",
+        "W": "11",
+        "R": "1",
+        "Total": "11-2-0"
+       },
+       "group": "Italian Serie A Standings"
+      },
+      "104": {
+       "rank": "2",
+       "gp": "13",
+       "w": "10",
+       "d": "3",
+       "l": "0",
+       "gd": "+29",
+       "pts": "33",
+       "of": 20,
+       "raw": {
+        "GP": "13",
+        "L": "0",
+        "GD": "+29",
+        "P": "33",
+        "D": "3",
+        "W": "10",
+        "R": "2",
+        "Total": "10-3-0"
+       },
+       "group": "Italian Serie A Standings"
+      },
+      "110": {
+       "rank": "3",
+       "gp": "13",
+       "w": "10",
+       "d": "2",
+       "l": "1",
+       "gd": "+19",
+       "pts": "32",
+       "of": 20,
+       "raw": {
+        "GP": "13",
+        "L": "1",
+        "GD": "+19",
+        "P": "32",
+        "D": "2",
+        "W": "10",
+        "R": "3",
+        "Total": "10-2-1"
+       },
+       "group": "Italian Serie A Standings"
+      },
+      "103": {
+       "rank": "4",
+       "gp": "13",
+       "w": "9",
+       "d": "3",
+       "l": "1",
+       "gd": "+15",
+       "pts": "30",
+       "of": 20,
+       "raw": {
+        "GP": "13",
+        "L": "1",
+        "GD": "+15",
+        "P": "30",
+        "D": "3",
+        "W": "9",
+        "R": "4",
+        "Total": "9-3-1"
+       },
+       "group": "Italian Serie A Standings"
+      },
+      "2572": {
+       "rank": "5",
+       "gp": "13",
+       "w": "9",
+       "d": "2",
+       "l": "2",
+       "gd": "+13",
+       "pts": "29",
+       "of": 20,
+       "raw": {
+        "GP": "13",
+        "L": "2",
+        "GD": "+13",
+        "P": "29",
+        "D": "2",
+        "W": "9",
+        "R": "5",
+        "Total": "9-2-2"
+       },
+       "group": "Italian Serie A Standings"
+      },
+      "4057": {
+       "rank": "6",
+       "gp": "13",
+       "w": "7",
+       "d": "2",
+       "l": "4",
+       "gd": "+8",
+       "pts": "23",
+       "of": 20,
+       "raw": {
+        "GP": "13",
+        "L": "4",
+        "GD": "+8",
+        "P": "23",
+        "D": "2",
+        "W": "7",
+        "R": "6",
+        "Total": "7-2-4"
+       },
+       "group": "Italian Serie A Standings"
+      },
+      "111": {
+       "rank": "7",
+       "gp": "13",
+       "w": "6",
+       "d": "3",
+       "l": "4",
+       "gd": "+4",
+       "pts": "21",
+       "of": 20,
+       "raw": {
+        "GP": "13",
+        "L": "4",
+        "GD": "+4",
+        "P": "21",
+        "D": "3",
+        "W": "6",
+        "R": "7",
+        "Total": "6-3-4"
+       },
+       "group": "Italian Serie A Standings"
+      },
+      "114": {
+       "rank": "8",
+       "gp": "13",
+       "w": "5",
+       "d": "4",
+       "l": "4",
+       "gd": "+5",
+       "pts": "19",
+       "of": 20,
+       "raw": {
+        "GP": "13",
+        "L": "4",
+        "GD": "+5",
+        "P": "19",
+        "D": "4",
+        "W": "5",
+        "R": "8",
+        "Total": "5-4-4"
+       },
+       "group": "Italian Serie A Standings"
+      },
+      "107": {
+       "rank": "9",
+       "gp": "13",
+       "w": "5",
+       "d": "4",
+       "l": "4",
+       "gd": "+2",
+       "pts": "19",
+       "of": 20,
+       "raw": {
+        "GP": "13",
+        "L": "4",
+        "GD": "+2",
+        "P": "19",
+        "D": "4",
+        "W": "5",
+        "R": "9",
+        "Total": "5-4-4"
+       },
+       "group": "Italian Serie A Standings"
+      },
+      "105": {
+       "rank": "10",
+       "gp": "13",
+       "w": "5",
+       "d": "3",
+       "l": "5",
+       "gd": "-2",
+       "pts": "18",
+       "of": 20,
+       "raw": {
+        "GP": "13",
+        "L": "5",
+        "GD": "-2",
+        "P": "18",
+        "D": "3",
+        "W": "5",
+        "R": "10",
+        "Total": "5-3-5"
+       },
+       "group": "Italian Serie A Standings"
+      },
+      "3263": {
+       "rank": "11",
+       "gp": "13",
+       "w": "5",
+       "d": "1",
+       "l": "7",
+       "gd": "-7",
+       "pts": "16",
+       "of": 20,
+       "raw": {
+        "GP": "13",
+        "L": "7",
+        "GD": "-7",
+        "P": "16",
+        "D": "1",
+        "W": "5",
+        "R": "11",
+        "Total": "5-1-7"
+       },
+       "group": "Italian Serie A Standings"
+      },
+      "2925": {
+       "rank": "12",
+       "gp": "13",
+       "w": "5",
+       "d": "1",
+       "l": "7",
+       "gd": "-8",
+       "pts": "16",
+       "of": 20,
+       "raw": {
+        "GP": "13",
+        "L": "7",
+        "GD": "-8",
+        "P": "16",
+        "D": "1",
+        "W": "5",
+        "R": "12",
+        "Total": "5-1-7"
+       },
+       "group": "Italian Serie A Standings"
+      },
+      "239": {
+       "rank": "13",
+       "gp": "13",
+       "w": "4",
+       "d": "2",
+       "l": "7",
+       "gd": "-4",
+       "pts": "14",
+       "of": 20,
+       "raw": {
+        "GP": "13",
+        "L": "7",
+        "GD": "-4",
+        "P": "14",
+        "D": "2",
+        "W": "4",
+        "R": "13",
+        "Total": "4-2-7"
+       },
+       "group": "Italian Serie A Standings"
+      },
+      "4007": {
+       "rank": "14",
+       "gp": "13",
+       "w": "3",
+       "d": "1",
+       "l": "9",
+       "gd": "-9",
+       "pts": "10",
+       "of": 20,
+       "raw": {
+        "GP": "13",
+        "L": "9",
+        "GD": "-9",
+        "P": "10",
+        "D": "1",
+        "W": "3",
+        "R": "14",
+        "Total": "3-1-9"
+       },
+       "group": "Italian Serie A Standings"
+      },
+      "113": {
+       "rank": "15",
+       "gp": "13",
+       "w": "3",
+       "d": "1",
+       "l": "9",
+       "gd": "-14",
+       "pts": "10",
+       "of": 20,
+       "raw": {
+        "GP": "13",
+        "L": "9",
+        "GD": "-14",
+        "P": "10",
+        "D": "1",
+        "W": "3",
+        "R": "15",
+        "Total": "3-1-9"
+       },
+       "group": "Italian Serie A Standings"
+      },
+      "109": {
+       "rank": "16",
+       "gp": "13",
+       "w": "2",
+       "d": "3",
+       "l": "8",
+       "gd": "-12",
+       "pts": "9",
+       "of": 20,
+       "raw": {
+        "GP": "13",
+        "L": "8",
+        "GD": "-12",
+        "P": "9",
+        "D": "3",
+        "W": "2",
+        "R": "16",
+        "Total": "2-3-8"
+       },
+       "group": "Italian Serie A Standings"
+      },
+      "118": {
+       "rank": "17",
+       "gp": "13",
+       "w": "2",
+       "d": "3",
+       "l": "8",
+       "gd": "-12",
+       "pts": "9",
+       "of": 20,
+       "raw": {
+        "GP": "13",
+        "L": "8",
+        "GD": "-12",
+        "P": "9",
+        "D": "3",
+        "W": "2",
+        "R": "17",
+        "Total": "2-3-8"
+       },
+       "group": "Italian Serie A Standings"
+      },
+      "3997": {
+       "rank": "18",
+       "gp": "13",
+       "w": "2",
+       "d": "3",
+       "l": "8",
+       "gd": "-15",
+       "pts": "9",
+       "of": 20,
+       "raw": {
+        "GP": "13",
+        "L": "8",
+        "GD": "-15",
+        "P": "9",
+        "D": "3",
+        "W": "2",
+        "R": "18",
+        "Total": "2-3-8"
+       },
+       "group": "Italian Serie A Standings"
+      },
+      "115": {
+       "rank": "19",
+       "gp": "13",
+       "w": "2",
+       "d": "2",
+       "l": "9",
+       "gd": "-15",
+       "pts": "8",
+       "of": 20,
+       "raw": {
+        "GP": "13",
+        "L": "9",
+        "GD": "-15",
+        "P": "8",
+        "D": "2",
+        "W": "2",
+        "R": "19",
+        "Total": "2-2-9"
+       },
+       "group": "Italian Serie A Standings"
+      },
+      "17530": {
+       "rank": "20",
+       "gp": "13",
+       "w": "2",
+       "d": "1",
+       "l": "10",
+       "gd": "-17",
+       "pts": "7",
+       "of": 20,
+       "raw": {
+        "GP": "13",
+        "L": "10",
+        "GD": "-17",
+        "P": "7",
+        "D": "1",
+        "W": "2",
+        "R": "20",
+        "Total": "2-1-10"
+       },
+       "group": "Italian Serie A Standings"
+      }
+     },
+     "last5": {
+      "107": [
+       {
+        "res": "W",
+        "gf": 4,
+        "ga": 2,
+        "opp": "AC Milan",
+        "home": false,
+        "date": "2026-10-28"
+       },
+       {
+        "res": "W",
+        "gf": 2,
+        "ga": 1,
+        "opp": "Monza",
+        "home": true,
+        "date": "2026-10-31"
+       },
+       {
+        "res": "W",
+        "gf": 2,
+        "ga": 1,
+        "opp": "Parma",
+        "home": false,
+        "date": "2026-11-07"
+       },
+       {
+        "res": "D",
+        "gf": 1,
+        "ga": 1,
+        "opp": "Udinese",
+        "home": true,
+        "date": "2026-11-22"
+       },
+       {
+        "res": "D",
+        "gf": 0,
+        "ga": 0,
+        "opp": "Venezia",
+        "home": false,
+        "date": "2026-11-27"
+       }
+      ],
+      "104": [
+       {
+        "res": "L",
+        "gf": 2,
+        "ga": 3,
+        "opp": "Manchester United",
+        "home": false,
+        "date": "2026-11-03"
+       },
+       {
+        "res": "W",
+        "gf": 3,
+        "ga": 0,
+        "opp": "Sassuolo",
+        "home": true,
+        "date": "2026-11-07"
+       },
+       {
+        "res": "W",
+        "gf": 5,
+        "ga": 1,
+        "opp": "Parma",
+        "home": false,
+        "date": "2026-11-21"
+       },
+       {
+        "res": "D",
+        "gf": 2,
+        "ga": 2,
+        "opp": "Paris Saint-Germain",
+        "home": false,
+        "date": "2026-11-25"
+       },
+       {
+        "res": "W",
+        "gf": 4,
+        "ga": 0,
+        "opp": "Monza",
+        "home": true,
+        "date": "2026-11-29"
+       }
+      ]
+     },
+     "h2h": [
+      {
+       "date": "2026-04-25",
+       "home_id": "107",
+       "hs": "0",
+       "as": "2"
+      },
+      {
+       "date": "2026-03-19",
+       "home_id": "104",
+       "hs": "3",
+       "as": "4"
+      },
+      {
+       "date": "2026-03-12",
+       "home_id": "107",
+       "hs": "1",
+       "as": "1"
+      },
+      {
+       "date": "2025-08-23",
+       "home_id": "104",
+       "hs": "1",
+       "as": "0"
+      },
+      {
+       "date": "2025-01-12",
+       "home_id": "107",
+       "hs": "2",
+       "as": "2"
+      }
+     ],
+     "lineups": {
+      "107": {
+       "formation": "3-4-3",
+       "starters": [
+        "Lewis Ferguson",
+        "Nadir Zortea",
+        "Riccardo Orsolini",
+        "Lukasz Skorupski",
+        "Arthur Theate",
+        "Nicoló Casale",
+        "Jens Odgaard",
+        "Matteo Darmian",
+        "Tommaso Pobega",
+        "Nicolò Cambiaghi",
+        "Rahim Alhassane"
+       ]
+      },
+      "104": {
+       "formation": "3-4-2-1",
+       "starters": [
+        "Mile Svilar",
+        "Leonardo Balerdi",
+        "Konstantinos Koulierakis",
+        "Gianluca Mancini",
+        "Paulo Dybala",
+        "Marten de Roon",
+        "Rodrigo Mora",
+        "Bryan Cristante",
+        "Nahuel Molina",
+        "Wesley",
+        "Santiago Castro"
+       ]
+      }
+     },
+     "leaders": {
+      "107": [
+       [
+        "Goals",
+        "Federico Bernardeschi",
+        "Matches: 13, Goals: 3"
+       ],
+       [
+        "Assists",
+        "Juan Miranda",
+        "Matches: 10, Assists: 5"
+       ],
+       [
+        "Total Shots",
+        "Federico Bernardeschi",
+        "35"
+       ]
+      ],
+      "104": [
+       [
+        "Goals",
+        "Donyell Malen",
+        "Matches: 12, Goals: 13"
+       ],
+       [
+        "Assists",
+        "Wesley",
+        "Matches: 12, Assists: 5"
+       ],
+       [
+        "Total Shots",
+        "Donyell Malen",
+        "49"
+       ]
+      ]
+     },
+     "venue": "Renato Dall'Ara",
+     "city": "Bologna"
+    }
+   }
+  },
+  "extra": {
+   "corners": {
+    "home": 4.134588175846387,
+    "away": 6.132642748863064,
+    "total": 10.267230924709452,
+    "lines": {
+     "8.5": 0.6964531617996887,
+     "9.5": 0.5750261794037379,
+     "10.5": 0.4503542925287526
+    }
+   },
+   "cards": {
+    "total": 3.475,
+    "lines": {
+     "3.5": 0.45796318909420375,
+     "4.5": 0.2698433193438632,
+     "5.5": 0.13910000986737614
+    }
+   }
+  },
+  "msg_id": 11044,
+  "btn": 2
  },
  "401876378": {
   "status": "waiting_data",
@@ -21286,7 +22467,7 @@
   "sport": "football",
   "div": "F1",
   "reason": "no_qualified_real_market",
-  "retry_at": 1796412718.374361
+  "retry_at": 1796413382.098255
  },
  "401933818": {
   "status": "waiting_data",
@@ -21294,7 +22475,7 @@
   "sport": "football",
   "div": "FAC",
   "reason": "no_qualified_real_market",
-  "retry_at": 1796412718.374361
+  "retry_at": 1796413382.098255
  },
  "401880116": {
   "status": "waiting_data",
@@ -21302,7 +22483,7 @@
   "sport": "football",
   "div": "E1",
   "reason": "no_qualified_real_market",
-  "retry_at": 1796412718.374361
+  "retry_at": 1796413382.098255
  },
  "401882786": {
   "status": "waiting_data",
@@ -21310,7 +22491,7 @@
   "sport": "football",
   "div": "SP1",
   "reason": "edge_below_minimum",
-  "retry_at": 1796412718.374361
+  "retry_at": 1796413382.098255
  },
  "401885376": {
   "status": "waiting_data",

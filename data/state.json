@@ -1565,7 +1565,7 @@
  "value_day": "2026-12-04",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-04",
- "site_stamp": "1717|11043|2026-12-04 22|6|189cea4790145a06",
+ "site_stamp": "1717|11045|2026-12-04 22|6|be8870265cc93c07",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1736,7 +1736,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 11043,
+ "dz_last": 11045,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -3520,7 +3520,7 @@
   "quote_matches": 392
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-04T22:31:02.019419+03:00",
+  "last_poll": "2026-12-04T22:33:02.098255+03:00",
   "cursor": "660",
   "posts": [
    {
@@ -4438,7 +4438,7 @@
    "401876677": "in",
    "401876676": "in",
    "401875522": "in",
-   "401899511": "pre",
+   "401899511": "in",
    "401884718": "in",
    "401878515": "in",
    "401874984": "pre",
@@ -11865,7 +11865,7 @@
   },
   "tennis|WTA|186879": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-04T19:22:41.597531+00:00",
+   "checked_at": "2026-12-04T19:33:38.339425+00:00",
    "kickoff": "2026-12-04T22:40:00+03:00",
    "sport": "tennis",
    "id": "186879",
@@ -11924,15 +11924,16 @@
    "estimated": false
   },
   "football|I1|401874984": {
-   "reason": "edge_below_minimum",
-   "checked_at": "2026-12-04T19:22:29.814038+00:00",
+   "reason": "published",
+   "checked_at": "2026-12-04T19:33:31.974480+00:00",
    "kickoff": "2026-12-04T22:45:00+03:00",
    "sport": "football",
    "id": "401874984",
    "home": "Болонья",
    "away": "Рома",
-   "priced_markets": 5,
    "market": "П2",
+   "strategy": "external_trial",
+   "source_count": 36,
    "probability": 0.5385,
    "odds": 1.75,
    "edge": -0.05763,
@@ -11940,7 +11941,7 @@
   },
   "football|F1|401876378": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-04T19:22:31.063714+00:00",
+   "checked_at": "2026-12-04T19:33:33.398642+00:00",
    "kickoff": "2026-12-04T22:45:00+03:00",
    "sport": "football",
    "id": "401876378",
@@ -11955,7 +11956,7 @@
   },
   "football|FAC|401933818": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-04T19:22:32.311542+00:00",
+   "checked_at": "2026-12-04T19:33:34.850535+00:00",
    "kickoff": "2026-12-04T22:45:00+03:00",
    "sport": "football",
    "id": "401933818",
@@ -11963,14 +11964,14 @@
    "away": "Милтон Кинс Донс",
    "priced_markets": 6,
    "market": "Обе забьют — да",
-   "probability": 0.6185,
-   "odds": 1.5,
-   "edge": -0.07225,
+   "probability": 0.6144,
+   "odds": 1.51,
+   "edge": -0.07226,
    "estimated": true
   },
   "football|E1|401880116": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-04T19:22:33.561615+00:00",
+   "checked_at": "2026-12-04T19:33:36.131025+00:00",
    "kickoff": "2026-12-04T23:00:00+03:00",
    "sport": "football",
    "id": "401880116",
@@ -11985,7 +11986,7 @@
   },
   "football|SP1|401882786": {
    "reason": "edge_below_minimum",
-   "checked_at": "2026-12-04T19:22:34.807669+00:00",
+   "checked_at": "2026-12-04T19:33:37.418801+00:00",
    "kickoff": "2026-12-04T23:00:00+03:00",
    "sport": "football",
    "id": "401882786",
@@ -42445,6 +42446,355 @@
        "published_at": "2026-12-04T17:02:00+00:00",
        "observed_at": "2026-12-04T17:49:27.119855+00:00",
        "odds": 2.11,
+       "price_kind": "author_recorded"
+      }
+     ]
+    }
+   },
+   "football|I1|401874984": {
+    "status": "open",
+    "id": "401874984",
+    "sport": "football",
+    "div": "I1",
+    "kickoff": "2026-12-04T22:45:00+03:00",
+    "published_at": "2026-12-04T19:33:28.465536+00:00",
+    "msg_id": 11044,
+    "tip": {
+     "key": "A",
+     "label": "П2",
+     "p": 0.5385,
+     "odds": 1.75,
+     "est": false,
+     "stake": 0.5,
+     "strategy": "external_trial",
+     "selection_mode": "external_fallback",
+     "trial_expires_at": null,
+     "probability_origin": "baseline_model",
+     "model_edge": -0.05767,
+     "source_count": 36,
+     "source_refs": [
+      {
+       "author": "/predictors/holeim6",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+       "published_at": "2026-12-03T13:55:00+00:00",
+       "observed_at": "2026-12-03T13:59:24.339752+00:00",
+       "odds": 1.7,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/egor-ponomarev-5",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+       "published_at": "2026-12-03T16:40:00+00:00",
+       "observed_at": "2026-12-03T16:47:42.433298+00:00",
+       "odds": 1.7,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/anton-filin-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+       "published_at": "2026-12-03T20:33:00+00:00",
+       "observed_at": "2026-12-03T20:38:37.847474+00:00",
+       "odds": 1.7,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/mixail-tryncik",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+       "published_at": "2026-12-03T21:21:00+00:00",
+       "observed_at": "2026-12-03T21:21:39.495641+00:00",
+       "odds": 1.7,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/artem-kalinin-5",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+       "published_at": "2026-12-03T21:59:00+00:00",
+       "observed_at": "2026-12-03T22:03:14.994181+00:00",
+       "odds": 1.7,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksandr-lebed-8",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+       "published_at": "2026-12-03T22:24:00+00:00",
+       "observed_at": "2026-12-03T22:24:43.037289+00:00",
+       "odds": 1.7,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/someone",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+       "published_at": "2026-12-03T22:55:00+00:00",
+       "observed_at": "2026-12-03T23:06:39.940611+00:00",
+       "odds": 1.7,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/nas-nedogonyat",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+       "published_at": "2026-12-03T23:09:00+00:00",
+       "observed_at": "2026-12-03T23:26:40.924100+00:00",
+       "odds": 1.7,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/andrey-zakozhurnikov-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+       "published_at": "2026-12-03T23:39:00+00:00",
+       "observed_at": "2026-12-03T23:46:41.712996+00:00",
+       "odds": 1.7,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/maks-mel-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+       "published_at": "2026-12-04T01:39:00+00:00",
+       "observed_at": "2026-12-04T01:50:16.076269+00:00",
+       "odds": 1.7,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/katy-perk",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+       "published_at": "2026-12-04T02:21:00+00:00",
+       "observed_at": "2026-12-04T02:32:16.552548+00:00",
+       "odds": 1.7,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksandr-vanturin-7",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+       "published_at": "2026-12-04T03:22:00+00:00",
+       "observed_at": "2026-12-04T03:36:16.893940+00:00",
+       "odds": 1.7,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/bigben621",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+       "published_at": "2026-12-04T04:08:00+00:00",
+       "observed_at": "2026-12-04T04:18:16.942000+00:00",
+       "odds": 1.7,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/igor-miskin",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+       "published_at": "2026-12-04T05:57:00+00:00",
+       "observed_at": "2026-12-04T05:59:25.535020+00:00",
+       "odds": 1.75,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/maguk55",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+       "published_at": "2026-12-04T06:37:00+00:00",
+       "observed_at": "2026-12-04T06:41:25.036197+00:00",
+       "odds": 1.75,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/tesen-ehmedov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+       "published_at": "2026-12-04T08:40:00+00:00",
+       "observed_at": "2026-12-04T08:47:11.163747+00:00",
+       "odds": 1.81,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/vitaliy-belov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+       "published_at": "2026-12-04T10:12:00+00:00",
+       "observed_at": "2026-12-04T10:16:44.330338+00:00",
+       "odds": 1.81,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/bolse-cem-rynok",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+       "published_at": "2026-12-04T10:12:00+00:00",
+       "observed_at": "2026-12-04T10:16:44.330338+00:00",
+       "odds": 1.81,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/den-koze",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+       "published_at": "2026-12-04T10:33:00+00:00",
+       "observed_at": "2026-12-04T10:38:12.962143+00:00",
+       "odds": 1.81,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/iastrebov-artem",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+       "published_at": "2026-12-04T11:04:00+00:00",
+       "observed_at": "2026-12-04T11:05:39.931258+00:00",
+       "odds": 1.81,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/podkat-spensa",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+       "published_at": "2026-12-04T11:16:00+00:00",
+       "observed_at": "2026-12-04T11:26:21.776528+00:00",
+       "odds": 1.81,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/sergei-lapsin",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+       "published_at": "2026-12-04T11:41:00+00:00",
+       "observed_at": "2026-12-04T11:47:17.015654+00:00",
+       "odds": 1.81,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/andrei-andreev-90",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+       "published_at": "2026-12-04T12:02:00+00:00",
+       "observed_at": "2026-12-04T12:07:54.843514+00:00",
+       "odds": 1.81,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/roman-tretyakov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+       "published_at": "2026-12-04T12:02:00+00:00",
+       "observed_at": "2026-12-04T12:07:54.843514+00:00",
+       "odds": 1.81,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/mishka-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+       "published_at": "2026-12-04T12:23:00+00:00",
+       "observed_at": "2026-12-04T12:28:16.593933+00:00",
+       "odds": 1.81,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/vladimir-nosov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+       "published_at": "2026-12-04T12:24:00+00:00",
+       "observed_at": "2026-12-04T12:28:16.593933+00:00",
+       "odds": 1.81,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/sergei-davladov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+       "published_at": "2026-12-04T12:44:00+00:00",
+       "observed_at": "2026-12-04T12:49:13.096384+00:00",
+       "odds": 1.81,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleks-demidov-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+       "published_at": "2026-12-04T13:06:00+00:00",
+       "observed_at": "2026-12-04T13:09:13.216271+00:00",
+       "odds": 1.81,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksandr-nevskii-10",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+       "published_at": "2026-12-04T13:46:00+00:00",
+       "observed_at": "2026-12-04T13:51:13.198186+00:00",
+       "odds": 1.81,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/artem-astaskov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+       "published_at": "2026-12-04T14:50:00+00:00",
+       "observed_at": "2026-12-04T14:53:13.193379+00:00",
+       "odds": 1.81,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/anastasiya-doc",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+       "published_at": "2026-12-04T15:17:00+00:00",
+       "observed_at": "2026-12-04T15:21:24.490128+00:00",
+       "odds": 1.76,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/mixail-gunin-3",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+       "published_at": "2026-12-04T15:39:00+00:00",
+       "observed_at": "2026-12-04T15:42:47.332332+00:00",
+       "odds": 1.76,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/dimon-grad",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+       "published_at": "2026-12-04T15:39:00+00:00",
+       "observed_at": "2026-12-04T15:42:47.332332+00:00",
+       "odds": 1.76,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/vyaceslav-zukovskii",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+       "published_at": "2026-12-04T16:48:00+00:00",
+       "observed_at": "2026-12-04T16:48:53.888026+00:00",
+       "odds": 1.76,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/sergey-sumarokov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+       "published_at": "2026-12-04T18:30:00+00:00",
+       "observed_at": "2026-12-04T18:37:23.518967+00:00",
+       "odds": 1.83,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/alex-el-nino",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/04-12-2026-bologna-roma",
+       "published_at": "2026-12-04T18:54:00+00:00",
+       "observed_at": "2026-12-04T18:57:36.755502+00:00",
+       "odds": 1.83,
        "price_kind": "author_recorded"
       }
      ]
