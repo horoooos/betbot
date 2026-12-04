@@ -508,7 +508,7 @@
   "apex-posle-pobedy-nad-navi-dazhe-kogda-ya-sosu-oni-ne-mogut-nas-obygrat",
   "https://www.sport-express.ru/football/rfpl/news/shamil-gazizov-podelilsya-ozhidaniyami-ot-matcha-mahachkalinskogo-dinamo-s-krylyami-sovetov-v-rpl-2482339/"
  ],
- "news_i": 5,
+ "news_i": 2,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1563,7 +1563,7 @@
  "value_day": "2026-12-04",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-04",
- "site_stamp": "1712|11007|2026-12-04 18|6|95f9661c55ba635b",
+ "site_stamp": "1712|11008|2026-12-04 18|6|95f9661c55ba635b",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1706,7 +1706,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-04T18:11:14.688894+03:00",
+ "news_next": "2026-12-04T18:13:14.953914+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -1738,7 +1738,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 11007,
+ "dz_last": 11008,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -2079,14 +2079,14 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 11001,
- "vk_story_err": "VK stories: сервер не вернул upload_result",
+ "vk_story_last": 11002,
+ "vk_story_err": null,
  "push_weekly": "2026-49",
- "vk_story_at": 1796391245.8259206,
- "vk_story_url": "https://vk.com/story-228963529_456239285",
+ "vk_story_at": 1796397134.4448445,
+ "vk_story_url": "https://vk.com/story-228963529_456239286",
  "vk_story_day": {
   "date": "2026-12-04",
-  "count": 6
+  "count": 7
  },
  "vk_legacy_pending": [
   {
@@ -3516,7 +3516,7 @@
   "quote_matches": 391
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-04T18:09:14.688894+03:00",
+  "last_poll": "2026-12-04T18:11:14.953914+03:00",
   "cursor": "657",
   "posts": [
    {
@@ -4378,12 +4378,12 @@
    "186909": "post",
    "186908": "post",
    "186905": "post",
-   "186901": "pre",
+   "186901": "in",
    "186918": "pre",
    "186919": "pre",
    "186920": "pre",
    "186881": "pre",
-   "186915": "pre",
+   "186915": "in",
    "186916": "pre",
    "186917": "pre",
    "401892843": "post",
@@ -94586,67 +94586,116 @@
   "usage_day": "2026-12-04",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 205,
-    "tokens": 150794,
-    "rate_limited": 85
+    "requests": 207,
+    "tokens": 152301,
+    "rate_limited": 86
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 177,
-    "tokens": 155526,
-    "rate_limited": 71
+    "requests": 182,
+    "tokens": 157321,
+    "rate_limited": 75
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 147,
+    "requests": 154,
     "tokens": 2341,
-    "rate_limited": 145
+    "rate_limited": 152
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 158,
+    "requests": 165,
     "tokens": 95060,
-    "rate_limited": 127
+    "rate_limited": 134
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 274,
-    "tokens": 463188,
+    "requests": 286,
+    "tokens": 483555,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
     "status": 429
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1513
+    "tokens": 1887
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1126
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1868
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1947
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1980
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1151
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1871
    }
   ],
   "checks": [
-   {
-    "id": "smozhet-li-spirit-pobedit-fut-esports-i-proiti-v-plei-off-pgl-major-singapore",
-    "at": "2026-12-04T10:41:28.764493+00:00",
-    "status": "no_valid_draft",
-    "title": "Сможет ли Spirit победить FUT Esports и пройти в плей-офф PGL Major Singapore 2026?"
-   },
-   {
-    "id": "eksperty-team-spirit-favorit-v-matche-protiv-navi-na-dreamleague-s30",
-    "at": "2026-12-04T10:42:49.823751+00:00",
-    "status": "body_too_thin",
-    "title": "Эксперты: Team Spirit — фаворит в матче против NAVI на DreamLeague S30",
-    "review_reason": "Материал слишком сухой: нужны минимум 3 разных содержательных абзаца и 550 знаков. Используй детали и контекст исходников без выдумок и повторов.",
-    "scores": null
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/shamil-gazizov-podelilsya-ozhidaniyami-ot-matcha-mahachkalinskogo-dinamo-s-krylyami-sovetov-v-rpl-2482339/",
-    "at": "2026-12-04T10:44:30.269324+00:00",
-    "status": "body_too_thin",
-    "title": "Газизов — об игре махачкалинского «Динамо» с «Крыльями»: «Чемоданного настроения нет — нам нужны очки»",
-    "review_reason": "Материал слишком сухой: нужны минимум 3 разных содержательных абзаца и 550 знаков. Используй детали и контекст исходников без выдумок и повторов.",
-    "scores": null
-   },
    {
     "id": "ropz-o-vitality-zabavno-chto-mozhno-provesti-uzhasnyi-sezon-vyigrat-meidzhor-i",
     "at": "2026-12-04T10:46:07.980167+00:00",
@@ -95158,14 +95207,31 @@
     "at": "2026-12-04T15:08:22.120955+00:00",
     "status": "no_valid_draft",
     "title": "Zorte после победы над Astralis на мейджоре: «Самый опасный хищник — это загнанный в угол»"
+   },
+   {
+    "id": "fut-esports-proshla-v-plei-off-pgl-major-singapore-2026-posle-pobedy-nad-team",
+    "at": "2026-12-04T15:12:42.050488+00:00",
+    "status": "no_valid_draft",
+    "title": "FUT Esports прошла в плей-офф PGL Major Singapore 2026 после победы над Team Spirit"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/kuzmichev-v-lyubom-sezone-zenit-favorit-v-borbe-za-chempionstvo-2482458/",
+    "at": "2026-12-04T15:16:32.213107+00:00",
+    "status": "editor_rejected",
+    "title": "Кузьмичев: «В любом сезоне «Зенит» — фаворит в борьбе за чемпионство»",
+    "review_reason": "Неверно выбраны подтверждения чисел для абзацев: [\"2\"]",
+    "scores": null
+   },
+   {
+    "id": "karrigan-posle-porazheniya-ot-nip-na-meidzhore-my-snova-zagnany-v-ugol",
+    "at": "2026-12-04T15:21:11.560045+00:00",
+    "status": "editor_rejected",
+    "title": "Karrigan после поражения от NIP на мейджоре: «Мы снова загнаны в угол»",
+    "review_reason": "Неверно выбраны подтверждения чисел для абзацев: [\"0:2\", \"6:13\", \"7:13\"]",
+    "scores": null
    }
   ],
   "deferred": {
-   "566b9ededfbb4ebb3e75": "2026-12-04T18:11:13.457109+03:00",
-   "94d70383bbf576df30b1": "2026-12-04T18:11:13.457109+03:00",
-   "718784105695ea881d3d": "2026-12-04T18:11:13.457109+03:00",
-   "b74fdaf8f8e20ea885c4": "2026-12-04T18:11:13.457109+03:00",
-   "5af7f500899f100b3eb7": "2026-12-04T18:11:13.457109+03:00",
    "31475ff165a0cc4cf7b4": "2026-12-04T18:15:13.462919+03:00",
    "ca77fcc31624b8f078b1": "2026-12-04T18:15:13.462919+03:00",
    "07f1bf574711893fa378": "2026-12-04T18:15:13.462919+03:00",
@@ -95176,7 +95242,6 @@
    "01f4c87ce772c5e12907": "2026-12-04T18:19:13.018205+03:00",
    "9e40b7cca26369c49054": "2026-12-04T18:19:13.018205+03:00",
    "b0f91431716a11babd4f": "2026-12-04T18:19:13.018205+03:00",
-   "c3e227088e067919970c": "2026-12-04T18:11:14.015949+03:00",
    "90a911aea5165a03b42e": "2026-12-04T18:21:14.015949+03:00",
    "67e12894c4e3bdfda640": "2026-12-04T18:21:14.015949+03:00",
    "956b54dc8cc1280d283a": "2026-12-04T18:21:14.015949+03:00",
@@ -95197,7 +95262,12 @@
    "55501ddd6b661d43336f": "2026-12-04T18:29:14.688894+03:00",
    "706f47b4a0d2d8240c84": "2026-12-04T18:29:14.688894+03:00",
    "7ce1922af6b4803c0d01": "2026-12-04T18:29:14.688894+03:00",
-   "b0da254130ca404f557d": "2026-12-04T18:29:14.688894+03:00"
+   "b0da254130ca404f557d": "2026-12-04T18:29:14.688894+03:00",
+   "566b9ededfbb4ebb3e75": "2026-12-04T18:31:14.953914+03:00",
+   "94d70383bbf576df30b1": "2026-12-04T18:31:14.953914+03:00",
+   "c3e227088e067919970c": "2026-12-04T18:21:14.953914+03:00",
+   "67bd1ad5dd7366f09682": "2026-12-04T18:31:14.953914+03:00",
+   "d4e53beaf91b55407fb1": "2026-12-04T18:31:14.953914+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
@@ -95273,6 +95343,5 @@
   "home": "Алавес",
   "away": "Эспаньол",
   "kickoff": "2026-12-04T23:00:00+03:00"
- },
- "vk_story_retry_at": 1796397003.3033361
+ }
 }
