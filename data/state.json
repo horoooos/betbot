@@ -1712,7 +1712,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-04T15:09:54.843514+03:00",
+ "news_next": "2026-12-04T15:20:14.553664+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3514,7 +3514,7 @@
   "quote_matches": 387
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-04T15:07:54.843514+03:00",
+  "last_poll": "2026-12-04T15:18:14.553664+03:00",
   "cursor": "653",
   "posts": [
    {
@@ -11916,7 +11916,7 @@
   },
   "esports|CS2|1817158": {
    "reason": "no_real_odds",
-   "checked_at": "2026-12-04T11:59:33.857275+00:00",
+   "checked_at": "2026-12-04T12:12:00.326960+00:00",
    "kickoff": "2026-12-04T15:30:00+03:00",
    "sport": "esports",
    "id": "1817158",
@@ -11931,7 +11931,7 @@
   },
   "tennis|WTA|186877": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-04T11:59:31.579342+00:00",
+   "checked_at": "2026-12-04T12:11:58.088994+00:00",
    "kickoff": "2026-12-04T15:30:00+03:00",
    "sport": "tennis",
    "id": "186877",
@@ -11978,7 +11978,7 @@
   },
   "esports|CS2|1817164": {
    "reason": "no_real_odds",
-   "checked_at": "2026-12-04T11:59:36.199425+00:00",
+   "checked_at": "2026-12-04T12:12:02.505084+00:00",
    "kickoff": "2026-12-04T16:00:00+03:00",
    "sport": "esports",
    "id": "1817164",
@@ -93746,36 +93746,43 @@
   "usage_day": "2026-12-04",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 177,
+    "requests": 181,
     "tokens": 127281,
-    "rate_limited": 75
+    "rate_limited": 79
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 155,
-    "tokens": 132116,
-    "rate_limited": 64
+    "requests": 159,
+    "tokens": 133690,
+    "rate_limited": 67
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 129,
+    "requests": 137,
     "tokens": 2341,
-    "rate_limited": 127
+    "rate_limited": 135
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 140,
+    "requests": 148,
     "tokens": 95060,
-    "rate_limited": 109
+    "rate_limited": 117
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 238,
-    "tokens": 400179,
+    "requests": 257,
+    "tokens": 427168,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 429
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1686
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 760
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -93791,78 +93798,10 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1606
+    "tokens": 1753
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/kamancev-rasskazal-o-razrabotke-novoy-sistemy-premirovaniya-futbolnyh-arbitrov-2482303/",
-    "at": "2026-12-04T09:29:09.008125+00:00",
-    "status": "body_too_thin",
-    "title": "Каманцев рассказал о разработке новой системы премирования футбольных арбитров",
-    "review_reason": "Материал слишком сухой: нужны минимум 3 разных содержательных абзаца и 550 знаков. Используй детали и контекст исходников без выдумок и повторов.",
-    "scores": null
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/trener-krasnodara-musaev-byla-by-moya-volya-ya-by-ni-na-odnu-press-konferenciyu-ne-prihodil-2482292/",
-    "at": "2026-12-04T09:31:12.315756+00:00",
-    "status": "body_too_thin",
-    "title": "Тренер «Краснодара» Мусаев: «Была бы моя воля, я бы ни на одну пресс-конференцию не приходил»",
-    "review_reason": "Материал слишком сухой: нужны минимум 3 разных содержательных абзаца и 550 знаков. Используй детали и контекст исходников без выдумок и повторов.",
-    "scores": null
-   },
-   {
-    "id": "pochemu-kapsuly-so-stikerami-v-cs2-nikogda-ne-vernut-sya-i-kak-yeto-povliyayet",
-    "at": "2026-12-04T09:38:21.061399+00:00",
-    "status": "body_too_thin",
-    "title": "Почему капсулы со стикерами в CS2 никогда не вернутся и как это повлияет на сцену?",
-    "review_reason": "Материал слишком сухой: нужны минимум 3 разных содержательных абзаца и 550 знаков. Используй детали и контекст исходников без выдумок и повторов.",
-    "scores": null
-   },
-   {
-    "id": "m0nesy-sygral-khudshuyu-kartu-na-meidzhore-v-svoyei-karere",
-    "at": "2026-12-04T09:40:37.113969+00:00",
-    "status": "paragraph_number_mismatch",
-    "title": "M0NESY сыграл худшую карту на мейджоре в своей карьере",
-    "review_reason": "",
-    "scores": null
-   },
-   {
-    "id": "team-falcons-poterpela-porazheniye-ot-ninjas-in-pyjamas-na-pgl-major-singapore",
-    "at": "2026-12-04T09:42:07.125163+00:00",
-    "status": "no_valid_draft",
-    "title": "Team Falcons потерпела поражение от Ninjas in Pyjamas на PGL Major Singapore 2026"
-   },
-   {
-    "id": "smozhet-li-spirit-pobedit-fut-esports-i-proiti-v-plei-off-pgl-major-singapore",
-    "at": "2026-12-04T09:42:17.124886+00:00",
-    "status": "no_valid_draft",
-    "title": "Сможет ли Spirit победить FUT Esports и пройти в плей-офф PGL Major Singapore 2026?"
-   },
-   {
-    "id": "hally-o-podgotovke-k-meidzhoru-my-mnogo-rabotali-nad-mappulom-nad",
-    "at": "2026-12-04T09:45:43.194127+00:00",
-    "status": "paragraph_number_mismatch",
-    "title": "Hally о подготовке к мейджору: «Мы много работали над маппулом, над взаимопониманием»",
-    "review_reason": "",
-    "scores": null
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/kamancev-obyasnil-neobhodimost-privlecheniya-inostrannyh-specialistov-v-rossiyskoe-sudeystvo-2482308/",
-    "at": "2026-12-04T09:50:52.748346+00:00",
-    "status": "body_too_thin",
-    "title": "Каманцев объяснил необходимость привлечения иностранных специалистов в российское судейство",
-    "review_reason": "Материал слишком сухой: нужны минимум 3 разных содержательных абзаца и 550 знаков. Используй детали и контекст исходников без выдумок и повторов.",
-    "scores": null
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/kamancev-rasskazal-o-razrabotke-novoy-sistemy-premirovaniya-futbolnyh-arbitrov-2482303/",
-    "at": "2026-12-04T09:53:01.719621+00:00",
-    "status": "repeated_paragraphs",
-    "title": "Каманцев рассказал о разработке новой системы премирования футбольных арбитров",
-    "review_reason": "Материал слишком сухой: нужны минимум 3 разных содержательных абзаца и 550 знаков. Используй детали и контекст исходников без выдумок и повторов.",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/kamancev-rasskazal-o-sozdanii-vserossiyskoy-federacii-sudey-2482295/",
     "at": "2026-12-04T09:54:42.140993+00:00",
@@ -94350,26 +94289,89 @@
     "at": "2026-12-04T12:11:32.736252+00:00",
     "status": "no_valid_draft",
     "title": "Team Vitality обыграла Natus Vincere на PGL Major Singapore 2026"
+   },
+   {
+    "id": "team-falcons-poterpela-porazheniye-ot-ninjas-in-pyjamas-na-pgl-major-singapore",
+    "at": "2026-12-04T12:12:51.165376+00:00",
+    "status": "no_valid_draft",
+    "title": "Team Falcons потерпела поражение от Ninjas in Pyjamas на PGL Major Singapore 2026"
+   },
+   {
+    "id": "m0nesy-sygral-khudshuyu-kartu-na-meidzhore-v-svoyei-karere",
+    "at": "2026-12-04T12:13:57.462280+00:00",
+    "status": "no_valid_draft",
+    "title": "M0NESY сыграл худшую карту на мейджоре в своей карьере"
+   },
+   {
+    "id": "hally-o-podgotovke-k-meidzhoru-my-mnogo-rabotali-nad-mappulom-nad",
+    "at": "2026-12-04T12:15:21.989210+00:00",
+    "status": "photo_unavailable",
+    "title": "Hally о подготовке к мейджору: «Мы много работали над маппулом, над взаимопониманием»"
+   },
+   {
+    "id": "smozhet-li-spirit-pobedit-fut-esports-i-proiti-v-plei-off-pgl-major-singapore",
+    "at": "2026-12-04T12:16:14.711810+00:00",
+    "status": "no_valid_draft",
+    "title": "Сможет ли Spirit победить FUT Esports и пройти в плей-офф PGL Major Singapore 2026?"
+   },
+   {
+    "id": "ropz-o-vitality-zabavno-chto-mozhno-provesti-uzhasnyi-sezon-vyigrat-meidzhor-i",
+    "at": "2026-12-04T12:16:45.536265+00:00",
+    "status": "no_valid_draft",
+    "title": "Ropz о Vitality: «Забавно, что можно провести ужасный сезон, выиграть мейджор — и всё остальное уже не имеет значения»"
+   },
+   {
+    "id": "pimp-pro-nip-na-meidzhore-komanda-pokazyvayet-chertovski-krepkuyu-igru",
+    "at": "2026-12-04T12:18:11.545540+00:00",
+    "status": "body_too_thin",
+    "title": "Pimp про NIP на мейджоре: «Команда показывает чертовски крепкую игру!»",
+    "review_reason": "Материал слишком сухой: нужны минимум 3 разных содержательных абзаца и 550 знаков. Используй детали и контекст исходников без выдумок и повторов.",
+    "scores": null
+   },
+   {
+    "id": "apex-posle-pobedy-nad-navi-dazhe-kogda-ya-sosu-oni-ne-mogut-nas-obygrat",
+    "at": "2026-12-04T12:20:05.730196+00:00",
+    "status": "body_too_thin",
+    "title": "ApEX после победы над NAVI: «Даже когда я сосу, они не могут нас обыграть»",
+    "review_reason": "Материал слишком сухой: нужны минимум 3 разных содержательных абзаца и 550 знаков. Используй детали и контекст исходников без выдумок и повторов.",
+    "scores": null
+   },
+   {
+    "id": "team-vitality-obygrala-natus-vincere-na-pgl-major-singapore-2026",
+    "at": "2026-12-04T12:20:31.965116+00:00",
+    "status": "no_valid_draft",
+    "title": "Team Vitality обыграла Natus Vincere на PGL Major Singapore 2026"
+   },
+   {
+    "id": "eksperty-team-spirit-favorit-v-matche-protiv-navi-na-dreamleague-s30",
+    "at": "2026-12-04T12:21:35.685679+00:00",
+    "status": "body_too_thin",
+    "title": "Эксперты: Team Spirit — фаворит в матче против NAVI на DreamLeague S30",
+    "review_reason": "Материал слишком сухой: нужны минимум 3 разных содержательных абзаца и 550 знаков. Используй детали и контекст исходников без выдумок и повторов.",
+    "scores": null
    }
   ],
   "deferred": {
-   "4a8003187b9b8d26373d": "2026-12-04T15:15:12.199256+03:00",
-   "ed10602eb854f216fcf0": "2026-12-04T15:15:12.199256+03:00",
-   "c0b72da0a1bf8d23f183": "2026-12-04T15:09:13.184733+03:00",
    "0f2fcffc9d7150622aca": "2026-12-04T15:19:13.184733+03:00",
    "332f5dea971abaa6dedc": "2026-12-04T15:19:13.184733+03:00",
    "e0df183e5224068a6f78": "2026-12-04T15:19:13.184733+03:00",
    "299826a4ff99d54f72aa": "2026-12-04T15:19:13.184733+03:00",
    "a69acd35fff0cfeef9ef": "2026-12-04T15:19:13.184733+03:00",
-   "c0b57354220628b0d698": "2026-12-04T15:15:14.133808+03:00",
    "1f73daffc7d5e8863c00": "2026-12-04T15:25:14.133808+03:00",
-   "8e15c29a07a93ba55c84": "2026-12-04T15:15:14.133808+03:00",
    "b0da254130ca404f557d": "2026-12-04T15:27:54.843514+03:00",
    "ead707d22a1532e63558": "2026-12-04T15:27:54.843514+03:00",
-   "3d6fff9c31f31b25930b": "2026-12-04T15:17:54.843514+03:00",
    "d4e53beaf91b55407fb1": "2026-12-04T15:27:54.843514+03:00",
    "83485c6ec0532b05d5ac": "2026-12-04T15:27:54.843514+03:00",
-   "241e99e001e4eb922375": "2026-12-04T15:17:54.843514+03:00"
+   "c0b72da0a1bf8d23f183": "2026-12-04T15:21:39.487470+03:00",
+   "ed65696bf56020ad56e2": "2026-12-04T15:21:39.487470+03:00",
+   "0f32662f734946e864da": "2026-12-04T15:31:39.487470+03:00",
+   "c0b57354220628b0d698": "2026-12-04T15:25:30.265402+03:00",
+   "8e15c29a07a93ba55c84": "2026-12-04T15:25:30.265402+03:00",
+   "4a8003187b9b8d26373d": "2026-12-04T15:35:30.265402+03:00",
+   "01f4c87ce772c5e12907": "2026-12-04T15:38:14.553664+03:00",
+   "3d6fff9c31f31b25930b": "2026-12-04T15:38:14.553664+03:00",
+   "241e99e001e4eb922375": "2026-12-04T15:28:14.553664+03:00",
+   "ed10602eb854f216fcf0": "2026-12-04T15:38:14.553664+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",

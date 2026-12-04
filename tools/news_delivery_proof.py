@@ -6,7 +6,13 @@ import pandas as pd
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from betbot import news,news_photos,newsroom,dzen
 OUT=Path('work/news-delivery-proof');OUT.mkdir(parents=True,exist_ok=True)
-report={'public_posts_sent':0,'at':pd.Timestamp.now(tz='UTC').isoformat(),'attempts':[]}
+report={'responses':[],'public_posts_sent':0,'at':pd.Timestamp.now(tz='UTC').isoformat(),'attempts':[]}
+original_ask=news._ask
+def traced_ask(messages):
+ result,strong=original_ask(messages)
+ report['responses'].append({'role':messages[0]['content'][:60],'answer':result})
+ return result,strong
+news._ask=traced_ask
 try:
  deadline=time.monotonic()+1000
  pool=news._items('football',deadline=deadline)

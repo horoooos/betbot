@@ -49,3 +49,21 @@ class EvidenceFeedbackTests(unittest.TestCase):
   answer={'approved':True,'risks':[],'headline':['S1.0'],'paragraphs':[{'index':0,'evidence':['S1.1']}]}
   result=newsroom.review(draft,[source],lambda _: (answer,True))
   self.assertEqual(result['reason'],'paragraph_number_mismatch');self.assertIn('2:1',result['review']['reason']);self.assertIn('index',result['review']['reason'])
+
+
+class RichCpuWriterTests(unittest.TestCase):
+ def test_reserve_schema_requires_a_full_body_or_explicit_rejection(self):
+  from betbot.local_writer import draft_schema
+  schema=draft_schema([{'role':'system','content':news.PROMPT}])
+  self.assertEqual(schema['anyOf'][0]['properties']['ready']['enum'],[False])
+  body=schema['anyOf'][1]['properties']['paragraphs']
+  self.assertEqual(body['minItems'],4);self.assertGreaterEqual(body['items']['minLength']*body['minItems'],550)
+ def test_copy_editor_cannot_merge_all_paragraphs_into_one_block(self):
+  parts=['Команда сообщила о решении руководства после обсуждения итогов выступления и условий подготовки к следующему сезону.',
+   'Тренер рассказал о работе молодых футболистов на занятиях и назвал главные задачи на время подготовки.',
+   'Игроки проведут восстановительные занятия на своей базе после сложной игры и затем вернутся к общей программе тренировок.',
+   'Следующая встреча пройдёт на домашнем стадионе, где команда продолжит борьбу за выход в следующий этап соревнований.']
+  parts=[p+' '+p for p in parts];draft={'title':'Команда сообщила о планах на следующий матч','text':'\n\n'.join(parts),'sport':'football'}
+  answer={'ready':True,'title':draft['title'],'text':' '.join(parts)}
+  result=newsroom.copyedit(draft,lambda _: (answer,True))
+  self.assertGreaterEqual(len(result['text'].split('\n\n')),4)
