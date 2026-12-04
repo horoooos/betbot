@@ -35,6 +35,13 @@ class PhotoPoolTests(unittest.TestCase):
   with patch.object(ph.photos,'_commons_search',return_value=rows):pool=next(ph.equipment_pools('football'))
   self.assertEqual([p['title'] for p in pool],['soccer ball'])
 
+class EquipmentSubjectTests(unittest.TestCase):
+ photo=PhotoPoolTests.photo
+ def test_table_tennis_and_description_only_matches_are_not_tennis_equipment(self):
+  rows=[self.photo('table tennis balls'),self.photo('tennis balls'),{**self.photo('Garriott Juggling'),'description':'tennis balls'}]
+  with patch.object(ph.photos,'_commons_search',return_value=rows):pool=next(ph.equipment_pools('tennis'))
+  self.assertEqual([p['title'] for p in pool],['tennis balls'])
+
 class EvidenceFeedbackTests(unittest.TestCase):
  def test_wrong_number_anchor_reports_missing_number_and_paragraph(self):
   source={'id':'S1','title':'Матч команды завершился победой','text':'Команда выиграла важный матч. Итоговый счёт встречи составил 2:1.'}

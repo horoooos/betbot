@@ -38,6 +38,8 @@ def verify(data,entity,sport,role=""):
           'a screenshot with text or an advertisement','a cartoon illustration','a landscape without people']
   if role in ('club_venue_illustration','archive_club_illustration','neutral_sport_equipment'):
    labels.append('a close-up portrait of a single person')
+  if role=='neutral_sport_equipment':
+   labels.extend(['a person posing with sports equipment','a group of people playing sports','a table tennis or ping pong ball','a juggler'])
   encoded=tokenizer.encode_batch(labels)
   ids=np.array([v.ids for v in encoded],dtype=np.int64);mask=np.array([v.attention_mask for v in encoded],dtype=np.int64)
   feeds={v.name:ids if v.name=='input_ids' else mask for v in text.get_inputs()}
@@ -50,7 +52,7 @@ def verify(data,entity,sport,role=""):
   embedding=vision.run(None,{'pixel_values':pixels.transpose(2,0,1)[None].astype(np.float32)})[0]
   embedding=embedding/np.linalg.norm(embedding,axis=-1,keepdims=True)
   vectors=vectors/np.linalg.norm(vectors,axis=-1,keepdims=True)
-  scores=(embedding@vectors.T)[0];positive=float(max(scores[:2]));negative=float(max(scores[2:]))
+  scores=(embedding@vectors.T)[0];positive=float(scores[0] if role=='neutral_sport_equipment' else max(scores[:2]));negative=float(max(scores[2:]))
   # This is a conservative topic filter, not face recognition or a calibrated truth probability.
   margin=.035 if role in ('club_venue_illustration','archive_club_illustration','neutral_sport_equipment') else 0
   return {'passed':positive>=.18 and positive-negative>margin,'subject_similarity':round(float(scores[0]),4),'sport_similarity':round(float(scores[1]),4),'negative_similarity':round(negative,4),'model_revision':REV}
