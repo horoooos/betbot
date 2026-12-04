@@ -1712,7 +1712,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-04T13:16:44.108998+03:00",
+ "news_next": "2026-12-04T13:18:44.330338+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3492,29 +3492,29 @@
    }
   },
   "source": {
-   "last_success": "2026-12-04T09:54:47.072182+00:00",
-   "parsed": 386,
-   "added": 58,
-   "discovered_matches": 55,
+   "last_success": "2026-12-04T10:16:44.330338+00:00",
+   "parsed": 378,
+   "added": 43,
+   "discovered_matches": 48,
    "pages": 21,
    "errors": [],
    "parsed_by_sport": {
     "soccer": 50,
     "ice-hockey": 50,
     "basketball": 50,
-    "tennis": 50,
+    "tennis": 49,
     "csgo": 50,
     "dota2": 50
    }
   },
   "error": null,
-  "tips": 31418,
+  "tips": 31441,
   "snapshots": 730,
-  "unmapped_markets": 47590,
+  "unmapped_markets": 47610,
   "quote_matches": 387
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-04T13:14:44.108998+03:00",
+  "last_poll": "2026-12-04T13:16:44.330338+03:00",
   "cursor": "653",
   "posts": [
    {
@@ -4550,7 +4550,9 @@
    "401881735": "pre",
    "401874722": "pre",
    "401901997": "pre",
-   "401901996": "pre"
+   "401901996": "pre",
+   "401899512": "pre",
+   "401876384": "pre"
   },
   "daily": {
    "day": "2026-12-04"
@@ -93230,70 +93232,36 @@
   "usage_day": "2026-12-04",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 136,
-    "tokens": 110531,
-    "rate_limited": 48
+    "requests": 138,
+    "tokens": 111750,
+    "rate_limited": 49
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 116,
+    "requests": 117,
     "tokens": 116509,
-    "rate_limited": 36
+    "rate_limited": 37
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 67,
+    "requests": 70,
     "tokens": 2341,
-    "rate_limited": 65
+    "rate_limited": 68
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 78,
+    "requests": 81,
     "tokens": 95060,
-    "rate_limited": 47
+    "rate_limited": 50
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 100,
-    "tokens": 156858,
+    "requests": 106,
+    "tokens": 165124,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
     "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "model": "qwen/qwen3.8-27b",
     "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2053
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 855
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1856
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 2021
    },
    {
     "provider": "GROQ_KEY",
@@ -93314,32 +93282,60 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1056
+    "tokens": 1787
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1811
+    "tokens": 946
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1435
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1797
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 897
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1404
    }
   ],
   "checks": [
-   {
-    "id": "g2-esports-zakryla-molodezhnyi-sostav-po-cs2-iz-za-nizkikh-prodazh-stikerov",
-    "at": "2026-12-03T23:02:20.834045+00:00",
-    "status": "body_too_thin",
-    "title": "G2 Esports закрыла молодежный состав по CS2 из-за низких продаж стикеров",
-    "review_reason": "Материал слишком сухой: нужны минимум 3 разных содержательных абзаца и 550 знаков. Используй детали и контекст исходников без выдумок и повторов.",
-    "scores": null
-   },
-   {
-    "id": "https://www.sport-express.ru/football/france/news/fabian-ruis-treniruetsya-po-individualnoy-programme-2482187/",
-    "at": "2026-12-04T05:02:22.999815+00:00",
-    "status": "editor_rejected",
-    "title": "Фабиан Руис тренируется по индивидуальной программе",
-    "review_reason": "Отсутствуют подтверждающие фрагменты для абзацев 2 и 4. В абзаце 2 делается ссылка на слова представителей клуба, но в предоставленных источниках нет прямой цитаты или упоминания подобных слов. В абзаце 4 говорится о том, что тренерский штаб примет окончательное решение ближе к старту матча, однако такие сведения в источниках не найдены.",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/france/news/luis-enrike-kommentariy-po-uvlecheniyu-igrokami-gta-vi-2482189/",
     "at": "2026-12-04T06:16:31.553751+00:00",
@@ -93857,13 +93853,23 @@
     "title": "Хиддинк заподозрил манипуляции в полуфинале Лиги чемпионов между «Челси» и «Барселоной» в 2009 году",
     "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, например: По мнению Геркуса, ... . Факты не меняй.",
     "scores": null
+   },
+   {
+    "id": "smozhet-li-spirit-pobedit-fut-esports-i-proiti-v-plei-off-pgl-major-singapore",
+    "at": "2026-12-04T10:17:44.699714+00:00",
+    "status": "no_valid_draft",
+    "title": "Сможет ли Spirit победить FUT Esports и пройти в плей-офф PGL Major Singapore 2026?"
+   },
+   {
+    "id": "eksperty-team-spirit-favorit-v-matche-protiv-navi-na-dreamleague-s30",
+    "at": "2026-12-04T10:20:54.754121+00:00",
+    "status": "paragraph_number_mismatch",
+    "title": "Эксперты: Team Spirit — фаворит в матче против NAVI на DreamLeague S30",
+    "review_reason": "",
+    "scores": null
    }
   ],
   "deferred": {
-   "ead707d22a1532e63558": "2026-12-04T13:14:47.072182+03:00",
-   "83485c6ec0532b05d5ac": "2026-12-04T13:14:47.072182+03:00",
-   "c0b57354220628b0d698": "2026-12-04T13:14:47.072182+03:00",
-   "ed10602eb854f216fcf0": "2026-12-04T13:14:47.072182+03:00",
    "4a8003187b9b8d26373d": "2026-12-04T13:18:59.123053+03:00",
    "0f2fcffc9d7150622aca": "2026-12-04T13:18:59.123053+03:00",
    "ed65696bf56020ad56e2": "2026-12-04T13:18:59.123053+03:00",
@@ -93877,7 +93883,13 @@
    "b0f91431716a11babd4f": "2026-12-04T13:34:44.108998+03:00",
    "6710779d7feed245068d": "2026-12-04T13:34:44.108998+03:00",
    "5a62db7c41e3084bf840": "2026-12-04T13:34:44.108998+03:00",
-   "9fdb4596b025f7863eb2": "2026-12-04T13:34:44.108998+03:00"
+   "9fdb4596b025f7863eb2": "2026-12-04T13:34:44.108998+03:00",
+   "ead707d22a1532e63558": "2026-12-04T13:36:44.330338+03:00",
+   "83485c6ec0532b05d5ac": "2026-12-04T13:36:44.330338+03:00",
+   "c0b57354220628b0d698": "2026-12-04T13:26:44.330338+03:00",
+   "a69acd35fff0cfeef9ef": "2026-12-04T13:36:44.330338+03:00",
+   "ed10602eb854f216fcf0": "2026-12-04T13:36:44.330338+03:00",
+   "ee1dec4d7f3dace8aa05": "2026-12-04T13:36:44.330338+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
