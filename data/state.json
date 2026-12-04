@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/nino-rasskazal-o-chem-futbolisty-zenita-govorili-v-razdevalke-posle-porazheniya-ot-rubina-2482451/",
   "https://www.sport-express.ru/football/turkey/news/galatasaray-rizespor-schet-i-rezultat-matcha-14-tura-chempionata-turcii-4-dekabrya-2026-2482568/"
  ],
- "news_i": 3,
+ "news_i": 0,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1565,7 +1565,7 @@
  "value_day": "2026-12-04",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-04",
- "site_stamp": "1719|11057|2026-12-04 23|6|5da8bd99b27fab8a",
+ "site_stamp": "1720|11058|2026-12-04 23|6|3b3bb36843c2a1a5",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1710,7 +1710,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-04T23:57:47.071725+03:00",
+ "news_next": "2026-12-04T23:59:47.785221+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -1742,7 +1742,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 11057,
+ "dz_last": 11058,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -2083,7 +2083,7 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 11057,
+ "vk_story_last": 11058,
  "vk_story_err": null,
  "push_weekly": "2026-49",
  "vk_story_at": 1796412353.195176,
@@ -3528,7 +3528,7 @@
   "quote_matches": 395
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-04T23:55:47.071725+03:00",
+  "last_poll": "2026-12-04T23:57:47.785221+03:00",
   "cursor": "661",
   "posts": [
    {
@@ -4437,11 +4437,11 @@
    "401902000": "post",
    "401843502": "post",
    "401881732": "post",
-   "401876682": "in",
+   "401876682": "post",
    "401876681": "post",
    "401876680": "post",
    "401876679": "post",
-   "401876677": "in",
+   "401876677": "post",
    "401876676": "post",
    "401875522": "post",
    "401899511": "in",
@@ -42328,7 +42328,7 @@
     "profit_pct": -0.5
    },
    "football|F2|401876679": {
-    "status": "open",
+    "status": "settled",
     "id": "401876679",
     "sport": "football",
     "div": "F2",
@@ -42368,7 +42368,10 @@
        "price_kind": "author_recorded"
       }
      ]
-    }
+    },
+    "settled_at": "2026-12-04T20:57:47.785221+00:00",
+    "hit": false,
+    "profit_pct": -0.5
    },
    "football|F2|401876677": {
     "status": "open",
@@ -42414,7 +42417,7 @@
     }
    },
    "football|N1|401875522": {
-    "status": "open",
+    "status": "settled",
     "id": "401875522",
     "sport": "football",
     "div": "N1",
@@ -42454,7 +42457,10 @@
        "price_kind": "author_recorded"
       }
      ]
-    }
+    },
+    "settled_at": "2026-12-04T20:57:47.785221+00:00",
+    "hit": false,
+    "profit_pct": -0.5
    },
    "football|I1|401874984": {
     "status": "open",
@@ -96333,57 +96339,77 @@
   "usage_day": "2026-12-04",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 288,
-    "tokens": 202298,
-    "rate_limited": 130
+    "requests": 290,
+    "tokens": 203861,
+    "rate_limited": 131
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 256,
+    "requests": 258,
     "tokens": 205238,
-    "rate_limited": 115
+    "rate_limited": 117
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 246,
+    "requests": 250,
     "tokens": 2341,
-    "rate_limited": 244
+    "rate_limited": 248
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 257,
+    "requests": 261,
     "tokens": 95060,
-    "rate_limited": 226
+    "rate_limited": 230
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 440,
-    "tokens": 769277,
+    "requests": 446,
+    "tokens": 779818,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
     "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1862
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1055
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1788
+    "tokens": 1847
    }
   ],
   "checks": [
-   {
-    "id": "fut-esports-proshla-v-plei-off-pgl-major-singapore-2026-posle-pobedy-nad-team",
-    "at": "2026-12-04T15:02:28.117306+00:00",
-    "status": "no_valid_draft",
-    "title": "FUT Esports прошла в плей-офф PGL Major Singapore 2026 после победы над Team Spirit"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rus_cup/news/esk-podderzhala-reshenie-cyganka-otmenit-penalti-v-vorota-orenburga-v-kubkovom-matche-so-spartakom-2482457/",
-    "at": "2026-12-04T15:03:49.096902+00:00",
-    "status": "copyeditor_unavailable",
-    "title": "ЭСК поддержала решение Цыганка отменить пенальти в ворота «Оренбурга» в кубковом матче со «Спартаком»"
-   },
    {
     "id": "team-falcons-poterpela-porazheniye-ot-ninjas-in-pyjamas-na-pgl-major-singapore",
     "at": "2026-12-04T15:04:10.493816+00:00",
@@ -96905,11 +96931,24 @@
     "at": "2026-12-04T20:57:08.134889+00:00",
     "status": "no_valid_draft",
     "title": "Magixx назвал причины поражения от FUT Esports на PGL Major Singapore 2026"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/dinamo-mahachkala-krylya-sovetov-schet-i-rezultat-matcha-17-tura-rpl-4-dekabrya-2026-2482563/",
+    "at": "2026-12-04T21:01:30.024465+00:00",
+    "status": "unsupported_name",
+    "title": "«Крылья Советов» одержали волевую победу над махачкалинским «Динамо»",
+    "review_reason": "",
+    "scores": null
+   },
+   {
+    "id": "eksperty-ninjas-in-pyjamas-ne-spravyat-sya-s-team-vitality-na-pgl-major",
+    "at": "2026-12-04T21:03:41.832176+00:00",
+    "status": "photo_unavailable",
+    "title": "Эксперты: Ninjas in Pyjamas не справятся с Team Vitality на PGL Major Singapore 2026"
    }
   ],
   "deferred": {
    "67bd1ad5dd7366f09682": "2026-12-05T00:01:40.427781+03:00",
-   "0b2ccbfe8e3f46fe2f4f": "2026-12-04T23:56:21.903283+03:00",
    "4b70083d6ccd0035104a": "2026-12-05T00:02:00.110579+03:00",
    "031540d500ff92ce3f2a": "2026-12-05T00:02:00.110579+03:00",
    "8d06b66fe5ae9ad3a528": "2026-12-05T00:02:00.110579+03:00",
@@ -96927,7 +96966,13 @@
    "eb24d8e1d0cf856e8182": "2026-12-05T00:15:47.071725+03:00",
    "8068dbce403ac14686f3": "2026-12-05T00:15:47.071725+03:00",
    "137e199c8f78344240af": "2026-12-05T00:15:47.071725+03:00",
-   "614de72f7f95200cbe70": "2026-12-05T00:15:47.071725+03:00"
+   "614de72f7f95200cbe70": "2026-12-05T00:15:47.071725+03:00",
+   "0b2ccbfe8e3f46fe2f4f": "2026-12-05T00:17:47.785221+03:00",
+   "b5b8edd43191d9fc6a4e": "2026-12-05T00:17:47.785221+03:00",
+   "09e76e3da38159d34473": "2026-12-05T00:17:47.785221+03:00",
+   "ed65f36b0d3a5f8fddc2": "2026-12-05T00:17:47.785221+03:00",
+   "25915f23ba4b246f8190": "2026-12-05T00:17:47.785221+03:00",
+   "3e18af44290a59989117": "2026-12-05T00:17:47.785221+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
