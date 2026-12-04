@@ -1706,7 +1706,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-04T10:55:25.473084+03:00",
+ "news_next": "2026-12-04T10:59:25.638166+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3507,7 +3507,7 @@
   "quote_matches": 387
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-04T10:55:25.448699+03:00",
+  "last_poll": "2026-12-04T10:57:25.638166+03:00",
   "cursor": "652",
   "posts": [
    {
@@ -93024,13 +93024,13 @@
   "usage_day": "2026-12-04",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 69,
-    "tokens": 57119,
-    "rate_limited": 22
+    "requests": 73,
+    "tokens": 61221,
+    "rate_limited": 23
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 60,
-    "tokens": 64773,
+    "requests": 63,
+    "tokens": 69173,
     "rate_limited": 14
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -93053,35 +93053,22 @@
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1565
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 877
+    "status": 429
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1551
+    "tokens": 1748
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 960
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/eschenko-nazval-spartak-favoritom-matcha-s-dinamo-2481986/",
-    "at": "2026-12-03T19:43:50.267886+00:00",
-    "status": "no_valid_draft",
-    "title": "Ещенко назвал «Спартак» фаворитом матча с «Динамо»"
-   },
-   {
-    "id": "d1ledez-o-porazhenii-ot-legacy-na-meidzhore-anlaki",
-    "at": "2026-12-03T19:49:27.057775+00:00",
-    "status": "no_valid_draft",
-    "title": "D1Ledez о поражении от Legacy на мейджоре: «Анлаки»"
-   },
    {
     "id": "g2-esports-zakryla-molodezhnyi-sostav-po-cs2-iz-za-nizkikh-prodazh-stikerov",
     "at": "2026-12-03T19:49:37.601555+00:00",
@@ -93590,10 +93577,23 @@
     "at": "2026-12-04T07:54:54.736690+00:00",
     "status": "photo_unavailable",
     "title": "Тренер «Краснодара» Мусаев: «Была бы моя воля, я бы ни на одну пресс-конференцию не приходил»"
+   },
+   {
+    "id": "smozhet-li-spirit-pobedit-fut-esports-i-proiti-v-plei-off-pgl-major-singapore",
+    "at": "2026-12-04T07:58:15.627942+00:00",
+    "status": "editor_rejected",
+    "title": "Сможет ли Spirit победить FUT Esports и пройти в плей-офф PGL Major Singapore 2026?",
+    "review_reason": "В абзаце 1 утверждается, что букмекеры BETBOOM отдают предпочтение команде Данила donk Крышковца, однако в предоставленных источниках нет прямого подтверждения этого предпочтения; есть лишь коэффициенты (S1.3) и информация о их источнике (S1.7). Остальные факты подтверждены, но наличие непроверенного утверждения делает новость неполной.",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/napadayuschiy-krasnodara-vorobev-match-s-rubinom-ochen-vazhnyy-s-tochki-zreniya-turnirnoy-tablicy-2482293/",
+    "at": "2026-12-04T07:58:22.600792+00:00",
+    "status": "no_valid_draft",
+    "title": "Нападающий «Краснодара» Воробьев: «Матч с «Рубином» — очень важный с точки зрения турнирной таблицы»"
    }
   ],
   "deferred": {
-   "d24b0aaccb56d7f51de0": "2026-12-04T10:55:25.334209+03:00",
    "96a118be1b9ecb3d5ce8": "2026-12-04T11:03:24.927350+03:00",
    "0818b4f6222d38f3ff31": "2026-12-04T11:03:24.927350+03:00",
    "1eaf695d2b43dbfca614": "2026-12-04T11:03:24.927350+03:00",
@@ -93607,7 +93607,6 @@
    "639528be548043d72868": "2026-12-04T11:05:25.101159+03:00",
    "9efda86466cd435796ac": "2026-12-04T11:07:25.313558+03:00",
    "acb4e8c3c37e2f3067e3": "2026-12-04T11:07:25.313558+03:00",
-   "c0b57354220628b0d698": "2026-12-04T10:57:25.313558+03:00",
    "3776ef609fa62413dc99": "2026-12-04T11:07:25.313558+03:00",
    "8d2c1652dcf4c6e6325f": "2026-12-04T11:07:25.313558+03:00",
    "6e79a15a605aee51064e": "2026-12-04T11:07:25.313558+03:00",
@@ -93619,7 +93618,13 @@
    "4c0466a4f6544f1d47a5": "2026-12-04T11:13:25.473084+03:00",
    "f3daa05a52409870b7e0": "2026-12-04T11:13:25.473084+03:00",
    "3f80145a78a1261c17c3": "2026-12-04T11:13:25.473084+03:00",
-   "6bbedd0674795c2adc7f": "2026-12-04T11:13:25.473084+03:00"
+   "6bbedd0674795c2adc7f": "2026-12-04T11:13:25.473084+03:00",
+   "c0b57354220628b0d698": "2026-12-04T11:17:25.638166+03:00",
+   "2fc00020be5940ce53fa": "2026-12-04T11:07:25.638166+03:00",
+   "21f072f1cbfeea2440ef": "2026-12-04T11:17:25.638166+03:00",
+   "9243313640cf82c84d75": "2026-12-04T11:17:25.638166+03:00",
+   "17a51a00b049a9bfa8e8": "2026-12-04T11:17:25.638166+03:00",
+   "5bed3d1a6272fd82d3d5": "2026-12-04T11:17:25.638166+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
