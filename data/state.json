@@ -1706,7 +1706,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-04T11:31:06.049450+03:00",
+ "news_next": "2026-12-04T11:33:23.844214+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3502,12 +3502,12 @@
   },
   "error": null,
   "tips": 31294,
-  "snapshots": 726,
+  "snapshots": 727,
   "unmapped_markets": 47483,
   "quote_matches": 387
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-04T11:29:06.049450+03:00",
+  "last_poll": "2026-12-04T11:31:23.844214+03:00",
   "cursor": "652",
   "posts": [
    {
@@ -4496,7 +4496,13 @@
    "401874975": "pre",
    "401899518": "pre",
    "401899514": "pre",
-   "401899513": "pre"
+   "401899513": "pre",
+   "401884712": "pre",
+   "401884716": "pre",
+   "401884713": "pre",
+   "401884717": "pre",
+   "401884715": "pre",
+   "401879785": "pre"
   },
   "daily": {
    "day": "2026-12-04"
@@ -93093,36 +93099,48 @@
   "usage_day": "2026-12-04",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 106,
+    "requests": 107,
     "tokens": 96852,
-    "rate_limited": 29
+    "rate_limited": 30
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 87,
+    "requests": 88,
     "tokens": 101224,
-    "rate_limited": 17
+    "rate_limited": 18
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 20,
-    "tokens": 0,
-    "rate_limited": 20
+    "requests": 25,
+    "tokens": 1577,
+    "rate_limited": 24
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 21,
-    "tokens": 12484,
+    "requests": 29,
+    "tokens": 37399,
     "rate_limited": 17
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 34,
-    "tokens": 46762,
+    "requests": 35,
+    "tokens": 48633,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
     "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 200,
+    "tokens": 3660
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 200,
+    "tokens": 2401
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -93133,24 +93151,16 @@
     "provider": "OPENROUTER_KEY",
     "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 200,
-    "tokens": 2126
+    "tokens": 4291
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1871
    }
   ],
   "checks": [
-   {
-    "id": "aurora-gaming-proigrala-ninjas-in-pyjamas-na-pgl-major-singapore-2026",
-    "at": "2026-12-03T20:29:44.969164+00:00",
-    "status": "no_valid_draft",
-    "title": "Aurora Gaming проиграла Ninjas in Pyjamas на PGL Major Singapore 2026"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/mamaev-nazval-glushenkova-luchshim-igrokom-sezona-molchit-i-delaet-rezultat-2482053/",
-    "at": "2026-12-03T20:31:23.675040+00:00",
-    "status": "unverifiable_evidence",
-    "title": "Мамаев назвал Глушенкова лучшим игроком сезона: «Молчит и делает результат»",
-    "review_reason": "",
-    "scores": null
-   },
    {
     "id": "team-falcons-ili-ninjas-in-pyjamas-kto-oderzhit-vtoruyu-pobedu-na-pgl-major",
     "at": "2026-12-03T20:33:31.621646+00:00",
@@ -93655,14 +93665,23 @@
     "at": "2026-12-04T08:31:03.273121+00:00",
     "status": "no_valid_draft",
     "title": "Мусаев заявил, что «Краснодар» рассчитывает подписать трех футболистов зимой"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/musaev-zayavil-o-namerenii-krasnodara-prervat-pobednuyu-seriyu-rubina-2482266/",
+    "at": "2026-12-04T08:35:43.932944+00:00",
+    "status": "editor_rejected",
+    "title": "Тренер «Краснодара» Мусаев: «Нам нужно сделать все, чтобы прекратить победную серию «Рубина»",
+    "review_reason": "В тексте новости содержатся утверждения, не подтвержденные исходниками: 1) фраза о том, что очки «критически важны для обеих сторон» (в источнике нет оценки важности очков); 2) утверждение о том, что исход поединка может «серьёзно изменить расклад борьбы за еврокубки» (в источнике нет упоминания еврокубков).",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/napadayuschiy-krasnodara-vorobev-match-s-rubinom-ochen-vazhnyy-s-tochki-zreniya-turnirnoy-tablicy-2482293/",
+    "at": "2026-12-04T08:39:17.956887+00:00",
+    "status": "photo_unavailable",
+    "title": "Нападающий «Краснодара» Воробьев: «Матч с «Рубином» — очень важный с точки зрения турнирной таблицы»"
    }
   ],
   "deferred": {
-   "9efda86466cd435796ac": "2026-12-04T11:29:47.608042+03:00",
-   "acb4e8c3c37e2f3067e3": "2026-12-04T11:29:47.608042+03:00",
-   "8d2c1652dcf4c6e6325f": "2026-12-04T11:29:47.608042+03:00",
-   "6e79a15a605aee51064e": "2026-12-04T11:29:47.608042+03:00",
-   "2fc00020be5940ce53fa": "2026-12-04T11:29:47.608042+03:00",
    "0f32662f734946e864da": "2026-12-04T11:33:47.694502+03:00",
    "00b04b369a6fb7883454": "2026-12-04T11:33:47.694502+03:00",
    "59e07a52b33ba6ea3089": "2026-12-04T11:33:47.694502+03:00",
@@ -93687,7 +93706,13 @@
    "96a118be1b9ecb3d5ce8": "2026-12-04T11:39:06.049450+03:00",
    "90a104ecd5ad821ae332": "2026-12-04T11:49:06.049450+03:00",
    "0818b4f6222d38f3ff31": "2026-12-04T11:49:06.049450+03:00",
-   "1eaf695d2b43dbfca614": "2026-12-04T11:49:06.049450+03:00"
+   "1eaf695d2b43dbfca614": "2026-12-04T11:49:06.049450+03:00",
+   "9efda86466cd435796ac": "2026-12-04T11:51:23.844214+03:00",
+   "acb4e8c3c37e2f3067e3": "2026-12-04T11:51:23.844214+03:00",
+   "8d2c1652dcf4c6e6325f": "2026-12-04T11:51:23.844214+03:00",
+   "6e79a15a605aee51064e": "2026-12-04T11:51:23.844214+03:00",
+   "970e629491a288e3dcaf": "2026-12-04T11:51:23.844214+03:00",
+   "2fc00020be5940ce53fa": "2026-12-04T11:51:23.844214+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
