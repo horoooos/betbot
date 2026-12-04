@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/nino-rasskazal-o-chem-futbolisty-zenita-govorili-v-razdevalke-posle-porazheniya-ot-rubina-2482451/",
   "https://www.sport-express.ru/football/turkey/news/galatasaray-rizespor-schet-i-rezultat-matcha-14-tura-chempionata-turcii-4-dekabrya-2026-2482568/"
  ],
- "news_i": 6,
+ "news_i": 2,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1712,7 +1712,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-05T00:53:15.034848+03:00",
+ "news_next": "2026-12-05T01:00:30.405354+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3530,7 +3530,7 @@
   "quote_matches": 398
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-05T00:51:15.034848+03:00",
+  "last_poll": "2026-12-05T00:54:30.405354+03:00",
   "cursor": "661",
   "posts": [
    {
@@ -96346,28 +96346,28 @@
   "usage_day": "2026-12-05",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 15,
-    "tokens": 7323,
-    "rate_limited": 10
+    "requests": 19,
+    "tokens": 9052,
+    "rate_limited": 13
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 15,
-    "tokens": 7098,
-    "rate_limited": 9
+    "requests": 19,
+    "tokens": 8377,
+    "rate_limited": 12
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 16,
+    "requests": 24,
     "tokens": 0,
-    "rate_limited": 16
+    "rate_limited": 24
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 16,
+    "requests": 24,
     "tokens": 0,
-    "rate_limited": 16
+    "rate_limited": 24
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 34,
-    "tokens": 77196,
+    "requests": 48,
+    "tokens": 99924,
     "rate_limited": 0
    }
   },
@@ -96376,7 +96376,7 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1525
+    "tokens": 1729
    },
    {
     "provider": "GROQ_KEY",
@@ -96384,15 +96384,10 @@
     "status": 429
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 970
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 429
+    "tokens": 1199
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -96408,38 +96403,26 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1990
+    "tokens": 2274
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2790
+    "status": "unavailable",
+    "error": "ReadTimeout"
    }
   ],
   "checks": [
-   {
-    "id": "karrigan-posle-porazheniya-ot-nip-na-meidzhore-my-snova-zagnany-v-ugol",
-    "at": "2026-12-04T15:47:36.940701+00:00",
-    "status": "editor_rejected",
-    "title": "Karrigan после поражения от NIP на мейджоре: «Мы снова загнаны в угол»",
-    "review_reason": "Неверно выбраны подтверждения чисел для абзацев: [\"0:2\", \"6:13\", \"7:13\"]",
-    "scores": null
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rus_cup/news/esk-podderzhala-reshenie-cyganka-otmenit-penalti-v-vorota-orenburga-v-kubkovom-matche-so-spartakom-2482457/",
-    "at": "2026-12-04T15:54:43.050198+00:00",
-    "status": "quality_threshold",
-    "title": "ЭСК поддержала решение Цыганка отменить пенальти в ворота «Оренбурга» в кубковом матче со «Спартаком»",
-    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
-    "scores": null
-   },
-   {
-    "id": "fut-esports-proshla-v-plei-off-pgl-major-singapore-2026-posle-pobedy-nad-team",
-    "at": "2026-12-04T15:55:55.264452+00:00",
-    "status": "no_valid_draft",
-    "title": "FUT Esports прошла в плей-офф PGL Major Singapore 2026 после победы над Team Spirit"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/kuzmichev-v-lyubom-sezone-zenit-favorit-v-borbe-za-chempionstvo-2482458/",
     "at": "2026-12-04T15:58:46.342837+00:00",
@@ -96953,6 +96936,30 @@
     "title": "«Крылья Советов» одержали волевую победу над махачкалинским «Динамо»",
     "review_reason": "",
     "scores": null
+   },
+   {
+    "id": "maelstorm-o-porazhenii-spirit-ot-navi-eto-vtoroi-zvonochek",
+    "at": "2026-12-04T21:58:03.149597+00:00",
+    "status": "quality_threshold",
+    "title": "Maelstorm о поражении Spirit от NAVI: «Это второй звоночек»",
+    "review_reason": "Исправь замечания: complete_sentences. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/kandidat-v-prezidenty-independente-gaudio-poobeschal-podpisat-barko-2482580/",
+    "at": "2026-12-04T22:02:21.138371+00:00",
+    "status": "quality_threshold",
+    "title": "Кандидат в президенты «Индепендьенте» Гаудио пообещал подписать полузащитника «Спартака» Барко",
+    "review_reason": "Исправь замечания: complete_sentences. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
+   },
+   {
+    "id": "magixx-nazval-prichiny-porazheniya-ot-fut-esports-na-pgl-major-singapore-2026",
+    "at": "2026-12-04T22:04:54.756672+00:00",
+    "status": "editor_rejected",
+    "title": "Magixx назвал причины поражения от FUT Esports на PGL Major Singapore 2026",
+    "review_reason": "",
+    "scores": null
    }
   ],
   "deferred": {
@@ -96972,7 +96979,6 @@
    "18ca9524bcd8f0b61ab4": "2026-12-05T01:04:00.740143+03:00",
    "65c48f2e93c795273238": "2026-12-05T01:04:00.740143+03:00",
    "9d7cd3dcfe2ba4b3a377": "2026-12-05T01:04:00.740143+03:00",
-   "730eee081921298fc69b": "2026-12-05T00:54:00.740143+03:00",
    "b9d1b9730c8986e84d9b": "2026-12-05T01:04:00.740143+03:00",
    "0f2fcffc9d7150622aca": "2026-12-05T01:06:09.799846+03:00",
    "2ffeb86ebf2805cdff44": "2026-12-05T01:06:09.799846+03:00",
@@ -96985,7 +96991,12 @@
    "b5b8edd43191d9fc6a4e": "2026-12-05T01:11:15.034848+03:00",
    "09e76e3da38159d34473": "2026-12-05T01:11:15.034848+03:00",
    "ed65f36b0d3a5f8fddc2": "2026-12-05T01:11:15.034848+03:00",
-   "25915f23ba4b246f8190": "2026-12-05T01:11:15.034848+03:00"
+   "25915f23ba4b246f8190": "2026-12-05T01:11:15.034848+03:00",
+   "fbd3301111041cd25e79": "2026-12-05T01:14:30.405354+03:00",
+   "1decd00e7f695c9b41a4": "2026-12-05T01:14:30.405354+03:00",
+   "031540d500ff92ce3f2a": "2026-12-05T01:14:30.405354+03:00",
+   "8d06b66fe5ae9ad3a528": "2026-12-05T01:14:30.405354+03:00",
+   "730eee081921298fc69b": "2026-12-05T01:14:30.405354+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
