@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/nino-rasskazal-o-chem-futbolisty-zenita-govorili-v-razdevalke-posle-porazheniya-ot-rubina-2482451/",
   "https://www.sport-express.ru/football/turkey/news/galatasaray-rizespor-schet-i-rezultat-matcha-14-tura-chempionata-turcii-4-dekabrya-2026-2482568/"
  ],
- "news_i": 0,
+ "news_i": 4,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1565,7 +1565,7 @@
  "value_day": "2026-12-04",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-04",
- "site_stamp": "1717|11052|2026-12-04 23|6|187866874a697615",
+ "site_stamp": "1717|11053|2026-12-04 23|6|187866874a697615",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1708,7 +1708,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-04T23:38:21.903283+03:00",
+ "news_next": "2026-12-04T23:44:00.110579+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -1740,7 +1740,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 11052,
+ "dz_last": 11053,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -2081,7 +2081,7 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 11052,
+ "vk_story_last": 11053,
  "vk_story_err": null,
  "push_weekly": "2026-49",
  "vk_story_at": 1796412353.195176,
@@ -3526,7 +3526,7 @@
   "quote_matches": 394
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-04T23:36:21.903283+03:00",
+  "last_poll": "2026-12-04T23:42:00.110579+03:00",
   "cursor": "661",
   "posts": [
    {
@@ -4416,7 +4416,6 @@
    "401888642": "post",
    "401936535": "post",
    "401931999": "post",
-   "401900440": "post",
    "401900864": "post",
    "401900867": "post",
    "401892855": "pre",
@@ -4459,7 +4458,6 @@
    "401877514": "pre",
    "1847897": "in",
    "1847898": "in",
-   "1847896": "in",
    "401877513": "pre",
    "401877515": "pre",
    "401877520": "pre",
@@ -96334,32 +96332,38 @@
   "usage_day": "2026-12-04",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 283,
-    "tokens": 200888,
-    "rate_limited": 126
+    "requests": 286,
+    "tokens": 202298,
+    "rate_limited": 128
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 251,
-    "tokens": 202102,
-    "rate_limited": 112
+    "requests": 254,
+    "tokens": 203450,
+    "rate_limited": 114
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 239,
+    "requests": 244,
     "tokens": 2341,
-    "rate_limited": 237
+    "rate_limited": 242
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 250,
+    "requests": 255,
     "tokens": 95060,
-    "rate_limited": 219
+    "rate_limited": 224
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 430,
-    "tokens": 746347,
+    "requests": 438,
+    "tokens": 764773,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1410
+   },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
@@ -96379,31 +96383,32 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2156
+    "tokens": 878
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2088
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1242
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/shamil-gazizov-podelilsya-ozhidaniyami-ot-matcha-mahachkalinskogo-dinamo-s-krylyami-sovetov-v-rpl-2482339/",
-    "at": "2026-12-04T14:08:32.509370+00:00",
-    "status": "published",
-    "title": "Газизов — об игре махачкалинского «Динамо» с «Крыльями»: «Чемоданного настроения нет — нам нужны очки»",
-    "message_id": 11002
-   },
-   {
-    "id": "fut-esports-proshla-v-plei-off-pgl-major-singapore-2026-posle-pobedy-nad-team",
-    "at": "2026-12-04T14:41:51.528251+00:00",
-    "status": "no_valid_draft",
-    "title": "FUT Esports прошла в плей-офф PGL Major Singapore 2026 после победы над Team Spirit"
-   },
-   {
-    "id": "https://www.sport-express.ru/tennis/atp/news/rublev-rasskazal-chto-safin-rabotaet-s-nim-po-svobodnomu-grafiku-2482433/",
-    "at": "2026-12-04T14:52:24.254768+00:00",
-    "status": "editor_rejected",
-    "title": "Рублев рассказал, что Сафин работает с ним по свободному графику",
-    "review_reason": "В тексте содержатся утверждения, не подтверждённые предоставленными источниками. В частности, факт о присоединении Марата Сафина к тренерскому штабу Андрея Рублева \"весной 2025 года\" (S1.6) не может быть подтверждён, так как источник относится к будущему времени и не содержит подтверждения данного события. Следовательно, новость не может быть одобрена.",
-    "scores": null
-   },
    {
     "id": "fut-esports-proshla-v-plei-off-pgl-major-singapore-2026-posle-pobedy-nad-team",
     "at": "2026-12-04T14:52:39.031903+00:00",
@@ -96915,6 +96920,28 @@
     "at": "2026-12-04T20:41:52.825891+00:00",
     "status": "no_valid_draft",
     "title": "Magixx назвал причины поражения от FUT Esports на PGL Major Singapore 2026"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/kandidat-v-prezidenty-independente-gaudio-poobeschal-podpisat-barko-2482580/",
+    "at": "2026-12-04T20:45:05.015608+00:00",
+    "status": "repeated_paragraphs",
+    "title": "Кандидат в президенты «Индепендьенте» Гаудио пообещал подписать полузащитника «Спартака» Барко",
+    "review_reason": "Материал слишком сухой: нужны минимум 3 разных содержательных абзаца и 550 знаков. Используй детали и контекст исходников без выдумок и повторов.",
+    "scores": null
+   },
+   {
+    "id": "pochemu-kapsuly-so-stikerami-v-cs2-nikogda-ne-vernut-sya-i-kak-yeto-povliyayet",
+    "at": "2026-12-04T20:49:36.373812+00:00",
+    "status": "photo_unavailable",
+    "title": "Почему капсулы со стикерами в CS2 никогда не вернутся и как это повлияет на сцену?"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/zenit-opublikoval-epigrammu-pered-matchem-s-baltikoy-2482574/",
+    "at": "2026-12-04T20:51:36.337212+00:00",
+    "status": "body_too_thin",
+    "title": "«Зенит» опубликовал эпиграмму перед матчем с «Балтикой»",
+    "review_reason": "Материал слишком сухой: нужны минимум 3 разных содержательных абзаца и 550 знаков. Используй детали и контекст исходников без выдумок и повторов.",
+    "scores": null
    }
   ],
   "deferred": {
@@ -96944,7 +96971,13 @@
    "1b5c360f3937c2522308": "2026-12-04T23:54:21.006650+03:00",
    "fbd3301111041cd25e79": "2026-12-04T23:46:21.903283+03:00",
    "0b2ccbfe8e3f46fe2f4f": "2026-12-04T23:56:21.903283+03:00",
-   "730eee081921298fc69b": "2026-12-04T23:46:21.903283+03:00"
+   "730eee081921298fc69b": "2026-12-04T23:46:21.903283+03:00",
+   "4b70083d6ccd0035104a": "2026-12-05T00:02:00.110579+03:00",
+   "031540d500ff92ce3f2a": "2026-12-05T00:02:00.110579+03:00",
+   "8d06b66fe5ae9ad3a528": "2026-12-05T00:02:00.110579+03:00",
+   "0f2fcffc9d7150622aca": "2026-12-05T00:02:00.110579+03:00",
+   "89cf3438616f29a61565": "2026-12-05T00:02:00.110579+03:00",
+   "26d19c8dbd5d81122ffe": "2026-12-05T00:02:00.110579+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
