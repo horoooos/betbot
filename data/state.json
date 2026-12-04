@@ -1548,7 +1548,7 @@
  "value_day": "2026-12-03",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-03",
- "site_stamp": "1701|10944|2026-12-04 05|6|446ce8e1967af6ae",
+ "site_stamp": "1701|10946|2026-12-04 05|6|22ca12e4efe3c128",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1720,7 +1720,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 10944,
+ "dz_last": 10946,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -2061,7 +2061,7 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 10944,
+ "vk_story_last": 10946,
  "vk_story_err": null,
  "push_weekly": "2026-48",
  "vk_story_at": 1796344372.9884264,
@@ -3490,7 +3490,7 @@
   "quote_matches": 377
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-04T05:28:16.899640+03:00",
+  "last_poll": "2026-12-04T05:30:16.566408+03:00",
   "cursor": "652",
   "posts": [
    {
@@ -11820,23 +11820,24 @@
    "estimated": false
   },
   "football|MEX|401931999": {
-   "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-04T02:20:43.676061+00:00",
+   "reason": "published",
+   "checked_at": "2026-12-04T02:30:56.353905+00:00",
    "kickoff": "2026-12-04T06:00:00+03:00",
    "sport": "football",
    "id": "401931999",
    "home": "Монтеррей",
    "away": "Гвадалахара",
-   "priced_markets": 3,
-   "market": "ТМ 2.5",
-   "probability": 0.5366,
-   "odds": 1.73,
-   "edge": -0.07168,
-   "estimated": true
+   "market": "Ничья",
+   "strategy": "external_trial",
+   "source_count": 3,
+   "probability": 0.2869,
+   "odds": 3.18,
+   "edge": -0.08766,
+   "estimated": false
   },
   "hockey|NHL|401892852": {
    "reason": "edge_below_minimum",
-   "checked_at": "2026-12-04T02:20:44.896426+00:00",
+   "checked_at": "2026-12-04T02:30:57.570810+00:00",
    "kickoff": "2026-12-04T06:00:00+03:00",
    "sport": "hockey",
    "id": "401892852",
@@ -11851,7 +11852,7 @@
   },
   "hockey|NHL|401892853": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-04T02:20:45.451344+00:00",
+   "checked_at": "2026-12-04T02:30:58.140216+00:00",
    "kickoff": "2026-12-04T06:00:00+03:00",
    "sport": "hockey",
    "id": "401892853",
@@ -11866,7 +11867,7 @@
   },
   "hockey|NHL|401892854": {
    "reason": "edge_below_minimum",
-   "checked_at": "2026-12-04T02:20:46.666780+00:00",
+   "checked_at": "2026-12-04T02:30:59.371234+00:00",
    "kickoff": "2026-12-04T06:00:00+03:00",
    "sport": "hockey",
    "id": "401892854",
@@ -11881,7 +11882,7 @@
   },
   "basketball|NBA|401910089": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-04T02:20:47.898374+00:00",
+   "checked_at": "2026-12-04T02:31:00.848537+00:00",
    "kickoff": "2026-12-04T06:00:00+03:00",
    "sport": "basketball",
    "id": "401910089",
@@ -40377,7 +40378,7 @@
     }
    },
    "hockey|NHL|401892845": {
-    "status": "open",
+    "status": "settled",
     "id": "401892845",
     "sport": "hockey",
     "div": "NHL",
@@ -40579,7 +40580,10 @@
        "price_kind": "author_recorded"
       }
      ]
-    }
+    },
+    "settled_at": "2026-12-04T02:30:16.566408+00:00",
+    "hit": true,
+    "profit_pct": 0.37
    },
    "hockey|NHL|401892849": {
     "status": "open",
@@ -40664,6 +40668,58 @@
        "published_at": "2026-12-03T19:04:00+00:00",
        "observed_at": "2026-12-03T19:14:14.357274+00:00",
        "odds": 2.55,
+       "price_kind": "author_recorded"
+      }
+     ]
+    }
+   },
+   "football|MEX|401931999": {
+    "status": "open",
+    "id": "401931999",
+    "sport": "football",
+    "div": "MEX",
+    "kickoff": "2026-12-04T06:00:00+03:00",
+    "published_at": "2026-12-04T02:30:52.693110+00:00",
+    "msg_id": 10945,
+    "tip": {
+     "key": "D",
+     "label": "Ничья",
+     "p": 0.2869,
+     "odds": 3.18,
+     "est": false,
+     "stake": 0.5,
+     "strategy": "external_trial",
+     "selection_mode": "external_fallback",
+     "trial_expires_at": null,
+     "probability_origin": "baseline_model",
+     "model_edge": -0.08752,
+     "source_count": 3,
+     "source_refs": [
+      {
+       "author": "/predictors/favorit",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/04-12-2026-guadalajara-chivas-cruz-azul",
+       "published_at": "2026-12-03T18:28:00+00:00",
+       "observed_at": "2026-12-03T18:33:49.123748+00:00",
+       "odds": 3.15,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/nikita-zhiltsov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/04-12-2026-guadalajara-chivas-cruz-azul",
+       "published_at": "2026-12-03T23:02:00+00:00",
+       "observed_at": "2026-12-03T23:06:39.940611+00:00",
+       "odds": 3.15,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksei-kalinin-12",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/04-12-2026-guadalajara-chivas-cruz-azul",
+       "published_at": "2026-12-03T23:39:00+00:00",
+       "observed_at": "2026-12-03T23:46:41.712996+00:00",
+       "odds": 3.15,
        "price_kind": "author_recorded"
       }
      ]
