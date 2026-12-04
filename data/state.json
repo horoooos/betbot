@@ -508,7 +508,7 @@
   "apex-posle-pobedy-nad-navi-dazhe-kogda-ya-sosu-oni-ne-mogut-nas-obygrat",
   "https://www.sport-express.ru/football/rfpl/news/shamil-gazizov-podelilsya-ozhidaniyami-ot-matcha-mahachkalinskogo-dinamo-s-krylyami-sovetov-v-rpl-2482339/"
  ],
- "news_i": 4,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1706,7 +1706,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-04T17:57:13.462919+03:00",
+ "news_next": "2026-12-04T18:01:13.018205+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3516,7 +3516,7 @@
   "quote_matches": 391
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-04T17:57:13.393255+03:00",
+  "last_poll": "2026-12-04T17:59:13.018205+03:00",
   "cursor": "656",
   "posts": [
    {
@@ -11962,8 +11962,8 @@
   },
   "tennis|WTA|186917": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-04T14:43:31.695601+00:00",
-   "kickoff": "2026-12-04T18:00:00+03:00",
+   "checked_at": "2026-12-04T14:59:33.460211+00:00",
+   "kickoff": "2026-12-04T18:05:00+03:00",
    "sport": "tennis",
    "id": "186917",
    "home": "Лаура Пигосси",
@@ -11977,8 +11977,8 @@
   },
   "tennis|WTA|186915": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-04T14:43:32.246504+00:00",
-   "kickoff": "2026-12-04T18:00:00+03:00",
+   "checked_at": "2026-12-04T14:59:34.701961+00:00",
+   "kickoff": "2026-12-04T18:05:00+03:00",
    "sport": "tennis",
    "id": "186915",
    "home": "Дилетта Черубини",
@@ -11992,7 +11992,7 @@
   },
   "football|KSA|401900869": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-04T14:47:54.515617+00:00",
+   "checked_at": "2026-12-04T14:59:32.462371+00:00",
    "kickoff": "2026-12-04T18:15:00+03:00",
    "sport": "football",
    "id": "401900869",
@@ -94581,13 +94581,13 @@
   "usage_day": "2026-12-04",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 201,
+    "requests": 202,
     "tokens": 149311,
-    "rate_limited": 82
+    "rate_limited": 83
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 169,
-    "tokens": 143619,
+    "requests": 171,
+    "tokens": 146082,
     "rate_limited": 71
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -94610,19 +94610,22 @@
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1394
+    "tokens": 1579
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 884
    }
   ],
   "checks": [
-   {
-    "id": "pimp-pro-nip-na-meidzhore-komanda-pokazyvayet-chertovski-krepkuyu-igru",
-    "at": "2026-12-04T10:24:20.828975+00:00",
-    "status": "body_too_thin",
-    "title": "Pimp про NIP на мейджоре: «Команда показывает чертовски крепкую игру!»",
-    "review_reason": "Материал слишком сухой: нужны минимум 3 разных содержательных абзаца и 550 знаков. Используй детали и контекст исходников без выдумок и повторов.",
-    "scores": null
-   },
    {
     "id": "pochemu-kapsuly-so-stikerami-v-cs2-nikogda-ne-vernut-sya-i-kak-yeto-povliyayet",
     "at": "2026-12-04T10:29:56.817091+00:00",
@@ -95156,6 +95159,12 @@
     "at": "2026-12-04T14:55:49.193678+00:00",
     "status": "no_valid_draft",
     "title": "Zorte после победы над Astralis на мейджоре: «Самый опасный хищник — это загнанный в угол»"
+   },
+   {
+    "id": "karrigan-posle-porazheniya-ot-nip-na-meidzhore-my-snova-zagnany-v-ugol",
+    "at": "2026-12-04T15:00:01.137364+00:00",
+    "status": "copyeditor_unavailable",
+    "title": "Karrigan после поражения от NIP на мейджоре: «Мы снова загнаны в угол»"
    }
   ],
   "deferred": {
@@ -95187,7 +95196,13 @@
    "ca77fcc31624b8f078b1": "2026-12-04T18:15:13.462919+03:00",
    "07f1bf574711893fa378": "2026-12-04T18:15:13.462919+03:00",
    "e1ade5cef91483240e36": "2026-12-04T18:15:13.462919+03:00",
-   "593032db943fce17838c": "2026-12-04T18:15:13.462919+03:00"
+   "593032db943fce17838c": "2026-12-04T18:15:13.462919+03:00",
+   "cfb72f624ea7ae305f57": "2026-12-04T18:19:13.018205+03:00",
+   "86d262e177dbbed00af4": "2026-12-04T18:19:13.018205+03:00",
+   "01f4c87ce772c5e12907": "2026-12-04T18:19:13.018205+03:00",
+   "9e40b7cca26369c49054": "2026-12-04T18:19:13.018205+03:00",
+   "d4e53beaf91b55407fb1": "2026-12-04T18:09:13.018205+03:00",
+   "b0f91431716a11babd4f": "2026-12-04T18:19:13.018205+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
