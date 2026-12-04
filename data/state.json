@@ -1712,7 +1712,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-04T15:20:14.553664+03:00",
+ "news_next": "2026-12-04T15:23:38.662976+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3514,7 +3514,7 @@
   "quote_matches": 387
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-04T15:18:14.553664+03:00",
+  "last_poll": "2026-12-04T15:21:38.662976+03:00",
   "cursor": "653",
   "posts": [
    {
@@ -93746,43 +93746,36 @@
   "usage_day": "2026-12-04",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 181,
+    "requests": 182,
     "tokens": 127281,
-    "rate_limited": 79
+    "rate_limited": 80
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 159,
+    "requests": 160,
     "tokens": 133690,
-    "rate_limited": 67
+    "rate_limited": 68
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 137,
+    "requests": 141,
     "tokens": 2341,
-    "rate_limited": 135
+    "rate_limited": 139
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 148,
+    "requests": 152,
     "tokens": 95060,
-    "rate_limited": 117
+    "rate_limited": 121
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 257,
-    "tokens": 427168,
+    "requests": 263,
+    "tokens": 447178,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1686
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 760
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -93798,18 +93791,70 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1753
+    "tokens": 3596
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 816
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 3914
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 4318
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1995
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 5371
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/kamancev-rasskazal-o-sozdanii-vserossiyskoy-federacii-sudey-2482295/",
-    "at": "2026-12-04T09:54:42.140993+00:00",
-    "status": "body_too_thin",
-    "title": "Каманцев рассказал о создании Всероссийской федерации судей",
-    "review_reason": "Материал слишком сухой: нужны минимум 3 разных содержательных абзаца и 550 знаков. Используй детали и контекст исходников без выдумок и повторов.",
-    "scores": null
-   },
    {
     "id": "team-falcons-poterpela-porazheniye-ot-ninjas-in-pyjamas-na-pgl-major-singapore",
     "at": "2026-12-04T09:55:53.782763+00:00",
@@ -94349,14 +94394,15 @@
     "title": "Эксперты: Team Spirit — фаворит в матче против NAVI на DreamLeague S30",
     "review_reason": "Материал слишком сухой: нужны минимум 3 разных содержательных абзаца и 550 знаков. Используй детали и контекст исходников без выдумок и повторов.",
     "scores": null
+   },
+   {
+    "id": "pochemu-kapsuly-so-stikerami-v-cs2-nikogda-ne-vernut-sya-i-kak-yeto-povliyayet",
+    "at": "2026-12-04T12:28:03.172277+00:00",
+    "status": "photo_unavailable",
+    "title": "Почему капсулы со стикерами в CS2 никогда не вернутся и как это повлияет на сцену?"
    }
   ],
   "deferred": {
-   "0f2fcffc9d7150622aca": "2026-12-04T15:19:13.184733+03:00",
-   "332f5dea971abaa6dedc": "2026-12-04T15:19:13.184733+03:00",
-   "e0df183e5224068a6f78": "2026-12-04T15:19:13.184733+03:00",
-   "299826a4ff99d54f72aa": "2026-12-04T15:19:13.184733+03:00",
-   "a69acd35fff0cfeef9ef": "2026-12-04T15:19:13.184733+03:00",
    "1f73daffc7d5e8863c00": "2026-12-04T15:25:14.133808+03:00",
    "b0da254130ca404f557d": "2026-12-04T15:27:54.843514+03:00",
    "ead707d22a1532e63558": "2026-12-04T15:27:54.843514+03:00",
@@ -94371,7 +94417,13 @@
    "01f4c87ce772c5e12907": "2026-12-04T15:38:14.553664+03:00",
    "3d6fff9c31f31b25930b": "2026-12-04T15:38:14.553664+03:00",
    "241e99e001e4eb922375": "2026-12-04T15:28:14.553664+03:00",
-   "ed10602eb854f216fcf0": "2026-12-04T15:38:14.553664+03:00"
+   "ed10602eb854f216fcf0": "2026-12-04T15:38:14.553664+03:00",
+   "0f2fcffc9d7150622aca": "2026-12-04T15:41:38.662976+03:00",
+   "332f5dea971abaa6dedc": "2026-12-04T15:41:38.662976+03:00",
+   "e0df183e5224068a6f78": "2026-12-04T15:41:38.662976+03:00",
+   "299826a4ff99d54f72aa": "2026-12-04T15:41:38.662976+03:00",
+   "a69acd35fff0cfeef9ef": "2026-12-04T15:41:38.662976+03:00",
+   "3776ef609fa62413dc99": "2026-12-04T15:41:38.662976+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",

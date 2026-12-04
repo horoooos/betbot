@@ -31,7 +31,7 @@ class PhotoPoolTests(unittest.TestCase):
    result=ph.find('Unknown athlete','Новость','football',{})
   self.assertEqual(result['role'],'neutral_sport_equipment');self.assertEqual(result['query'],'soccer ball');self.assertFalse(result.get('owned'))
  def test_equipment_pool_rejects_other_people_and_required_credit(self):
-  rows=[self.photo('soccer ball player portrait'),self.photo('soccer ball','CC BY 4.0'),self.photo('soccer ball')]
+  rows=[self.photo('soccer ball player portrait'),self.photo('Boy Kicking Soccer Ball at Adirondack Camp in NY'),self.photo('soccer ball','CC BY 4.0'),self.photo('soccer ball')]
   with patch.object(ph.photos,'_commons_search',return_value=rows):pool=next(ph.equipment_pools('football'))
   self.assertEqual([p['title'] for p in pool],['soccer ball'])
 

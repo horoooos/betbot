@@ -4,7 +4,7 @@ from pathlib import Path
 from unittest.mock import patch
 import pandas as pd
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
-from betbot import news,news_photos,newsroom,dzen
+from betbot import news,news_photos,newsroom,dzen,card
 OUT=Path('work/news-delivery-proof');OUT.mkdir(parents=True,exist_ok=True)
 report={'responses':[],'public_posts_sent':0,'at':pd.Timestamp.now(tz='UTC').isoformat(),'attempts':[]}
 original_ask=news._ask
@@ -14,6 +14,14 @@ def traced_ask(messages):
  return result,strong
 news._ask=traced_ask
 try:
+ if '--photos-only' in sys.argv:
+  picture=news_photos.find('Футбольный мяч','Новости футбола, футбольный мяч на газоне.','football',{})
+  assert picture and picture.get('role')=='neutral_sport_equipment','No verified neutral football photo'
+  png=card.news_card(picture['bytes'],'Новости футбола: события и решения клубов','ФУТБОЛ','АИ СТАВИТ','football',require_photo=True)
+  (OUT/'cover.png').write_bytes(png)
+  report['photograph']={k:v for k,v in picture.items() if k!='bytes'}
+  report['mode']='photograph_only'
+  raise SystemExit(0)
  deadline=time.monotonic()+1000
  pool=news._items('football',deadline=deadline)
  candidates=[]

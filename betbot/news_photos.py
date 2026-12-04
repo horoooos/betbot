@@ -153,6 +153,6 @@ def equipment_pools(sport):
    title=p.get('title','').casefold().replace('_',' ')
    if query.split()[-1].rstrip('s') not in title:continue
    if re.search(r'\band\b|table tennis|ping.pong|juggling|juggler|space center|astronaut|billiard|golf|baseball|softball|настольн|жонгл|космонавт',metadata,re.I):continue
-   if re.search(r'portrait|\bplayers?\b|\bteam\b|\bpeople\b|\bperson\b|\bcrowd\b|screenshot|diagram|портрет|игрок|команд|болельщик|скриншот',metadata,re.I):continue
+   if re.search(r'portrait|\bplayers?\b|\bteam\b|\bpeople\b|\bperson\b|\bcrowd\b|\bboys?\b|\bgirls?\b|\bchild(?:ren)?\b|\bkids?\b|\bmen\b|\bman\b|\bwom[ae]n\b|screenshot|diagram|портрет|игрок|команд|болельщик|скриншот|мальчик|девочк|ребён|ребен|дети' ,metadata,re.I):continue
    pool.append({**p,'entity':query,'query':query,'role':'neutral_sport_equipment','identity_sport':sport})
   yield pool

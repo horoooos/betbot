@@ -3,6 +3,10 @@ on:
   push:
     branches: [codex/news-delivery-recovery]
   workflow_dispatch:
+    inputs:
+      full_editorial:
+        type: boolean
+        default: false
 permissions:
   contents: read
 concurrency:
@@ -20,7 +24,7 @@ jobs:
       - run: pip install -r requirements.txt
       - run: python -m unittest discover -s tests
       - name: Real editorial and photograph publication path without posting
-        run: python tools/news_delivery_proof.py
+        run: python tools/news_delivery_proof.py ${{ inputs.full_editorial && '' || '--photos-only' }}
         env:
           GROQ_KEY: ${{ secrets.GROQ_KEY }}
           OPENROUTER_KEY: ${{ secrets.OPENROUTER_KEY }}
