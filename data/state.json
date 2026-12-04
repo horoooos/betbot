@@ -1712,7 +1712,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-04T14:07:39.931258+03:00",
+ "news_next": "2026-12-04T14:12:04.223500+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3514,7 +3514,7 @@
   "quote_matches": 387
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-04T14:05:39.931258+03:00",
+  "last_poll": "2026-12-04T14:10:04.223500+03:00",
   "cursor": "653",
   "posts": [
    {
@@ -4443,7 +4443,7 @@
    "401885376": "pre",
    "401888552": "pre",
    "1817158": "pre",
-   "1817157": "pre",
+   "1817157": "in",
    "1817163": "in",
    "1817164": "pre",
    "401888550": "pre",
@@ -93234,54 +93234,50 @@
   "usage_day": "2026-12-04",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 155,
+    "requests": 156,
     "tokens": 118874,
-    "rate_limited": 60
+    "rate_limited": 61
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 132,
+    "requests": 133,
     "tokens": 123864,
-    "rate_limited": 47
+    "rate_limited": 48
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 92,
+    "requests": 94,
     "tokens": 2341,
-    "rate_limited": 90
+    "rate_limited": 92
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 103,
+    "requests": 105,
     "tokens": 95060,
-    "rate_limited": 72
+    "rate_limited": 74
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 151,
-    "tokens": 244846,
+    "requests": 153,
+    "tokens": 248811,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1746
+    "tokens": 1631
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/napadayuschiy-krasnodara-vorobev-match-s-rubinom-ochen-vazhnyy-s-tochki-zreniya-turnirnoy-tablicy-2482293/",
-    "at": "2026-12-04T07:58:22.600792+00:00",
-    "status": "no_valid_draft",
-    "title": "Нападающий «Краснодара» Воробьев: «Матч с «Рубином» — очень важный с точки зрения турнирной таблицы»"
-   },
-   {
-    "id": "g2-esports-pereigrala-legacy-na-pgl-major-singapore-2026",
-    "at": "2026-12-04T08:02:42.791074+00:00",
-    "status": "quantity_relation_mismatch",
-    "title": "G2 Esports переиграла Legacy на PGL Major Singapore 2026",
-    "review_reason": "",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/kamancev-rasskazal-o-sozdanii-vserossiyskoy-federacii-sudey-2482295/",
     "at": "2026-12-04T08:03:27.910581+00:00",
@@ -93805,19 +93801,32 @@
     "at": "2026-12-04T11:09:53.499482+00:00",
     "status": "no_valid_draft",
     "title": "Сможет ли Spirit победить FUT Esports и пройти в плей-офф PGL Major Singapore 2026?"
+   },
+   {
+    "id": "ropz-o-vitality-zabavno-chto-mozhno-provesti-uzhasnyi-sezon-vyigrat-meidzhor-i",
+    "at": "2026-12-04T11:11:34.463278+00:00",
+    "status": "no_valid_draft",
+    "title": "Ropz о Vitality: «Забавно, что можно провести ужасный сезон, выиграть мейджор — и всё остальное уже не имеет значения»"
+   },
+   {
+    "id": "team-vitality-obygrala-natus-vincere-na-pgl-major-singapore-2026",
+    "at": "2026-12-04T11:12:12.091823+00:00",
+    "status": "no_valid_draft",
+    "title": "Team Vitality обыграла Natus Vincere на PGL Major Singapore 2026"
    }
   ],
   "deferred": {
-   "332f5dea971abaa6dedc": "2026-12-04T14:09:20.729008+03:00",
-   "0f2fcffc9d7150622aca": "2026-12-04T14:09:20.729008+03:00",
-   "5af7f500899f100b3eb7": "2026-12-04T14:09:20.729008+03:00",
-   "e1ade5cef91483240e36": "2026-12-04T14:09:20.729008+03:00",
-   "b0f91431716a11babd4f": "2026-12-04T14:09:20.729008+03:00",
    "ead707d22a1532e63558": "2026-12-04T14:25:39.931258+03:00",
    "d4e53beaf91b55407fb1": "2026-12-04T14:25:39.931258+03:00",
    "83485c6ec0532b05d5ac": "2026-12-04T14:25:39.931258+03:00",
    "c0b72da0a1bf8d23f183": "2026-12-04T14:15:39.931258+03:00",
-   "c0b57354220628b0d698": "2026-12-04T14:15:39.931258+03:00"
+   "c0b57354220628b0d698": "2026-12-04T14:15:39.931258+03:00",
+   "8e15c29a07a93ba55c84": "2026-12-04T14:20:04.223500+03:00",
+   "332f5dea971abaa6dedc": "2026-12-04T14:30:04.223500+03:00",
+   "241e99e001e4eb922375": "2026-12-04T14:20:04.223500+03:00",
+   "e0df183e5224068a6f78": "2026-12-04T14:30:04.223500+03:00",
+   "299826a4ff99d54f72aa": "2026-12-04T14:30:04.223500+03:00",
+   "a69acd35fff0cfeef9ef": "2026-12-04T14:30:04.223500+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
