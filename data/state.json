@@ -1563,7 +1563,7 @@
  "value_day": "2026-12-04",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-03",
- "site_stamp": "1708|10975|2026-12-04 11|6|f5d064d10b5ae38a",
+ "site_stamp": "1708|10977|2026-12-04 11|6|3ed88985a97bd19c",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1706,7 +1706,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-04T11:27:47.824187+03:00",
+ "news_next": "2026-12-04T11:31:06.049450+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -1737,7 +1737,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 10975,
+ "dz_last": 10977,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -2078,7 +2078,7 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 10975,
+ "vk_story_last": 10977,
  "vk_story_err": null,
  "push_weekly": "2026-48",
  "vk_story_at": 1796344372.9884264,
@@ -3507,7 +3507,7 @@
   "quote_matches": 387
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-04T11:25:47.824187+03:00",
+  "last_poll": "2026-12-04T11:29:06.049450+03:00",
   "cursor": "652",
   "posts": [
    {
@@ -4503,21 +4503,6 @@
   }
  },
  "forecast_decisions": {
-  "football|E1|401880132": {
-   "reason": "no_qualified_real_market",
-   "checked_at": "2026-11-28T14:53:23.138956+00:00",
-   "kickoff": "2026-11-28T18:00:00+03:00",
-   "sport": "football",
-   "id": "401880132",
-   "home": "Миллуолл",
-   "away": "Бернли",
-   "priced_markets": 5,
-   "market": "Обе забьют — да",
-   "probability": 0.5964,
-   "odds": 1.56,
-   "edge": -0.06962,
-   "estimated": true
-  },
   "football|E1|401880130": {
    "reason": "no_qualified_real_market",
    "checked_at": "2026-11-28T14:53:23.910555+00:00",
@@ -11927,6 +11912,22 @@
    "odds": 1.63,
    "edge": -0.06862,
    "estimated": true
+  },
+  "football|JPN|401877522": {
+   "reason": "published",
+   "checked_at": "2026-12-04T08:29:39.383609+00:00",
+   "kickoff": "2026-12-04T12:30:00+03:00",
+   "sport": "football",
+   "id": "401877522",
+   "home": "Токио",
+   "away": "Кавасаки Фронтале",
+   "market": "П1",
+   "strategy": "external_trial",
+   "source_count": 5,
+   "probability": 0.58,
+   "odds": 1.62,
+   "edge": -0.0604,
+   "estimated": false
   }
  },
  "source_trial": {
@@ -40996,6 +40997,76 @@
     "settled_at": "2026-12-04T05:55:25.839106+00:00",
     "hit": false,
     "profit_pct": -0.5
+   },
+   "football|JPN|401877522": {
+    "status": "open",
+    "id": "401877522",
+    "sport": "football",
+    "div": "JPN",
+    "kickoff": "2026-12-04T12:30:00+03:00",
+    "published_at": "2026-12-04T08:29:35.889463+00:00",
+    "msg_id": 10976,
+    "tip": {
+     "key": "H",
+     "label": "П1",
+     "p": 0.58,
+     "odds": 1.62,
+     "est": false,
+     "stake": 0.5,
+     "strategy": "external_trial",
+     "selection_mode": "external_fallback",
+     "trial_expires_at": null,
+     "probability_origin": "baseline_model",
+     "model_edge": -0.06046,
+     "source_count": 5,
+     "source_refs": [
+      {
+       "author": "/predictors/mark-kotov-2",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/04-12-2026-tokyo-kawasaki-frontale",
+       "published_at": "2026-12-03T07:55:00+00:00",
+       "observed_at": "2026-12-03T07:59:40.732333+00:00",
+       "odds": 1.64,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/ramzil-khaybullin-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/04-12-2026-tokyo-kawasaki-frontale",
+       "published_at": "2026-12-03T21:16:00+00:00",
+       "observed_at": "2026-12-03T21:21:39.495641+00:00",
+       "odds": 1.64,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/artem-macola",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/04-12-2026-tokyo-kawasaki-frontale",
+       "published_at": "2026-12-03T23:16:00+00:00",
+       "observed_at": "2026-12-03T23:26:40.924100+00:00",
+       "odds": 1.62,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/maks-mel-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/04-12-2026-tokyo-kawasaki-frontale",
+       "published_at": "2026-12-04T01:47:00+00:00",
+       "observed_at": "2026-12-04T01:50:16.076269+00:00",
+       "odds": 1.62,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksandr-mamaev-8",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/04-12-2026-tokyo-kawasaki-frontale",
+       "published_at": "2026-12-04T03:29:00+00:00",
+       "observed_at": "2026-12-04T03:36:16.893940+00:00",
+       "odds": 1.62,
+       "price_kind": "author_recorded"
+      }
+     ]
+    }
    }
   }
  },
@@ -93022,23 +93093,23 @@
   "usage_day": "2026-12-04",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 105,
+    "requests": 106,
     "tokens": 96852,
-    "rate_limited": 28
+    "rate_limited": 29
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 85,
-    "tokens": 99639,
-    "rate_limited": 16
+    "requests": 87,
+    "tokens": 101224,
+    "rate_limited": 17
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 19,
+    "requests": 20,
     "tokens": 0,
-    "rate_limited": 19
+    "rate_limited": 20
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 20,
-    "tokens": 10358,
+    "requests": 21,
+    "tokens": 12484,
     "rate_limited": 17
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
@@ -93050,41 +93121,22 @@
   "last_ai_events": [
    {
     "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1552
+    "model": "openai/gpt-oss-120b",
+    "status": 429
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 855
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
     "status": 429
    },
    {
     "provider": "OPENROUTER_KEY",
     "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 200,
-    "tokens": 3859
+    "tokens": 2126
    }
   ],
   "checks": [
-   {
-    "id": "d1ledez-o-porazhenii-ot-legacy-na-meidzhore-anlaki",
-    "at": "2026-12-03T20:29:21.891153+00:00",
-    "status": "no_valid_draft",
-    "title": "D1Ledez о поражении от Legacy на мейджоре: «Анлаки»"
-   },
-   {
-    "id": "g2-esports-zakryla-molodezhnyi-sostav-po-cs2-iz-za-nizkikh-prodazh-stikerov",
-    "at": "2026-12-03T20:29:31.736723+00:00",
-    "status": "no_valid_draft",
-    "title": "G2 Esports закрыла молодежный состав по CS2 из-за низких продаж стикеров"
-   },
    {
     "id": "aurora-gaming-proigrala-ninjas-in-pyjamas-na-pgl-major-singapore-2026",
     "at": "2026-12-03T20:29:44.969164+00:00",
@@ -93591,6 +93643,18 @@
     "at": "2026-12-04T08:28:59.389753+00:00",
     "status": "photo_unavailable",
     "title": "Тренер «Краснодара» Мусаев: «Была бы моя воля, я бы ни на одну пресс-конференцию не приходил»"
+   },
+   {
+    "id": "smozhet-li-spirit-pobedit-fut-esports-i-proiti-v-plei-off-pgl-major-singapore",
+    "at": "2026-12-04T08:30:31.005536+00:00",
+    "status": "no_valid_draft",
+    "title": "Сможет ли Spirit победить FUT Esports и пройти в плей-офф PGL Major Singapore 2026?"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/musaev-zayavil-chto-krasnodar-rasschityvaet-podpisat-treh-futbolistov-zimoy-2482265/",
+    "at": "2026-12-04T08:31:03.273121+00:00",
+    "status": "no_valid_draft",
+    "title": "Мусаев заявил, что «Краснодар» рассчитывает подписать трех футболистов зимой"
    }
   ],
   "deferred": {
@@ -93603,7 +93667,6 @@
    "00b04b369a6fb7883454": "2026-12-04T11:33:47.694502+03:00",
    "59e07a52b33ba6ea3089": "2026-12-04T11:33:47.694502+03:00",
    "693978afc91cb1fb322d": "2026-12-04T11:33:47.694502+03:00",
-   "c0b57354220628b0d698": "2026-12-04T11:27:47.389546+03:00",
    "f3daa05a52409870b7e0": "2026-12-04T11:37:47.389546+03:00",
    "7e9760bc83faa87a0973": "2026-12-04T11:37:47.389546+03:00",
    "3f80145a78a1261c17c3": "2026-12-04T11:37:47.389546+03:00",
@@ -93618,7 +93681,13 @@
    "ead707d22a1532e63558": "2026-12-04T11:45:47.824187+03:00",
    "0fb3a0eee7684c07a4b3": "2026-12-04T11:35:47.824187+03:00",
    "f339f37f3a603efe1cda": "2026-12-04T11:45:47.824187+03:00",
-   "4c0466a4f6544f1d47a5": "2026-12-04T11:45:47.824187+03:00"
+   "4c0466a4f6544f1d47a5": "2026-12-04T11:45:47.824187+03:00",
+   "c0b57354220628b0d698": "2026-12-04T11:39:06.049450+03:00",
+   "a27e00a6243484f75cd5": "2026-12-04T11:49:06.049450+03:00",
+   "96a118be1b9ecb3d5ce8": "2026-12-04T11:39:06.049450+03:00",
+   "90a104ecd5ad821ae332": "2026-12-04T11:49:06.049450+03:00",
+   "0818b4f6222d38f3ff31": "2026-12-04T11:49:06.049450+03:00",
+   "1eaf695d2b43dbfca614": "2026-12-04T11:49:06.049450+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
