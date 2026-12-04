@@ -1,4 +1,4 @@
-"""Licensed entity photographs. No generic-sport substitution for a named subject."""
+"""Verified subject photos, then neutral sports equipment; never another athlete."""
 import re,io
 from urllib.parse import urlsplit
 import requests
@@ -75,14 +75,15 @@ def find(title,text,sport,state):
  from .news_stock import entity_candidates
  from .news_entities import clubs
  search_until=time.monotonic()+120
+ identity_until=search_until-40
  entities=photos.names(title,text,singles=False)[:6]
  if not entities:entities=photos.names(title,'')[:2]
- def choose(pool):
+ def choose(pool,until=None):
+  until=until or identity_until
   pool.sort(key=lambda p: int(next(iter(re.findall(r'(?:19|20)\d{2}',p.get('captured_at') or '')),0)),reverse=True)
-  for p in pool[:6]:
-   if time.monotonic()>search_until:break
-   if not licensed(p) or not no_credit_photo(p) or p['url'] in state.get('img_used',[]):continue
-   if not acceptable_metadata(p):continue
+  pool=[p for p in pool if licensed(p) and no_credit_photo(p) and p['url'] not in state.get('img_used',[]) and acceptable_metadata(p)]
+  for p in pool[:8]:
+   if time.monotonic()>until:break
    raw=download(p['url'])
    if not raw:continue
    fingerprint=dhash(raw)
@@ -105,23 +106,50 @@ def find(title,text,sport,state):
    result.append({**p,'entity':entity,'query':en or entity,'role':'archive_subject_portrait' if p.get('identity_kind')=='person' else 'archive_club_illustration'})
   return result
  for entity in entities:
-  if time.monotonic()>search_until:break
+  if time.monotonic()>identity_until:break
   matches,en=photos._wikidata(entity,sport)
   selected=choose(verified(matches,en,entity))
   if selected:return selected
-  if en and time.monotonic()<search_until:
+  if en and time.monotonic()<identity_until:
    selected=choose(verified(entity_candidates(entity,sport),en,entity))
    if selected:return selected
  venues=[v for v in entities if re.search(r'major|masters|\bopen\b|\batp\b|\bwta\b|stadium|arena|стадион|арен|турнир|чемпионат',v,re.I)]
  for entity in list(dict.fromkeys(clubs(title+' '+text[:900])+venues))[:6]:
-  if time.monotonic()>search_until:break
+  if time.monotonic()>identity_until:break
   selected=choose(photos.venue_photos(entity,sport))
   if selected:return selected
   selected=choose(entity_candidates(entity,sport))
   if selected:return selected
+ # Context illustration: neutral equipment, without another person's identity,
+ # another club's badge or a claim to depict the reported event.
+ for pool in equipment_pools(sport):
+  if time.monotonic()>search_until:break
+  selected=choose(pool,search_until)
+  if selected:return selected
+
  return None
 
 
 def remember(state,p):
  photos.remember(state,p['url']);history=state.setdefault('newsroom',{}).setdefault('image_hashes',[])
  history.append(p['hash']);del history[:-300]
+
+
+def equipment_pools(sport):
+ queries={
+  'football':('soccer ball','football ball'),
+  'hockey':('ice hockey puck','ice hockey stick'),
+  'basketball':('basketball ball','basketball hoop'),
+  'tennis':('tennis balls','tennis racket'),
+  'esports':('gaming keyboard','gaming mouse'),
+ }
+ for query in queries.get(sport,()):
+  rows=photos._commons_search('incategory:"CC-Zero" '+query)
+  pool=[]
+  for p in rows:
+   metadata=p.get('title','')+' '+p.get('description','')
+   if not no_credit_photo(p) or not acceptable_metadata(p):continue
+   if not all(word in metadata.casefold() for word in query.split()):continue
+   if re.search(r'portrait|\bplayers?\b|\bteam\b|\bpeople\b|\bperson\b|\bcrowd\b|screenshot|diagram|портрет|игрок|команд|болельщик|скриншот',metadata,re.I):continue
+   pool.append({**p,'entity':query,'query':query,'role':'neutral_sport_equipment','identity_sport':sport})
+  yield pool

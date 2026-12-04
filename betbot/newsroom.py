@@ -74,7 +74,7 @@ def evidence_catalog(sources):
  return catalog
 
 
-def review(news,sources,ask,require_depth=False):
+def review(news,sources,ask,require_depth=False,feedback=""):
  if require_depth:
   from .news_policy import depth
   content=depth(news["text"])
@@ -85,7 +85,8 @@ def review(news,sources,ask,require_depth=False):
  result,_=ask([{'role':'system','content':REVIEW_PROMPT},{'role':'user','content':json.dumps({
   'sources':[{'id':s['id'],'url':s.get('url',''),'title':s['title']} for s in sources],
   'evidence':[{'id':key,'text':value['quote']} for key,value in catalog.items()],
-  'title':news['title'],'body':[{'index':i,'text':p} for i,p in enumerate(paragraphs)]},ensure_ascii=False)}])
+  'editorial_feedback':feedback,
+  'title':news['title'],'body':[{'index':i,'text':p,'candidate_evidence':sorted(catalog,key=lambda key:-(similarity(p,catalog[key]['quote'])+len(numbers(p)&numbers(catalog[key]['quote']))))[:8]} for i,p in enumerate(paragraphs)]},ensure_ascii=False)}])
  if isinstance(result,dict):
   def expand(refs):
    if not isinstance(refs,list):return refs
@@ -111,7 +112,8 @@ def review(news,sources,ask,require_depth=False):
   distinct={normalized(e['quote']) for row in rows for e in row['evidence']}
   if len(distinct)<3:return {'passed':False,'reason':'insufficient_evidence_variety','review':{'reason':'Нужны минимум три разных содержательных факта, подтверждённые разными конкретными фрагментами исходников; нельзя растягивать один комментарий на несколько абзацев.'}}
  if any(not numbers(paragraphs[row['index']])<=numbers(' '.join(e['quote'] for e in row['evidence'])) for row in rows):
-  return {'passed':False,'reason':'paragraph_number_mismatch'}
+  missing=[{'index':row['index'],'numbers':sorted(numbers(paragraphs[row['index']])-numbers(' '.join(e['quote'] for e in row['evidence'])))} for row in rows if not numbers(paragraphs[row['index']])<=numbers(' '.join(e['quote'] for e in row['evidence']))]
+  return {'passed':False,'reason':'paragraph_number_mismatch','review':{'reason':'Неверно выбраны подтверждения чисел для абзацев: '+json.dumps(missing,ensure_ascii=False)+'. Проверь candidate_evidence, выбери фрагменты с этими числами и тем же событием. Сам текст и числа не меняй.'}}
  source=' '.join(s['title']+' '+s['text'] for s in sources)
  if not names_supported(news['title']+' '+news['text'],source):return {'passed':False,'reason':'unsupported_name'}
  if not numbers(news['title']+' '+news['text'])<=numbers(source):return {'passed':False,'reason':'unsupported_number'}
@@ -136,7 +138,7 @@ def review(news,sources,ask,require_depth=False):
          'quotes_exact':all(normalized(q) in normalized(source) for q in re.findall(r'«([^«»]{60,})»',text))}
  passed=all(checks.values())
  return {'passed':passed,'reason':'ready' if passed else 'quality_threshold','checks':checks,
-         'review':{'reason':'Исправь замечания: '+', '.join(k for k,v in checks.items() if not v)+'. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, например: По мнению Геркуса, ... . Факты не меняй.'},
+         'review':{'reason':'Исправь замечания: '+', '.join(k for k,v in checks.items() if not v)+'. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.'},
          'metrics':{'long_verbatim_fraction':round(copied,3),'source_count':len(sources),'paragraph_count':len(paragraphs)},
          'evidence':result,'source_count':len(sources)}
 
@@ -203,8 +205,8 @@ def prepare(item,sources,rewrite,ask):
  draft=copyedit(draft,ask)
  if not draft:return None,{'passed':False,'reason':'copyeditor_unavailable'}
  quality=review(draft,sources,ask,require_depth=True)
- if quality.get('reason')=='unverifiable_evidence':
-  quality=review(draft,sources,ask,require_depth=True)
+ if quality.get('reason') in ('unverifiable_evidence','paragraph_number_mismatch'):
+  quality=review(draft,sources,ask,require_depth=True,feedback=str((quality.get('review') or {}).get('reason','Выбери номера подтверждений для каждого абзаца, не цитаты.')))
  if not quality['passed'] and quality.get('review','present') is not None:
   feedback=str((quality.get('review') or {}).get('reason',quality.get('reason','editorial_check')))[:1000]
   if quality.get('reason')=='quantity_relation_mismatch':feedback='Изменён смысл числовых условий: плюс/ещё не равно включая; до не равно точная сумма; от не равно до. Сохрани условия и единицы дословно из источника.'

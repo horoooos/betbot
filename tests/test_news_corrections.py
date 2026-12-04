@@ -29,12 +29,12 @@ class PhotoIdentityTests(unittest.TestCase):
         self.assertFalse(photos.sport_identity('российский спортивный комментатор, фигурное катание','football'))
         self.assertTrue(photos.sport_identity('Russian association football player and coach','football'))
     def test_ambiguous_search_result_never_reaches_download_or_clip(self):
-        with patch.object(photos,'names',return_value=['Александр Гришин']),patch.object(photos,'_wikidata',return_value=([],'')),patch.object(news_photos,'openverse') as broad,patch.object(news_photos,'download') as get:
+        with patch.object(photos,'names',return_value=['Александр Гришин']),patch.object(photos,'_wikidata',return_value=([],'')),patch.object(news_photos,'openverse') as broad,patch.object(news_photos,'download') as get,patch.object(news_photos,'equipment_pools',return_value=[]):
             self.assertIsNone(news_photos.find('Александр Гришин','бывший футболист','football',{}))
         broad.assert_not_called();get.assert_not_called()
     def test_conflicting_image_description_rejected_even_with_identity_id(self):
         photo={'identity_id':'Q1','identity_sport':'football','description':'Татьяна Тарасова и комментатор. Фигурное катание.'}
-        with patch.object(photos,'names',return_value=['Александр Гришин']),patch.object(photos,'_wikidata',return_value=([photo],'Alexandr Grishin')),patch.object(news_photos,'download') as get:
+        with patch.object(photos,'names',return_value=['Александр Гришин']),patch.object(photos,'_wikidata',return_value=([photo],'Alexandr Grishin')),patch.object(news_photos,'download') as get,patch.object(news_photos,'equipment_pools',return_value=[]):
             self.assertIsNone(news_photos.find('Александр Гришин','','football',{}))
         get.assert_not_called()
     def test_wikidata_skips_first_same_name_commentator_and_uses_footballer(self):

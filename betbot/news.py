@@ -380,14 +380,19 @@ def run(state: dict, now: pd.Timestamp, brand: str) -> None:
     from . import newsroom, news_photos
     for shift in range(len(ORDER)):
         sport = ORDER[(i + shift) % len(ORDER)]
+        sport_tries = 0
         if time.monotonic()>_EDITORIAL_DEADLINE:
             state["news_next"]=(now+pd.Timedelta(minutes=6)).isoformat();return
         fresh = [x for x in _items(sport,deadline=_EDITORIAL_DEADLINE) if x["id"] not in seen and not newsroom.deferred(state,x,now) and now.tz_convert("UTC") - pd.Timedelta(hours=6) < x["when"] <= now.tz_convert("UTC") + pd.Timedelta(minutes=3)]
         fresh.sort(key=lambda x: -newsroom.rank(x,now))  # сначала новости с фото в ленте
         for item in fresh[:12]:
+            if sport_tries >= 1:
+                break  # One editorial candidate per sport before serving another sport.
             if tries >= MAX_TRIES or checked >= 6 or time.monotonic()>_EDITORIAL_DEADLINE:  # остальное — в следующий запуск (через пару минут)
                 state["news_next"] = (now + pd.Timedelta(minutes=2)).isoformat()
                 return
+            # Persist the next sport before any editorial/photo rejection.
+            state["news_i"] = (i + shift + 1) % len(ORDER)
             seen.append(item["id"])
             checked += 1
             item["body"], og = _article(item)
@@ -407,6 +412,7 @@ def run(state: dict, now: pd.Timestamp, brand: str) -> None:
             sources=newsroom.research(item,fresh,_article)
             item={**item,'body':'\n\n'.join('['+v['id']+'] '+v['title']+'\n'+v['text'] for v in sources)}
             tries += 1
+            sport_tries += 1
             offset=len(_AI_EVENTS)
             news,quality = newsroom.prepare(item,sources,_rewrite,_ask)
             newsroom.usage(state,_AI_EVENTS[offset:],now)
