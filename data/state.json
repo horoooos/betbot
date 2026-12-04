@@ -1712,7 +1712,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-04T13:46:38.218018+03:00",
+ "news_next": "2026-12-04T13:51:20.729008+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3514,7 +3514,7 @@
   "quote_matches": 387
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-04T13:44:38.218018+03:00",
+  "last_poll": "2026-12-04T13:49:20.729008+03:00",
   "cursor": "653",
   "posts": [
    {
@@ -4551,7 +4551,8 @@
    "401901997": "pre",
    "401901996": "pre",
    "401899512": "pre",
-   "401876384": "pre"
+   "401876384": "pre",
+   "401879788": "pre"
   },
   "daily": {
    "day": "2026-12-04"
@@ -11880,7 +11881,7 @@
   },
   "esports|CS2|1817157": {
    "reason": "no_real_odds",
-   "checked_at": "2026-12-04T10:36:45.998082+00:00",
+   "checked_at": "2026-12-04T10:49:51.987058+00:00",
    "kickoff": "2026-12-04T14:05:00+03:00",
    "sport": "esports",
    "id": "1817157",
@@ -11911,7 +11912,7 @@
   },
   "esports|DOTA|1847891": {
    "reason": "insufficient_history_or_odds",
-   "checked_at": "2026-12-04T10:36:36.739941+00:00",
+   "checked_at": "2026-12-04T10:49:43.157799+00:00",
    "kickoff": "2026-12-04T14:00:00+03:00",
    "sport": "esports",
    "id": "1847891",
@@ -11920,7 +11921,7 @@
   },
   "esports|DOTA|1847890": {
    "reason": "no_real_odds",
-   "checked_at": "2026-12-04T10:36:40.353618+00:00",
+   "checked_at": "2026-12-04T10:49:46.102265+00:00",
    "kickoff": "2026-12-04T14:00:00+03:00",
    "sport": "esports",
    "id": "1847890",
@@ -11935,7 +11936,7 @@
   },
   "esports|DOTA|1847889": {
    "reason": "no_real_odds",
-   "checked_at": "2026-12-04T10:36:43.459317+00:00",
+   "checked_at": "2026-12-04T10:49:49.417836+00:00",
    "kickoff": "2026-12-04T14:00:00+03:00",
    "sport": "esports",
    "id": "1847889",
@@ -93231,59 +93232,36 @@
   "usage_day": "2026-12-04",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 149,
-    "tokens": 115127,
-    "rate_limited": 57
+    "requests": 151,
+    "tokens": 116545,
+    "rate_limited": 58
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 127,
+    "requests": 128,
     "tokens": 120805,
-    "rate_limited": 44
+    "rate_limited": 45
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 85,
+    "requests": 88,
     "tokens": 2341,
-    "rate_limited": 83
+    "rate_limited": 86
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 96,
+    "requests": 99,
     "tokens": 95060,
-    "rate_limited": 65
+    "rate_limited": 68
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 140,
-    "tokens": 220465,
+    "requests": 145,
+    "tokens": 234691,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1786
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 864
-   },
-   {
     "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1368
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
    },
    {
     "provider": "GROQ_KEY",
@@ -93304,36 +93282,54 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1911
+    "tokens": 3621
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 870
+    "tokens": 851
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1387
+    "tokens": 3892
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1262
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 4600
    }
   ],
   "checks": [
-   {
-    "id": "smozhet-li-spirit-pobedit-fut-esports-i-proiti-v-plei-off-pgl-major-singapore",
-    "at": "2026-12-04T07:48:11.528180+00:00",
-    "status": "no_valid_draft",
-    "title": "Сможет ли Spirit победить FUT Esports и пройти в плей-офф PGL Major Singapore 2026?"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/musaev-zayavil-o-namerenii-krasnodara-prervat-pobednuyu-seriyu-rubina-2482266/",
-    "at": "2026-12-04T07:48:25.751397+00:00",
-    "status": "editor_rejected",
-    "title": "Тренер «Краснодара» Мусаев: «Нам нужно сделать все, чтобы прекратить победную серию «Рубина»",
-    "review_reason": "В первом абзаце утверждается, что «казанская команда сейчас находится в отличной форме», но в предоставленных источниках нет подтверждающего фрагмента. Все остальные утверждения подтверждены, однако отсутствие подтверждения для этого факта делает новость неполной.",
-    "scores": null
-   },
    {
     "id": "g2-esports-pereigrala-legacy-na-pgl-major-singapore-2026",
     "at": "2026-12-04T07:52:10.320614+00:00",
@@ -93857,13 +93853,26 @@
     "at": "2026-12-04T10:49:15.857352+00:00",
     "status": "photo_unavailable",
     "title": "Pimp про NIP на мейджоре: «Команда показывает чертовски крепкую игру!»"
+   },
+   {
+    "id": "team-falcons-poterpela-porazheniye-ot-ninjas-in-pyjamas-na-pgl-major-singapore",
+    "at": "2026-12-04T10:50:21.740705+00:00",
+    "status": "no_valid_draft",
+    "title": "Team Falcons потерпела поражение от Ninjas in Pyjamas на PGL Major Singapore 2026"
+   },
+   {
+    "id": "pochemu-kapsuly-so-stikerami-v-cs2-nikogda-ne-vernut-sya-i-kak-yeto-povliyayet",
+    "at": "2026-12-04T10:54:40.288421+00:00",
+    "status": "body_too_thin",
+    "title": "Почему капсулы со стикерами в CS2 никогда не вернутся и как это повлияет на сцену?",
+    "review_reason": "Материал слишком сухой: нужны минимум 3 разных содержательных абзаца и 550 знаков. Используй детали и контекст исходников без выдумок и повторов.",
+    "scores": null
    }
   ],
   "deferred": {
    "299826a4ff99d54f72aa": "2026-12-04T13:50:05.056638+03:00",
    "ed65696bf56020ad56e2": "2026-12-04T13:50:05.056638+03:00",
    "0f32662f734946e864da": "2026-12-04T13:50:05.056638+03:00",
-   "c0b72da0a1bf8d23f183": "2026-12-04T13:46:13.600744+03:00",
    "e0df183e5224068a6f78": "2026-12-04T13:56:13.600744+03:00",
    "3776ef609fa62413dc99": "2026-12-04T13:56:13.600744+03:00",
    "6e79a15a605aee51064e": "2026-12-04T13:56:13.600744+03:00",
@@ -93877,7 +93886,13 @@
    "386aa15b47037658a026": "2026-12-04T14:00:13.096609+03:00",
    "8e15c29a07a93ba55c84": "2026-12-04T13:54:38.218018+03:00",
    "241e99e001e4eb922375": "2026-12-04T13:54:38.218018+03:00",
-   "4a8003187b9b8d26373d": "2026-12-04T14:04:38.218018+03:00"
+   "4a8003187b9b8d26373d": "2026-12-04T14:04:38.218018+03:00",
+   "c0b72da0a1bf8d23f183": "2026-12-04T13:59:20.729008+03:00",
+   "332f5dea971abaa6dedc": "2026-12-04T14:09:20.729008+03:00",
+   "0f2fcffc9d7150622aca": "2026-12-04T14:09:20.729008+03:00",
+   "5af7f500899f100b3eb7": "2026-12-04T14:09:20.729008+03:00",
+   "e1ade5cef91483240e36": "2026-12-04T14:09:20.729008+03:00",
+   "b0f91431716a11babd4f": "2026-12-04T14:09:20.729008+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
