@@ -1712,7 +1712,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-04T12:20:15.017364+03:00",
+ "news_next": "2026-12-04T12:27:07.293687+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3324,7 +3324,7 @@
   "external_sources": {
    "providers": {
     "legalbet": {
-     "at": "2026-12-04T08:55:02.564815+00:00",
+     "at": "2026-12-04T09:25:07.293687+00:00",
      "status": "ok",
      "discovered": 0,
      "pages": 0,
@@ -3335,29 +3335,29 @@
      "contexts": 0
     },
     "livesport": {
-     "at": "2026-12-04T08:55:02.564815+00:00",
+     "at": "2026-12-04T09:25:07.293687+00:00",
      "status": "ok",
-     "discovered": 11,
+     "discovered": 13,
      "pages": 6,
-     "opinions": 6,
+     "opinions": 8,
      "mapped": 3,
-     "articles_available": 17,
-     "next_offset": 14,
+     "articles_available": 20,
+     "next_offset": 7,
      "contexts": 4
     },
     "metaratings": {
-     "at": "2026-12-04T08:55:02.564815+00:00",
+     "at": "2026-12-04T09:25:07.293687+00:00",
      "status": "ok",
      "discovered": 8,
      "pages": 6,
      "opinions": 20,
-     "mapped": 2,
+     "mapped": 3,
      "articles_available": 33,
-     "next_offset": 13,
+     "next_offset": 11,
      "contexts": 5
     },
     "rb": {
-     "at": "2026-12-04T08:55:02.564815+00:00",
+     "at": "2026-12-04T09:25:07.293687+00:00",
      "status": "ok",
      "discovered": 1,
      "pages": 1,
@@ -3368,21 +3368,21 @@
      "contexts": 1
     },
     "vseprosport": {
-     "at": "2026-12-04T08:55:02.564815+00:00",
+     "at": "2026-12-04T09:25:07.293687+00:00",
      "status": "ok",
-     "discovered": 2,
-     "pages": 1,
+     "discovered": 5,
+     "pages": 4,
      "opinions": 0,
      "mapped": 0,
      "articles_available": 10,
-     "next_offset": 3,
+     "next_offset": 8,
      "page_errors": 1,
-     "contexts": 1
+     "contexts": 3
     }
    },
    "opinions": 146,
    "snapshots": 0,
-   "contexts": 450,
+   "contexts": 452,
    "model": {
     "weight": 0.0,
     "status": "collecting",
@@ -3513,7 +3513,7 @@
   "quote_matches": 387
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-04T12:18:15.017364+03:00",
+  "last_poll": "2026-12-04T12:25:07.293687+03:00",
   "cursor": "652",
   "posts": [
    {
@@ -11938,7 +11938,7 @@
   },
   "esports|CS2|1817163": {
    "reason": "insufficient_history_or_odds",
-   "checked_at": "2026-12-04T09:15:11.443229+00:00",
+   "checked_at": "2026-12-04T09:25:46.678240+00:00",
    "kickoff": "2026-12-04T13:00:00+03:00",
    "sport": "esports",
    "id": "1817163",
@@ -93140,28 +93140,28 @@
   "usage_day": "2026-12-04",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 120,
-    "tokens": 103372,
-    "rate_limited": 38
-   },
-   "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 98,
-    "tokens": 107468,
-    "rate_limited": 24
-   },
-   "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 41,
-    "tokens": 2341,
+    "requests": 122,
+    "tokens": 104931,
     "rate_limited": 39
    },
+   "GROQ_KEY/openai/gpt-oss-120b": {
+    "requests": 101,
+    "tokens": 108306,
+    "rate_limited": 26
+   },
+   "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
+    "requests": 45,
+    "tokens": 2341,
+    "rate_limited": 43
+   },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 52,
+    "requests": 56,
     "tokens": 95060,
-    "rate_limited": 21
+    "rate_limited": 25
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 42,
-    "tokens": 61051,
+    "requests": 50,
+    "tokens": 73485,
     "rate_limited": 0
    }
   },
@@ -93170,7 +93170,13 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2290
+    "tokens": 1762
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 755
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -93186,52 +93192,27 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1008
+    "tokens": 1804
    },
    {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 2261
+    "tokens": 838
    },
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
     "status": 429
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 791
+    "tokens": 1818
    }
   ],
   "checks": [
-   {
-    "id": "team-falcons-ili-ninjas-in-pyjamas-kto-oderzhit-vtoruyu-pobedu-na-pgl-major",
-    "at": "2026-12-03T21:36:58.105219+00:00",
-    "status": "no_valid_draft",
-    "title": "Team Falcons или Ninjas in Pyjamas — кто одержит вторую победу на PGL Major Singapore 2026?"
-   },
-   {
-    "id": "aurora-gaming-proigrala-ninjas-in-pyjamas-na-pgl-major-singapore-2026",
-    "at": "2026-12-03T21:37:04.096386+00:00",
-    "status": "no_valid_draft",
-    "title": "Aurora Gaming проиграла Ninjas in Pyjamas на PGL Major Singapore 2026"
-   },
-   {
-    "id": "https://www.sport-express.ru/tennis/wta/news/mirra-andreeva-voshla-v-top-10-samyh-vysokooplachivaemyh-sportsmenok-2026-goda-po-versii-sportico-polnyy-reyting-2482051/",
-    "at": "2026-12-03T21:46:45.680095+00:00",
-    "status": "paragraph_number_mismatch",
-    "title": "Мирра Андреева вошла в топ-10 самых высокооплачиваемых спортсменок 2026 года по версии Sportico",
-    "review_reason": "",
-    "scores": null
-   },
    {
     "id": "g2-esports-zakryla-molodezhnyi-sostav-po-cs2-iz-za-nizkikh-prodazh-stikerov",
     "at": "2026-12-03T21:47:55.514744+00:00",
@@ -93731,6 +93712,28 @@
     "title": "Каманцев объяснил необходимость привлечения иностранных специалистов в российское судейство",
     "review_reason": "Материал слишком сухой: нужны минимум 3 разных содержательных абзаца и 550 знаков. Используй детали и контекст исходников без выдумок и повторов.",
     "scores": null
+   },
+   {
+    "id": "smozhet-li-spirit-pobedit-fut-esports-i-proiti-v-plei-off-pgl-major-singapore",
+    "at": "2026-12-04T09:26:15.915820+00:00",
+    "status": "no_valid_draft",
+    "title": "Сможет ли Spirit победить FUT Esports и пройти в плей-офф PGL Major Singapore 2026?"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/kamancev-rasskazal-o-razrabotke-novoy-sistemy-premirovaniya-futbolnyh-arbitrov-2482303/",
+    "at": "2026-12-04T09:29:09.008125+00:00",
+    "status": "body_too_thin",
+    "title": "Каманцев рассказал о разработке новой системы премирования футбольных арбитров",
+    "review_reason": "Материал слишком сухой: нужны минимум 3 разных содержательных абзаца и 550 знаков. Используй детали и контекст исходников без выдумок и повторов.",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/trener-krasnodara-musaev-byla-by-moya-volya-ya-by-ni-na-odnu-press-konferenciyu-ne-prihodil-2482292/",
+    "at": "2026-12-04T09:31:12.315756+00:00",
+    "status": "body_too_thin",
+    "title": "Тренер «Краснодара» Мусаев: «Была бы моя воля, я бы ни на одну пресс-конференцию не приходил»",
+    "review_reason": "Материал слишком сухой: нужны минимум 3 разных содержательных абзаца и 550 знаков. Используй детали и контекст исходников без выдумок и повторов.",
+    "scores": null
    }
   ],
   "deferred": {
@@ -93743,14 +93746,16 @@
    "693978afc91cb1fb322d": "2026-12-04T12:29:47.122310+03:00",
    "25fb4e4332dc67b7f1b7": "2026-12-04T12:29:47.122310+03:00",
    "2fc00020be5940ce53fa": "2026-12-04T12:29:47.122310+03:00",
-   "4c0466a4f6544f1d47a5": "2026-12-04T12:19:47.122310+03:00",
-   "c0b57354220628b0d698": "2026-12-04T12:24:44.667524+03:00",
    "9efda86466cd435796ac": "2026-12-04T12:38:15.017364+03:00",
    "acb4e8c3c37e2f3067e3": "2026-12-04T12:38:15.017364+03:00",
    "0f32662f734946e864da": "2026-12-04T12:38:15.017364+03:00",
    "59e07a52b33ba6ea3089": "2026-12-04T12:38:15.017364+03:00",
    "ee1dec4d7f3dace8aa05": "2026-12-04T12:38:15.017364+03:00",
-   "63caa62af4804f97f11f": "2026-12-04T12:38:15.017364+03:00"
+   "63caa62af4804f97f11f": "2026-12-04T12:38:15.017364+03:00",
+   "c0b57354220628b0d698": "2026-12-04T12:35:07.293687+03:00",
+   "a27e00a6243484f75cd5": "2026-12-04T12:45:07.293687+03:00",
+   "f339f37f3a603efe1cda": "2026-12-04T12:45:07.293687+03:00",
+   "4c0466a4f6544f1d47a5": "2026-12-04T12:45:07.293687+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
