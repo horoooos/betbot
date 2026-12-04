@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/nino-rasskazal-o-chem-futbolisty-zenita-govorili-v-razdevalke-posle-porazheniya-ot-rubina-2482451/",
   "https://www.sport-express.ru/football/turkey/news/galatasaray-rizespor-schet-i-rezultat-matcha-14-tura-chempionata-turcii-4-dekabrya-2026-2482568/"
  ],
- "news_i": 1,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1712,7 +1712,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-05T00:46:00.740143+03:00",
+ "news_next": "2026-12-05T00:48:09.799846+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3530,7 +3530,7 @@
   "quote_matches": 398
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-05T00:44:00.740143+03:00",
+  "last_poll": "2026-12-05T00:46:09.799846+03:00",
   "cursor": "661",
   "posts": [
    {
@@ -96346,37 +96346,36 @@
   "usage_day": "2026-12-05",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 12,
+    "requests": 13,
     "tokens": 5798,
-    "rate_limited": 8
+    "rate_limited": 9
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 12,
+    "requests": 13,
     "tokens": 6128,
-    "rate_limited": 7
+    "rate_limited": 8
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 12,
+    "requests": 15,
     "tokens": 0,
-    "rate_limited": 12
+    "rate_limited": 15
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 12,
+    "requests": 15,
     "tokens": 0,
-    "rate_limited": 12
+    "rate_limited": 15
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 26,
-    "tokens": 53405,
+    "requests": 32,
+    "tokens": 72416,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
     "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1497
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
    },
    {
     "provider": "GROQ_KEY",
@@ -96397,27 +96396,60 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 910
+    "tokens": 3764
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1092
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 429
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1503
+    "tokens": 4361
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 3899
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1112
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 4783
    }
   ],
   "checks": [
-   {
-    "id": "fut-esports-proshla-v-plei-off-pgl-major-singapore-2026-posle-pobedy-nad-team",
-    "at": "2026-12-04T15:43:35.550991+00:00",
-    "status": "no_valid_draft",
-    "title": "FUT Esports прошла в плей-офф PGL Major Singapore 2026 после победы над Team Spirit"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/kuzmichev-v-lyubom-sezone-zenit-favorit-v-borbe-za-chempionstvo-2482458/",
     "at": "2026-12-04T15:43:41.632561+00:00",
@@ -96945,6 +96977,12 @@
     "at": "2026-12-04T21:45:57.608350+00:00",
     "status": "photo_unavailable",
     "title": "«Динамо» Махачкала — «Крылья Советов»: Божин получил жуткую травму руки"
+   },
+   {
+    "id": "pochemu-kapsuly-so-stikerami-v-cs2-nikogda-ne-vernut-sya-i-kak-yeto-povliyayet",
+    "at": "2026-12-04T21:51:03.894436+00:00",
+    "status": "photo_unavailable",
+    "title": "Почему капсулы со стикерами в CS2 никогда не вернутся и как это повлияет на сцену?"
    }
   ],
   "deferred": {
@@ -96972,7 +97010,13 @@
    "65c48f2e93c795273238": "2026-12-05T01:04:00.740143+03:00",
    "9d7cd3dcfe2ba4b3a377": "2026-12-05T01:04:00.740143+03:00",
    "730eee081921298fc69b": "2026-12-05T00:54:00.740143+03:00",
-   "b9d1b9730c8986e84d9b": "2026-12-05T01:04:00.740143+03:00"
+   "b9d1b9730c8986e84d9b": "2026-12-05T01:04:00.740143+03:00",
+   "0f2fcffc9d7150622aca": "2026-12-05T01:06:09.799846+03:00",
+   "2ffeb86ebf2805cdff44": "2026-12-05T01:06:09.799846+03:00",
+   "eb24d8e1d0cf856e8182": "2026-12-05T01:06:09.799846+03:00",
+   "8068dbce403ac14686f3": "2026-12-05T01:06:09.799846+03:00",
+   "137e199c8f78344240af": "2026-12-05T01:06:09.799846+03:00",
+   "614de72f7f95200cbe70": "2026-12-05T01:06:09.799846+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
