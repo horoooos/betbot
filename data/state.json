@@ -1712,7 +1712,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-04T15:17:30.265402+03:00",
+ "news_next": "2026-12-04T15:20:14.553664+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3514,7 +3514,7 @@
   "quote_matches": 387
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-04T15:15:30.265402+03:00",
+  "last_poll": "2026-12-04T15:18:14.553664+03:00",
   "cursor": "653",
   "posts": [
    {
@@ -93746,28 +93746,28 @@
   "usage_day": "2026-12-04",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 180,
+    "requests": 181,
     "tokens": 127281,
-    "rate_limited": 78
+    "rate_limited": 79
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 158,
+    "requests": 159,
     "tokens": 133690,
-    "rate_limited": 66
+    "rate_limited": 67
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 134,
+    "requests": 137,
     "tokens": 2341,
-    "rate_limited": 132
+    "rate_limited": 135
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 145,
+    "requests": 148,
     "tokens": 95060,
-    "rate_limited": 114
+    "rate_limited": 117
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 249,
-    "tokens": 416325,
+    "requests": 257,
+    "tokens": 427168,
     "rate_limited": 0
    }
   },
@@ -93776,13 +93776,13 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1666
+    "tokens": 1686
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 653
+    "tokens": 760
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -93798,40 +93798,10 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1867
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 843
+    "tokens": 1753
    }
   ],
   "checks": [
-   {
-    "id": "hally-o-podgotovke-k-meidzhoru-my-mnogo-rabotali-nad-mappulom-nad",
-    "at": "2026-12-04T09:45:43.194127+00:00",
-    "status": "paragraph_number_mismatch",
-    "title": "Hally о подготовке к мейджору: «Мы много работали над маппулом, над взаимопониманием»",
-    "review_reason": "",
-    "scores": null
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/kamancev-obyasnil-neobhodimost-privlecheniya-inostrannyh-specialistov-v-rossiyskoe-sudeystvo-2482308/",
-    "at": "2026-12-04T09:50:52.748346+00:00",
-    "status": "body_too_thin",
-    "title": "Каманцев объяснил необходимость привлечения иностранных специалистов в российское судейство",
-    "review_reason": "Материал слишком сухой: нужны минимум 3 разных содержательных абзаца и 550 знаков. Используй детали и контекст исходников без выдумок и повторов.",
-    "scores": null
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/kamancev-rasskazal-o-razrabotke-novoy-sistemy-premirovaniya-futbolnyh-arbitrov-2482303/",
-    "at": "2026-12-04T09:53:01.719621+00:00",
-    "status": "repeated_paragraphs",
-    "title": "Каманцев рассказал о разработке новой системы премирования футбольных арбитров",
-    "review_reason": "Материал слишком сухой: нужны минимум 3 разных содержательных абзаца и 550 знаков. Используй детали и контекст исходников без выдумок и повторов.",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/kamancev-rasskazal-o-sozdanii-vserossiyskoy-federacii-sudey-2482295/",
     "at": "2026-12-04T09:54:42.140993+00:00",
@@ -94357,6 +94327,28 @@
     "title": "Pimp про NIP на мейджоре: «Команда показывает чертовски крепкую игру!»",
     "review_reason": "Материал слишком сухой: нужны минимум 3 разных содержательных абзаца и 550 знаков. Используй детали и контекст исходников без выдумок и повторов.",
     "scores": null
+   },
+   {
+    "id": "apex-posle-pobedy-nad-navi-dazhe-kogda-ya-sosu-oni-ne-mogut-nas-obygrat",
+    "at": "2026-12-04T12:20:05.730196+00:00",
+    "status": "body_too_thin",
+    "title": "ApEX после победы над NAVI: «Даже когда я сосу, они не могут нас обыграть»",
+    "review_reason": "Материал слишком сухой: нужны минимум 3 разных содержательных абзаца и 550 знаков. Используй детали и контекст исходников без выдумок и повторов.",
+    "scores": null
+   },
+   {
+    "id": "team-vitality-obygrala-natus-vincere-na-pgl-major-singapore-2026",
+    "at": "2026-12-04T12:20:31.965116+00:00",
+    "status": "no_valid_draft",
+    "title": "Team Vitality обыграла Natus Vincere на PGL Major Singapore 2026"
+   },
+   {
+    "id": "eksperty-team-spirit-favorit-v-matche-protiv-navi-na-dreamleague-s30",
+    "at": "2026-12-04T12:21:35.685679+00:00",
+    "status": "body_too_thin",
+    "title": "Эксперты: Team Spirit — фаворит в матче против NAVI на DreamLeague S30",
+    "review_reason": "Материал слишком сухой: нужны минимум 3 разных содержательных абзаца и 550 знаков. Используй детали и контекст исходников без выдумок и повторов.",
+    "scores": null
    }
   ],
   "deferred": {
@@ -94368,16 +94360,18 @@
    "1f73daffc7d5e8863c00": "2026-12-04T15:25:14.133808+03:00",
    "b0da254130ca404f557d": "2026-12-04T15:27:54.843514+03:00",
    "ead707d22a1532e63558": "2026-12-04T15:27:54.843514+03:00",
-   "3d6fff9c31f31b25930b": "2026-12-04T15:17:54.843514+03:00",
    "d4e53beaf91b55407fb1": "2026-12-04T15:27:54.843514+03:00",
    "83485c6ec0532b05d5ac": "2026-12-04T15:27:54.843514+03:00",
-   "241e99e001e4eb922375": "2026-12-04T15:17:54.843514+03:00",
    "c0b72da0a1bf8d23f183": "2026-12-04T15:21:39.487470+03:00",
    "ed65696bf56020ad56e2": "2026-12-04T15:21:39.487470+03:00",
    "0f32662f734946e864da": "2026-12-04T15:31:39.487470+03:00",
    "c0b57354220628b0d698": "2026-12-04T15:25:30.265402+03:00",
    "8e15c29a07a93ba55c84": "2026-12-04T15:25:30.265402+03:00",
-   "4a8003187b9b8d26373d": "2026-12-04T15:35:30.265402+03:00"
+   "4a8003187b9b8d26373d": "2026-12-04T15:35:30.265402+03:00",
+   "01f4c87ce772c5e12907": "2026-12-04T15:38:14.553664+03:00",
+   "3d6fff9c31f31b25930b": "2026-12-04T15:38:14.553664+03:00",
+   "241e99e001e4eb922375": "2026-12-04T15:28:14.553664+03:00",
+   "ed10602eb854f216fcf0": "2026-12-04T15:38:14.553664+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
