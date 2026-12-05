@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/match-rodina-cska-voshel-v-chislo-samyh-rezultativnyh-v-istorii-chempionata-rossii-2482896/",
   "https://www.sport-express.ru/basketball/vtb-league/news/zenit-razgromil-avtodor-s-raznicey-v-40-ochkov-v-matche-edinoy-ligi-vtb-2482851/"
  ],
- "news_i": 1,
+ "news_i": 5,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1704,7 +1704,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-06T00:49:03.795555+03:00",
+ "news_next": "2026-12-06T00:58:35.515151+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3450,15 +3450,15 @@
   "model": {
    "weight": 0.0,
    "status": "baseline_better",
-   "settled_matches": 348,
+   "settled_matches": 352,
    "required_matches": 100,
-   "trained_at": "2026-12-05T21:47:03.795555+00:00",
+   "trained_at": "2026-12-05T21:56:35.515151+00:00",
    "candidate_weight": 0.0,
    "train_matches": 277,
-   "validation_matches": 71,
+   "validation_matches": 75,
    "validation_from": "2026-12-02T00:00:00+00:00",
-   "validation_logloss": 3.0131454597773906,
-   "validation_baseline_logloss": 3.0131454597773906
+   "validation_logloss": 3.0198214755063284,
+   "validation_baseline_logloss": 3.0198214755063284
   },
   "sport_models": {
    "hockey": {
@@ -3532,7 +3532,7 @@
   "quote_matches": 432
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-06T00:47:03.795555+03:00",
+  "last_poll": "2026-12-06T00:56:35.515151+03:00",
   "cursor": "666",
   "posts": [
    {
@@ -4548,10 +4548,10 @@
    "401876381": "post",
    "401876379": "post",
    "401876674": "post",
-   "401879214": "in",
+   "401879214": "post",
    "401882783": "in",
-   "401883095": "in",
-   "401875526": "in",
+   "401883095": "post",
+   "401875526": "post",
    "401885382": "in",
    "401850709": "in",
    "401850710": "in",
@@ -100340,28 +100340,28 @@
   "usage_day": "2026-12-06",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 14,
-    "tokens": 5764,
-    "rate_limited": 10
+    "requests": 17,
+    "tokens": 7382,
+    "rate_limited": 12
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 16,
-    "tokens": 6750,
-    "rate_limited": 11
+    "requests": 18,
+    "tokens": 7710,
+    "rate_limited": 12
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 23,
+    "requests": 29,
     "tokens": 0,
-    "rate_limited": 23
+    "rate_limited": 29
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 23,
+    "requests": 29,
     "tokens": 0,
-    "rate_limited": 23
+    "rate_limited": 29
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 36,
-    "tokens": 63899,
+    "requests": 47,
+    "tokens": 85476,
     "rate_limited": 0
    }
   },
@@ -100380,7 +100380,13 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2098
+    "tokens": 2191
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1386
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -100396,18 +100402,13 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1309
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 429
+    "tokens": 2188
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1934
+    "tokens": 2398
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -100423,28 +100424,16 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2203
+    "tokens": 1342
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
-    "status": "unavailable",
-    "error": "ValueError"
+    "status": 200,
+    "tokens": 2237
    }
   ],
   "checks": [
-   {
-    "id": "g2-esports-spravilas-s-team-spirit-i-proshla-v-plei-off-pgl-major-singapore-2026",
-    "at": "2026-12-05T14:30:35.911769+00:00",
-    "status": "no_valid_draft",
-    "title": "G2 Esports справилась с Team Spirit и прошла в плей-офф PGL Major Singapore 2026"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/koksharov-budet-vosstanavlivatsya-ot-travmy-v-raspolozhenii-krasnodara-2482815/",
-    "at": "2026-12-05T14:34:39.526752+00:00",
-    "status": "photo_unavailable",
-    "title": "Кокшаров будет восстанавливаться от травмы в расположении «Краснодара»"
-   },
    {
     "id": "natus-vincere-vybili-betboom-team-iz-pgl-major-singapore-2026",
     "at": "2026-12-05T14:35:43.493215+00:00",
@@ -100974,11 +100963,23 @@
     "title": "Грушевский о разгромном поражении ЦСКА: «Ничего не осталось от той команды, которая вызывала симпатии»",
     "review_reason": "Исправь замечания: quotes_exact. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
     "scores": null
+   },
+   {
+    "id": "no-o-ne-obyasnil-pochemu-kluby-ukhodyat-iz-dota-2",
+    "at": "2026-12-05T22:00:41.203404+00:00",
+    "status": "photo_unavailable",
+    "title": "No[o]ne объяснил, почему клубы уходят из Dota 2"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/v-matche-rodina-cska-vpervye-za-20-let-igroki-obeih-komand-sdelali-po-het-triku-v-chempionate-rossii-2482941/",
+    "at": "2026-12-05T22:05:52.690678+00:00",
+    "status": "quality_threshold",
+    "title": "В матче «Родина» — ЦСКА впервые за 20 лет в чемпионате России игроки обеих команд сделали по хет-трику",
+    "review_reason": "Исправь замечания: complete_sentences. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
    }
   ],
   "deferred": {
-   "934372143468722c80ff": "2026-12-06T00:47:41.360340+03:00",
-   "6cd1a0c760399380e33e": "2026-12-06T00:47:41.360340+03:00",
    "f468b6f2ae116b61bb63": "2026-12-06T00:57:59.050534+03:00",
    "3dccbeaefc713dbe5445": "2026-12-06T00:57:59.050534+03:00",
    "f10c9f2a62f3b17a1ea6": "2026-12-06T00:57:59.050534+03:00",
@@ -100990,7 +100991,13 @@
    "e804422e846d305ea3f9": "2026-12-06T01:07:03.795555+03:00",
    "d7a122271cca279f1243": "2026-12-06T01:07:03.795555+03:00",
    "911e72aebe5a2dbd126a": "2026-12-06T01:07:03.795555+03:00",
-   "5b773d1abc8c7fe88a06": "2026-12-06T01:07:03.795555+03:00"
+   "5b773d1abc8c7fe88a06": "2026-12-06T01:07:03.795555+03:00",
+   "2d6b0d173b96a401da39": "2026-12-06T01:16:35.515151+03:00",
+   "fd9d902bfc0082aafea7": "2026-12-06T01:16:35.515151+03:00",
+   "c4473aa08213f9e9cb99": "2026-12-06T01:16:35.515151+03:00",
+   "934372143468722c80ff": "2026-12-06T01:16:35.515151+03:00",
+   "bdbf1dc5b2f88db3d3ff": "2026-12-06T01:16:35.515151+03:00",
+   "f3ff76896f9a428aa369": "2026-12-06T01:16:35.515151+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
