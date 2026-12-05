@@ -507,9 +507,10 @@
   "https://www.sport-express.ru/hockey/nhl/news/luchshie-bombardiry-nhl-5-dekabrya-2026-top-10-regulyarnogo-chempionata-lidery-po-ochkam-makdevid-drayzaytl-kaprizov-2482667/",
   "https://www.sport-express.ru/basketball/nba/news/vembanyama-ustanovil-rekord-san-antonio-po-prodolzhitelnosti-serii-matchey-s-25-ochkami-i-10-podborami-2482655/",
   "https://www.sport-express.ru/football/rfpl/news/rfs-snyal-s-rostova-zapret-na-registraciyu-novyh-futbolistov-2482762/",
-  "nafany-posle-vykhoda-1w-team-v-plei-off-meidzhora-nas-schitayut-kakimi-to"
+  "nafany-posle-vykhoda-1w-team-v-plei-off-meidzhora-nas-schitayut-kakimi-to",
+  "boombl4-posle-vyleta-betboom-team-iz-meidzhora-eto-opredelenno-neudachnoye"
  ],
- "news_i": 3,
+ "news_i": 0,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1564,7 +1565,7 @@
  "value_day": "2026-12-05",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-05",
- "site_stamp": "1728|11125|2026-12-05 14|6|ac19eed096813bdd",
+ "site_stamp": "1728|11126|2026-12-05 14|6|ac19eed096813bdd",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1742,7 +1743,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 11125,
+ "dz_last": 11126,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -3534,7 +3535,7 @@
   "quote_matches": 422
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-05T14:39:23.423254+03:00",
+  "last_poll": "2026-12-05T14:41:23.826955+03:00",
   "cursor": "663",
   "posts": [
    {
@@ -98130,23 +98131,23 @@
   "usage_day": "2026-12-05",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 129,
-    "tokens": 114496,
-    "rate_limited": 50
+    "requests": 132,
+    "tokens": 117118,
+    "rate_limited": 51
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 106,
-    "tokens": 122387,
-    "rate_limited": 28
+    "requests": 108,
+    "tokens": 124079,
+    "rate_limited": 29
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 57,
+    "requests": 58,
     "tokens": 0,
-    "rate_limited": 57
+    "rate_limited": 58
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 60,
-    "tokens": 36987,
+    "requests": 62,
+    "tokens": 42888,
     "rate_limited": 49
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
@@ -98160,28 +98161,49 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1549
+    "tokens": 1616
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 900
+    "tokens": 1006
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1657
+    "tokens": 1692
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 200,
+    "tokens": 3564
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 200,
+    "tokens": 2337
    }
   ],
   "checks": [
-   {
-    "id": "pochemu-kapsuly-so-stikerami-v-cs2-nikogda-ne-vernut-sya-i-kak-yeto-povliyayet",
-    "at": "2026-12-04T21:26:49.314054+00:00",
-    "status": "photo_unavailable",
-    "title": "Почему капсулы со стикерами в CS2 никогда не вернутся и как это повлияет на сцену?"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/dinamo-mahachkala-krylya-sovetov-schet-i-rezultat-matcha-17-tura-rpl-4-dekabrya-2026-2482563/",
     "at": "2026-12-04T21:30:38.197761+00:00",
@@ -98702,6 +98724,14 @@
     "at": "2026-12-05T11:35:56.723924+00:00",
     "status": "photo_unavailable",
     "title": "Газзаев считает, что за чемпионство в РПЛ будут бороться пять клубов"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/rodina-cska-startovye-sostavy-komand-na-match-17-tura-rpl-5-dekabrya-2026-goda-2482774/",
+    "at": "2026-12-05T11:43:37.335109+00:00",
+    "status": "paragraph_number_mismatch",
+    "title": "«Родина» — ЦСКА: стартовые составы на матч РПЛ",
+    "review_reason": "Неверно выбраны подтверждения чисел для абзацев: [{\"index\": 0, \"numbers\": [\"15:15\"]}]. Проверь candidate_evidence, выбери фрагменты с этими числами и тем же событием. Сам текст и числа не меняй.",
+    "scores": null
    }
   ],
   "deferred": {
@@ -98719,7 +98749,9 @@
    "684b76e01da8b5164fbc": "2026-12-05T14:57:23.532849+03:00",
    "a47b33c387d0810e5b2a": "2026-12-05T14:57:23.532849+03:00",
    "c00ebecb8af07cf40f11": "2026-12-05T14:57:23.532849+03:00",
-   "da4dc1b5510e83da99bd": "2026-12-05T14:57:23.532849+03:00"
+   "da4dc1b5510e83da99bd": "2026-12-05T14:57:23.532849+03:00",
+   "d537620a4359aaecaf60": "2026-12-05T15:01:23.826955+03:00",
+   "ce13eec9e873b48daa70": "2026-12-05T15:01:23.826955+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
