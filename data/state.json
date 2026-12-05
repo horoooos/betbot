@@ -517,7 +517,7 @@
   "donk-pered-matchem-protiv-g2-na-meidzhore-nam-v-tselom-po-istorii-yetot-sopernik",
   "https://www.sport-express.ru/football/rfpl/news/igor-semshov-ocenil-vzaimodeystvie-maksima-glushenkova-i-aleksandra-soboleva-v-zenite-2482738/"
  ],
- "news_i": 1,
+ "news_i": 4,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1572,7 +1572,7 @@
  "value_day": "2026-12-05",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-05",
- "site_stamp": "1730|11149|2026-12-05 16|6|57c318ce5a752234",
+ "site_stamp": "1730|11151|2026-12-05 16|6|57c318ce5a752234",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1717,7 +1717,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-05T16:45:20.988736+03:00",
+ "news_next": "2026-12-05T16:54:25.110532+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -1750,7 +1750,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 11149,
+ "dz_last": 11151,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -2091,7 +2091,7 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 11149,
+ "vk_story_last": 11151,
  "vk_story_err": null,
  "push_weekly": "2026-49",
  "vk_story_at": 1796474749.3657887,
@@ -3520,10 +3520,10 @@
    }
   },
   "source": {
-   "last_success": "2026-12-05T13:31:39.515690+00:00",
+   "last_success": "2026-12-05T13:52:25.110532+00:00",
    "parsed": 370,
-   "added": 72,
-   "discovered_matches": 59,
+   "added": 59,
+   "discovered_matches": 55,
    "pages": 20,
    "errors": [],
    "parsed_by_sport": {
@@ -3536,13 +3536,13 @@
    }
   },
   "error": null,
-  "tips": 33597,
+  "tips": 33626,
   "snapshots": 784,
-  "unmapped_markets": 50046,
+  "unmapped_markets": 50076,
   "quote_matches": 423
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-05T16:43:20.988736+03:00",
+  "last_poll": "2026-12-05T16:52:25.110532+03:00",
   "cursor": "664",
   "posts": [
    {
@@ -4575,7 +4575,6 @@
    "401888553": "pre",
    "401921315": "pre",
    "401921316": "pre",
-   "1817165": "in",
    "1817169": "in",
    "401937616": "pre",
    "401937615": "pre",
@@ -4670,7 +4669,9 @@
    "401899510": "pre",
    "401921358": "pre",
    "401921359": "pre",
-   "401913106": "pre"
+   "401913106": "pre",
+   "401874995": "pre",
+   "401876383": "pre"
   },
   "daily": {
    "day": "2026-12-05"
@@ -12096,7 +12097,7 @@
   },
   "football|KSA|401900865": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-05T13:39:31.000286+00:00",
+   "checked_at": "2026-12-05T13:52:54.025058+00:00",
    "kickoff": "2026-12-05T17:40:00+03:00",
    "sport": "football",
    "id": "401900865",
@@ -98699,32 +98700,37 @@
   "usage_day": "2026-12-05",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 168,
-    "tokens": 131292,
-    "rate_limited": 78
+    "requests": 170,
+    "tokens": 132742,
+    "rate_limited": 79
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 142,
+    "requests": 144,
     "tokens": 139057,
-    "rate_limited": 53
+    "rate_limited": 55
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 105,
+    "requests": 108,
     "tokens": 0,
-    "rate_limited": 105
+    "rate_limited": 108
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 117,
+    "requests": 120,
     "tokens": 102595,
-    "rate_limited": 85
+    "rate_limited": 88
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 156,
-    "tokens": 300850,
+    "requests": 162,
+    "tokens": 311736,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
@@ -98744,13 +98750,7 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1987
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1317
+    "tokens": 2319
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -98766,38 +98766,49 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1591
+    "tokens": 1494
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1703
+    "tokens": 2211
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2012
+    "tokens": 1961
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1046
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1855
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/hockey/nhl/news/luchshie-bombardiry-nhl-5-dekabrya-2026-top-10-regulyarnogo-chempionata-lidery-po-ochkam-makdevid-drayzaytl-kaprizov-2482667/",
-    "at": "2026-12-05T06:59:51.460007+00:00",
-    "status": "paragraph_number_mismatch",
-    "title": "Лучшие бомбардиры НХЛ на 5 декабря: Капризов идет третьим, Селебрини поднялся в топ-5",
-    "review_reason": "Неверно выбраны подтверждения чисел для абзацев: [{\"index\": 2, \"numbers\": [\"5\"]}, {\"index\": 3, \"numbers\": [\"10\"]}]. Проверь candidate_evidence, выбери фрагменты с этими числами и тем же событием. Сам текст и числа не меняй.",
-    "scores": null
-   },
-   {
-    "id": "https://www.sport-express.ru/football/news/platini-trebuet-ot-fifa-bolee-54-millionov-evro-kompensacii-2482644/",
-    "at": "2026-12-05T07:29:27.721975+00:00",
-    "status": "body_too_thin",
-    "title": "Платини требует от ФИФА более 54 миллионов евро компенсации",
-    "review_reason": "Материал слишком сухой: нужны минимум 3 разных содержательных абзаца и 550 знаков. Используй детали и контекст исходников без выдумок и повторов.",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/gazzaev-schitaet-chto-za-chempionstvo-v-rpl-budut-borotsya-pyat-klubov-2482690/",
     "at": "2026-12-05T07:34:31.386828+00:00",
@@ -99312,22 +99323,28 @@
     "title": "Соболев и Глушенков выйдут в стартовом составе «Зенита» на матч с «Балтикой»",
     "review_reason": "В абзаце 2 числа 17:30 не подтверждены.",
     "scores": null
+   },
+   {
+    "id": "g2-esports-spravilas-s-team-spirit-i-proshla-v-plei-off-pgl-major-singapore-2026",
+    "at": "2026-12-05T13:53:50.306009+00:00",
+    "status": "no_valid_draft",
+    "title": "G2 Esports справилась с Team Spirit и прошла в плей-офф PGL Major Singapore 2026"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/sportivnyy-direktor-fakela-pimenov-ob-otpuske-nikto-ne-dumaet-zhdem-pobedy-v-matche-s-rostovom-2482807/",
+    "at": "2026-12-05T13:58:05.673197+00:00",
+    "status": "editor_rejected",
+    "title": "Спортивный директор «Факела» Пименов: «Об отпуске никто не думает, ждем победы в матче с «Ростовом»",
+    "review_reason": "Нет подтверждения утверждения о том, что никто не думает о отпуске. Текст подчеркивает, что ситуация серьезная, но не утверждает, что никто не думает о нем.",
+    "scores": null
    }
   ],
   "deferred": {
-   "f8e8fe8eb15a7a0bb91e": "2026-12-05T16:51:39.515690+03:00",
-   "0786e9f23a9c3ed57aa5": "2026-12-05T16:51:39.515690+03:00",
-   "684b76e01da8b5164fbc": "2026-12-05T16:51:39.515690+03:00",
-   "0b512017474714057365": "2026-12-05T16:51:39.515690+03:00",
-   "412fd31b8e96130825f9": "2026-12-05T16:51:39.515690+03:00",
-   "060783000d9d46a018cd": "2026-12-05T16:51:39.515690+03:00",
    "38a8933258f291348cb2": "2026-12-05T16:57:12.083414+03:00",
    "c770e571fef871c827bd": "2026-12-05T16:57:12.083414+03:00",
-   "6121b6e44ba3d6922ceb": "2026-12-05T16:47:12.083414+03:00",
    "5d0b3aa66dba5717845a": "2026-12-05T16:57:12.083414+03:00",
    "34478f1066b22770832a": "2026-12-05T16:57:12.083414+03:00",
    "e5101587948b1e73641f": "2026-12-05T16:57:12.083414+03:00",
-   "63c43811beda77c8a395": "2026-12-05T16:51:12.653195+03:00",
    "2fed008bf90092a050a2": "2026-12-05T17:01:12.653195+03:00",
    "cc69fa8055c243f8533e": "2026-12-05T17:01:12.653195+03:00",
    "c3cc64646faa780df21f": "2026-12-05T17:01:12.653195+03:00",
@@ -99338,7 +99355,13 @@
    "6982441fffafe0038fec": "2026-12-05T17:03:20.988736+03:00",
    "0114f78f25d6f6e07318": "2026-12-05T16:53:20.988736+03:00",
    "ce4b72a76fbd1b7c1180": "2026-12-05T17:03:20.988736+03:00",
-   "87376f9ed25cb8221abe": "2026-12-05T17:03:20.988736+03:00"
+   "87376f9ed25cb8221abe": "2026-12-05T17:03:20.988736+03:00",
+   "a24d89f03118b94c1921": "2026-12-05T17:02:25.110532+03:00",
+   "05a52325e2965bc6ed0b": "2026-12-05T17:12:25.110532+03:00",
+   "0786e9f23a9c3ed57aa5": "2026-12-05T17:12:25.110532+03:00",
+   "684b76e01da8b5164fbc": "2026-12-05T17:12:25.110532+03:00",
+   "0b512017474714057365": "2026-12-05T17:12:25.110532+03:00",
+   "412fd31b8e96130825f9": "2026-12-05T17:12:25.110532+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
