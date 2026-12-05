@@ -1569,7 +1569,7 @@
  "value_day": "2026-12-04",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-04",
- "site_stamp": "1723|11083|2026-12-05 05|6|058993b37874fc5f",
+ "site_stamp": "1723|11085|2026-12-05 05|6|35e9dabd21f0e791",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1746,7 +1746,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 11083,
+ "dz_last": 11085,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -2087,7 +2087,7 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 11083,
+ "vk_story_last": 11085,
  "vk_story_err": null,
  "push_weekly": "2026-49",
  "vk_story_at": 1796412353.195176,
@@ -3532,7 +3532,7 @@
   "quote_matches": 409
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-05T05:51:35.485479+03:00",
+  "last_poll": "2026-12-05T05:53:35.732401+03:00",
   "cursor": "661",
   "posts": [
    {
@@ -12035,19 +12035,20 @@
    "estimated": false
   },
   "hockey|NHL|401892858": {
-   "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-05T02:43:51.063001+00:00",
+   "reason": "published",
+   "checked_at": "2026-12-05T02:54:00.567943+00:00",
    "kickoff": "2026-12-05T06:00:00+03:00",
    "sport": "hockey",
    "id": "401892858",
    "home": "Анахайм",
    "away": "Сиэтл",
-   "priced_markets": 4,
-   "market": "ТМ 7.5",
-   "probability": 0.6067,
-   "odds": 1.53,
-   "edge": -0.07175,
-   "estimated": true
+   "market": "П1 (с ОТ и буллитами)",
+   "strategy": "external_trial",
+   "source_count": 16,
+   "probability": 0.6574,
+   "odds": 1.46,
+   "edge": -0.0402,
+   "estimated": false
   }
  },
  "source_trial": {
@@ -43425,6 +43426,175 @@
        "published_at": "2026-12-04T23:44:00+00:00",
        "observed_at": "2026-12-04T23:49:34.738476+00:00",
        "odds": 3.76,
+       "price_kind": "author_recorded"
+      }
+     ]
+    }
+   },
+   "hockey|NHL|401892858": {
+    "status": "open",
+    "id": "401892858",
+    "sport": "hockey",
+    "div": "NHL",
+    "kickoff": "2026-12-05T06:00:00+03:00",
+    "published_at": "2026-12-05T02:53:57.162432+00:00",
+    "msg_id": 11084,
+    "tip": {
+     "key": "HK_ML_H",
+     "label": "П1 (с ОТ и буллитами)",
+     "p": 0.6574,
+     "odds": 1.46,
+     "est": false,
+     "stake": 0.5,
+     "strategy": "external_trial",
+     "selection_mode": "external_fallback",
+     "trial_expires_at": null,
+     "probability_origin": "baseline_model",
+     "model_edge": -0.04014,
+     "source_count": 16,
+     "source_refs": [
+      {
+       "author": "/predictors/aleksandr-kondrasov-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/05-12-2026-anaheim-ducks-seattle-kraken-1",
+       "published_at": "2026-12-03T23:39:00+00:00",
+       "observed_at": "2026-12-04T04:18:16.942000+00:00",
+       "odds": 1.55,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/andrei-chernoshei-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/05-12-2026-anaheim-ducks-seattle-kraken-1",
+       "published_at": "2026-12-04T18:38:00+00:00",
+       "observed_at": "2026-12-04T18:57:36.755502+00:00",
+       "odds": 1.5,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/kot-v-sapogax-4akk-avtor",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/05-12-2026-anaheim-ducks-seattle-kraken-1",
+       "published_at": "2026-12-04T21:08:00+00:00",
+       "observed_at": "2026-12-04T21:13:10.584816+00:00",
+       "odds": 1.5,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/deniska-rediska",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/05-12-2026-anaheim-ducks-seattle-kraken-1",
+       "published_at": "2026-12-04T21:08:00+00:00",
+       "observed_at": "2026-12-04T21:13:10.584816+00:00",
+       "odds": 1.5,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/sergei-rozkov-8",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/05-12-2026-anaheim-ducks-seattle-kraken-1",
+       "published_at": "2026-12-04T21:09:00+00:00",
+       "observed_at": "2026-12-04T21:13:10.584816+00:00",
+       "odds": 1.5,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/denis-elyuskin-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/05-12-2026-anaheim-ducks-seattle-kraken-1",
+       "published_at": "2026-12-04T21:17:00+00:00",
+       "observed_at": "2026-12-05T01:57:34.425842+00:00",
+       "odds": 1.5,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/yfvyfvvfyvfyvfy-fvfyvfyvfy",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/05-12-2026-anaheim-ducks-seattle-kraken-1",
+       "published_at": "2026-12-04T21:26:00+00:00",
+       "observed_at": "2026-12-05T01:57:34.425842+00:00",
+       "odds": 1.5,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/artem-kalinin-5",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/05-12-2026-anaheim-ducks-seattle-kraken-1",
+       "published_at": "2026-12-04T21:30:00+00:00",
+       "observed_at": "2026-12-04T21:36:00.438530+00:00",
+       "odds": 1.5,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksei-356",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/05-12-2026-anaheim-ducks-seattle-kraken-1",
+       "published_at": "2026-12-04T22:02:00+00:00",
+       "observed_at": "2026-12-04T22:04:58.212167+00:00",
+       "odds": 1.5,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/pavel-batyrsin-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/05-12-2026-anaheim-ducks-seattle-kraken-1",
+       "published_at": "2026-12-04T22:17:00+00:00",
+       "observed_at": "2026-12-04T22:26:56.897309+00:00",
+       "odds": 1.5,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksandr-ignatev-19",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/05-12-2026-anaheim-ducks-seattle-kraken-1",
+       "published_at": "2026-12-05T00:31:00+00:00",
+       "observed_at": "2026-12-05T00:53:34.773661+00:00",
+       "odds": 1.5,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/andrei-rassovskii",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/05-12-2026-anaheim-ducks-seattle-kraken-1",
+       "published_at": "2026-12-05T00:47:00+00:00",
+       "observed_at": "2026-12-05T00:53:34.773661+00:00",
+       "odds": 1.5,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/viktor-kurnaev",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/05-12-2026-anaheim-ducks-seattle-kraken-1",
+       "published_at": "2026-12-05T00:50:00+00:00",
+       "observed_at": "2026-12-05T00:53:34.773661+00:00",
+       "odds": 1.5,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/avangard-kursk",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/05-12-2026-anaheim-ducks-seattle-kraken-1",
+       "published_at": "2026-12-05T00:53:00+00:00",
+       "observed_at": "2026-12-05T00:53:34.773661+00:00",
+       "odds": 1.5,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/-2209",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/05-12-2026-anaheim-ducks-seattle-kraken-1",
+       "published_at": "2026-12-05T01:00:00+00:00",
+       "observed_at": "2026-12-05T01:15:33.840891+00:00",
+       "odds": 1.5,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/mikhail-belousov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/05-12-2026-anaheim-ducks-seattle-kraken-1",
+       "published_at": "2026-12-05T02:19:00+00:00",
+       "observed_at": "2026-12-05T02:39:35.447445+00:00",
+       "odds": 1.5,
        "price_kind": "author_recorded"
       }
      ]
