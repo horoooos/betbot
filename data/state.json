@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/match-rodina-cska-voshel-v-chislo-samyh-rezultativnyh-v-istorii-chempionata-rossii-2482896/",
   "https://www.sport-express.ru/basketball/vtb-league/news/zenit-razgromil-avtodor-s-raznicey-v-40-ochkov-v-matche-edinoy-ligi-vtb-2482851/"
  ],
- "news_i": 2,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1565,7 +1565,7 @@
  "value_day": "2026-12-05",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-05",
- "site_stamp": "1740|11224|2026-12-05 23|6|6da0ca803e31cc97",
+ "site_stamp": "1740|11224|2026-12-05 23|6|fbb4aba613aeb2b5",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1704,7 +1704,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-05T23:29:17.850247+03:00",
+ "news_next": "2026-12-05T23:32:34.186601+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3532,7 +3532,7 @@
   "quote_matches": 429
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-05T23:27:17.850247+03:00",
+  "last_poll": "2026-12-05T23:30:34.186601+03:00",
   "cursor": "664",
   "posts": [
    {
@@ -4538,7 +4538,7 @@
    "401878315": "post",
    "401875523": "post",
    "401885377": "post",
-   "401899515": "in",
+   "401899515": "post",
    "401881736": "post",
    "401875527": "in",
    "401921360": "in",
@@ -4677,36 +4677,6 @@
   }
  },
  "forecast_decisions": {
-  "football|B1|401878925": {
-   "reason": "edge_below_minimum",
-   "checked_at": "2026-11-29T18:08:03.201606+00:00",
-   "kickoff": "2026-11-29T21:15:00+03:00",
-   "sport": "football",
-   "id": "401878925",
-   "home": "Юнион",
-   "away": "Гент",
-   "priced_markets": 5,
-   "market": "П1",
-   "probability": 0.6358,
-   "odds": 1.45,
-   "edge": -0.07809,
-   "estimated": false
-  },
-  "football|NOR|401843493": {
-   "reason": "no_qualified_real_market",
-   "checked_at": "2026-11-29T18:08:03.783447+00:00",
-   "kickoff": "2026-11-29T21:15:00+03:00",
-   "sport": "football",
-   "id": "401843493",
-   "home": "Викинг",
-   "away": "Волеренга",
-   "priced_markets": 3,
-   "market": "П1 и ТБ 1.5",
-   "probability": 0.6622,
-   "odds": 1.4,
-   "edge": -0.07292,
-   "estimated": true
-  },
   "football|I2|401899529": {
    "reason": "no_qualified_real_market",
    "checked_at": "2026-11-29T18:24:06.751440+00:00",
@@ -12118,6 +12088,36 @@
    "probability": 0.5687,
    "odds": 1.64,
    "edge": -0.06733,
+   "estimated": true
+  },
+  "football|ECU|401921315": {
+   "reason": "edge_below_minimum",
+   "checked_at": "2026-12-05T20:30:57.216805+00:00",
+   "kickoff": "2026-12-06T00:30:00+03:00",
+   "sport": "football",
+   "id": "401921315",
+   "home": "Aucas",
+   "away": "Universidad Católica (Quito)",
+   "priced_markets": 6,
+   "market": "ТМ 2.5",
+   "probability": 0.5391,
+   "odds": 1.74,
+   "edge": -0.06197,
+   "estimated": false
+  },
+  "football|ECU|401921316": {
+   "reason": "no_qualified_real_market",
+   "checked_at": "2026-12-05T20:30:57.868781+00:00",
+   "kickoff": "2026-12-06T00:30:00+03:00",
+   "sport": "football",
+   "id": "401921316",
+   "home": "ЛДУ Кито",
+   "away": "Индепендьенте дель Валье",
+   "priced_markets": 6,
+   "market": "Обе забьют — да",
+   "probability": 0.5453,
+   "odds": 1.71,
+   "edge": -0.06754,
    "estimated": true
   }
  },
@@ -45575,7 +45575,7 @@
     "profit_pct": 0.385
    },
    "football|P1|401885377": {
-    "status": "open",
+    "status": "settled",
     "id": "401885377",
     "sport": "football",
     "div": "P1",
@@ -45678,10 +45678,13 @@
        "price_kind": "author_recorded"
       }
      ]
-    }
+    },
+    "settled_at": "2026-12-05T20:30:34.186601+00:00",
+    "hit": true,
+    "profit_pct": 0.455
    },
    "football|AUT|401881736": {
-    "status": "open",
+    "status": "settled",
     "id": "401881736",
     "sport": "football",
     "div": "AUT",
@@ -45721,7 +45724,10 @@
        "price_kind": "author_recorded"
       }
      ]
-    }
+    },
+    "settled_at": "2026-12-05T20:30:34.186601+00:00",
+    "hit": false,
+    "profit_pct": -0.5
    },
    "hockey|NHL|401892859": {
     "status": "open",
@@ -100332,68 +100338,72 @@
   "usage_day": "2026-12-05",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 254,
-    "tokens": 178550,
-    "rate_limited": 130
+    "requests": 265,
+    "tokens": 189655,
+    "rate_limited": 133
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 217,
-    "tokens": 195274,
-    "rate_limited": 91
+    "requests": 220,
+    "tokens": 197033,
+    "rate_limited": 93
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 193,
+    "requests": 197,
     "tokens": 0,
-    "rate_limited": 193
+    "rate_limited": 197
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 205,
+    "requests": 209,
     "tokens": 102595,
-    "rate_limited": 173
+    "rate_limited": 177
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 314,
-    "tokens": 577586,
+    "requests": 320,
+    "tokens": 589593,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
     "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1595
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 894
+    "tokens": 1759
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1043
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1860
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/akron-orenburg-1-1-schet-i-rezultat-matcha-17-tura-rpl-5-dekabrya-2026-goda-2482795/",
-    "at": "2026-12-05T13:20:41.452204+00:00",
-    "status": "editor_rejected",
-    "title": "«Оренбург» вырвал ничью у «Акрона» в концовке матча",
-    "review_reason": "В абзаце 2 числа 2027 и 28 не подтверждены.",
-    "scores": null
-   },
-   {
-    "id": "natus-vincere-vybili-betboom-team-iz-pgl-major-singapore-2026",
-    "at": "2026-12-05T13:20:50.761631+00:00",
-    "status": "no_valid_draft",
-    "title": "Natus Vincere выбили BETBOOM TEAM из PGL Major Singapore 2026"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/zenit-baltika-startovye-sostavy-na-match-17-tura-rpl-5-dekabrya-2026-2482813/",
-    "at": "2026-12-05T13:26:06.414788+00:00",
-    "status": "editor_rejected",
-    "title": "Соболев и Глушенков выйдут в стартовом составе «Зенита» на матч с «Балтикой»",
-    "review_reason": "25 плюс 5 бонусов не равно 25 включая 5; до 25 не равно точная сумма.",
-    "scores": null
-   },
    {
     "id": "natus-vincere-vybili-betboom-team-iz-pgl-major-singapore-2026",
     "at": "2026-12-05T13:26:54.247990+00:00",
@@ -100923,6 +100933,26 @@
     "at": "2026-12-05T20:30:19.618140+00:00",
     "status": "copyeditor_unavailable",
     "title": "No[o]ne: «Вернуть систему с тремя мейджорами и The International — лучшее, что было бы с Dota 2»"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/v-matche-rodina-cska-vpervye-za-20-let-igroki-obeih-komand-sdelali-po-het-triku-v-chempionate-rossii-2482941/",
+    "at": "2026-12-05T20:33:28.717585+00:00",
+    "status": "photo_unavailable",
+    "title": "В матче «Родина» — ЦСКА впервые за 20 лет в чемпионате России игроки обеих команд сделали по хет-трику"
+   },
+   {
+    "id": "no-o-ne-obyasnil-pochemu-kluby-ukhodyat-iz-dota-2",
+    "at": "2026-12-05T20:37:06.327965+00:00",
+    "status": "editor_rejected",
+    "title": "No[o]ne объяснил, почему клубы уходят из Dota 2",
+    "review_reason": "В абзаце 1 числа 2018 не подтверждены, а абзаце 2 числа не используются.",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/glushenkov-povtoril-antirekord-arshavina-v-zenite-po-udaleniyam-za-sezon-2482924/",
+    "at": "2026-12-05T20:39:15.793911+00:00",
+    "status": "photo_unavailable",
+    "title": "Глушенков повторил антирекорд Аршавина в «Зените» по удалениям за сезон"
    }
   ],
   "deferred": {
@@ -100931,7 +100961,13 @@
    "e804422e846d305ea3f9": "2026-12-05T23:47:17.850247+03:00",
    "9141134e7b708fafcb78": "2026-12-05T23:37:17.850247+03:00",
    "5b773d1abc8c7fe88a06": "2026-12-05T23:37:17.850247+03:00",
-   "911e72aebe5a2dbd126a": "2026-12-05T23:37:17.850247+03:00"
+   "911e72aebe5a2dbd126a": "2026-12-05T23:37:17.850247+03:00",
+   "f10c9f2a62f3b17a1ea6": "2026-12-05T23:50:34.186601+03:00",
+   "934372143468722c80ff": "2026-12-05T23:50:34.186601+03:00",
+   "2d6b0d173b96a401da39": "2026-12-05T23:50:34.186601+03:00",
+   "356c9aa03fc8e06b3069": "2026-12-05T23:50:34.186601+03:00",
+   "006cdae523c16b72ea06": "2026-12-05T23:50:34.186601+03:00",
+   "cc4dc0543475435df529": "2026-12-05T23:50:34.186601+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
