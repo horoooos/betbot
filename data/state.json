@@ -517,7 +517,7 @@
   "donk-pered-matchem-protiv-g2-na-meidzhore-nam-v-tselom-po-istorii-yetot-sopernik",
   "https://www.sport-express.ru/football/rfpl/news/igor-semshov-ocenil-vzaimodeystvie-maksima-glushenkova-i-aleksandra-soboleva-v-zenite-2482738/"
  ],
- "news_i": 3,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1574,7 +1574,7 @@
  "value_day": "2026-12-05",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-05",
- "site_stamp": "1733|11166|2026-12-05 17|6|84befb10f9b73c23",
+ "site_stamp": "1734|11166|2026-12-05 17|6|dda23f7d8ed00bb9",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1719,7 +1719,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-05T17:52:32.895790+03:00",
+ "news_next": "2026-12-05T17:57:47.878133+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3462,15 +3462,15 @@
   "model": {
    "weight": 0.0,
    "status": "baseline_better",
-   "settled_matches": 329,
+   "settled_matches": 330,
    "required_matches": 100,
-   "trained_at": "2026-12-05T14:29:17.841095+00:00",
+   "trained_at": "2026-12-05T14:55:47.878133+00:00",
    "candidate_weight": 0.0,
    "train_matches": 254,
-   "validation_matches": 74,
+   "validation_matches": 75,
    "validation_from": "2026-11-30T00:00:00+00:00",
-   "validation_logloss": 2.9097327400575423,
-   "validation_baseline_logloss": 2.9097327400575423
+   "validation_logloss": 2.924168715342522,
+   "validation_baseline_logloss": 2.924168715342522
   },
   "sport_models": {
    "hockey": {
@@ -3544,7 +3544,7 @@
   "quote_matches": 423
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-05T17:50:32.895790+03:00",
+  "last_poll": "2026-12-05T17:55:47.878133+03:00",
   "cursor": "664",
   "posts": [
    {
@@ -4483,10 +4483,10 @@
    "401880123": "post",
    "401880119": "post",
    "401880114": "post",
-   "401882780": "in",
-   "401883096": "in",
-   "401876678": "in",
-   "401888365": "in",
+   "401882780": "post",
+   "401883096": "post",
+   "401876678": "post",
+   "401888365": "post",
    "401901999": "in",
    "401901995": "in",
    "401874975": "in",
@@ -4676,7 +4676,10 @@
    "401882784": "pre",
    "401883097": "pre",
    "401885380": "pre",
-   "401937600": "pre"
+   "401937600": "pre",
+   "1817171": "pre",
+   "1817172": "pre",
+   "1817173": "pre"
   },
   "daily": {
    "day": "2026-12-05"
@@ -99245,48 +99248,47 @@
   "usage_day": "2026-12-05",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 194,
-    "tokens": 143111,
-    "rate_limited": 96
+    "requests": 197,
+    "tokens": 144802,
+    "rate_limited": 98
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 160,
-    "tokens": 148213,
-    "rate_limited": 65
+    "requests": 163,
+    "tokens": 150300,
+    "rate_limited": 67
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 137,
+    "requests": 145,
     "tokens": 0,
-    "rate_limited": 137
+    "rate_limited": 145
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 149,
+    "requests": 157,
     "tokens": 102595,
-    "rate_limited": 117
+    "rate_limited": 125
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 217,
-    "tokens": 407707,
+    "requests": 229,
+    "tokens": 427399,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1416
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 429
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 895
+    "tokens": 2202
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -99302,38 +99304,54 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1658
+    "tokens": 1403
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 2087
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1691
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2235
+    "tokens": 1062
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1922
    }
   ],
   "checks": [
-   {
-    "id": "team-vitality-proshla-v-plei-off-pgl-major-singapore-2026-posle-pobedy-nad",
-    "at": "2026-12-05T09:08:07.401350+00:00",
-    "status": "quantity_relation_mismatch",
-    "title": "Team Vitality прошла в плей-офф PGL Major Singapore 2026 после победы над Ninjas in Pyjamas",
-    "review_reason": "",
-    "scores": null
-   },
-   {
-    "id": "ceo-nemiga-posle-vyleta-iz-meidzhora-dlya-komandy-kotoraya-yetot-god-nachinala-v",
-    "at": "2026-12-05T09:08:23.951040+00:00",
-    "status": "quantity_relation_mismatch",
-    "title": "CEO Nemiga после вылета из мейджора: «Для команды, которая этот год начинала в топ-100, закончить его в первой двадцатке — это достижение»",
-    "review_reason": "",
-    "scores": null
-   },
-   {
-    "id": "apex-o-forme-team-vitality-na-meidzhore-ya-by-postavil-nam-shest-iz-desyati",
-    "at": "2026-12-05T09:09:51.680465+00:00",
-    "status": "photo_unavailable",
-    "title": "ApEX о форме Team Vitality на мейджоре: «Я бы поставил нам шесть из десяти»"
-   },
    {
     "id": "legacy-vybila-nemiga-gaming-iz-pgl-major-singapore-2026",
     "at": "2026-12-05T09:15:40.620175+00:00",
@@ -99860,12 +99878,29 @@
     "title": "Team Falcons покинула PGL Major Singapore 2026 после поражения от Aurora Gaming",
     "review_reason": "",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/alba-o-razgromnoy-pobede-rodiny-nad-cska-ochen-rad-tak-zakonchit-god-emociy-mnogo-2482844/",
+    "at": "2026-12-05T14:59:37.149140+00:00",
+    "status": "photo_unavailable",
+    "title": "Альба — о разгромной победе «Родины» над ЦСКА: «Очень рад так закончить год. Эмоций много»"
+   },
+   {
+    "id": "team-spirit-protiv-mouz-i-navi-protiv-aurora-opredelilis-pary-pyatogo-raunda",
+    "at": "2026-12-05T15:02:54.867691+00:00",
+    "status": "unsupported_number",
+    "title": "Team Spirit против MOUZ и NAVI против Aurora — определились пары пятого раунда групповой стадии PGL Major Singapore 2026",
+    "review_reason": "",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/koksharov-budet-vosstanavlivatsya-ot-travmy-v-raspolozhenii-krasnodara-2482815/",
+    "at": "2026-12-05T15:06:12.968759+00:00",
+    "status": "photo_unavailable",
+    "title": "Кокшаров будет восстанавливаться от травмы в расположении «Краснодара»"
    }
   ],
   "deferred": {
-   "9d9190b11182ab6c4059": "2026-12-05T17:53:17.701486+03:00",
-   "0742afdd7fa35eb4299f": "2026-12-05T17:53:17.701486+03:00",
-   "e65f743721e40250a93a": "2026-12-05T17:53:17.701486+03:00",
    "05a52325e2965bc6ed0b": "2026-12-05T17:58:54.064022+03:00",
    "0786e9f23a9c3ed57aa5": "2026-12-05T17:58:54.064022+03:00",
    "412fd31b8e96130825f9": "2026-12-05T17:58:54.064022+03:00",
@@ -99875,7 +99910,13 @@
    "c6b74a89ec37b24bada3": "2026-12-05T18:10:32.895790+03:00",
    "30c65fa43782d361471f": "2026-12-05T18:00:32.895790+03:00",
    "9141134e7b708fafcb78": "2026-12-05T18:10:32.895790+03:00",
-   "2fed008bf90092a050a2": "2026-12-05T18:10:32.895790+03:00"
+   "2fed008bf90092a050a2": "2026-12-05T18:10:32.895790+03:00",
+   "6d5b6a5d9eabfc0d7070": "2026-12-05T18:15:47.878133+03:00",
+   "060783000d9d46a018cd": "2026-12-05T18:15:47.878133+03:00",
+   "0742afdd7fa35eb4299f": "2026-12-05T18:15:47.878133+03:00",
+   "38a8933258f291348cb2": "2026-12-05T18:15:47.878133+03:00",
+   "064d865f1839fa83d7d2": "2026-12-05T18:15:47.878133+03:00",
+   "9d9190b11182ab6c4059": "2026-12-05T18:15:47.878133+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
