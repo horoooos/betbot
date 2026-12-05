@@ -1569,7 +1569,7 @@
  "value_day": "2026-12-04",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-04",
- "site_stamp": "1727|11104|2026-12-05 09|6|c6e1ba6e530a5759",
+ "site_stamp": "1728|11105|2026-12-05 09|6|a23e1fd9b506cec0",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1714,7 +1714,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-05T09:57:54.930771+03:00",
+ "news_next": "2026-12-05T10:03:55.690036+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -1746,7 +1746,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 11104,
+ "dz_last": 11105,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -2087,7 +2087,7 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 11104,
+ "vk_story_last": 11105,
  "vk_story_err": null,
  "push_weekly": "2026-49",
  "vk_story_at": 1796447206.5449347,
@@ -3452,15 +3452,15 @@
   "model": {
    "weight": 0.0,
    "status": "baseline_better",
-   "settled_matches": 319,
+   "settled_matches": 320,
    "required_matches": 100,
-   "trained_at": "2026-12-04T22:06:58.192711+00:00",
+   "trained_at": "2026-12-05T06:57:55.690036+00:00",
    "candidate_weight": 0.0,
    "train_matches": 254,
-   "validation_matches": 64,
+   "validation_matches": 65,
    "validation_from": "2026-11-30T00:00:00+00:00",
-   "validation_logloss": 2.7972346513325297,
-   "validation_baseline_logloss": 2.7972346513325297
+   "validation_logloss": 2.802198378005914,
+   "validation_baseline_logloss": 2.802198378005914
   },
   "sport_models": {
    "hockey": {
@@ -3534,7 +3534,7 @@
   "quote_matches": 417
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-05T09:55:55.623368+03:00",
+  "last_poll": "2026-12-05T09:57:55.690036+03:00",
   "cursor": "662",
   "posts": [
    {
@@ -4442,8 +4442,8 @@
    "401888550": "post",
    "401936434": "post",
    "401877514": "post",
-   "401877513": "in",
-   "401877515": "in",
+   "401877513": "post",
+   "401877515": "post",
    "401877520": "in",
    "401877509": "in",
    "401892859": "pre",
@@ -97335,13 +97335,13 @@
   "usage_day": "2026-12-05",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 41,
-    "tokens": 19023,
-    "rate_limited": 28
+    "requests": 45,
+    "tokens": 23979,
+    "rate_limited": 29
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 36,
-    "tokens": 17652,
+    "requests": 40,
+    "tokens": 25682,
     "rate_limited": 22
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -97365,29 +97365,51 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1359
+    "tokens": 1928
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 704
+    "tokens": 919
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1316
+    "tokens": 2266
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 2335
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 2109
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1063
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 2366
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/shvarc-otvetil-na-slova-arshavina-o-tom-chto-dinamo-ne-stanet-chempionom-eto-svoboda-v-svoih-vyskazyvaniyah-2482505/",
-    "at": "2026-12-04T17:31:18.698017+00:00",
-    "status": "published",
-    "title": "Шварц ответил на слова Аршавина о том, что «Динамо» не станет чемпионом: «Это свобода в своих высказываниях»",
-    "message_id": 11025
-   },
    {
     "id": "fut-esports-proshla-v-plei-off-pgl-major-singapore-2026-posle-pobedy-nad-team",
     "at": "2026-12-04T18:07:03.583811+00:00",
@@ -97910,13 +97932,17 @@
     "status": "published",
     "title": "Генменеджер «Сакраменто» Перри объяснил решение об увольнении Кристи с поста главного тренера",
     "message_id": 11101
+   },
+   {
+    "id": "https://www.sport-express.ru/hockey/nhl/news/luchshie-bombardiry-nhl-5-dekabrya-2026-top-10-regulyarnogo-chempionata-lidery-po-ochkam-makdevid-drayzaytl-kaprizov-2482667/",
+    "at": "2026-12-05T06:59:51.460007+00:00",
+    "status": "paragraph_number_mismatch",
+    "title": "Лучшие бомбардиры НХЛ на 5 декабря: Капризов идет третьим, Селебрини поднялся в топ-5",
+    "review_reason": "Неверно выбраны подтверждения чисел для абзацев: [{\"index\": 2, \"numbers\": [\"5\"]}, {\"index\": 3, \"numbers\": [\"10\"]}]. Проверь candidate_evidence, выбери фрагменты с этими числами и тем же событием. Сам текст и числа не меняй.",
+    "scores": null
    }
   ],
   "deferred": {
-   "34ee2f23164ac8ca6648": "2026-12-05T09:51:55.680641+03:00",
-   "5501cf4f4c386aee2ac1": "2026-12-05T09:51:55.680641+03:00",
-   "4c19a0feeeb9de44113f": "2026-12-05T09:51:55.680641+03:00",
-   "c965a4e98a1943811d22": "2026-12-05T09:51:55.680641+03:00",
    "4e833296e06c3c9126e4": "2026-12-05T09:59:55.698198+03:00",
    "4afdd5f8344cd6c6c8df": "2026-12-05T09:59:55.698198+03:00",
    "f8846d924cc87cc8e43c": "2026-12-05T09:59:55.698198+03:00",
@@ -97926,7 +97952,9 @@
    "78fabd43be76aedcb02d": "2026-12-05T10:03:55.138236+03:00",
    "da4dc1b5510e83da99bd": "2026-12-05T10:03:55.138236+03:00",
    "6a8f045314527236b999": "2026-12-05T10:11:54.930771+03:00",
-   "054eb664aa8ed8554316": "2026-12-05T10:11:54.930771+03:00"
+   "054eb664aa8ed8554316": "2026-12-05T10:11:54.930771+03:00",
+   "34ee2f23164ac8ca6648": "2026-12-05T10:17:55.690036+03:00",
+   "88079a29ab83a93dfc6c": "2026-12-05T10:17:55.690036+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
