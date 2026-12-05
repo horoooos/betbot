@@ -1569,7 +1569,7 @@
  "value_day": "2026-12-04",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-04",
- "site_stamp": "1721|11071|2026-12-05 03|6|8408a29a116f18f1",
+ "site_stamp": "1721|11073|2026-12-05 03|6|6d965dce9beceb0f",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1746,7 +1746,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 11071,
+ "dz_last": 11073,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -2087,7 +2087,7 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 11071,
+ "vk_story_last": 11073,
  "vk_story_err": null,
  "push_weekly": "2026-49",
  "vk_story_at": 1796412353.195176,
@@ -3532,7 +3532,7 @@
   "quote_matches": 405
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-05T03:57:34.502441+03:00",
+  "last_poll": "2026-12-05T03:59:34.527450+03:00",
   "cursor": "661",
   "posts": [
    {
@@ -4610,21 +4610,6 @@
   }
  },
  "forecast_decisions": {
-  "football|SC0|401878329": {
-   "reason": "no_qualified_real_market",
-   "checked_at": "2026-11-28T17:37:40.768474+00:00",
-   "kickoff": "2026-11-28T20:45:00+03:00",
-   "sport": "football",
-   "id": "401878329",
-   "home": "Мотеруэлл",
-   "away": "Хайберниан",
-   "priced_markets": 5,
-   "market": "Обе забьют — да",
-   "probability": 0.5976,
-   "odds": 1.56,
-   "edge": -0.06774,
-   "estimated": true
-  },
   "football|P1|401885393": {
    "reason": "no_qualified_real_market",
    "checked_at": "2026-11-28T17:43:40.403264+00:00",
@@ -12043,6 +12028,22 @@
    "probability": 0.6259,
    "odds": 1.47,
    "edge": -0.07993,
+   "estimated": false
+  },
+  "hockey|NHL|401892857": {
+   "reason": "published",
+   "checked_at": "2026-12-05T01:00:02.637561+00:00",
+   "kickoff": "2026-12-05T05:00:00+03:00",
+   "sport": "hockey",
+   "id": "401892857",
+   "home": "Ванкувер",
+   "away": "Баффало",
+   "market": "П2 (с ОТ и буллитами)",
+   "strategy": "external_trial",
+   "source_count": 21,
+   "probability": 0.6369,
+   "odds": 1.5,
+   "edge": -0.04465,
    "estimated": false
   }
  },
@@ -43134,6 +43135,220 @@
        "published_at": "2026-12-04T22:17:00+00:00",
        "observed_at": "2026-12-04T22:26:56.897309+00:00",
        "odds": 3.2,
+       "price_kind": "author_recorded"
+      }
+     ]
+    }
+   },
+   "hockey|NHL|401892857": {
+    "status": "open",
+    "id": "401892857",
+    "sport": "hockey",
+    "div": "NHL",
+    "kickoff": "2026-12-05T05:00:00+03:00",
+    "published_at": "2026-12-05T00:59:59.120203+00:00",
+    "msg_id": 11072,
+    "tip": {
+     "key": "HK_ML_A",
+     "label": "П2 (с ОТ и буллитами)",
+     "p": 0.6369,
+     "odds": 1.5,
+     "est": false,
+     "stake": 0.5,
+     "strategy": "external_trial",
+     "selection_mode": "external_fallback",
+     "trial_expires_at": null,
+     "probability_origin": "baseline_model",
+     "model_edge": -0.04464,
+     "source_count": 21,
+     "source_refs": [
+      {
+       "author": "/predictors/aleksandr-kuznecov-19",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/05-12-2026-vancouver-canucks-buffalo-sabres-1",
+       "published_at": "2026-12-04T07:24:00+00:00",
+       "observed_at": "2026-12-04T08:03:47.270852+00:00",
+       "odds": 1.49,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/andrei-chernoshei-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/05-12-2026-vancouver-canucks-buffalo-sabres-1",
+       "published_at": "2026-12-04T18:38:00+00:00",
+       "observed_at": "2026-12-04T18:57:36.755502+00:00",
+       "odds": 1.5,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/bikeevalexandros",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/05-12-2026-vancouver-canucks-buffalo-sabres-1",
+       "published_at": "2026-12-04T20:06:00+00:00",
+       "observed_at": "2026-12-04T20:24:20.461888+00:00",
+       "odds": 1.52,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/sergei-k-14",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/05-12-2026-vancouver-canucks-buffalo-sabres-1",
+       "published_at": "2026-12-04T20:15:00+00:00",
+       "observed_at": "2026-12-04T20:24:20.461888+00:00",
+       "odds": 1.52,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/deniska-rediska",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/05-12-2026-vancouver-canucks-buffalo-sabres-1",
+       "published_at": "2026-12-04T21:06:00+00:00",
+       "observed_at": "2026-12-04T21:13:10.584816+00:00",
+       "odds": 1.5,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/sergei-rozkov-8",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/05-12-2026-vancouver-canucks-buffalo-sabres-1",
+       "published_at": "2026-12-04T21:07:00+00:00",
+       "observed_at": "2026-12-04T21:13:10.584816+00:00",
+       "odds": 1.5,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/margarita-winning",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/05-12-2026-vancouver-canucks-buffalo-sabres-1",
+       "published_at": "2026-12-04T21:08:00+00:00",
+       "observed_at": "2026-12-04T21:13:10.584816+00:00",
+       "odds": 1.5,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/sergey-nikolaev-13",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/05-12-2026-vancouver-canucks-buffalo-sabres-1",
+       "published_at": "2026-12-04T21:09:00+00:00",
+       "observed_at": "2026-12-04T21:13:10.584816+00:00",
+       "odds": 1.5,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/yfvyfvvfyvfyvfy-fvfyvfyvfy",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/05-12-2026-vancouver-canucks-buffalo-sabres-1",
+       "published_at": "2026-12-04T21:22:00+00:00",
+       "observed_at": "2026-12-05T00:53:34.773661+00:00",
+       "odds": 1.5,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/-1305",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/05-12-2026-vancouver-canucks-buffalo-sabres-1",
+       "published_at": "2026-12-04T21:29:00+00:00",
+       "observed_at": "2026-12-04T21:36:00.438530+00:00",
+       "odds": 1.5,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/koroleva-tancpola",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/05-12-2026-vancouver-canucks-buffalo-sabres-1",
+       "published_at": "2026-12-04T21:30:00+00:00",
+       "observed_at": "2026-12-04T21:36:00.438530+00:00",
+       "odds": 1.5,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/anton-buglakov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/05-12-2026-vancouver-canucks-buffalo-sabres-1",
+       "published_at": "2026-12-04T21:56:00+00:00",
+       "observed_at": "2026-12-04T22:04:58.212167+00:00",
+       "odds": 1.5,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/artur-kolesnikov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/05-12-2026-vancouver-canucks-buffalo-sabres-1",
+       "published_at": "2026-12-04T21:58:00+00:00",
+       "observed_at": "2026-12-04T22:04:58.212167+00:00",
+       "odds": 1.5,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/andrei-angarovok",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/05-12-2026-vancouver-canucks-buffalo-sabres-1",
+       "published_at": "2026-12-04T22:22:00+00:00",
+       "observed_at": "2026-12-04T22:26:56.897309+00:00",
+       "odds": 1.5,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/lexa-bystryi",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/05-12-2026-vancouver-canucks-buffalo-sabres-1",
+       "published_at": "2026-12-05T00:01:00+00:00",
+       "observed_at": "2026-12-05T00:11:34.386710+00:00",
+       "odds": 1.5,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/regalfortune-pro-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/05-12-2026-vancouver-canucks-buffalo-sabres-1",
+       "published_at": "2026-12-05T00:04:00+00:00",
+       "observed_at": "2026-12-05T00:11:34.386710+00:00",
+       "odds": 1.5,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/evgenii-sipilin-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/05-12-2026-vancouver-canucks-buffalo-sabres-1",
+       "published_at": "2026-12-05T00:38:00+00:00",
+       "observed_at": "2026-12-05T00:53:34.773661+00:00",
+       "odds": 1.55,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/andrei-rassovskii",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/05-12-2026-vancouver-canucks-buffalo-sabres-1",
+       "published_at": "2026-12-05T00:44:00+00:00",
+       "observed_at": "2026-12-05T00:53:34.773661+00:00",
+       "odds": 1.53,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/dzirt-do",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/05-12-2026-vancouver-canucks-buffalo-sabres-1",
+       "published_at": "2026-12-05T00:46:00+00:00",
+       "observed_at": "2026-12-05T00:53:34.773661+00:00",
+       "odds": 1.53,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/viktor-kurnaev",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/05-12-2026-vancouver-canucks-buffalo-sabres-1",
+       "published_at": "2026-12-05T00:49:00+00:00",
+       "observed_at": "2026-12-05T00:53:34.773661+00:00",
+       "odds": 1.53,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/avangard-kursk",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/05-12-2026-vancouver-canucks-buffalo-sabres-1",
+       "published_at": "2026-12-05T00:52:00+00:00",
+       "observed_at": "2026-12-05T00:53:34.773661+00:00",
+       "odds": 1.53,
        "price_kind": "author_recorded"
       }
      ]
