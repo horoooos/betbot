@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/turkey/news/galatasaray-rizespor-schet-i-rezultat-matcha-14-tura-chempionata-turcii-4-dekabrya-2026-2482568/",
   "https://www.sport-express.ru/basketball/nba/news/genmenedzher-sakramento-perri-obyasnil-reshenie-ob-uvolnenii-kristi-s-posta-glavnogo-trenera-2482651/"
  ],
- "news_i": 0,
+ "news_i": 5,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1708,7 +1708,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-05T11:29:42.617356+03:00",
+ "news_next": "2026-12-05T11:37:42.261036+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3528,7 +3528,7 @@
   "quote_matches": 420
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-05T11:29:42.484578+03:00",
+  "last_poll": "2026-12-05T11:31:42.261036+03:00",
   "cursor": "662",
   "posts": [
    {
@@ -4628,7 +4628,8 @@
    "401899519": "pre",
    "401876377": "pre",
    "401896718": "pre",
-   "401879791": "pre"
+   "401879791": "pre",
+   "401884711": "pre"
   },
   "daily": {
    "day": "2026-12-05"
@@ -12051,7 +12052,7 @@
   },
   "football|AUS|401892130": {
    "reason": "edge_below_minimum",
-   "checked_at": "2026-12-05T08:22:10.262596+00:00",
+   "checked_at": "2026-12-05T08:32:10.050743+00:00",
    "kickoff": "2026-12-05T11:40:00+03:00",
    "sport": "football",
    "id": "401892130",
@@ -97343,13 +97344,13 @@
   "usage_day": "2026-12-05",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 64,
-    "tokens": 45648,
-    "rate_limited": 32
+    "requests": 66,
+    "tokens": 47531,
+    "rate_limited": 33
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 55,
-    "tokens": 47204,
+    "requests": 57,
+    "tokens": 50830,
     "rate_limited": 23
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -97373,18 +97374,27 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1425
+    "tokens": 1883
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1169
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 2457
    }
   ],
   "checks": [
-   {
-    "id": "maelstorm-o-porazhenii-spirit-ot-navi-eto-vtoroi-zvonochek",
-    "at": "2026-12-04T19:16:07.163694+00:00",
-    "status": "quantity_relation_mismatch",
-    "title": "Maelstorm о поражении Spirit от NAVI: «Это второй звоночек»",
-    "review_reason": "",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/dinamo-mahachkala-krylya-sovetov-schet-i-rezultat-matcha-17-tura-rpl-4-dekabrya-2026-2482563/",
     "at": "2026-12-04T19:21:34.546754+00:00",
@@ -97906,16 +97916,17 @@
     "at": "2026-12-05T08:24:42.668826+00:00",
     "status": "no_valid_draft",
     "title": "Legacy выбила Nemiga Gaming из PGL Major Singapore 2026"
+   },
+   {
+    "id": "apex-o-forme-team-vitality-na-meidzhore-ya-by-postavil-nam-shest-iz-desyati",
+    "at": "2026-12-05T08:32:55.099248+00:00",
+    "status": "photo_unavailable",
+    "title": "ApEX о форме Team Vitality на мейджоре: «Я бы поставил нам шесть из десяти»"
    }
   ],
   "deferred": {
-   "a47b33c387d0810e5b2a": "2026-12-05T11:30:50.760797+03:00",
-   "34ee2f23164ac8ca6648": "2026-12-05T11:30:50.760797+03:00",
-   "0b512017474714057365": "2026-12-05T11:30:50.760797+03:00",
-   "88079a29ab83a93dfc6c": "2026-12-05T11:30:50.760797+03:00",
    "ae108bb8523c512c3479": "2026-12-05T11:38:50.260814+03:00",
    "5c6ef4da7e5eea30070f": "2026-12-05T11:38:50.260814+03:00",
-   "9571657365b64ca09d4b": "2026-12-05T11:28:50.260814+03:00",
    "78fabd43be76aedcb02d": "2026-12-05T11:41:42.226285+03:00",
    "da4dc1b5510e83da99bd": "2026-12-05T11:41:42.226285+03:00",
    "5501cf4f4c386aee2ac1": "2026-12-05T11:41:42.226285+03:00",
@@ -97924,7 +97935,13 @@
    "4afdd5f8344cd6c6c8df": "2026-12-05T11:41:42.226285+03:00",
    "6a8f045314527236b999": "2026-12-05T11:43:42.617356+03:00",
    "054eb664aa8ed8554316": "2026-12-05T11:43:42.617356+03:00",
-   "0ee87303f55477784918": "2026-12-05T11:33:42.617356+03:00"
+   "0ee87303f55477784918": "2026-12-05T11:33:42.617356+03:00",
+   "8de8ee151b02d33d8cd5": "2026-12-05T11:51:42.261036+03:00",
+   "9571657365b64ca09d4b": "2026-12-05T11:51:42.261036+03:00",
+   "a47b33c387d0810e5b2a": "2026-12-05T11:51:42.261036+03:00",
+   "34ee2f23164ac8ca6648": "2026-12-05T11:51:42.261036+03:00",
+   "0b512017474714057365": "2026-12-05T11:51:42.261036+03:00",
+   "88079a29ab83a93dfc6c": "2026-12-05T11:51:42.261036+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
