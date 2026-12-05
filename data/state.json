@@ -517,7 +517,7 @@
   "donk-pered-matchem-protiv-g2-na-meidzhore-nam-v-tselom-po-istorii-yetot-sopernik",
   "https://www.sport-express.ru/football/rfpl/news/igor-semshov-ocenil-vzaimodeystvie-maksima-glushenkova-i-aleksandra-soboleva-v-zenite-2482738/"
  ],
- "news_i": 1,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1717,7 +1717,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-05T16:39:12.083414+03:00",
+ "news_next": "2026-12-05T16:43:12.653195+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3353,7 +3353,7 @@
   "external_sources": {
    "providers": {
     "legalbet": {
-     "at": "2026-12-05T13:10:34.490739+00:00",
+     "at": "2026-12-05T13:41:12.653195+00:00",
      "status": "ok",
      "discovered": 0,
      "pages": 0,
@@ -3364,29 +3364,29 @@
      "contexts": 0
     },
     "livesport": {
-     "at": "2026-12-05T13:10:34.490739+00:00",
+     "at": "2026-12-05T13:41:12.653195+00:00",
      "status": "ok",
      "discovered": 35,
      "pages": 6,
      "opinions": 8,
-     "mapped": 4,
+     "mapped": 5,
      "articles_available": 53,
-     "next_offset": 30,
+     "next_offset": 36,
      "contexts": 6
     },
     "metaratings": {
-     "at": "2026-12-05T13:10:34.490739+00:00",
+     "at": "2026-12-05T13:41:12.653195+00:00",
      "status": "ok",
-     "discovered": 11,
+     "discovered": 12,
      "pages": 6,
      "opinions": 24,
-     "mapped": 5,
-     "articles_available": 39,
-     "next_offset": 11,
+     "mapped": 3,
+     "articles_available": 40,
+     "next_offset": 17,
      "contexts": 6
     },
     "rb": {
-     "at": "2026-12-05T13:10:34.490739+00:00",
+     "at": "2026-12-05T13:41:12.653195+00:00",
      "status": "ok",
      "discovered": 2,
      "pages": 2,
@@ -3397,7 +3397,7 @@
      "contexts": 1
     },
     "vseprosport": {
-     "at": "2026-12-05T13:10:34.490739+00:00",
+     "at": "2026-12-05T13:41:12.653195+00:00",
      "status": "ok",
      "discovered": 6,
      "pages": 3,
@@ -3411,7 +3411,7 @@
    },
    "opinions": 174,
    "snapshots": 0,
-   "contexts": 511,
+   "contexts": 514,
    "model": {
     "weight": 0.0,
     "status": "collecting",
@@ -3542,7 +3542,7 @@
   "quote_matches": 423
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-05T16:39:12.070044+03:00",
+  "last_poll": "2026-12-05T16:41:12.653195+03:00",
   "cursor": "664",
   "posts": [
    {
@@ -98699,28 +98699,28 @@
   "usage_day": "2026-12-05",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 162,
+    "requests": 163,
     "tokens": 130237,
-    "rate_limited": 73
+    "rate_limited": 74
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 138,
+    "requests": 139,
     "tokens": 138065,
-    "rate_limited": 50
+    "rate_limited": 51
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 98,
+    "requests": 99,
     "tokens": 0,
-    "rate_limited": 98
+    "rate_limited": 99
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 110,
+    "requests": 111,
     "tokens": 102595,
-    "rate_limited": 78
+    "rate_limited": 79
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 144,
-    "tokens": 277530,
+    "requests": 145,
+    "tokens": 279883,
     "rate_limited": 0
    }
   },
@@ -98733,17 +98733,26 @@
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1556
+    "tokens": 2353
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/dinamo-mahachkala-krylya-sovetov-bozhin-poluchil-zhutkuyu-travmu-ruki-2482538/",
-    "at": "2026-12-04T22:54:40.713306+00:00",
-    "status": "photo_unavailable",
-    "title": "«Динамо» Махачкала — «Крылья Советов»: Божин получил жуткую травму руки"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/zenit-opublikoval-epigrammu-pered-matchem-s-baltikoy-2482574/",
     "at": "2026-12-04T22:58:46.481670+00:00",
@@ -99269,15 +99278,15 @@
     "at": "2026-12-05T13:38:30.008792+00:00",
     "status": "no_valid_draft",
     "title": "Natus Vincere выбили BETBOOM TEAM из PGL Major Singapore 2026"
+   },
+   {
+    "id": "dem0n-o-matche-protiv-spirit-na-meidzhore-my-smogli-pokazat-svoi-yaitsa-na",
+    "at": "2026-12-05T13:43:07.047020+00:00",
+    "status": "no_valid_draft",
+    "title": "Dem0n о матче против Spirit на мейджоре: «Мы смогли показать свои яйца на первой и третьей картах»"
    }
   ],
   "deferred": {
-   "2fed008bf90092a050a2": "2026-12-05T16:41:03.263575+03:00",
-   "cc69fa8055c243f8533e": "2026-12-05T16:41:03.263575+03:00",
-   "0744d0ac9ced8c07f099": "2026-12-05T16:41:03.263575+03:00",
-   "c3cc64646faa780df21f": "2026-12-05T16:41:03.263575+03:00",
-   "50b78c21181ef584e8e0": "2026-12-05T16:41:03.263575+03:00",
-   "7b9d46ef9f68d6a4a117": "2026-12-05T16:41:03.263575+03:00",
    "87376f9ed25cb8221abe": "2026-12-05T16:43:03.418828+03:00",
    "9d9190b11182ab6c4059": "2026-12-05T16:43:03.418828+03:00",
    "f8e8fe8eb15a7a0bb91e": "2026-12-05T16:51:39.515690+03:00",
@@ -99291,7 +99300,13 @@
    "6121b6e44ba3d6922ceb": "2026-12-05T16:47:12.083414+03:00",
    "5d0b3aa66dba5717845a": "2026-12-05T16:57:12.083414+03:00",
    "34478f1066b22770832a": "2026-12-05T16:57:12.083414+03:00",
-   "e5101587948b1e73641f": "2026-12-05T16:57:12.083414+03:00"
+   "e5101587948b1e73641f": "2026-12-05T16:57:12.083414+03:00",
+   "63c43811beda77c8a395": "2026-12-05T16:51:12.653195+03:00",
+   "2fed008bf90092a050a2": "2026-12-05T17:01:12.653195+03:00",
+   "cc69fa8055c243f8533e": "2026-12-05T17:01:12.653195+03:00",
+   "c3cc64646faa780df21f": "2026-12-05T17:01:12.653195+03:00",
+   "50b78c21181ef584e8e0": "2026-12-05T17:01:12.653195+03:00",
+   "7b9d46ef9f68d6a4a117": "2026-12-05T17:01:12.653195+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
