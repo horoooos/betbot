@@ -513,7 +513,7 @@
   "https://www.sport-express.ru/football/rfpl/news/gazzaev-schitaet-chto-za-chempionstvo-v-rpl-budut-borotsya-pyat-klubov-2482690/",
   "1w-team-vyigrala-u-mouz-i-proshla-v-plei-off-pgl-major-singapore-2026"
  ],
- "news_i": 3,
+ "news_i": 0,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1713,7 +1713,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-05T15:08:36.528742+03:00",
+ "news_next": "2026-12-05T15:16:36.707178+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3538,7 +3538,7 @@
   "quote_matches": 422
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-05T15:08:36.367819+03:00",
+  "last_poll": "2026-12-05T15:10:36.707178+03:00",
   "cursor": "663",
   "posts": [
    {
@@ -98605,28 +98605,28 @@
   "usage_day": "2026-12-05",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 137,
-    "tokens": 120609,
-    "rate_limited": 54
+    "requests": 141,
+    "tokens": 122172,
+    "rate_limited": 57
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 114,
-    "tokens": 127575,
-    "rate_limited": 33
+    "requests": 117,
+    "tokens": 129394,
+    "rate_limited": 35
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 61,
+    "requests": 67,
     "tokens": 0,
-    "rate_limited": 61
+    "rate_limited": 67
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 67,
-    "tokens": 58504,
+    "requests": 77,
+    "tokens": 89729,
     "rate_limited": 49
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 94,
-    "tokens": 187671,
+    "requests": 95,
+    "tokens": 188949,
     "rate_limited": 0
    }
   },
@@ -98635,22 +98635,60 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1612
+    "tokens": 1563
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 200,
+    "tokens": 2543
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 200,
+    "tokens": 4040
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 200,
+    "tokens": 2426
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 200,
+    "tokens": 2746
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 200,
+    "tokens": 4111
    }
   ],
   "checks": [
-   {
-    "id": "magixx-nazval-prichiny-porazheniya-ot-fut-esports-na-pgl-major-singapore-2026",
-    "at": "2026-12-04T21:35:53.408702+00:00",
-    "status": "no_valid_draft",
-    "title": "Magixx назвал причины поражения от FUT Esports на PGL Major Singapore 2026"
-   },
-   {
-    "id": "magixx-nazval-prichiny-porazheniya-ot-fut-esports-na-pgl-major-singapore-2026",
-    "at": "2026-12-04T21:44:46.416318+00:00",
-    "status": "copyeditor_unavailable",
-    "title": "Magixx назвал причины поражения от FUT Esports на PGL Major Singapore 2026"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/dinamo-mahachkala-krylya-sovetov-bozhin-poluchil-zhutkuyu-travmu-ruki-2482538/",
     "at": "2026-12-04T21:45:57.608350+00:00",
@@ -99165,11 +99203,25 @@
     "at": "2026-12-05T12:04:23.997142+00:00",
     "status": "no_valid_draft",
     "title": "«Оренбург» вырвал ничью у «Акрона» в концовке матча"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/rodina-cska-startovye-sostavy-komand-na-match-17-tura-rpl-5-dekabrya-2026-goda-2482774/",
+    "at": "2026-12-05T12:16:45.756077+00:00",
+    "status": "editor_rejected",
+    "title": "«Родина» — ЦСКА: стартовые составы на матч РПЛ",
+    "review_reason": "Paragraph 3 contains unverified claims: the match being played on artificial turf at Arena Khimki and the teams' tournament motivations (Rodina securing a top-table spot, CSKA closing gap to leaders) are not supported by the provided evidence.",
+    "scores": null
+   },
+   {
+    "id": "donk-pered-matchem-protiv-g2-na-meidzhore-nam-v-tselom-po-istorii-yetot-sopernik",
+    "at": "2026-12-05T12:21:01.208850+00:00",
+    "status": "editor_rejected",
+    "title": "Donk перед матчем против G2 на мейджоре: «Нам в целом по истории этот соперник удобен просто стилистически»",
+    "review_reason": "Все ключевые факты новости подтверждаются фрагментами источника S1: имя игрока, команда, турнир, цитата о стилистической удобности соперника, оценка формы G2, результаты с Vitality и FUT, описание агрессивного стиля, время матча и условия прохода в плей-офф. Небольшая стилистическая оговорка в первом абзаце (слово «решающим») смягчается контекстом S1.1 и S1.10, но не делает утверждение ложным.",
+    "scores": null
    }
   ],
   "deferred": {
-   "b8161ae9837a1cca08d0": "2026-12-05T15:07:20.087924+03:00",
-   "1ceab2baa56e7a7d5832": "2026-12-05T15:07:20.087924+03:00",
    "2fed008bf90092a050a2": "2026-12-05T15:13:43.108021+03:00",
    "cc69fa8055c243f8533e": "2026-12-05T15:13:43.108021+03:00",
    "0744d0ac9ced8c07f099": "2026-12-05T15:13:43.108021+03:00",
@@ -99192,7 +99244,11 @@
    "684b76e01da8b5164fbc": "2026-12-05T15:26:36.528742+03:00",
    "a47b33c387d0810e5b2a": "2026-12-05T15:26:36.528742+03:00",
    "c0f6f6a5c03054ed4e08": "2026-12-05T15:26:36.528742+03:00",
-   "c00ebecb8af07cf40f11": "2026-12-05T15:26:36.528742+03:00"
+   "c00ebecb8af07cf40f11": "2026-12-05T15:26:36.528742+03:00",
+   "137877820f32a6b5f68a": "2026-12-05T15:30:36.707178+03:00",
+   "d537620a4359aaecaf60": "2026-12-05T15:30:36.707178+03:00",
+   "ce13eec9e873b48daa70": "2026-12-05T15:30:36.707178+03:00",
+   "2779ba6c2709d9400f88": "2026-12-05T15:30:36.707178+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
