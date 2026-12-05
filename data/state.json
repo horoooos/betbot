@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/match-rodina-cska-voshel-v-chislo-samyh-rezultativnyh-v-istorii-chempionata-rossii-2482896/",
   "https://www.sport-express.ru/basketball/vtb-league/news/zenit-razgromil-avtodor-s-raznicey-v-40-ochkov-v-matche-edinoy-ligi-vtb-2482851/"
  ],
- "news_i": 2,
+ "news_i": 6,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1704,7 +1704,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-06T00:16:41.451916+03:00",
+ "news_next": "2026-12-06T00:25:39.545595+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3532,7 +3532,7 @@
   "quote_matches": 431
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-06T00:14:41.451916+03:00",
+  "last_poll": "2026-12-06T00:23:39.545595+03:00",
   "cursor": "666",
   "posts": [
    {
@@ -4408,7 +4408,6 @@
    "401892858": "post",
    "401909450": "post",
    "401909451": "post",
-   "401900869": "post",
    "401879790": "post",
    "401888231": "post",
    "401885031": "post",
@@ -4568,8 +4567,6 @@
    "401892131": "pre",
    "401931985": "pre",
    "1847911": "in",
-   "1847910": "in",
-   "1847908": "in",
    "401877510": "pre",
    "401877511": "pre",
    "401892129": "pre",
@@ -100341,63 +100338,37 @@
   "usage_day": "2026-12-06",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 4,
-    "tokens": 1629,
-    "rate_limited": 3
-   },
-   "GROQ_KEY/openai/gpt-oss-120b": {
     "requests": 6,
-    "tokens": 2194,
+    "tokens": 3235,
     "rate_limited": 4
    },
+   "GROQ_KEY/openai/gpt-oss-120b": {
+    "requests": 8,
+    "tokens": 3212,
+    "rate_limited": 5
+   },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 7,
+    "requests": 8,
     "tokens": 0,
-    "rate_limited": 7
+    "rate_limited": 8
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 7,
+    "requests": 8,
     "tokens": 0,
-    "rate_limited": 7
+    "rate_limited": 8
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 11,
-    "tokens": 19539,
+    "requests": 13,
+    "tokens": 24376,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 2108
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1087
+    "tokens": 1606
    },
    {
     "provider": "GROQ_KEY",
@@ -100405,10 +100376,15 @@
     "status": 429
    },
    {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 2316
+    "tokens": 1018
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -100424,40 +100400,16 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2123
+    "tokens": 2021
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1057
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2199
+    "tokens": 2816
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/koksharov-budet-vosstanavlivatsya-ot-travmy-v-raspolozhenii-krasnodara-2482815/",
-    "at": "2026-12-05T14:08:16.988340+00:00",
-    "status": "quality_threshold",
-    "title": "Кокшаров будет восстанавливаться от травмы в расположении «Краснодара»",
-    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
-    "scores": null
-   },
    {
     "id": "g2-esports-spravilas-s-team-spirit-i-proshla-v-plei-off-pgl-major-singapore-2026",
     "at": "2026-12-05T14:08:35.610965+00:00",
@@ -100995,13 +100947,17 @@
     "title": "No[o]ne объяснил, почему клубы уходят из Dota 2",
     "review_reason": "Исправь замечания: not_long_copy, complete_sentences. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/grushevskiy-o-razgromnom-porazhenii-cska-nichego-ne-ostalos-ot-toy-komandy-kotoraya-vyzyvala-simpatii-2482942/",
+    "at": "2026-12-05T21:27:25.235112+00:00",
+    "status": "quality_threshold",
+    "title": "Грушевский о разгромном поражении ЦСКА: «Ничего не осталось от той команды, которая вызывала симпатии»",
+    "review_reason": "Исправь замечания: complete_sentences. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
    }
   ],
   "deferred": {
-   "76550e79883877fb38e3": "2026-12-06T00:19:02.257939+03:00",
-   "69bcffa998b0744a0090": "2026-12-06T00:19:02.257939+03:00",
-   "e804422e846d305ea3f9": "2026-12-06T00:19:02.257939+03:00",
-   "5b773d1abc8c7fe88a06": "2026-12-06T00:19:02.257939+03:00",
    "f468b6f2ae116b61bb63": "2026-12-06T00:28:14.445416+03:00",
    "3dccbeaefc713dbe5445": "2026-12-06T00:28:14.445416+03:00",
    "f10c9f2a62f3b17a1ea6": "2026-12-06T00:28:14.445416+03:00",
@@ -101011,7 +100967,13 @@
    "d7a122271cca279f1243": "2026-12-06T00:34:41.451916+03:00",
    "911e72aebe5a2dbd126a": "2026-12-06T00:34:41.451916+03:00",
    "934372143468722c80ff": "2026-12-06T00:24:41.451916+03:00",
-   "2d6b0d173b96a401da39": "2026-12-06T00:34:41.451916+03:00"
+   "2d6b0d173b96a401da39": "2026-12-06T00:34:41.451916+03:00",
+   "fd9d902bfc0082aafea7": "2026-12-06T00:43:39.545595+03:00",
+   "5b773d1abc8c7fe88a06": "2026-12-06T00:43:39.545595+03:00",
+   "bdbf1dc5b2f88db3d3ff": "2026-12-06T00:43:39.545595+03:00",
+   "f3ff76896f9a428aa369": "2026-12-06T00:43:39.545595+03:00",
+   "5b2f0e09367e4c43065d": "2026-12-06T00:43:39.545595+03:00",
+   "76550e79883877fb38e3": "2026-12-06T00:43:39.545595+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
