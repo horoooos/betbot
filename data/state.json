@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/match-rodina-cska-voshel-v-chislo-samyh-rezultativnyh-v-istorii-chempionata-rossii-2482896/",
   "https://www.sport-express.ru/basketball/vtb-league/news/zenit-razgromil-avtodor-s-raznicey-v-40-ochkov-v-matche-edinoy-ligi-vtb-2482851/"
  ],
- "news_i": 5,
+ "news_i": 4,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1704,7 +1704,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-06T01:26:54.707171+03:00",
+ "news_next": "2026-12-06T01:32:12.094996+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3450,15 +3450,15 @@
   "model": {
    "weight": 0.0,
    "status": "baseline_better",
-   "settled_matches": 354,
+   "settled_matches": 355,
    "required_matches": 100,
-   "trained_at": "2026-12-05T22:13:02.221223+00:00",
+   "trained_at": "2026-12-05T22:30:12.094996+00:00",
    "candidate_weight": 0.0,
    "train_matches": 277,
-   "validation_matches": 77,
+   "validation_matches": 78,
    "validation_from": "2026-12-02T00:00:00+00:00",
-   "validation_logloss": 3.006334303307497,
-   "validation_baseline_logloss": 3.006334303307497
+   "validation_logloss": 3.0029461354290734,
+   "validation_baseline_logloss": 3.0029461354290734
   },
   "sport_models": {
    "hockey": {
@@ -3532,7 +3532,7 @@
   "quote_matches": 434
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-06T01:24:54.707171+03:00",
+  "last_poll": "2026-12-06T01:30:12.094996+03:00",
   "cursor": "666",
   "posts": [
    {
@@ -4408,7 +4408,6 @@
    "401892858": "post",
    "401909450": "post",
    "401909451": "post",
-   "401879790": "post",
    "401888231": "post",
    "401885031": "post",
    "401885030": "post",
@@ -4552,7 +4551,7 @@
    "401882783": "post",
    "401883095": "post",
    "401875526": "post",
-   "401885382": "in",
+   "401885382": "post",
    "401850709": "in",
    "401850710": "in",
    "401850715": "in",
@@ -100340,28 +100339,28 @@
   "usage_day": "2026-12-06",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 24,
-    "tokens": 11348,
-    "rate_limited": 16
+    "requests": 26,
+    "tokens": 12704,
+    "rate_limited": 17
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 25,
+    "requests": 26,
     "tokens": 11891,
-    "rate_limited": 16
+    "rate_limited": 17
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 34,
+    "requests": 37,
     "tokens": 0,
-    "rate_limited": 34
+    "rate_limited": 37
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 34,
+    "requests": 37,
     "tokens": 0,
-    "rate_limited": 34
+    "rate_limited": 37
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 57,
-    "tokens": 104766,
+    "requests": 63,
+    "tokens": 116772,
     "rate_limited": 0
    }
   },
@@ -100390,41 +100389,60 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2242
+    "tokens": 2160
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1286
+    "tokens": 1327
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 429
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2236
+    "tokens": 1989
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2323
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1314
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2893
    }
   ],
   "checks": [
-   {
-    "id": "ceo-nemiga-posle-vyleta-iz-meidzhora-dlya-komandy-kotoraya-yetot-god-nachinala-v",
-    "at": "2026-12-05T14:50:22.662233+00:00",
-    "status": "quality_threshold",
-    "title": "CEO Nemiga после вылета из мейджора: «Для команды, которая этот год начинала в топ-100, закончить его в первой двадцатке — это достижение»",
-    "review_reason": "Исправь замечания: quotes_exact. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
-    "scores": null
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/mostovoy-o-razgrome-cska-rodinoy-bezumie-podarok-vsem-nam-na-novyy-god-2482839/",
-    "at": "2026-12-05T14:53:05.964782+00:00",
-    "status": "copyeditor_unavailable",
-    "title": "Мостовой — о разгроме ЦСКА «Родиной»: «Безумие. Подарок всем нам на Новый год»"
-   },
    {
     "id": "team-falcons-pokinula-pgl-major-singapore-2026-posle-porazheniya-ot-aurora",
     "at": "2026-12-05T14:55:34.035880+00:00",
@@ -100954,6 +100972,20 @@
     "title": "Грушевский о разгромном поражении ЦСКА: «Ничего не осталось от той команды, которая вызывала симпатии»",
     "review_reason": "Материал слишком сухой: нужны минимум 3 разных содержательных абзаца и 550 знаков. Используй детали и контекст исходников без выдумок и повторов.",
     "scores": null
+   },
+   {
+    "id": "team-spirit-proigrala-lgd-gaming-na-dreamleague-season-30",
+    "at": "2026-12-05T22:32:38.732476+00:00",
+    "status": "no_valid_draft",
+    "title": "Team Spirit проиграла LGD Gaming на DreamLeague Season 30"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/v-matche-rodina-cska-vpervye-za-20-let-igroki-obeih-komand-sdelali-po-het-triku-v-chempionate-rossii-2482941/",
+    "at": "2026-12-05T22:37:00.968365+00:00",
+    "status": "quality_threshold",
+    "title": "В матче «Родина» — ЦСКА впервые за 20 лет в чемпионате России игроки обеих команд сделали по хет-трику",
+    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
    }
   ],
   "deferred": {
@@ -100974,7 +101006,13 @@
    "bdbf1dc5b2f88db3d3ff": "2026-12-06T01:44:54.707171+03:00",
    "f3ff76896f9a428aa369": "2026-12-06T01:44:54.707171+03:00",
    "5b2f0e09367e4c43065d": "2026-12-06T01:44:54.707171+03:00",
-   "3652e1d4d4f80979573e": "2026-12-06T01:44:54.707171+03:00"
+   "3652e1d4d4f80979573e": "2026-12-06T01:44:54.707171+03:00",
+   "5cd2129e561f1456c66d": "2026-12-06T01:40:12.094996+03:00",
+   "934372143468722c80ff": "2026-12-06T01:50:12.094996+03:00",
+   "c5cd973d7b98f8b853f7": "2026-12-06T01:50:12.094996+03:00",
+   "e412b91f6d457f4d3369": "2026-12-06T01:50:12.094996+03:00",
+   "356c9aa03fc8e06b3069": "2026-12-06T01:50:12.094996+03:00",
+   "006cdae523c16b72ea06": "2026-12-06T01:50:12.094996+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
