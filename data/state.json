@@ -517,7 +517,7 @@
   "donk-pered-matchem-protiv-g2-na-meidzhore-nam-v-tselom-po-istorii-yetot-sopernik",
   "https://www.sport-express.ru/football/rfpl/news/igor-semshov-ocenil-vzaimodeystvie-maksima-glushenkova-i-aleksandra-soboleva-v-zenite-2482738/"
  ],
- "news_i": 3,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1719,7 +1719,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-05T18:08:28.005042+03:00",
+ "news_next": "2026-12-05T18:15:19.576210+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3539,12 +3539,12 @@
   },
   "error": null,
   "tips": 33743,
-  "snapshots": 791,
+  "snapshots": 792,
   "unmapped_markets": 50209,
   "quote_matches": 423
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-05T18:11:19.136474+03:00",
+  "last_poll": "2026-12-05T18:13:19.576210+03:00",
   "cursor": "664",
   "posts": [
    {
@@ -4503,7 +4503,7 @@
    "401879216": "in",
    "401879215": "in",
    "401879211": "in",
-   "401879210": "pre",
+   "401879210": "in",
    "401880121": "in",
    "401880120": "in",
    "401880118": "in",
@@ -4867,36 +4867,6 @@
    "probability": 0.6488,
    "odds": 1.43,
    "edge": -0.07222,
-   "estimated": true
-  },
-  "football|E0|401879230": {
-   "reason": "no_qualified_real_market",
-   "checked_at": "2026-11-29T13:49:04.815990+00:00",
-   "kickoff": "2026-11-29T17:05:00+03:00",
-   "sport": "football",
-   "id": "401879230",
-   "home": "Кристал Пэлас",
-   "away": "Халл Сити",
-   "priced_markets": 6,
-   "market": "Обе забьют — да",
-   "probability": 0.5688,
-   "odds": 1.64,
-   "edge": -0.06717,
-   "estimated": true
-  },
-  "football|E0|401879228": {
-   "reason": "no_qualified_real_market",
-   "checked_at": "2026-11-29T13:49:05.695522+00:00",
-   "kickoff": "2026-11-29T17:05:00+03:00",
-   "sport": "football",
-   "id": "401879228",
-   "home": "Фулхэм",
-   "away": "Борнмут",
-   "priced_markets": 5,
-   "market": "Обе забьют — да",
-   "probability": 0.5817,
-   "odds": 1.6,
-   "edge": -0.06928,
    "estimated": true
   },
   "football|E0|401879224": {
@@ -12125,6 +12095,36 @@
    "probability": 0.622,
    "odds": 1.51,
    "edge": -0.06078,
+   "estimated": false
+  },
+  "football|I2|401899512": {
+   "reason": "edge_below_minimum",
+   "checked_at": "2026-12-05T15:13:38.744045+00:00",
+   "kickoff": "2026-12-05T19:15:00+03:00",
+   "sport": "football",
+   "id": "401899512",
+   "home": "Падова",
+   "away": "Виченца",
+   "priced_markets": 5,
+   "market": "ТМ 2.5",
+   "probability": 0.5281,
+   "odds": 1.76,
+   "edge": -0.07054,
+   "estimated": false
+  },
+  "football|F1|401876384": {
+   "reason": "edge_below_minimum",
+   "checked_at": "2026-12-05T15:13:39.371053+00:00",
+   "kickoff": "2026-12-05T19:15:00+03:00",
+   "sport": "football",
+   "id": "401876384",
+   "home": "Лилль",
+   "away": "Осер",
+   "priced_markets": 5,
+   "market": "П1",
+   "probability": 0.6426,
+   "odds": 1.45,
+   "edge": -0.06823,
    "estimated": false
   }
  },
@@ -99468,32 +99468,50 @@
   "usage_day": "2026-12-05",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 198,
-    "tokens": 144802,
-    "rate_limited": 99
+    "requests": 202,
+    "tokens": 145735,
+    "rate_limited": 102
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 164,
-    "tokens": 150300,
-    "rate_limited": 68
+    "requests": 168,
+    "tokens": 151984,
+    "rate_limited": 71
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 146,
+    "requests": 152,
     "tokens": 0,
-    "rate_limited": 146
+    "rate_limited": 152
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 158,
+    "requests": 164,
     "tokens": 102595,
-    "rate_limited": 126
+    "rate_limited": 132
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 230,
-    "tokens": 429178,
+    "requests": 239,
+    "tokens": 444903,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1960
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 933
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1684
+   },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
@@ -99517,31 +99535,11 @@
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1779
+    "status": "unavailable",
+    "error": "JSONDecodeError"
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/gazzaev-schitaet-chto-za-chempionstvo-v-rpl-budut-borotsya-pyat-klubov-2482690/",
-    "at": "2026-12-05T09:21:55.417146+00:00",
-    "status": "photo_unavailable",
-    "title": "Газзаев считает, что за чемпионство в РПЛ будут бороться пять клубов"
-   },
-   {
-    "id": "team-vitality-proshla-v-plei-off-pgl-major-singapore-2026-posle-pobedy-nad",
-    "at": "2026-12-05T09:31:52.193414+00:00",
-    "status": "copyeditor_unavailable",
-    "title": "Team Vitality прошла в плей-офф PGL Major Singapore 2026 после победы над Ninjas in Pyjamas"
-   },
-   {
-    "id": "ceo-nemiga-posle-vyleta-iz-meidzhora-dlya-komandy-kotoraya-yetot-god-nachinala-v",
-    "at": "2026-12-05T09:32:09.190089+00:00",
-    "status": "editor_rejected",
-    "title": "CEO Nemiga после вылета из мейджора: «Для команды, которая этот год начинала в топ-100, закончить его в первой двадцатке — это достижение»",
-    "review_reason": "В абзаце 1 утверждается, что команда «после уверенного выступления в группе» заняла 12‑14‑е место и заработала $20 тыс., однако в предоставленных фрагментах нет подтверждения уверенного выступления в группе. Остальные факты в абзаце подтверждены (место и призовые, поражение MOUZ), но отсутствие доказательства группы делает новость неполной.",
-    "scores": null
-   },
    {
     "id": "apex-o-forme-team-vitality-na-meidzhore-ya-by-postavil-nam-shest-iz-desyati",
     "at": "2026-12-05T09:36:03.153567+00:00",
@@ -100068,14 +100066,31 @@
     "at": "2026-12-05T15:09:01.635596+00:00",
     "status": "no_valid_draft",
     "title": "G2 Esports справилась с Team Spirit и прошла в плей-офф PGL Major Singapore 2026"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/sportivnyy-direktor-fakela-pimenov-ob-otpuske-nikto-ne-dumaet-zhdem-pobedy-v-matche-s-rostovom-2482807/",
+    "at": "2026-12-05T15:19:07.244012+00:00",
+    "status": "editor_rejected",
+    "title": "Спортивный директор «Факела» Пименов: «Об отпуске никто не думает, ждем победы в матче с «Ростовом»",
+    "review_reason": "В абзаце 0 числа 14:30 не подтверждены, абзаце 1 числа 14:30 не подтверждены, абзаце 2 числа 14:30 не подтверждены",
+    "scores": null
+   },
+   {
+    "id": "team-falcons-pokinula-pgl-major-singapore-2026-posle-porazheniya-ot-aurora",
+    "at": "2026-12-05T15:19:57.283378+00:00",
+    "status": "no_valid_draft",
+    "title": "Team Falcons покинула PGL Major Singapore 2026 после поражения от Aurora Gaming"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/zenit-baltika-var-karasev-pravilno-vmeshalsya-prokopov-udalil-glushenkova-2482849/",
+    "at": "2026-12-05T15:23:25.794807+00:00",
+    "status": "editor_rejected",
+    "title": "«Зенит» — «Балтика»: ВАР Карасев правильно вмешался — Прокопов удалил Глушенкова",
+    "review_reason": "Последний абзац делает вывод о «эффективности работы видеоассистентов», который не подтверждается ни одним из предоставленных фрагментов. Факты о вмешательстве VAR подтверждены, но оценочная характеристика эффективности выходит за пределы доказательной базы.",
+    "scores": null
    }
   ],
   "deferred": {
-   "2b601bea5a46152a71b3": "2026-12-05T18:10:32.895790+03:00",
-   "5d0b3aa66dba5717845a": "2026-12-05T18:10:32.895790+03:00",
-   "c6b74a89ec37b24bada3": "2026-12-05T18:10:32.895790+03:00",
-   "9141134e7b708fafcb78": "2026-12-05T18:10:32.895790+03:00",
-   "2fed008bf90092a050a2": "2026-12-05T18:10:32.895790+03:00",
    "6d5b6a5d9eabfc0d7070": "2026-12-05T18:15:47.878133+03:00",
    "060783000d9d46a018cd": "2026-12-05T18:15:47.878133+03:00",
    "0742afdd7fa35eb4299f": "2026-12-05T18:15:47.878133+03:00",
@@ -100087,7 +100102,13 @@
    "05a52325e2965bc6ed0b": "2026-12-05T18:26:28.005042+03:00",
    "c3cc64646faa780df21f": "2026-12-05T18:26:28.005042+03:00",
    "50b78c21181ef584e8e0": "2026-12-05T18:26:28.005042+03:00",
-   "7b9d46ef9f68d6a4a117": "2026-12-05T18:26:28.005042+03:00"
+   "7b9d46ef9f68d6a4a117": "2026-12-05T18:26:28.005042+03:00",
+   "2b601bea5a46152a71b3": "2026-12-05T18:33:19.576210+03:00",
+   "412fd31b8e96130825f9": "2026-12-05T18:33:19.576210+03:00",
+   "037435060b45fc23af9d": "2026-12-05T18:33:19.576210+03:00",
+   "9141134e7b708fafcb78": "2026-12-05T18:23:19.576210+03:00",
+   "5d0b3aa66dba5717845a": "2026-12-05T18:33:19.576210+03:00",
+   "7655620bf7ddfba36cc6": "2026-12-05T18:33:19.576210+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
