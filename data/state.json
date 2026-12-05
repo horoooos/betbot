@@ -516,7 +516,7 @@
   "https://www.sport-express.ru/football/rfpl/news/tarpischev-ocenil-shansy-spartaka-na-pobedu-nad-dinamo-2482748/",
   "donk-pered-matchem-protiv-g2-na-meidzhore-nam-v-tselom-po-istorii-yetot-sopernik"
  ],
- "news_i": 3,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1571,7 +1571,7 @@
  "value_day": "2026-12-05",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-05",
- "site_stamp": "1730|11139|2026-12-05 15|6|c26d2c376ed43ae2",
+ "site_stamp": "1730|11140|2026-12-05 15|6|c26d2c376ed43ae2",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1716,7 +1716,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-05T15:40:44.546115+03:00",
+ "news_next": "2026-12-05T15:46:42.525384+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -1749,7 +1749,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 11139,
+ "dz_last": 11140,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -2090,14 +2090,14 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 11115,
+ "vk_story_last": 11125,
  "vk_story_err": null,
  "push_weekly": "2026-49",
- "vk_story_at": 1796473628.810488,
- "vk_story_url": "https://vk.com/story-228963529_456239292",
+ "vk_story_at": 1796474749.3657887,
+ "vk_story_url": "https://vk.com/story-228963529_456239293",
  "vk_story_day": {
   "date": "2026-12-05",
-  "count": 2
+  "count": 3
  },
  "vk_legacy_pending": [
   {
@@ -3519,29 +3519,29 @@
    }
   },
   "source": {
-   "last_success": "2026-12-05T12:21:07.658717+00:00",
-   "parsed": 371,
-   "added": 43,
-   "discovered_matches": 59,
+   "last_success": "2026-12-05T12:44:42.525384+00:00",
+   "parsed": 370,
+   "added": 41,
+   "discovered_matches": 57,
    "pages": 20,
    "errors": [],
    "parsed_by_sport": {
     "soccer": 50,
     "ice-hockey": 50,
     "basketball": 50,
-    "tennis": 43,
+    "tennis": 41,
     "csgo": 50,
     "dota2": 50
    }
   },
   "error": null,
-  "tips": 33520,
+  "tips": 33544,
   "snapshots": 776,
-  "unmapped_markets": 49962,
+  "unmapped_markets": 49979,
   "quote_matches": 422
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-05T15:38:44.546115+03:00",
+  "last_poll": "2026-12-05T15:44:42.525384+03:00",
   "cursor": "663",
   "posts": [
    {
@@ -98692,28 +98692,28 @@
   "usage_day": "2026-12-05",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 143,
-    "tokens": 122172,
-    "rate_limited": 59
+    "requests": 145,
+    "tokens": 123692,
+    "rate_limited": 60
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 119,
-    "tokens": 129394,
-    "rate_limited": 37
+    "requests": 122,
+    "tokens": 131177,
+    "rate_limited": 39
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 71,
+    "requests": 74,
     "tokens": 0,
-    "rate_limited": 71
+    "rate_limited": 74
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 83,
+    "requests": 86,
     "tokens": 102595,
-    "rate_limited": 51
+    "rate_limited": 54
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 97,
-    "tokens": 192939,
+    "requests": 102,
+    "tokens": 203121,
     "rate_limited": 0
    }
   },
@@ -98732,34 +98732,49 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2139
+    "tokens": 1973
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1220
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1981
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1783
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2688
    }
   ],
   "checks": [
-   {
-    "id": "maelstorm-o-porazhenii-spirit-ot-navi-eto-vtoroi-zvonochek",
-    "at": "2026-12-04T21:58:03.149597+00:00",
-    "status": "quality_threshold",
-    "title": "Maelstorm о поражении Spirit от NAVI: «Это второй звоночек»",
-    "review_reason": "Исправь замечания: complete_sentences. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
-    "scores": null
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/kandidat-v-prezidenty-independente-gaudio-poobeschal-podpisat-barko-2482580/",
-    "at": "2026-12-04T22:02:21.138371+00:00",
-    "status": "quality_threshold",
-    "title": "Кандидат в президенты «Индепендьенте» Гаудио пообещал подписать полузащитника «Спартака» Барко",
-    "review_reason": "Исправь замечания: complete_sentences. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
-    "scores": null
-   },
-   {
-    "id": "magixx-nazval-prichiny-porazheniya-ot-fut-esports-na-pgl-major-singapore-2026",
-    "at": "2026-12-04T22:04:54.756672+00:00",
-    "status": "editor_rejected",
-    "title": "Magixx назвал причины поражения от FUT Esports на PGL Major Singapore 2026",
-    "review_reason": "",
-    "scores": null
-   },
    {
     "id": "parivision-protiv-1w-team-i-team-yandex-protiv-navi-opredelilis-pary-chetvertogo",
     "at": "2026-12-04T22:09:40.707932+00:00",
@@ -99264,10 +99279,29 @@
     "at": "2026-12-05T12:44:28.886474+00:00",
     "status": "no_valid_draft",
     "title": "Natus Vincere выбили BETBOOM TEAM из PGL Major Singapore 2026"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/sportivnyy-direktor-fakela-pimenov-ob-otpuske-nikto-ne-dumaet-zhdem-pobedy-v-matche-s-rostovom-2482807/",
+    "at": "2026-12-05T12:46:10.741506+00:00",
+    "status": "no_valid_draft",
+    "title": "Спортивный директор «Факела» Пименов: «Об отпуске никто не думает, ждем победы в матче с «Ростовом»"
+   },
+   {
+    "id": "dem0n-o-matche-protiv-spirit-na-meidzhore-my-smogli-pokazat-svoi-yaitsa-na",
+    "at": "2026-12-05T12:47:21.571067+00:00",
+    "status": "no_valid_draft",
+    "title": "Dem0n о матче против Spirit на мейджоре: «Мы смогли показать свои яйца на первой и третьей картах»"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/rodina-cska-startovye-sostavy-komand-na-match-17-tura-rpl-5-dekabrya-2026-goda-2482774/",
+    "at": "2026-12-05T12:51:16.772420+00:00",
+    "status": "paragraph_number_mismatch",
+    "title": "«Родина» — ЦСКА: стартовые составы на матч РПЛ",
+    "review_reason": "Неверно выбраны подтверждения чисел для абзацев: [{\"index\": 0, \"numbers\": [\"15:15\"]}]. Проверь candidate_evidence, выбери фрагменты с этими числами и тем же событием. Сам текст и числа не меняй.",
+    "scores": null
    }
   ],
   "deferred": {
-   "5d0b3aa66dba5717845a": "2026-12-05T15:41:07.658717+03:00",
    "2fed008bf90092a050a2": "2026-12-05T15:46:06.029322+03:00",
    "cc69fa8055c243f8533e": "2026-12-05T15:46:06.029322+03:00",
    "0744d0ac9ced8c07f099": "2026-12-05T15:46:06.029322+03:00",
@@ -99286,7 +99320,13 @@
    "cf12b375fd20cee464ba": "2026-12-05T15:58:44.546115+03:00",
    "0786e9f23a9c3ed57aa5": "2026-12-05T15:58:44.546115+03:00",
    "684b76e01da8b5164fbc": "2026-12-05T15:58:44.546115+03:00",
-   "a47b33c387d0810e5b2a": "2026-12-05T15:58:44.546115+03:00"
+   "a47b33c387d0810e5b2a": "2026-12-05T15:58:44.546115+03:00",
+   "412fd31b8e96130825f9": "2026-12-05T15:54:42.525384+03:00",
+   "63c43811beda77c8a395": "2026-12-05T15:54:42.525384+03:00",
+   "5d0b3aa66dba5717845a": "2026-12-05T16:04:42.525384+03:00",
+   "137877820f32a6b5f68a": "2026-12-05T16:04:42.525384+03:00",
+   "d537620a4359aaecaf60": "2026-12-05T16:04:42.525384+03:00",
+   "ce13eec9e873b48daa70": "2026-12-05T16:04:42.525384+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
