@@ -517,7 +517,7 @@
   "donk-pered-matchem-protiv-g2-na-meidzhore-nam-v-tselom-po-istorii-yetot-sopernik",
   "https://www.sport-express.ru/football/rfpl/news/igor-semshov-ocenil-vzaimodeystvie-maksima-glushenkova-i-aleksandra-soboleva-v-zenite-2482738/"
  ],
- "news_i": 2,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1719,7 +1719,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-05T19:08:04.907256+03:00",
+ "news_next": "2026-12-05T19:18:12.513623+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3544,7 +3544,7 @@
   "quote_matches": 426
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-05T19:06:04.907256+03:00",
+  "last_poll": "2026-12-05T19:12:12.513623+03:00",
   "cursor": "664",
   "posts": [
    {
@@ -99470,65 +99470,32 @@
   "usage_day": "2026-12-05",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 223,
-    "tokens": 153742,
-    "rate_limited": 117
+    "requests": 225,
+    "tokens": 154750,
+    "rate_limited": 118
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 186,
+    "requests": 187,
     "tokens": 159394,
-    "rate_limited": 84
+    "rate_limited": 85
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 180,
+    "requests": 185,
     "tokens": 0,
-    "rate_limited": 180
+    "rate_limited": 185
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 192,
+    "requests": 197,
     "tokens": 102595,
-    "rate_limited": 160
+    "rate_limited": 165
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 294,
-    "tokens": 539205,
+    "requests": 302,
+    "tokens": 553208,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2132
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1075
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1802
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 429
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 429
-   },
    {
     "provider": "OPENROUTER_KEY",
     "model": "google/gemma-4-31b-it:free",
@@ -99543,32 +99510,16 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2064
+    "tokens": 2496
    },
    {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 976
+    "tokens": 1008
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/rodina-cska-startovye-sostavy-komand-na-match-17-tura-rpl-5-dekabrya-2026-goda-2482774/",
-    "at": "2026-12-05T11:43:37.335109+00:00",
-    "status": "paragraph_number_mismatch",
-    "title": "«Родина» — ЦСКА: стартовые составы на матч РПЛ",
-    "review_reason": "Неверно выбраны подтверждения чисел для абзацев: [{\"index\": 0, \"numbers\": [\"15:15\"]}]. Проверь candidate_evidence, выбери фрагменты с этими числами и тем же событием. Сам текст и числа не меняй.",
-    "scores": null
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/tarpischev-ocenil-shansy-spartaka-na-pobedu-nad-dinamo-2482748/",
-    "at": "2026-12-05T11:52:15.827986+00:00",
-    "status": "editor_rejected",
-    "title": "Тарпищев сомневается, что «Спартак» покажет лучшую игру в матче с московским «Динамо»",
-    "review_reason": "В тексте допущена фактическая ошибка: имя игрока «Спартака» в источнике указано как «Барко» (S1.2, S1.10), а в статье написано «Бако». Это несоответствие делает утверждение неподтверждённым.",
-    "scores": null
-   },
    {
     "id": "team-vitality-proshla-v-plei-off-pgl-major-singapore-2026-posle-pobedy-nad",
     "at": "2026-12-05T12:04:19.440622+00:00",
@@ -100105,6 +100056,20 @@
     "title": "Karrigan после вылета из мейджора: «У нас был шанс пройти в плей-офф, но мы проиграли командам, которым не должны уступать»",
     "review_reason": "В тексте утверждается, что Karrigan комментировал поражение команды Team Falcons в матче с Aurora Gaming, которое привело к вылету из PGL Major Singapore 2026. В предоставленных источниках нет ни одного фрагмента, где упоминается команда Aurora Gaming или конкретный матч против неё. Поэтому ключевое утверждение не подтверждено. Из‑за отсутствия подтверждения важного факта новость не может быть одо",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/sportivnyy-direktor-fakela-pimenov-ob-otpuske-nikto-ne-dumaet-zhdem-pobedy-v-matche-s-rostovom-2482807/",
+    "at": "2026-12-05T16:16:41.696575+00:00",
+    "status": "editor_rejected",
+    "title": "Спортивный директор «Факела» Пименов: «Об отпуске никто не думает, ждем победы в матче с «Ростовом»",
+    "review_reason": "В абзаце 1 числа 14:30 не подтверждены.",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/grishin-o-razgrome-cska-ne-mogu-nazvat-unizheniem-no-eto-uzhasnyy-rezultat-komanda-v-yame-2482869/",
+    "at": "2026-12-05T16:19:20.313242+00:00",
+    "status": "copyeditor_unavailable",
+    "title": "Гришин о разгроме ЦСКА: «Не могу назвать унижением, но это ужасный результат — команда в яме»"
    }
   ],
   "deferred": {
@@ -100125,7 +100090,13 @@
    "9141134e7b708fafcb78": "2026-12-05T19:16:04.907256+03:00",
    "2b601bea5a46152a71b3": "2026-12-05T19:26:04.907256+03:00",
    "9d9190b11182ab6c4059": "2026-12-05T19:26:04.907256+03:00",
-   "6cd1a0c760399380e33e": "2026-12-05T19:26:04.907256+03:00"
+   "6cd1a0c760399380e33e": "2026-12-05T19:26:04.907256+03:00",
+   "412fd31b8e96130825f9": "2026-12-05T19:32:12.513623+03:00",
+   "a24d89f03118b94c1921": "2026-12-05T19:32:12.513623+03:00",
+   "f8e8fe8eb15a7a0bb91e": "2026-12-05T19:32:12.513623+03:00",
+   "6121b6e44ba3d6922ceb": "2026-12-05T19:32:12.513623+03:00",
+   "5d0b3aa66dba5717845a": "2026-12-05T19:32:12.513623+03:00",
+   "44b1c7349a0ab3b2c319": "2026-12-05T19:22:12.513623+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
