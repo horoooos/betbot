@@ -516,7 +516,7 @@
   "https://www.sport-express.ru/football/rfpl/news/tarpischev-ocenil-shansy-spartaka-na-pobedu-nad-dinamo-2482748/",
   "donk-pered-matchem-protiv-g2-na-meidzhore-nam-v-tselom-po-istorii-yetot-sopernik"
  ],
- "news_i": 0,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1716,7 +1716,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-05T15:36:43.121451+03:00",
+ "news_next": "2026-12-05T15:40:44.546115+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3352,7 +3352,7 @@
   "external_sources": {
    "providers": {
     "legalbet": {
-     "at": "2026-12-05T12:08:36.367819+00:00",
+     "at": "2026-12-05T12:38:44.546115+00:00",
      "status": "ok",
      "discovered": 0,
      "pages": 0,
@@ -3363,29 +3363,29 @@
      "contexts": 0
     },
     "livesport": {
-     "at": "2026-12-05T12:08:36.367819+00:00",
+     "at": "2026-12-05T12:38:44.546115+00:00",
      "status": "ok",
-     "discovered": 34,
+     "discovered": 35,
      "pages": 6,
      "opinions": 6,
      "mapped": 3,
-     "articles_available": 48,
-     "next_offset": 18,
+     "articles_available": 47,
+     "next_offset": 24,
      "contexts": 6
     },
     "metaratings": {
-     "at": "2026-12-05T12:08:36.367819+00:00",
+     "at": "2026-12-05T12:38:44.546115+00:00",
      "status": "ok",
-     "discovered": 13,
+     "discovered": 11,
      "pages": 6,
      "opinions": 24,
-     "mapped": 5,
+     "mapped": 3,
      "articles_available": 39,
-     "next_offset": 10,
+     "next_offset": 16,
      "contexts": 6
     },
     "rb": {
-     "at": "2026-12-05T12:08:36.367819+00:00",
+     "at": "2026-12-05T12:38:44.546115+00:00",
      "status": "ok",
      "discovered": 1,
      "pages": 1,
@@ -3396,9 +3396,9 @@
      "contexts": 1
     },
     "vseprosport": {
-     "at": "2026-12-05T12:08:36.367819+00:00",
+     "at": "2026-12-05T12:38:44.546115+00:00",
      "status": "ok",
-     "discovered": 7,
+     "discovered": 6,
      "pages": 3,
      "opinions": 0,
      "mapped": 0,
@@ -3541,7 +3541,7 @@
   "quote_matches": 422
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-05T15:36:43.766180+03:00",
+  "last_poll": "2026-12-05T15:38:44.546115+03:00",
   "cursor": "663",
   "posts": [
    {
@@ -12074,7 +12074,7 @@
   },
   "football|RSA|401901999": {
    "reason": "edge_below_minimum",
-   "checked_at": "2026-12-05T12:28:26.945355+00:00",
+   "checked_at": "2026-12-05T12:39:25.689453+00:00",
    "kickoff": "2026-12-05T16:30:00+03:00",
    "sport": "football",
    "id": "401901999",
@@ -12089,7 +12089,7 @@
   },
   "football|RSA|401901995": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-05T12:28:27.675704+00:00",
+   "checked_at": "2026-12-05T12:39:26.650307+00:00",
    "kickoff": "2026-12-05T16:30:00+03:00",
    "sport": "football",
    "id": "401901995",
@@ -98692,42 +98692,32 @@
   "usage_day": "2026-12-05",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 142,
+    "requests": 143,
     "tokens": 122172,
-    "rate_limited": 58
+    "rate_limited": 59
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 118,
+    "requests": 119,
     "tokens": 129394,
-    "rate_limited": 36
+    "rate_limited": 37
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 68,
+    "requests": 71,
     "tokens": 0,
-    "rate_limited": 68
+    "rate_limited": 71
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 79,
-    "tokens": 95600,
-    "rate_limited": 49
+    "requests": 83,
+    "tokens": 102595,
+    "rate_limited": 51
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 95,
-    "tokens": 188949,
+    "requests": 97,
+    "tokens": 192939,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 429
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 429
-   },
    {
     "provider": "OPENROUTER_KEY",
     "model": "google/gemma-4-31b-it:free",
@@ -98736,31 +98726,16 @@
    {
     "provider": "OPENROUTER_KEY",
     "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 200,
-    "tokens": 2879
+    "status": 429
    },
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2992
+    "tokens": 2139
    }
   ],
   "checks": [
-   {
-    "id": "pochemu-kapsuly-so-stikerami-v-cs2-nikogda-ne-vernut-sya-i-kak-yeto-povliyayet",
-    "at": "2026-12-04T21:51:03.894436+00:00",
-    "status": "photo_unavailable",
-    "title": "Почему капсулы со стикерами в CS2 никогда не вернутся и как это повлияет на сцену?"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/dinamo-mahachkala-krylya-sovetov-schet-i-rezultat-matcha-17-tura-rpl-4-dekabrya-2026-2482563/",
-    "at": "2026-12-04T21:54:15.897734+00:00",
-    "status": "unsupported_name",
-    "title": "«Крылья Советов» одержали волевую победу над махачкалинским «Динамо»",
-    "review_reason": "",
-    "scores": null
-   },
    {
     "id": "maelstorm-o-porazhenii-spirit-ot-navi-eto-vtoroi-zvonochek",
     "at": "2026-12-04T21:58:03.149597+00:00",
@@ -99277,6 +99252,18 @@
     "at": "2026-12-05T12:24:34.274697+00:00",
     "status": "copyeditor_unavailable",
     "title": "«Оренбург» вырвал ничью у «Акрона» в концовке матча"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/akron-orenburg-1-1-schet-i-rezultat-matcha-17-tura-rpl-5-dekabrya-2026-goda-2482795/",
+    "at": "2026-12-05T12:43:00.095917+00:00",
+    "status": "photo_unavailable",
+    "title": "«Оренбург» вырвал ничью у «Акрона» в концовке матча"
+   },
+   {
+    "id": "natus-vincere-vybili-betboom-team-iz-pgl-major-singapore-2026",
+    "at": "2026-12-05T12:44:28.886474+00:00",
+    "status": "no_valid_draft",
+    "title": "Natus Vincere выбили BETBOOM TEAM из PGL Major Singapore 2026"
    }
   ],
   "deferred": {
@@ -99293,7 +99280,13 @@
    "0742afdd7fa35eb4299f": "2026-12-05T15:54:43.121451+03:00",
    "6982441fffafe0038fec": "2026-12-05T15:54:43.121451+03:00",
    "38a8933258f291348cb2": "2026-12-05T15:54:43.121451+03:00",
-   "c770e571fef871c827bd": "2026-12-05T15:54:43.121451+03:00"
+   "c770e571fef871c827bd": "2026-12-05T15:54:43.121451+03:00",
+   "428e45d12240462d2878": "2026-12-05T15:58:44.546115+03:00",
+   "6121b6e44ba3d6922ceb": "2026-12-05T15:48:44.546115+03:00",
+   "cf12b375fd20cee464ba": "2026-12-05T15:58:44.546115+03:00",
+   "0786e9f23a9c3ed57aa5": "2026-12-05T15:58:44.546115+03:00",
+   "684b76e01da8b5164fbc": "2026-12-05T15:58:44.546115+03:00",
+   "a47b33c387d0810e5b2a": "2026-12-05T15:58:44.546115+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
