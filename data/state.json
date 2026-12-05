@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/turkey/news/galatasaray-rizespor-schet-i-rezultat-matcha-14-tura-chempionata-turcii-4-dekabrya-2026-2482568/",
   "https://www.sport-express.ru/basketball/nba/news/genmenedzher-sakramento-perri-obyasnil-reshenie-ob-uvolnenii-kristi-s-posta-glavnogo-trenera-2482651/"
  ],
- "news_i": 5,
+ "news_i": 2,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1708,7 +1708,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-05T11:16:50.760797+03:00",
+ "news_next": "2026-12-05T11:20:50.260814+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3528,7 +3528,7 @@
   "quote_matches": 419
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-05T11:14:50.284596+03:00",
+  "last_poll": "2026-12-05T11:18:50.260814+03:00",
   "cursor": "662",
   "posts": [
    {
@@ -97343,23 +97343,23 @@
   "usage_day": "2026-12-05",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 59,
-    "tokens": 41669,
-    "rate_limited": 30
+    "requests": 63,
+    "tokens": 44223,
+    "rate_limited": 32
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 45,
-    "tokens": 34318,
-    "rate_limited": 22
+    "requests": 55,
+    "tokens": 47204,
+    "rate_limited": 23
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 49,
+    "requests": 50,
     "tokens": 0,
-    "rate_limited": 49
+    "rate_limited": 50
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 49,
-    "tokens": 0,
+    "requests": 50,
+    "tokens": 3816,
     "rate_limited": 49
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
@@ -97372,31 +97372,22 @@
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1444
+    "tokens": 1874
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 951
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/dinamo-mahachkala-krylya-sovetov-schet-i-rezultat-matcha-17-tura-rpl-4-dekabrya-2026-2482563/",
-    "at": "2026-12-04T18:57:19.453436+00:00",
-    "status": "quality_threshold",
-    "title": "«Крылья Советов» одержали волевую победу над махачкалинским «Динамо»",
-    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
-    "scores": null
-   },
-   {
-    "id": "fut-esports-proshla-v-plei-off-pgl-major-singapore-2026-posle-pobedy-nad-team",
-    "at": "2026-12-04T19:02:48.735463+00:00",
-    "status": "no_valid_draft",
-    "title": "FUT Esports прошла в плей-офф PGL Major Singapore 2026 после победы над Team Spirit"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/dinamo-mahachkala-krylya-sovetov-bozhin-poluchil-zhutkuyu-travmu-ruki-2482538/",
-    "at": "2026-12-04T19:04:10.260103+00:00",
-    "status": "photo_unavailable",
-    "title": "«Динамо» Махачкала — «Крылья Советов»: Божин получил жуткую травму руки"
-   },
    {
     "id": "magixx-nazval-prichiny-porazheniya-ot-fut-esports-na-pgl-major-singapore-2026",
     "at": "2026-12-04T19:04:57.995696+00:00",
@@ -97906,26 +97897,38 @@
     "at": "2026-12-05T08:04:25.229887+00:00",
     "status": "no_valid_draft",
     "title": "Legacy выбила Nemiga Gaming из PGL Major Singapore 2026"
+   },
+   {
+    "id": "team-vitality-proshla-v-plei-off-pgl-major-singapore-2026-posle-pobedy-nad",
+    "at": "2026-12-05T08:19:42.941465+00:00",
+    "status": "editor_rejected",
+    "title": "Team Vitality прошла в плей-офф PGL Major Singapore 2026 после победы над Ninjas in Pyjamas",
+    "review_reason": "Параграф 2 содержит цитату тренера Vitality, но в предоставленных источниках нет подтверждения её содержания. Отсутствует любой фрагмент, содержащий слова тренера или их интерпретацию, поэтому факт не подтверждён.",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/gazzaev-schitaet-chto-za-chempionstvo-v-rpl-budut-borotsya-pyat-klubov-2482690/",
+    "at": "2026-12-05T08:21:19.442876+00:00",
+    "status": "photo_unavailable",
+    "title": "Газзаев считает, что за чемпионство в РПЛ будут бороться пять клубов"
+   },
+   {
+    "id": "apex-o-forme-team-vitality-na-meidzhore-ya-by-postavil-nam-shest-iz-desyati",
+    "at": "2026-12-05T08:21:30.494733+00:00",
+    "status": "copyeditor_unavailable",
+    "title": "ApEX о форме Team Vitality на мейджоре: «Я бы поставил нам шесть из десяти»"
    }
   ],
   "deferred": {
-   "5c6ef4da7e5eea30070f": "2026-12-05T11:12:50.224970+03:00",
-   "78fabd43be76aedcb02d": "2026-12-05T11:12:50.224970+03:00",
-   "da4dc1b5510e83da99bd": "2026-12-05T11:12:50.224970+03:00",
-   "5501cf4f4c386aee2ac1": "2026-12-05T11:12:50.224970+03:00",
-   "4c19a0feeeb9de44113f": "2026-12-05T11:12:50.224970+03:00",
-   "4afdd5f8344cd6c6c8df": "2026-12-05T11:14:50.790153+03:00",
-   "f8846d924cc87cc8e43c": "2026-12-05T11:14:50.790153+03:00",
-   "5960fbc7e216ff519ca8": "2026-12-05T11:14:50.790153+03:00",
-   "c965a4e98a1943811d22": "2026-12-05T11:14:50.790153+03:00",
    "6a8f045314527236b999": "2026-12-05T11:22:50.806419+03:00",
    "054eb664aa8ed8554316": "2026-12-05T11:22:50.806419+03:00",
-   "ae108bb8523c512c3479": "2026-12-05T11:12:50.806419+03:00",
-   "0ee87303f55477784918": "2026-12-05T11:12:50.806419+03:00",
    "a47b33c387d0810e5b2a": "2026-12-05T11:30:50.760797+03:00",
    "34ee2f23164ac8ca6648": "2026-12-05T11:30:50.760797+03:00",
    "0b512017474714057365": "2026-12-05T11:30:50.760797+03:00",
-   "88079a29ab83a93dfc6c": "2026-12-05T11:30:50.760797+03:00"
+   "88079a29ab83a93dfc6c": "2026-12-05T11:30:50.760797+03:00",
+   "ae108bb8523c512c3479": "2026-12-05T11:38:50.260814+03:00",
+   "5c6ef4da7e5eea30070f": "2026-12-05T11:38:50.260814+03:00",
+   "9571657365b64ca09d4b": "2026-12-05T11:28:50.260814+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
