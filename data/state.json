@@ -1569,7 +1569,7 @@
  "value_day": "2026-12-04",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-04",
- "site_stamp": "1721|11074|2026-12-05 04|6|6d965dce9beceb0f",
+ "site_stamp": "1721|11076|2026-12-05 04|6|9891e939f4dc1f3d",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1746,7 +1746,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 11074,
+ "dz_last": 11076,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -2087,7 +2087,7 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 11074,
+ "vk_story_last": 11076,
  "vk_story_err": null,
  "push_weekly": "2026-49",
  "vk_story_at": 1796412353.195176,
@@ -3532,7 +3532,7 @@
   "quote_matches": 405
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-05T04:27:34.456880+03:00",
+  "last_poll": "2026-12-05T04:29:34.175823+03:00",
   "cursor": "661",
   "posts": [
    {
@@ -4612,21 +4612,6 @@
   }
  },
  "forecast_decisions": {
-  "football|P1|401885393": {
-   "reason": "no_qualified_real_market",
-   "checked_at": "2026-11-28T17:43:40.403264+00:00",
-   "kickoff": "2026-11-28T21:00:00+03:00",
-   "sport": "football",
-   "id": "401885393",
-   "home": "Академику де Визеу",
-   "away": "Alverca",
-   "priced_markets": 5,
-   "market": "1X",
-   "probability": 0.6584,
-   "odds": 1.41,
-   "edge": -0.07166,
-   "estimated": true
-  },
   "football|G1|401896808": {
    "reason": "edge_below_minimum",
    "checked_at": "2026-11-28T17:43:40.748774+00:00",
@@ -12046,6 +12031,22 @@
    "probability": 0.6369,
    "odds": 1.5,
    "edge": -0.04465,
+   "estimated": false
+  },
+  "basketball|NBA|401909451": {
+   "reason": "published",
+   "checked_at": "2026-12-05T01:29:58.820769+00:00",
+   "kickoff": "2026-12-05T05:30:00+03:00",
+   "sport": "basketball",
+   "id": "401909451",
+   "home": "Даллас Маверикс",
+   "away": "Сан-Антонио Сперс",
+   "market": "П1 (с ОТ)",
+   "strategy": "external_trial",
+   "source_count": 5,
+   "probability": 0.2709,
+   "odds": 3.63,
+   "edge": -0.01663,
    "estimated": false
   }
  },
@@ -43351,6 +43352,76 @@
        "published_at": "2026-12-05T00:52:00+00:00",
        "observed_at": "2026-12-05T00:53:34.773661+00:00",
        "odds": 1.53,
+       "price_kind": "author_recorded"
+      }
+     ]
+    }
+   },
+   "basketball|NBA|401909451": {
+    "status": "open",
+    "id": "401909451",
+    "sport": "basketball",
+    "div": "NBA",
+    "kickoff": "2026-12-05T05:30:00+03:00",
+    "published_at": "2026-12-05T01:29:55.452725+00:00",
+    "msg_id": 11075,
+    "tip": {
+     "key": "BB_ML_H",
+     "label": "П1 (с ОТ)",
+     "p": 0.2709,
+     "odds": 3.63,
+     "est": false,
+     "stake": 0.5,
+     "strategy": "external_trial",
+     "selection_mode": "external_fallback",
+     "trial_expires_at": null,
+     "probability_origin": "baseline_model",
+     "model_edge": -0.0167,
+     "source_count": 5,
+     "source_refs": [
+      {
+       "author": "/predictors/yan-belyaev",
+       "provider": null,
+       "source": "https://stavka.tv/matches/basketball/05-12-2026-dallas-mavericks-san-antonio-spurs",
+       "published_at": "2026-12-04T07:07:00+00:00",
+       "observed_at": "2026-12-04T07:21:25.631055+00:00",
+       "odds": 3.81,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/mesok-lenivyi",
+       "provider": null,
+       "source": "https://stavka.tv/matches/basketball/05-12-2026-dallas-mavericks-san-antonio-spurs",
+       "published_at": "2026-12-04T09:40:00+00:00",
+       "observed_at": "2026-12-04T09:54:47.072182+00:00",
+       "odds": 3.8,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/dima-osipov-6",
+       "provider": null,
+       "source": "https://stavka.tv/matches/basketball/05-12-2026-dallas-mavericks-san-antonio-spurs",
+       "published_at": "2026-12-04T20:52:00+00:00",
+       "observed_at": "2026-12-04T21:13:10.584816+00:00",
+       "odds": 3.81,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/maksim-ivanov-168",
+       "provider": null,
+       "source": "https://stavka.tv/matches/basketball/05-12-2026-dallas-mavericks-san-antonio-spurs",
+       "published_at": "2026-12-04T21:45:00+00:00",
+       "observed_at": "2026-12-04T22:04:58.212167+00:00",
+       "odds": 3.91,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/vasili-lukiynow",
+       "provider": null,
+       "source": "https://stavka.tv/matches/basketball/05-12-2026-dallas-mavericks-san-antonio-spurs",
+       "published_at": "2026-12-04T23:44:00+00:00",
+       "observed_at": "2026-12-04T23:49:34.738476+00:00",
+       "odds": 3.76,
        "price_kind": "author_recorded"
       }
      ]
