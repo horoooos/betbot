@@ -517,7 +517,7 @@
   "donk-pered-matchem-protiv-g2-na-meidzhore-nam-v-tselom-po-istorii-yetot-sopernik",
   "https://www.sport-express.ru/football/rfpl/news/igor-semshov-ocenil-vzaimodeystvie-maksima-glushenkova-i-aleksandra-soboleva-v-zenite-2482738/"
  ],
- "news_i": 5,
+ "news_i": 2,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1719,7 +1719,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-05T19:05:58.419855+03:00",
+ "news_next": "2026-12-05T19:08:04.907256+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3539,12 +3539,12 @@
   },
   "error": null,
   "tips": 33822,
-  "snapshots": 794,
+  "snapshots": 796,
   "unmapped_markets": 50296,
   "quote_matches": 426
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-05T19:03:58.419855+03:00",
+  "last_poll": "2026-12-05T19:06:04.907256+03:00",
   "cursor": "664",
   "posts": [
    {
@@ -99470,32 +99470,55 @@
   "usage_day": "2026-12-05",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 219,
-    "tokens": 152667,
-    "rate_limited": 114
+    "requests": 223,
+    "tokens": 153742,
+    "rate_limited": 117
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 182,
-    "tokens": 157592,
-    "rate_limited": 81
+    "requests": 186,
+    "tokens": 159394,
+    "rate_limited": 84
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 176,
+    "requests": 180,
     "tokens": 0,
-    "rate_limited": 176
+    "rate_limited": 180
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 188,
+    "requests": 192,
     "tokens": 102595,
-    "rate_limited": 156
+    "rate_limited": 160
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 286,
-    "tokens": 525070,
+    "requests": 294,
+    "tokens": 539205,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2132
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1075
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1802
+   },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
@@ -99520,29 +99543,16 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1851
+    "tokens": 2064
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 976
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/rfs-snyal-s-rostova-zapret-na-registraciyu-novyh-futbolistov-2482762/",
-    "at": "2026-12-05T11:02:00.661845+00:00",
-    "status": "published",
-    "title": "РФС снял с «Ростова» запрет на регистрацию новых футболистов",
-    "message_id": 11125
-   },
-   {
-    "id": "team-vitality-proshla-v-plei-off-pgl-major-singapore-2026-posle-pobedy-nad",
-    "at": "2026-12-05T11:35:28.064807+00:00",
-    "status": "photo_unavailable",
-    "title": "Team Vitality прошла в плей-офф PGL Major Singapore 2026 после победы над Ninjas in Pyjamas"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/gazzaev-schitaet-chto-za-chempionstvo-v-rpl-budut-borotsya-pyat-klubov-2482690/",
-    "at": "2026-12-05T11:35:56.723924+00:00",
-    "status": "photo_unavailable",
-    "title": "Газзаев считает, что за чемпионство в РПЛ будут бороться пять клубов"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/rodina-cska-startovye-sostavy-komand-na-match-17-tura-rpl-5-dekabrya-2026-goda-2482774/",
     "at": "2026-12-05T11:43:37.335109+00:00",
@@ -100073,6 +100083,28 @@
     "at": "2026-12-05T16:05:47.295565+00:00",
     "status": "no_valid_draft",
     "title": "Кисляк — о крупном поражении ЦСКА от «Родины»: «Обосрались. Хочется вылезти из этого говна»"
+   },
+   {
+    "id": "team-falcons-pokinula-pgl-major-singapore-2026-posle-porazheniya-ot-aurora",
+    "at": "2026-12-05T16:07:16.354764+00:00",
+    "status": "no_valid_draft",
+    "title": "Team Falcons покинула PGL Major Singapore 2026 после поражения от Aurora Gaming"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/koksharov-budet-vosstanavlivatsya-ot-travmy-v-raspolozhenii-krasnodara-2482815/",
+    "at": "2026-12-05T16:09:52.609003+00:00",
+    "status": "quality_threshold",
+    "title": "Кокшаров будет восстанавливаться от травмы в расположении «Краснодара»",
+    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
+   },
+   {
+    "id": "karrigan-posle-vyleta-iz-meidzhora-u-nas-byl-shans-proiti-v-plei-off-no-my",
+    "at": "2026-12-05T16:11:41.306850+00:00",
+    "status": "editor_rejected",
+    "title": "Karrigan после вылета из мейджора: «У нас был шанс пройти в плей-офф, но мы проиграли командам, которым не должны уступать»",
+    "review_reason": "В тексте утверждается, что Karrigan комментировал поражение команды Team Falcons в матче с Aurora Gaming, которое привело к вылету из PGL Major Singapore 2026. В предоставленных источниках нет ни одного фрагмента, где упоминается команда Aurora Gaming или конкретный матч против неё. Поэтому ключевое утверждение не подтверждено. Из‑за отсутствия подтверждения важного факта новость не может быть одо",
+    "scores": null
    }
   ],
   "deferred": {
@@ -100084,13 +100116,16 @@
    "38a8933258f291348cb2": "2026-12-05T19:15:33.424430+03:00",
    "064d865f1839fa83d7d2": "2026-12-05T19:15:33.424430+03:00",
    "0e6f6fa8c38ee6e4e0b6": "2026-12-05T19:15:33.424430+03:00",
-   "6cd1a0c760399380e33e": "2026-12-05T19:05:33.424430+03:00",
    "05a52325e2965bc6ed0b": "2026-12-05T19:23:58.419855+03:00",
    "c3cc64646faa780df21f": "2026-12-05T19:23:58.419855+03:00",
    "50b78c21181ef584e8e0": "2026-12-05T19:23:58.419855+03:00",
    "7b9d46ef9f68d6a4a117": "2026-12-05T19:23:58.419855+03:00",
    "dc43cdcb85aafe3a042f": "2026-12-05T19:13:58.419855+03:00",
-   "037435060b45fc23af9d": "2026-12-05T19:23:58.419855+03:00"
+   "037435060b45fc23af9d": "2026-12-05T19:23:58.419855+03:00",
+   "9141134e7b708fafcb78": "2026-12-05T19:16:04.907256+03:00",
+   "2b601bea5a46152a71b3": "2026-12-05T19:26:04.907256+03:00",
+   "9d9190b11182ab6c4059": "2026-12-05T19:26:04.907256+03:00",
+   "6cd1a0c760399380e33e": "2026-12-05T19:26:04.907256+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
