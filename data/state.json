@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/turkey/news/galatasaray-rizespor-schet-i-rezultat-matcha-14-tura-chempionata-turcii-4-dekabrya-2026-2482568/",
   "https://www.sport-express.ru/basketball/nba/news/genmenedzher-sakramento-perri-obyasnil-reshenie-ob-uvolnenii-kristi-s-posta-glavnogo-trenera-2482651/"
  ],
- "news_i": 3,
+ "news_i": 0,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1708,7 +1708,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-05T10:38:10.556301+03:00",
+ "news_next": "2026-12-05T10:44:50.091915+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3529,7 +3529,7 @@
   "quote_matches": 418
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-05T10:36:50.842263+03:00",
+  "last_poll": "2026-12-05T10:38:50.091915+03:00",
   "cursor": "662",
   "posts": [
    {
@@ -4630,21 +4630,6 @@
   }
  },
  "forecast_decisions": {
-  "football|F1|401876387": {
-   "reason": "edge_below_minimum",
-   "checked_at": "2026-11-28T19:39:40.572059+00:00",
-   "kickoff": "2026-11-28T22:45:00+03:00",
-   "sport": "football",
-   "id": "401876387",
-   "home": "ПСЖ",
-   "away": "Лорьян",
-   "priced_markets": 5,
-   "market": "ТБ 2.5",
-   "probability": 0.6581,
-   "odds": 1.42,
-   "edge": -0.0655,
-   "estimated": false
-  },
   "football|B1|401878931": {
    "reason": "no_qualified_real_market",
    "checked_at": "2026-11-28T19:39:41.215932+00:00",
@@ -12037,7 +12022,7 @@
   },
   "esports|CS2|1817170": {
    "reason": "no_real_odds",
-   "checked_at": "2026-12-05T07:28:51.522145+00:00",
+   "checked_at": "2026-12-05T07:39:19.690891+00:00",
    "kickoff": "2026-12-05T11:30:00+03:00",
    "sport": "esports",
    "id": "1817170",
@@ -12052,12 +12037,27 @@
   },
   "esports|CS2|1817166": {
    "reason": "insufficient_history_or_odds",
-   "checked_at": "2026-12-05T07:28:53.786484+00:00",
+   "checked_at": "2026-12-05T07:39:21.736661+00:00",
    "kickoff": "2026-12-05T11:30:00+03:00",
    "sport": "esports",
    "id": "1817166",
    "home": "Natus Vincere",
    "away": "BB Team"
+  },
+  "football|AUS|401892130": {
+   "reason": "edge_below_minimum",
+   "checked_at": "2026-12-05T07:39:16.982263+00:00",
+   "kickoff": "2026-12-05T11:40:00+03:00",
+   "sport": "football",
+   "id": "401892130",
+   "home": "Уэстерн Сидней Уондерерс",
+   "away": "Перт Глори",
+   "priced_markets": 7,
+   "market": "П1",
+   "probability": 0.6206,
+   "odds": 1.53,
+   "edge": -0.05048,
+   "estimated": false
   }
  },
  "source_trial": {
@@ -97338,8 +97338,8 @@
   "usage_day": "2026-12-05",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 51,
-    "tokens": 30297,
+    "requests": 52,
+    "tokens": 31768,
     "rate_limited": 30
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
@@ -97368,28 +97368,10 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1567
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 925
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1711
+    "tokens": 1471
    }
   ],
   "checks": [
-   {
-    "id": "magixx-nazval-prichiny-porazheniya-ot-fut-esports-na-pgl-major-singapore-2026",
-    "at": "2026-12-04T18:07:45.576469+00:00",
-    "status": "photo_unavailable",
-    "title": "Magixx назвал причины поражения от FUT Esports на PGL Major Singapore 2026"
-   },
    {
     "id": "https://www.sport-express.ru/hockey/khl/news/forvard-spartaka-rubcov-etot-vyezd-podtolknet-nas-k-pobednoy-serii-2482518/",
     "at": "2026-12-04T18:17:41.944119+00:00",
@@ -97916,11 +97898,15 @@
     "at": "2026-12-05T07:34:31.386828+00:00",
     "status": "photo_unavailable",
     "title": "Газзаев считает, что за чемпионство в РПЛ будут бороться пять клубов"
+   },
+   {
+    "id": "team-vitality-proshla-v-plei-off-pgl-major-singapore-2026-posle-pobedy-nad",
+    "at": "2026-12-05T07:40:00.358865+00:00",
+    "status": "no_valid_draft",
+    "title": "Team Vitality прошла в плей-офф PGL Major Singapore 2026 после победы над Ninjas in Pyjamas"
    }
   ],
   "deferred": {
-   "6a8f045314527236b999": "2026-12-05T10:34:10.313296+03:00",
-   "054eb664aa8ed8554316": "2026-12-05T10:34:10.313296+03:00",
    "a47b33c387d0810e5b2a": "2026-12-05T10:40:10.590366+03:00",
    "34ee2f23164ac8ca6648": "2026-12-05T10:40:10.590366+03:00",
    "88079a29ab83a93dfc6c": "2026-12-05T10:40:10.590366+03:00",
@@ -97933,7 +97919,10 @@
    "5960fbc7e216ff519ca8": "2026-12-05T10:52:10.556301+03:00",
    "82f438a98131304d9265": "2026-12-05T10:52:10.556301+03:00",
    "5c6ef4da7e5eea30070f": "2026-12-05T10:52:10.556301+03:00",
-   "c965a4e98a1943811d22": "2026-12-05T10:52:10.556301+03:00"
+   "c965a4e98a1943811d22": "2026-12-05T10:52:10.556301+03:00",
+   "6a8f045314527236b999": "2026-12-05T10:58:50.091915+03:00",
+   "054eb664aa8ed8554316": "2026-12-05T10:58:50.091915+03:00",
+   "ae108bb8523c512c3479": "2026-12-05T10:48:50.091915+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
