@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/turkey/news/galatasaray-rizespor-schet-i-rezultat-matcha-14-tura-chempionata-turcii-4-dekabrya-2026-2482568/",
   "https://www.sport-express.ru/basketball/nba/news/genmenedzher-sakramento-perri-obyasnil-reshenie-ob-uvolnenii-kristi-s-posta-glavnogo-trenera-2482651/"
  ],
- "news_i": 2,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1708,7 +1708,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-05T12:48:40.895017+03:00",
+ "news_next": "2026-12-05T12:54:54.804626+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3528,7 +3528,7 @@
   "quote_matches": 420
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-05T12:46:40.895017+03:00",
+  "last_poll": "2026-12-05T12:48:54.804626+03:00",
   "cursor": "662",
   "posts": [
    {
@@ -97630,23 +97630,23 @@
   "usage_day": "2026-12-05",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 92,
-    "tokens": 77051,
-    "rate_limited": 38
+    "requests": 94,
+    "tokens": 78698,
+    "rate_limited": 39
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 79,
-    "tokens": 87311,
-    "rate_limited": 23
+    "requests": 85,
+    "tokens": 94718,
+    "rate_limited": 24
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 50,
+    "requests": 51,
     "tokens": 0,
-    "rate_limited": 50
+    "rate_limited": 51
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 50,
-    "tokens": 3816,
+    "requests": 51,
+    "tokens": 7175,
     "rate_limited": 49
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
@@ -97660,18 +97660,61 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1404
+    "tokens": 1647
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1005
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1922
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1889
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1721
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 870
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 200,
+    "tokens": 3359
    }
   ],
   "checks": [
-   {
-    "id": "eksperty-ninjas-in-pyjamas-ne-spravyat-sya-s-team-vitality-na-pgl-major",
-    "at": "2026-12-04T20:34:07.587975+00:00",
-    "status": "quality_threshold",
-    "title": "Эксперты: Ninjas in Pyjamas не справятся с Team Vitality на PGL Major Singapore 2026",
-    "review_reason": "Исправь замечания: complete_sentences. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
-    "scores": null
-   },
    {
     "id": "team-spirit-protiv-g2-esports-i-betboom-team-protiv-navi-opredelilis-pary",
     "at": "2026-12-04T20:36:06.744211+00:00",
@@ -98192,6 +98235,14 @@
     "at": "2026-12-05T09:48:45.719243+00:00",
     "status": "no_valid_draft",
     "title": "Legacy выбила Nemiga Gaming из PGL Major Singapore 2026"
+   },
+   {
+    "id": "https://www.sport-express.ru/hockey/nhl/news/ovechkin-podelilsya-ozhidaniyami-ot-svoego-1600-go-matcha-v-nhl-2482709/",
+    "at": "2026-12-05T09:50:22.805664+00:00",
+    "status": "paragraph_number_mismatch",
+    "title": "Овечкин поделился ожиданиями от своего 1600-го матча в НХЛ: «Это довольно внушительная цифра»",
+    "review_reason": "Неверно выбраны подтверждения чисел для абзацев: [{\"index\": 1, \"numbers\": [\"23:30\"]}]. Проверь candidate_evidence, выбери фрагменты с этими числами и тем же событием. Сам текст и числа не меняй.",
+    "scores": null
    }
   ],
   "deferred": {
@@ -98209,7 +98260,11 @@
    "ae108bb8523c512c3479": "2026-12-05T12:56:40.895017+03:00",
    "139db5b91c299c25dc28": "2026-12-05T13:06:40.895017+03:00",
    "8de8ee151b02d33d8cd5": "2026-12-05T13:06:40.895017+03:00",
-   "0ee87303f55477784918": "2026-12-05T12:56:40.895017+03:00"
+   "0ee87303f55477784918": "2026-12-05T12:56:40.895017+03:00",
+   "a47b33c387d0810e5b2a": "2026-12-05T13:08:54.804626+03:00",
+   "c00ebecb8af07cf40f11": "2026-12-05T13:08:54.804626+03:00",
+   "34ee2f23164ac8ca6648": "2026-12-05T13:08:54.804626+03:00",
+   "0b512017474714057365": "2026-12-05T13:08:54.804626+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
