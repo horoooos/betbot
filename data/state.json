@@ -508,9 +508,10 @@
   "https://www.sport-express.ru/basketball/nba/news/vembanyama-ustanovil-rekord-san-antonio-po-prodolzhitelnosti-serii-matchey-s-25-ochkami-i-10-podborami-2482655/",
   "https://www.sport-express.ru/football/rfpl/news/rfs-snyal-s-rostova-zapret-na-registraciyu-novyh-futbolistov-2482762/",
   "nafany-posle-vykhoda-1w-team-v-plei-off-meidzhora-nas-schitayut-kakimi-to",
-  "boombl4-posle-vyleta-betboom-team-iz-meidzhora-eto-opredelenno-neudachnoye"
+  "boombl4-posle-vyleta-betboom-team-iz-meidzhora-eto-opredelenno-neudachnoye",
+  "fame-o-vykhode-1w-team-v-plei-off-meidzhora-ya-schastliv-nerealno"
  ],
- "news_i": 0,
+ "news_i": 2,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -3535,7 +3536,7 @@
   "quote_matches": 422
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-05T14:41:23.826955+03:00",
+  "last_poll": "2026-12-05T14:47:20.087924+03:00",
   "cursor": "663",
   "posts": [
    {
@@ -11958,7 +11959,7 @@
   },
   "football|D2|401885034": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-05T11:32:57.282035+00:00",
+   "checked_at": "2026-12-05T11:47:40.137224+00:00",
    "kickoff": "2026-12-05T15:00:00+03:00",
    "sport": "football",
    "id": "401885034",
@@ -11989,7 +11990,7 @@
   },
   "football|RUS|401879787": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-05T11:34:58.577541+00:00",
+   "checked_at": "2026-12-05T11:47:43.455454+00:00",
    "kickoff": "2026-12-05T15:15:00+03:00",
    "sport": "football",
    "id": "401879787",
@@ -11997,14 +11998,14 @@
    "away": "ЦСКА",
    "priced_markets": 3,
    "market": "Обе забьют — да",
-   "probability": 0.6282,
-   "odds": 1.48,
-   "edge": -0.07026,
+   "probability": 0.6541,
+   "odds": 1.42,
+   "edge": -0.07118,
    "estimated": true
   },
   "football|KSA|401900868": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-05T11:34:59.806286+00:00",
+   "checked_at": "2026-12-05T11:47:44.746122+00:00",
    "kickoff": "2026-12-05T15:15:00+03:00",
    "sport": "football",
    "id": "401900868",
@@ -12012,9 +12013,9 @@
    "away": "Аль-Фатех",
    "priced_markets": 6,
    "market": "Обе забьют — да",
-   "probability": 0.5851,
+   "probability": 0.5865,
    "odds": 1.59,
-   "edge": -0.06969,
+   "edge": -0.06746,
    "estimated": true
   },
   "football|E0|401879213": {
@@ -98131,28 +98132,28 @@
   "usage_day": "2026-12-05",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 132,
-    "tokens": 117118,
-    "rate_limited": 51
+    "requests": 135,
+    "tokens": 118997,
+    "rate_limited": 53
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 108,
-    "tokens": 124079,
-    "rate_limited": 29
+    "requests": 112,
+    "tokens": 125991,
+    "rate_limited": 32
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 58,
+    "requests": 60,
     "tokens": 0,
-    "rate_limited": 58
+    "rate_limited": 60
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 62,
-    "tokens": 42888,
+    "requests": 66,
+    "tokens": 55998,
     "rate_limited": 49
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 93,
-    "tokens": 186426,
+    "requests": 94,
+    "tokens": 187671,
     "rate_limited": 0
    }
   },
@@ -98160,29 +98161,11 @@
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1616
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1006
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1692
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
     "status": 429
    },
    {
     "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "model": "openai/gpt-oss-120b",
     "status": 429
    },
    {
@@ -98194,24 +98177,66 @@
     "provider": "OPENROUTER_KEY",
     "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 200,
-    "tokens": 3564
+    "tokens": 2677
    },
    {
     "provider": "OPENROUTER_KEY",
     "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 200,
-    "tokens": 2337
+    "tokens": 3534
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1245
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 200,
+    "tokens": 4375
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1912
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 200,
+    "tokens": 2524
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1879
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/dinamo-mahachkala-krylya-sovetov-schet-i-rezultat-matcha-17-tura-rpl-4-dekabrya-2026-2482563/",
-    "at": "2026-12-04T21:30:38.197761+00:00",
-    "status": "unsupported_name",
-    "title": "«Крылья Советов» одержали волевую победу над махачкалинским «Динамо»",
-    "review_reason": "",
-    "scores": null
-   },
    {
     "id": "maelstorm-o-porazhenii-spirit-ot-navi-eto-vtoroi-zvonochek",
     "at": "2026-12-04T21:34:27.776897+00:00",
@@ -98732,6 +98757,14 @@
     "title": "«Родина» — ЦСКА: стартовые составы на матч РПЛ",
     "review_reason": "Неверно выбраны подтверждения чисел для абзацев: [{\"index\": 0, \"numbers\": [\"15:15\"]}]. Проверь candidate_evidence, выбери фрагменты с этими числами и тем же событием. Сам текст и числа не меняй.",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/tarpischev-ocenil-shansy-spartaka-na-pobedu-nad-dinamo-2482748/",
+    "at": "2026-12-05T11:52:15.827986+00:00",
+    "status": "editor_rejected",
+    "title": "Тарпищев сомневается, что «Спартак» покажет лучшую игру в матче с московским «Динамо»",
+    "review_reason": "В тексте допущена фактическая ошибка: имя игрока «Спартака» в источнике указано как «Барко» (S1.2, S1.10), а в статье написано «Бако». Это несоответствие делает утверждение неподтверждённым.",
+    "scores": null
    }
   ],
   "deferred": {
@@ -98751,7 +98784,9 @@
    "c00ebecb8af07cf40f11": "2026-12-05T14:57:23.532849+03:00",
    "da4dc1b5510e83da99bd": "2026-12-05T14:57:23.532849+03:00",
    "d537620a4359aaecaf60": "2026-12-05T15:01:23.826955+03:00",
-   "ce13eec9e873b48daa70": "2026-12-05T15:01:23.826955+03:00"
+   "ce13eec9e873b48daa70": "2026-12-05T15:01:23.826955+03:00",
+   "b8161ae9837a1cca08d0": "2026-12-05T15:07:20.087924+03:00",
+   "1ceab2baa56e7a7d5832": "2026-12-05T15:07:20.087924+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
