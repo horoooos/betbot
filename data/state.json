@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/turkey/news/galatasaray-rizespor-schet-i-rezultat-matcha-14-tura-chempionata-turcii-4-dekabrya-2026-2482568/",
   "https://www.sport-express.ru/basketball/nba/news/genmenedzher-sakramento-perri-obyasnil-reshenie-ob-uvolnenii-kristi-s-posta-glavnogo-trenera-2482651/"
  ],
- "news_i": 2,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1708,7 +1708,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-05T13:06:54.207362+03:00",
+ "news_next": "2026-12-05T13:09:40.749878+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3529,7 +3529,7 @@
   "quote_matches": 420
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-05T13:04:54.207362+03:00",
+  "last_poll": "2026-12-05T13:07:40.749878+03:00",
   "cursor": "662",
   "posts": [
    {
@@ -97631,23 +97631,23 @@
   "usage_day": "2026-12-05",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 100,
-    "tokens": 83375,
-    "rate_limited": 42
+    "requests": 105,
+    "tokens": 87445,
+    "rate_limited": 44
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 93,
-    "tokens": 108217,
-    "rate_limited": 24
+    "requests": 96,
+    "tokens": 111061,
+    "rate_limited": 25
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 51,
+    "requests": 52,
     "tokens": 0,
-    "rate_limited": 51
+    "rate_limited": 52
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 51,
-    "tokens": 7175,
+    "requests": 53,
+    "tokens": 13198,
     "rate_limited": 49
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
@@ -97659,9 +97659,25 @@
   "last_ai_events": [
    {
     "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 200,
+    "tokens": 2072
+   },
+   {
+    "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1861
+    "tokens": 946
    },
    {
     "provider": "GROQ_KEY",
@@ -97669,27 +97685,19 @@
     "status": 429
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 200,
-    "tokens": 1119
+    "tokens": 3951
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1571
    }
   ],
   "checks": [
-   {
-    "id": "pochemu-kapsuly-so-stikerami-v-cs2-nikogda-ne-vernut-sya-i-kak-yeto-povliyayet",
-    "at": "2026-12-04T20:49:36.373812+00:00",
-    "status": "photo_unavailable",
-    "title": "Почему капсулы со стикерами в CS2 никогда не вернутся и как это повлияет на сцену?"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/zenit-opublikoval-epigrammu-pered-matchem-s-baltikoy-2482574/",
-    "at": "2026-12-04T20:51:36.337212+00:00",
-    "status": "body_too_thin",
-    "title": "«Зенит» опубликовал эпиграмму перед матчем с «Балтикой»",
-    "review_reason": "Материал слишком сухой: нужны минимум 3 разных содержательных абзаца и 550 знаков. Используй детали и контекст исходников без выдумок и повторов.",
-    "scores": null
-   },
    {
     "id": "maelstorm-o-porazhenii-spirit-ot-navi-eto-vtoroi-zvonochek",
     "at": "2026-12-04T20:54:02.077714+00:00",
@@ -98200,27 +98208,41 @@
     "at": "2026-12-05T10:07:26.337471+00:00",
     "status": "copyeditor_unavailable",
     "title": "ApEX о форме Team Vitality на мейджоре: «Я бы поставил нам шесть из десяти»"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/gazzaev-schitaet-chto-za-chempionstvo-v-rpl-budut-borotsya-pyat-klubov-2482690/",
+    "at": "2026-12-05T10:09:00.364230+00:00",
+    "status": "photo_unavailable",
+    "title": "Газзаев считает, что за чемпионство в РПЛ будут бороться пять клубов"
+   },
+   {
+    "id": "team-vitality-proshla-v-plei-off-pgl-major-singapore-2026-posle-pobedy-nad",
+    "at": "2026-12-05T10:11:20.580940+00:00",
+    "status": "editor_rejected",
+    "title": "Team Vitality прошла в плей-офф PGL Major Singapore 2026 после победы над Ninjas in Pyjamas",
+    "review_reason": "Paragraph 1 contains unsupported analytical claims about NiP's defensive and offensive failures that are not present in the evidence. The evidence only provides map scores (S1.2), not qualitative assessments of gameplay.",
+    "scores": null
    }
   ],
   "deferred": {
-   "5c6ef4da7e5eea30070f": "2026-12-05T13:06:40.895017+03:00",
-   "88079a29ab83a93dfc6c": "2026-12-05T13:06:40.895017+03:00",
-   "139db5b91c299c25dc28": "2026-12-05T13:06:40.895017+03:00",
-   "8de8ee151b02d33d8cd5": "2026-12-05T13:06:40.895017+03:00",
    "a47b33c387d0810e5b2a": "2026-12-05T13:08:54.804626+03:00",
    "c00ebecb8af07cf40f11": "2026-12-05T13:08:54.804626+03:00",
    "34ee2f23164ac8ca6648": "2026-12-05T13:08:54.804626+03:00",
    "0b512017474714057365": "2026-12-05T13:08:54.804626+03:00",
    "6a8f045314527236b999": "2026-12-05T13:16:54.403206+03:00",
    "054eb664aa8ed8554316": "2026-12-05T13:16:54.403206+03:00",
-   "ae108bb8523c512c3479": "2026-12-05T13:06:54.403206+03:00",
-   "63c43811beda77c8a395": "2026-12-05T13:06:54.403206+03:00",
    "78fabd43be76aedcb02d": "2026-12-05T13:16:54.403206+03:00",
    "da4dc1b5510e83da99bd": "2026-12-05T13:16:54.403206+03:00",
    "33a13c5ef566f7ee070a": "2026-12-05T13:24:54.207362+03:00",
    "0114f78f25d6f6e07318": "2026-12-05T13:14:54.207362+03:00",
    "a69e64c890097cb1acde": "2026-12-05T13:24:54.207362+03:00",
-   "9571657365b64ca09d4b": "2026-12-05T13:14:54.207362+03:00"
+   "9571657365b64ca09d4b": "2026-12-05T13:14:54.207362+03:00",
+   "684b76e01da8b5164fbc": "2026-12-05T13:27:40.749878+03:00",
+   "5c6ef4da7e5eea30070f": "2026-12-05T13:27:40.749878+03:00",
+   "88079a29ab83a93dfc6c": "2026-12-05T13:27:40.749878+03:00",
+   "ae108bb8523c512c3479": "2026-12-05T13:27:40.749878+03:00",
+   "139db5b91c299c25dc28": "2026-12-05T13:27:40.749878+03:00",
+   "8de8ee151b02d33d8cd5": "2026-12-05T13:27:40.749878+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
