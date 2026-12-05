@@ -517,7 +517,7 @@
   "donk-pered-matchem-protiv-g2-na-meidzhore-nam-v-tselom-po-istorii-yetot-sopernik",
   "https://www.sport-express.ru/football/rfpl/news/igor-semshov-ocenil-vzaimodeystvie-maksima-glushenkova-i-aleksandra-soboleva-v-zenite-2482738/"
  ],
- "news_i": 1,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1572,7 +1572,7 @@
  "value_day": "2026-12-05",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-05",
- "site_stamp": "1732|11153|2026-12-05 16|6|92da4b670452f89f",
+ "site_stamp": "1732|11154|2026-12-05 17|6|92da4b670452f89f",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1717,7 +1717,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-05T17:00:18.177607+03:00",
+ "news_next": "2026-12-05T17:03:42.821983+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -1750,7 +1750,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 11153,
+ "dz_last": 11154,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -2091,7 +2091,7 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 11153,
+ "vk_story_last": 11154,
  "vk_story_err": null,
  "push_weekly": "2026-49",
  "vk_story_at": 1796474749.3657887,
@@ -3537,12 +3537,12 @@
   },
   "error": null,
   "tips": 33626,
-  "snapshots": 784,
+  "snapshots": 788,
   "unmapped_markets": 50076,
   "quote_matches": 423
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-05T16:58:18.177607+03:00",
+  "last_poll": "2026-12-05T17:01:42.821983+03:00",
   "cursor": "664",
   "posts": [
    {
@@ -4671,7 +4671,9 @@
    "401921359": "pre",
    "401913106": "pre",
    "401874995": "pre",
-   "401876383": "pre"
+   "401876383": "pre",
+   "401882784": "pre",
+   "401883097": "pre"
   },
   "daily": {
    "day": "2026-12-05"
@@ -11455,8 +11457,8 @@
   },
   "tennis|WTA|186875": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-05T13:43:50.057437+00:00",
-   "kickoff": "2026-12-05T17:00:00+03:00",
+   "checked_at": "2026-12-05T14:02:02.578285+00:00",
+   "kickoff": "2026-12-05T17:15:00+03:00",
    "sport": "tennis",
    "id": "186875",
    "home": "Алёна Фалей",
@@ -44039,7 +44041,7 @@
     "profit_pct": 0.435
    },
    "football|D2|401885033": {
-    "status": "open",
+    "status": "settled",
     "id": "401885033",
     "sport": "football",
     "div": "D2",
@@ -44205,10 +44207,13 @@
        "price_kind": "author_recorded"
       }
      ]
-    }
+    },
+    "settled_at": "2026-12-05T14:01:42.821983+00:00",
+    "hit": true,
+    "profit_pct": 0.35
    },
    "football|D2|401885032": {
-    "status": "open",
+    "status": "settled",
     "id": "401885032",
     "sport": "football",
     "div": "D2",
@@ -44257,7 +44262,10 @@
        "price_kind": "author_recorded"
       }
      ]
-    }
+    },
+    "settled_at": "2026-12-05T14:01:42.821983+00:00",
+    "hit": false,
+    "profit_pct": -0.5
    },
    "football|RUS|401879787": {
     "status": "open",
@@ -98703,28 +98711,28 @@
   "usage_day": "2026-12-05",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 172,
-    "tokens": 132742,
-    "rate_limited": 81
+    "requests": 174,
+    "tokens": 134258,
+    "rate_limited": 82
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 146,
+    "requests": 148,
     "tokens": 140747,
-    "rate_limited": 56
+    "rate_limited": 58
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 109,
+    "requests": 111,
     "tokens": 0,
-    "rate_limited": 109
+    "rate_limited": 111
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 121,
+    "requests": 123,
     "tokens": 102595,
-    "rate_limited": 89
+    "rate_limited": 91
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 164,
-    "tokens": 314538,
+    "requests": 167,
+    "tokens": 319209,
     "rate_limited": 0
    }
   },
@@ -98732,13 +98740,13 @@
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
-    "status": 429
+    "status": 200,
+    "tokens": 1516
    },
    {
     "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1690
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
    },
    {
     "provider": "GROQ_KEY",
@@ -98759,27 +98767,37 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1001
+    "tokens": 1069
    },
    {
     "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "model": "openai/gpt-oss-120b",
     "status": 429
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1801
+    "tokens": 1763
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1839
    }
   ],
   "checks": [
-   {
-    "id": "team-vitality-proshla-v-plei-off-pgl-major-singapore-2026-posle-pobedy-nad",
-    "at": "2026-12-05T07:40:00.358865+00:00",
-    "status": "no_valid_draft",
-    "title": "Team Vitality прошла в плей-офф PGL Major Singapore 2026 после победы над Ninjas in Pyjamas"
-   },
    {
     "id": "team-vitality-proshla-v-plei-off-pgl-major-singapore-2026-posle-pobedy-nad",
     "at": "2026-12-05T07:53:39.851638+00:00",
@@ -99302,14 +99320,17 @@
     "at": "2026-12-05T14:01:27.341583+00:00",
     "status": "photo_unavailable",
     "title": "«Камбэк nafany — лучшая история на этом мейджоре» — Mauisnake похвалил капитана 1w Team"
+   },
+   {
+    "id": "natus-vincere-vybili-betboom-team-iz-pgl-major-singapore-2026",
+    "at": "2026-12-05T14:04:52.037382+00:00",
+    "status": "quantity_relation_mismatch",
+    "title": "Natus Vincere выбили BETBOOM TEAM из PGL Major Singapore 2026",
+    "review_reason": "",
+    "scores": null
    }
   ],
   "deferred": {
-   "2fed008bf90092a050a2": "2026-12-05T17:01:12.653195+03:00",
-   "cc69fa8055c243f8533e": "2026-12-05T17:01:12.653195+03:00",
-   "c3cc64646faa780df21f": "2026-12-05T17:01:12.653195+03:00",
-   "50b78c21181ef584e8e0": "2026-12-05T17:01:12.653195+03:00",
-   "7b9d46ef9f68d6a4a117": "2026-12-05T17:01:12.653195+03:00",
    "9d9190b11182ab6c4059": "2026-12-05T17:03:20.988736+03:00",
    "0742afdd7fa35eb4299f": "2026-12-05T17:03:20.988736+03:00",
    "6982441fffafe0038fec": "2026-12-05T17:03:20.988736+03:00",
@@ -99326,7 +99347,13 @@
    "c770e571fef871c827bd": "2026-12-05T17:18:18.177607+03:00",
    "f8e8fe8eb15a7a0bb91e": "2026-12-05T17:18:18.177607+03:00",
    "5d0b3aa66dba5717845a": "2026-12-05T17:18:18.177607+03:00",
-   "1059acaa26f0d0b4b82a": "2026-12-05T17:18:18.177607+03:00"
+   "1059acaa26f0d0b4b82a": "2026-12-05T17:18:18.177607+03:00",
+   "6121b6e44ba3d6922ceb": "2026-12-05T17:21:42.821983+03:00",
+   "2fed008bf90092a050a2": "2026-12-05T17:21:42.821983+03:00",
+   "cc69fa8055c243f8533e": "2026-12-05T17:21:42.821983+03:00",
+   "c3cc64646faa780df21f": "2026-12-05T17:21:42.821983+03:00",
+   "50b78c21181ef584e8e0": "2026-12-05T17:21:42.821983+03:00",
+   "7b9d46ef9f68d6a4a117": "2026-12-05T17:21:42.821983+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
