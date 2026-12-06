@@ -5,6 +5,22 @@ from urllib.parse import urlsplit
 PHOTO_ONLY_NEWS=True
 
 
+def publishable_photo(photo):
+    """Owner-selected editorial photo policy; rights metadata stays in provenance.
+
+    This is a content/source gate, not a statement that every image is freely licensed.
+    """
+    if not isinstance(photo,dict) or photo.get('owned'):return False
+    if no_credit_photo(photo):return True
+    try:urls=[urlsplit(str(photo.get(key,''))) for key in ('url','source_url')]
+    except ValueError:return False
+    if any(url.scheme!='https' or not url.hostname for url in urls):return False
+    if photo.get('role')=='source_article_photo':
+        return photo.get('source')=='article lead image' and bool(photo.get('article_title'))
+    return bool(photo.get('identity_id') and photo.get('identity_sport') and
+                photo.get('source') in ('Wikimedia Commons','Flickr','Flickr (verified primary licence)','flickr.com'))
+
+
 def no_credit_photo(photo):
     if not isinstance(photo,dict) or photo.get('owned'):
         return False

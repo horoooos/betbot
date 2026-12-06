@@ -1,7 +1,7 @@
 name: Verify news hero photographs
 on:
   push:
-    branches: [codex/news-subject-photos]
+    branches: [codex/news-subject-photos, codex/news-editorial-photos]
   workflow_dispatch:
 permissions:
   contents: read

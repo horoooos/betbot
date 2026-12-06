@@ -59,7 +59,7 @@ def entity_candidates(club,sport):
                 if w.casefold() not in ('football','club','basketball','hockey','association')]
     if not meaningful:return []
     try:
-        response=requests.get('https://api.openverse.org/v1/images/',params={'q':label,'license':'cc0,pdm','mature':'false','page_size':12},headers=photos.UA,timeout=12)
+        response=requests.get('https://api.openverse.org/v1/images/',params={'q':label,'mature':'false','page_size':12},headers=photos.UA,timeout=12)
         if response.status_code!=200:return []
         result=[];checked=0
         for record in response.json().get('results',[]):
@@ -81,14 +81,13 @@ def entity_candidates(club,sport):
                 p=stock_verify(record)
                 if p:pool=[p]
             for p in pool:
-                from .news_policy import no_credit_photo
-                if not no_credit_photo(p):continue
                 metadata=(p.get('title','')+' '+p.get('description','')).casefold()
                 if not all(word in metadata for word in meaningful):continue
                 is_person=any(c.get('mainsnak',{}).get('datavalue',{}).get('value',{}).get('id')=='Q5' for c in entity.get('claims',{}).get('P31',[]))
                 if is_person and not photos.sport_identity(metadata,sport):continue
                 result.append({**p,'identity_kind':'person' if is_person else 'organisation','entity':club,'query':label,'identity_id':entity['identity_id'],
                                'identity_sport':sport,'role':'archive_club_illustration',
+                               'identity_aliases':entity.get('identity_aliases',[]),
                                'identity_description':entity['identity_description']})
             if len(result)>=4:break
         return result

@@ -4,7 +4,7 @@ from urllib.parse import urlsplit
 import requests
 from PIL import Image,ImageOps
 from . import photos
-from .news_policy import no_credit_photo
+from .news_policy import no_credit_photo,publishable_photo
 
 ALLOWED=re.compile(r'^(?:CC BY(?:-SA)?(?: \d(?:\.\d)?)?|CC0(?: \d(?:\.\d)?)?|Public domain|PD|cc-by(?:-sa)?|cc0|pdm)$',re.I)
 def licensed(p):
@@ -48,8 +48,9 @@ def download(url):
  # Reject local/private URL targets; public image metadata remains untrusted input.
  # Openverse/Commons URLs need not belong to prediction providers.
  import ipaddress,socket
- host=urlsplit(url).hostname
- if urlsplit(url).scheme!='https' or not host:return None
+ try:target=urlsplit(url);host=target.hostname
+ except ValueError:return None
+ if target.scheme!='https' or not host:return None
  try:
   if any(not ipaddress.ip_address(a[4][0]).is_global for a in socket.getaddrinfo(host,443)):return None
   r=requests.get(url,headers=photos.UA,timeout=18,stream=True,allow_redirects=False)
@@ -104,7 +105,7 @@ def acceptable_metadata(p):
 
 
 
-def find(title,text,sport,state):
+def find(title,text,sport,state,source_images=(),source_url=''):
  import time
  from .news_stock import entity_candidates
  from .news_entities import clubs
@@ -115,7 +116,7 @@ def find(title,text,sport,state):
  def choose(pool,until=None):
   until=until or identity_until
   pool.sort(key=lambda p: (bool(p.get('primary_portrait')),bool(re.search(r'cropped|portrait',p.get('title',''),re.I)),int(next(iter(re.findall(r'(?:19|20)\d{2}',p.get('captured_at') or '')),0))),reverse=True)
-  pool=[p for p in pool if licensed(p) and no_credit_photo(p) and p['url'] not in state.get('img_used',[]) and acceptable_metadata(p)]
+  pool=[p for p in pool if publishable_photo(p) and p['url'] not in state.get('img_used',[]) and acceptable_metadata(p)]
   for p in pool[:8]:
    if time.monotonic()>until:break
    raw=download(p['url'])
@@ -137,6 +138,20 @@ def find(title,text,sport,state):
    if not subject_matches(p,en,entity):continue
    result.append({**p,'entity':entity,'query':en or entity,'role':'archive_subject_portrait' if p.get('identity_kind')=='person' else 'archive_club_illustration'})
   return result
+ # Use the actual article's lead photo before looking in archive categories.
+ if source_url and source_images:
+  from urllib.parse import urljoin
+  query=photos.SPORT_EN.get(sport,sport)
+  if entities:
+   _,en=photos._wikidata_entity(entities[0],sport)
+   query=en or query
+  pool=[{'url':urljoin(source_url,url),'source_url':source_url,'article_title':title,
+         'title':'','description':'','source':'article lead image','role':'source_article_photo',
+         'query':query,'identity_sport':sport,'license':'not established by source',
+         'license_url':'','rights_status':'editorial_source_not_a_free_licence_claim'}
+        for url in dict.fromkeys(source_images) if isinstance(url,str) and url.strip()]
+  selected=choose(pool)
+  if selected:return selected
  person_story=False
  for entity in entities:
   if time.monotonic()>identity_until:break
