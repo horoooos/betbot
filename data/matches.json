@@ -26830,12 +26830,740 @@
   "value_hit": null
  },
  "401888229": {
-  "status": "waiting_data",
-  "kickoff": "2026-12-06T13:30:00+03:00",
-  "sport": "football",
+  "id": "401888229",
   "div": "T1",
-  "reason": "edge_below_minimum",
-  "retry_at": 1796552558.63341
+  "slug": "tur.1",
+  "kickoff": "2026-12-06T13:30:00+03:00",
+  "state": "pre",
+  "completed": false,
+  "status": "reviewed",
+  "detail": "Scheduled",
+  "home": {
+   "id": "19267",
+   "name": "Erzurum BB",
+   "short": "Erzurum",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19267.png",
+   "color": "000000",
+   "alt": "C60000",
+   "form": "LLLLW",
+   "score": "0",
+   "ru": "Эрзурумспор"
+  },
+  "away": {
+   "id": "995",
+   "name": "Kocaelispor",
+   "short": "Kocaelispor",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/995.png",
+   "color": "000000",
+   "alt": "000000",
+   "form": "WDWDW",
+   "score": "0",
+   "ru": "Коджаэлиспор"
+  },
+  "odds": {
+   "H": 2.7,
+   "D": 3.15,
+   "A": 2.7,
+   "line": 2.5,
+   "over": 2.3,
+   "under": 1.588,
+   "spread_h": [
+    -0.5,
+    2.55
+   ],
+   "spread_a": [
+    0.5,
+    1.455
+   ]
+  },
+  "venue": "Erzurum Kazim Karabekir",
+  "clock": "0'",
+  "goals": [],
+  "open": {
+   "D": 0.3032
+  },
+  "top": false,
+  "lam": [
+   1.1692563676584287,
+   1.1108558516510485
+  ],
+  "probs": {
+   "H": 0.3613465151185257,
+   "D": 0.3062599753893513,
+   "A": 0.3323935094921228,
+   "1X": 0.6676064905078769,
+   "12": 0.6937400246106489,
+   "X2": 0.6386534848814744,
+   "BTTS_Y": 0.4730250207397965,
+   "BTTS_N": 0.5269749792602033,
+   "O15": 0.6751611081385342,
+   "U15": 0.32483889186146564,
+   "O25": 0.39868047968504156,
+   "U25": 0.6013195203149583,
+   "O35": 0.19662190083367453,
+   "U35": 0.8033780991663255,
+   "H_O05": 0.6894021590617017,
+   "H_O15": 0.3262336557636365,
+   "A_O05": 0.6707229623349922,
+   "A_O15": 0.3049436382304956,
+   "H-1.5": 0.15597354463723892,
+   "A+1.5": 0.8440264553627614,
+   "A-1.5": 0.13780903635437536,
+   "H+1.5": 0.8621909636456244,
+   "H-2.5": 0.05042921248824223,
+   "A-2.5": 0.04254459107243047,
+   "H+2.5": 0.9574554089275693,
+   "A+2.5": 0.9495707875117579,
+   "O45": 0.08144284216984704,
+   "U45": 0.918557157830153,
+   "H_O25": 0.1139151132565148,
+   "A_O25": 0.101779586933273,
+   "H&O15": 0.25239062855309696,
+   "A&O15": 0.22941040353918896,
+   "H&BTTS": 0.14496937679662078,
+   "A&BTTS": 0.13469556789692744,
+   "1X&U35": 0.5401440342119213,
+   "X2&U35": 0.5196006563437074,
+   "BTTS&O25": 0.329558328693596,
+   "HT_H": 0.27170184851376256,
+   "HT_D": 0.4741587969900443,
+   "HT_A": 0.2541393544961933,
+   "HT_O05": 0.6340384625881481,
+   "HT_U05": 0.3659615374118518,
+   "HT_O15": 0.2813652799276842,
+   "HT_U15": 0.7186347200723159
+  },
+  "scores": [
+   [
+    "1:1",
+    0.1434666920462005
+   ],
+   [
+    "0:0",
+    0.11289989934310278
+   ],
+   [
+    "1:0",
+    0.10895588656542882
+   ]
+  ],
+  "main": {
+   "key": "D",
+   "label": "Ничья",
+   "p": 0.3063,
+   "odds": 3.02,
+   "est": false,
+   "stake": 0.5,
+   "strategy": "external_trial",
+   "selection_mode": "external_fallback",
+   "trial_expires_at": null,
+   "probability_origin": "baseline_model",
+   "model_edge": -0.07509,
+   "source_count": 2,
+   "source_refs": [
+    {
+     "author": "/predictors/nikita-zhiltsov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/06-12-2026-erzurumspor-kocaelispor",
+     "published_at": "2026-12-06T07:04:00+00:00",
+     "observed_at": "2026-12-06T07:07:13.428184+00:00",
+     "odds": 3.15,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/mikhail-makarov-3",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/06-12-2026-erzurumspor-kocaelispor",
+     "published_at": "2026-12-06T10:12:00+00:00",
+     "observed_at": "2026-12-06T10:17:10.987186+00:00",
+     "odds": 3.15,
+     "price_kind": "author_recorded"
+    }
+   ]
+  },
+  "bold": {},
+  "value": null,
+  "odds_src": "среднее по букмекерам",
+  "model_w": 0.0,
+  "learned_n": 1749,
+  "stavka_signal": {
+   "status": "insufficient_opinions",
+   "weight": 0.0
+  },
+  "research": {
+   "articles": [],
+   "dossier": {
+    "observed_at": "2026-12-06T10:17:36.412763+00:00",
+    "kickoff": "2026-12-06T10:30:00+00:00",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/summary?event=401888229",
+    "status": "available",
+    "facts": {
+     "table": {
+      "432": {
+       "rank": "1",
+       "gp": "14",
+       "w": "11",
+       "d": "2",
+       "l": "1",
+       "gd": "+14",
+       "pts": "35",
+       "of": 18,
+       "raw": {
+        "GP": "14",
+        "L": "1",
+        "GD": "+14",
+        "P": "35",
+        "D": "2",
+        "W": "11",
+        "R": "1",
+        "Total": "11-2-1"
+       },
+       "group": "Turkish Super Lig Standings"
+      },
+      "997": {
+       "rank": "2",
+       "gp": "13",
+       "w": "10",
+       "d": "1",
+       "l": "2",
+       "gd": "+20",
+       "pts": "31",
+       "of": 18,
+       "raw": {
+        "GP": "13",
+        "L": "2",
+        "GD": "+20",
+        "P": "31",
+        "D": "1",
+        "W": "10",
+        "R": "2",
+        "Total": "10-1-2"
+       },
+       "group": "Turkish Super Lig Standings"
+      },
+      "132335": {
+       "rank": "3",
+       "gp": "14",
+       "w": "8",
+       "d": "3",
+       "l": "3",
+       "gd": "+12",
+       "pts": "27",
+       "of": 18,
+       "raw": {
+        "GP": "14",
+        "L": "3",
+        "GD": "+12",
+        "P": "27",
+        "D": "3",
+        "W": "8",
+        "R": "3",
+        "Total": "8-3-3"
+       },
+       "group": "Turkish Super Lig Standings"
+      },
+      "1895": {
+       "rank": "4",
+       "gp": "13",
+       "w": "8",
+       "d": "2",
+       "l": "3",
+       "gd": "+13",
+       "pts": "26",
+       "of": 18,
+       "raw": {
+        "GP": "13",
+        "L": "3",
+        "GD": "+13",
+        "P": "26",
+        "D": "2",
+        "W": "8",
+        "R": "4",
+        "Total": "8-2-3"
+       },
+       "group": "Turkish Super Lig Standings"
+      },
+      "436": {
+       "rank": "5",
+       "gp": "14",
+       "w": "7",
+       "d": "3",
+       "l": "4",
+       "gd": "+22",
+       "pts": "24",
+       "of": 18,
+       "raw": {
+        "GP": "14",
+        "L": "4",
+        "GD": "+22",
+        "P": "24",
+        "D": "3",
+        "W": "7",
+        "R": "5",
+        "Total": "7-3-4"
+       },
+       "group": "Turkish Super Lig Standings"
+      },
+      "7914": {
+       "rank": "6",
+       "gp": "14",
+       "w": "7",
+       "d": "3",
+       "l": "4",
+       "gd": "+8",
+       "pts": "24",
+       "of": 18,
+       "raw": {
+        "GP": "14",
+        "L": "4",
+        "GD": "+8",
+        "P": "24",
+        "D": "3",
+        "W": "7",
+        "R": "6",
+        "Total": "7-3-4"
+       },
+       "group": "Turkish Super Lig Standings"
+      },
+      "6870": {
+       "rank": "7",
+       "gp": "13",
+       "w": "6",
+       "d": "5",
+       "l": "2",
+       "gd": "+6",
+       "pts": "23",
+       "of": 18,
+       "raw": {
+        "GP": "13",
+        "L": "2",
+        "GD": "+6",
+        "P": "23",
+        "D": "5",
+        "W": "6",
+        "R": "7",
+        "Total": "6-5-2"
+       },
+       "group": "Turkish Super Lig Standings"
+      },
+      "995": {
+       "rank": "8",
+       "gp": "13",
+       "w": "7",
+       "d": "2",
+       "l": "4",
+       "gd": "+5",
+       "pts": "23",
+       "of": 18,
+       "raw": {
+        "GP": "13",
+        "L": "4",
+        "GD": "+5",
+        "P": "23",
+        "D": "2",
+        "W": "7",
+        "R": "8",
+        "Total": "7-2-4"
+       },
+       "group": "Turkish Super Lig Standings"
+      },
+      "7656": {
+       "rank": "9",
+       "gp": "14",
+       "w": "6",
+       "d": "2",
+       "l": "6",
+       "gd": "-1",
+       "pts": "20",
+       "of": 18,
+       "raw": {
+        "GP": "14",
+        "L": "6",
+        "GD": "-1",
+        "P": "20",
+        "D": "2",
+        "W": "6",
+        "R": "9",
+        "Total": "6-2-6"
+       },
+       "group": "Turkish Super Lig Standings"
+      },
+      "789": {
+       "rank": "10",
+       "gp": "13",
+       "w": "5",
+       "d": "3",
+       "l": "5",
+       "gd": "+3",
+       "pts": "18",
+       "of": 18,
+       "raw": {
+        "GP": "13",
+        "L": "5",
+        "GD": "+3",
+        "P": "18",
+        "D": "3",
+        "W": "5",
+        "R": "10",
+        "Total": "5-3-5"
+       },
+       "group": "Turkish Super Lig Standings"
+      },
+      "132334": {
+       "rank": "11",
+       "gp": "13",
+       "w": "5",
+       "d": "1",
+       "l": "7",
+       "gd": "-3",
+       "pts": "16",
+       "of": 18,
+       "raw": {
+        "GP": "13",
+        "L": "7",
+        "GD": "-3",
+        "P": "16",
+        "D": "1",
+        "W": "5",
+        "R": "11",
+        "Total": "5-1-7"
+       },
+       "group": "Turkish Super Lig Standings"
+      },
+      "7648": {
+       "rank": "12",
+       "gp": "14",
+       "w": "4",
+       "d": "2",
+       "l": "8",
+       "gd": "-7",
+       "pts": "14",
+       "of": 18,
+       "raw": {
+        "GP": "14",
+        "L": "8",
+        "GD": "-7",
+        "P": "14",
+        "D": "2",
+        "W": "4",
+        "R": "12",
+        "Total": "4-2-8"
+       },
+       "group": "Turkish Super Lig Standings"
+      },
+      "996": {
+       "rank": "13",
+       "gp": "13",
+       "w": "4",
+       "d": "2",
+       "l": "7",
+       "gd": "-10",
+       "pts": "14",
+       "of": 18,
+       "raw": {
+        "GP": "13",
+        "L": "7",
+        "GD": "-10",
+        "P": "14",
+        "D": "2",
+        "W": "4",
+        "R": "13",
+        "Total": "4-2-7"
+       },
+       "group": "Turkish Super Lig Standings"
+      },
+      "19267": {
+       "rank": "14",
+       "gp": "13",
+       "w": "4",
+       "d": "2",
+       "l": "7",
+       "gd": "-11",
+       "pts": "14",
+       "of": 18,
+       "raw": {
+        "GP": "13",
+        "L": "7",
+        "GD": "-11",
+        "P": "14",
+        "D": "2",
+        "W": "4",
+        "R": "14",
+        "Total": "4-2-7"
+       },
+       "group": "Turkish Super Lig Standings"
+      },
+      "9078": {
+       "rank": "15",
+       "gp": "14",
+       "w": "3",
+       "d": "4",
+       "l": "7",
+       "gd": "-11",
+       "pts": "13",
+       "of": 18,
+       "raw": {
+        "GP": "14",
+        "L": "7",
+        "GD": "-11",
+        "P": "13",
+        "D": "4",
+        "W": "3",
+        "R": "15",
+        "Total": "3-4-7"
+       },
+       "group": "Turkish Super Lig Standings"
+      },
+      "11429": {
+       "rank": "16",
+       "gp": "13",
+       "w": "3",
+       "d": "1",
+       "l": "9",
+       "gd": "-14",
+       "pts": "10",
+       "of": 18,
+       "raw": {
+        "GP": "13",
+        "L": "9",
+        "GD": "-14",
+        "P": "10",
+        "D": "1",
+        "W": "3",
+        "R": "16",
+        "Total": "3-1-9"
+       },
+       "group": "Turkish Super Lig Standings"
+      },
+      "20070": {
+       "rank": "17",
+       "gp": "14",
+       "w": "2",
+       "d": "2",
+       "l": "10",
+       "gd": "-14",
+       "pts": "8",
+       "of": 18,
+       "raw": {
+        "GP": "14",
+        "L": "10",
+        "GD": "-14",
+        "P": "8",
+        "D": "2",
+        "W": "2",
+        "R": "17",
+        "Total": "2-2-10"
+       },
+       "group": "Turkish Super Lig Standings"
+      },
+      "20729": {
+       "rank": "18",
+       "gp": "13",
+       "w": "1",
+       "d": "0",
+       "l": "12",
+       "gd": "-32",
+       "pts": "3",
+       "of": 18,
+       "raw": {
+        "GP": "13",
+        "L": "12",
+        "GD": "-32",
+        "P": "3",
+        "D": "0",
+        "W": "1",
+        "R": "18",
+        "Total": "1-0-12"
+       },
+       "group": "Turkish Super Lig Standings"
+      }
+     },
+     "last5": {
+      "19267": [
+       {
+        "res": "W",
+        "gf": 3,
+        "ga": 1,
+        "opp": "Gaziantep FK",
+        "home": false,
+        "date": "2026-10-24"
+       },
+       {
+        "res": "L",
+        "gf": 1,
+        "ga": 3,
+        "opp": "Çorum FK",
+        "home": true,
+        "date": "2026-10-31"
+       },
+       {
+        "res": "L",
+        "gf": 1,
+        "ga": 2,
+        "opp": "Caykur Rizespor",
+        "home": false,
+        "date": "2026-11-08"
+       },
+       {
+        "res": "L",
+        "gf": 0,
+        "ga": 1,
+        "opp": "Goztepe",
+        "home": true,
+        "date": "2026-11-22"
+       },
+       {
+        "res": "L",
+        "gf": 0,
+        "ga": 3,
+        "opp": "Fenerbahce",
+        "home": false,
+        "date": "2026-11-29"
+       }
+      ],
+      "995": [
+       {
+        "res": "W",
+        "gf": 2,
+        "ga": 1,
+        "opp": "Alanyaspor",
+        "home": false,
+        "date": "2026-10-23"
+       },
+       {
+        "res": "D",
+        "gf": 0,
+        "ga": 0,
+        "opp": "Caykur Rizespor",
+        "home": true,
+        "date": "2026-10-31"
+       },
+       {
+        "res": "W",
+        "gf": 2,
+        "ga": 0,
+        "opp": "Eyupspor",
+        "home": false,
+        "date": "2026-11-07"
+       },
+       {
+        "res": "D",
+        "gf": 2,
+        "ga": 2,
+        "opp": "Fenerbahce",
+        "home": true,
+        "date": "2026-11-21"
+       },
+       {
+        "res": "W",
+        "gf": 1,
+        "ga": 0,
+        "opp": "Çorum FK",
+        "home": false,
+        "date": "2026-11-29"
+       }
+      ]
+     },
+     "lineups": {
+      "19267": {
+       "formation": "4-4-2",
+       "starters": [
+        "Matija Orbanic",
+        "Amar Gerxhaliu",
+        "Guram Giorbelidze",
+        "Orhan Ovacikli",
+        "Yakup Kırtay",
+        "Elisha Owusu",
+        "Brandon Baiye",
+        "Gyrano Kerk",
+        "Martín Rodríguez",
+        "Eren Tozlu",
+        "Miguel Cardoso"
+       ]
+      },
+      "995": {
+       "formation": "4-3-3",
+       "starters": [
+        "Serhat Öztasdelen",
+        "Matej Maglica",
+        "Anfernee Dijksteel",
+        "Rigoberto Rivas",
+        "Emir Ortakaya",
+        "Tayfur Bingöl",
+        "Berkan Kutlu",
+        "Ugur Kaan Yildiz",
+        "Makana Baku",
+        "Gonçalo Santos Sousa",
+        "Florian Ayé"
+       ]
+      }
+     },
+     "leaders": {
+      "19267": [
+       [
+        "Goals",
+        "Eren Tozlu",
+        "Matches: 13, Goals: 3"
+       ],
+       [
+        "Assists",
+        "Guram Giorbelidze",
+        "Matches: 11, Assists: 2"
+       ],
+       [
+        "Total Shots",
+        "Eren Tozlu",
+        "20"
+       ]
+      ],
+      "995": [
+       [
+        "Goals",
+        "Berkan Kutlu",
+        "Matches: 13, Goals: 6"
+       ],
+       [
+        "Assists",
+        "Gonçalo Santos Sousa",
+        "Matches: 12, Assists: 2"
+       ],
+       [
+        "Total Shots",
+        "Berkan Kutlu",
+        "28"
+       ]
+      ]
+     },
+     "venue": "Erzurum Kazim Karabekir",
+     "city": "Erzurum"
+    }
+   }
+  },
+  "extra": {
+   "corners": {
+    "home": 3.255904247555102,
+    "away": 3.896693913297329,
+    "total": 7.152598160852431,
+    "lines": {
+     "8.5": 0.29100986062849543,
+     "9.5": 0.18530925034334522,
+     "10.5": 0.10970585127069099
+    }
+   },
+   "cards": {
+    "total": 3.7884615384615383,
+    "lines": {
+     "3.5": 0.5241516654915401,
+     "4.5": 0.3299144930366711,
+     "5.5": 0.18274248159971218
+    }
+   }
+  },
+  "msg_id": 11283,
+  "btn": 2,
+  "close": {
+   "D": 0.3032
+  }
  },
  "401875524": {
   "id": "401875524",
