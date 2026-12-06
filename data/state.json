@@ -512,7 +512,7 @@
   "https://www.sport-express.ru/football/rfpl/news/orlov-prizval-zenit-usilit-sostav-u-mantuana-nichego-ne-poluchaetsya-vendel-uzhe-ne-tot-2483089/",
   "ninjas-in-pyjamas-obygrali-legacy-i-zarabotali-slot-v-plei-off-pgl-major"
  ],
- "news_i": 0,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1716,7 +1716,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-06T13:42:44.714510+03:00",
+ "news_next": "2026-12-06T13:56:16.500675+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3546,7 +3546,7 @@
   "quote_matches": 454
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-06T13:51:23.332387+03:00",
+  "last_poll": "2026-12-06T13:54:16.500675+03:00",
   "cursor": "667",
   "posts": [
    {
@@ -101955,23 +101955,23 @@
   "usage_day": "2026-12-06",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 112,
+    "requests": 113,
     "tokens": 111912,
-    "rate_limited": 28
+    "rate_limited": 29
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 88,
+    "requests": 89,
     "tokens": 108983,
-    "rate_limited": 23
+    "rate_limited": 24
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 49,
+    "requests": 51,
     "tokens": 0,
-    "rate_limited": 49
+    "rate_limited": 51
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 49,
-    "tokens": 11129,
+    "requests": 52,
+    "tokens": 20042,
     "rate_limited": 46
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
@@ -101984,14 +101984,7 @@
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1420
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 684
+    "status": 429
    },
    {
     "provider": "GROQ_KEY",
@@ -101999,21 +101992,35 @@
     "status": 429
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 200,
-    "tokens": 1444
+    "tokens": 2314
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 200,
+    "tokens": 3291
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 200,
+    "tokens": 3308
    }
   ],
   "checks": [
-   {
-    "id": "team-falcons-pokinula-pgl-major-singapore-2026-posle-porazheniya-ot-aurora",
-    "at": "2026-12-05T17:35:21.869440+00:00",
-    "status": "quantity_relation_mismatch",
-    "title": "Team Falcons покинула PGL Major Singapore 2026 после поражения от Aurora Gaming",
-    "review_reason": "",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/basketball/vtb-league/news/zenit-razgromil-avtodor-s-raznicey-v-40-ochkov-v-matche-edinoy-ligi-vtb-2482851/",
     "at": "2026-12-05T18:08:19.180597+00:00",
@@ -102545,6 +102552,12 @@
     "at": "2026-12-06T10:38:16.841697+00:00",
     "status": "photo_unavailable",
     "title": "Онугха: «Родина» при Альбе стала дисциплинирована»"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/gazizov-dopustil-uhod-dzhavada-zimoy-razgovory-po-nemu-vsegda-est-2483110/",
+    "at": "2026-12-06T10:58:02.585365+00:00",
+    "status": "photo_unavailable",
+    "title": "Газизов допустил уход Джавада зимой: «Разговоры по нему всегда есть»"
    }
   ],
   "deferred": {
@@ -102556,7 +102569,13 @@
    "bd8d9edd2543e8a6d983": "2026-12-06T14:09:01.179384+03:00",
    "342ca549ba8759b0f09b": "2026-12-06T14:11:23.332387+03:00",
    "571a83064d4d0f9a0432": "2026-12-06T14:11:23.332387+03:00",
-   "012b4189dfbb10055752": "2026-12-06T14:11:23.332387+03:00"
+   "012b4189dfbb10055752": "2026-12-06T14:11:23.332387+03:00",
+   "a4139d6dc8cead536da0": "2026-12-06T14:14:16.500675+03:00",
+   "4dcb98ffd80afd88d848": "2026-12-06T14:14:16.500675+03:00",
+   "abd915c9314fec5429b3": "2026-12-06T14:14:16.500675+03:00",
+   "62e788dad3ff56173522": "2026-12-06T14:14:16.500675+03:00",
+   "493fd5731d739474e667": "2026-12-06T14:14:16.500675+03:00",
+   "20f4a7a3797106367907": "2026-12-06T14:14:16.500675+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
