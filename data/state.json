@@ -509,7 +509,7 @@
   "https://www.sport-express.ru/basketball/nba/news/karri-priznalsya-chto-travma-zastavila-ego-zadumatsya-o-zavershenii-karery-2483096/",
   "https://www.sport-express.ru/basketball/vtb-league/news/zaycev-nikonov-sdelal-vse-pravilno-u-nego-bolshoe-buduschee-2483123/"
  ],
- "news_i": 5,
+ "news_i": 2,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1703,7 +1703,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-06T21:46:11.232785+03:00",
+ "news_next": "2026-12-06T21:54:11.574149+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3530,12 +3530,12 @@
   },
   "error": null,
   "tips": 35842,
-  "snapshots": 865,
+  "snapshots": 866,
   "unmapped_markets": 52939,
   "quote_matches": 466
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-06T21:44:11.232785+03:00",
+  "last_poll": "2026-12-06T21:48:11.574149+03:00",
   "cursor": "668",
   "posts": [
    {
@@ -4641,8 +4641,7 @@
    "401876675": "pre",
    "401882778": "pre",
    "401878317": "pre",
-   "401885384": "pre",
-   "1817174": "pre"
+   "401885384": "pre"
   },
   "daily": {
    "day": "2026-12-06"
@@ -104224,32 +104223,43 @@
   "usage_day": "2026-12-06",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 243,
-    "tokens": 174953,
-    "rate_limited": 114
+    "requests": 246,
+    "tokens": 176727,
+    "rate_limited": 116
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 207,
-    "tokens": 169102,
-    "rate_limited": 97
+    "requests": 210,
+    "tokens": 170669,
+    "rate_limited": 99
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 242,
+    "requests": 250,
     "tokens": 0,
-    "rate_limited": 242
+    "rate_limited": 250
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 246,
+    "requests": 254,
     "tokens": 51530,
-    "rate_limited": 231
+    "rate_limited": 239
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 383,
-    "tokens": 694905,
+    "requests": 395,
+    "tokens": 716343,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1567
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
    {
     "provider": "OPENROUTER_KEY",
     "model": "google/gemma-4-31b-it:free",
@@ -104264,30 +104274,59 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1886
+    "tokens": 924
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1718
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1774
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2030
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1044
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
    }
   ],
   "checks": [
-   {
-    "id": "navi-proshli-v-plei-off-pgl-major-singapore-2026-posle-pobedy-nad-aurora-gaming",
-    "at": "2026-12-06T14:27:14.315327+00:00",
-    "status": "body_too_thin",
-    "title": "NAVI прошли в плей-офф PGL Major Singapore 2026 после победы над Aurora Gaming",
-    "review_reason": "Материал слишком сухой: нужны минимум 3 разных содержательных абзаца и 550 знаков. Используй детали и контекст исходников без выдумок и повторов.",
-    "scores": null
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/bystrov-o-krupnom-porazhenii-cska-ot-rodiny-ne-predstavlyayu-chto-sdelal-by-akinfeev-2483187/",
-    "at": "2026-12-06T14:27:19.543590+00:00",
-    "status": "copyeditor_unavailable",
-    "title": "Быстров о крупном поражении ЦСКА от «Родины»: «Не представляю, что сделал бы Акинфеев»"
-   },
-   {
-    "id": "xtreme-gaming-proigrala-navi-na-dreamleague-season-30",
-    "at": "2026-12-06T14:28:51.480979+00:00",
-    "status": "no_valid_draft",
-    "title": "Xtreme Gaming проиграла NAVI на DreamLeague Season 30"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/fakel-rostov-napadayuschiy-rostovchan-olusegun-oformil-dubl-2483164/",
     "at": "2026-12-06T14:35:21.293653+00:00",
@@ -104805,6 +104844,28 @@
     "at": "2026-12-06T18:47:47.752821+00:00",
     "status": "no_valid_draft",
     "title": "«Динамо» повторило антирекорд чемпионата России по удалениям в четырех турах подряд"
+   },
+   {
+    "id": "xertion-o-vylete-mouz-iz-meidzhora-u-nas-nikogda-ne-bylo-boleye-podkhodyashchikh",
+    "at": "2026-12-06T18:53:17.135320+00:00",
+    "status": "quality_threshold",
+    "title": "XertioN о вылете MOUZ из мейджора: «У нас никогда не было более подходящих условий для того, чтобы выиграть мейджор»",
+    "review_reason": "Исправь замечания: not_long_copy, complete_sentences. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/lunev-soobschil-chto-v-ponedelnik-proydet-mrt-posle-travmy-v-derbi-so-spartakom-2483265/",
+    "at": "2026-12-06T18:55:52.399434+00:00",
+    "status": "photo_unavailable",
+    "title": "Лунев сообщил, что в понедельник пройдет МРТ после травмы в дерби со «Спартаком»"
+   },
+   {
+    "id": "smi-navi-i-legacy-natselilis-na-vykup-kontrakta-kibersport-smena-iz-brazilii",
+    "at": "2026-12-06T18:58:29.600212+00:00",
+    "status": "editor_rejected",
+    "title": "СМИ: NAVI и Legacy нацелились на выкуп контракта киберспортсмена из Бразилии",
+    "review_reason": "В абзаце 0 утверждается, что клубы «объявили о желании», что противоречит источнику (S1.3: «Пока клубы не прокомментировали слухи», S1.2: информация от портала со ссылкой на источники). Это искажение фактов: слухи не являются официальным объявлением. Также в абзаце 3 утверждается, что организации «уже ведут переговоры», что не подтверждено источником (S1.1 говорит о соревновании за подписание, S1.",
+    "scores": null
    }
   ],
   "deferred": {
@@ -104823,7 +104884,10 @@
    "59010b719f2c2cdb2088": "2026-12-06T21:54:11.232785+03:00",
    "2f7c0d0bdc2fe220241d": "2026-12-06T22:04:11.232785+03:00",
    "ebeb4823f01672bd0a6a": "2026-12-06T22:04:11.232785+03:00",
-   "dc9ef3dd73d7c4caf819": "2026-12-06T22:04:11.232785+03:00"
+   "dc9ef3dd73d7c4caf819": "2026-12-06T22:04:11.232785+03:00",
+   "c2526c2210f9ee4ecfaa": "2026-12-06T22:08:11.574149+03:00",
+   "f80b97e11ca0ff180195": "2026-12-06T22:08:11.574149+03:00",
+   "2da27e22d9eefdf152d7": "2026-12-06T22:08:11.574149+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
