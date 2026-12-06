@@ -509,7 +509,7 @@
   "https://www.sport-express.ru/basketball/nba/news/karri-priznalsya-chto-travma-zastavila-ego-zadumatsya-o-zavershenii-karery-2483096/",
   "https://www.sport-express.ru/basketball/vtb-league/news/zaycev-nikonov-sdelal-vse-pravilno-u-nego-bolshoe-buduschee-2483123/"
  ],
- "news_i": 5,
+ "news_i": 2,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1703,7 +1703,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-06T20:54:57.764470+03:00",
+ "news_next": "2026-12-06T20:56:57.816607+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3535,7 +3535,7 @@
   "quote_matches": 464
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-06T20:52:57.764470+03:00",
+  "last_poll": "2026-12-06T20:54:57.816607+03:00",
   "cursor": "668",
   "posts": [
    {
@@ -4580,16 +4580,16 @@
    "401850711": "post",
    "401882785": "post",
    "401883099": "post",
-   "401933794": "in",
+   "401933794": "post",
    "401885383": "post",
    "401885378": "post",
    "401896716": "post",
    "401888366": "post",
-   "401896805": "in",
-   "401881737": "in",
-   "401843504": "in",
+   "401896805": "post",
+   "401881737": "post",
+   "401843504": "post",
    "401843503": "post",
-   "401843499": "in",
+   "401843499": "post",
    "401899516": "in",
    "401876380": "in",
    "401879209": "in",
@@ -12049,7 +12049,7 @@
   },
   "football|P1|401885381": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-06T17:43:57.680094+00:00",
+   "checked_at": "2026-12-06T17:55:17.044240+00:00",
    "kickoff": "2026-12-06T21:00:00+03:00",
    "sport": "football",
    "id": "401885381",
@@ -12079,7 +12079,7 @@
   },
   "esports|DOTA|1847922": {
    "reason": "no_real_odds",
-   "checked_at": "2026-12-06T17:44:02.674376+00:00",
+   "checked_at": "2026-12-06T17:55:19.835101+00:00",
    "kickoff": "2026-12-06T21:00:00+03:00",
    "sport": "esports",
    "id": "1847922",
@@ -12094,7 +12094,7 @@
   },
   "esports|DOTA|1847921": {
    "reason": "no_real_odds",
-   "checked_at": "2026-12-06T17:44:05.047810+00:00",
+   "checked_at": "2026-12-06T17:55:20.511836+00:00",
    "kickoff": "2026-12-06T21:00:00+03:00",
    "sport": "esports",
    "id": "1847921",
@@ -12109,7 +12109,7 @@
   },
   "esports|DOTA|1847920": {
    "reason": "no_real_odds",
-   "checked_at": "2026-12-06T17:44:08.190797+00:00",
+   "checked_at": "2026-12-06T17:55:21.190460+00:00",
    "kickoff": "2026-12-06T21:00:00+03:00",
    "sport": "esports",
    "id": "1847920",
@@ -12124,7 +12124,7 @@
   },
   "football|NOR|401843505": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-06T17:43:58.406702+00:00",
+   "checked_at": "2026-12-06T17:55:17.770823+00:00",
    "kickoff": "2026-12-06T21:15:00+03:00",
    "sport": "football",
    "id": "401843505",
@@ -12139,7 +12139,7 @@
   },
   "football|I2|401899510": {
    "reason": "edge_below_minimum",
-   "checked_at": "2026-12-06T17:43:59.765455+00:00",
+   "checked_at": "2026-12-06T17:55:19.168235+00:00",
    "kickoff": "2026-12-06T21:30:00+03:00",
    "sport": "football",
    "id": "401899510",
@@ -104041,40 +104041,41 @@
   "usage_day": "2026-12-06",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 227,
-    "tokens": 166166,
-    "rate_limited": 104
+    "requests": 230,
+    "tokens": 167646,
+    "rate_limited": 106
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 193,
+    "requests": 194,
     "tokens": 162073,
-    "rate_limited": 88
+    "rate_limited": 89
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 214,
+    "requests": 217,
     "tokens": 0,
-    "rate_limited": 214
+    "rate_limited": 217
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 218,
+    "requests": 221,
     "tokens": 51530,
-    "rate_limited": 203
+    "rate_limited": 206
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 336,
-    "tokens": 614877,
+    "requests": 342,
+    "tokens": 625701,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 429
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2318
    },
    {
     "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "model": "qwen/qwen3.8-27b",
     "status": 429
    },
    {
@@ -104091,34 +104092,16 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1891
+    "tokens": 958
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2618
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/onugha-nazval-sumasshedshim-match-s-cska-alba-skazal-v-pereryve-chto-nichya-ne-nuzhna-2483103/",
-    "at": "2026-12-06T12:52:07.670637+00:00",
-    "status": "body_too_thin",
-    "title": "Онугха назвал сумасшедшим матч с ЦСКА: «Альба сказал в перерыве, что ничья не нужна»",
-    "review_reason": "Материал слишком сухой: нужны минимум 3 разных содержательных абзаца и 550 знаков. Используй детали и контекст исходников без выдумок и повторов.",
-    "scores": null
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/spartak-dinamo-startovye-sostavy-komand-na-match-rpl-2483163/",
-    "at": "2026-12-06T13:02:21.204029+00:00",
-    "status": "editor_rejected",
-    "title": "«Спартак» — «Динамо»: стартовые составы команд на матч РПЛ",
-    "review_reason": "Неверно выбраны подтверждающие числа для абзацев: [\"17:00\"]",
-    "scores": null
-   },
-   {
-    "id": "https://www.sport-express.ru/hockey/khl/news/shipachev-belozerov-i-belyaev-sygrayut-na-matche-zvezd-khl-2483098/",
-    "at": "2026-12-06T13:07:29.533809+00:00",
-    "status": "editor_rejected",
-    "title": "Шипачев, Белозеров и Беляев сыграют на Матче звезд КХЛ",
-    "review_reason": "",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/fakel-rostov-napadayuschiy-rostovchan-olusegun-oformil-dubl-2483164/",
     "at": "2026-12-06T13:11:00.181145+00:00",
@@ -104635,6 +104618,24 @@
     "at": "2026-12-06T17:54:12.268916+00:00",
     "status": "no_valid_draft",
     "title": "Лунев сообщил, что в понедельник пройдет МРТ после травмы в дерби со «Спартаком»"
+   },
+   {
+    "id": "chopper-o-navi-po-slukham-tam-budet-dve-zameny",
+    "at": "2026-12-06T17:56:55.466402+00:00",
+    "status": "photo_unavailable",
+    "title": "Chopper о NAVI: «По слухам, там будет две замены»"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/napadayuschiy-spartaka-ugalde-o-porazhenii-ot-dinamo-nam-bolno-i-gorko-2483263/",
+    "at": "2026-12-06T17:57:53.550754+00:00",
+    "status": "no_valid_draft",
+    "title": "Нападающий «Спартака» Угальде — о поражении от «Динамо»: «Нам больно и горько»"
+   },
+   {
+    "id": "donk-o-prokhode-v-plei-off-meidzhora-so-schetom-3-2-ya-by-ne-skazal-chto-u-nas",
+    "at": "2026-12-06T18:00:01.083111+00:00",
+    "status": "photo_unavailable",
+    "title": "Donk о проходе в плей-офф мейджора со счетом 3:2: «Я бы не сказал, что у нас проблемы с менталкой. Мы просто плохо играем, вот и все»"
    }
   ],
   "deferred": {
@@ -104652,7 +104653,10 @@
    "de0c435ab8ec9597b377": "2026-12-06T21:12:57.764470+03:00",
    "f80b97e11ca0ff180195": "2026-12-06T21:02:57.764470+03:00",
    "ebeb4823f01672bd0a6a": "2026-12-06T21:12:57.764470+03:00",
-   "dc9ef3dd73d7c4caf819": "2026-12-06T21:12:57.764470+03:00"
+   "dc9ef3dd73d7c4caf819": "2026-12-06T21:12:57.764470+03:00",
+   "7a0e12392ee437b4e2c2": "2026-12-06T21:14:57.816607+03:00",
+   "ab6a90e5f4d656d92c50": "2026-12-06T21:04:57.816607+03:00",
+   "d517c9ddbb4821e23855": "2026-12-06T21:14:57.816607+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
