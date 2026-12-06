@@ -509,7 +509,7 @@
   "https://www.sport-express.ru/basketball/nba/news/karri-priznalsya-chto-travma-zastavila-ego-zadumatsya-o-zavershenii-karery-2483096/",
   "https://www.sport-express.ru/basketball/vtb-league/news/zaycev-nikonov-sdelal-vse-pravilno-u-nego-bolshoe-buduschee-2483123/"
  ],
- "news_i": 3,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1713,7 +1713,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-06T19:28:22.829103+03:00",
+ "news_next": "2026-12-06T19:32:22.296976+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3523,10 +3523,10 @@
    }
   },
   "source": {
-   "last_success": "2026-12-06T16:09:52.948362+00:00",
+   "last_success": "2026-12-06T16:30:22.296976+00:00",
    "parsed": 340,
-   "added": 98,
-   "discovered_matches": 33,
+   "added": 60,
+   "discovered_matches": 27,
    "pages": 16,
    "errors": [],
    "parsed_by_sport": {
@@ -3539,13 +3539,13 @@
    }
   },
   "error": null,
-  "tips": 35674,
-  "snapshots": 859,
-  "unmapped_markets": 52684,
+  "tips": 35704,
+  "snapshots": 860,
+  "unmapped_markets": 52714,
   "quote_matches": 462
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-06T19:28:22.089973+03:00",
+  "last_poll": "2026-12-06T19:30:22.296976+03:00",
   "cursor": "668",
   "posts": [
    {
@@ -4429,7 +4429,6 @@
    "401892870": "post",
    "401909452": "post",
    "401909453": "post",
-   "401888232": "post",
    "401885033": "post",
    "401885034": "post",
    "401885032": "post",
@@ -104031,42 +104030,37 @@
   "usage_day": "2026-12-06",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 200,
-    "tokens": 154029,
-    "rate_limited": 85
+    "requests": 203,
+    "tokens": 155507,
+    "rate_limited": 87
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 164,
-    "tokens": 148901,
-    "rate_limited": 68
+    "requests": 166,
+    "tokens": 149890,
+    "rate_limited": 69
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 166,
+    "requests": 170,
     "tokens": 0,
-    "rate_limited": 166
+    "rate_limited": 170
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 170,
+    "requests": 174,
     "tokens": 51530,
-    "rate_limited": 155
+    "rate_limited": 159
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 255,
-    "tokens": 467650,
+    "requests": 262,
+    "tokens": 481021,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1494
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 429
+    "tokens": 2076
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -104082,13 +104076,13 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1033
+    "tokens": 1287
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1712
+    "tokens": 2009
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -104104,7 +104098,7 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1890
+    "tokens": 2045
    },
    {
     "provider": "GROQ_KEY",
@@ -104115,49 +104109,10 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1093
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1758
+    "tokens": 2153
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/hockey/nhl/news/los-andzheles-yuta-schet-i-rezultat-matcha-nhl-6-dekabrya-2026-2483040/",
-    "at": "2026-12-06T09:52:41.300204+00:00",
-    "status": "photo_unavailable",
-    "title": "«Лос-Анджелес» победил «Юту», Панарин сделал голевой пас"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/onugha-rodina-pri-albe-stala-disciplinirovana-2483108/",
-    "at": "2026-12-06T09:55:18.546982+00:00",
-    "status": "photo_unavailable",
-    "title": "Онугха: «Родина» при Альбе стала дисциплинирована»"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/orlov-prizval-zenit-usilit-sostav-u-mantuana-nichego-ne-poluchaetsya-vendel-uzhe-ne-tot-2483089/",
-    "at": "2026-12-06T09:56:13.778780+00:00",
-    "status": "photo_unavailable",
-    "title": "Орлов призвал «Зенит» усилить состав: «У Мантуана ничего не получается. Вендел уже не тот»"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/semshov-o-derbi-po-sostavu-dinamo-chut-bolee-sbalansirovano-chem-spartak-2483102/",
     "at": "2026-12-06T10:00:30.023281+00:00",
@@ -104688,22 +104643,35 @@
     "at": "2026-12-06T16:26:10.745614+00:00",
     "status": "photo_unavailable",
     "title": "Сетка плей-офф PGL Major Singapore 2026"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/gendirektor-spartaka-nekrasov-o-porazhenii-ot-dinamo-schet-na-tablo-2483245/",
+    "at": "2026-12-06T16:32:06.223443+00:00",
+    "status": "photo_unavailable",
+    "title": "Гендиректор «Спартака» Некрасов — о поражении от «Динамо»: «Счет на табло»"
+   },
+   {
+    "id": "navi-proshli-v-plei-off-pgl-major-singapore-2026-posle-pobedy-nad-aurora-gaming",
+    "at": "2026-12-06T16:33:14.254948+00:00",
+    "status": "no_valid_draft",
+    "title": "NAVI прошли в плей-офф PGL Major Singapore 2026 после победы над Aurora Gaming"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/spartak-dinamo-m-schet-i-rezultat-matcha-17-tura-rpl-6-dekabrya-2026-2483236/",
+    "at": "2026-12-06T16:36:47.124400+00:00",
+    "status": "editor_rejected",
+    "title": "«Динамо» победило «Спартак» и обошло «Зенит» в таблице",
+    "review_reason": "В абзаце 0 числа 80 не подтверждены фрагментами",
+    "scores": null
    }
   ],
   "deferred": {
-   "d517c9ddbb4821e23855": "2026-12-06T19:29:52.948362+03:00",
-   "112546f3f858afb7a12f": "2026-12-06T19:29:52.948362+03:00",
-   "7ba79425fc2cf09c5b94": "2026-12-06T19:29:52.948362+03:00",
-   "d998071d26d54f6bafc7": "2026-12-06T19:29:52.948362+03:00",
-   "e9ef5efc2926377b5779": "2026-12-06T19:29:52.948362+03:00",
-   "abd915c9314fec5429b3": "2026-12-06T19:29:52.948362+03:00",
    "f4cae83f3060e9701b27": "2026-12-06T19:33:00.962744+03:00",
    "5e74fd61f556c0eac114": "2026-12-06T19:33:00.962744+03:00",
    "b29a37562f314aae07ff": "2026-12-06T19:33:00.962744+03:00",
    "2f7c0d0bdc2fe220241d": "2026-12-06T19:33:00.962744+03:00",
    "ebeb4823f01672bd0a6a": "2026-12-06T19:33:00.962744+03:00",
    "dc9ef3dd73d7c4caf819": "2026-12-06T19:33:00.962744+03:00",
-   "c2526c2210f9ee4ecfaa": "2026-12-06T19:29:03.342510+03:00",
    "2143012e03f06e58c735": "2026-12-06T19:39:03.342510+03:00",
    "e6abf877272efeb48330": "2026-12-06T19:39:03.342510+03:00",
    "aedf13e5614f63b3867e": "2026-12-06T19:46:22.829103+03:00",
@@ -104711,7 +104679,12 @@
    "d263e931015f5e678acc": "2026-12-06T19:46:22.829103+03:00",
    "5891f8e81cd41e9c6a40": "2026-12-06T19:46:22.829103+03:00",
    "8e64bb66891c12372c6e": "2026-12-06T19:46:22.829103+03:00",
-   "c085f57a97a00a1d053b": "2026-12-06T19:46:22.829103+03:00"
+   "c085f57a97a00a1d053b": "2026-12-06T19:46:22.829103+03:00",
+   "a3cd6e54941dbfe4445e": "2026-12-06T19:50:22.296976+03:00",
+   "2890cd55f9cb8bca3c8b": "2026-12-06T19:50:22.296976+03:00",
+   "342ca549ba8759b0f09b": "2026-12-06T19:50:22.296976+03:00",
+   "8211c8aed2a8b4dc4c32": "2026-12-06T19:40:22.296976+03:00",
+   "0117ecf730cc9d4140c6": "2026-12-06T19:50:22.296976+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
