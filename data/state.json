@@ -1577,7 +1577,7 @@
  "value_day": "2026-12-06",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-06",
- "site_stamp": "1749|11302|2026-12-06 15|6|c882f774a31ea027",
+ "site_stamp": "1749|11303|2026-12-06 15|6|c882f774a31ea027",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1726,7 +1726,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-06T15:17:06.379668+03:00",
+ "news_next": "2026-12-06T15:25:06.786674+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -1759,7 +1759,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 11302,
+ "dz_last": 11303,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -2100,7 +2100,7 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 11302,
+ "vk_story_last": 11303,
  "vk_story_err": null,
  "push_weekly": "2026-49",
  "vk_story_at": 1796548825.7826242,
@@ -3556,7 +3556,7 @@
   "quote_matches": 456
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-06T15:17:06.062297+03:00",
+  "last_poll": "2026-12-06T15:19:06.786674+03:00",
   "cursor": "667",
   "posts": [
    {
@@ -101969,69 +101969,37 @@
   "usage_day": "2026-12-06",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 124,
-    "tokens": 116399,
-    "rate_limited": 37
+    "requests": 130,
+    "tokens": 120030,
+    "rate_limited": 40
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 99,
-    "tokens": 112937,
-    "rate_limited": 30
+    "requests": 101,
+    "tokens": 114702,
+    "rate_limited": 31
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 62,
+    "requests": 67,
     "tokens": 0,
-    "rate_limited": 62
+    "rate_limited": 67
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 66,
+    "requests": 71,
     "tokens": 51530,
-    "rate_limited": 51
+    "rate_limited": 56
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 93,
-    "tokens": 171415,
+    "requests": 103,
+    "tokens": 186405,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1800
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 986
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1780
+    "tokens": 1343
    },
    {
     "provider": "GROQ_KEY",
@@ -102052,47 +102020,16 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2143
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1194
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 429
+    "tokens": 873
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2000
+    "tokens": 1787
    }
   ],
   "checks": [
-   {
-    "id": "team-falcons-pokinula-pgl-major-singapore-2026-posle-porazheniya-ot-aurora",
-    "at": "2026-12-05T19:15:59.245976+00:00",
-    "status": "quantity_relation_mismatch",
-    "title": "Team Falcons покинула PGL Major Singapore 2026 после поражения от Aurora Gaming",
-    "review_reason": "",
-    "scores": null
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/glushenkov-povtoril-antirekord-arshavina-v-zenite-po-udaleniyam-za-sezon-2482924/",
-    "at": "2026-12-05T19:48:53.230885+00:00",
-    "status": "photo_unavailable",
-    "title": "Глушенков повторил антирекорд Аршавина в «Зените» по удалениям за сезон"
-   },
-   {
-    "id": "team-falcons-pokinula-pgl-major-singapore-2026-posle-porazheniya-ot-aurora",
-    "at": "2026-12-05T19:49:44.728365+00:00",
-    "status": "no_valid_draft",
-    "title": "Team Falcons покинула PGL Major Singapore 2026 после поражения от Aurora Gaming"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/cska-propustil-17-golov-v-chetyreh-matchah-eto-odin-iz-hudshih-rezultatov-v-istorii-chempionata-rossii-2482923/",
     "at": "2026-12-05T19:56:38.895161+00:00",
@@ -102611,14 +102548,33 @@
     "at": "2026-12-06T12:06:46.371846+00:00",
     "status": "photo_unavailable",
     "title": "Онугха назвал сумасшедшим матч с ЦСКА: «Альба сказал в перерыве, что ничья не нужна»"
+   },
+   {
+    "id": "navi-proshli-v-plei-off-pgl-major-singapore-2026-posle-pobedy-nad-aurora-gaming",
+    "at": "2026-12-06T12:22:34.508879+00:00",
+    "status": "quantity_relation_mismatch",
+    "title": "NAVI прошли в плей-офф PGL Major Singapore 2026 после победы над Aurora Gaming",
+    "review_reason": "",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/fakel-rostov-skoraya-vyehala-na-pole-posle-padeniya-bardacheva-zaschitnik-voronezhcev-otkazalsya-ot-pomoschi-medbrigady-2483153/",
+    "at": "2026-12-06T12:26:18.485141+00:00",
+    "status": "editor_rejected",
+    "title": "«Факел» — «Ростов»: скорая выехала на поле после падения Бардачева, защитник воронежцев отказался от помощи медбригады",
+    "review_reason": "Неверно выбраны подтверждающие числа для абзацев: [\"1\", \"2\", \"3\"]",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/fakel-rostov-komandy-obmenyalis-golami-v-pervom-tayme-2483154/",
+    "at": "2026-12-06T12:27:51.052740+00:00",
+    "status": "body_too_thin",
+    "title": "«Факел» — «Ростов»: команды обменялись голами в первом тайме",
+    "review_reason": "Материал слишком сухой: нужны минимум 3 разных содержательных абзаца и 550 знаков. Используй детали и контекст исходников без выдумок и повторов.",
+    "scores": null
    }
   ],
   "deferred": {
-   "437e085b1260f143f1e8": "2026-12-06T15:16:55.393602+03:00",
-   "2890cd55f9cb8bca3c8b": "2026-12-06T15:16:55.393602+03:00",
-   "8211c8aed2a8b4dc4c32": "2026-12-06T15:16:55.393602+03:00",
-   "08310b111e3abf9dc579": "2026-12-06T15:16:55.393602+03:00",
-   "9ffab1b51930c08836eb": "2026-12-06T15:16:55.393602+03:00",
    "34719672efc91fd00543": "2026-12-06T15:27:06.055290+03:00",
    "abd915c9314fec5429b3": "2026-12-06T15:27:06.055290+03:00",
    "62e788dad3ff56173522": "2026-12-06T15:27:06.055290+03:00",
@@ -102633,7 +102589,12 @@
    "bd8d9edd2543e8a6d983": "2026-12-06T15:29:06.125810+03:00",
    "5cc5d3afda50fd546f1c": "2026-12-06T15:31:06.379668+03:00",
    "0ee9f8b1c9cad4e4d5f5": "2026-12-06T15:31:06.379668+03:00",
-   "dc482db6eb42fc9172fc": "2026-12-06T15:31:06.379668+03:00"
+   "dc482db6eb42fc9172fc": "2026-12-06T15:31:06.379668+03:00",
+   "437e085b1260f143f1e8": "2026-12-06T15:39:06.786674+03:00",
+   "2890cd55f9cb8bca3c8b": "2026-12-06T15:39:06.786674+03:00",
+   "8211c8aed2a8b4dc4c32": "2026-12-06T15:39:06.786674+03:00",
+   "bce6eed4eeffe3e8d604": "2026-12-06T15:39:06.786674+03:00",
+   "0995f23ee1bc2cf2d2cb": "2026-12-06T15:39:06.786674+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
