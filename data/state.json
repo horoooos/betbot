@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/petrov-o-pobede-krasnodara-nad-rubinom-glavnoe-chto-vyigrali-i-ne-otstali-ot-liderov-2483307/",
   "https://www.sport-express.ru/football/rfpl/news/lunev-soobschil-chto-v-ponedelnik-proydet-mrt-posle-travmy-v-derbi-so-spartakom-2483265/"
  ],
- "news_i": 4,
+ "news_i": 2,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1708,7 +1708,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-07T00:57:32.673504+03:00",
+ "news_next": "2026-12-07T00:59:32.757120+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3549,7 +3549,7 @@
   "quote_matches": 472
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-07T00:55:32.228221+03:00",
+  "last_poll": "2026-12-07T00:57:32.757120+03:00",
   "cursor": "670",
   "posts": [
    {
@@ -105825,52 +105825,35 @@
   "usage_day": "2026-12-07",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 6,
-    "tokens": 5216,
-    "rate_limited": 2
+    "requests": 14,
+    "tokens": 13392,
+    "rate_limited": 4
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 6,
-    "tokens": 5871,
-    "rate_limited": 2
+    "requests": 11,
+    "tokens": 11260,
+    "rate_limited": 3
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 2,
+    "requests": 3,
     "tokens": 0,
-    "rate_limited": 2
+    "rate_limited": 3
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 2,
+    "requests": 3,
     "tokens": 0,
-    "rate_limited": 2
+    "rate_limited": 3
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 3,
-    "tokens": 4913,
+    "requests": 5,
+    "tokens": 7649,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
     "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1539
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 843
-   },
-   {
-    "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
-    "status": 429
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
     "status": 429
    },
    {
@@ -105887,44 +105870,45 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1887
+    "tokens": 1767
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1657
+    "tokens": 828
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1488
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1591
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 969
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1414
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/bystrov-o-krupnom-porazhenii-cska-ot-rodiny-ne-predstavlyayu-chto-sdelal-by-akinfeev-2483187/",
-    "at": "2026-12-06T16:18:35.472875+00:00",
-    "status": "unsupported_name",
-    "title": "Быстров о крупном поражении ЦСКА от «Родины»: «Не представляю, что сделал бы Акинфеев»",
-    "review_reason": "",
-    "scores": null
-   },
-   {
-    "id": "xertion-o-vylete-mouz-iz-meidzhora-u-nas-nikogda-ne-bylo-boleye-podkhodyashchikh",
-    "at": "2026-12-06T16:19:40.073075+00:00",
-    "status": "no_valid_draft",
-    "title": "XertioN о вылете MOUZ из мейджора: «У нас никогда не было более подходящих условий для того, чтобы выиграть мейджор»"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/fakel-rostov-napadayuschiy-rostovchan-olusegun-oformil-dubl-2483164/",
-    "at": "2026-12-06T16:22:48.014971+00:00",
-    "status": "editor_rejected",
-    "title": "«Факел» — «Ростов»: нападающий ростовчан Олусегун оформил дубль с добивания после пенальти",
-    "review_reason": "Согласно IFAB Law 12, пенальти назначается только за нарушения, совершенные при игре мяча. В данном случае, Олусегун не был дисквалифицирован за фол защитника «Факела», но его точность на добивании стала ключевым моментом в этом матче для «Ростова». Однако IFAB Law 2.1, 2.2, 2.3, 2.4 и 2.5 не подтверждают конкретные факты о том, что пенальти назначено или что Олусегун был дисквалифицирован за фол ",
-    "scores": null
-   },
-   {
-    "id": "setka-plei-off-pgl-major-singapore-2026",
-    "at": "2026-12-06T16:26:10.745614+00:00",
-    "status": "photo_unavailable",
-    "title": "Сетка плей-офф PGL Major Singapore 2026"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/gendirektor-spartaka-nekrasov-o-porazhenii-ot-dinamo-schet-na-tablo-2483245/",
     "at": "2026-12-06T16:32:06.223443+00:00",
@@ -106426,22 +106410,46 @@
     "status": "published",
     "title": "Лунев сообщил, что в понедельник пройдет МРТ после травмы в дерби со «Спартаком»",
     "message_id": 11433
+   },
+   {
+    "id": "team-spirit-oderzhala-tretyu-pobedu-na-dreamleague-s30-pereigrav-komandu-xakoda",
+    "at": "2026-12-06T21:58:15.659308+00:00",
+    "status": "no_valid_draft",
+    "title": "Team Spirit одержала третью победу на DreamLeague S30, переиграв команду Xakoda и Zayac"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/trener-sandro-shvarc-igrokam-dinamo-posle-pobedy-nad-spartakom-v-rpl-6-dekabrya-2026-parni-ogromnoe-uvazhenie-2483333/",
+    "at": "2026-12-06T21:58:18.248505+00:00",
+    "status": "topic_cooldown",
+    "title": "Шварц — игрокам «Динамо» после победы над «Спартаком»: «Парни, огромное уважение!»"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/kuzmin-o-porazhenii-rubina-ot-krasnodara-uezzhaem-s-vysoko-podnyatoy-golovoy-2483299/",
+    "at": "2026-12-06T21:58:24.301671+00:00",
+    "status": "editor_rejected",
+    "title": "Кузьмин — о поражении «Рубина» от «Краснодара»: «Уезжаем с высоко поднятой головой»",
+    "review_reason": "В абзаце 2 утверждается, что Олег Кузьмин «отказался от комментариев» по поводу своих дальнейших планов. В представленных источниках есть только вопрос «Вы планируете остаться в «Рубине» и дальше?», но нет ответа тренера, подтверждающего отказ от комментариев. Поэтому данное утверждение не подтверждено фактами.",
+    "scores": null
+   },
+   {
+    "id": "navi-ne-voshli-dazhe-v-top-4-bukmekery-predstavili-favoritov-pgl-major-singapore",
+    "at": "2026-12-06T21:59:44.960195+00:00",
+    "status": "editor_rejected",
+    "title": "NAVI не вошли даже в топ-4 — букмекеры представили фаворитов PGL Major Singapore 2026",
+    "review_reason": "В абзаце 3 (index 3) утверждается, что «коэффициенты... представлены в таблице ниже». В предоставленных данных (evidence) нет информации о наличии таблицы в исходном материале, а также в самом body нет таблицы. Это вымышленный элемент структуры/контента, не подтверждённый источниками. Кроме того, утверждение о том, что это «позволяет игрокам делать прогнозы», является интерпретацией/мнением, а не ",
+    "scores": null
    }
   ],
   "deferred": {
-   "fcda260b64deaab41842": "2026-12-07T00:38:27.901174+03:00",
-   "efb4cd3129597d53b63f": "2026-12-07T00:28:27.901174+03:00",
-   "ff82d4c037b934f71b10": "2026-12-07T00:38:27.901174+03:00",
-   "9f09df71c43afb8821ae": "2026-12-07T00:28:27.901174+03:00",
-   "d92f3b1d9f75a4c5fa96": "2026-12-07T00:41:32.409520+03:00",
-   "5f9c93f11833e776a89d": "2026-12-07T00:41:32.409520+03:00",
-   "aedf13e5614f63b3867e": "2026-12-07T00:41:32.409520+03:00",
-   "ddf26a8c6d6d24caa514": "2026-12-07T00:41:32.409520+03:00",
-   "d263e931015f5e678acc": "2026-12-07T00:41:32.409520+03:00",
-   "e048defe20cffca25df8": "2026-12-07T00:41:32.409520+03:00",
    "59af05129b7ed7276b5c": "2026-12-07T01:25:32.673504+03:00",
    "59010b719f2c2cdb2088": "2026-12-07T01:25:32.673504+03:00",
-   "49e6a5f579d660e5c5b5": "2026-12-07T01:25:32.673504+03:00"
+   "49e6a5f579d660e5c5b5": "2026-12-07T01:25:32.673504+03:00",
+   "fcda260b64deaab41842": "2026-12-07T01:17:32.757120+03:00",
+   "efb4cd3129597d53b63f": "2026-12-07T01:07:32.757120+03:00",
+   "8737a9490d913f085753": "2026-12-07T01:57:32.757120+03:00",
+   "e3b8a28bad76a2058771": "2026-12-07T01:17:32.757120+03:00",
+   "ff82d4c037b934f71b10": "2026-12-07T01:17:32.757120+03:00",
+   "9f09df71c43afb8821ae": "2026-12-07T01:17:32.757120+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
