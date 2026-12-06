@@ -522,7 +522,7 @@
   "https://www.sport-express.ru/football/rfpl/news/zaschitnik-krylev-sovetov-bozhin-poluchil-perelom-luchevoy-kosti-v-matche-s-mahachkalinskim-dinamo-2483146/",
   "https://www.sport-express.ru/football/rfpl/news/silkin-nazval-dinamo-favoritom-matcha-so-spartakom-2483107/"
  ],
- "news_i": 3,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1726,7 +1726,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-06T15:40:57.644152+03:00",
+ "news_next": "2026-12-06T15:48:57.575675+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3556,7 +3556,7 @@
   "quote_matches": 456
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-06T15:40:57.108852+03:00",
+  "last_poll": "2026-12-06T15:42:57.575675+03:00",
   "cursor": "667",
   "posts": [
    {
@@ -12057,7 +12057,7 @@
   },
   "football|N1|401875528": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-06T12:31:18.774843+00:00",
+   "checked_at": "2026-12-06T12:43:18.560185+00:00",
    "kickoff": "2026-12-06T16:30:00+03:00",
    "sport": "football",
    "id": "401875528",
@@ -12088,7 +12088,7 @@
   },
   "football|AUT|401881734": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-06T12:31:33.975411+00:00",
+   "checked_at": "2026-12-06T12:43:19.387549+00:00",
    "kickoff": "2026-12-06T16:30:00+03:00",
    "sport": "football",
    "id": "401881734",
@@ -12103,7 +12103,7 @@
   },
   "football|AUT|401881733": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-06T12:31:34.820243+00:00",
+   "checked_at": "2026-12-06T12:43:20.213382+00:00",
    "kickoff": "2026-12-06T16:30:00+03:00",
    "sport": "football",
    "id": "401881733",
@@ -12118,7 +12118,7 @@
   },
   "football|NOR|401843501": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-06T12:31:35.682265+00:00",
+   "checked_at": "2026-12-06T12:43:21.037759+00:00",
    "kickoff": "2026-12-06T16:30:00+03:00",
    "sport": "football",
    "id": "401843501",
@@ -12133,7 +12133,7 @@
   },
   "football|RSA|401901993": {
    "reason": "edge_below_minimum",
-   "checked_at": "2026-12-06T12:31:36.522262+00:00",
+   "checked_at": "2026-12-06T12:43:21.869283+00:00",
    "kickoff": "2026-12-06T16:30:00+03:00",
    "sport": "football",
    "id": "401901993",
@@ -102033,48 +102033,32 @@
   "usage_day": "2026-12-06",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 131,
-    "tokens": 120030,
-    "rate_limited": 41
+    "requests": 134,
+    "tokens": 122304,
+    "rate_limited": 42
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 103,
-    "tokens": 116299,
-    "rate_limited": 32
+    "requests": 105,
+    "tokens": 117645,
+    "rate_limited": 33
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 68,
+    "requests": 72,
     "tokens": 0,
-    "rate_limited": 68
+    "rate_limited": 72
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 72,
+    "requests": 76,
     "tokens": 51530,
-    "rate_limited": 57
+    "rate_limited": 61
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 104,
-    "tokens": 187323,
+    "requests": 110,
+    "tokens": 197923,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 429
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1597
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 429
-   },
    {
     "provider": "OPENROUTER_KEY",
     "model": "google/gemma-4-31b-it:free",
@@ -102089,28 +102073,10 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 918
+    "tokens": 1776
    }
   ],
   "checks": [
-   {
-    "id": "team-falcons-pokinula-pgl-major-singapore-2026-posle-porazheniya-ot-aurora",
-    "at": "2026-12-05T20:30:02.052486+00:00",
-    "status": "copyeditor_unavailable",
-    "title": "Team Falcons покинула PGL Major Singapore 2026 после поражения от Aurora Gaming"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/grushevskiy-o-razgromnom-porazhenii-cska-nichego-ne-ostalos-ot-toy-komandy-kotoraya-vyzyvala-simpatii-2482942/",
-    "at": "2026-12-05T20:30:10.531667+00:00",
-    "status": "copyeditor_unavailable",
-    "title": "Грушевский о разгромном поражении ЦСКА: «Ничего не осталось от той команды, которая вызывала симпатии»"
-   },
-   {
-    "id": "no-o-ne-vernut-sistemu-s-tremya-meidzhorami-i-the-international-luchsheye-chto",
-    "at": "2026-12-05T20:30:19.618140+00:00",
-    "status": "copyeditor_unavailable",
-    "title": "No[o]ne: «Вернуть систему с тремя мейджорами и The International — лучшее, что было бы с Dota 2»"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/v-matche-rodina-cska-vpervye-za-20-let-igroki-obeih-komand-sdelali-po-het-triku-v-chempionate-rossii-2482941/",
     "at": "2026-12-05T20:33:28.717585+00:00",
@@ -102633,18 +102599,32 @@
     "at": "2026-12-06T12:30:38.854082+00:00",
     "status": "copyeditor_unavailable",
     "title": "Онугха назвал сумасшедшим матч с ЦСКА: «Альба сказал в перерыве, что ничья не нужна»"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/fakel-rostov-komandy-obmenyalis-golami-v-pervom-tayme-2483154/",
+    "at": "2026-12-06T12:44:03.019427+00:00",
+    "status": "photo_unavailable",
+    "title": "«Факел» — «Ростов»: команды обменялись голами в первом тайме"
+   },
+   {
+    "id": "navi-proshli-v-plei-off-pgl-major-singapore-2026-posle-pobedy-nad-aurora-gaming",
+    "at": "2026-12-06T12:48:05.821220+00:00",
+    "status": "editor_rejected",
+    "title": "NAVI прошли в плей-офф PGL Major Singapore 2026 после победы над Aurora Gaming",
+    "review_reason": "Неверно выбраны подтверждения чисел для абзацев: [\"1\", \"6\"]",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/fakel-rostov-skoraya-vyehala-na-pole-posle-padeniya-bardacheva-zaschitnik-voronezhcev-otkazalsya-ot-pomoschi-medbrigady-2483153/",
+    "at": "2026-12-06T12:48:56.481281+00:00",
+    "status": "no_valid_draft",
+    "title": "«Факел» — «Ростов»: скорая выехала на поле после падения Бардачева, защитник воронежцев отказался от помощи медбригады"
    }
   ],
   "deferred": {
-   "437e085b1260f143f1e8": "2026-12-06T15:39:06.786674+03:00",
-   "2890cd55f9cb8bca3c8b": "2026-12-06T15:39:06.786674+03:00",
-   "8211c8aed2a8b4dc4c32": "2026-12-06T15:39:06.786674+03:00",
-   "bce6eed4eeffe3e8d604": "2026-12-06T15:39:06.786674+03:00",
-   "0995f23ee1bc2cf2d2cb": "2026-12-06T15:39:06.786674+03:00",
    "ada88ca430d6a1c10538": "2026-12-06T15:47:59.072425+03:00",
    "bffba5e85e065eb91fce": "2026-12-06T15:47:59.072425+03:00",
    "08310b111e3abf9dc579": "2026-12-06T15:47:59.072425+03:00",
-   "9ffab1b51930c08836eb": "2026-12-06T15:37:59.072425+03:00",
    "34719672efc91fd00543": "2026-12-06T15:47:59.072425+03:00",
    "abd915c9314fec5429b3": "2026-12-06T15:47:59.072425+03:00",
    "0afb8963bd1252b4b718": "2026-12-06T15:50:57.402646+03:00",
@@ -102657,7 +102637,12 @@
    "62e788dad3ff56173522": "2026-12-06T15:54:57.644152+03:00",
    "493fd5731d739474e667": "2026-12-06T15:54:57.644152+03:00",
    "20f4a7a3797106367907": "2026-12-06T15:54:57.644152+03:00",
-   "5cc5d3afda50fd546f1c": "2026-12-06T15:54:57.644152+03:00"
+   "5cc5d3afda50fd546f1c": "2026-12-06T15:54:57.644152+03:00",
+   "0995f23ee1bc2cf2d2cb": "2026-12-06T16:02:57.575675+03:00",
+   "437e085b1260f143f1e8": "2026-12-06T16:02:57.575675+03:00",
+   "2890cd55f9cb8bca3c8b": "2026-12-06T16:02:57.575675+03:00",
+   "8211c8aed2a8b4dc4c32": "2026-12-06T16:02:57.575675+03:00",
+   "bce6eed4eeffe3e8d604": "2026-12-06T15:52:57.575675+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
