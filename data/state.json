@@ -1712,7 +1712,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-06T12:51:09.982243+03:00",
+ "news_next": "2026-12-06T12:57:44.361807+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3542,7 +3542,7 @@
   "quote_matches": 454
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-06T12:49:09.982243+03:00",
+  "last_poll": "2026-12-06T12:51:44.361807+03:00",
   "cursor": "666",
   "posts": [
    {
@@ -12101,7 +12101,7 @@
   },
   "football|T1|401888229": {
    "reason": "edge_below_minimum",
-   "checked_at": "2026-12-06T09:41:30.024761+00:00",
+   "checked_at": "2026-12-06T09:52:06.037986+00:00",
    "kickoff": "2026-12-06T13:30:00+03:00",
    "sport": "football",
    "id": "401888229",
@@ -101369,28 +101369,28 @@
   "usage_day": "2026-12-06",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 71,
-    "tokens": 63159,
-    "rate_limited": 25
+    "requests": 78,
+    "tokens": 70833,
+    "rate_limited": 26
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 60,
-    "tokens": 68097,
-    "rate_limited": 20
+    "requests": 69,
+    "tokens": 80242,
+    "rate_limited": 21
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 47,
+    "requests": 48,
     "tokens": 0,
-    "rate_limited": 47
+    "rate_limited": 48
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 47,
-    "tokens": 2642,
+    "requests": 48,
+    "tokens": 6875,
     "rate_limited": 46
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 80,
-    "tokens": 147763,
+    "requests": 81,
+    "tokens": 149644,
     "rate_limited": 0
    }
   },
@@ -101398,42 +101398,23 @@
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
-    "status": 429
+    "status": 200,
+    "tokens": 1755
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1010
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1535
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 903
+    "tokens": 2104
    }
   ],
   "checks": [
-   {
-    "id": "team-falcons-pokinula-pgl-major-singapore-2026-posle-porazheniya-ot-aurora",
-    "at": "2026-12-05T15:53:25.360958+00:00",
-    "status": "no_valid_draft",
-    "title": "Team Falcons покинула PGL Major Singapore 2026 после поражения от Aurora Gaming"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/alba-o-razgromnoy-pobede-rodiny-nad-cska-ochen-rad-tak-zakonchit-god-emociy-mnogo-2482844/",
-    "at": "2026-12-05T15:55:19.007260+00:00",
-    "status": "photo_unavailable",
-    "title": "Альба — о разгромной победе «Родины» над ЦСКА: «Очень рад так закончить год. Эмоций много»"
-   },
-   {
-    "id": "team-spirit-protiv-mouz-i-navi-protiv-aurora-opredelilis-pary-pyatogo-raunda",
-    "at": "2026-12-05T16:00:23.941690+00:00",
-    "status": "editor_rejected",
-    "title": "Team Spirit против MOUZ и NAVI против Aurora — определились пары пятого раунда групповой стадии PGL Major Singapore 2026",
-    "review_reason": "В абзаце 0 числа 25 не подтверждены, в абзаце 1 числа 25 не подтверждены.",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/krugovoy-o-porazhenii-cska-ot-rodiny-my-obosralis-cska-ne-mozhet-proigryvat-s-takim-schetom-2482860/",
     "at": "2026-12-05T16:02:59.528074+00:00",
@@ -101958,6 +101939,24 @@
     "at": "2026-12-06T09:51:21.080743+00:00",
     "status": "copyeditor_unavailable",
     "title": "Газизов допустил уход Джавада зимой: «Разговоры по нему всегда есть»"
+   },
+   {
+    "id": "https://www.sport-express.ru/hockey/nhl/news/los-andzheles-yuta-schet-i-rezultat-matcha-nhl-6-dekabrya-2026-2483040/",
+    "at": "2026-12-06T09:52:41.300204+00:00",
+    "status": "photo_unavailable",
+    "title": "«Лос-Анджелес» победил «Юту», Панарин сделал голевой пас"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/onugha-rodina-pri-albe-stala-disciplinirovana-2483108/",
+    "at": "2026-12-06T09:55:18.546982+00:00",
+    "status": "photo_unavailable",
+    "title": "Онугха: «Родина» при Альбе стала дисциплинирована»"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/orlov-prizval-zenit-usilit-sostav-u-mantuana-nichego-ne-poluchaetsya-vendel-uzhe-ne-tot-2483089/",
+    "at": "2026-12-06T09:56:13.778780+00:00",
+    "status": "photo_unavailable",
+    "title": "Орлов призвал «Зенит» усилить состав: «У Мантуана ничего не получается. Вендел уже не тот»"
    }
   ],
   "deferred": {
@@ -101965,7 +101964,12 @@
    "501b0fe2846ec9b5b40f": "2026-12-06T13:09:09.982243+03:00",
    "437e085b1260f143f1e8": "2026-12-06T13:09:09.982243+03:00",
    "074322bb9a761a31ccab": "2026-12-06T13:09:09.982243+03:00",
-   "a4139d6dc8cead536da0": "2026-12-06T12:59:09.982243+03:00"
+   "a4139d6dc8cead536da0": "2026-12-06T12:59:09.982243+03:00",
+   "34719672efc91fd00543": "2026-12-06T13:11:44.361807+03:00",
+   "703200512ae34692f555": "2026-12-06T13:11:44.361807+03:00",
+   "633492339077c65cc599": "2026-12-06T13:11:44.361807+03:00",
+   "bd8d9edd2543e8a6d983": "2026-12-06T13:11:44.361807+03:00",
+   "4656ca1cab7f9caa3690": "2026-12-06T13:11:44.361807+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
