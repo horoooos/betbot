@@ -509,7 +509,7 @@
   "https://www.sport-express.ru/basketball/nba/news/karri-priznalsya-chto-travma-zastavila-ego-zadumatsya-o-zavershenii-karery-2483096/",
   "https://www.sport-express.ru/basketball/vtb-league/news/zaycev-nikonov-sdelal-vse-pravilno-u-nego-bolshoe-buduschee-2483123/"
  ],
- "news_i": 3,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1703,7 +1703,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-06T22:21:01.824592+03:00",
+ "news_next": "2026-12-06T22:25:04.758860+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3535,7 +3535,7 @@
   "quote_matches": 468
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-06T22:19:01.824592+03:00",
+  "last_poll": "2026-12-06T22:23:04.758860+03:00",
   "cursor": "668",
   "posts": [
    {
@@ -4585,7 +4585,7 @@
    "401874560": "post",
    "401937455": "post",
    "401882782": "in",
-   "401882292": "in",
+   "401882292": "post",
    "401882290": "in",
    "401896714": "in",
    "401885381": "in",
@@ -12082,7 +12082,7 @@
   },
   "football|F1|401876383": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-06T19:10:12.515551+00:00",
+   "checked_at": "2026-12-06T19:23:23.662516+00:00",
    "kickoff": "2026-12-06T22:45:00+03:00",
    "sport": "football",
    "id": "401876383",
@@ -12129,7 +12129,7 @@
   },
   "hockey|NHL|401892871": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-06T19:10:25.882769+00:00",
+   "checked_at": "2026-12-06T19:23:25.050926+00:00",
    "kickoff": "2026-12-06T23:00:00+03:00",
    "sport": "hockey",
    "id": "401892871",
@@ -104413,62 +104413,72 @@
   "usage_day": "2026-12-06",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 253,
+    "requests": 255,
     "tokens": 179732,
-    "rate_limited": 121
+    "rate_limited": 123
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 219,
+    "requests": 221,
     "tokens": 174675,
-    "rate_limited": 105
+    "rate_limited": 107
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 260,
+    "requests": 265,
     "tokens": 0,
-    "rate_limited": 260
+    "rate_limited": 265
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 264,
+    "requests": 269,
     "tokens": 51530,
-    "rate_limited": 249
+    "rate_limited": 254
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 413,
-    "tokens": 748516,
+    "requests": 422,
+    "tokens": 765303,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 3066
+    "tokens": 1838
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1054
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1761
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/bystrov-o-krupnom-porazhenii-cska-ot-rodiny-ne-predstavlyayu-chto-sdelal-by-akinfeev-2483187/",
-    "at": "2026-12-06T15:05:47.054524+00:00",
-    "status": "unsupported_name",
-    "title": "Быстров о крупном поражении ЦСКА от «Родины»: «Не представляю, что сделал бы Акинфеев»",
-    "review_reason": "",
-    "scores": null
-   },
-   {
-    "id": "eis-ot-donk-v-matche-protiv-mouz-v-matche-na-vylet-iz-pgl-major-singapore-2026",
-    "at": "2026-12-06T15:10:24.496005+00:00",
-    "status": "quality_threshold",
-    "title": "Эйс от donk в матче против MOUZ в матче на вылет из PGL Major Singapore 2026",
-    "review_reason": "Исправь замечания: not_long_copy, complete_sentences. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
-    "scores": null
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/spartak-dinamo-komandy-ne-zabili-golov-v-pervom-tayme-2483222/",
-    "at": "2026-12-06T15:13:12.329824+00:00",
-    "status": "photo_unavailable",
-    "title": "«Спартак» — «Динамо»: команды не забили голов в первом тайме"
-   },
    {
     "id": "setka-plei-off-pgl-major-singapore-2026",
     "at": "2026-12-06T15:16:10.478598+00:00",
@@ -104984,11 +104994,29 @@
     "at": "2026-12-06T19:22:48.776831+00:00",
     "status": "no_valid_draft",
     "title": "TN1R после выхода Spirit в плей-офф мейджора: «Кто полысел?»"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/dinamo-vpervye-v-istorii-stalo-zimnim-chempionom-rpl-2483276/",
+    "at": "2026-12-06T19:24:16.680026+00:00",
+    "status": "no_valid_draft",
+    "title": "«Динамо» впервые в истории стало зимним чемпионом РПЛ"
+   },
+   {
+    "id": "xertion-o-vylete-mouz-iz-meidzhora-u-nas-nikogda-ne-bylo-boleye-podkhodyashchikh",
+    "at": "2026-12-06T19:28:33.393321+00:00",
+    "status": "quality_threshold",
+    "title": "XertioN о вылете MOUZ из мейджора: «У нас никогда не было более подходящих условий для того, чтобы выиграть мейджор»",
+    "review_reason": "Исправь замечания: not_long_copy, complete_sentences. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/dinamo-povtorilo-antirekord-chempionata-rossii-po-udaleniyam-v-chetyreh-turah-podryad-2483274/",
+    "at": "2026-12-06T19:30:33.647792+00:00",
+    "status": "photo_unavailable",
+    "title": "«Динамо» повторило антирекорд чемпионата России по удалениям в четырех турах подряд"
    }
   ],
   "deferred": {
-   "59af05129b7ed7276b5c": "2026-12-06T22:23:04.454110+03:00",
-   "59010b719f2c2cdb2088": "2026-12-06T22:23:04.454110+03:00",
    "2da27e22d9eefdf152d7": "2026-12-06T22:29:50.885199+03:00",
    "ddf26a8c6d6d24caa514": "2026-12-06T22:29:50.885199+03:00",
    "d8d10859cee0d527f463": "2026-12-06T22:29:50.885199+03:00",
@@ -104998,7 +105026,13 @@
    "aedf13e5614f63b3867e": "2026-12-06T22:39:01.824592+03:00",
    "d263e931015f5e678acc": "2026-12-06T22:39:01.824592+03:00",
    "5891f8e81cd41e9c6a40": "2026-12-06T22:39:01.824592+03:00",
-   "8e64bb66891c12372c6e": "2026-12-06T22:39:01.824592+03:00"
+   "8e64bb66891c12372c6e": "2026-12-06T22:39:01.824592+03:00",
+   "59af05129b7ed7276b5c": "2026-12-06T22:33:04.758860+03:00",
+   "2f7c0d0bdc2fe220241d": "2026-12-06T22:43:04.758860+03:00",
+   "ebeb4823f01672bd0a6a": "2026-12-06T22:43:04.758860+03:00",
+   "dc9ef3dd73d7c4caf819": "2026-12-06T22:43:04.758860+03:00",
+   "c2526c2210f9ee4ecfaa": "2026-12-06T22:43:04.758860+03:00",
+   "59010b719f2c2cdb2088": "2026-12-06T22:43:04.758860+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
