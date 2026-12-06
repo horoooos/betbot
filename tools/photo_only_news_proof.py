@@ -13,7 +13,7 @@ try:
     photo=news_photos.find('Taube Family Tennis Stadium','Taube Family Tennis Stadium — теннисный стадион.','tennis',{})
     report['live_photo_search_available']=bool(photo)
     if photo:
-        assert news_policy.no_credit_photo(photo) and not photo.get('owned')
+        assert news_policy.publishable_photo(photo) and not photo.get('owned')
         cover=card.news_card(photo['bytes'],'Теннисный стадион Taube Family Tennis Stadium','ТЕННИС','АИ СТАВИТ','tennis',credit='',require_photo=True)
         assert Image.open(io.BytesIO(cover)).size==(1280,720)
         (OUT/'photo.png').write_bytes(cover)

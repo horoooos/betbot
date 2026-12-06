@@ -37,6 +37,22 @@ class EditorialSourcePhotoTests(unittest.TestCase):
         self.assertFalse(news_policy.publishable_photo({}))
         self.assertFalse(news_policy.publishable_photo({'url':'https://example.org/x.jpg','source_url':'https://example.org/a'}))
 
+    def test_publisher_and_mirror_keep_rights_in_history_without_caption_block(self):
+        from test_newsroom import NewsPublicationIntegrationTests
+        actual=news_policy.publishable_photo
+        def with_attributed_portrait(photo):
+            photo.update(source='Wikimedia Commons',identity_id='Q1',identity_sport='football',
+                         license='CC BY-SA 4.0',license_url='https://creativecommons.org/licenses/by-sa/4.0/',
+                         attribution_required='true')
+            return actual(photo)
+        with patch.object(news_policy,'publishable_photo',side_effect=with_attributed_portrait):
+            state,send,mirror=NewsPublicationIntegrationTests().exercise()
+        send.assert_called_once();mirror.assert_called_once()
+        for phrase in ('CC BY','Фото:','creativecommons','©'):
+            self.assertNotIn(phrase,send.call_args.args[1])
+        self.assertEqual(state['newsroom']['published'][0]['photo']['license'],'CC BY-SA 4.0')
+        self.assertNotIn('attribution',mirror.call_args.kwargs)
+
     def test_commons_person_portrait_no_longer_filtered_by_licence_label(self):
         p={'url':'https://upload.wikimedia.org/hero.jpg','source_url':'https://commons.wikimedia.org/wiki/File:Hero.jpg',
            'source':'Wikimedia Commons','identity_id':'Q1','identity_sport':'football','identity_kind':'person',
