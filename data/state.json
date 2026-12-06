@@ -509,7 +509,7 @@
   "https://www.sport-express.ru/basketball/nba/news/karri-priznalsya-chto-travma-zastavila-ego-zadumatsya-o-zavershenii-karery-2483096/",
   "https://www.sport-express.ru/basketball/vtb-league/news/zaycev-nikonov-sdelal-vse-pravilno-u-nego-bolshoe-buduschee-2483123/"
  ],
- "news_i": 3,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1564,7 +1564,7 @@
  "value_day": "2026-12-06",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-06",
- "site_stamp": "1759|11398|2026-12-06 21|6|33ceec51e2864a9e",
+ "site_stamp": "1760|11401|2026-12-06 21|6|54426d948d9ebc26",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1703,7 +1703,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-06T21:33:27.427136+03:00",
+ "news_next": "2026-12-06T21:37:27.389286+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -1736,7 +1736,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 11398,
+ "dz_last": 11401,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -2077,7 +2077,7 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 11398,
+ "vk_story_last": 11401,
  "vk_story_err": null,
  "push_weekly": "2026-49",
  "vk_story_at": 1796569905.1733565,
@@ -3453,15 +3453,15 @@
   "model": {
    "weight": 0.0,
    "status": "baseline_better",
-   "settled_matches": 375,
+   "settled_matches": 376,
    "required_matches": 100,
-   "trained_at": "2026-12-06T18:31:27.427136+00:00",
+   "trained_at": "2026-12-06T18:35:27.389286+00:00",
    "candidate_weight": 0.0,
    "train_matches": 294,
-   "validation_matches": 80,
+   "validation_matches": 81,
    "validation_from": "2026-12-03T00:00:00+00:00",
-   "validation_logloss": 3.0010860911545074,
-   "validation_baseline_logloss": 3.0010860911545074
+   "validation_logloss": 3.0329343336942243,
+   "validation_baseline_logloss": 3.0329343336942243
   },
   "sport_models": {
    "hockey": {
@@ -3535,7 +3535,7 @@
   "quote_matches": 466
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-06T21:33:27.118732+03:00",
+  "last_poll": "2026-12-06T21:35:27.389286+03:00",
   "cursor": "668",
   "posts": [
    {
@@ -4584,7 +4584,7 @@
    "401876380": "post",
    "401879209": "post",
    "401884710": "post",
-   "401879789": "in",
+   "401879789": "post",
    "401875006": "in",
    "401874560": "in",
    "401937455": "in",
@@ -104108,42 +104108,53 @@
   "usage_day": "2026-12-06",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 238,
-    "tokens": 171049,
-    "rate_limited": 112
+    "requests": 241,
+    "tokens": 173470,
+    "rate_limited": 113
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 203,
-    "tokens": 166593,
-    "rate_limited": 95
+    "requests": 205,
+    "tokens": 168140,
+    "rate_limited": 96
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 234,
+    "requests": 240,
     "tokens": 0,
-    "rate_limited": 234
+    "rate_limited": 240
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 238,
+    "requests": 244,
     "tokens": 51530,
-    "rate_limited": 223
+    "rate_limited": 229
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 372,
-    "tokens": 677124,
+    "requests": 381,
+    "tokens": 691171,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2151
+    "tokens": 1897
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 429
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1024
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -104159,84 +104170,10 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1480
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1959
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1892
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1073
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1845
+    "tokens": 1900
    }
   ],
   "checks": [
-   {
-    "id": "xtreme-gaming-proigrala-navi-na-dreamleague-season-30",
-    "at": "2026-12-06T13:47:50.892075+00:00",
-    "status": "photo_unavailable",
-    "title": "Xtreme Gaming проиграла NAVI на DreamLeague Season 30"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/poluzaschitnik-cska-oblyakov-posle-3-7-ot-rodiny-slozhno-dazhe-nazvat-eto-pozorom-2483168/",
-    "at": "2026-12-06T13:55:59.041510+00:00",
-    "status": "quality_threshold",
-    "title": "Полузащитник ЦСКА Обляков после 3:7 от «Родины»: «Сложно даже назвать это позором»",
-    "review_reason": "Исправь замечания: not_long_copy, complete_sentences. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
-    "scores": null
-   },
-   {
-    "id": "kyxsan-posle-vyleta-aurora-iz-meidzhora-my-mozhem-dobit-sya-bolshego-no-yetot",
-    "at": "2026-12-06T13:56:06.062993+00:00",
-    "status": "no_valid_draft",
-    "title": "Kyxsan после вылета Aurora из мейджора: «Мы можем добиться большего. Но этот турнир был для нас не лучшим»"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/fakel-rostov-napadayuschiy-rostovchan-olusegun-oformil-dubl-2483164/",
     "at": "2026-12-06T13:57:49.114988+00:00",
@@ -104755,13 +104692,32 @@
     "title": "Chopper о NAVI: «По слухам, там будет две замены»",
     "review_reason": "Необходимо добавление информации о команде FUT Esports и уточнение некоторых слов и выражений для ясности.",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/dinamo-vpervye-v-istorii-stalo-zimnim-chempionom-rpl-2483276/",
+    "at": "2026-12-06T18:38:54.164667+00:00",
+    "status": "editor_rejected",
+    "title": "«Динамо» впервые в истории стало зимним чемпионом РПЛ",
+    "review_reason": "Параграф 3 содержит обобщение о том, что зимнее лидерство часто является надёжным индикатором будущего успеха, но в предоставленных источниках нет подтверждающих фактов для этого утверждения.",
+    "scores": null
+   },
+   {
+    "id": "tn1r-posle-vykhoda-spirit-v-plei-off-meidzhora-kto-polysel",
+    "at": "2026-12-06T18:41:29.197409+00:00",
+    "status": "photo_unavailable",
+    "title": "TN1R после выхода Spirit в плей-офф мейджора: «Кто полысел?»"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/tyukavin-est-uverennost-chto-dinamo-vyigraet-chempionat-rossii-2483266/",
+    "at": "2026-12-06T18:43:54.406505+00:00",
+    "status": "photo_unavailable",
+    "title": "Тюкавин: «Есть уверенность, что «Динамо» выиграет чемпионат России»"
    }
   ],
   "deferred": {
    "2f7c0d0bdc2fe220241d": "2026-12-06T21:41:45.538607+03:00",
    "ebeb4823f01672bd0a6a": "2026-12-06T21:41:45.538607+03:00",
    "dc9ef3dd73d7c4caf819": "2026-12-06T21:41:45.538607+03:00",
-   "acc7bc2bcb7c98a1c356": "2026-12-06T21:31:45.538607+03:00",
    "59010b719f2c2cdb2088": "2026-12-06T21:41:45.538607+03:00",
    "7a0e12392ee437b4e2c2": "2026-12-06T21:41:45.538607+03:00",
    "aedf13e5614f63b3867e": "2026-12-06T21:51:27.427136+03:00",
@@ -104769,7 +104725,11 @@
    "5891f8e81cd41e9c6a40": "2026-12-06T21:51:27.427136+03:00",
    "8e64bb66891c12372c6e": "2026-12-06T21:51:27.427136+03:00",
    "c085f57a97a00a1d053b": "2026-12-06T21:51:27.427136+03:00",
-   "de0c435ab8ec9597b377": "2026-12-06T21:51:27.427136+03:00"
+   "de0c435ab8ec9597b377": "2026-12-06T21:51:27.427136+03:00",
+   "59af05129b7ed7276b5c": "2026-12-06T21:55:27.389286+03:00",
+   "acc7bc2bcb7c98a1c356": "2026-12-06T21:55:27.389286+03:00",
+   "d8d10859cee0d527f463": "2026-12-06T21:55:27.389286+03:00",
+   "49e6a5f579d660e5c5b5": "2026-12-06T21:55:27.389286+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
