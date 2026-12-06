@@ -522,7 +522,7 @@
   "https://www.sport-express.ru/football/rfpl/news/zaschitnik-krylev-sovetov-bozhin-poluchil-perelom-luchevoy-kosti-v-matche-s-mahachkalinskim-dinamo-2483146/",
   "https://www.sport-express.ru/football/rfpl/news/silkin-nazval-dinamo-favoritom-matcha-so-spartakom-2483107/"
  ],
- "news_i": 1,
+ "news_i": 4,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1726,7 +1726,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-06T15:48:57.575675+03:00",
+ "news_next": "2026-12-06T15:55:06.684431+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3556,7 +3556,7 @@
   "quote_matches": 456
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-06T15:42:57.575675+03:00",
+  "last_poll": "2026-12-06T15:49:06.684431+03:00",
   "cursor": "667",
   "posts": [
    {
@@ -11952,7 +11952,7 @@
   },
   "football|SP1|401882781": {
    "reason": "edge_below_minimum",
-   "checked_at": "2026-12-06T12:39:19.855425+00:00",
+   "checked_at": "2026-12-06T12:49:28.717628+00:00",
    "kickoff": "2026-12-06T16:00:00+03:00",
    "sport": "football",
    "id": "401882781",
@@ -11967,7 +11967,7 @@
   },
   "football|SP2|401883302": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-06T12:39:20.710326+00:00",
+   "checked_at": "2026-12-06T12:49:29.556375+00:00",
    "kickoff": "2026-12-06T16:00:00+03:00",
    "sport": "football",
    "id": "401883302",
@@ -11982,7 +11982,7 @@
   },
   "football|T1|401888230": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-06T12:39:21.546174+00:00",
+   "checked_at": "2026-12-06T12:49:30.382606+00:00",
    "kickoff": "2026-12-06T16:00:00+03:00",
    "sport": "football",
    "id": "401888230",
@@ -11997,7 +11997,7 @@
   },
   "football|T1|401888233": {
    "reason": "edge_below_minimum",
-   "checked_at": "2026-12-06T12:39:22.376128+00:00",
+   "checked_at": "2026-12-06T12:49:31.230621+00:00",
    "kickoff": "2026-12-06T16:00:00+03:00",
    "sport": "football",
    "id": "401888233",
@@ -12012,7 +12012,7 @@
   },
   "football|G1|401896806": {
    "reason": "edge_below_minimum",
-   "checked_at": "2026-12-06T12:39:23.196475+00:00",
+   "checked_at": "2026-12-06T12:49:32.050515+00:00",
    "kickoff": "2026-12-06T16:00:00+03:00",
    "sport": "football",
    "id": "401896806",
@@ -12027,7 +12027,7 @@
   },
   "football|DNK|401874733": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-06T12:39:24.036185+00:00",
+   "checked_at": "2026-12-06T12:49:32.881123+00:00",
    "kickoff": "2026-12-06T16:00:00+03:00",
    "sport": "football",
    "id": "401874733",
@@ -12042,7 +12042,7 @@
   },
   "football|DNK|401874497": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-06T12:39:24.878064+00:00",
+   "checked_at": "2026-12-06T12:49:33.708149+00:00",
    "kickoff": "2026-12-06T16:00:00+03:00",
    "sport": "football",
    "id": "401874497",
@@ -102033,32 +102033,48 @@
   "usage_day": "2026-12-06",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 134,
-    "tokens": 122304,
-    "rate_limited": 42
+    "requests": 137,
+    "tokens": 123189,
+    "rate_limited": 44
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 105,
-    "tokens": 117645,
-    "rate_limited": 33
+    "requests": 107,
+    "tokens": 119205,
+    "rate_limited": 34
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 72,
+    "requests": 74,
     "tokens": 0,
-    "rate_limited": 72
+    "rate_limited": 74
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 76,
+    "requests": 78,
     "tokens": 51530,
-    "rate_limited": 61
+    "rate_limited": 63
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 110,
-    "tokens": 197923,
+    "requests": 113,
+    "tokens": 202535,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1560
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
    {
     "provider": "OPENROUTER_KEY",
     "model": "google/gemma-4-31b-it:free",
@@ -102073,16 +102089,43 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1776
+    "tokens": 830
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1945
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 885
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1837
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/v-matche-rodina-cska-vpervye-za-20-let-igroki-obeih-komand-sdelali-po-het-triku-v-chempionate-rossii-2482941/",
-    "at": "2026-12-05T20:33:28.717585+00:00",
-    "status": "photo_unavailable",
-    "title": "В матче «Родина» — ЦСКА впервые за 20 лет в чемпионате России игроки обеих команд сделали по хет-трику"
-   },
    {
     "id": "no-o-ne-obyasnil-pochemu-kluby-ukhodyat-iz-dota-2",
     "at": "2026-12-05T20:37:06.327965+00:00",
@@ -102619,14 +102662,17 @@
     "at": "2026-12-06T12:48:56.481281+00:00",
     "status": "no_valid_draft",
     "title": "«Факел» — «Ростов»: скорая выехала на поле после падения Бардачева, защитник воронежцев отказался от помощи медбригады"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/onugha-nazval-sumasshedshim-match-s-cska-alba-skazal-v-pereryve-chto-nichya-ne-nuzhna-2483103/",
+    "at": "2026-12-06T12:52:07.670637+00:00",
+    "status": "body_too_thin",
+    "title": "Онугха назвал сумасшедшим матч с ЦСКА: «Альба сказал в перерыве, что ничья не нужна»",
+    "review_reason": "Материал слишком сухой: нужны минимум 3 разных содержательных абзаца и 550 знаков. Используй детали и контекст исходников без выдумок и повторов.",
+    "scores": null
    }
   ],
   "deferred": {
-   "ada88ca430d6a1c10538": "2026-12-06T15:47:59.072425+03:00",
-   "bffba5e85e065eb91fce": "2026-12-06T15:47:59.072425+03:00",
-   "08310b111e3abf9dc579": "2026-12-06T15:47:59.072425+03:00",
-   "34719672efc91fd00543": "2026-12-06T15:47:59.072425+03:00",
-   "abd915c9314fec5429b3": "2026-12-06T15:47:59.072425+03:00",
    "0afb8963bd1252b4b718": "2026-12-06T15:50:57.402646+03:00",
    "bd8d9edd2543e8a6d983": "2026-12-06T15:50:57.402646+03:00",
    "30e7fc7eba405b705dfb": "2026-12-06T15:50:57.402646+03:00",
@@ -102642,7 +102688,13 @@
    "437e085b1260f143f1e8": "2026-12-06T16:02:57.575675+03:00",
    "2890cd55f9cb8bca3c8b": "2026-12-06T16:02:57.575675+03:00",
    "8211c8aed2a8b4dc4c32": "2026-12-06T16:02:57.575675+03:00",
-   "bce6eed4eeffe3e8d604": "2026-12-06T15:52:57.575675+03:00"
+   "bce6eed4eeffe3e8d604": "2026-12-06T15:52:57.575675+03:00",
+   "34719672efc91fd00543": "2026-12-06T16:09:06.684431+03:00",
+   "abd915c9314fec5429b3": "2026-12-06T16:09:06.684431+03:00",
+   "ada88ca430d6a1c10538": "2026-12-06T16:09:06.684431+03:00",
+   "bffba5e85e065eb91fce": "2026-12-06T16:09:06.684431+03:00",
+   "08310b111e3abf9dc579": "2026-12-06T16:09:06.684431+03:00",
+   "9ffab1b51930c08836eb": "2026-12-06T16:09:06.684431+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
