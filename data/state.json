@@ -509,7 +509,7 @@
   "https://www.sport-express.ru/basketball/nba/news/karri-priznalsya-chto-travma-zastavila-ego-zadumatsya-o-zavershenii-karery-2483096/",
   "https://www.sport-express.ru/basketball/vtb-league/news/zaycev-nikonov-sdelal-vse-pravilno-u-nego-bolshoe-buduschee-2483123/"
  ],
- "news_i": 1,
+ "news_i": 0,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1564,7 +1564,7 @@
  "value_day": "2026-12-06",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-06",
- "site_stamp": "1761|11410|2026-12-06 22|6|2ef17431decc6a4d",
+ "site_stamp": "1761|11412|2026-12-06 22|6|eea4860b43c18076",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1703,7 +1703,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-06T22:05:04.454110+03:00",
+ "news_next": "2026-12-06T22:11:50.885199+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -1736,7 +1736,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 11410,
+ "dz_last": 11412,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -2077,7 +2077,7 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 11410,
+ "vk_story_last": 11412,
  "vk_story_err": null,
  "push_weekly": "2026-49",
  "vk_story_at": 1796569905.1733565,
@@ -3453,15 +3453,15 @@
   "model": {
    "weight": 0.0,
    "status": "baseline_better",
-   "settled_matches": 377,
+   "settled_matches": 378,
    "required_matches": 100,
-   "trained_at": "2026-12-06T18:58:54.590326+00:00",
+   "trained_at": "2026-12-06T19:09:50.885199+00:00",
    "candidate_weight": 0.0,
    "train_matches": 294,
-   "validation_matches": 82,
+   "validation_matches": 83,
    "validation_from": "2026-12-03T00:00:00+00:00",
-   "validation_logloss": 3.0218415137436216,
-   "validation_baseline_logloss": 3.0218415137436216
+   "validation_logloss": 3.023439320040671,
+   "validation_baseline_logloss": 3.023439320040671
   },
   "sport_models": {
    "hockey": {
@@ -3535,7 +3535,7 @@
   "quote_matches": 467
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-06T22:03:04.454110+03:00",
+  "last_poll": "2026-12-06T22:09:50.885199+03:00",
   "cursor": "668",
   "posts": [
    {
@@ -4582,8 +4582,8 @@
    "401884710": "post",
    "401879789": "post",
    "401875006": "post",
-   "401874560": "in",
-   "401937455": "in",
+   "401874560": "post",
+   "401937455": "post",
    "401882782": "in",
    "401882292": "in",
    "401882290": "in",
@@ -4593,7 +4593,7 @@
    "401899510": "in",
    "401921358": "in",
    "401921359": "in",
-   "401913106": "pre",
+   "401913106": "in",
    "401874995": "pre",
    "401876383": "pre",
    "401882784": "pre",
@@ -12082,7 +12082,7 @@
   },
   "football|F1|401876383": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-06T18:59:41.372245+00:00",
+   "checked_at": "2026-12-06T19:10:12.515551+00:00",
    "kickoff": "2026-12-06T22:45:00+03:00",
    "sport": "football",
    "id": "401876383",
@@ -12112,15 +12112,16 @@
    "estimated": false
   },
   "football|SP2|401883097": {
-   "reason": "edge_below_minimum",
-   "checked_at": "2026-12-06T18:59:53.965230+00:00",
+   "reason": "published",
+   "checked_at": "2026-12-06T19:10:24.325249+00:00",
    "kickoff": "2026-12-06T23:00:00+03:00",
    "sport": "football",
    "id": "401883097",
    "home": "Жирона",
    "away": "Реал Вальядолид",
-   "priced_markets": 5,
    "market": "П1",
+   "strategy": "external_trial",
+   "source_count": 13,
    "probability": 0.5439,
    "odds": 1.68,
    "edge": -0.08625,
@@ -12128,7 +12129,7 @@
   },
   "hockey|NHL|401892871": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-06T19:00:01.228777+00:00",
+   "checked_at": "2026-12-06T19:10:25.882769+00:00",
    "kickoff": "2026-12-06T23:00:00+03:00",
    "sport": "hockey",
    "id": "401892871",
@@ -12136,9 +12137,9 @@
    "away": "Сан-Хосе",
    "priced_markets": 4,
    "market": "ИТ2 больше 2.5",
-   "probability": 0.6487,
-   "odds": 1.43,
-   "edge": -0.07236,
+   "probability": 0.6566,
+   "odds": 1.42,
+   "edge": -0.06763,
    "estimated": true
   }
  },
@@ -49773,6 +49774,148 @@
        "published_at": "2026-12-06T13:51:00+00:00",
        "observed_at": "2026-12-06T18:58:54.590326+00:00",
        "odds": 1.52,
+       "price_kind": "author_recorded"
+      }
+     ]
+    }
+   },
+   "football|SP2|401883097": {
+    "status": "open",
+    "id": "401883097",
+    "sport": "football",
+    "div": "SP2",
+    "kickoff": "2026-12-06T23:00:00+03:00",
+    "published_at": "2026-12-06T19:10:20.780678+00:00",
+    "msg_id": 11411,
+    "tip": {
+     "key": "H",
+     "label": "П1",
+     "p": 0.5439,
+     "odds": 1.68,
+     "est": false,
+     "stake": 0.5,
+     "strategy": "external_trial",
+     "selection_mode": "external_fallback",
+     "trial_expires_at": null,
+     "probability_origin": "baseline_model",
+     "model_edge": -0.08632,
+     "source_count": 13,
+     "source_refs": [
+      {
+       "author": "/predictors/leonid-zemliakov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/06-12-2026-girona-real-valladolid",
+       "published_at": "2026-12-04T21:27:00+00:00",
+       "observed_at": "2026-12-06T08:29:30.684351+00:00",
+       "odds": 1.67,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/giperion",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/06-12-2026-girona-real-valladolid",
+       "published_at": "2026-12-04T21:38:00+00:00",
+       "observed_at": "2026-12-06T08:29:30.684351+00:00",
+       "odds": 1.67,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/alex-bet-9",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/06-12-2026-girona-real-valladolid",
+       "published_at": "2026-12-05T15:49:00+00:00",
+       "observed_at": "2026-12-05T15:52:28.635541+00:00",
+       "odds": 1.67,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/andrei-sokolov-27",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/06-12-2026-girona-real-valladolid",
+       "published_at": "2026-12-05T21:17:00+00:00",
+       "observed_at": "2026-12-06T08:29:30.684351+00:00",
+       "odds": 1.67,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksandr-ocilov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/06-12-2026-girona-real-valladolid",
+       "published_at": "2026-12-05T22:16:00+00:00",
+       "observed_at": "2026-12-06T08:29:30.684351+00:00",
+       "odds": 1.67,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/kapral-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/06-12-2026-girona-real-valladolid",
+       "published_at": "2026-12-06T08:03:00+00:00",
+       "observed_at": "2026-12-06T08:29:30.684351+00:00",
+       "odds": 1.69,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/saska-isunka",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/06-12-2026-girona-real-valladolid",
+       "published_at": "2026-12-06T15:13:00+00:00",
+       "observed_at": "2026-12-06T15:19:37.216765+00:00",
+       "odds": 1.69,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/selivanov-dmitrii",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/06-12-2026-girona-real-valladolid",
+       "published_at": "2026-12-06T16:41:00+00:00",
+       "observed_at": "2026-12-06T16:50:35.557441+00:00",
+       "odds": 1.69,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/valeriy-andreyanov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/06-12-2026-girona-real-valladolid",
+       "published_at": "2026-12-06T16:44:00+00:00",
+       "observed_at": "2026-12-06T16:50:35.557441+00:00",
+       "odds": 1.69,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/olga-osipova",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/06-12-2026-girona-real-valladolid",
+       "published_at": "2026-12-06T18:03:00+00:00",
+       "observed_at": "2026-12-06T18:11:08.676297+00:00",
+       "odds": 1.69,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/an-leo",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/06-12-2026-girona-real-valladolid",
+       "published_at": "2026-12-06T18:15:00+00:00",
+       "observed_at": "2026-12-06T18:31:27.427136+00:00",
+       "odds": 1.69,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/sergei-kitaev-3-ak",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/06-12-2026-girona-real-valladolid",
+       "published_at": "2026-12-06T18:16:00+00:00",
+       "observed_at": "2026-12-06T18:31:27.427136+00:00",
+       "odds": 1.69,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/artur-sadykov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/06-12-2026-girona-real-valladolid",
+       "published_at": "2026-12-06T18:48:00+00:00",
+       "observed_at": "2026-12-06T18:58:54.590326+00:00",
+       "odds": 1.69,
        "price_kind": "author_recorded"
       }
      ]
@@ -104270,28 +104413,28 @@
   "usage_day": "2026-12-06",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 249,
-    "tokens": 178240,
-    "rate_limited": 118
+    "requests": 252,
+    "tokens": 179732,
+    "rate_limited": 120
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 213,
-    "tokens": 172176,
-    "rate_limited": 101
+    "requests": 218,
+    "tokens": 174675,
+    "rate_limited": 104
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 253,
+    "requests": 259,
     "tokens": 0,
-    "rate_limited": 253
+    "rate_limited": 259
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 257,
+    "requests": 263,
     "tokens": 51530,
-    "rate_limited": 242
+    "rate_limited": 248
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 400,
-    "tokens": 724539,
+    "requests": 411,
+    "tokens": 743569,
     "rate_limited": 0
    }
   },
@@ -104300,11 +104443,22 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1513
+    "tokens": 1492
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 931
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
     "status": 429
    },
    {
@@ -104321,36 +104475,10 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1084
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1757
+    "tokens": 1970
    }
   ],
   "checks": [
-   {
-    "id": "kyxsan-posle-vyleta-aurora-iz-meidzhora-my-mozhem-dobit-sya-bolshego-no-yetot",
-    "at": "2026-12-06T14:43:52.104074+00:00",
-    "status": "quality_threshold",
-    "title": "Kyxsan после вылета Aurora из мейджора: «Мы можем добиться большего. Но этот турнир был для нас не лучшим»",
-    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
-    "scores": null
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/fakel-rostov-napadayuschiy-rostovchan-olusegun-oformil-dubl-2483164/",
-    "at": "2026-12-06T14:55:09.124159+00:00",
-    "status": "photo_unavailable",
-    "title": "«Факел» — «Ростов»: нападающий ростовчан Олусегун оформил дубль с добивания после пенальти"
-   },
-   {
-    "id": "navi-proshli-v-plei-off-pgl-major-singapore-2026-posle-pobedy-nad-aurora-gaming",
-    "at": "2026-12-06T14:57:58.465208+00:00",
-    "status": "photo_unavailable",
-    "title": "NAVI прошли в плей-офф PGL Major Singapore 2026 после победы над Aurora Gaming"
-   },
    {
     "id": "https://www.sport-express.ru/football/rus_cup/news/arshavin-ob-otmene-penalti-v-matche-orenburg-spartak-kogda-slushal-mazhicha-u-menya-volosy-dybom-vstali-2483190/",
     "at": "2026-12-06T15:01:16.681322+00:00",
@@ -104870,17 +104998,29 @@
     "at": "2026-12-06T19:09:40.125047+00:00",
     "status": "photo_unavailable",
     "title": "«Динамо» повторило антирекорд чемпионата России по удалениям в четырех турах подряд"
+   },
+   {
+    "id": "smi-navi-i-legacy-natselilis-na-vykup-kontrakta-kibersport-smena-iz-brazilii",
+    "at": "2026-12-06T19:12:58.975102+00:00",
+    "status": "editor_rejected",
+    "title": "СМИ: NAVI и Legacy нацелились на выкуп контракта киберспортсмена из Бразилии",
+    "review_reason": "25 плюс 5 бонусов не равно 25 включая 5; до 25 не равно точная сумма",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/roberto-fernandes-o-shansah-dinamo-na-chempionstvo-nado-idti-shag-za-shagom-2483267/",
+    "at": "2026-12-06T19:17:15.229719+00:00",
+    "status": "photo_unavailable",
+    "title": "Роберто Фернандес — о шансах «Динамо» на чемпионство: «Надо идти шаг за шагом»"
+   },
+   {
+    "id": "chopper-o-navi-po-slukham-tam-budet-dve-zameny",
+    "at": "2026-12-06T19:18:35.664299+00:00",
+    "status": "photo_unavailable",
+    "title": "Chopper о NAVI: «По слухам, там будет две замены»"
    }
   ],
   "deferred": {
-   "7a0e12392ee437b4e2c2": "2026-12-06T22:04:11.232785+03:00",
-   "84826ad44fb1a425dc4e": "2026-12-06T22:04:11.232785+03:00",
-   "2f7c0d0bdc2fe220241d": "2026-12-06T22:04:11.232785+03:00",
-   "ebeb4823f01672bd0a6a": "2026-12-06T22:04:11.232785+03:00",
-   "dc9ef3dd73d7c4caf819": "2026-12-06T22:04:11.232785+03:00",
-   "c2526c2210f9ee4ecfaa": "2026-12-06T22:08:11.574149+03:00",
-   "f80b97e11ca0ff180195": "2026-12-06T22:08:11.574149+03:00",
-   "2da27e22d9eefdf152d7": "2026-12-06T22:08:11.574149+03:00",
    "aedf13e5614f63b3867e": "2026-12-06T22:18:54.590326+03:00",
    "d263e931015f5e678acc": "2026-12-06T22:18:54.590326+03:00",
    "5891f8e81cd41e9c6a40": "2026-12-06T22:18:54.590326+03:00",
@@ -104889,7 +105029,11 @@
    "de0c435ab8ec9597b377": "2026-12-06T22:18:54.590326+03:00",
    "59af05129b7ed7276b5c": "2026-12-06T22:23:04.454110+03:00",
    "acc7bc2bcb7c98a1c356": "2026-12-06T22:13:04.454110+03:00",
-   "59010b719f2c2cdb2088": "2026-12-06T22:23:04.454110+03:00"
+   "59010b719f2c2cdb2088": "2026-12-06T22:23:04.454110+03:00",
+   "2da27e22d9eefdf152d7": "2026-12-06T22:29:50.885199+03:00",
+   "ddf26a8c6d6d24caa514": "2026-12-06T22:29:50.885199+03:00",
+   "d8d10859cee0d527f463": "2026-12-06T22:29:50.885199+03:00",
+   "7a0e12392ee437b4e2c2": "2026-12-06T22:29:50.885199+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
