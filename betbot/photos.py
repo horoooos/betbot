@@ -100,6 +100,8 @@ def _commons_info(files: list[str], min_w: int = 600, min_h: int = 400) -> list[
                         "license_url": meta.get("LicenseUrl", {}).get("value", ""),
                         "license": _strip(meta.get("LicenseShortName", {}).get("value", "")),
                         "attribution_required": _strip(meta.get("AttributionRequired", {}).get("value", "")),
+                        "commons_rights": {key: _strip(meta.get(key, {}).get("value", "")) for key in
+                                           ("Copyrighted", "UsageTerms", "AttributionRequired", "Restrictions", "License")},
                         "source": "Wikimedia Commons"})
     return out
 
@@ -113,24 +115,28 @@ def sport_identity(description: str, sport: str) -> bool:
 
 def _wikidata_entity(q: str, sport: str) -> tuple[dict, str]:
     """Resolve a named entity to the requested sport before looking for a picture."""
-    found = _get(WD, action="wbsearchentities", format="json", search=q, language="ru", uselang="ru", limit=6)
-    ids = [x["id"] for x in found.get("search", [])]
-    if not ids:
-        found = _get(WD, action="wbsearchentities", format="json", search=q, language="en", limit=6)
-        ids = [x["id"] for x in found.get("search", [])]
-    if not ids:
-        return {}, ""
-    ents = _get(WD, action="wbgetentities", format="json", ids="|".join(ids), props="claims|descriptions|labels|aliases",
-                languages="ru|en").get("entities", {})
     words = [w.lower()[:5] for w in re.findall(r"\w{3,}", q)]
-    for eid in ids:   # по порядку релевантности поиска
-        e = ents.get(eid) or {}
-        desc = " ".join(d.get("value", "") for d in e.get("descriptions", {}).values()).lower()
-        label = " ".join([lb.get("value", "") for lb in e.get("labels", {}).values()]+[alias.get("value", "") for values in e.get("aliases",{}).values() for alias in values]).lower()
-        if not sport_identity(desc, sport) or not all(w in label for w in words):
-            continue
-        en = (e.get("labels", {}).get("en") or {}).get("value", "")
-        return {**e, "identity_id": eid, "identity_description": desc}, en
+    queries=[(q,"ru")]
+    if re.fullmatch(r"[А-ЯЁ][а-яё-]+ [А-ЯЁ][а-яё-]+",q):
+        first,last=q.split();queries.append((last+", "+first,"ru"))
+    queries.append((q,"en"))
+    seen=set()
+    for query,language in queries:
+        found=_get(WD,action="wbsearchentities",format="json",search=query,language=language,uselang="ru",limit=6)
+        ids=[x["id"] for x in found.get("search",[]) if x["id"] not in seen]
+        seen.update(ids)
+        if not ids:continue
+        ents=_get(WD,action="wbgetentities",format="json",ids="|".join(ids),props="claims|descriptions|labels|aliases",
+                  languages="ru|en|mul",languagefallback=1).get("entities",{})
+        for eid in ids:
+            e=ents.get(eid) or {}
+            desc=" ".join(d.get("value","") for d in e.get("descriptions",{}).values()).lower()
+            aliases=list(dict.fromkeys([lb.get("value","") for lb in e.get("labels",{}).values()]+
+                                      [a.get("value","") for values in e.get("aliases",{}).values() for a in values]))
+            label=" ".join(aliases).lower()
+            if not sport_identity(desc,sport) or not all(w in label for w in words):continue
+            en=next((e.get("labels",{}).get(lang,{}).get("value") for lang in ("en","mul") if e.get("labels",{}).get(lang,{}).get("value")),"")
+            return {**e,"identity_id":eid,"identity_description":desc,"identity_aliases":aliases},en
     return {}, ""
 
 
@@ -141,6 +147,7 @@ def _wikidata(q: str, sport: str) -> tuple[list[dict], str]:
     primary={c.get('mainsnak',{}).get('datavalue',{}).get('value','').replace('_',' ') for c in entity.get('claims',{}).get('P18',[])}
     is_person=any(c.get('mainsnak',{}).get('datavalue',{}).get('value',{}).get('id')=='Q5' for c in entity.get('claims',{}).get('P31',[]))
     return [{**p,"identity_id":entity["identity_id"],"identity_description":entity["identity_description"],"identity_sport":sport,
+             "identity_aliases":entity.get("identity_aliases",[]),
              "identity_kind":"person" if is_person else "organisation", "primary_portrait":p.get('title','').removeprefix('File:').replace('_',' ') in primary}
             for p in _commons_info(files,250,250)] if files else [],en
 

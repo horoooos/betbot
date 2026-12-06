@@ -961,7 +961,7 @@ def news_card(photo_url: str | None, title: str, tag: str, brand: str = "", spor
     left, top = (photo.width - W) // 2, int((photo.height - H) * 0.35)
     img = photo.crop((left, top, left + W, top + H))
     text_w = W - 140
-    if src.width < 900 or src.height > src.width * 1.05:
+    if src.width < 900 or src.height > src.width * 0.75:
         # маленькое или вертикальное фото (портрет игрока): не растягиваем на весь кадр — фото «карточкой» справа
         # поверх размытого фона из того же снимка; лицо не обрезается и не мылится
         img = img.filter(ImageFilter.GaussianBlur(28))
