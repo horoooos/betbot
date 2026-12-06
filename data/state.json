@@ -1712,7 +1712,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-06T10:51:13.078078+03:00",
+ "news_next": "2026-12-06T10:53:13.193268+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3540,7 +3540,7 @@
   "quote_matches": 450
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-06T10:49:13.717506+03:00",
+  "last_poll": "2026-12-06T10:51:13.193268+03:00",
   "cursor": "666",
   "posts": [
    {
@@ -101227,13 +101227,13 @@
   "usage_day": "2026-12-06",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 32,
-    "tokens": 15281,
-    "rate_limited": 21
+    "requests": 36,
+    "tokens": 19934,
+    "rate_limited": 22
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 31,
-    "tokens": 16170,
+    "requests": 34,
+    "tokens": 21810,
     "rate_limited": 19
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -101254,59 +101254,48 @@
   },
   "last_ai_events": [
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1814
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 930
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 2079
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1909
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
     "status": 429
    },
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 2153
+    "tokens": 1057
    },
    {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1427
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2134
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 3120
+    "tokens": 2504
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/sportivnyy-direktor-fakela-pimenov-ob-otpuske-nikto-ne-dumaet-zhdem-pobedy-v-matche-s-rostovom-2482807/",
-    "at": "2026-12-05T15:19:07.244012+00:00",
-    "status": "editor_rejected",
-    "title": "Спортивный директор «Факела» Пименов: «Об отпуске никто не думает, ждем победы в матче с «Ростовом»",
-    "review_reason": "В абзаце 0 числа 14:30 не подтверждены, абзаце 1 числа 14:30 не подтверждены, абзаце 2 числа 14:30 не подтверждены",
-    "scores": null
-   },
    {
     "id": "team-falcons-pokinula-pgl-major-singapore-2026-posle-porazheniya-ot-aurora",
     "at": "2026-12-05T15:19:57.283378+00:00",
@@ -101844,15 +101833,17 @@
     "title": "Грушевский о разгромном поражении ЦСКА: «Ничего не осталось от той команды, которая вызывала симпатии»",
     "review_reason": "Исправь замечания: not_long_copy, quotes_exact. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/orlov-prizval-krupno-oshtrafovat-glushenkova-za-udalenie-v-matche-s-baltikoy-chtoby-so-strahom-vyhodil-na-pole-2483081/",
+    "at": "2026-12-06T07:51:58.934654+00:00",
+    "status": "editor_rejected",
+    "title": "Орлов призвал крупно оштрафовать Глушенкова за удаление в матче с «Балтикой»: «Чтобы со страхом выходил на поле»",
+    "review_reason": "Утверждения о том, что инцидент произошёл в матче 17‑го тура РПЛ, не подтверждены ни одним из предоставленных фрагментов. Без подтверждающего evidence статья не может быть одобрена.",
+    "scores": null
    }
   ],
   "deferred": {
-   "ada88ca430d6a1c10538": "2026-12-06T10:47:13.857892+03:00",
-   "dc482db6eb42fc9172fc": "2026-12-06T10:47:13.857892+03:00",
-   "591c4dd7ca4f346a1d23": "2026-12-06T10:47:13.857892+03:00",
-   "4dcb98ffd80afd88d848": "2026-12-06T10:47:13.857892+03:00",
-   "0ee9f8b1c9cad4e4d5f5": "2026-12-06T10:47:13.857892+03:00",
-   "c11455180663adca84d5": "2026-12-06T10:47:13.857892+03:00",
    "7547ccc271f791f49482": "2026-12-06T10:51:13.711767+03:00",
    "7d36fb69a64f97962975": "2026-12-06T10:51:13.711767+03:00",
    "e78b5be7ff1a1bfb3f56": "2026-12-06T10:51:13.711767+03:00",
@@ -101869,7 +101860,13 @@
    "876fa7b91aa93c7a3173": "2026-12-06T11:03:13.030580+03:00",
    "a8afd5a46af080dcc2cf": "2026-12-06T11:03:13.030580+03:00",
    "7a441bda142c1c0159ab": "2026-12-06T11:03:13.030580+03:00",
-   "048ce9534a33a45378da": "2026-12-06T11:05:13.078078+03:00"
+   "048ce9534a33a45378da": "2026-12-06T11:05:13.078078+03:00",
+   "ada88ca430d6a1c10538": "2026-12-06T11:11:13.193268+03:00",
+   "c2c8f8684c6322a45e0e": "2026-12-06T11:11:13.193268+03:00",
+   "591c4dd7ca4f346a1d23": "2026-12-06T11:11:13.193268+03:00",
+   "dc482db6eb42fc9172fc": "2026-12-06T11:11:13.193268+03:00",
+   "4dcb98ffd80afd88d848": "2026-12-06T11:11:13.193268+03:00",
+   "0ee9f8b1c9cad4e4d5f5": "2026-12-06T11:11:13.193268+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
