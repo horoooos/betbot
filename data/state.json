@@ -509,7 +509,7 @@
   "https://www.sport-express.ru/basketball/nba/news/karri-priznalsya-chto-travma-zastavila-ego-zadumatsya-o-zavershenii-karery-2483096/",
   "https://www.sport-express.ru/basketball/vtb-league/news/zaycev-nikonov-sdelal-vse-pravilno-u-nego-bolshoe-buduschee-2483123/"
  ],
- "news_i": 1,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1713,7 +1713,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-06T19:05:54.352547+03:00",
+ "news_next": "2026-12-06T19:11:52.948362+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3523,11 +3523,11 @@
    }
   },
   "source": {
-   "last_success": "2026-12-06T15:45:49.446990+00:00",
-   "parsed": 338,
-   "added": 77,
-   "discovered_matches": 38,
-   "pages": 17,
+   "last_success": "2026-12-06T16:09:52.948362+00:00",
+   "parsed": 340,
+   "added": 98,
+   "discovered_matches": 33,
+   "pages": 16,
    "errors": [],
    "parsed_by_sport": {
     "soccer": 50,
@@ -3539,13 +3539,13 @@
    }
   },
   "error": null,
-  "tips": 35641,
+  "tips": 35674,
   "snapshots": 859,
-  "unmapped_markets": 52619,
-  "quote_matches": 461
+  "unmapped_markets": 52684,
+  "quote_matches": 462
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-06T19:03:54.352547+03:00",
+  "last_poll": "2026-12-06T19:09:52.948362+03:00",
   "cursor": "668",
   "posts": [
    {
@@ -103351,32 +103351,42 @@
   "usage_day": "2026-12-06",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 192,
+    "requests": 193,
     "tokens": 152535,
-    "rate_limited": 78
+    "rate_limited": 79
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 159,
+    "requests": 160,
     "tokens": 146971,
-    "rate_limited": 64
+    "rate_limited": 65
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 157,
+    "requests": 159,
     "tokens": 0,
-    "rate_limited": 157
+    "rate_limited": 159
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 161,
+    "requests": 163,
     "tokens": 51530,
-    "rate_limited": 146
+    "rate_limited": 148
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 239,
-    "tokens": 437721,
+    "requests": 242,
+    "tokens": 443741,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
    {
     "provider": "OPENROUTER_KEY",
     "model": "google/gemma-4-31b-it:free",
@@ -103391,22 +103401,32 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2502
+    "tokens": 2329
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 625
+    "tokens": 984
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2707
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/onugha-rodina-pri-albe-stala-disciplinirovana-2483108/",
-    "at": "2026-12-06T09:18:25.513528+00:00",
-    "status": "photo_unavailable",
-    "title": "Онугха: «Родина» при Альбе стала дисциплинирована»"
-   },
    {
     "id": "https://www.sport-express.ru/hockey/nhl/news/napadayuschiy-reyndzhers-dorofeev-vybyl-na-neskolko-nedel-iz-za-travmy-2483031/",
     "at": "2026-12-06T09:19:00.378844+00:00",
@@ -103948,13 +103968,15 @@
     "at": "2026-12-06T16:09:37.497139+00:00",
     "status": "copyeditor_unavailable",
     "title": "«Факел» — «Ростов»: нападающий ростовчан Олусегун оформил дубль с добивания после пенальти"
+   },
+   {
+    "id": "donk-o-prokhode-v-plei-off-meidzhora-so-schetom-3-2-ya-by-ne-skazal-chto-u-nas",
+    "at": "2026-12-06T16:12:42.311594+00:00",
+    "status": "photo_unavailable",
+    "title": "Donk о проходе в плей-офф мейджора со счетом 3:2: «Я бы не сказал, что у нас проблемы с менталкой. Мы просто плохо играем, вот и все»"
    }
   ],
   "deferred": {
-   "5e74fd61f556c0eac114": "2026-12-06T19:05:49.446990+03:00",
-   "2f7c0d0bdc2fe220241d": "2026-12-06T19:05:49.446990+03:00",
-   "ebeb4823f01672bd0a6a": "2026-12-06T19:05:49.446990+03:00",
-   "dc9ef3dd73d7c4caf819": "2026-12-06T19:05:49.446990+03:00",
    "b29a37562f314aae07ff": "2026-12-06T19:12:45.514141+03:00",
    "c2526c2210f9ee4ecfaa": "2026-12-06T19:12:45.514141+03:00",
    "89e6cb91467b70785a73": "2026-12-06T19:21:34.125196+03:00",
@@ -103968,7 +103990,13 @@
    "342ca549ba8759b0f09b": "2026-12-06T19:23:54.352547+03:00",
    "571a83064d4d0f9a0432": "2026-12-06T19:23:54.352547+03:00",
    "8211c8aed2a8b4dc4c32": "2026-12-06T19:23:54.352547+03:00",
-   "2143012e03f06e58c735": "2026-12-06T19:13:54.352547+03:00"
+   "2143012e03f06e58c735": "2026-12-06T19:13:54.352547+03:00",
+   "d517c9ddbb4821e23855": "2026-12-06T19:29:52.948362+03:00",
+   "112546f3f858afb7a12f": "2026-12-06T19:29:52.948362+03:00",
+   "7ba79425fc2cf09c5b94": "2026-12-06T19:29:52.948362+03:00",
+   "d998071d26d54f6bafc7": "2026-12-06T19:29:52.948362+03:00",
+   "e9ef5efc2926377b5779": "2026-12-06T19:29:52.948362+03:00",
+   "abd915c9314fec5429b3": "2026-12-06T19:29:52.948362+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
