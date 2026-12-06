@@ -37587,15 +37587,440 @@
   "sport": "football",
   "div": "USA",
   "reason": "no_qualified_real_market",
-  "retry_at": 1796596765.141802
+  "retry_at": 1796597365.357769
  },
  "401937613": {
-  "status": "waiting_data",
-  "kickoff": "2026-12-07T02:30:00+03:00",
-  "sport": "football",
+  "id": "401937613",
   "div": "COL",
-  "reason": "no_qualified_real_market",
-  "retry_at": 1796596765.141802
+  "slug": "col.1",
+  "kickoff": "2026-12-07T02:30:00+03:00",
+  "state": "pre",
+  "completed": false,
+  "status": "reviewed",
+  "detail": "Scheduled",
+  "home": {
+   "id": "2690",
+   "name": "Independiente Medellín",
+   "short": "Ind. Medellín",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2690.png",
+   "color": "d70000",
+   "alt": "000000",
+   "form": "LWLWW",
+   "score": "0",
+   "ru": "Индепендьенте Медельин"
+  },
+  "away": {
+   "id": "5264",
+   "name": "Atlético Nacional",
+   "short": "Atl. Nacional",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5264.png",
+   "color": "06933c",
+   "alt": "000000",
+   "form": "DDWDD",
+   "score": "0",
+   "ru": "Атлетико Насьональ"
+  },
+  "odds": {
+   "H": 3.65,
+   "D": 3.35,
+   "A": 1.952,
+   "line": 2.5,
+   "over": 1.909,
+   "under": 1.833,
+   "spread_h": [
+    0.5,
+    1.8
+   ],
+   "spread_a": [
+    -0.5,
+    1.909
+   ]
+  },
+  "venue": "Atanasio Girardot",
+  "clock": "0'",
+  "goals": [],
+  "open": {
+   "A": 0.4731
+  },
+  "top": false,
+  "lam": [
+   1.0776364670872147,
+   1.552020894060463
+  ],
+  "probs": {
+   "H": 0.2540385550450187,
+   "D": 0.2728342075258432,
+   "A": 0.47312723742913837,
+   "1X": 0.5268727625708618,
+   "12": 0.727165792474157,
+   "X2": 0.7459614449549814,
+   "BTTS_Y": 0.5295319476381526,
+   "BTTS_N": 0.4704680523618475,
+   "O15": 0.7479375097900008,
+   "U15": 0.25206249020999927,
+   "O25": 0.4889896056770016,
+   "U25": 0.5110103943229984,
+   "O35": 0.2704647189646773,
+   "U35": 0.729535281035323,
+   "H_O05": 0.6596008726124564,
+   "H_O15": 0.29277435957497305,
+   "A_O05": 0.7881803615071759,
+   "A_O15": 0.4594318567939784,
+   "H-1.5": 0.10014627396922975,
+   "A+1.5": 0.8998537260307704,
+   "A-1.5": 0.24724340393546523,
+   "H+1.5": 0.7527565960645349,
+   "H-2.5": 0.02947497308914659,
+   "A-2.5": 0.10065701241065089,
+   "H+2.5": 0.8993429875893492,
+   "A+2.5": 0.9705250269108537,
+   "O45": 0.12680332473042047,
+   "U45": 0.8731966752695796,
+   "H_O25": 0.09512154580315504,
+   "A_O25": 0.20431958269096975,
+   "H&O15": 0.18598498907585384,
+   "A&O15": 0.3708690267068245,
+   "H&BTTS": 0.12396963007071493,
+   "A&BTTS": 0.2144788235601152,
+   "1X&U35": 0.4019292997330914,
+   "X2&U35": 0.5395978558829992,
+   "BTTS&O25": 0.39929078657590544,
+   "HT_H": 0.2142401079015272,
+   "HT_D": 0.435690733004995,
+   "HT_A": 0.35006915909347774,
+   "HT_O05": 0.6854498148058923,
+   "HT_U05": 0.31455018519410777,
+   "HT_O15": 0.3396430186094168,
+   "HT_U15": 0.6603569813905834
+  },
+  "scores": [
+   [
+    "1:1",
+    0.13024116106224715
+   ],
+   [
+    "0:1",
+    0.10225821072231386
+   ],
+   [
+    "1:2",
+    0.09358194594226926
+   ]
+  ],
+  "main": {
+   "key": "A",
+   "label": "П2",
+   "p": 0.4731,
+   "odds": 1.95,
+   "est": false,
+   "stake": 0.5,
+   "strategy": "external_trial",
+   "selection_mode": "external_fallback",
+   "trial_expires_at": null,
+   "probability_origin": "baseline_model",
+   "model_edge": -0.0774,
+   "source_count": 3,
+   "source_refs": [
+    {
+     "author": "/predictors/emrax-xo",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/07-12-2026-independiente-medellin-atletico-nacional-medellin",
+     "published_at": "2026-12-06T21:27:00+00:00",
+     "observed_at": "2026-12-06T21:31:32.144282+00:00",
+     "odds": 1.96,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/its-simple",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/07-12-2026-independiente-medellin-atletico-nacional-medellin",
+     "published_at": "2026-12-06T22:17:00+00:00",
+     "observed_at": "2026-12-06T22:37:25.444117+00:00",
+     "odds": 1.96,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/krasava-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/07-12-2026-independiente-medellin-atletico-nacional-medellin",
+     "published_at": "2026-12-06T22:27:00+00:00",
+     "observed_at": "2026-12-06T22:37:25.444117+00:00",
+     "odds": 1.96,
+     "price_kind": "author_recorded"
+    }
+   ]
+  },
+  "bold": {},
+  "value": null,
+  "odds_src": "DraftKings",
+  "model_w": 0.0,
+  "learned_n": 1765,
+  "stavka_signal": {
+   "status": "baseline_better",
+   "weight": 0.0,
+   "authors": 4,
+   "votes": {
+    "H": 0.9874752127133929,
+    "A": 2.936242862590098
+   },
+   "source": "https://stavka.tv",
+   "snapshot": "COL|401937613"
+  },
+  "research": {
+   "articles": [],
+   "dossier": {
+    "observed_at": "2026-12-06T22:37:51.818567+00:00",
+    "kickoff": "2026-12-06T23:30:00+00:00",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/col.1/summary?event=401937613",
+    "status": "available",
+    "facts": {
+     "table": {
+      "5264": {
+       "rank": "1",
+       "gp": "4",
+       "w": "1",
+       "d": "3",
+       "l": "0",
+       "gd": "+2",
+       "pts": "6",
+       "of": 4,
+       "raw": {
+        "GP": "4",
+        "L": "0",
+        "GD": "+2",
+        "P": "6",
+        "D": "3",
+        "W": "1",
+        "R": "1",
+        "Total": "1-3-0"
+       },
+       "group": "Colombian Primera A Standings"
+      },
+      "2690": {
+       "rank": "2",
+       "gp": "4",
+       "w": "2",
+       "d": "0",
+       "l": "2",
+       "gd": "-1",
+       "pts": "6",
+       "of": 4,
+       "raw": {
+        "GP": "4",
+        "L": "2",
+        "GD": "-1",
+        "P": "6",
+        "D": "0",
+        "W": "2",
+        "R": "2",
+        "Total": "2-0-2"
+       },
+       "group": "Colombian Primera A Standings"
+      },
+      "5488": {
+       "rank": "3",
+       "gp": "4",
+       "w": "1",
+       "d": "2",
+       "l": "1",
+       "gd": "+2",
+       "pts": "5",
+       "of": 4,
+       "raw": {
+        "GP": "4",
+        "L": "1",
+        "GD": "+2",
+        "P": "5",
+        "D": "2",
+        "W": "1",
+        "R": "3",
+        "Total": "1-2-1"
+       },
+       "group": "Colombian Primera A Standings"
+      },
+      "2919": {
+       "rank": "4",
+       "gp": "4",
+       "w": "1",
+       "d": "1",
+       "l": "2",
+       "gd": "-3",
+       "pts": "4",
+       "of": 4,
+       "raw": {
+        "GP": "4",
+        "L": "2",
+        "GD": "-3",
+        "P": "4",
+        "D": "1",
+        "W": "1",
+        "R": "4",
+        "Total": "1-1-2"
+       },
+       "group": "Colombian Primera A Standings"
+      }
+     },
+     "last5": {
+      "2690": [
+       {
+        "res": "W",
+        "gf": 1,
+        "ga": 0,
+        "opp": "Águilas Doradas",
+        "home": false,
+        "date": "2026-11-14"
+       },
+       {
+        "res": "W",
+        "gf": 1,
+        "ga": 0,
+        "opp": "Independiente Santa Fe",
+        "home": true,
+        "date": "2026-11-20"
+       },
+       {
+        "res": "L",
+        "gf": 1,
+        "ga": 3,
+        "opp": "Atlético Nacional",
+        "home": false,
+        "date": "2026-11-26"
+       },
+       {
+        "res": "W",
+        "gf": 1,
+        "ga": 0,
+        "opp": "Once Caldas",
+        "home": true,
+        "date": "2026-11-29"
+       },
+       {
+        "res": "L",
+        "gf": 1,
+        "ga": 2,
+        "opp": "Once Caldas",
+        "home": false,
+        "date": "2026-12-02"
+       }
+      ],
+      "5264": [
+       {
+        "res": "D",
+        "gf": 2,
+        "ga": 2,
+        "opp": "Once Caldas",
+        "home": true,
+        "date": "2026-11-17"
+       },
+       {
+        "res": "D",
+        "gf": 0,
+        "ga": 0,
+        "opp": "Once Caldas",
+        "home": false,
+        "date": "2026-11-22"
+       },
+       {
+        "res": "W",
+        "gf": 3,
+        "ga": 1,
+        "opp": "Independiente Medellín",
+        "home": true,
+        "date": "2026-11-26"
+       },
+       {
+        "res": "D",
+        "gf": 1,
+        "ga": 1,
+        "opp": "Independiente Santa Fe",
+        "home": false,
+        "date": "2026-11-29"
+       },
+       {
+        "res": "D",
+        "gf": 1,
+        "ga": 1,
+        "opp": "Independiente Santa Fe",
+        "home": true,
+        "date": "2026-12-03"
+       }
+      ]
+     },
+     "h2h": [
+      {
+       "date": "2026-11-26",
+       "home_id": "5264",
+       "hs": "3",
+       "as": "1"
+      },
+      {
+       "date": "2026-10-25",
+       "home_id": "5264",
+       "hs": "2",
+       "as": "1"
+      },
+      {
+       "date": "2026-10-15",
+       "home_id": "5264",
+       "hs": "3",
+       "as": "2"
+      },
+      {
+       "date": "2026-04-12",
+       "home_id": "2690",
+       "hs": "2",
+       "as": "3"
+      },
+      {
+       "date": "2025-12-18",
+       "home_id": "2690",
+       "hs": "0",
+       "as": "1"
+      }
+     ],
+     "leaders": {
+      "2690": [
+       [
+        "Goals",
+        "John Montaño",
+        "Matches: 40, Goals: 8"
+       ],
+       [
+        "Assists",
+        "Frank Fabra",
+        "Matches: 27, Assists: 5"
+       ],
+       [
+        "Total Shots",
+        "John Montaño",
+        "66"
+       ]
+      ],
+      "5264": [
+       [
+        "Goals",
+        "Alfredo Morelos",
+        "Matches: 38, Goals: 19"
+       ],
+       [
+        "Assists",
+        "Juan Manuel Rengifo",
+        "Matches: 40, Assists: 9"
+       ],
+       [
+        "Total Shots",
+        "Alfredo Morelos",
+        "100"
+       ]
+      ]
+     },
+     "venue": "Atanasio Girardot",
+     "city": "Medellin"
+    }
+   }
+  },
+  "msg_id": 11453,
+  "btn": 2
  },
  "401937614": {
   "status": "waiting_data",
@@ -37603,6 +38028,6 @@
   "sport": "football",
   "div": "COL",
   "reason": "no_qualified_real_market",
-  "retry_at": 1796596765.141802
+  "retry_at": 1796597365.357769
  }
 }
