@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/silkin-nazval-dinamo-favoritom-matcha-so-spartakom-2483107/",
   "https://www.sport-express.ru/basketball/nba/news/karri-priznalsya-chto-travma-zastavila-ego-zadumatsya-o-zavershenii-karery-2483096/"
  ],
- "news_i": 0,
+ "news_i": 4,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1563,7 +1563,7 @@
  "value_day": "2026-12-06",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-06",
- "site_stamp": "1753|11348|2026-12-06 18|6|a6835662fe65edaa",
+ "site_stamp": "1753|11351|2026-12-06 18|6|a6835662fe65edaa",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1712,7 +1712,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-06T18:04:30.349327+03:00",
+ "news_next": "2026-12-06T18:12:37.842778+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -1745,7 +1745,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 11348,
+ "dz_last": 11351,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -2086,14 +2086,14 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 11331,
- "vk_story_err": "VK stories: сервер не вернул upload_result",
+ "vk_story_last": 11332,
+ "vk_story_err": null,
  "push_weekly": "2026-49",
- "vk_story_at": 1796548825.7826242,
- "vk_story_url": "https://vk.com/story-228963529_456239296",
+ "vk_story_at": 1796569905.1733565,
+ "vk_story_url": "https://vk.com/story-228963529_456239297",
  "vk_story_day": {
   "date": "2026-12-06",
-  "count": 1
+  "count": 2
  },
  "vk_legacy_pending": [
   {
@@ -3539,12 +3539,12 @@
   },
   "error": null,
   "tips": 35573,
-  "snapshots": 851,
+  "snapshots": 852,
   "unmapped_markets": 52520,
   "quote_matches": 461
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-06T18:02:30.349327+03:00",
+  "last_poll": "2026-12-06T18:10:37.842778+03:00",
   "cursor": "668",
   "posts": [
    {
@@ -4573,7 +4573,7 @@
    "401874733": "post",
    "401874497": "post",
    "401875528": "in",
-   "401875525": "post",
+   "401875525": "in",
    "401881734": "in",
    "401881733": "in",
    "401843501": "in",
@@ -103007,37 +103007,53 @@
   "usage_day": "2026-12-06",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 172,
-    "tokens": 142556,
-    "rate_limited": 66
+    "requests": 175,
+    "tokens": 143963,
+    "rate_limited": 68
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 141,
-    "tokens": 137779,
-    "rate_limited": 54
+    "requests": 143,
+    "tokens": 138636,
+    "rate_limited": 55
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 125,
+    "requests": 130,
     "tokens": 0,
-    "rate_limited": 125
+    "rate_limited": 130
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 129,
+    "requests": 134,
     "tokens": 51530,
-    "rate_limited": 114
+    "rate_limited": 119
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 185,
-    "tokens": 334778,
+    "requests": 194,
+    "tokens": 350316,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2211
+    "tokens": 1911
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1219
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -103053,7 +103069,7 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2001
+    "tokens": 1708
    },
    {
     "provider": "GROQ_KEY",
@@ -103061,59 +103077,13 @@
     "status": 429
    },
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2203
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2227
+    "tokens": 2192
    }
   ],
   "checks": [
-   {
-    "id": "team-spirit-proigrala-lgd-gaming-na-dreamleague-season-30",
-    "at": "2026-12-05T22:32:38.732476+00:00",
-    "status": "no_valid_draft",
-    "title": "Team Spirit проиграла LGD Gaming на DreamLeague Season 30"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/v-matche-rodina-cska-vpervye-za-20-let-igroki-obeih-komand-sdelali-po-het-triku-v-chempionate-rossii-2482941/",
-    "at": "2026-12-05T22:37:00.968365+00:00",
-    "status": "quality_threshold",
-    "title": "В матче «Родина» — ЦСКА впервые за 20 лет в чемпионате России игроки обеих команд сделали по хет-трику",
-    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
-    "scores": null
-   },
-   {
-    "id": "no-o-ne-vernut-sistemu-s-tremya-meidzhorami-i-the-international-luchsheye-chto",
-    "at": "2026-12-05T22:42:50.359227+00:00",
-    "status": "photo_unavailable",
-    "title": "No[o]ne: «Вернуть систему с тремя мейджорами и The International — лучшее, что было бы с Dota 2»"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/sobolev-obognal-panova-i-vyshel-na-16-e-mesto-sredi-luchshih-bombardirov-zenita-v-chempionatah-rossii-2482961/",
     "at": "2026-12-05T22:46:45.450655+00:00",
@@ -103639,6 +103609,28 @@
     "title": "Эйс от donk в матче против MOUZ в матче на вылет из PGL Major Singapore 2026",
     "review_reason": "Исправь замечания: not_long_copy, complete_sentences. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/spartak-dinamo-komandy-ne-zabili-golov-v-pervom-tayme-2483222/",
+    "at": "2026-12-06T15:13:12.329824+00:00",
+    "status": "photo_unavailable",
+    "title": "«Спартак» — «Динамо»: команды не забили голов в первом тайме"
+   },
+   {
+    "id": "setka-plei-off-pgl-major-singapore-2026",
+    "at": "2026-12-06T15:16:10.478598+00:00",
+    "status": "quality_threshold",
+    "title": "Сетка плей-офф PGL Major Singapore 2026",
+    "review_reason": "Исправь замечания: complete_sentences. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/spartak-dinamo-belo-golubye-zamenili-vratarya-luneva-2483221/",
+    "at": "2026-12-06T15:19:14.051037+00:00",
+    "status": "unsupported_name",
+    "title": "«Спартак» — «Динамо»: бело-голубые заменили вратаря Лунева",
+    "review_reason": "",
+    "scores": null
    }
   ],
   "deferred": {
@@ -103650,13 +103642,17 @@
    "30e7fc7eba405b705dfb": "2026-12-06T18:12:03.126791+03:00",
    "8211c8aed2a8b4dc4c32": "2026-12-06T18:15:23.921995+03:00",
    "03b46ef0c5173ff8ac2b": "2026-12-06T18:15:23.921995+03:00",
-   "33d5b146f4129fa5537d": "2026-12-06T18:05:23.921995+03:00",
    "b29a37562f314aae07ff": "2026-12-06T18:22:30.349327+03:00",
    "2890cd55f9cb8bca3c8b": "2026-12-06T18:22:30.349327+03:00",
    "342ca549ba8759b0f09b": "2026-12-06T18:22:30.349327+03:00",
    "571a83064d4d0f9a0432": "2026-12-06T18:22:30.349327+03:00",
    "012b4189dfbb10055752": "2026-12-06T18:22:30.349327+03:00",
-   "8e9b623fc9fd48dc8eb7": "2026-12-06T18:22:30.349327+03:00"
+   "8e9b623fc9fd48dc8eb7": "2026-12-06T18:22:30.349327+03:00",
+   "abb22516cb6ae45391e1": "2026-12-06T18:30:37.842778+03:00",
+   "e6abf877272efeb48330": "2026-12-06T18:30:37.842778+03:00",
+   "3d9973c6ac55685ae416": "2026-12-06T18:30:37.842778+03:00",
+   "cd7319115576efcd68cd": "2026-12-06T18:30:37.842778+03:00",
+   "d0369ea3f986b1d1909c": "2026-12-06T18:30:37.842778+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
@@ -103743,6 +103739,5 @@
   "home": "Тоттенхэм",
   "away": "Арсенал",
   "kickoff": "2026-12-06T19:30:00+03:00"
- },
- "vk_story_retry_at": 1796569506.4193892
+ }
 }
