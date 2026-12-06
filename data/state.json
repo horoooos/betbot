@@ -509,7 +509,7 @@
   "https://www.sport-express.ru/basketball/nba/news/karri-priznalsya-chto-travma-zastavila-ego-zadumatsya-o-zavershenii-karery-2483096/",
   "https://www.sport-express.ru/basketball/vtb-league/news/zaycev-nikonov-sdelal-vse-pravilno-u-nego-bolshoe-buduschee-2483123/"
  ],
- "news_i": 3,
+ "news_i": 2,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1703,7 +1703,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-06T20:28:01.788839+03:00",
+ "news_next": "2026-12-06T20:34:54.769520+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3535,7 +3535,7 @@
   "quote_matches": 463
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-06T20:26:01.788839+03:00",
+  "last_poll": "2026-12-06T20:32:54.769520+03:00",
   "cursor": "668",
   "posts": [
    {
@@ -4581,9 +4581,9 @@
    "401882785": "post",
    "401883099": "post",
    "401933794": "in",
-   "401885383": "in",
-   "401885378": "in",
-   "401896716": "in",
+   "401885383": "post",
+   "401885378": "post",
+   "401896716": "post",
    "401888366": "in",
    "401896805": "in",
    "401881737": "in",
@@ -4599,9 +4599,9 @@
    "401874560": "in",
    "401937455": "in",
    "401882782": "pre",
-   "401882292": "pre",
-   "401882290": "pre",
-   "401896714": "pre",
+   "401882292": "in",
+   "401882290": "in",
+   "401896714": "in",
    "401885381": "pre",
    "401843505": "pre",
    "401899510": "pre",
@@ -4661,15 +4661,6 @@
   }
  },
  "forecast_decisions": {
-  "tennis|WTA|186898": {
-   "reason": "insufficient_history_or_odds",
-   "checked_at": "2026-12-01T14:52:45.460451+00:00",
-   "kickoff": "2026-12-01T18:00:00+03:00",
-   "sport": "tennis",
-   "id": "186898",
-   "home": "Ипек Оз",
-   "away": "Бианка Жоли Фернандез"
-  },
   "tennis|WTA|186902": {
    "reason": "no_qualified_real_market",
    "checked_at": "2026-12-01T14:52:45.966899+00:00",
@@ -12059,7 +12050,7 @@
   },
   "football|P1|401885381": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-06T17:18:09.908662+00:00",
+   "checked_at": "2026-12-06T17:33:14.257971+00:00",
    "kickoff": "2026-12-06T21:00:00+03:00",
    "sport": "football",
    "id": "401885381",
@@ -12089,7 +12080,7 @@
   },
   "esports|DOTA|1847922": {
    "reason": "no_real_odds",
-   "checked_at": "2026-12-06T17:18:16.744370+00:00",
+   "checked_at": "2026-12-06T17:33:18.934429+00:00",
    "kickoff": "2026-12-06T21:00:00+03:00",
    "sport": "esports",
    "id": "1847922",
@@ -12104,7 +12095,7 @@
   },
   "esports|DOTA|1847921": {
    "reason": "no_real_odds",
-   "checked_at": "2026-12-06T17:18:19.127982+00:00",
+   "checked_at": "2026-12-06T17:33:21.318676+00:00",
    "kickoff": "2026-12-06T21:00:00+03:00",
    "sport": "esports",
    "id": "1847921",
@@ -12119,7 +12110,7 @@
   },
   "esports|DOTA|1847920": {
    "reason": "no_real_odds",
-   "checked_at": "2026-12-06T17:18:22.449736+00:00",
+   "checked_at": "2026-12-06T17:33:24.446850+00:00",
    "kickoff": "2026-12-06T21:00:00+03:00",
    "sport": "esports",
    "id": "1847920",
@@ -12134,7 +12125,7 @@
   },
   "football|NOR|401843505": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-06T17:18:10.634657+00:00",
+   "checked_at": "2026-12-06T17:33:14.989701+00:00",
    "kickoff": "2026-12-06T21:15:00+03:00",
    "sport": "football",
    "id": "401843505",
@@ -12146,6 +12137,21 @@
    "odds": 1.59,
    "edge": -0.06937,
    "estimated": true
+  },
+  "football|I2|401899510": {
+   "reason": "edge_below_minimum",
+   "checked_at": "2026-12-06T17:33:15.742145+00:00",
+   "kickoff": "2026-12-06T21:30:00+03:00",
+   "sport": "football",
+   "id": "401899510",
+   "home": "Виртус Энтелла",
+   "away": "Эмполи",
+   "priced_markets": 6,
+   "market": "ТМ 2.5",
+   "probability": 0.533,
+   "odds": 1.74,
+   "edge": -0.07258,
+   "estimated": false
   }
  },
  "source_trial": {
@@ -104036,28 +104042,28 @@
   "usage_day": "2026-12-06",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 220,
-    "tokens": 162908,
-    "rate_limited": 99
+    "requests": 223,
+    "tokens": 164665,
+    "rate_limited": 101
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 184,
-    "tokens": 158597,
-    "rate_limited": 81
+    "requests": 188,
+    "tokens": 160128,
+    "rate_limited": 84
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 202,
+    "requests": 208,
     "tokens": 0,
-    "rate_limited": 202
+    "rate_limited": 208
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 206,
+    "requests": 212,
     "tokens": 51530,
-    "rate_limited": 191
+    "rate_limited": 197
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 313,
-    "tokens": 577771,
+    "requests": 326,
+    "tokens": 597652,
     "rate_limited": 0
    }
   },
@@ -104066,7 +104072,7 @@
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1612
+    "tokens": 1531
    },
    {
     "provider": "GROQ_KEY",
@@ -104074,35 +104080,57 @@
     "status": 429
    },
    {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 972
+    "tokens": 893
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1589
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1688
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2095
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1245
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/onugha-nazval-sumasshedshim-match-s-cska-alba-skazal-v-pereryve-chto-nichya-ne-nuzhna-2483103/",
-    "at": "2026-12-06T12:06:46.371846+00:00",
-    "status": "photo_unavailable",
-    "title": "Онугха назвал сумасшедшим матч с ЦСКА: «Альба сказал в перерыве, что ничья не нужна»"
-   },
-   {
-    "id": "navi-proshli-v-plei-off-pgl-major-singapore-2026-posle-pobedy-nad-aurora-gaming",
-    "at": "2026-12-06T12:22:34.508879+00:00",
-    "status": "quantity_relation_mismatch",
-    "title": "NAVI прошли в плей-офф PGL Major Singapore 2026 после победы над Aurora Gaming",
-    "review_reason": "",
-    "scores": null
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/fakel-rostov-skoraya-vyehala-na-pole-posle-padeniya-bardacheva-zaschitnik-voronezhcev-otkazalsya-ot-pomoschi-medbrigady-2483153/",
-    "at": "2026-12-06T12:26:18.485141+00:00",
-    "status": "editor_rejected",
-    "title": "«Факел» — «Ростов»: скорая выехала на поле после падения Бардачева, защитник воронежцев отказался от помощи медбригады",
-    "review_reason": "Неверно выбраны подтверждающие числа для абзацев: [\"1\", \"2\", \"3\"]",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/fakel-rostov-komandy-obmenyalis-golami-v-pervom-tayme-2483154/",
     "at": "2026-12-06T12:27:51.052740+00:00",
@@ -104627,14 +104655,29 @@
     "at": "2026-12-06T17:32:37.787560+00:00",
     "status": "copyeditor_unavailable",
     "title": "NAVI прошли в плей-офф PGL Major Singapore 2026 после победы над Aurora Gaming"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/shvarc-o-pervom-meste-dinamo-v-rpl-ne-sobiraemsya-prazdnovat-zimnee-chempionstvo-2483262/",
+    "at": "2026-12-06T17:35:51.611277+00:00",
+    "status": "photo_unavailable",
+    "title": "Шварц — о первом месте «Динамо» в РПЛ: «Не собираемся праздновать зимнее чемпионство»"
+   },
+   {
+    "id": "chopper-o-navi-po-slukham-tam-budet-dve-zameny",
+    "at": "2026-12-06T17:39:26.142210+00:00",
+    "status": "photo_unavailable",
+    "title": "Chopper о NAVI: «По слухам, там будет две замены»"
+   },
+   {
+    "id": "setka-plei-off-pgl-major-singapore-2026",
+    "at": "2026-12-06T17:43:01.017761+00:00",
+    "status": "editor_rejected",
+    "title": "Сетка плей-офф PGL Major Singapore 2026",
+    "review_reason": "В абзаце 0 числа 2 не подтверждены, в абзаце 1 числа 25 и 5 не подтверждены",
+    "scores": null
    }
   ],
   "deferred": {
-   "9ea531e158d444793036": "2026-12-06T20:27:43.555359+03:00",
-   "2f7c0d0bdc2fe220241d": "2026-12-06T20:27:43.555359+03:00",
-   "ebeb4823f01672bd0a6a": "2026-12-06T20:27:43.555359+03:00",
-   "dc9ef3dd73d7c4caf819": "2026-12-06T20:27:43.555359+03:00",
-   "7a0e12392ee437b4e2c2": "2026-12-06T20:27:43.555359+03:00",
    "c2526c2210f9ee4ecfaa": "2026-12-06T20:37:38.788518+03:00",
    "aedf13e5614f63b3867e": "2026-12-06T20:37:38.788518+03:00",
    "d263e931015f5e678acc": "2026-12-06T20:37:38.788518+03:00",
@@ -104646,7 +104689,10 @@
    "8211c8aed2a8b4dc4c32": "2026-12-06T20:36:01.788839+03:00",
    "8e64bb66891c12372c6e": "2026-12-06T20:46:01.788839+03:00",
    "c085f57a97a00a1d053b": "2026-12-06T20:46:01.788839+03:00",
-   "de0c435ab8ec9597b377": "2026-12-06T20:46:01.788839+03:00"
+   "de0c435ab8ec9597b377": "2026-12-06T20:46:01.788839+03:00",
+   "155272d16a7825f0c2c9": "2026-12-06T20:52:54.769520+03:00",
+   "7a0e12392ee437b4e2c2": "2026-12-06T20:52:54.769520+03:00",
+   "e6abf877272efeb48330": "2026-12-06T20:52:54.769520+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
