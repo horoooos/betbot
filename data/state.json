@@ -509,7 +509,7 @@
   "https://www.sport-express.ru/basketball/nba/news/karri-priznalsya-chto-travma-zastavila-ego-zadumatsya-o-zavershenii-karery-2483096/",
   "https://www.sport-express.ru/basketball/vtb-league/news/zaycev-nikonov-sdelal-vse-pravilno-u-nego-bolshoe-buduschee-2483123/"
  ],
- "news_i": 3,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1713,7 +1713,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-06T19:52:35.557441+03:00",
+ "news_next": "2026-12-06T19:55:41.965899+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3545,7 +3545,7 @@
   "quote_matches": 463
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-06T19:50:35.557441+03:00",
+  "last_poll": "2026-12-06T19:53:41.965899+03:00",
   "cursor": "668",
   "posts": [
    {
@@ -104029,60 +104029,115 @@
   "usage_day": "2026-12-06",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 209,
-    "tokens": 157309,
-    "rate_limited": 92
+    "requests": 212,
+    "tokens": 158773,
+    "rate_limited": 94
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 172,
+    "requests": 174,
     "tokens": 153545,
-    "rate_limited": 73
+    "rate_limited": 75
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 179,
+    "requests": 187,
     "tokens": 0,
-    "rate_limited": 179
+    "rate_limited": 187
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 183,
+    "requests": 191,
     "tokens": 51530,
-    "rate_limited": 168
+    "rate_limited": 176
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 278,
-    "tokens": 510349,
+    "requests": 289,
+    "tokens": 531189,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1965
+    "tokens": 2102
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1212
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2157
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2457
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1812
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2400
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/onugha-rodina-pri-albe-stala-disciplinirovana-2483108/",
-    "at": "2026-12-06T10:16:54.814576+00:00",
-    "status": "photo_unavailable",
-    "title": "Онугха: «Родина» при Альбе стала дисциплинирована»"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/orlov-prizval-zenit-usilit-sostav-u-mantuana-nichego-ne-poluchaetsya-vendel-uzhe-ne-tot-2483089/",
-    "at": "2026-12-06T10:18:17.735209+00:00",
-    "status": "photo_unavailable",
-    "title": "Орлов призвал «Зенит» усилить состав: «У Мантуана ничего не получается. Вендел уже не тот»"
-   },
-   {
-    "id": "ninjas-in-pyjamas-obygrali-legacy-i-zarabotali-slot-v-plei-off-pgl-major",
-    "at": "2026-12-06T10:26:17.516876+00:00",
-    "status": "quantity_relation_mismatch",
-    "title": "Ninjas in Pyjamas обыграли Legacy и заработали слот в плей-офф PGL Major Singapore 2026",
-    "review_reason": "",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/gazizov-dopustil-uhod-dzhavada-zimoy-razgovory-po-nemu-vsegda-est-2483110/",
     "at": "2026-12-06T10:31:20.639370+00:00",
@@ -104613,6 +104668,26 @@
     "at": "2026-12-06T16:53:26.046280+00:00",
     "status": "no_valid_draft",
     "title": "NAVI прошли в плей-офф PGL Major Singapore 2026 после победы над Aurora Gaming"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/gendirektor-spartaka-nekrasov-o-porazhenii-ot-dinamo-schet-na-tablo-2483245/",
+    "at": "2026-12-06T16:55:29.625233+00:00",
+    "status": "photo_unavailable",
+    "title": "Гендиректор «Спартака» Некрасов — о поражении от «Динамо»: «Счет на табло»"
+   },
+   {
+    "id": "donk-o-prokhode-v-plei-off-meidzhora-so-schetom-3-2-ya-by-ne-skazal-chto-u-nas",
+    "at": "2026-12-06T16:57:44.367450+00:00",
+    "status": "photo_unavailable",
+    "title": "Donk о проходе в плей-офф мейджора со счетом 3:2: «Я бы не сказал, что у нас проблемы с менталкой. Мы просто плохо играем, вот и все»"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/gendirektor-dinamo-pivovarov-posle-pobedy-nad-spartakom-za-eto-medali-ne-dayut-2483252/",
+    "at": "2026-12-06T17:03:30.439687+00:00",
+    "status": "quality_threshold",
+    "title": "Гендиректор «Динамо» Пивоваров после победы над «Спартаком»: «За это медали не дают»",
+    "review_reason": "Исправь замечания: complete_sentences, balanced_quotes. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
    }
   ],
   "deferred": {
@@ -104633,7 +104708,11 @@
    "8211c8aed2a8b4dc4c32": "2026-12-06T20:00:35.557441+03:00",
    "aedf13e5614f63b3867e": "2026-12-06T20:10:35.557441+03:00",
    "d263e931015f5e678acc": "2026-12-06T20:10:35.557441+03:00",
-   "5891f8e81cd41e9c6a40": "2026-12-06T20:10:35.557441+03:00"
+   "5891f8e81cd41e9c6a40": "2026-12-06T20:10:35.557441+03:00",
+   "a3cd6e54941dbfe4445e": "2026-12-06T20:13:41.965899+03:00",
+   "2890cd55f9cb8bca3c8b": "2026-12-06T20:13:41.965899+03:00",
+   "d517c9ddbb4821e23855": "2026-12-06T20:13:41.965899+03:00",
+   "00ff633398c0988cac35": "2026-12-06T20:13:41.965899+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
