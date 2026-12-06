@@ -1565,7 +1565,7 @@
  "value_day": "2026-12-06",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-06",
- "site_stamp": "1762|11427|2026-12-07 00|6|43ac77e97b39fe48",
+ "site_stamp": "1762|11430|2026-12-07 00|6|e61408737d0c4fb7",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1739,7 +1739,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 11427,
+ "dz_last": 11430,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -3523,10 +3523,10 @@
    }
   },
   "source": {
-   "last_success": "2026-12-06T20:48:52.751888+00:00",
-   "parsed": 326,
-   "added": 67,
-   "discovered_matches": 18,
+   "last_success": "2026-12-06T21:10:28.354851+00:00",
+   "parsed": 328,
+   "added": 107,
+   "discovered_matches": 21,
    "pages": 15,
    "errors": [],
    "parsed_by_sport": {
@@ -3539,13 +3539,13 @@
    }
   },
   "error": null,
-  "tips": 36005,
+  "tips": 36035,
   "snapshots": 872,
-  "unmapped_markets": 53240,
-  "quote_matches": 471
+  "unmapped_markets": 53317,
+  "quote_matches": 472
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-07T00:08:27.923834+03:00",
+  "last_poll": "2026-12-07T00:10:28.354851+03:00",
   "cursor": "670",
   "posts": [
    {
@@ -12055,7 +12055,7 @@
   },
   "football|ARG|401937453": {
    "reason": "edge_below_minimum",
-   "checked_at": "2026-12-06T20:59:16.056017+00:00",
+   "checked_at": "2026-12-06T21:10:57.786262+00:00",
    "kickoff": "2026-12-07T01:00:00+03:00",
    "sport": "football",
    "id": "401937453",
@@ -12070,7 +12070,7 @@
   },
   "football|URU|401936534": {
    "reason": "edge_below_minimum",
-   "checked_at": "2026-12-06T20:59:16.574660+00:00",
+   "checked_at": "2026-12-06T21:10:58.299504+00:00",
    "kickoff": "2026-12-07T01:00:00+03:00",
    "sport": "football",
    "id": "401936534",
@@ -12084,23 +12084,24 @@
    "estimated": false
   },
   "hockey|NHL|401892872": {
-   "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-06T20:59:17.564212+00:00",
+   "reason": "published",
+   "checked_at": "2026-12-06T21:11:10.095220+00:00",
    "kickoff": "2026-12-07T01:00:00+03:00",
    "sport": "hockey",
    "id": "401892872",
    "home": "Сент-Луис",
    "away": "Нэшвилл",
-   "priced_markets": 4,
-   "market": "Ф2 (+1.5)",
-   "probability": 0.6477,
-   "odds": 1.44,
-   "edge": -0.06731,
-   "estimated": true
+   "market": "П1 (с ОТ и буллитами)",
+   "strategy": "external_trial",
+   "source_count": 11,
+   "probability": 0.572,
+   "odds": 1.68,
+   "edge": -0.03904,
+   "estimated": false
   },
   "basketball|NBA|401937097": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-06T20:59:18.528848+00:00",
+   "checked_at": "2026-12-06T21:11:11.051904+00:00",
    "kickoff": "2026-12-07T01:00:00+03:00",
    "sport": "basketball",
    "id": "401937097",
@@ -49890,6 +49891,130 @@
        "published_at": "2026-12-06T18:48:00+00:00",
        "observed_at": "2026-12-06T18:58:54.590326+00:00",
        "odds": 1.69,
+       "price_kind": "author_recorded"
+      }
+     ]
+    }
+   },
+   "hockey|NHL|401892872": {
+    "status": "open",
+    "id": "401892872",
+    "sport": "hockey",
+    "div": "NHL",
+    "kickoff": "2026-12-07T01:00:00+03:00",
+    "published_at": "2026-12-06T21:11:05.523340+00:00",
+    "msg_id": 11428,
+    "tip": {
+     "key": "HK_ML_H",
+     "label": "П1 (с ОТ и буллитами)",
+     "p": 0.572,
+     "odds": 1.68,
+     "est": false,
+     "stake": 0.5,
+     "strategy": "external_trial",
+     "selection_mode": "external_fallback",
+     "trial_expires_at": null,
+     "probability_origin": "baseline_model",
+     "model_edge": -0.03901,
+     "source_count": 11,
+     "source_refs": [
+      {
+       "author": "/predictors/vyacheslav-nezhdanov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/07-12-2026-st-louis-blues-nashville-predators",
+       "published_at": "2026-12-06T03:47:00+00:00",
+       "observed_at": "2026-12-06T03:57:13.464398+00:00",
+       "odds": 1.65,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/sergei-exp",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/07-12-2026-st-louis-blues-nashville-predators",
+       "published_at": "2026-12-06T13:52:00+00:00",
+       "observed_at": "2026-12-06T14:03:36.439630+00:00",
+       "odds": 1.66,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksandr-tkacenko-5",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/07-12-2026-st-louis-blues-nashville-predators",
+       "published_at": "2026-12-06T15:20:00+00:00",
+       "observed_at": "2026-12-06T15:45:49.446990+00:00",
+       "odds": 1.65,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/ali-54",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/07-12-2026-st-louis-blues-nashville-predators",
+       "published_at": "2026-12-06T16:51:00+00:00",
+       "observed_at": "2026-12-06T17:17:38.788518+00:00",
+       "odds": 1.65,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/andrei-chernoshei-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/07-12-2026-st-louis-blues-nashville-predators",
+       "published_at": "2026-12-06T17:06:00+00:00",
+       "observed_at": "2026-12-06T17:17:38.788518+00:00",
+       "odds": 1.65,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/andrei-matveenko",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/07-12-2026-st-louis-blues-nashville-predators",
+       "published_at": "2026-12-06T18:08:00+00:00",
+       "observed_at": "2026-12-06T18:11:08.676297+00:00",
+       "odds": 1.65,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/ostenbaxen-ostenbaxen",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/07-12-2026-st-louis-blues-nashville-predators",
+       "published_at": "2026-12-06T18:43:00+00:00",
+       "observed_at": "2026-12-06T18:58:54.590326+00:00",
+       "odds": 1.65,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/koroleva-tancpola",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/07-12-2026-st-louis-blues-nashville-predators",
+       "published_at": "2026-12-06T19:00:00+00:00",
+       "observed_at": "2026-12-06T19:19:01.824592+00:00",
+       "odds": 1.65,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/skayz999",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/07-12-2026-st-louis-blues-nashville-predators",
+       "published_at": "2026-12-06T19:01:00+00:00",
+       "observed_at": "2026-12-06T19:19:01.824592+00:00",
+       "odds": 1.65,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/lev-matkin-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/07-12-2026-st-louis-blues-nashville-predators",
+       "published_at": "2026-12-06T20:07:00+00:00",
+       "observed_at": "2026-12-06T20:28:52.040014+00:00",
+       "odds": 1.64,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/max-m-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/07-12-2026-st-louis-blues-nashville-predators",
+       "published_at": "2026-12-06T20:28:00+00:00",
+       "observed_at": "2026-12-06T20:28:52.040014+00:00",
+       "odds": 1.65,
        "price_kind": "author_recorded"
       }
      ]
