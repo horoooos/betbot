@@ -1565,7 +1565,7 @@
  "value_day": "2026-12-05",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-05",
- "site_stamp": "1747|11270|2026-12-06 08|6|2a859b826eeaa09d",
+ "site_stamp": "1747|11272|2026-12-06 08|6|e1d5efa27aac948f",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1714,7 +1714,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-06T08:57:13.891509+03:00",
+ "news_next": "2026-12-06T09:01:13.484301+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -1747,7 +1747,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 11270,
+ "dz_last": 11272,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -2088,7 +2088,7 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 11270,
+ "vk_story_last": 11272,
  "vk_story_err": null,
  "push_weekly": "2026-49",
  "vk_story_at": 1796496022.5054612,
@@ -3542,7 +3542,7 @@
   "quote_matches": 445
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-06T08:57:13.255447+03:00",
+  "last_poll": "2026-12-06T08:59:13.484301+03:00",
   "cursor": "666",
   "posts": [
    {
@@ -4669,36 +4669,6 @@
   }
  },
  "forecast_decisions": {
-  "football|CHI|401850702": {
-   "reason": "edge_below_minimum",
-   "checked_at": "2026-11-29T20:52:43.721261+00:00",
-   "kickoff": "2026-11-30T00:00:00+03:00",
-   "sport": "football",
-   "id": "401850702",
-   "home": "Универсидад Католика",
-   "away": "Уачипато",
-   "priced_markets": 7,
-   "market": "П1",
-   "probability": 0.637,
-   "odds": 1.48,
-   "edge": -0.05724,
-   "estimated": false
-  },
-  "basketball|NBA|401910051": {
-   "reason": "no_qualified_real_market",
-   "checked_at": "2026-11-29T20:52:44.121918+00:00",
-   "kickoff": "2026-11-30T00:00:00+03:00",
-   "sport": "basketball",
-   "id": "401910051",
-   "home": "Мемфис Гриззлис",
-   "away": "Лейкерс",
-   "priced_markets": 6,
-   "market": "ТМ 236.5",
-   "probability": 0.6597,
-   "odds": 1.41,
-   "edge": -0.06982,
-   "estimated": true
-  },
   "football|BRA|401841334": {
    "reason": "edge_below_minimum",
    "checked_at": "2026-11-29T21:22:24.243388+00:00",
@@ -12112,6 +12082,37 @@
    "odds": 1.83,
    "edge": -0.07219,
    "estimated": true
+  },
+  "football|JPN|401877521": {
+   "reason": "edge_below_minimum",
+   "checked_at": "2026-12-06T05:59:35.050103+00:00",
+   "kickoff": "2026-12-06T10:00:00+03:00",
+   "sport": "football",
+   "id": "401877521",
+   "home": "Касива Рейсол",
+   "away": "Avispa Fukuoka",
+   "priced_markets": 3,
+   "market": "П1",
+   "probability": 0.6183,
+   "odds": 1.49,
+   "edge": -0.07873,
+   "estimated": false
+  },
+  "football|JPN|401877512": {
+   "reason": "published",
+   "checked_at": "2026-12-06T05:59:46.773967+00:00",
+   "kickoff": "2026-12-06T10:00:00+03:00",
+   "sport": "football",
+   "id": "401877512",
+   "home": "Матида Зельвия",
+   "away": "Фаджиано Окаяма",
+   "market": "П1",
+   "strategy": "external_trial",
+   "source_count": 12,
+   "probability": 0.5011,
+   "odds": 1.83,
+   "edge": -0.08299,
+   "estimated": false
   }
  },
  "source_trial": {
@@ -46936,6 +46937,139 @@
        "published_at": "2026-12-06T04:56:00+00:00",
        "observed_at": "2026-12-06T04:59:13.690071+00:00",
        "odds": 1.7,
+       "price_kind": "author_recorded"
+      }
+     ]
+    }
+   },
+   "football|JPN|401877512": {
+    "status": "open",
+    "id": "401877512",
+    "sport": "football",
+    "div": "JPN",
+    "kickoff": "2026-12-06T10:00:00+03:00",
+    "published_at": "2026-12-06T05:59:43.286727+00:00",
+    "msg_id": 11271,
+    "tip": {
+     "key": "H",
+     "label": "П1",
+     "p": 0.5011,
+     "odds": 1.83,
+     "est": false,
+     "stake": 0.5,
+     "strategy": "external_trial",
+     "selection_mode": "external_fallback",
+     "trial_expires_at": null,
+     "probability_origin": "baseline_model",
+     "model_edge": -0.08301,
+     "source_count": 12,
+     "source_refs": [
+      {
+       "author": "/predictors/tatyana-arshaulova",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/06-12-2026-machida-zelvia-fagiano-okayama",
+       "published_at": "2026-12-05T06:27:00+00:00",
+       "observed_at": "2026-12-05T06:27:55.390793+00:00",
+       "odds": 1.82,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/vladimir-bondarenko-3",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/06-12-2026-machida-zelvia-fagiano-okayama",
+       "published_at": "2026-12-05T14:12:00+00:00",
+       "observed_at": "2026-12-05T14:18:23.261053+00:00",
+       "odds": 1.82,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/artem-lasin",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/06-12-2026-machida-zelvia-fagiano-okayama",
+       "published_at": "2026-12-05T18:34:00+00:00",
+       "observed_at": "2026-12-05T18:38:38.978060+00:00",
+       "odds": 1.82,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/valeriy-andreyanov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/06-12-2026-machida-zelvia-fagiano-okayama",
+       "published_at": "2026-12-05T20:16:00+00:00",
+       "observed_at": "2026-12-05T20:27:17.850247+00:00",
+       "odds": 1.77,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/keti-perri",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/06-12-2026-machida-zelvia-fagiano-okayama",
+       "published_at": "2026-12-05T20:35:00+00:00",
+       "observed_at": "2026-12-05T20:47:41.094885+00:00",
+       "odds": 1.77,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/vlad-trovlad-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/06-12-2026-machida-zelvia-fagiano-okayama",
+       "published_at": "2026-12-05T21:08:00+00:00",
+       "observed_at": "2026-12-05T21:08:14.445416+00:00",
+       "odds": 1.77,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/arsen-pichakchyan",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/06-12-2026-machida-zelvia-fagiano-okayama",
+       "published_at": "2026-12-05T22:11:00+00:00",
+       "observed_at": "2026-12-05T22:13:02.221223+00:00",
+       "odds": 1.77,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/bob-ing-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/06-12-2026-machida-zelvia-fagiano-okayama",
+       "published_at": "2026-12-05T23:29:00+00:00",
+       "observed_at": "2026-12-05T23:43:49.829431+00:00",
+       "odds": 1.77,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/player-successful",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/06-12-2026-machida-zelvia-fagiano-okayama",
+       "published_at": "2026-12-05T23:46:00+00:00",
+       "observed_at": "2026-12-06T00:03:50.021780+00:00",
+       "odds": 1.77,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/vladislav-temnikov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/06-12-2026-machida-zelvia-fagiano-okayama",
+       "published_at": "2026-12-06T02:17:00+00:00",
+       "observed_at": "2026-12-06T02:29:54.979958+00:00",
+       "odds": 1.72,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksandr-ivanov-63",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/06-12-2026-machida-zelvia-fagiano-okayama",
+       "published_at": "2026-12-06T02:43:00+00:00",
+       "observed_at": "2026-12-06T02:51:55.697651+00:00",
+       "odds": 1.72,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/vyaceslav-myasnikov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/06-12-2026-machida-zelvia-fagiano-okayama",
+       "published_at": "2026-12-06T05:13:00+00:00",
+       "observed_at": "2026-12-06T05:19:13.881386+00:00",
+       "odds": 1.64,
        "price_kind": "author_recorded"
       }
      ]
@@ -101715,18 +101849,6 @@
    }
   ],
   "deferred": {
-   "d450f0ab236b54124b28": "2026-12-06T08:53:13.590442+03:00",
-   "876fa7b91aa93c7a3173": "2026-12-06T08:53:13.590442+03:00",
-   "a8afd5a46af080dcc2cf": "2026-12-06T08:53:13.590442+03:00",
-   "7a441bda142c1c0159ab": "2026-12-06T08:53:13.590442+03:00",
-   "048ce9534a33a45378da": "2026-12-06T08:53:13.590442+03:00",
-   "0d7f37249e6625ee51e3": "2026-12-06T08:53:13.590442+03:00",
-   "703200512ae34692f555": "2026-12-06T08:57:13.691865+03:00",
-   "9432517d23fca07f8804": "2026-12-06T08:57:13.691865+03:00",
-   "74040bc75b98a4c4a32a": "2026-12-06T08:57:13.691865+03:00",
-   "9b2a3784a45b33dc8921": "2026-12-06T08:57:13.691865+03:00",
-   "7e2580b9a55152f869d1": "2026-12-06T08:57:13.691865+03:00",
-   "55031dd0b8e983b23488": "2026-12-06T08:57:13.691865+03:00",
    "82d133c646a3b085fb73": "2026-12-06T09:05:13.694543+03:00",
    "2bced1c219bef50ce9a4": "2026-12-06T09:05:13.694543+03:00",
    "94bbffbd99affe898a69": "2026-12-06T09:05:13.694543+03:00",
@@ -101737,7 +101859,13 @@
    "7547ccc271f791f49482": "2026-12-06T09:11:13.891509+03:00",
    "7d36fb69a64f97962975": "2026-12-06T09:11:13.891509+03:00",
    "e78b5be7ff1a1bfb3f56": "2026-12-06T09:11:13.891509+03:00",
-   "b46638f955e135e95aa5": "2026-12-06T09:11:13.891509+03:00"
+   "b46638f955e135e95aa5": "2026-12-06T09:11:13.891509+03:00",
+   "703200512ae34692f555": "2026-12-06T09:19:13.484301+03:00",
+   "d450f0ab236b54124b28": "2026-12-06T09:19:13.484301+03:00",
+   "876fa7b91aa93c7a3173": "2026-12-06T09:19:13.484301+03:00",
+   "a8afd5a46af080dcc2cf": "2026-12-06T09:19:13.484301+03:00",
+   "7a441bda142c1c0159ab": "2026-12-06T09:19:13.484301+03:00",
+   "048ce9534a33a45378da": "2026-12-06T09:19:13.484301+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
