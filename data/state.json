@@ -509,7 +509,7 @@
   "https://www.sport-express.ru/basketball/nba/news/karri-priznalsya-chto-travma-zastavila-ego-zadumatsya-o-zavershenii-karery-2483096/",
   "https://www.sport-express.ru/basketball/vtb-league/news/zaycev-nikonov-sdelal-vse-pravilno-u-nego-bolshoe-buduschee-2483123/"
  ],
- "news_i": 2,
+ "news_i": 5,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1703,7 +1703,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-06T20:48:11.351258+03:00",
+ "news_next": "2026-12-06T20:54:57.764470+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3453,15 +3453,15 @@
   "model": {
    "weight": 0.0,
    "status": "baseline_better",
-   "settled_matches": 370,
+   "settled_matches": 372,
    "required_matches": 100,
-   "trained_at": "2026-12-06T17:17:38.788518+00:00",
+   "trained_at": "2026-12-06T17:52:57.764470+00:00",
    "candidate_weight": 0.0,
    "train_matches": 294,
-   "validation_matches": 75,
+   "validation_matches": 77,
    "validation_from": "2026-12-03T00:00:00+00:00",
-   "validation_logloss": 3.0159235498813066,
-   "validation_baseline_logloss": 3.0159235498813066
+   "validation_logloss": 2.999175150167981,
+   "validation_baseline_logloss": 2.999175150167981
   },
   "sport_models": {
    "hockey": {
@@ -3535,7 +3535,7 @@
   "quote_matches": 464
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-06T20:46:11.351258+03:00",
+  "last_poll": "2026-12-06T20:52:57.764470+03:00",
   "cursor": "668",
   "posts": [
    {
@@ -4401,7 +4401,7 @@
    "186918": "post",
    "186919": "post",
    "186920": "post",
-   "186881": "in",
+   "186881": "post",
    "186915": "post",
    "186916": "post",
    "186917": "post",
@@ -4584,11 +4584,11 @@
    "401885383": "post",
    "401885378": "post",
    "401896716": "post",
-   "401888366": "in",
+   "401888366": "post",
    "401896805": "in",
    "401881737": "in",
    "401843504": "in",
-   "401843503": "in",
+   "401843503": "post",
    "401843499": "in",
    "401899516": "in",
    "401876380": "in",
@@ -104041,46 +104041,60 @@
   "usage_day": "2026-12-06",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 226,
+    "requests": 227,
     "tokens": 166166,
-    "rate_limited": 103
+    "rate_limited": 104
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 192,
+    "requests": 193,
     "tokens": 162073,
-    "rate_limited": 87
+    "rate_limited": 88
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 213,
+    "requests": 214,
     "tokens": 0,
-    "rate_limited": 213
+    "rate_limited": 214
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 217,
+    "requests": 218,
     "tokens": 51530,
-    "rate_limited": 202
+    "rate_limited": 203
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 335,
-    "tokens": 612986,
+    "requests": 336,
+    "tokens": 614877,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
     "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1945
+    "tokens": 1891
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/fakel-rostov-skoraya-vyehala-na-pole-posle-padeniya-bardacheva-zaschitnik-voronezhcev-otkazalsya-ot-pomoschi-medbrigady-2483153/",
-    "at": "2026-12-06T12:48:56.481281+00:00",
-    "status": "no_valid_draft",
-    "title": "«Факел» — «Ростов»: скорая выехала на поле после падения Бардачева, защитник воронежцев отказался от помощи медбригады"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/onugha-nazval-sumasshedshim-match-s-cska-alba-skazal-v-pereryve-chto-nichya-ne-nuzhna-2483103/",
     "at": "2026-12-06T12:52:07.670637+00:00",
@@ -104615,12 +104629,15 @@
     "at": "2026-12-06T17:52:45.846333+00:00",
     "status": "no_valid_draft",
     "title": "XertioN о вылете MOUZ из мейджора: «У нас никогда не было более подходящих условий для того, чтобы выиграть мейджор»"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/lunev-soobschil-chto-v-ponedelnik-proydet-mrt-posle-travmy-v-derbi-so-spartakom-2483265/",
+    "at": "2026-12-06T17:54:12.268916+00:00",
+    "status": "no_valid_draft",
+    "title": "Лунев сообщил, что в понедельник пройдет МРТ после травмы в дерби со «Спартаком»"
    }
   ],
   "deferred": {
-   "155272d16a7825f0c2c9": "2026-12-06T20:52:54.769520+03:00",
-   "7a0e12392ee437b4e2c2": "2026-12-06T20:52:54.769520+03:00",
-   "e6abf877272efeb48330": "2026-12-06T20:52:54.769520+03:00",
    "aedf13e5614f63b3867e": "2026-12-06T21:03:13.083134+03:00",
    "d263e931015f5e678acc": "2026-12-06T21:03:13.083134+03:00",
    "5891f8e81cd41e9c6a40": "2026-12-06T21:03:13.083134+03:00",
@@ -104629,7 +104646,13 @@
    "2f7c0d0bdc2fe220241d": "2026-12-06T21:03:13.083134+03:00",
    "8211c8aed2a8b4dc4c32": "2026-12-06T20:56:11.351258+03:00",
    "d8d10859cee0d527f463": "2026-12-06T21:06:11.351258+03:00",
-   "c2526c2210f9ee4ecfaa": "2026-12-06T20:56:11.351258+03:00"
+   "c2526c2210f9ee4ecfaa": "2026-12-06T20:56:11.351258+03:00",
+   "8e64bb66891c12372c6e": "2026-12-06T21:12:57.764470+03:00",
+   "c085f57a97a00a1d053b": "2026-12-06T21:12:57.764470+03:00",
+   "de0c435ab8ec9597b377": "2026-12-06T21:12:57.764470+03:00",
+   "f80b97e11ca0ff180195": "2026-12-06T21:02:57.764470+03:00",
+   "ebeb4823f01672bd0a6a": "2026-12-06T21:12:57.764470+03:00",
+   "dc9ef3dd73d7c4caf819": "2026-12-06T21:12:57.764470+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
