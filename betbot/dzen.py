@@ -210,8 +210,8 @@ def crosspost(state: dict, checkpoint=None) -> int:
         max_age = 1200 if k == "начало" else 86400 if k in {"статистика", "сводка", "матчи"} else 21600
         key = _delivery_key(html, k or "skip", day)
         if k == "новость" and 0 <= age <= max_age and not _seen(state, pid, key):
-            from .news_policy import no_credit_photo,from_history
-            if not no_credit_photo(from_history(state,pid)):
+            from .news_policy import publishable_photo,from_history
+            if not publishable_photo(from_history(state,pid)):
                 state["dz_last"]=pid;checkpoint();continue
             try:
                 from . import postimg

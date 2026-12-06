@@ -40,6 +40,8 @@ def verify(data,entity,sport,role=""):
    labels.append('a close-up portrait of a single person')
   if role=='neutral_sport_equipment':
    labels.extend(['a person posing with sports equipment','a group of people playing sports','a table tennis or ping pong ball','a juggler','a child kicking a soccer ball','a person holding a ball'])
+  if role=='source_article_photo':
+   labels.extend(['an empty stadium without players','a ball or sports equipment without people'])
   encoded=tokenizer.encode_batch(labels)
   ids=np.array([v.ids for v in encoded],dtype=np.int64);mask=np.array([v.attention_mask for v in encoded],dtype=np.int64)
   feeds={v.name:ids if v.name=='input_ids' else mask for v in text.get_inputs()}

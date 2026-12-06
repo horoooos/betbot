@@ -244,10 +244,10 @@ def _crumbs(prefix: str, items: list[tuple[str, str | None]]) -> tuple[str, dict
 # ── новости ───────────────────────────────────────────────────────────────────
 
 def _news(store: dict[int, dict]) -> list[dict]:
-    from .news_policy import no_credit_photo
+    from .news_policy import publishable_photo
     try: provenance=json.loads((DATA/'state.json').read_text(encoding='utf-8')).get('newsroom',{}).get('published',[])
     except (OSError,ValueError): provenance=[]
-    eligible={int(p['message_id']) for p in provenance if p.get('message_id') and no_credit_photo(p.get('photo'))}
+    eligible={int(p['message_id']) for p in provenance if p.get('message_id') and publishable_photo(p.get('photo'))}
     from .news_corrections import apply as apply_corrections
     store=apply_corrections(dict(store))
     out = []

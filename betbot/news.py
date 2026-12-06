@@ -1,7 +1,7 @@
 """Свежие насыщенные новости с проверенной фотографией, без инфографики и авторских строк.
 
-Только подтверждённые факты и изображения, условия которых допускают публикацию
-без обязательного авторства. Без подходящего фото или достаточных фактов материал откладывается.
+Подтверждённые факты, фото первоисточника или проверенного героя новости.
+Сведения об источнике и правах хранятся внутри; без подходящего фото материал откладывается.
 """
 import json
 import random
@@ -396,6 +396,7 @@ def run(state: dict, now: pd.Timestamp, brand: str) -> None:
             seen.append(item["id"])
             checked += 1
             item["body"], og = _article(item)
+            source_images=[url for url in (og,item.get('photo')) if isinstance(url,str) and url and not TEXT_PHOTO.search(url)]
             item["photo"] = item.get("photo") or og
             if item["photo"] and TEXT_PHOTO.search(item["photo"]):
                 item["photo"] = None   # «фото» — баннер источника с их заголовком: наш текст лёг бы поверх их текста
@@ -434,9 +435,10 @@ def run(state: dict, now: pd.Timestamp, brand: str) -> None:
             if semantic['duplicate']:
                 newsroom.record(state,item,'semantic_duplicate',message_id=semantic.get('message_id'));continue
             news['embedding']=semantic['embedding']
-            ph=news_photos.find(item['title']+' . '+news['title'],news['text'],sport,state)
-            from .news_policy import no_credit_photo
-            if ph and not no_credit_photo(ph):ph=None
+            ph=news_photos.find(item['title']+' . '+news['title'],news['text'],sport,state,
+                                source_images=source_images,source_url=item.get('link',''))
+            from .news_policy import publishable_photo
+            if ph and not publishable_photo(ph):ph=None
             if not ph:
                 newsroom.record(state,item,'photo_unavailable')
                 # A suitable licensed photograph may become available on a later pass.
