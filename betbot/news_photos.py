@@ -8,7 +8,34 @@ from .news_policy import no_credit_photo
 
 ALLOWED=re.compile(r'^(?:CC BY(?:-SA)?(?: \d(?:\.\d)?)?|CC0(?: \d(?:\.\d)?)?|Public domain|PD|cc-by(?:-sa)?|cc0|pdm)$',re.I)
 def licensed(p):
- return bool(p.get('url') and p.get('source_url') and p.get('license_url') and (p.get('author') or no_credit_photo(p)) and ALLOWED.fullmatch(p.get('license','').strip()))
+ return bool(p.get('url') and p.get('source_url') and (p.get('license_url') or no_credit_photo(p)) and (p.get('author') or no_credit_photo(p)) and ALLOWED.fullmatch(p.get('license','').strip()))
+
+def subject_matches(p,en,entity):
+ if p.get('primary_portrait'):return True
+ def words(value):return re.findall(r'[a-zа-яё0-9]+',value.casefold())
+ # A description can mention the hero's spouse/teammate; require the person in the filename.
+ metadata=p.get('title','') if p.get('identity_kind')=='person' else p.get('title','')+' '+p.get('description','')
+ tokens=words(metadata)
+ for alias in [en,entity]+p.get('identity_aliases',[]):
+  name=words(alias)
+  if not name:continue
+  if len(name)<2 and (len(name[0])<4 or (p.get('identity_kind')=='person' and alias not in (en,entity))):continue
+  if any(tokens[i:i+len(name)]==name for i in range(len(tokens)-len(name)+1)):return True
+ return False
+
+def subject_search(entity,sport,en,resolved=None):
+ if resolved is None:resolved,label=photos._wikidata_entity(entity,sport)
+ else:label=en
+ if not resolved or not (label or en):return []
+ name=label or en
+ person=any(c.get('mainsnak',{}).get('datavalue',{}).get('value',{}).get('id')=='Q5' for c in resolved.get('claims',{}).get('P31',[]))
+ # Search beyond the first category page, including US government portraits.
+ rows=photos._commons_search('"'+name.replace('"','')+'" haswbstatement:P6216=Q19652')
+ rows+=photos._commons_search('"'+name.replace('"','')+'"')
+ return [{**p,'identity_id':resolved['identity_id'],'identity_sport':sport,
+          'identity_kind':'person' if person else 'organisation',
+          'identity_aliases':resolved.get('identity_aliases',[])}
+         for p in {p['url']:p for p in rows}.values()]
 def dhash(data):
  im=ImageOps.exif_transpose(Image.open(io.BytesIO(data))).convert('L').resize((9,8))
  px=list(im.getdata());n=0
@@ -56,6 +83,13 @@ def openverse(query):
 
 def acceptable_metadata(p):
  metadata=p.get('title','')+' '+p.get('description','')
+ sport=p.get('identity_sport','')
+ conflicts={'football':r'ice hockey|basketball|\bnhl\b|\biihf\b|хокке|баскетбол',
+            'basketball':r'ice hockey|\bnhl\b|\biihf\b|soccer|хокке|футбол',
+            'hockey':r'\bbasketball\b|soccer|футбол|баскетбол',
+            'tennis':r'table tennis|soccer|ice hockey|basketball|настольн',
+            'esports':r'ice hockey|soccer|basketball'}
+ if p.get('role') in {'club_venue_illustration','archive_club_illustration'} and re.search(conflicts.get(sport,r'(?!)'),metadata,re.I):return False
  if re.search(r'\b(?:logo|crest|construction|demolition|render|ai.generated|uav|drone|unmanned|artillery|comic|cartoon|drawing|diagram|restaurant|cafe|cafeteria|shop|parking|turnstile|ticket)\b|строительств|логотип|беспилот|безпілот|артиллер|артилер|комикс|рисунок|ресторан|кафе|магазин|парков',metadata,re.I):return False
  if p.get('role')=='archive_club_illustration':
   # A portrait of an unrelated former player is not a club illustration.
@@ -80,7 +114,7 @@ def find(title,text,sport,state):
  if not entities:entities=photos.names(title,'')[:2]
  def choose(pool,until=None):
   until=until or identity_until
-  pool.sort(key=lambda p: int(next(iter(re.findall(r'(?:19|20)\d{2}',p.get('captured_at') or '')),0)),reverse=True)
+  pool.sort(key=lambda p: (bool(p.get('primary_portrait')),bool(re.search(r'cropped|portrait',p.get('title',''),re.I)),int(next(iter(re.findall(r'(?:19|20)\d{2}',p.get('captured_at') or '')),0))),reverse=True)
   pool=[p for p in pool if licensed(p) and no_credit_photo(p) and p['url'] not in state.get('img_used',[]) and acceptable_metadata(p)]
   for p in pool[:8]:
    if time.monotonic()>until:break
@@ -96,25 +130,30 @@ def find(title,text,sport,state):
   result=[]
   for p in pool:
    if not p.get('identity_id') or p.get('identity_sport')!=sport:continue
+   if person_story and p.get('identity_kind')!='person':continue
    description=p.get('description','').lower()
    conflicts={'football':r'фигурн|figure skating|ice skating','hockey':r'футбол|soccer|basketball','basketball':r'figure skating|ice hockey','tennis':r'table tennis|настольн','esports':r'figure skating'}
    if re.search(conflicts.get(sport,r'(?!)'),description):continue
-   if not p.get('primary_portrait'):
-    words=[w.casefold() for w in re.findall(r'[A-Za-zА-Яа-яЁё]{4,}',en or entity)]
-    metadata=(p.get('title','')+' '+p.get('description','')).casefold()
-    if not words or not all(w in metadata for w in words):continue
+   if not subject_matches(p,en,entity):continue
    result.append({**p,'entity':entity,'query':en or entity,'role':'archive_subject_portrait' if p.get('identity_kind')=='person' else 'archive_club_illustration'})
   return result
+ person_story=False
  for entity in entities:
   if time.monotonic()>identity_until:break
   matches,en=photos._wikidata(entity,sport)
+  person_story=person_story or any(p.get('identity_kind')=='person' for p in matches)
   selected=choose(verified(matches,en,entity))
   if selected:return selected
   if en and time.monotonic()<identity_until:
+   selected=choose(verified(subject_search(entity,sport,en),en,entity))
+   if selected:return selected
    selected=choose(verified(entity_candidates(entity,sport),en,entity))
    if selected:return selected
+ # Do not disguise a failed portrait search with a stadium/ball for a named hero.
+ # The editor can try another story on the next rotation instead.
+ if person_story:return None
  venues=[v for v in entities if re.search(r'major|masters|\bopen\b|\batp\b|\bwta\b|stadium|arena|стадион|арен|турнир|чемпионат',v,re.I)]
- for entity in list(dict.fromkeys(clubs(title+' '+text[:900])+venues))[:6]:
+ for entity in list(dict.fromkeys(clubs(title)+venues))[:6]:
   if time.monotonic()>identity_until:break
   selected=choose(photos.venue_photos(entity,sport))
   if selected:return selected

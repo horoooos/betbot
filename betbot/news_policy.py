@@ -1,5 +1,6 @@
 """Publication rules requested by the owner: real photos, no visible credits."""
 import re
+from urllib.parse import urlsplit
 
 PHOTO_ONLY_NEWS=True
 
@@ -9,6 +10,18 @@ def no_credit_photo(photo):
         return False
     name=str(photo.get('license','')).strip().casefold()
     url=str(photo.get('license_url','')).strip()
+    rights=photo.get('commons_rights') or {}
+    # Commons government/public-domain files often have no LicenseUrl at all.
+    # Accept only explicit primary-source declarations, never a guessed CC licence.
+    if (name=='public domain' and photo.get('source')=='Wikimedia Commons'
+            and urlsplit(str(photo.get('source_url',''))).hostname=='commons.wikimedia.org'
+            and '/wiki/File:' in str(photo.get('source_url',''))
+            and rights.get('Copyrighted','').casefold()=='false'
+            and rights.get('AttributionRequired','').casefold()=='false'
+            and rights.get('UsageTerms','').casefold()=='public domain'
+            and rights.get('License','').casefold()=='pd' and not rights.get('Restrictions')
+            and str(photo.get('attribution_required','')).casefold()=='false'):
+        return True
     return (name in {'cc0','cc0 1.0','public domain','pd','pdm'}
             and bool(re.fullmatch(r'https?://creativecommons\.org/publicdomain/(?:zero|mark)/1\.0(?:/deed\.[a-z-]+)?/?',url))
             and str(photo.get('attribution_required','false')).casefold() not in {'true','yes','1'})
