@@ -1564,7 +1564,7 @@
  "value_day": "2026-12-06",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-06",
- "site_stamp": "1759|11396|2026-12-06 21|6|2231ea2d8c670e62",
+ "site_stamp": "1759|11398|2026-12-06 21|6|33ceec51e2864a9e",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1736,7 +1736,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 11396,
+ "dz_last": 11398,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -2077,7 +2077,7 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 11396,
+ "vk_story_last": 11398,
  "vk_story_err": null,
  "push_weekly": "2026-49",
  "vk_story_at": 1796569905.1733565,
@@ -3535,7 +3535,7 @@
   "quote_matches": 466
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-06T21:31:27.427136+03:00",
+  "last_poll": "2026-12-06T21:33:27.118732+03:00",
   "cursor": "668",
   "posts": [
    {
@@ -4594,7 +4594,7 @@
    "401896714": "in",
    "401885381": "in",
    "401843505": "in",
-   "401899510": "pre",
+   "401899510": "in",
    "401921358": "pre",
    "401921359": "pre",
    "401913106": "pre",
@@ -12015,7 +12015,7 @@
   },
   "esports|DOTA|1847923": {
    "reason": "no_real_odds",
-   "checked_at": "2026-12-06T18:22:40.742626+00:00",
+   "checked_at": "2026-12-06T18:34:03.555894+00:00",
    "kickoff": "2026-12-06T22:00:00+03:00",
    "sport": "esports",
    "id": "1847923",
@@ -12105,7 +12105,7 @@
   },
   "football|ECU|401921358": {
    "reason": "edge_below_minimum",
-   "checked_at": "2026-12-06T18:22:26.990832+00:00",
+   "checked_at": "2026-12-06T18:33:46.120234+00:00",
    "kickoff": "2026-12-06T22:00:00+03:00",
    "sport": "football",
    "id": "401921358",
@@ -12113,14 +12113,14 @@
    "away": "Пескара",
    "priced_markets": 6,
    "market": "ТМ 2.5",
-   "probability": 0.5291,
-   "odds": 1.77,
-   "edge": -0.06349,
+   "probability": 0.5327,
+   "odds": 1.74,
+   "edge": -0.0731,
    "estimated": false
   },
   "football|ECU|401921359": {
    "reason": "insufficient_history_or_odds",
-   "checked_at": "2026-12-06T18:22:30.243449+00:00",
+   "checked_at": "2026-12-06T18:33:49.933601+00:00",
    "kickoff": "2026-12-06T22:00:00+03:00",
    "sport": "football",
    "id": "401921359",
@@ -12128,18 +12128,19 @@
    "away": "Orense"
   },
   "football|CDB|401913106": {
-   "reason": "edge_below_minimum",
-   "checked_at": "2026-12-06T18:22:31.656834+00:00",
+   "reason": "published",
+   "checked_at": "2026-12-06T18:34:00.438427+00:00",
    "kickoff": "2026-12-06T22:00:00+03:00",
    "sport": "football",
    "id": "401913106",
    "home": "Гремио",
    "away": "Палмейрас",
-   "priced_markets": 6,
-   "market": "ТМ 2.5",
-   "probability": 0.594,
-   "odds": 1.59,
-   "edge": -0.05554,
+   "market": "П2",
+   "strategy": "external_trial",
+   "source_count": 5,
+   "probability": 0.6072,
+   "odds": 1.57,
+   "edge": -0.0467,
    "estimated": false
   }
  },
@@ -48865,7 +48866,7 @@
     "profit_pct": -0.5
    },
    "football|D1|401884710": {
-    "status": "open",
+    "status": "settled",
     "id": "401884710",
     "sport": "football",
     "div": "D1",
@@ -49094,7 +49095,10 @@
        "price_kind": "author_recorded"
       }
      ]
-    }
+    },
+    "settled_at": "2026-12-06T18:33:27.118732+00:00",
+    "hit": false,
+    "profit_pct": -0.5
    },
    "football|RUS|401879789": {
     "status": "open",
@@ -49537,6 +49541,76 @@
        "published_at": "2026-12-06T15:12:00+00:00",
        "observed_at": "2026-12-06T15:19:37.216765+00:00",
        "odds": 1.49,
+       "price_kind": "author_recorded"
+      }
+     ]
+    }
+   },
+   "football|CDB|401913106": {
+    "status": "open",
+    "id": "401913106",
+    "sport": "football",
+    "div": "CDB",
+    "kickoff": "2026-12-06T22:00:00+03:00",
+    "published_at": "2026-12-06T18:33:57.001223+00:00",
+    "msg_id": 11397,
+    "tip": {
+     "key": "A",
+     "label": "П2",
+     "p": 0.6072,
+     "odds": 1.57,
+     "est": false,
+     "stake": 0.5,
+     "strategy": "external_trial",
+     "selection_mode": "external_fallback",
+     "trial_expires_at": null,
+     "probability_origin": "baseline_model",
+     "model_edge": -0.04677,
+     "source_count": 5,
+     "source_refs": [
+      {
+       "author": "/predictors/ilya-novogorodtsev-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/06-12-2026-gremio-palmeiras-2",
+       "published_at": "2026-12-06T12:59:00+00:00",
+       "observed_at": "2026-12-06T18:11:08.676297+00:00",
+       "odds": 1.68,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/dmitriy-borodin-2",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/06-12-2026-gremio-palmeiras-2",
+       "published_at": "2026-12-06T13:41:00+00:00",
+       "observed_at": "2026-12-06T13:43:02.115812+00:00",
+       "odds": 1.68,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/ludiki-magistrala",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/06-12-2026-gremio-palmeiras-2",
+       "published_at": "2026-12-06T16:09:00+00:00",
+       "observed_at": "2026-12-06T18:11:08.676297+00:00",
+       "odds": 1.68,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/zanara",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/06-12-2026-gremio-palmeiras-2",
+       "published_at": "2026-12-06T16:55:00+00:00",
+       "observed_at": "2026-12-06T18:11:08.676297+00:00",
+       "odds": 1.68,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/sergei-kitaev-3-ak",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/06-12-2026-gremio-palmeiras-2",
+       "published_at": "2026-12-06T18:19:00+00:00",
+       "observed_at": "2026-12-06T18:31:27.427136+00:00",
+       "odds": 1.68,
        "price_kind": "author_recorded"
       }
      ]
