@@ -522,7 +522,7 @@
   "https://www.sport-express.ru/football/rfpl/news/zaschitnik-krylev-sovetov-bozhin-poluchil-perelom-luchevoy-kosti-v-matche-s-mahachkalinskim-dinamo-2483146/",
   "https://www.sport-express.ru/football/rfpl/news/silkin-nazval-dinamo-favoritom-matcha-so-spartakom-2483107/"
  ],
- "news_i": 5,
+ "news_i": 2,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1577,7 +1577,7 @@
  "value_day": "2026-12-06",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-06",
- "site_stamp": "1751|11320|2026-12-06 16|6|56fec01f4d0f98ce",
+ "site_stamp": "1753|11323|2026-12-06 16|6|fe3ecd2abd45994b",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1726,7 +1726,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-06T16:31:45.191518+03:00",
+ "news_next": "2026-12-06T16:37:33.870708+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -1759,7 +1759,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 11320,
+ "dz_last": 11323,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -2100,7 +2100,7 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 11320,
+ "vk_story_last": 11323,
  "vk_story_err": null,
  "push_weekly": "2026-49",
  "vk_story_at": 1796548825.7826242,
@@ -3474,15 +3474,15 @@
   "model": {
    "weight": 0.0,
    "status": "baseline_better",
-   "settled_matches": 360,
+   "settled_matches": 361,
    "required_matches": 100,
-   "trained_at": "2026-12-06T13:29:45.191518+00:00",
+   "trained_at": "2026-12-06T13:35:33.870708+00:00",
    "candidate_weight": 0.0,
    "train_matches": 277,
-   "validation_matches": 83,
+   "validation_matches": 84,
    "validation_from": "2026-12-02T00:00:00+00:00",
-   "validation_logloss": 2.9835535092935324,
-   "validation_baseline_logloss": 2.9835535092935324
+   "validation_logloss": 2.985148776100796,
+   "validation_baseline_logloss": 2.985148776100796
   },
   "sport_models": {
    "hockey": {
@@ -3551,12 +3551,12 @@
   },
   "error": null,
   "tips": 35442,
-  "snapshots": 846,
+  "snapshots": 848,
   "unmapped_markets": 52371,
   "quote_matches": 458
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-06T16:29:45.191518+03:00",
+  "last_poll": "2026-12-06T16:35:33.870708+03:00",
   "cursor": "667",
   "posts": [
    {
@@ -4571,9 +4571,9 @@
    "401877521": "post",
    "401877512": "post",
    "401888229": "post",
-   "401875524": "in",
+   "401875524": "post",
    "401875017": "post",
-   "401879784": "in",
+   "401879784": "post",
    "401880122": "in",
    "401885037": "in",
    "401885035": "in",
@@ -4585,12 +4585,12 @@
    "401896806": "in",
    "401874733": "in",
    "401874497": "in",
-   "401875528": "pre",
-   "401875525": "pre",
-   "401881734": "pre",
-   "401881733": "pre",
-   "401843501": "pre",
-   "401901993": "pre",
+   "401875528": "in",
+   "401875525": "in",
+   "401881734": "in",
+   "401881733": "in",
+   "401843501": "in",
+   "401901993": "in",
    "401879212": "pre",
    "401878748": "pre",
    "401875029": "pre",
@@ -47230,7 +47230,7 @@
     "profit_pct": 1.01
    },
    "football|I1|401875017": {
-    "status": "open",
+    "status": "settled",
     "id": "401875017",
     "sport": "football",
     "div": "I1",
@@ -47405,7 +47405,10 @@
        "price_kind": "author_recorded"
       }
      ]
-    }
+    },
+    "settled_at": "2026-12-06T13:35:33.870708+00:00",
+    "hit": false,
+    "profit_pct": -0.5
    },
    "football|RUS|401879784": {
     "status": "open",
@@ -102033,55 +102036,33 @@
   "usage_day": "2026-12-06",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 149,
-    "tokens": 129628,
-    "rate_limited": 52
+    "requests": 152,
+    "tokens": 131151,
+    "rate_limited": 54
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 118,
-    "tokens": 124592,
-    "rate_limited": 41
+    "requests": 121,
+    "tokens": 125689,
+    "rate_limited": 43
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 92,
+    "requests": 96,
     "tokens": 0,
-    "rate_limited": 92
+    "rate_limited": 96
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 96,
+    "requests": 100,
     "tokens": 51530,
-    "rate_limited": 81
+    "rate_limited": 85
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 139,
-    "tokens": 248852,
+    "requests": 145,
+    "tokens": 259908,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1803
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 429
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1071
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 429
-   },
-   {
     "provider": "OPENROUTER_KEY",
     "model": "google/gemma-4-31b-it:free",
     "status": 429
@@ -102095,66 +102076,10 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2093
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2238
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1076
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2133
+    "tokens": 2139
    }
   ],
   "checks": [
-   {
-    "id": "no-o-ne-obyasnil-pochemu-kluby-ukhodyat-iz-dota-2",
-    "at": "2026-12-05T21:04:49.247825+00:00",
-    "status": "copyeditor_unavailable",
-    "title": "No[o]ne объяснил, почему клубы уходят из Dota 2"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/grushevskiy-o-razgromnom-porazhenii-cska-nichego-ne-ostalos-ot-toy-komandy-kotoraya-vyzyvala-simpatii-2482942/",
-    "at": "2026-12-05T21:07:10.796375+00:00",
-    "status": "photo_unavailable",
-    "title": "Грушевский о разгромном поражении ЦСКА: «Ничего не осталось от той команды, которая вызывала симпатии»"
-   },
-   {
-    "id": "team-spirit-proigrala-lgd-gaming-na-dreamleague-season-30",
-    "at": "2026-12-05T21:07:57.748213+00:00",
-    "status": "no_valid_draft",
-    "title": "Team Spirit проиграла LGD Gaming на DreamLeague Season 30"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/sobolev-obognal-panova-i-vyshel-na-16-e-mesto-sredi-luchshih-bombardirov-zenita-v-chempionatah-rossii-2482961/",
     "at": "2026-12-05T21:14:21.480478+00:00",
@@ -102683,6 +102608,26 @@
     "title": "«Факел» — «Ростов»: нападающий ростовчан Олусегун оформил дубль с добивания после пенальти",
     "review_reason": "IFAB Law 12 не подтверждает фактического содержания матча и не является доказательством обстоятельств матча.",
     "scores": null
+   },
+   {
+    "id": "navi-proshli-v-plei-off-pgl-major-singapore-2026-posle-pobedy-nad-aurora-gaming",
+    "at": "2026-12-06T13:39:51.813677+00:00",
+    "status": "quality_threshold",
+    "title": "NAVI прошли в плей-офф PGL Major Singapore 2026 после победы над Aurora Gaming",
+    "review_reason": "Исправь замечания: complete_sentences. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/smorodskaya-rukovodstvo-cska-ne-dolzhno-ostavlyat-igdisamova-2483172/",
+    "at": "2026-12-06T13:41:50.219808+00:00",
+    "status": "photo_unavailable",
+    "title": "Смородская: «Руководство ЦСКА не должно оставлять Игдисамова»"
+   },
+   {
+    "id": "kyxsan-posle-vyleta-aurora-iz-meidzhora-my-mozhem-dobit-sya-bolshego-no-yetot",
+    "at": "2026-12-06T13:42:48.226105+00:00",
+    "status": "no_valid_draft",
+    "title": "Kyxsan после вылета Aurora из мейджора: «Мы можем добиться большего. Но этот турнир был для нас не лучшим»"
    }
   ],
   "deferred": {
@@ -102696,7 +102641,10 @@
    "30e7fc7eba405b705dfb": "2026-12-06T16:49:45.191518+03:00",
    "2890cd55f9cb8bca3c8b": "2026-12-06T16:49:45.191518+03:00",
    "342ca549ba8759b0f09b": "2026-12-06T16:49:45.191518+03:00",
-   "571a83064d4d0f9a0432": "2026-12-06T16:49:45.191518+03:00"
+   "571a83064d4d0f9a0432": "2026-12-06T16:49:45.191518+03:00",
+   "8211c8aed2a8b4dc4c32": "2026-12-06T16:55:33.870708+03:00",
+   "3c313254f57df452da8b": "2026-12-06T16:55:33.870708+03:00",
+   "bfc3f28a78e266cf0abf": "2026-12-06T16:45:33.870708+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
