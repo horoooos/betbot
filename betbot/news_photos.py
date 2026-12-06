@@ -142,10 +142,14 @@ def find(title,text,sport,state):
   if time.monotonic()>identity_until:break
   matches,en=photos._wikidata(entity,sport)
   person_story=person_story or any(p.get('identity_kind')=='person' for p in matches)
+  resolved=None
+  if en and not matches:
+   resolved,_=photos._wikidata_entity(entity,sport)
+   person_story=person_story or any(c.get('mainsnak',{}).get('datavalue',{}).get('value',{}).get('id')=='Q5' for c in resolved.get('claims',{}).get('P31',[]))
   selected=choose(verified(matches,en,entity))
   if selected:return selected
   if en and time.monotonic()<identity_until:
-   selected=choose(verified(subject_search(entity,sport,en),en,entity))
+   selected=choose(verified(subject_search(entity,sport,en,resolved=resolved),en,entity))
    if selected:return selected
    selected=choose(verified(entity_candidates(entity,sport),en,entity))
    if selected:return selected
