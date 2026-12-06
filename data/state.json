@@ -509,7 +509,7 @@
   "https://www.sport-express.ru/basketball/vtb-league/news/zenit-razgromil-avtodor-s-raznicey-v-40-ochkov-v-matche-edinoy-ligi-vtb-2482851/",
   "https://www.sport-express.ru/football/rfpl/news/orlov-postavil-zenitu-chetverku-za-pervuyu-chast-sezona-i-ukazal-na-upuschenie-semaka-2483088/"
  ],
- "news_i": 4,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1564,7 +1564,7 @@
  "value_day": "2026-12-06",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-06",
- "site_stamp": "1749|11276|2026-12-06 12|6|da3d8c9271226246",
+ "site_stamp": "1749|11277|2026-12-06 12|6|da3d8c9271226246",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1713,7 +1713,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-06T12:01:30.589202+03:00",
+ "news_next": "2026-12-06T12:12:40.548020+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -1746,7 +1746,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 11276,
+ "dz_last": 11277,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -2087,7 +2087,7 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 11276,
+ "vk_story_last": 11277,
  "vk_story_err": null,
  "push_weekly": "2026-49",
  "vk_story_at": 1796496022.5054612,
@@ -3541,7 +3541,7 @@
   "quote_matches": 453
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-06T12:00:22.000998+03:00",
+  "last_poll": "2026-12-06T12:10:40.548020+03:00",
   "cursor": "666",
   "posts": [
    {
@@ -12099,18 +12099,18 @@
    "estimated": false
   },
   "esports|CS2|1817172": {
-   "reason": "no_real_odds",
-   "checked_at": "2026-12-06T08:52:01.199249+00:00",
-   "kickoff": "2026-12-06T12:00:00+03:00",
+   "reason": "no_qualified_real_market",
+   "checked_at": "2026-12-06T09:11:02.350489+00:00",
+   "kickoff": "2026-12-06T12:25:00+03:00",
    "sport": "esports",
    "id": "1817172",
    "home": "Natus Vincere",
    "away": "Aurora Gaming",
-   "priced_markets": 0,
-   "market": "Всухую (2:0 или 0:2)",
-   "probability": 0.5032,
-   "odds": 1.85,
-   "edge": -0.06908,
+   "priced_markets": 2,
+   "market": "Aurora Gaming возьмёт хотя бы карту",
+   "probability": 0.6514,
+   "odds": 1.43,
+   "edge": -0.0685,
    "estimated": true
   }
  },
@@ -101234,13 +101234,13 @@
   "usage_day": "2026-12-06",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 54,
-    "tokens": 43771,
+    "requests": 56,
+    "tokens": 46510,
     "rate_limited": 23
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 45,
-    "tokens": 44773,
+    "requests": 46,
+    "tokens": 46913,
     "rate_limited": 19
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -101264,30 +101264,22 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1859
+    "tokens": 1754
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1072
+    "tokens": 985
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 2392
+    "tokens": 2140
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/krugovoy-o-porazhenii-cska-ot-rodiny-my-obosralis-cska-ne-mozhet-proigryvat-s-takim-schetom-2482860/",
-    "at": "2026-12-05T15:38:52.660759+00:00",
-    "status": "quality_threshold",
-    "title": "Круговой — о поражении от «Родины»: «Мы обосрались. ЦСКА не может проигрывать с таким счетом»",
-    "review_reason": "Исправь замечания: quotes_exact. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
-    "scores": null
-   },
    {
     "id": "team-falcons-pokinula-pgl-major-singapore-2026-posle-porazheniya-ot-aurora",
     "at": "2026-12-05T15:39:59.768081+00:00",
@@ -101827,34 +101819,28 @@
     "at": "2026-12-06T08:57:09.819260+00:00",
     "status": "photo_unavailable",
     "title": "Орлов рассказал, как Поспелов оказался в «Балтике»: «Зенит» потерял перспективного игрока»"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/orlov-prizval-zenit-usilit-sostav-u-mantuana-nichego-ne-poluchaetsya-vendel-uzhe-ne-tot-2483089/",
+    "at": "2026-12-06T09:12:21.438844+00:00",
+    "status": "photo_unavailable",
+    "title": "Орлов призвал «Зенит» усилить состав: «У Мантуана ничего не получается. Вендел уже не тот»"
    }
   ],
   "deferred": {
-   "ada88ca430d6a1c10538": "2026-12-06T11:59:30.850220+03:00",
-   "9159a84879545f9df10b": "2026-12-06T11:59:30.850220+03:00",
-   "4dcb98ffd80afd88d848": "2026-12-06T11:59:30.850220+03:00",
-   "0ee9f8b1c9cad4e4d5f5": "2026-12-06T11:59:30.850220+03:00",
-   "c11455180663adca84d5": "2026-12-06T11:59:30.850220+03:00",
-   "7547ccc271f791f49482": "2026-12-06T11:59:30.850220+03:00",
-   "c2c8f8684c6322a45e0e": "2026-12-06T12:03:30.218862+03:00",
-   "591c4dd7ca4f346a1d23": "2026-12-06T12:03:30.218862+03:00",
-   "dc482db6eb42fc9172fc": "2026-12-06T12:03:30.218862+03:00",
-   "62e788dad3ff56173522": "2026-12-06T12:03:30.218862+03:00",
-   "7d36fb69a64f97962975": "2026-12-06T12:03:30.218862+03:00",
-   "e78b5be7ff1a1bfb3f56": "2026-12-06T12:03:30.218862+03:00",
-   "34719672efc91fd00543": "2026-12-06T12:07:30.750179+03:00",
-   "703200512ae34692f555": "2026-12-06T12:07:30.750179+03:00",
-   "82d133c646a3b085fb73": "2026-12-06T12:07:30.750179+03:00",
-   "2bced1c219bef50ce9a4": "2026-12-06T12:07:30.750179+03:00",
-   "20f4a7a3797106367907": "2026-12-06T12:07:30.750179+03:00",
-   "5cc5d3afda50fd546f1c": "2026-12-06T12:07:30.750179+03:00",
    "8e19776e2369bd7beb3a": "2026-12-06T12:13:30.856447+03:00",
    "437e085b1260f143f1e8": "2026-12-06T12:13:30.856447+03:00",
    "493fd5731d739474e667": "2026-12-06T12:15:30.589202+03:00",
    "94bbffbd99affe898a69": "2026-12-06T12:15:30.589202+03:00",
    "6a75871ef02714814d1f": "2026-12-06T12:15:30.589202+03:00",
    "f078d3ba0703aa872acb": "2026-12-06T12:15:30.589202+03:00",
-   "c5456ac2a96400501e2c": "2026-12-06T12:15:30.589202+03:00"
+   "c5456ac2a96400501e2c": "2026-12-06T12:15:30.589202+03:00",
+   "591c4dd7ca4f346a1d23": "2026-12-06T12:30:40.548020+03:00",
+   "ada88ca430d6a1c10538": "2026-12-06T12:30:40.548020+03:00",
+   "bd8d9edd2543e8a6d983": "2026-12-06T12:30:40.548020+03:00",
+   "4656ca1cab7f9caa3690": "2026-12-06T12:30:40.548020+03:00",
+   "34719672efc91fd00543": "2026-12-06T12:30:40.548020+03:00",
+   "703200512ae34692f555": "2026-12-06T12:30:40.548020+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
