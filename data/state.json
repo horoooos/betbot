@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/orlov-postavil-zenitu-chetverku-za-pervuyu-chast-sezona-i-ukazal-na-upuschenie-semaka-2483088/",
   "https://www.sport-express.ru/hockey/nhl/news/napadayuschiy-reyndzhers-dorofeev-vybyl-na-neskolko-nedel-iz-za-travmy-2483031/"
  ],
- "news_i": 3,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1712,7 +1712,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-06T12:48:40.049607+03:00",
+ "news_next": "2026-12-06T12:51:09.982243+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3354,7 +3354,7 @@
   "external_sources": {
    "providers": {
     "legalbet": {
-     "at": "2026-12-06T09:19:09.199934+00:00",
+     "at": "2026-12-06T09:49:09.982243+00:00",
      "status": "ok",
      "discovered": 0,
      "pages": 0,
@@ -3365,29 +3365,29 @@
      "contexts": 0
     },
     "livesport": {
-     "at": "2026-12-06T09:19:09.199934+00:00",
+     "at": "2026-12-06T09:49:09.982243+00:00",
      "status": "ok",
      "discovered": 15,
      "pages": 6,
-     "opinions": 10,
-     "mapped": 6,
+     "opinions": 6,
+     "mapped": 3,
      "articles_available": 26,
-     "next_offset": 20,
+     "next_offset": 11,
      "contexts": 6
     },
     "metaratings": {
-     "at": "2026-12-06T09:19:09.199934+00:00",
+     "at": "2026-12-06T09:49:09.982243+00:00",
      "status": "ok",
      "discovered": 13,
      "pages": 6,
      "opinions": 24,
-     "mapped": 8,
+     "mapped": 5,
      "articles_available": 40,
-     "next_offset": 16,
+     "next_offset": 9,
      "contexts": 6
     },
     "rb": {
-     "at": "2026-12-06T09:19:09.199934+00:00",
+     "at": "2026-12-06T09:49:09.982243+00:00",
      "status": "ok",
      "discovered": 1,
      "pages": 1,
@@ -3398,14 +3398,14 @@
      "contexts": 1
     },
     "vseprosport": {
-     "at": "2026-12-06T09:19:09.199934+00:00",
+     "at": "2026-12-06T09:49:09.982243+00:00",
      "status": "ok",
      "discovered": 8,
      "pages": 6,
      "opinions": 0,
      "mapped": 0,
      "articles_available": 10,
-     "next_offset": 7,
+     "next_offset": 13,
      "contexts": 6
     }
    },
@@ -3542,7 +3542,7 @@
   "quote_matches": 454
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-06T12:47:09.387975+03:00",
+  "last_poll": "2026-12-06T12:49:09.982243+03:00",
   "cursor": "666",
   "posts": [
    {
@@ -101369,13 +101369,13 @@
   "usage_day": "2026-12-06",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 63,
-    "tokens": 54111,
-    "rate_limited": 24
+    "requests": 71,
+    "tokens": 63159,
+    "rate_limited": 25
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 56,
-    "tokens": 61982,
+    "requests": 60,
+    "tokens": 68097,
     "rate_limited": 20
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -101398,45 +101398,22 @@
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1606
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 889
+    "status": 429
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 2222
+    "tokens": 1535
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 903
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/igdisamov-o-rabote-glavnym-trenerom-cska-mne-ne-stydno-za-etot-period-ya-trudilsya-chestno-i-ot-dushi-2482863/",
-    "at": "2026-12-05T15:46:49.588145+00:00",
-    "status": "quality_threshold",
-    "title": "Игдисамов — о работе главным тренером ЦСКА: «Мне не стыдно за этот период. Я трудился честно и от души»",
-    "review_reason": "Исправь замечания: quotes_exact. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
-    "scores": null
-   },
-   {
-    "id": "kambek-nafany-luchshaya-istoriya-na-yetom-meidzhore-mauisnake-pokhvalil-kapitana",
-    "at": "2026-12-05T15:48:58.883301+00:00",
-    "status": "photo_unavailable",
-    "title": "«Камбэк nafany — лучшая история на этом мейджоре» — Mauisnake похвалил капитана 1w Team"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/kislyak-o-krupnom-porazhenii-cska-ot-rodiny-obosralis-hochetsya-vylezti-iz-etogo-govna-2482850/",
-    "at": "2026-12-05T15:52:17.685097+00:00",
-    "status": "editor_rejected",
-    "title": "Кисляк — о крупном поражении ЦСКА от «Родины»: «Обосрались. Хочется вылезти из этого говна»",
-    "review_reason": "В абзаце 2 числа 26 и 4 не подтверждены.",
-    "scores": null
-   },
    {
     "id": "team-falcons-pokinula-pgl-major-singapore-2026-posle-porazheniya-ot-aurora",
     "at": "2026-12-05T15:53:25.360958+00:00",
@@ -101961,19 +101938,34 @@
     "status": "published",
     "title": "Нападающий «Рейнджерс» Дорофеев выбыл на несколько недель из-за травмы",
     "message_id": 11278
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-krasnodar-vedet-rabotu-po-podpisaniyu-eks-napadayuschego-zenita-azmuna-2483114/",
+    "at": "2026-12-06T09:50:53.473292+00:00",
+    "status": "photo_unavailable",
+    "title": "Источник: «Краснодар» ведет работу по подписанию экс-нападающего «Зенита» Азмуна"
+   },
+   {
+    "id": "ninjas-in-pyjamas-obygrali-legacy-i-zarabotali-slot-v-plei-off-pgl-major",
+    "at": "2026-12-06T09:51:15.707528+00:00",
+    "status": "body_too_thin",
+    "title": "Ninjas in Pyjamas обыграли Legacy и заработали слот в плей-офф PGL Major Singapore 2026",
+    "review_reason": "Материал слишком сухой: нужны минимум 3 разных содержательных абзаца и 550 знаков. Используй детали и контекст исходников без выдумок и повторов.",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/gazizov-dopustil-uhod-dzhavada-zimoy-razgovory-po-nemu-vsegda-est-2483110/",
+    "at": "2026-12-06T09:51:21.080743+00:00",
+    "status": "copyeditor_unavailable",
+    "title": "Газизов допустил уход Джавада зимой: «Разговоры по нему всегда есть»"
    }
   ],
   "deferred": {
-   "591c4dd7ca4f346a1d23": "2026-12-06T12:30:40.548020+03:00",
-   "ada88ca430d6a1c10538": "2026-12-06T12:30:40.548020+03:00",
-   "bd8d9edd2543e8a6d983": "2026-12-06T12:30:40.548020+03:00",
-   "4656ca1cab7f9caa3690": "2026-12-06T12:30:40.548020+03:00",
-   "34719672efc91fd00543": "2026-12-06T12:30:40.548020+03:00",
-   "703200512ae34692f555": "2026-12-06T12:30:40.548020+03:00",
-   "161e60c5a1cfe09eb1cf": "2026-12-06T12:36:40.049607+03:00",
-   "437e085b1260f143f1e8": "2026-12-06T12:36:40.049607+03:00",
-   "633492339077c65cc599": "2026-12-06T12:36:40.049607+03:00",
-   "4dcb98ffd80afd88d848": "2026-12-06T12:36:40.049607+03:00"
+   "ada88ca430d6a1c10538": "2026-12-06T13:09:09.982243+03:00",
+   "501b0fe2846ec9b5b40f": "2026-12-06T13:09:09.982243+03:00",
+   "437e085b1260f143f1e8": "2026-12-06T13:09:09.982243+03:00",
+   "074322bb9a761a31ccab": "2026-12-06T13:09:09.982243+03:00",
+   "a4139d6dc8cead536da0": "2026-12-06T12:59:09.982243+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
