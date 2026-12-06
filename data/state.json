@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/silkin-nazval-dinamo-favoritom-matcha-so-spartakom-2483107/",
   "https://www.sport-express.ru/basketball/nba/news/karri-priznalsya-chto-travma-zastavila-ego-zadumatsya-o-zavershenii-karery-2483096/"
  ],
- "news_i": 5,
+ "news_i": 2,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1712,7 +1712,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-06T17:31:02.403130+03:00",
+ "news_next": "2026-12-06T17:38:14.933643+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3544,7 +3544,7 @@
   "quote_matches": 460
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-06T17:29:02.403130+03:00",
+  "last_poll": "2026-12-06T17:36:14.933643+03:00",
   "cursor": "667",
   "posts": [
    {
@@ -4587,7 +4587,7 @@
    "401876377": "in",
    "401896718": "in",
    "401879791": "in",
-   "401884711": "pre",
+   "401884711": "in",
    "401874543": "pre",
    "401850711": "pre",
    "401882785": "pre",
@@ -12020,7 +12020,7 @@
   },
   "football|DNK|401874543": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-06T14:24:18.740208+00:00",
+   "checked_at": "2026-12-06T14:36:35.674204+00:00",
    "kickoff": "2026-12-06T18:00:00+03:00",
    "sport": "football",
    "id": "401874543",
@@ -12035,7 +12035,7 @@
   },
   "football|CHI|401850711": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-06T14:24:19.580523+00:00",
+   "checked_at": "2026-12-06T14:36:36.399022+00:00",
    "kickoff": "2026-12-06T18:00:00+03:00",
    "sport": "football",
    "id": "401850711",
@@ -12043,14 +12043,14 @@
    "away": "Универсидад Католика",
    "priced_markets": 6,
    "market": "П2 и ТБ 1.5",
-   "probability": 0.4758,
-   "odds": 1.95,
-   "edge": -0.07219,
+   "probability": 0.453,
+   "odds": 2.05,
+   "edge": -0.07135,
    "estimated": true
   },
   "football|SP1|401882785": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-06T14:24:21.193335+00:00",
+   "checked_at": "2026-12-06T14:36:37.793628+00:00",
    "kickoff": "2026-12-06T18:15:00+03:00",
    "sport": "football",
    "id": "401882785",
@@ -12065,7 +12065,7 @@
   },
   "football|SP2|401883099": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-06T14:24:22.812154+00:00",
+   "checked_at": "2026-12-06T14:36:39.250208+00:00",
    "kickoff": "2026-12-06T18:15:00+03:00",
    "sport": "football",
    "id": "401883099",
@@ -12080,7 +12080,7 @@
   },
   "football|FAC|401933794": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-06T14:24:23.660241+00:00",
+   "checked_at": "2026-12-06T14:36:39.974408+00:00",
    "kickoff": "2026-12-06T18:15:00+03:00",
    "sport": "football",
    "id": "401933794",
@@ -103006,41 +103006,53 @@
   "usage_day": "2026-12-06",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 164,
-    "tokens": 137799,
-    "rate_limited": 61
+    "requests": 166,
+    "tokens": 139206,
+    "rate_limited": 62
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 131,
-    "tokens": 132596,
-    "rate_limited": 48
+    "requests": 134,
+    "tokens": 134198,
+    "rate_limited": 50
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 110,
+    "requests": 115,
     "tokens": 0,
-    "rate_limited": 110
+    "rate_limited": 115
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 114,
+    "requests": 119,
     "tokens": 51530,
-    "rate_limited": 99
+    "rate_limited": 104
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 162,
-    "tokens": 292035,
+    "requests": 170,
+    "tokens": 306565,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
     "status": 429
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2094
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 920
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -103056,7 +103068,7 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2619
+    "tokens": 2268
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -103071,33 +103083,38 @@
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
-    "status": "unavailable",
-    "error": "ReadTimeout"
+    "status": 200,
+    "tokens": 2487
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1390
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2605
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/basketball/euroleague/news/zaschitnik-partizana-luka-vildosa-pereneset-operaciyu-iz-za-pereloma-chetvertoy-pyastnoy-kosti-levoy-ruki-2482964/",
-    "at": "2026-12-05T21:46:48.850050+00:00",
-    "status": "quality_threshold",
-    "title": "Защитник «Партизана» Вильдоса перенесет операцию из-за перелома кисти",
-    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
-    "scores": null
-   },
-   {
-    "id": "no-o-ne-vernut-sistemu-s-tremya-meidzhorami-i-the-international-luchsheye-chto",
-    "at": "2026-12-05T21:49:12.987055+00:00",
-    "status": "photo_unavailable",
-    "title": "No[o]ne: «Вернуть систему с тремя мейджорами и The International — лучшее, что было бы с Dota 2»"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/grushevskiy-o-razgromnom-porazhenii-cska-nichego-ne-ostalos-ot-toy-komandy-kotoraya-vyzyvala-simpatii-2482942/",
-    "at": "2026-12-05T21:55:38.667686+00:00",
-    "status": "quality_threshold",
-    "title": "Грушевский о разгромном поражении ЦСКА: «Ничего не осталось от той команды, которая вызывала симпатии»",
-    "review_reason": "Исправь замечания: quotes_exact. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
-    "scores": null
-   },
    {
     "id": "no-o-ne-obyasnil-pochemu-kluby-ukhodyat-iz-dota-2",
     "at": "2026-12-05T22:00:41.203404+00:00",
@@ -103623,18 +103640,39 @@
     "at": "2026-12-06T14:35:21.293653+00:00",
     "status": "copyeditor_unavailable",
     "title": "«Факел» — «Ростов»: нападающий ростовчан Олусегун оформил дубль с добивания после пенальти"
+   },
+   {
+    "id": "xtreme-gaming-proigrala-navi-na-dreamleague-season-30",
+    "at": "2026-12-06T14:37:03.049972+00:00",
+    "status": "no_valid_draft",
+    "title": "Xtreme Gaming проиграла NAVI на DreamLeague Season 30"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/bystrov-o-krupnom-porazhenii-cska-ot-rodiny-ne-predstavlyayu-chto-sdelal-by-akinfeev-2483187/",
+    "at": "2026-12-06T14:38:55.008608+00:00",
+    "status": "photo_unavailable",
+    "title": "Быстров о крупном поражении ЦСКА от «Родины»: «Не представляю, что сделал бы Акинфеев»"
+   },
+   {
+    "id": "kyxsan-posle-vyleta-aurora-iz-meidzhora-my-mozhem-dobit-sya-bolshego-no-yetot",
+    "at": "2026-12-06T14:43:52.104074+00:00",
+    "status": "quality_threshold",
+    "title": "Kyxsan после вылета Aurora из мейджора: «Мы можем добиться большего. Но этот турнир был для нас не лучшим»",
+    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
    }
   ],
   "deferred": {
    "8211c8aed2a8b4dc4c32": "2026-12-06T17:45:46.975967+03:00",
-   "b29a37562f314aae07ff": "2026-12-06T17:35:46.975967+03:00",
-   "33d5b146f4129fa5537d": "2026-12-06T17:35:46.975967+03:00",
    "5891f8e81cd41e9c6a40": "2026-12-06T17:49:02.403130+03:00",
    "de0c435ab8ec9597b377": "2026-12-06T17:49:02.403130+03:00",
    "abd915c9314fec5429b3": "2026-12-06T17:49:02.403130+03:00",
    "62e788dad3ff56173522": "2026-12-06T17:49:02.403130+03:00",
    "2143012e03f06e58c735": "2026-12-06T17:39:02.403130+03:00",
-   "2f7c0d0bdc2fe220241d": "2026-12-06T17:49:02.403130+03:00"
+   "2f7c0d0bdc2fe220241d": "2026-12-06T17:49:02.403130+03:00",
+   "33d5b146f4129fa5537d": "2026-12-06T17:46:14.933643+03:00",
+   "b29a37562f314aae07ff": "2026-12-06T17:56:14.933643+03:00",
+   "bfc3f28a78e266cf0abf": "2026-12-06T17:56:14.933643+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
