@@ -509,7 +509,7 @@
   "https://www.sport-express.ru/basketball/nba/news/karri-priznalsya-chto-travma-zastavila-ego-zadumatsya-o-zavershenii-karery-2483096/",
   "https://www.sport-express.ru/basketball/vtb-league/news/zaycev-nikonov-sdelal-vse-pravilno-u-nego-bolshoe-buduschee-2483123/"
  ],
- "news_i": 3,
+ "news_i": 0,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1564,7 +1564,7 @@
  "value_day": "2026-12-06",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-06",
- "site_stamp": "1757|11372|2026-12-06 19|6|ded7b2dc8cba484a",
+ "site_stamp": "1757|11373|2026-12-06 19|6|ded7b2dc8cba484a",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1713,7 +1713,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-06T19:39:00.826317+03:00",
+ "news_next": "2026-12-06T19:42:12.779073+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -1746,7 +1746,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 11372,
+ "dz_last": 11373,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -2087,7 +2087,7 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 11372,
+ "vk_story_last": 11373,
  "vk_story_err": null,
  "push_weekly": "2026-49",
  "vk_story_at": 1796569905.1733565,
@@ -3545,7 +3545,7 @@
   "quote_matches": 462
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-06T19:37:00.826317+03:00",
+  "last_poll": "2026-12-06T19:40:12.779073+03:00",
   "cursor": "668",
   "posts": [
    {
@@ -4604,7 +4604,7 @@
    "401876380": "in",
    "401879209": "in",
    "401884710": "in",
-   "401879789": "pre",
+   "401879789": "in",
    "401875006": "pre",
    "401874560": "pre",
    "401937455": "pre",
@@ -12083,7 +12083,7 @@
   },
   "football|SP1|401882782": {
    "reason": "edge_below_minimum",
-   "checked_at": "2026-12-06T16:28:41.752082+00:00",
+   "checked_at": "2026-12-06T16:40:32.144214+00:00",
    "kickoff": "2026-12-06T20:30:00+03:00",
    "sport": "football",
    "id": "401882782",
@@ -12098,7 +12098,7 @@
   },
   "football|SP2|401882292": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-06T16:28:42.465794+00:00",
+   "checked_at": "2026-12-06T16:40:32.813406+00:00",
    "kickoff": "2026-12-06T20:30:00+03:00",
    "sport": "football",
    "id": "401882292",
@@ -12113,7 +12113,7 @@
   },
   "football|SP2|401882290": {
    "reason": "edge_below_minimum",
-   "checked_at": "2026-12-06T16:28:43.198344+00:00",
+   "checked_at": "2026-12-06T16:40:33.544907+00:00",
    "kickoff": "2026-12-06T20:30:00+03:00",
    "sport": "football",
    "id": "401882290",
@@ -12128,7 +12128,7 @@
   },
   "football|G1|401896714": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-06T16:28:43.930085+00:00",
+   "checked_at": "2026-12-06T16:40:34.272329+00:00",
    "kickoff": "2026-12-06T20:30:00+03:00",
    "sport": "football",
    "id": "401896714",
@@ -104030,46 +104030,96 @@
   "usage_day": "2026-12-06",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 204,
-    "tokens": 155507,
-    "rate_limited": 88
+    "requests": 208,
+    "tokens": 157309,
+    "rate_limited": 91
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 168,
+    "requests": 170,
     "tokens": 151438,
-    "rate_limited": 70
+    "rate_limited": 72
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 171,
+    "requests": 178,
     "tokens": 0,
-    "rate_limited": 171
+    "rate_limited": 178
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 175,
+    "requests": 182,
     "tokens": 51530,
-    "rate_limited": 160
+    "rate_limited": 167
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 264,
-    "tokens": 483583,
+    "requests": 276,
+    "tokens": 507353,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2268
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 959
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
     "status": 429
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1548
+    "tokens": 2477
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2497
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2388
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1220
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
     "status": 429
    },
    {
@@ -104086,28 +104136,10 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 880
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1682
+    "tokens": 2531
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/gazizov-dopustil-uhod-dzhavada-zimoy-razgovory-po-nemu-vsegda-est-2483110/",
-    "at": "2026-12-06T10:07:25.080098+00:00",
-    "status": "photo_unavailable",
-    "title": "Газизов допустил уход Джавада зимой: «Разговоры по нему всегда есть»"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/semshov-o-shvarce-na-dannyy-moment-on-opravdyvaet-ozhidaniya-2483099/",
-    "at": "2026-12-06T10:08:02.895738+00:00",
-    "status": "photo_unavailable",
-    "title": "Семшов — о Шварце: «На данный момент он оправдывает ожидания»"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-krasnodar-vedet-rabotu-po-podpisaniyu-eks-napadayuschego-zenita-azmuna-2483114/",
     "at": "2026-12-06T10:16:24.975395+00:00",
@@ -104644,11 +104676,23 @@
     "at": "2026-12-06T16:39:56.008856+00:00",
     "status": "photo_unavailable",
     "title": "Chopper о NAVI: «По слухам, там будет две замены»"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/gollandiya/news/v-chempionate-niderlandov-perenesli-match-ekselsiora-s-ado-den-haag-iz-za-virusnoy-infekcii-6-dekabrya-2026-2483212/",
+    "at": "2026-12-06T16:45:42.006685+00:00",
+    "status": "photo_unavailable",
+    "title": "Матч чемпионата Нидерландов перенесли из-за вирусной инфекции в «Эксельсиоре»"
+   },
+   {
+    "id": "xertion-o-vylete-mouz-iz-meidzhora-u-nas-nikogda-ne-bylo-boleye-podkhodyashchikh",
+    "at": "2026-12-06T16:50:25.718867+00:00",
+    "status": "editor_rejected",
+    "title": "XertioN о вылете MOUZ из мейджора: «У нас никогда не было более подходящих условий для того, чтобы выиграть мейджор»",
+    "review_reason": "Неверно выбраны подтверждения чисел для абзацев: [\"2026\"]",
+    "scores": null
    }
   ],
   "deferred": {
-   "2143012e03f06e58c735": "2026-12-06T19:39:03.342510+03:00",
-   "e6abf877272efeb48330": "2026-12-06T19:39:03.342510+03:00",
    "aedf13e5614f63b3867e": "2026-12-06T19:46:22.829103+03:00",
    "89e6cb91467b70785a73": "2026-12-06T19:46:22.829103+03:00",
    "d263e931015f5e678acc": "2026-12-06T19:46:22.829103+03:00",
@@ -104665,7 +104709,13 @@
    "84826ad44fb1a425dc4e": "2026-12-06T19:57:00.826317+03:00",
    "112546f3f858afb7a12f": "2026-12-06T19:57:00.826317+03:00",
    "7ba79425fc2cf09c5b94": "2026-12-06T19:57:00.826317+03:00",
-   "d998071d26d54f6bafc7": "2026-12-06T19:57:00.826317+03:00"
+   "d998071d26d54f6bafc7": "2026-12-06T19:57:00.826317+03:00",
+   "f4cae83f3060e9701b27": "2026-12-06T20:00:12.779073+03:00",
+   "5e74fd61f556c0eac114": "2026-12-06T20:00:12.779073+03:00",
+   "2f7c0d0bdc2fe220241d": "2026-12-06T20:00:12.779073+03:00",
+   "ebeb4823f01672bd0a6a": "2026-12-06T20:00:12.779073+03:00",
+   "dc9ef3dd73d7c4caf819": "2026-12-06T20:00:12.779073+03:00",
+   "c2526c2210f9ee4ecfaa": "2026-12-06T20:00:12.779073+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
