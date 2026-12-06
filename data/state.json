@@ -5,7 +5,7 @@
  },
  "learned": "2026-12-06",
  "schedule_day": "2026-12-06",
- "content_slot": "2026-12-06-20",
+ "content_slot": "2026-12-06-22",
  "news_seen": [
   "https://www.sport-express.ru/football/liga-konferencij/news/otec-prezidenta-federacii-futbola-bosnii-udaril-belgiyskogo-sudyu-2480022/",
   "https://www.sport-express.ru/football/rfpl/news/gazzaev-i-zenit-i-cska-ponimayut-chto-nahodyatsya-v-tablice-ne-tam-gde-by-im-hotelos-2480020/",
@@ -509,7 +509,7 @@
   "https://www.sport-express.ru/basketball/nba/news/karri-priznalsya-chto-travma-zastavila-ego-zadumatsya-o-zavershenii-karery-2483096/",
   "https://www.sport-express.ru/basketball/vtb-league/news/zaycev-nikonov-sdelal-vse-pravilno-u-nego-bolshoe-buduschee-2483123/"
  ],
- "news_i": 3,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1564,7 +1564,7 @@
  "value_day": "2026-12-06",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-06",
- "site_stamp": "1761|11408|2026-12-06 21|6|2ef17431decc6a4d",
+ "site_stamp": "1761|11410|2026-12-06 22|6|2ef17431decc6a4d",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1703,7 +1703,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-06T22:00:54.590326+03:00",
+ "news_next": "2026-12-06T22:05:04.454110+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -1736,7 +1736,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 11408,
+ "dz_last": 11410,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -2077,7 +2077,7 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 11408,
+ "vk_story_last": 11410,
  "vk_story_err": null,
  "push_weekly": "2026-49",
  "vk_story_at": 1796569905.1733565,
@@ -3530,12 +3530,12 @@
   },
   "error": null,
   "tips": 35868,
-  "snapshots": 866,
+  "snapshots": 868,
   "unmapped_markets": 53005,
   "quote_matches": 467
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-06T22:01:04.000310+03:00",
+  "last_poll": "2026-12-06T22:03:04.454110+03:00",
   "cursor": "668",
   "posts": [
    {
@@ -4419,10 +4419,6 @@
    "401892870": "post",
    "401909452": "post",
    "401909453": "post",
-   "401882780": "post",
-   "401883096": "post",
-   "401876678": "post",
-   "401888365": "post",
    "401901999": "post",
    "401901995": "post",
    "401874975": "post",
@@ -4595,8 +4591,8 @@
    "401885381": "in",
    "401843505": "in",
    "401899510": "in",
-   "401921358": "pre",
-   "401921359": "pre",
+   "401921358": "in",
+   "401921359": "in",
    "401913106": "pre",
    "401874995": "pre",
    "401876383": "pre",
@@ -4626,7 +4622,7 @@
    "1847920": "in",
    "1847922": "in",
    "1847921": "in",
-   "1847923": "pre",
+   "1847923": "in",
    "401900898": "pre",
    "401882293": "pre",
    "401888235": "pre",
@@ -49446,7 +49442,7 @@
     "profit_pct": 0.375
    },
    "football|I1|401875006": {
-    "status": "open",
+    "status": "settled",
     "id": "401875006",
     "sport": "football",
     "div": "I1",
@@ -49549,7 +49545,10 @@
        "price_kind": "author_recorded"
       }
      ]
-    }
+    },
+    "settled_at": "2026-12-06T19:03:04.454110+00:00",
+    "hit": true,
+    "profit_pct": 0.21
    },
    "football|CDB|401913106": {
     "status": "open",
@@ -104271,70 +104270,37 @@
   "usage_day": "2026-12-06",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 246,
-    "tokens": 176727,
-    "rate_limited": 116
+    "requests": 249,
+    "tokens": 178240,
+    "rate_limited": 118
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 210,
-    "tokens": 170669,
-    "rate_limited": 99
+    "requests": 213,
+    "tokens": 172176,
+    "rate_limited": 101
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 250,
+    "requests": 253,
     "tokens": 0,
-    "rate_limited": 250
+    "rate_limited": 253
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 254,
+    "requests": 257,
     "tokens": 51530,
-    "rate_limited": 239
+    "rate_limited": 242
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 395,
-    "tokens": 716343,
+    "requests": 400,
+    "tokens": 724539,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
     "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1567
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 924
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1718
-   },
-   {
-    "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1774
+    "tokens": 1513
    },
    {
     "provider": "GROQ_KEY",
@@ -104355,44 +104321,16 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2030
+    "tokens": 1084
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1044
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
+    "tokens": 1757
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/fakel-rostov-napadayuschiy-rostovchan-olusegun-oformil-dubl-2483164/",
-    "at": "2026-12-06T14:35:21.293653+00:00",
-    "status": "copyeditor_unavailable",
-    "title": "«Факел» — «Ростов»: нападающий ростовчан Олусегун оформил дубль с добивания после пенальти"
-   },
-   {
-    "id": "xtreme-gaming-proigrala-navi-na-dreamleague-season-30",
-    "at": "2026-12-06T14:37:03.049972+00:00",
-    "status": "no_valid_draft",
-    "title": "Xtreme Gaming проиграла NAVI на DreamLeague Season 30"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/bystrov-o-krupnom-porazhenii-cska-ot-rodiny-ne-predstavlyayu-chto-sdelal-by-akinfeev-2483187/",
-    "at": "2026-12-06T14:38:55.008608+00:00",
-    "status": "photo_unavailable",
-    "title": "Быстров о крупном поражении ЦСКА от «Родины»: «Не представляю, что сделал бы Акинфеев»"
-   },
    {
     "id": "kyxsan-posle-vyleta-aurora-iz-meidzhora-my-mozhem-dobit-sya-bolshego-no-yetot",
     "at": "2026-12-06T14:43:52.104074+00:00",
@@ -104914,6 +104852,24 @@
     "title": "СМИ: NAVI и Legacy нацелились на выкуп контракта киберспортсмена из Бразилии",
     "review_reason": "В абзаце 0 утверждается, что клубы «объявили о желании», что противоречит источнику (S1.3: «Пока клубы не прокомментировали слухи», S1.2: информация от портала со ссылкой на источники). Это искажение фактов: слухи не являются официальным объявлением. Также в абзаце 3 утверждается, что организации «уже ведут переговоры», что не подтверждено источником (S1.1 говорит о соревновании за подписание, S1.",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/dinamo-vpervye-v-istorii-stalo-zimnim-chempionom-rpl-2483276/",
+    "at": "2026-12-06T19:05:40.161446+00:00",
+    "status": "photo_unavailable",
+    "title": "«Динамо» впервые в истории стало зимним чемпионом РПЛ"
+   },
+   {
+    "id": "tn1r-posle-vykhoda-spirit-v-plei-off-meidzhora-kto-polysel",
+    "at": "2026-12-06T19:08:17.284144+00:00",
+    "status": "no_valid_draft",
+    "title": "TN1R после выхода Spirit в плей-офф мейджора: «Кто полысел?»"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/dinamo-povtorilo-antirekord-chempionata-rossii-po-udaleniyam-v-chetyreh-turah-podryad-2483274/",
+    "at": "2026-12-06T19:09:40.125047+00:00",
+    "status": "photo_unavailable",
+    "title": "«Динамо» повторило антирекорд чемпионата России по удалениям в четырех турах подряд"
    }
   ],
   "deferred": {
@@ -104930,7 +104886,10 @@
    "5891f8e81cd41e9c6a40": "2026-12-06T22:18:54.590326+03:00",
    "8e64bb66891c12372c6e": "2026-12-06T22:18:54.590326+03:00",
    "c085f57a97a00a1d053b": "2026-12-06T22:18:54.590326+03:00",
-   "de0c435ab8ec9597b377": "2026-12-06T22:18:54.590326+03:00"
+   "de0c435ab8ec9597b377": "2026-12-06T22:18:54.590326+03:00",
+   "59af05129b7ed7276b5c": "2026-12-06T22:23:04.454110+03:00",
+   "acc7bc2bcb7c98a1c356": "2026-12-06T22:13:04.454110+03:00",
+   "59010b719f2c2cdb2088": "2026-12-06T22:23:04.454110+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
