@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/petrov-o-pobede-krasnodara-nad-rubinom-glavnoe-chto-vyigrali-i-ne-otstali-ot-liderov-2483307/",
   "https://www.sport-express.ru/football/rfpl/news/lunev-soobschil-chto-v-ponedelnik-proydet-mrt-posle-travmy-v-derbi-so-spartakom-2483265/"
  ],
- "news_i": 4,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1567,7 +1567,7 @@
  "value_day": "2026-12-06",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-06",
- "site_stamp": "1764|11446|2026-12-07 00|6|ca273e256ce5c86b",
+ "site_stamp": "1764|11446|2026-12-07 01|6|ca273e256ce5c86b",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1708,7 +1708,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-07T01:01:52.789751+03:00",
+ "news_next": "2026-12-07T01:03:53.274819+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3544,12 +3544,12 @@
   },
   "error": null,
   "tips": 36122,
-  "snapshots": 873,
+  "snapshots": 875,
   "unmapped_markets": 53447,
   "quote_matches": 472
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-07T00:59:52.789751+03:00",
+  "last_poll": "2026-12-07T01:01:53.274819+03:00",
   "cursor": "670",
   "posts": [
    {
@@ -4434,11 +4434,6 @@
    "401909452": "post",
    "401909453": "post",
    "401879210": "post",
-   "401888234": "post",
-   "401881735": "post",
-   "401874722": "post",
-   "401901997": "post",
-   "401901996": "post",
    "401899512": "post",
    "401876384": "post",
    "401879788": "post",
@@ -4571,7 +4566,7 @@
    "401850714": "in",
    "401921314": "in",
    "401937453": "pre",
-   "401936534": "pre",
+   "401936534": "in",
    "401937447": "pre",
    "401937613": "pre",
    "401937614": "pre",
@@ -105824,35 +105819,52 @@
   "usage_day": "2026-12-07",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 14,
-    "tokens": 13392,
-    "rate_limited": 4
+    "requests": 19,
+    "tokens": 16652,
+    "rate_limited": 6
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 11,
+    "requests": 12,
     "tokens": 11260,
-    "rate_limited": 3
+    "rate_limited": 4
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 3,
+    "requests": 5,
     "tokens": 0,
-    "rate_limited": 3
+    "rate_limited": 5
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 3,
+    "requests": 5,
     "tokens": 0,
-    "rate_limited": 3
+    "rate_limited": 5
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 5,
-    "tokens": 7649,
+    "requests": 8,
+    "tokens": 12915,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
     "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1515
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 881
+   },
+   {
+    "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
     "status": 429
    },
    {
@@ -105869,25 +105881,19 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1767
+    "tokens": 1759
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1909
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 828
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1488
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1591
+    "tokens": 864
    },
    {
     "provider": "GROQ_KEY",
@@ -105895,45 +105901,23 @@
     "status": 429
    },
    {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 969
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1414
+    "tokens": 1598
    }
   ],
   "checks": [
-   {
-    "id": "navi-proshli-v-plei-off-pgl-major-singapore-2026-posle-pobedy-nad-aurora-gaming",
-    "at": "2026-12-06T16:33:14.254948+00:00",
-    "status": "no_valid_draft",
-    "title": "NAVI прошли в плей-офф PGL Major Singapore 2026 после победы над Aurora Gaming"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/spartak-dinamo-m-schet-i-rezultat-matcha-17-tura-rpl-6-dekabrya-2026-2483236/",
-    "at": "2026-12-06T16:36:47.124400+00:00",
-    "status": "editor_rejected",
-    "title": "«Динамо» победило «Спартак» и обошло «Зенит» в таблице",
-    "review_reason": "В абзаце 0 числа 80 не подтверждены фрагментами",
-    "scores": null
-   },
-   {
-    "id": "chopper-o-navi-po-slukham-tam-budet-dve-zameny",
-    "at": "2026-12-06T16:39:56.008856+00:00",
-    "status": "photo_unavailable",
-    "title": "Chopper о NAVI: «По слухам, там будет две замены»"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/gollandiya/news/v-chempionate-niderlandov-perenesli-match-ekselsiora-s-ado-den-haag-iz-za-virusnoy-infekcii-6-dekabrya-2026-2483212/",
-    "at": "2026-12-06T16:45:42.006685+00:00",
-    "status": "photo_unavailable",
-    "title": "Матч чемпионата Нидерландов перенесли из-за вирусной инфекции в «Эксельсиоре»"
-   },
    {
     "id": "xertion-o-vylete-mouz-iz-meidzhora-u-nas-nikogda-ne-bylo-boleye-podkhodyashchikh",
     "at": "2026-12-06T16:50:25.718867+00:00",
@@ -106437,6 +106421,32 @@
     "at": "2026-12-06T22:01:06.847376+00:00",
     "status": "topic_cooldown",
     "title": "Нападающий «Спартака» Угальде — о поражении от «Динамо»: «Нам больно и горько»"
+   },
+   {
+    "id": "tn1r-posle-vykhoda-spirit-v-plei-off-meidzhora-kto-polysel",
+    "at": "2026-12-06T22:04:56.159116+00:00",
+    "status": "quantity_relation_mismatch",
+    "title": "TN1R после выхода Spirit в плей-офф мейджора: «Кто полысел?»",
+    "review_reason": "",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/shvarc-o-pervom-meste-dinamo-v-rpl-ne-sobiraemsya-prazdnovat-zimnee-chempionstvo-2483262/",
+    "at": "2026-12-06T22:05:00.429586+00:00",
+    "status": "topic_cooldown",
+    "title": "Шварц — о первом месте «Динамо» в РПЛ: «Не собираемся праздновать зимнее чемпионство»"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/trener-dinamo-shvarc-o-pobede-nad-spartakom-ochen-gord-za-svoih-rebyat-2483255/",
+    "at": "2026-12-06T22:05:03.902732+00:00",
+    "status": "topic_cooldown",
+    "title": "Тренер «Динамо» Шварц — о победе над «Спартаком»: «Очень горд за своих ребят»"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/gendirektor-dinamo-pivovarov-posle-pobedy-nad-spartakom-za-eto-medali-ne-dayut-2483252/",
+    "at": "2026-12-06T22:05:05.223431+00:00",
+    "status": "topic_cooldown",
+    "title": "Гендиректор «Динамо» Пивоваров после победы над «Спартаком»: «За это медали не дают»"
    }
   ],
   "deferred": {
@@ -106454,7 +106464,13 @@
    "aedf13e5614f63b3867e": "2026-12-07T01:19:52.789751+03:00",
    "ddf26a8c6d6d24caa514": "2026-12-07T01:19:52.789751+03:00",
    "d263e931015f5e678acc": "2026-12-07T01:19:52.789751+03:00",
-   "ab6a90e5f4d656d92c50": "2026-12-07T01:59:52.789751+03:00"
+   "ab6a90e5f4d656d92c50": "2026-12-07T01:59:52.789751+03:00",
+   "acc7bc2bcb7c98a1c356": "2026-12-07T01:21:53.274819+03:00",
+   "155272d16a7825f0c2c9": "2026-12-07T02:01:53.274819+03:00",
+   "b16eab27aafc7153e4d3": "2026-12-07T01:21:53.274819+03:00",
+   "9ea531e158d444793036": "2026-12-07T02:01:53.274819+03:00",
+   "00ff633398c0988cac35": "2026-12-07T02:01:53.274819+03:00",
+   "40a8f4d23a1c35344ace": "2026-12-07T01:21:53.274819+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
