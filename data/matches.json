@@ -32652,12 +32652,1188 @@
   "retry_at": 1796572017.232305
  },
  "401879209": {
-  "status": "waiting_data",
-  "kickoff": "2026-12-06T19:30:00+03:00",
-  "sport": "football",
+  "id": "401879209",
   "div": "E0",
-  "reason": "no_qualified_real_market",
-  "retry_at": 1796571553.866158
+  "slug": "eng.1",
+  "kickoff": "2026-12-06T19:30:00+03:00",
+  "state": "pre",
+  "completed": false,
+  "status": "reviewed",
+  "detail": "Scheduled",
+  "home": {
+   "id": "367",
+   "name": "Tottenham Hotspur",
+   "short": "Spurs",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+   "color": "ffffff",
+   "alt": "0B1426",
+   "form": "DWWLW",
+   "score": "0",
+   "ru": "Тоттенхэм"
+  },
+  "away": {
+   "id": "359",
+   "name": "Arsenal",
+   "short": "Arsenal",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+   "color": "e20520",
+   "alt": "003399",
+   "form": "DDDDW",
+   "score": "0",
+   "ru": "Арсенал"
+  },
+  "odds": {
+   "H": 4.3,
+   "D": 3.55,
+   "A": 1.87,
+   "line": 2.5,
+   "over": 1.87,
+   "under": 1.909,
+   "spread_h": [
+    0.5,
+    1.909
+   ],
+   "spread_a": [
+    -0.5,
+    1.8
+   ]
+  },
+  "venue": "Tottenham Hotspur Stadium",
+  "clock": "0'",
+  "goals": [],
+  "open": {
+   "A": 0.5117
+  },
+  "top": false,
+  "lam": [
+   1.0872458363716762,
+   1.60824411288015
+  ],
+  "probs": {
+   "H": 0.24758046851745646,
+   "D": 0.2672435013929899,
+   "A": 0.48517603008955357,
+   "1X": 0.5148239699104465,
+   "12": 0.7327564986070104,
+   "X2": 0.7524195314825436,
+   "BTTS_Y": 0.5395699978445244,
+   "BTTS_N": 0.4604300021554758,
+   "O15": 0.7599633123277847,
+   "U15": 0.24003668767221564,
+   "O25": 0.5052695192286262,
+   "U25": 0.49473048077137427,
+   "O35": 0.2849129680113395,
+   "U35": 0.7150870319886603,
+   "H_O05": 0.6628562268599308,
+   "H_O15": 0.29629806325475255,
+   "A_O05": 0.7997608819699659,
+   "A_O15": 0.47772749922984964,
+   "H-1.5": 0.0977743368784177,
+   "A+1.5": 0.9022256631215823,
+   "A-1.5": 0.2590589209137902,
+   "H+1.5": 0.7409410790862099,
+   "H-2.5": 0.028894939251131464,
+   "A-2.5": 0.10835041144531449,
+   "H+2.5": 0.8916495885546857,
+   "A+2.5": 0.9711050607488685,
+   "O45": 0.1364207507468424,
+   "U45": 0.8635792492531575,
+   "H_O25": 0.09702864467086429,
+   "A_O25": 0.2187733532585142,
+   "H&O15": 0.1836247023621891,
+   "A&O15": 0.3860479975872331,
+   "H&BTTS": 0.12429423950205006,
+   "A&BTTS": 0.22498514596411195,
+   "1X&U35": 0.3869300004406398,
+   "X2&U35": 0.5325974031911711,
+   "BTTS&O25": 0.41208251521600125,
+   "HT_H": 0.21151252957507796,
+   "HT_D": 0.4291235946322043,
+   "HT_A": 0.35936387579271756,
+   "HT_O05": 0.6942653278547694,
+   "HT_U05": 0.30573467214523037,
+   "HT_O15": 0.35047740514855963,
+   "HT_U15": 0.6495225948514397
+  },
+  "scores": [
+   [
+    "1:1",
+    0.12748748262852264
+   ],
+   [
+    "0:1",
+    0.09912803250232044
+   ],
+   [
+    "1:2",
+    0.09492175620519996
+   ]
+  ],
+  "main": {
+   "key": "A",
+   "label": "П2",
+   "p": 0.4852,
+   "odds": 1.94,
+   "est": false,
+   "stake": 0.5,
+   "strategy": "external_trial",
+   "selection_mode": "external_fallback",
+   "trial_expires_at": null,
+   "probability_origin": "baseline_model",
+   "model_edge": -0.05876,
+   "source_count": 34,
+   "source_refs": [
+    {
+     "author": "/predictors/pavel-sirokostup",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/06-12-2026-tottenham-hotspur-arsenal",
+     "published_at": "2026-12-05T11:39:00+00:00",
+     "observed_at": "2026-12-05T11:39:23.423254+00:00",
+     "odds": 2.04,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/denis-prognozist-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/06-12-2026-tottenham-hotspur-arsenal",
+     "published_at": "2026-12-05T16:10:00+00:00",
+     "observed_at": "2026-12-05T16:20:22.299253+00:00",
+     "odds": 2.04,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/roman-pavluchenko",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/06-12-2026-tottenham-hotspur-arsenal",
+     "published_at": "2026-12-05T18:26:00+00:00",
+     "observed_at": "2026-12-05T18:38:38.978060+00:00",
+     "odds": 2.04,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/nphne-7kjgnene",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/06-12-2026-tottenham-hotspur-arsenal",
+     "published_at": "2026-12-05T18:31:00+00:00",
+     "observed_at": "2026-12-05T18:38:38.978060+00:00",
+     "odds": 2.04,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/alan-sirer",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/06-12-2026-tottenham-hotspur-arsenal",
+     "published_at": "2026-12-05T18:32:00+00:00",
+     "observed_at": "2026-12-05T18:38:38.978060+00:00",
+     "odds": 2.04,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/artem-278",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/06-12-2026-tottenham-hotspur-arsenal",
+     "published_at": "2026-12-05T19:06:00+00:00",
+     "observed_at": "2026-12-05T19:12:31.708574+00:00",
+     "odds": 2.04,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/nikolas-lr",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/06-12-2026-tottenham-hotspur-arsenal",
+     "published_at": "2026-12-05T19:41:00+00:00",
+     "observed_at": "2026-12-05T19:46:22.833561+00:00",
+     "odds": 2.04,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/lecha-baisarov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/06-12-2026-tottenham-hotspur-arsenal",
+     "published_at": "2026-12-05T21:08:00+00:00",
+     "observed_at": "2026-12-05T21:08:14.445416+00:00",
+     "odds": 2.04,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/nowkam",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/06-12-2026-tottenham-hotspur-arsenal",
+     "published_at": "2026-12-05T22:12:00+00:00",
+     "observed_at": "2026-12-05T22:13:02.221223+00:00",
+     "odds": 2.04,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/krasava-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/06-12-2026-tottenham-hotspur-arsenal",
+     "published_at": "2026-12-05T23:16:00+00:00",
+     "observed_at": "2026-12-05T23:21:50.282392+00:00",
+     "odds": 2.04,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/poligraf-poligrafyc-2",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/06-12-2026-tottenham-hotspur-arsenal",
+     "published_at": "2026-12-06T00:12:00+00:00",
+     "observed_at": "2026-12-06T00:23:50.653122+00:00",
+     "odds": 2.04,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/aleks-demidov-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/06-12-2026-tottenham-hotspur-arsenal",
+     "published_at": "2026-12-06T00:18:00+00:00",
+     "observed_at": "2026-12-06T00:23:50.653122+00:00",
+     "odds": 2.04,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/dufoz-2",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/06-12-2026-tottenham-hotspur-arsenal",
+     "published_at": "2026-12-06T01:20:00+00:00",
+     "observed_at": "2026-12-06T01:25:55.772618+00:00",
+     "odds": 2.04,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/maykl-ari",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/06-12-2026-tottenham-hotspur-arsenal",
+     "published_at": "2026-12-06T03:52:00+00:00",
+     "observed_at": "2026-12-06T03:57:13.464398+00:00",
+     "odds": 2.04,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/aleksandr-suslebin",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/06-12-2026-tottenham-hotspur-arsenal",
+     "published_at": "2026-12-06T03:53:00+00:00",
+     "observed_at": "2026-12-06T03:57:13.464398+00:00",
+     "odds": 2.04,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/aleksandr-rozhko",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/06-12-2026-tottenham-hotspur-arsenal",
+     "published_at": "2026-12-06T04:13:00+00:00",
+     "observed_at": "2026-12-06T04:17:13.775973+00:00",
+     "odds": 2.04,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/vlad-naumov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/06-12-2026-tottenham-hotspur-arsenal",
+     "published_at": "2026-12-06T04:58:00+00:00",
+     "observed_at": "2026-12-06T04:59:13.690071+00:00",
+     "odds": 2.04,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/eduard-siskin-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/06-12-2026-tottenham-hotspur-arsenal",
+     "published_at": "2026-12-06T05:56:00+00:00",
+     "observed_at": "2026-12-06T06:03:13.702382+00:00",
+     "odds": 2.04,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/maksim-gomilovskii-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/06-12-2026-tottenham-hotspur-arsenal",
+     "published_at": "2026-12-06T06:25:00+00:00",
+     "observed_at": "2026-12-06T06:25:13.219019+00:00",
+     "odds": 2.04,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/anatoliy-vasilev",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/06-12-2026-tottenham-hotspur-arsenal",
+     "published_at": "2026-12-06T06:38:00+00:00",
+     "observed_at": "2026-12-06T06:45:13.363253+00:00",
+     "odds": 1.97,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/t-m-3",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/06-12-2026-tottenham-hotspur-arsenal",
+     "published_at": "2026-12-06T08:05:00+00:00",
+     "observed_at": "2026-12-06T08:09:13.729510+00:00",
+     "odds": 1.97,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/evgeniy-gilmanov-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/06-12-2026-tottenham-hotspur-arsenal",
+     "published_at": "2026-12-06T09:08:00+00:00",
+     "observed_at": "2026-12-06T09:12:40.451520+00:00",
+     "odds": 1.97,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/sergei-popov-55",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/06-12-2026-tottenham-hotspur-arsenal",
+     "published_at": "2026-12-06T09:09:00+00:00",
+     "observed_at": "2026-12-06T09:12:40.451520+00:00",
+     "odds": 1.97,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/nikita-kirilixin",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/06-12-2026-tottenham-hotspur-arsenal",
+     "published_at": "2026-12-06T10:33:00+00:00",
+     "observed_at": "2026-12-06T10:38:45.803314+00:00",
+     "odds": 1.97,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/skayz999",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/06-12-2026-tottenham-hotspur-arsenal",
+     "published_at": "2026-12-06T11:45:00+00:00",
+     "observed_at": "2026-12-06T11:50:01.487692+00:00",
+     "odds": 1.97,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/denis-lyashchenko",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/06-12-2026-tottenham-hotspur-arsenal",
+     "published_at": "2026-12-06T12:07:00+00:00",
+     "observed_at": "2026-12-06T12:11:06.379668+00:00",
+     "odds": 1.97,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/oleg-m-3",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/06-12-2026-tottenham-hotspur-arsenal",
+     "published_at": "2026-12-06T12:27:00+00:00",
+     "observed_at": "2026-12-06T12:32:57.259929+00:00",
+     "odds": 1.97,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/ruslan-siraziev-5",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/06-12-2026-tottenham-hotspur-arsenal",
+     "published_at": "2026-12-06T12:29:00+00:00",
+     "observed_at": "2026-12-06T12:32:57.259929+00:00",
+     "odds": 1.97,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/fonbet-plus",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/06-12-2026-tottenham-hotspur-arsenal",
+     "published_at": "2026-12-06T12:50:00+00:00",
+     "observed_at": "2026-12-06T12:54:27.108717+00:00",
+     "odds": 1.97,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/vitaliy-ibragimov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/06-12-2026-tottenham-hotspur-arsenal",
+     "published_at": "2026-12-06T14:00:00+00:00",
+     "observed_at": "2026-12-06T14:03:36.439630+00:00",
+     "odds": 1.97,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/artyom-bannikov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/06-12-2026-tottenham-hotspur-arsenal",
+     "published_at": "2026-12-06T14:49:00+00:00",
+     "observed_at": "2026-12-06T14:52:03.126791+00:00",
+     "odds": 1.97,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/valya-zena",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/06-12-2026-tottenham-hotspur-arsenal",
+     "published_at": "2026-12-06T15:11:00+00:00",
+     "observed_at": "2026-12-06T15:19:37.216765+00:00",
+     "odds": 1.97,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/leo-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/06-12-2026-tottenham-hotspur-arsenal",
+     "published_at": "2026-12-06T15:42:00+00:00",
+     "observed_at": "2026-12-06T15:45:49.446990+00:00",
+     "odds": 1.92,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/dmitriy-fedorov-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/06-12-2026-tottenham-hotspur-arsenal",
+     "published_at": "2026-12-06T15:43:00+00:00",
+     "observed_at": "2026-12-06T15:45:49.446990+00:00",
+     "odds": 1.92,
+     "price_kind": "author_recorded"
+    }
+   ]
+  },
+  "bold": {},
+  "value": null,
+  "odds_src": "среднее по букмекерам",
+  "model_w": 0.0,
+  "learned_n": 1754,
+  "stavka_signal": {
+   "status": "baseline_better",
+   "weight": 0.0,
+   "authors": 53,
+   "votes": {
+    "A": 34.241372634471524,
+    "H": 6.005279770182506,
+    "D": 2.031319997499013,
+    "U25": 4.976630868607695,
+    "O25": 5.016424144211326
+   },
+   "source": "https://stavka.tv",
+   "snapshot": "E0|401879209"
+  },
+  "research": {
+   "articles": [
+    {
+     "id": "1bbd97ad0398958fd5a95dc0",
+     "kind": "context",
+     "provider": "livesport",
+     "source": "https://www.livesport.ru/tips/football/2026/12/06/tottenham-arsenal/",
+     "sport": "football",
+     "div": "E0",
+     "event_id": "401879209",
+     "kickoff": "2026-12-06T16:30:00+00:00",
+     "published_at": "2026-12-05T04:35:00+00:00",
+     "observed_at": "2026-12-05T10:36:13.045288+00:00",
+     "tables": [
+      [
+       [
+        "",
+        "Букмекер",
+        "1",
+        "x",
+        "2",
+        "Новым игрокам",
+        ""
+       ],
+       [
+        "",
+        "",
+        "4.00",
+        "3.50",
+        "1.95",
+        "Фрибет",
+        "15 000 ₽"
+       ],
+       [
+        "",
+        "",
+        "3.44",
+        "3.50",
+        "2.10",
+        "Фрибет",
+        "30 000 ₽"
+       ],
+       [
+        "",
+        "",
+        "3.45",
+        "3.50",
+        "2.10",
+        "Фрибет всем",
+        "10 000 ₽"
+       ]
+      ]
+     ]
+    },
+    {
+     "id": "1c580e4a333c2a78d223cfb1",
+     "kind": "context",
+     "provider": "vseprosport",
+     "source": "https://www.vseprosport.ru/news/2026/12/05/tottenhem-arsenal-prognoz-kf-1-97-i-stavki-na-match-anglijskoj-premer-ligi-6-dekabrja-2026-goda",
+     "sport": "football",
+     "div": "E0",
+     "event_id": "401879209",
+     "kickoff": "2026-12-06T16:30:00+00:00",
+     "published_at": "2026-12-05T20:18:00+00:00",
+     "observed_at": "2026-12-05T21:38:47.475910+00:00",
+     "tables": []
+    },
+    {
+     "id": "eb8db900687751dbea6063b9",
+     "kind": "context",
+     "provider": "metaratings",
+     "source": "https://metaratings.ru/prognozy/futbol/tottenkhem-arsenal-prognoz-na-match-apl-6-dekabrya-2026-goda/",
+     "sport": "football",
+     "div": "E0",
+     "event_id": "401879209",
+     "kickoff": "2026-12-06T16:30:00+00:00",
+     "published_at": "2026-12-05T18:22:16+00:00",
+     "observed_at": "2026-12-05T23:22:29.099141+00:00",
+     "tables": []
+    }
+   ],
+   "dossier": {
+    "observed_at": "2026-12-06T15:46:15.108903+00:00",
+    "kickoff": "2026-12-06T16:30:00+00:00",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879209",
+    "status": "available",
+    "facts": {
+     "table": {
+      "359": {
+       "rank": "1",
+       "gp": "13",
+       "w": "9",
+       "d": "3",
+       "l": "1",
+       "gd": "+10",
+       "pts": "30",
+       "of": 20,
+       "raw": {
+        "GP": "13",
+        "L": "1",
+        "GD": "+10",
+        "P": "30",
+        "D": "3",
+        "W": "9",
+        "R": "1",
+        "Total": "9-3-1"
+       },
+       "group": "English Premier League Standings"
+      },
+      "382": {
+       "rank": "2",
+       "gp": "14",
+       "w": "8",
+       "d": "3",
+       "l": "3",
+       "gd": "+10",
+       "pts": "27",
+       "of": 20,
+       "raw": {
+        "GP": "14",
+        "L": "3",
+        "GD": "+10",
+        "P": "27",
+        "D": "3",
+        "W": "8",
+        "R": "2",
+        "Total": "8-3-3"
+       },
+       "group": "English Premier League Standings"
+      },
+      "364": {
+       "rank": "3",
+       "gp": "14",
+       "w": "7",
+       "d": "4",
+       "l": "3",
+       "gd": "+6",
+       "pts": "25",
+       "of": 20,
+       "raw": {
+        "GP": "14",
+        "L": "3",
+        "GD": "+6",
+        "P": "25",
+        "D": "4",
+        "W": "7",
+        "R": "3",
+        "Total": "7-4-3"
+       },
+       "group": "English Premier League Standings"
+      },
+      "331": {
+       "rank": "4",
+       "gp": "14",
+       "w": "7",
+       "d": "3",
+       "l": "4",
+       "gd": "+16",
+       "pts": "24",
+       "of": 20,
+       "raw": {
+        "GP": "14",
+        "L": "4",
+        "GD": "+16",
+        "P": "24",
+        "D": "3",
+        "W": "7",
+        "R": "4",
+        "Total": "7-3-4"
+       },
+       "group": "English Premier League Standings"
+      },
+      "357": {
+       "rank": "5",
+       "gp": "14",
+       "w": "6",
+       "d": "5",
+       "l": "3",
+       "gd": "+7",
+       "pts": "23",
+       "of": 20,
+       "raw": {
+        "GP": "14",
+        "L": "3",
+        "GD": "+7",
+        "P": "23",
+        "D": "5",
+        "W": "6",
+        "R": "5",
+        "Total": "6-5-3"
+       },
+       "group": "English Premier League Standings"
+      },
+      "337": {
+       "rank": "6",
+       "gp": "14",
+       "w": "5",
+       "d": "7",
+       "l": "2",
+       "gd": "+13",
+       "pts": "22",
+       "of": 20,
+       "raw": {
+        "GP": "14",
+        "L": "2",
+        "GD": "+13",
+        "P": "22",
+        "D": "7",
+        "W": "5",
+        "R": "6",
+        "Total": "5-7-2"
+       },
+       "group": "English Premier League Standings"
+      },
+      "363": {
+       "rank": "7",
+       "gp": "14",
+       "w": "7",
+       "d": "1",
+       "l": "6",
+       "gd": "+3",
+       "pts": "22",
+       "of": 20,
+       "raw": {
+        "GP": "14",
+        "L": "6",
+        "GD": "+3",
+        "P": "22",
+        "D": "1",
+        "W": "7",
+        "R": "7",
+        "Total": "7-1-6"
+       },
+       "group": "English Premier League Standings"
+      },
+      "349": {
+       "rank": "8",
+       "gp": "14",
+       "w": "6",
+       "d": "4",
+       "l": "4",
+       "gd": "+3",
+       "pts": "22",
+       "of": 20,
+       "raw": {
+        "GP": "14",
+        "L": "4",
+        "GD": "+3",
+        "P": "22",
+        "D": "4",
+        "W": "6",
+        "R": "8",
+        "Total": "6-4-4"
+       },
+       "group": "English Premier League Standings"
+      },
+      "306": {
+       "rank": "9",
+       "gp": "14",
+       "w": "5",
+       "d": "6",
+       "l": "3",
+       "gd": "+5",
+       "pts": "21",
+       "of": 20,
+       "raw": {
+        "GP": "14",
+        "L": "3",
+        "GD": "+5",
+        "P": "21",
+        "D": "6",
+        "W": "5",
+        "R": "9",
+        "Total": "5-6-3"
+       },
+       "group": "English Premier League Standings"
+      },
+      "367": {
+       "rank": "10",
+       "gp": "13",
+       "w": "5",
+       "d": "4",
+       "l": "4",
+       "gd": "+3",
+       "pts": "19",
+       "of": 20,
+       "raw": {
+        "GP": "13",
+        "L": "4",
+        "GD": "+3",
+        "P": "19",
+        "D": "4",
+        "W": "5",
+        "R": "10",
+        "Total": "5-4-4"
+       },
+       "group": "English Premier League Standings"
+      },
+      "361": {
+       "rank": "11",
+       "gp": "13",
+       "w": "5",
+       "d": "4",
+       "l": "4",
+       "gd": "-1",
+       "pts": "19",
+       "of": 20,
+       "raw": {
+        "GP": "13",
+        "L": "4",
+        "GD": "-1",
+        "P": "19",
+        "D": "4",
+        "W": "5",
+        "R": "11",
+        "Total": "5-4-4"
+       },
+       "group": "English Premier League Standings"
+      },
+      "362": {
+       "rank": "12",
+       "gp": "14",
+       "w": "4",
+       "d": "7",
+       "l": "3",
+       "gd": "-2",
+       "pts": "19",
+       "of": 20,
+       "raw": {
+        "GP": "14",
+        "L": "3",
+        "GD": "-2",
+        "P": "19",
+        "D": "7",
+        "W": "4",
+        "R": "12",
+        "Total": "4-7-3"
+       },
+       "group": "English Premier League Standings"
+      },
+      "368": {
+       "rank": "13",
+       "gp": "13",
+       "w": "4",
+       "d": "5",
+       "l": "4",
+       "gd": "-3",
+       "pts": "17",
+       "of": 20,
+       "raw": {
+        "GP": "13",
+        "L": "4",
+        "GD": "-3",
+        "P": "17",
+        "D": "5",
+        "W": "4",
+        "R": "13",
+        "Total": "4-5-4"
+       },
+       "group": "English Premier League Standings"
+      },
+      "388": {
+       "rank": "14",
+       "gp": "14",
+       "w": "5",
+       "d": "0",
+       "l": "9",
+       "gd": "-11",
+       "pts": "15",
+       "of": 20,
+       "raw": {
+        "GP": "14",
+        "L": "9",
+        "GD": "-11",
+        "P": "15",
+        "D": "0",
+        "W": "5",
+        "R": "14",
+        "Total": "5-0-9"
+       },
+       "group": "English Premier League Standings"
+      },
+      "393": {
+       "rank": "15",
+       "gp": "14",
+       "w": "3",
+       "d": "5",
+       "l": "6",
+       "gd": "-5",
+       "pts": "14",
+       "of": 20,
+       "raw": {
+        "GP": "14",
+        "L": "6",
+        "GD": "-5",
+        "P": "14",
+        "D": "5",
+        "W": "3",
+        "R": "15",
+        "Total": "3-5-6"
+       },
+       "group": "English Premier League Standings"
+      },
+      "370": {
+       "rank": "16",
+       "gp": "13",
+       "w": "2",
+       "d": "6",
+       "l": "5",
+       "gd": "-3",
+       "pts": "12",
+       "of": 20,
+       "raw": {
+        "GP": "13",
+        "L": "5",
+        "GD": "-3",
+        "P": "12",
+        "D": "6",
+        "W": "2",
+        "R": "16",
+        "Total": "2-6-5"
+       },
+       "group": "English Premier League Standings"
+      },
+      "373": {
+       "rank": "17",
+       "gp": "14",
+       "w": "3",
+       "d": "3",
+       "l": "8",
+       "gd": "-10",
+       "pts": "12",
+       "of": 20,
+       "raw": {
+        "GP": "14",
+        "L": "8",
+        "GD": "-10",
+        "P": "12",
+        "D": "3",
+        "W": "3",
+        "R": "17",
+        "Total": "3-3-8"
+       },
+       "group": "English Premier League Standings"
+      },
+      "360": {
+       "rank": "18",
+       "gp": "14",
+       "w": "2",
+       "d": "5",
+       "l": "7",
+       "gd": "-12",
+       "pts": "11",
+       "of": 20,
+       "raw": {
+        "GP": "14",
+        "L": "7",
+        "GD": "-12",
+        "P": "11",
+        "D": "5",
+        "W": "2",
+        "R": "18",
+        "Total": "2-5-7"
+       },
+       "group": "English Premier League Standings"
+      },
+      "366": {
+       "rank": "19",
+       "gp": "13",
+       "w": "2",
+       "d": "3",
+       "l": "8",
+       "gd": "-12",
+       "pts": "9",
+       "of": 20,
+       "raw": {
+        "GP": "13",
+        "L": "8",
+        "GD": "-12",
+        "P": "9",
+        "D": "3",
+        "W": "2",
+        "R": "19",
+        "Total": "2-3-8"
+       },
+       "group": "English Premier League Standings"
+      },
+      "384": {
+       "rank": "20",
+       "gp": "14",
+       "w": "2",
+       "d": "2",
+       "l": "10",
+       "gd": "-17",
+       "pts": "8",
+       "of": 20,
+       "raw": {
+        "GP": "14",
+        "L": "10",
+        "GD": "-17",
+        "P": "8",
+        "D": "2",
+        "W": "2",
+        "R": "20",
+        "Total": "2-2-10"
+       },
+       "group": "English Premier League Standings"
+      }
+     },
+     "last5": {
+      "367": [
+       {
+        "res": "W",
+        "gf": 2,
+        "ga": 0,
+        "opp": "Crystal Palace",
+        "home": true,
+        "date": "2026-10-31"
+       },
+       {
+        "res": "L",
+        "gf": 0,
+        "ga": 1,
+        "opp": "Leeds United",
+        "home": false,
+        "date": "2026-11-07"
+       },
+       {
+        "res": "W",
+        "gf": 2,
+        "ga": 0,
+        "opp": "Ipswich Town",
+        "home": true,
+        "date": "2026-11-21"
+       },
+       {
+        "res": "W",
+        "gf": 2,
+        "ga": 0,
+        "opp": "Sunderland",
+        "home": false,
+        "date": "2026-11-29"
+       },
+       {
+        "res": "D",
+        "gf": 1,
+        "ga": 1,
+        "opp": "Fulham",
+        "home": true,
+        "date": "2026-12-03"
+       }
+      ],
+      "359": [
+       {
+        "res": "W",
+        "gf": 1,
+        "ga": 0,
+        "opp": "Hull City",
+        "home": true,
+        "date": "2026-11-07"
+       },
+       {
+        "res": "D",
+        "gf": 2,
+        "ga": 2,
+        "opp": "Newcastle United",
+        "home": false,
+        "date": "2026-11-21"
+       },
+       {
+        "res": "D",
+        "gf": 1,
+        "ga": 1,
+        "opp": "Borussia Dortmund",
+        "home": true,
+        "date": "2026-11-24"
+       },
+       {
+        "res": "D",
+        "gf": 2,
+        "ga": 2,
+        "opp": "Manchester City",
+        "home": true,
+        "date": "2026-11-29"
+       },
+       {
+        "res": "D",
+        "gf": 1,
+        "ga": 1,
+        "opp": "Brentford",
+        "home": false,
+        "date": "2026-12-02"
+       }
+      ]
+     },
+     "h2h": [
+      {
+       "date": "2026-02-22",
+       "home_id": "367",
+       "hs": "1",
+       "as": "4"
+      },
+      {
+       "date": "2025-11-23",
+       "home_id": "359",
+       "hs": "4",
+       "as": "1"
+      },
+      {
+       "date": "2025-07-31",
+       "home_id": "359",
+       "hs": "0",
+       "as": "1"
+      },
+      {
+       "date": "2025-01-15",
+       "home_id": "359",
+       "hs": "2",
+       "as": "1"
+      },
+      {
+       "date": "2024-09-15",
+       "home_id": "367",
+       "hs": "0",
+       "as": "1"
+      }
+     ],
+     "lineups": {
+      "367": {
+       "formation": "4-2-3-1",
+       "starters": [
+        "Antonín Kinsky",
+        "Micky van de Ven",
+        "Jan Paul van Hecke",
+        "Andy Robertson",
+        "Pedro Porro",
+        "James Maddison",
+        "Rodrigo Bentancur",
+        "Sandro Tonali",
+        "Dominic Solanke",
+        "Luca Williams-Barnett",
+        "Mohammed Kudus"
+       ]
+      },
+      "359": {
+       "formation": "4-2-3-1",
+       "starters": [
+        "David Raya",
+        "Gabriel Magalhães",
+        "Ezri Konsa",
+        "Riccardo Calafiori",
+        "Jurriën Timber",
+        "Martin Ødegaard",
+        "Bruno Guimarães",
+        "Declan Rice",
+        "Kai Havertz",
+        "Eberechi Eze",
+        "Noni Madueke"
+       ]
+      }
+     },
+     "leaders": {
+      "367": [
+       [
+        "Goals",
+        "James Maddison",
+        "Matches: 8, Goals: 3"
+       ],
+       [
+        "Assists",
+        "Andy Robertson",
+        "Matches: 12, Assists: 3"
+       ],
+       [
+        "Total Shots",
+        "Omar Marmoush",
+        "24"
+       ]
+      ],
+      "359": [
+       [
+        "Goals",
+        "Kai Havertz",
+        "Matches: 13, Goals: 4"
+       ],
+       [
+        "Assists",
+        "Declan Rice",
+        "Matches: 12, Assists: 5"
+       ],
+       [
+        "Total Shots",
+        "Noni Madueke",
+        "23"
+       ]
+      ]
+     },
+     "venue": "Tottenham Hotspur Stadium",
+     "city": "London"
+    }
+   }
+  },
+  "extra": {
+   "corners": {
+    "home": 5.588546679499519,
+    "away": 3.799302213666987,
+    "total": 9.387848893166506,
+    "lines": {
+     "8.5": 0.5942435474499906,
+     "9.5": 0.4635540129443214,
+     "10.5": 0.3408646527585715
+    }
+   },
+   "cards": {
+    "total": 4.575,
+    "lines": {
+     "3.5": 0.6701993120015619,
+     "4.5": 0.48207024694493184,
+     "5.5": 0.30993215241811534
+    }
+   }
+  },
+  "msg_id": 11355,
+  "btn": 2
  },
  "401884710": {
   "status": "waiting_data",
@@ -32665,7 +33841,7 @@
   "sport": "football",
   "div": "D1",
   "reason": "no_qualified_real_market",
-  "retry_at": 1796571553.866158
+  "retry_at": 1796572549.44699
  },
  "401879789": {
   "status": "waiting_data",
@@ -32673,6 +33849,6 @@
   "sport": "football",
   "div": "RUS",
   "reason": "edge_below_minimum",
-  "retry_at": 1796571553.866158
+  "retry_at": 1796572549.44699
  }
 }
