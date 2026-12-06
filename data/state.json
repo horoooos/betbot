@@ -1565,7 +1565,7 @@
  "value_day": "2026-12-05",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-05",
- "site_stamp": "1742|11248|2026-12-06 05|6|eb05608588308f62",
+ "site_stamp": "1745|11252|2026-12-06 05|6|22a57f13d6ad6791",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1651,7 +1651,9 @@
      "344043",
      "002d62"
     ],
-    "label": "Победа: Вегас (с ОТ)"
+    "label": "Победа: Вегас (с ОТ)",
+    "win": true,
+    "score": "3:2"
    },
    {
     "sport": "hockey",
@@ -1674,7 +1676,9 @@
      "dd1a32",
      "003e7e"
     ],
-    "label": "Победа: Оттава (с ОТ)"
+    "label": "Победа: Оттава (с ОТ)",
+    "win": true,
+    "score": "4:0"
    },
    {
     "sport": "football",
@@ -1741,7 +1745,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 11248,
+ "dz_last": 11252,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -2082,7 +2086,7 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 11248,
+ "vk_story_last": 11252,
  "vk_story_err": null,
  "push_weekly": "2026-49",
  "vk_story_at": 1796496022.5054612,
@@ -3468,22 +3472,22 @@
    "hockey": {
     "status": "baseline_better",
     "weight": 0.0,
-    "settled_matches": 134,
+    "settled_matches": 135,
     "required_matches": 100,
-    "trained_at": "2026-12-05T23:09:49.760387+00:00",
+    "trained_at": "2026-12-06T02:45:55.437718+00:00",
     "candidate_weight": 0.1,
     "train_matches": 104,
-    "validation_matches": 30,
+    "validation_matches": 31,
     "validation_from": "2026-12-02T00:00:00+00:00",
-    "validation_logloss": 0.6406948732711957,
-    "validation_baseline_logloss": 0.6406948732711957
+    "validation_logloss": 0.636861800304101,
+    "validation_baseline_logloss": 0.636861800304101
    },
    "basketball": {
     "status": "active",
     "weight": 0.4,
     "settled_matches": 130,
     "required_matches": 100,
-    "trained_at": "2026-12-05T23:09:49.760387+00:00",
+    "trained_at": "2026-12-06T02:45:55.437718+00:00",
     "candidate_weight": 0.4,
     "train_matches": 100,
     "validation_matches": 30,
@@ -3496,21 +3500,21 @@
     "weight": 0.0,
     "settled_matches": 20,
     "required_matches": 100,
-    "trained_at": "2026-12-05T23:09:49.760387+00:00"
+    "trained_at": "2026-12-06T02:45:55.437718+00:00"
    },
    "esports:CS2": {
     "status": "collecting",
     "weight": 0.0,
     "settled_matches": 0,
     "required_matches": 100,
-    "trained_at": "2026-12-05T23:09:49.760387+00:00"
+    "trained_at": "2026-12-06T02:45:55.437718+00:00"
    },
    "esports:DOTA": {
     "status": "collecting",
     "weight": 0.0,
     "settled_matches": 0,
     "required_matches": 100,
-    "trained_at": "2026-12-05T23:09:49.760387+00:00"
+    "trained_at": "2026-12-06T02:45:55.437718+00:00"
    }
   },
   "source": {
@@ -3536,7 +3540,7 @@
   "quote_matches": 441
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-06T05:43:55.696942+03:00",
+  "last_poll": "2026-12-06T05:45:55.437718+03:00",
   "cursor": "666",
   "posts": [
    {
@@ -4415,10 +4419,10 @@
    "401892861": "post",
    "401892862": "post",
    "401892863": "post",
-   "401892864": "in",
-   "401892865": "in",
+   "401892864": "post",
+   "401892865": "post",
    "401892866": "in",
-   "401892867": "in",
+   "401892867": "post",
    "401892868": "in",
    "401892869": "pre",
    "401892870": "pre",
@@ -12050,7 +12054,7 @@
   },
   "football|MEX|401931985": {
    "reason": "edge_below_minimum",
-   "checked_at": "2026-12-06T02:36:32.295347+00:00",
+   "checked_at": "2026-12-06T02:46:21.023249+00:00",
    "kickoff": "2026-12-06T06:00:00+03:00",
    "sport": "football",
    "id": "401931985",
@@ -12065,7 +12069,7 @@
   },
   "hockey|NHL|401892869": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-06T02:36:32.875057+00:00",
+   "checked_at": "2026-12-06T02:46:21.599196+00:00",
    "kickoff": "2026-12-06T06:00:00+03:00",
    "sport": "hockey",
    "id": "401892869",
@@ -12080,7 +12084,7 @@
   },
   "hockey|NHL|401892870": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-06T02:36:33.976689+00:00",
+   "checked_at": "2026-12-06T02:46:22.666681+00:00",
    "kickoff": "2026-12-06T06:00:00+03:00",
    "sport": "hockey",
    "id": "401892870",
