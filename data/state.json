@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/silkin-nazval-dinamo-favoritom-matcha-so-spartakom-2483107/",
   "https://www.sport-express.ru/basketball/nba/news/karri-priznalsya-chto-travma-zastavila-ego-zadumatsya-o-zavershenii-karery-2483096/"
  ],
- "news_i": 5,
+ "news_i": 2,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1563,7 +1563,7 @@
  "value_day": "2026-12-06",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-06",
- "site_stamp": "1753|11346|2026-12-06 17|6|b9d458fbcf1dcae2",
+ "site_stamp": "1753|11347|2026-12-06 17|6|a6835662fe65edaa",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1712,7 +1712,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-06T17:54:03.126791+03:00",
+ "news_next": "2026-12-06T17:57:23.921995+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -1745,7 +1745,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 11346,
+ "dz_last": 11347,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -3462,15 +3462,15 @@
   "model": {
    "weight": 0.0,
    "status": "baseline_better",
-   "settled_matches": 363,
+   "settled_matches": 364,
    "required_matches": 100,
-   "trained_at": "2026-12-06T14:23:46.555327+00:00",
+   "trained_at": "2026-12-06T14:55:23.921995+00:00",
    "candidate_weight": 0.0,
    "train_matches": 277,
-   "validation_matches": 86,
+   "validation_matches": 87,
    "validation_from": "2026-12-02T00:00:00+00:00",
-   "validation_logloss": 2.9823246550619724,
-   "validation_baseline_logloss": 2.9823246550619724
+   "validation_logloss": 2.997670963904041,
+   "validation_baseline_logloss": 2.997670963904041
   },
   "sport_models": {
    "hockey": {
@@ -3544,7 +3544,7 @@
   "quote_matches": 461
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-06T17:52:03.126791+03:00",
+  "last_poll": "2026-12-06T17:55:23.921995+03:00",
   "cursor": "668",
   "posts": [
    {
@@ -4565,13 +4565,13 @@
    "401885037": "post",
    "401885035": "post",
    "401885038": "post",
-   "401882781": "in",
-   "401883302": "in",
-   "401888230": "in",
-   "401888233": "in",
+   "401882781": "post",
+   "401883302": "post",
+   "401888230": "post",
+   "401888233": "post",
    "401896806": "post",
-   "401874733": "in",
-   "401874497": "in",
+   "401874733": "post",
+   "401874497": "post",
    "401875528": "in",
    "401875525": "in",
    "401881734": "in",
@@ -103004,94 +103004,45 @@
   "usage_day": "2026-12-06",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 168,
+    "requests": 169,
     "tokens": 141011,
-    "rate_limited": 63
+    "rate_limited": 64
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 136,
-    "tokens": 135147,
-    "rate_limited": 51
+    "requests": 139,
+    "tokens": 136745,
+    "rate_limited": 53
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 116,
+    "requests": 120,
     "tokens": 0,
-    "rate_limited": 116
+    "rate_limited": 120
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 120,
+    "requests": 124,
     "tokens": 51530,
-    "rate_limited": 105
+    "rate_limited": 109
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 171,
-    "tokens": 308590,
+    "requests": 178,
+    "tokens": 321052,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
     "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1805
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 429
-   },
-   {
-    "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 949
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 429
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2025
+    "tokens": 1916
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/v-matche-rodina-cska-vpervye-za-20-let-igroki-obeih-komand-sdelali-po-het-triku-v-chempionate-rossii-2482941/",
-    "at": "2026-12-05T22:05:52.690678+00:00",
-    "status": "quality_threshold",
-    "title": "В матче «Родина» — ЦСКА впервые за 20 лет в чемпионате России игроки обеих команд сделали по хет-трику",
-    "review_reason": "Исправь замечания: complete_sentences. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
-    "scores": null
-   },
-   {
-    "id": "no-o-ne-vernut-sistemu-s-tremya-meidzhorami-i-the-international-luchsheye-chto",
-    "at": "2026-12-05T22:16:33.641349+00:00",
-    "status": "photo_unavailable",
-    "title": "No[o]ne: «Вернуть систему с тремя мейджорами и The International — лучшее, что было бы с Dota 2»"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/sobolev-obognal-panova-i-vyshel-na-16-e-mesto-sredi-luchshih-bombardirov-zenita-v-chempionatah-rossii-2482961/",
-    "at": "2026-12-05T22:20:30.433035+00:00",
-    "status": "editor_rejected",
-    "title": "Соболев обогнал Панова и вышел на 16-е место среди лучших бомбардиров «Зенита» в чемпионатах России",
-    "review_reason": "Неверно выбраны подтверждения чисел для абзаца с числом 26.",
-    "scores": null
-   },
    {
     "id": "no-o-ne-obyasnil-pochemu-kluby-ukhodyat-iz-dota-2",
     "at": "2026-12-05T22:23:58.258140+00:00",
@@ -103615,6 +103566,26 @@
     "at": "2026-12-06T14:55:09.124159+00:00",
     "status": "photo_unavailable",
     "title": "«Факел» — «Ростов»: нападающий ростовчан Олусегун оформил дубль с добивания после пенальти"
+   },
+   {
+    "id": "navi-proshli-v-plei-off-pgl-major-singapore-2026-posle-pobedy-nad-aurora-gaming",
+    "at": "2026-12-06T14:57:58.465208+00:00",
+    "status": "photo_unavailable",
+    "title": "NAVI прошли в плей-офф PGL Major Singapore 2026 после победы над Aurora Gaming"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rus_cup/news/arshavin-ob-otmene-penalti-v-matche-orenburg-spartak-kogda-slushal-mazhicha-u-menya-volosy-dybom-vstali-2483190/",
+    "at": "2026-12-06T15:01:16.681322+00:00",
+    "status": "repeated_paragraphs",
+    "title": "Аршавин считает, что в матче «Оренбург» — «Спартак» пенальти был отменен неверно: «Когда слушал Мажича, у меня волосы дыбом встали»",
+    "review_reason": "Материал слишком сухой: нужны минимум 3 разных содержательных абзаца и 550 знаков. Используй детали и контекст исходников без выдумок и повторов.",
+    "scores": null
+   },
+   {
+    "id": "xtreme-gaming-proigrala-navi-na-dreamleague-season-30",
+    "at": "2026-12-06T15:02:12.992106+00:00",
+    "status": "no_valid_draft",
+    "title": "Xtreme Gaming проиграла NAVI на DreamLeague Season 30"
    }
   ],
   "deferred": {
@@ -103625,7 +103596,10 @@
    "abd915c9314fec5429b3": "2026-12-06T18:12:03.126791+03:00",
    "2143012e03f06e58c735": "2026-12-06T18:12:03.126791+03:00",
    "2f7c0d0bdc2fe220241d": "2026-12-06T18:12:03.126791+03:00",
-   "30e7fc7eba405b705dfb": "2026-12-06T18:12:03.126791+03:00"
+   "30e7fc7eba405b705dfb": "2026-12-06T18:12:03.126791+03:00",
+   "8211c8aed2a8b4dc4c32": "2026-12-06T18:15:23.921995+03:00",
+   "03b46ef0c5173ff8ac2b": "2026-12-06T18:15:23.921995+03:00",
+   "33d5b146f4129fa5537d": "2026-12-06T18:05:23.921995+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
