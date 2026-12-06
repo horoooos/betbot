@@ -509,7 +509,7 @@
   "https://www.sport-express.ru/basketball/vtb-league/news/zenit-razgromil-avtodor-s-raznicey-v-40-ochkov-v-matche-edinoy-ligi-vtb-2482851/",
   "https://www.sport-express.ru/football/rfpl/news/orlov-postavil-zenitu-chetverku-za-pervuyu-chast-sezona-i-ukazal-na-upuschenie-semaka-2483088/"
  ],
- "news_i": 1,
+ "news_i": 4,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1564,7 +1564,7 @@
  "value_day": "2026-12-06",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-05",
- "site_stamp": "1748|11275|2026-12-06 11|6|659d9291a6de04c1",
+ "site_stamp": "1749|11276|2026-12-06 11|6|da3d8c9271226246",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1713,7 +1713,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-06T11:53:30.750179+03:00",
+ "news_next": "2026-12-06T12:01:30.589202+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -1746,7 +1746,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 11275,
+ "dz_last": 11276,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -2087,7 +2087,7 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 11275,
+ "vk_story_last": 11276,
  "vk_story_err": null,
  "push_weekly": "2026-49",
  "vk_story_at": 1796496022.5054612,
@@ -3459,15 +3459,15 @@
   "model": {
    "weight": 0.0,
    "status": "baseline_better",
-   "settled_matches": 358,
+   "settled_matches": 359,
    "required_matches": 100,
-   "trained_at": "2026-12-06T08:11:12.987237+00:00",
+   "trained_at": "2026-12-06T08:55:30.589202+00:00",
    "candidate_weight": 0.0,
    "train_matches": 277,
-   "validation_matches": 81,
+   "validation_matches": 82,
    "validation_from": "2026-12-02T00:00:00+00:00",
-   "validation_logloss": 2.9964732773132634,
-   "validation_baseline_logloss": 2.9964732773132634
+   "validation_logloss": 2.9948322960176395,
+   "validation_baseline_logloss": 2.9948322960176395
   },
   "sport_models": {
    "hockey": {
@@ -3541,7 +3541,7 @@
   "quote_matches": 453
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-06T11:53:30.856447+03:00",
+  "last_poll": "2026-12-06T11:55:30.589202+03:00",
   "cursor": "666",
   "posts": [
    {
@@ -4558,7 +4558,7 @@
    "401937101": "pre",
    "401937102": "pre",
    "401877521": "in",
-   "401877512": "in",
+   "401877512": "post",
    "401888229": "pre",
    "401875524": "pre",
    "401875017": "pre",
@@ -101231,13 +101231,13 @@
   "usage_day": "2026-12-06",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 52,
-    "tokens": 40840,
+    "requests": 54,
+    "tokens": 43771,
     "rate_limited": 23
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 44,
-    "tokens": 42381,
+    "requests": 45,
+    "tokens": 44773,
     "rate_limited": 19
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -101261,52 +101261,22 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1678
+    "tokens": 1859
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 894
+    "tokens": 1072
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 2058
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 2141
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1917
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 997
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1946
+    "tokens": 2392
    }
   ],
   "checks": [
-   {
-    "id": "g2-esports-spravilas-s-team-spirit-i-proshla-v-plei-off-pgl-major-singapore-2026",
-    "at": "2026-12-05T15:34:05.487775+00:00",
-    "status": "no_valid_draft",
-    "title": "G2 Esports справилась с Team Spirit и прошла в плей-офф PGL Major Singapore 2026"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/krugovoy-o-porazhenii-cska-ot-rodiny-my-obosralis-cska-ne-mozhet-proigryvat-s-takim-schetom-2482860/",
     "at": "2026-12-05T15:38:52.660759+00:00",
@@ -101848,6 +101818,12 @@
     "title": "Семшов — о Шварце: «На данный момент он оправдывает ожидания»",
     "review_reason": "В абзаце 3 указаны цифры «33 очка», «отставание от «Зенита» два балла», дата «6 декабря», время «17:00 мск», тур «17‑й» и соперник «Спартак». Фрагменты S1.13, S1.15 и S1.14 подтверждают количество очков, дату, время и тур, но ни один из предоставленных источников не содержит информации о разнице в два очка между «Динамо» и «Зенитом». Отсутствие подтверждения разницы в два очка делает факт непровер",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/orlov-rasskazal-kak-pospelov-okazalsya-v-baltike-zenit-poteryal-perspektivnogo-igroka-2483086/",
+    "at": "2026-12-06T08:57:09.819260+00:00",
+    "status": "photo_unavailable",
+    "title": "Орлов рассказал, как Поспелов оказался в «Балтике»: «Зенит» потерял перспективного игрока»"
    }
   ],
   "deferred": {
@@ -101870,7 +101846,12 @@
    "20f4a7a3797106367907": "2026-12-06T12:07:30.750179+03:00",
    "5cc5d3afda50fd546f1c": "2026-12-06T12:07:30.750179+03:00",
    "8e19776e2369bd7beb3a": "2026-12-06T12:13:30.856447+03:00",
-   "437e085b1260f143f1e8": "2026-12-06T12:13:30.856447+03:00"
+   "437e085b1260f143f1e8": "2026-12-06T12:13:30.856447+03:00",
+   "493fd5731d739474e667": "2026-12-06T12:15:30.589202+03:00",
+   "94bbffbd99affe898a69": "2026-12-06T12:15:30.589202+03:00",
+   "6a75871ef02714814d1f": "2026-12-06T12:15:30.589202+03:00",
+   "f078d3ba0703aa872acb": "2026-12-06T12:15:30.589202+03:00",
+   "c5456ac2a96400501e2c": "2026-12-06T12:15:30.589202+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
