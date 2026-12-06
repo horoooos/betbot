@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/silkin-nazval-dinamo-favoritom-matcha-so-spartakom-2483107/",
   "https://www.sport-express.ru/basketball/nba/news/karri-priznalsya-chto-travma-zastavila-ego-zadumatsya-o-zavershenii-karery-2483096/"
  ],
- "news_i": 5,
+ "news_i": 2,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1563,7 +1563,7 @@
  "value_day": "2026-12-06",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-06",
- "site_stamp": "1753|11340|2026-12-06 17|6|b9d458fbcf1dcae2",
+ "site_stamp": "1753|11341|2026-12-06 17|6|b9d458fbcf1dcae2",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1712,7 +1712,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-06T17:24:19.264261+03:00",
+ "news_next": "2026-12-06T17:27:46.975967+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -1745,7 +1745,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 11340,
+ "dz_last": 11341,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -3544,7 +3544,7 @@
   "quote_matches": 460
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-06T17:23:46.555327+03:00",
+  "last_poll": "2026-12-06T17:25:46.975967+03:00",
   "cursor": "667",
   "posts": [
    {
@@ -4563,7 +4563,7 @@
    "401875017": "post",
    "401879784": "post",
    "401880122": "post",
-   "401885037": "in",
+   "401885037": "post",
    "401885035": "post",
    "401885038": "post",
    "401882781": "in",
@@ -4649,9 +4649,9 @@
    "401937106": "pre",
    "1847919": "pre",
    "1847918": "pre",
-   "1847916": "pre",
+   "1847916": "in",
    "1847920": "pre",
-   "1847917": "pre",
+   "1847917": "in",
    "1847922": "pre",
    "1847921": "pre",
    "1847923": "pre",
@@ -103007,73 +103007,35 @@
   "usage_day": "2026-12-06",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 158,
-    "tokens": 132990,
-    "rate_limited": 59
+    "requests": 163,
+    "tokens": 137799,
+    "rate_limited": 60
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 126,
-    "tokens": 128255,
-    "rate_limited": 46
+    "requests": 130,
+    "tokens": 132596,
+    "rate_limited": 47
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 107,
+    "requests": 108,
     "tokens": 0,
-    "rate_limited": 107
+    "rate_limited": 108
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 111,
+    "requests": 112,
     "tokens": 51530,
-    "rate_limited": 96
+    "rate_limited": 97
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 159,
-    "tokens": 287322,
+    "requests": 160,
+    "tokens": 289416,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2035
-   },
-   {
     "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1165
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2044
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "model": "openai/gpt-oss-120b",
     "status": 429
    },
    {
@@ -103090,52 +103052,10 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2135
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1081
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2037
+    "tokens": 2094
    }
   ],
   "checks": [
-   {
-    "id": "team-spirit-proigrala-lgd-gaming-na-dreamleague-season-30",
-    "at": "2026-12-05T21:29:41.311659+00:00",
-    "status": "no_valid_draft",
-    "title": "Team Spirit проиграла LGD Gaming на DreamLeague Season 30"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/v-matche-rodina-cska-vpervye-za-20-let-igroki-obeih-komand-sdelali-po-het-triku-v-chempionate-rossii-2482941/",
-    "at": "2026-12-05T21:35:13.719007+00:00",
-    "status": "quality_threshold",
-    "title": "В матче «Родина» — ЦСКА впервые за 20 лет в чемпионате России игроки обеих команд сделали по хет-трику",
-    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
-    "scores": null
-   },
-   {
-    "id": "karrigan-posle-vyleta-iz-meidzhora-u-nas-byl-shans-proiti-v-plei-off-no-my",
-    "at": "2026-12-05T21:37:49.796778+00:00",
-    "status": "photo_unavailable",
-    "title": "Karrigan после вылета из мейджора: «У нас был шанс пройти в плей-офф, но мы проиграли командам, которым не должны уступать»"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/sobolev-obognal-panova-i-vyshel-na-16-e-mesto-sredi-luchshih-bombardirov-zenita-v-chempionatah-rossii-2482961/",
     "at": "2026-12-05T21:41:38.451232+00:00",
@@ -103663,19 +103583,32 @@
     "status": "published",
     "title": "Карри признался, что травма заставила его задуматься о завершении карьеры",
     "message_id": 11332
+   },
+   {
+    "id": "navi-proshli-v-plei-off-pgl-major-singapore-2026-posle-pobedy-nad-aurora-gaming",
+    "at": "2026-12-06T14:27:14.315327+00:00",
+    "status": "body_too_thin",
+    "title": "NAVI прошли в плей-офф PGL Major Singapore 2026 после победы над Aurora Gaming",
+    "review_reason": "Материал слишком сухой: нужны минимум 3 разных содержательных абзаца и 550 знаков. Используй детали и контекст исходников без выдумок и повторов.",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/bystrov-o-krupnom-porazhenii-cska-ot-rodiny-ne-predstavlyayu-chto-sdelal-by-akinfeev-2483187/",
+    "at": "2026-12-06T14:27:19.543590+00:00",
+    "status": "copyeditor_unavailable",
+    "title": "Быстров о крупном поражении ЦСКА от «Родины»: «Не представляю, что сделал бы Акинфеев»"
+   },
+   {
+    "id": "xtreme-gaming-proigrala-navi-na-dreamleague-season-30",
+    "at": "2026-12-06T14:28:51.480979+00:00",
+    "status": "no_valid_draft",
+    "title": "Xtreme Gaming проиграла NAVI на DreamLeague Season 30"
    }
   ],
   "deferred": {
-   "34719672efc91fd00543": "2026-12-06T17:03:02.115812+03:00",
-   "de0c435ab8ec9597b377": "2026-12-06T17:03:02.115812+03:00",
-   "abd915c9314fec5429b3": "2026-12-06T17:03:02.115812+03:00",
-   "62e788dad3ff56173522": "2026-12-06T17:03:02.115812+03:00",
-   "493fd5731d739474e667": "2026-12-06T17:03:02.115812+03:00",
-   "a6c20d75dec9fdcd98e8": "2026-12-06T17:03:02.115812+03:00",
-   "012b4189dfbb10055752": "2026-12-06T17:05:45.680937+03:00",
-   "33d5b146f4129fa5537d": "2026-12-06T17:05:45.680937+03:00",
-   "5ce334985e4281328a6f": "2026-12-06T17:05:45.680937+03:00",
-   "2143012e03f06e58c735": "2026-12-06T17:06:19.264261+03:00"
+   "8211c8aed2a8b4dc4c32": "2026-12-06T17:45:46.975967+03:00",
+   "b29a37562f314aae07ff": "2026-12-06T17:35:46.975967+03:00",
+   "33d5b146f4129fa5537d": "2026-12-06T17:35:46.975967+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
