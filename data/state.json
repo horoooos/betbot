@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/arshavin-nazval-glushenkova-oblyakova-i-soboleva-luchshimi-futbolistami-pervoy-chasti-sezona-rpl-2483400/",
   "https://www.sport-express.ru/football/rfpl/news/dinamo-opredelilos-s-transfernymi-celyami-2483447/"
  ],
- "news_i": 3,
+ "news_i": 5,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1712,7 +1712,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-07T16:10:54.382950+03:00",
+ "news_next": "2026-12-07T16:12:54.856729+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -12085,7 +12085,7 @@
   },
   "football|KSA|401900898": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-07T12:59:20.173744+00:00",
+   "checked_at": "2026-12-07T13:11:21.181232+00:00",
    "kickoff": "2026-12-07T16:40:00+03:00",
    "sport": "football",
    "id": "401900898",
@@ -106980,13 +106980,13 @@
   "usage_day": "2026-12-07",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 42,
-    "tokens": 41841,
-    "rate_limited": 11
+    "requests": 45,
+    "tokens": 44403,
+    "rate_limited": 12
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 26,
-    "tokens": 31668,
+    "requests": 28,
+    "tokens": 35080,
     "rate_limited": 6
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -107010,16 +107010,33 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1426
+    "tokens": 1657
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 905
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1782
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1630
    }
   ],
   "checks": [
-   {
-    "id": "navi-proshli-v-plei-off-pgl-major-singapore-2026-posle-pobedy-nad-aurora-gaming",
-    "at": "2026-12-06T17:32:37.787560+00:00",
-    "status": "copyeditor_unavailable",
-    "title": "NAVI прошли в плей-офф PGL Major Singapore 2026 после победы над Aurora Gaming"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/shvarc-o-pervom-meste-dinamo-v-rpl-ne-sobiraemsya-prazdnovat-zimnee-chempionstvo-2483262/",
     "at": "2026-12-06T17:35:51.611277+00:00",
@@ -107542,6 +107559,14 @@
     "at": "2026-12-07T13:09:48.613446+00:00",
     "status": "no_valid_draft",
     "title": "Virtus.pro, NAVI и Twisted Minds сыграют в гранд-финале PUBG Global Championship 2026"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/semin-schitaet-semaka-glavnym-kozyrem-zenita-v-borbe-za-chempionstvo-v-rpl-2483507/",
+    "at": "2026-12-07T13:11:41.263245+00:00",
+    "status": "editor_rejected",
+    "title": "Семин считает Семака главным козырем «Зенита» в борьбе за чемпионство в РПЛ",
+    "review_reason": "В тексте содержатся неверные сведения, не подтверждённые предоставленными источниками: утверждение о возобновлении чемпионата в конце февраля 2027 года (S1.10) противоречит реальному календарю текущего сезона, а также указание, что «Зенит» отстаёт на один балл после 17 туров (S1.9) не согласуется с данными о лидирующей позиции «Динамо» (S1.8) без указания точного положения «Зенита». Поскольку ключ",
+    "scores": null
    }
   ],
   "deferred": {
@@ -107550,7 +107575,13 @@
    "f841ed01f731358a7ed3": "2026-12-07T16:28:54.382950+03:00",
    "1e667c2399b338a7a348": "2026-12-07T16:28:54.382950+03:00",
    "cddfeeb03c4faf9c354a": "2026-12-07T16:28:54.382950+03:00",
-   "0526ff3335fd9748a59b": "2026-12-07T16:28:54.382950+03:00"
+   "0526ff3335fd9748a59b": "2026-12-07T16:28:54.382950+03:00",
+   "b06e8f81249f40f4f84d": "2026-12-07T16:30:54.856729+03:00",
+   "fcebef3cdf4e7f7f858f": "2026-12-07T16:30:54.856729+03:00",
+   "8239fbc27651a5f14f2c": "2026-12-07T16:30:54.856729+03:00",
+   "b491c8e6014abf037a08": "2026-12-07T16:30:54.856729+03:00",
+   "b72e9bb5449562b372ea": "2026-12-07T16:30:54.856729+03:00",
+   "c365e651e7f209af6320": "2026-12-07T16:30:54.856729+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
