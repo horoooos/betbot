@@ -38026,11 +38026,352 @@
   "retry_at": 1796601445.671542
  },
  "401937487": {
-  "status": "waiting_data",
-  "kickoff": "2026-12-07T04:00:00+03:00",
-  "sport": "football",
+  "id": "401937487",
   "div": "ARG",
-  "reason": "no_qualified_real_market",
-  "retry_at": 1796603485.169533
+  "slug": "arg.1",
+  "kickoff": "2026-12-07T04:00:00+03:00",
+  "state": "pre",
+  "completed": false,
+  "status": "reviewed",
+  "detail": "Scheduled",
+  "home": {
+   "id": "17",
+   "name": "Rosario Central",
+   "short": "Rosario Central",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17.png",
+   "color": "ffff00",
+   "alt": "792DCD",
+   "form": "WWWWW",
+   "score": "0",
+   "ru": "Росарио Сентраль"
+  },
+  "away": {
+   "id": "5",
+   "name": "Boca Juniors",
+   "short": "Boca ",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
+   "color": "fcb000",
+   "alt": "0060f0",
+   "form": "DWWWW",
+   "score": "0",
+   "ru": "Бока Хуниорс"
+  },
+  "odds": {
+   "H": 3.55,
+   "D": 3.05,
+   "A": 2.2,
+   "line": 2.5,
+   "over": 2.35,
+   "under": 1.556,
+   "spread_h": [
+    0.5,
+    1.645
+   ],
+   "spread_a": [
+    -0.5,
+    2.1
+   ]
+  },
+  "venue": "Gigante de Arroyito",
+  "clock": "0'",
+  "goals": [],
+  "open": {
+   "D": 0.3019
+  },
+  "top": false,
+  "lam": [
+   1.0718694017306611,
+   1.2048547998074826
+  ],
+  "probs": {
+   "H": 0.31413462689464305,
+   "D": 0.30580261530911923,
+   "A": 0.3800627577962376,
+   "1X": 0.6199372422037622,
+   "12": 0.6941973846908809,
+   "X2": 0.6858653731053576,
+   "BTTS_Y": 0.4711186326561979,
+   "BTTS_N": 0.528881367343802,
+   "O15": 0.6743453737852292,
+   "U15": 0.32565462621477104,
+   "O25": 0.3977795717949141,
+   "U25": 0.602220428205086,
+   "O35": 0.19593768311727056,
+   "U35": 0.8040623168827296,
+   "H_O05": 0.6576320974073736,
+   "H_O15": 0.2906584184836335,
+   "A_O05": 0.7002644625756771,
+   "A_O15": 0.3391266616371057,
+   "H-1.5": 0.12667138687286442,
+   "A+1.5": 0.8733286131271362,
+   "A-1.5": 0.16802579883015897,
+   "H+1.5": 0.831974201169841,
+   "H-2.5": 0.03787518000263511,
+   "A-2.5": 0.05582909669881039,
+   "H+2.5": 0.9441709033011896,
+   "A+2.5": 0.9621248199973657,
+   "O45": 0.08105310490813086,
+   "U45": 0.9189468950918692,
+   "H_O25": 0.09398448964418896,
+   "A_O25": 0.12156735521072731,
+   "H&O15": 0.21474181941456336,
+   "A&O15": 0.2670230117346942,
+   "H&BTTS": 0.12762116214346766,
+   "A&BTTS": 0.15091692787675887,
+   "1X&U35": 0.5067840418435288,
+   "X2&U35": 0.5536306605139139,
+   "BTTS&O25": 0.3279883198546328,
+   "HT_H": 0.24290738439416454,
+   "HT_D": 0.47418191994297365,
+   "HT_A": 0.2829106956628617,
+   "HT_O05": 0.6335232865588533,
+   "HT_U05": 0.366476713441146,
+   "HT_O15": 0.2807728940229942,
+   "HT_U15": 0.7192271059770057
+  },
+  "scores": [
+   [
+    "1:1",
+    0.14313031280156527
+   ],
+   [
+    "0:0",
+    0.11322207267314781
+   ],
+   [
+    "0:1",
+    0.11303974606154356
+   ]
+  ],
+  "main": {
+   "key": "D",
+   "label": "Ничья",
+   "p": 0.3058,
+   "odds": 3.02,
+   "est": false,
+   "stake": 0.5,
+   "strategy": "external_trial",
+   "selection_mode": "external_fallback",
+   "trial_expires_at": null,
+   "probability_origin": "baseline_model",
+   "model_edge": -0.07648,
+   "source_count": 3,
+   "source_refs": [
+    {
+     "author": "/predictors/lecha-baisarov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/07-12-2026-club-atletico-rosario-central-boca-juniors",
+     "published_at": "2026-12-06T21:27:00+00:00",
+     "observed_at": "2026-12-06T21:31:32.144282+00:00",
+     "odds": 2.95,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/aleksei-kalinin-12",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/07-12-2026-club-atletico-rosario-central-boca-juniors",
+     "published_at": "2026-12-06T23:17:00+00:00",
+     "observed_at": "2026-12-06T23:19:25.687059+00:00",
+     "odds": 2.94,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/artyom-proxorenko",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/07-12-2026-club-atletico-rosario-central-boca-juniors",
+     "published_at": "2026-12-06T23:29:00+00:00",
+     "observed_at": "2026-12-06T23:41:25.322008+00:00",
+     "odds": 2.94,
+     "price_kind": "author_recorded"
+    }
+   ]
+  },
+  "bold": {},
+  "value": null,
+  "odds_src": "среднее по букмекерам",
+  "model_w": 0.0,
+  "learned_n": 1766,
+  "stavka_signal": {
+   "status": "baseline_better",
+   "weight": 0.0,
+   "authors": 6,
+   "votes": {
+    "D": 3.0485345193472573,
+    "H": 1.0,
+    "A": 2.03636395305084
+   },
+   "source": "https://stavka.tv",
+   "snapshot": "ARG|401937487"
+  },
+  "research": {
+   "articles": [],
+   "dossier": {
+    "observed_at": "2026-12-07T00:21:43.747216+00:00",
+    "kickoff": "2026-12-07T01:00:00+00:00",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/arg.1/summary?event=401937487",
+    "status": "available",
+    "facts": {
+     "last5": {
+      "17": [
+       {
+        "res": "W",
+        "gf": 2,
+        "ga": 0,
+        "opp": "Huracán",
+        "home": true,
+        "date": "2026-10-25"
+       },
+       {
+        "res": "W",
+        "gf": 2,
+        "ga": 1,
+        "opp": "Sarmiento (Junín)",
+        "home": false,
+        "date": "2026-10-31"
+       },
+       {
+        "res": "W",
+        "gf": 2,
+        "ga": 0,
+        "opp": "Estudiantes de Río Cuarto",
+        "home": true,
+        "date": "2026-11-07"
+       },
+       {
+        "res": "W",
+        "gf": 3,
+        "ga": 1,
+        "opp": "Gimnasia (Mendoza)",
+        "home": true,
+        "date": "2026-11-22"
+       },
+       {
+        "res": "W",
+        "gf": 2,
+        "ga": 2,
+        "opp": "Barracas Central",
+        "home": true,
+        "date": "2026-11-29"
+       }
+      ],
+      "5": [
+       {
+        "res": "W",
+        "gf": 3,
+        "ga": 0,
+        "opp": "Banfield",
+        "home": false,
+        "date": "2026-11-14"
+       },
+       {
+        "res": "W",
+        "gf": 2,
+        "ga": 0,
+        "opp": "Atlético-MG",
+        "home": false,
+        "date": "2026-11-21"
+       },
+       {
+        "res": "W",
+        "gf": 2,
+        "ga": 0,
+        "opp": "Independiente Rivadavia",
+        "home": true,
+        "date": "2026-11-26"
+       },
+       {
+        "res": "W",
+        "gf": 1,
+        "ga": 0,
+        "opp": "Gimnasia La Plata",
+        "home": true,
+        "date": "2026-11-29"
+       },
+       {
+        "res": "W",
+        "gf": 3,
+        "ga": 0,
+        "opp": "Platense",
+        "home": true,
+        "date": "2026-12-02"
+       }
+      ]
+     },
+     "h2h": [
+      {
+       "date": "2025-09-14",
+       "home_id": "17",
+       "hs": "1",
+       "as": "1"
+      },
+      {
+       "date": "2025-02-28",
+       "home_id": "5",
+       "hs": "1",
+       "as": "0"
+      },
+      {
+       "date": "2024-09-01",
+       "home_id": "5",
+       "hs": "2",
+       "as": "1"
+      },
+      {
+       "date": "2023-04-23",
+       "home_id": "17",
+       "hs": "2",
+       "as": "2"
+      },
+      {
+       "date": "2022-08-18",
+       "home_id": "5",
+       "hs": "0",
+       "as": "0"
+      }
+     ],
+     "leaders": {
+      "17": [
+       [
+        "Goals",
+        "Jáminton Campaz",
+        "Matches: 2, Goals: 1"
+       ],
+       [
+        "Assists",
+        "Jáminton Campaz",
+        "Matches: 2, Assists: 2"
+       ],
+       [
+        "Total Shots",
+        "Jáminton Campaz",
+        "5"
+       ]
+      ],
+      "5": [
+       [
+        "Goals",
+        "Leandro Paredes",
+        "Matches: 2, Goals: 1"
+       ],
+       [
+        "Assists",
+        "Leandro Lozano",
+        "Matches: 2, Assists: 1"
+       ],
+       [
+        "Total Shots",
+        "Santiago Ascacibar",
+        "8"
+       ]
+      ]
+     },
+     "venue": "Gigante de Arroyito",
+     "city": "Rosario"
+    }
+   }
+  },
+  "extra": null,
+  "msg_id": 11464,
+  "btn": 2
  }
 }
