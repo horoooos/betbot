@@ -509,7 +509,7 @@
   "v-dota-2-izmenili-kartu-na-nizhnei-reke-radiant-poyavilis-novyye-tochki-dlya",
   "https://www.sport-express.ru/football/rfpl/news/nigmatullin-polozhitelno-ocenivaet-vozmozhnoe-naznachenie-talalaeva-v-lokomotiv-mozhet-vernut-komandu-naverh-2483861/"
  ],
- "news_i": 6,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1716,7 +1716,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-08T15:27:43.874544+03:00",
+ "news_next": "2026-12-08T15:31:43.706869+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3606,7 +3606,7 @@
   "quote_matches": 502
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-08T15:27:43.691881+03:00",
+  "last_poll": "2026-12-08T15:29:43.706869+03:00",
   "cursor": "696",
   "posts": [
    {
@@ -109912,37 +109912,60 @@
   "usage_day": "2026-12-08",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 51,
-    "tokens": 57524,
-    "rate_limited": 7
+    "requests": 55,
+    "tokens": 61765,
+    "rate_limited": 8
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 38,
-    "tokens": 61531,
+    "requests": 41,
+    "tokens": 66239,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
     "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1681
+    "tokens": 1627
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 921
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1044
+    "tokens": 1986
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1693
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1018
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1704
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/petrov-o-pobede-krasnodara-nad-rubinom-glavnoe-chto-vyigrali-i-ne-otstali-ot-liderov-2483307/",
-    "at": "2026-12-06T20:18:39.013432+00:00",
-    "status": "copyeditor_unavailable",
-    "title": "Петров — о победе «Краснодара» над «Рубином»: «Главное, что выиграли и не отстали от лидеров»"
-   },
    {
     "id": "smi-navi-i-legacy-natselilis-na-vykup-kontrakta-kibersport-smena-iz-brazilii",
     "at": "2026-12-06T20:20:42.048695+00:00",
@@ -110477,14 +110500,15 @@
     "at": "2026-12-08T12:16:48.349402+00:00",
     "status": "copyeditor_unavailable",
     "title": "Нигматуллин разочарован результатами «Спартака» в этом сезоне: «Тренеры меняются, а итог остается тем же»"
+   },
+   {
+    "id": "datamainery-pokazali-kat-stsenu-prizyva-bogg-shuggota-kompanona-novogo-geroya",
+    "at": "2026-12-08T12:30:41.916062+00:00",
+    "status": "photo_unavailable",
+    "title": "Датамайнеры показали кат-сцену призыва Богг-Шуггота — компаньона нового героя Dota 2"
    }
   ],
   "deferred": {
-   "f338fd34f066ff9ed23e": "2026-12-08T15:27:43.931941+03:00",
-   "d17f436a3173dbcfdc8d": "2026-12-08T15:27:43.931941+03:00",
-   "6f75b47663383ef20b92": "2026-12-08T15:27:43.931941+03:00",
-   "da0dd40caece03aec691": "2026-12-08T15:27:43.931941+03:00",
-   "f8557666530d9a77dabf": "2026-12-08T15:27:43.931941+03:00",
    "77112da0fbb78003a95f": "2026-12-08T15:31:43.765421+03:00",
    "cfc69f3a991cffd50163": "2026-12-08T15:31:43.765421+03:00",
    "4cbc6a7f6019c164f471": "2026-12-08T15:31:43.765421+03:00",
@@ -110506,7 +110530,13 @@
    "b9a3c9fda341b18ebba1": "2026-12-08T15:45:43.874544+03:00",
    "1a55089e2cf306d80565": "2026-12-08T15:45:43.874544+03:00",
    "04171ee5dbfc265cf200": "2026-12-08T15:45:43.874544+03:00",
-   "afbd4dd97c067cf03c0d": "2026-12-08T15:45:43.874544+03:00"
+   "afbd4dd97c067cf03c0d": "2026-12-08T15:45:43.874544+03:00",
+   "12ec76f7c2820157e9c8": "2026-12-08T15:49:43.706869+03:00",
+   "98d002235e03b1a12185": "2026-12-08T15:49:43.706869+03:00",
+   "232de1198d4c8b7e522a": "2026-12-08T15:49:43.706869+03:00",
+   "6f75b47663383ef20b92": "2026-12-08T15:49:43.706869+03:00",
+   "0fb7ec8c24cb9942013d": "2026-12-08T15:49:43.706869+03:00",
+   "da0dd40caece03aec691": "2026-12-08T15:49:43.706869+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
