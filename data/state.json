@@ -509,7 +509,7 @@
   "v-dota-2-izmenili-kartu-na-nizhnei-reke-radiant-poyavilis-novyye-tochki-dlya",
   "https://www.sport-express.ru/football/rfpl/news/nigmatullin-polozhitelno-ocenivaet-vozmozhnoe-naznachenie-talalaeva-v-lokomotiv-mozhet-vernut-komandu-naverh-2483861/"
  ],
- "news_i": 1,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1716,7 +1716,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-08T15:31:43.706869+03:00",
+ "news_next": "2026-12-08T15:35:43.815043+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3606,7 +3606,7 @@
   "quote_matches": 502
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-08T15:31:43.238617+03:00",
+  "last_poll": "2026-12-08T15:33:43.815043+03:00",
   "cursor": "696",
   "posts": [
    {
@@ -109912,41 +109912,27 @@
   "usage_day": "2026-12-08",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 55,
+    "requests": 56,
     "tokens": 61765,
-    "rate_limited": 8
+    "rate_limited": 9
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 41,
-    "tokens": 66239,
+    "requests": 47,
+    "tokens": 74384,
+    "rate_limited": 1
+   },
+   "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
+    "requests": 1,
+    "tokens": 0,
+    "rate_limited": 1
+   },
+   "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
+    "requests": 1,
+    "tokens": 2664,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1627
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 921
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1986
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1693
-   },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
@@ -109956,23 +109942,50 @@
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1018
+    "tokens": 1687
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1704
+    "tokens": 949
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1886
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1851
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1772
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 200,
+    "tokens": 2664
    }
   ],
   "checks": [
-   {
-    "id": "smi-navi-i-legacy-natselilis-na-vykup-kontrakta-kibersport-smena-iz-brazilii",
-    "at": "2026-12-06T20:20:42.048695+00:00",
-    "status": "published",
-    "title": "СМИ: NAVI и Legacy нацелились на выкуп контракта киберспортсмена из Бразилии",
-    "message_id": 11420
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/petrov-o-pobede-krasnodara-nad-rubinom-glavnoe-chto-vyigrali-i-ne-otstali-ot-liderov-2483307/",
     "at": "2026-12-06T20:50:17.028329+00:00",
@@ -110506,15 +110519,17 @@
     "at": "2026-12-08T12:30:41.916062+00:00",
     "status": "photo_unavailable",
     "title": "Датамайнеры показали кат-сцену призыва Богг-Шуггота — компаньона нового героя Dota 2"
+   },
+   {
+    "id": "sqreen-nazval-dva-kluba-kotorym-nuzhno-raspustit-sostavy-po-dota-2-v-2027-godu",
+    "at": "2026-12-08T12:35:22.380862+00:00",
+    "status": "paragraph_number_mismatch",
+    "title": "SQreen назвал два клуба, которым нужно распустить составы по Dota 2 в 2027 году",
+    "review_reason": "Неверно выбраны подтверждения чисел для абзацев: [{\"index\": 1, \"numbers\": [\"1\"]}]. Проверь candidate_evidence, выбери фрагменты с этими числами и тем же событием. Сам текст и числа не меняй.",
+    "scores": null
    }
   ],
   "deferred": {
-   "77112da0fbb78003a95f": "2026-12-08T15:31:43.765421+03:00",
-   "cfc69f3a991cffd50163": "2026-12-08T15:31:43.765421+03:00",
-   "4cbc6a7f6019c164f471": "2026-12-08T15:31:43.765421+03:00",
-   "8c6c6c31a4034950d53b": "2026-12-08T15:31:43.765421+03:00",
-   "dc88d0242f39f2ba7b0d": "2026-12-08T15:31:43.765421+03:00",
-   "8cd00479775d08df476a": "2026-12-08T15:31:43.765421+03:00",
    "374de079fb82e17d4b96": "2026-12-08T15:35:43.832059+03:00",
    "aa5dd604b220bba598d4": "2026-12-08T15:35:43.832059+03:00",
    "8aaa60ae916dd2b4df81": "2026-12-08T15:35:43.832059+03:00",
@@ -110536,7 +110551,13 @@
    "232de1198d4c8b7e522a": "2026-12-08T15:49:43.706869+03:00",
    "6f75b47663383ef20b92": "2026-12-08T15:49:43.706869+03:00",
    "0fb7ec8c24cb9942013d": "2026-12-08T15:49:43.706869+03:00",
-   "da0dd40caece03aec691": "2026-12-08T15:49:43.706869+03:00"
+   "da0dd40caece03aec691": "2026-12-08T15:49:43.706869+03:00",
+   "f338fd34f066ff9ed23e": "2026-12-08T15:53:43.815043+03:00",
+   "e86c79b146628822982f": "2026-12-08T15:53:43.815043+03:00",
+   "78922b5176c9f83a4505": "2026-12-08T15:53:43.815043+03:00",
+   "f95500738190bc47d3ce": "2026-12-08T15:53:43.815043+03:00",
+   "77112da0fbb78003a95f": "2026-12-08T15:53:43.815043+03:00",
+   "4cbc6a7f6019c164f471": "2026-12-08T15:53:43.815043+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
