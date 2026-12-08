@@ -508,7 +508,7 @@
   "v-dota-2-obnovili-rezhim-balagan-bezumiya-i-ubrali-reiting-kastomok-iz-za-botov",
   "https://www.sport-express.ru/football/rfpl/news/istochnik-botafogo-zhdet-predlozheniya-zenita-po-transferu-danilo-2483764/"
  ],
- "news_i": 6,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1569,8 +1569,8 @@
  "streak_posted": 0,
  "value_day": "2026-12-08",
  "repost_done": "2026-11-02-news-strong",
- "table_day": "2026-12-06",
- "site_stamp": "1775|11576|2026-12-08 11|6|28ff46fc98c27f94",
+ "table_day": "2026-12-08",
+ "site_stamp": "1775|11576|2026-12-08 12|6|28ff46fc98c27f94",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1581,7 +1581,7 @@
    "NBA|401937103"
   ]
  },
- "value_check": "2026-12-08-3",
+ "value_check": "2026-12-08-4",
  "express_risk": {
   "msg": 11524,
   "legs": [
@@ -1715,7 +1715,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-08T12:01:33.548807+03:00",
+ "news_next": "2026-12-08T12:03:33.601493+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -2057,7 +2057,7 @@
  ],
  "indexnow_day": "2026-12-08",
  "vk_wall_err": null,
- "shorts_day": "2026-12-06",
+ "shorts_day": "2026-12-08",
  "shorts_err": {
   "vk": "В VK только новости; ролики с прогнозами и итогами не отправляются",
   "youtube": "YouTube не подключён (нет секретов YT_*)"
@@ -2122,7 +2122,7 @@
  "vk_comment_err": null,
  "vk_fresh_err": "фото стены: попытка 1: VK photos.getWallUploadServer: 9 Flood control",
  "vk_fresh_retry_at": 1794662243.1134844,
- "shorts_retry_day": "2026-12-06",
+ "shorts_retry_day": "2026-12-08",
  "dz_sent_ids": [
   "5731",
   "5735",
@@ -3594,7 +3594,7 @@
   "quote_matches": 501
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-08T11:59:33.548807+03:00",
+  "last_poll": "2026-12-08T12:01:33.601493+03:00",
   "cursor": "690",
   "posts": [
    {
@@ -109159,13 +109159,13 @@
   "usage_day": "2026-12-08",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 19,
-    "tokens": 21607,
-    "rate_limited": 2
+    "requests": 23,
+    "tokens": 25826,
+    "rate_limited": 3
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 12,
-    "tokens": 19523,
+    "requests": 15,
+    "tokens": 24068,
     "rate_limited": 0
    }
   },
@@ -109174,28 +109174,45 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1577
+    "tokens": 1587
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 954
+    "tokens": 843
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1802
+    "tokens": 1756
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1789
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1022
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1767
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/dinamo-povtorilo-antirekord-chempionata-rossii-po-udaleniyam-v-chetyreh-turah-podryad-2483274/",
-    "at": "2026-12-06T19:09:40.125047+00:00",
-    "status": "photo_unavailable",
-    "title": "«Динамо» повторило антирекорд чемпионата России по удалениям в четырех турах подряд"
-   },
    {
     "id": "smi-navi-i-legacy-natselilis-na-vykup-kontrakta-kibersport-smena-iz-brazilii",
     "at": "2026-12-06T19:12:58.975102+00:00",
@@ -109729,6 +109746,14 @@
     "status": "published",
     "title": "Источник: «Ботафого» ждет предложения «Зенита» по трансферу Данило",
     "message_id": 11575
+   },
+   {
+    "id": "sqreen-nazval-dva-kluba-kotorym-nuzhno-raspustit-sostavy-po-dota-2-v-2027-godu",
+    "at": "2026-12-08T09:03:13.845881+00:00",
+    "status": "editor_rejected",
+    "title": "SQreen назвал два клуба, которым нужно распустить составы по Dota 2 в 2027 году",
+    "review_reason": "В тексте утверждается, что PARIVISION заняла 9‑е место, а Aurora Gaming – 18‑е в DreamLeague Season 30. Доступные источники (S1.8) лишь сообщают, что состав Алана Satanic завершил групповой этап на 9‑й строке, а ростер Оливера Skiter – на 18‑й, но не указывают, какой из этих составов принадлежит какой команде. Поэтому данное утверждение не подтверждено. Остальные факты (критика аналитика, публикац",
+    "scores": null
    }
   ],
   "deferred": {
@@ -109737,7 +109762,13 @@
    "8033275d043a39173521": "2026-12-08T12:19:33.548807+03:00",
    "84f477c539ca9511ac17": "2026-12-08T12:19:33.548807+03:00",
    "04171ee5dbfc265cf200": "2026-12-08T12:19:33.548807+03:00",
-   "afbd4dd97c067cf03c0d": "2026-12-08T12:19:33.548807+03:00"
+   "afbd4dd97c067cf03c0d": "2026-12-08T12:19:33.548807+03:00",
+   "12ec76f7c2820157e9c8": "2026-12-08T12:21:33.601493+03:00",
+   "f338fd34f066ff9ed23e": "2026-12-08T12:21:33.601493+03:00",
+   "d17f436a3173dbcfdc8d": "2026-12-08T12:21:33.601493+03:00",
+   "e86c79b146628822982f": "2026-12-08T12:21:33.601493+03:00",
+   "66d9de93aff226e6c8cc": "2026-12-08T12:21:33.601493+03:00",
+   "33d8f61ae829c6c81090": "2026-12-08T12:21:33.601493+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
