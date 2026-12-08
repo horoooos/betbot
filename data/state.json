@@ -1570,7 +1570,7 @@
  "value_day": "2026-12-08",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-08",
- "site_stamp": "1778|11606|2026-12-08 19|6|a6e3c51dfb4951e6",
+ "site_stamp": "1778|11610|2026-12-08 19|6|1129f0baf604e38b",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1749,7 +1749,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 11606,
+ "dz_last": 11610,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -3621,7 +3621,7 @@
   "quote_matches": 505
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-08T19:41:07.947785+03:00",
+  "last_poll": "2026-12-08T19:43:08.509113+03:00",
   "cursor": "703",
   "posts": [
    {
@@ -4538,36 +4538,6 @@
   }
  },
  "forecast_decisions": {
-  "basketball|NBA|401910071": {
-   "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-02T00:46:06.800764+00:00",
-   "kickoff": "2026-12-02T04:00:00+03:00",
-   "sport": "basketball",
-   "id": "401910071",
-   "home": "Чикаго Буллз",
-   "away": "Нью-Йорк Никс",
-   "priced_markets": 6,
-   "market": "ТМ 227.5",
-   "probability": 0.6597,
-   "odds": 1.41,
-   "edge": -0.06982,
-   "estimated": true
-  },
-  "football|COL|401936046": {
-   "reason": "edge_below_minimum",
-   "checked_at": "2026-12-02T01:22:28.493718+00:00",
-   "kickoff": "2026-12-02T04:30:00+03:00",
-   "sport": "football",
-   "id": "401936046",
-   "home": "Америка",
-   "away": "Мильонариос",
-   "priced_markets": 6,
-   "market": "ТМ 2.5",
-   "probability": 0.5951,
-   "odds": 1.59,
-   "edge": -0.05379,
-   "estimated": false
-  },
   "basketball|NBA|401910072": {
    "reason": "no_qualified_real_market",
    "checked_at": "2026-12-02T01:22:29.460159+00:00",
@@ -12051,6 +12021,38 @@
    "probability": 0.5966,
    "odds": 1.56,
    "edge": -0.0693,
+   "estimated": false
+  },
+  "football|UCL|401915290": {
+   "reason": "published",
+   "checked_at": "2026-12-08T16:43:35.650860+00:00",
+   "kickoff": "2026-12-08T20:45:00+03:00",
+   "sport": "football",
+   "id": "401915290",
+   "home": "Викинг",
+   "away": "Фейеноорд",
+   "market": "П1",
+   "strategy": "external_trial",
+   "source_count": 44,
+   "probability": 0.4484,
+   "odds": 2.15,
+   "edge": -0.03594,
+   "estimated": false
+  },
+  "football|UCL|401915372": {
+   "reason": "published",
+   "checked_at": "2026-12-08T16:43:46.430059+00:00",
+   "kickoff": "2026-12-08T20:45:00+03:00",
+   "sport": "football",
+   "id": "401915372",
+   "home": "Вильярреал",
+   "away": "Сабах",
+   "market": "ТБ 3.5",
+   "strategy": "external_trial",
+   "source_count": 5,
+   "probability": 0.578,
+   "odds": 1.65,
+   "edge": -0.0463,
    "estimated": false
   }
  },
@@ -51259,6 +51261,497 @@
     "settled_at": "2026-12-08T15:53:08.649105+00:00",
     "hit": false,
     "profit_pct": -0.5
+   },
+   "football|UCL|401915290": {
+    "status": "open",
+    "id": "401915290",
+    "sport": "football",
+    "div": "UCL",
+    "kickoff": "2026-12-08T20:45:00+03:00",
+    "published_at": "2026-12-08T16:43:32.140992+00:00",
+    "msg_id": 11607,
+    "tip": {
+     "key": "H",
+     "label": "П1",
+     "p": 0.4484,
+     "odds": 2.15,
+     "est": false,
+     "stake": 0.5,
+     "strategy": "external_trial",
+     "selection_mode": "external_fallback",
+     "trial_expires_at": null,
+     "probability_origin": "baseline_model",
+     "model_edge": -0.03604,
+     "source_count": 44,
+     "source_refs": [
+      {
+       "author": "/predictors/sergei-exp",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/08-12-2026-viking-feyenoord-rotterdam",
+       "published_at": "2026-12-07T05:36:00+00:00",
+       "observed_at": "2026-12-07T13:28:54.472362+00:00",
+       "odds": 2.5,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/denis-ilinykh-5",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/08-12-2026-viking-feyenoord-rotterdam",
+       "published_at": "2026-12-07T13:15:00+00:00",
+       "observed_at": "2026-12-07T13:28:54.472362+00:00",
+       "odds": 2.4,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/maksim-shulgin-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/08-12-2026-viking-feyenoord-rotterdam",
+       "published_at": "2026-12-07T13:19:00+00:00",
+       "observed_at": "2026-12-07T13:28:54.472362+00:00",
+       "odds": 2.4,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/emiliya-maul-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/08-12-2026-viking-feyenoord-rotterdam",
+       "published_at": "2026-12-07T13:39:00+00:00",
+       "observed_at": "2026-12-07T13:48:54.734632+00:00",
+       "odds": 2.4,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/nphne-aa-aa-k76xc42n",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/08-12-2026-viking-feyenoord-rotterdam",
+       "published_at": "2026-12-07T13:39:00+00:00",
+       "observed_at": "2026-12-07T13:48:54.734632+00:00",
+       "odds": 2.4,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksandr-rumyantsev-4",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/08-12-2026-viking-feyenoord-rotterdam",
+       "published_at": "2026-12-07T14:50:00+00:00",
+       "observed_at": "2026-12-07T14:50:55.898029+00:00",
+       "odds": 2.4,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/well-ton",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/08-12-2026-viking-feyenoord-rotterdam",
+       "published_at": "2026-12-07T16:04:00+00:00",
+       "observed_at": "2026-12-07T16:13:41.499955+00:00",
+       "odds": 2.4,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/kristina-glotkina",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/08-12-2026-viking-feyenoord-rotterdam",
+       "published_at": "2026-12-07T16:49:00+00:00",
+       "observed_at": "2026-12-07T16:55:41.764562+00:00",
+       "odds": 2.4,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksey-alekseevich-6",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/08-12-2026-viking-feyenoord-rotterdam",
+       "published_at": "2026-12-07T19:14:00+00:00",
+       "observed_at": "2026-12-08T05:11:42.077105+00:00",
+       "odds": 2.32,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/lidiia-staronenko-cernigovskaia",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/08-12-2026-viking-feyenoord-rotterdam",
+       "published_at": "2026-12-08T02:12:00+00:00",
+       "observed_at": "2026-12-08T02:25:29.749276+00:00",
+       "odds": 2.32,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/roman-sukotnov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/08-12-2026-viking-feyenoord-rotterdam",
+       "published_at": "2026-12-08T02:25:00+00:00",
+       "observed_at": "2026-12-08T02:25:29.749276+00:00",
+       "odds": 2.32,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/ioze-marino-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/08-12-2026-viking-feyenoord-rotterdam",
+       "published_at": "2026-12-08T02:28:00+00:00",
+       "observed_at": "2026-12-08T02:47:25.208733+00:00",
+       "odds": 2.32,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/viktor-kirov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/08-12-2026-viking-feyenoord-rotterdam",
+       "published_at": "2026-12-08T02:50:00+00:00",
+       "observed_at": "2026-12-08T03:07:25.339445+00:00",
+       "odds": 2.32,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/pavel-novoselov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/08-12-2026-viking-feyenoord-rotterdam",
+       "published_at": "2026-12-08T02:54:00+00:00",
+       "observed_at": "2026-12-08T03:07:25.339445+00:00",
+       "odds": 2.32,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/putrov-aleksandr",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/08-12-2026-viking-feyenoord-rotterdam",
+       "published_at": "2026-12-08T02:57:00+00:00",
+       "observed_at": "2026-12-08T03:07:25.339445+00:00",
+       "odds": 2.32,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/valeriy-kulikov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/08-12-2026-viking-feyenoord-rotterdam",
+       "published_at": "2026-12-08T03:18:00+00:00",
+       "observed_at": "2026-12-08T03:29:25.862802+00:00",
+       "odds": 2.32,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/andrey-emelyanov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/08-12-2026-viking-feyenoord-rotterdam",
+       "published_at": "2026-12-08T04:02:00+00:00",
+       "observed_at": "2026-12-08T04:09:27.349908+00:00",
+       "odds": 2.32,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/bigben621",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/08-12-2026-viking-feyenoord-rotterdam",
+       "published_at": "2026-12-08T04:06:00+00:00",
+       "observed_at": "2026-12-08T04:09:27.349908+00:00",
+       "odds": 2.32,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksandr-suslebin",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/08-12-2026-viking-feyenoord-rotterdam",
+       "published_at": "2026-12-08T04:26:00+00:00",
+       "observed_at": "2026-12-08T04:31:27.114958+00:00",
+       "odds": 2.32,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/kamila-rozhdestvenskaya",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/08-12-2026-viking-feyenoord-rotterdam",
+       "published_at": "2026-12-08T04:29:00+00:00",
+       "observed_at": "2026-12-08T04:31:27.114958+00:00",
+       "odds": 2.32,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/sport-favorit",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/08-12-2026-viking-feyenoord-rotterdam",
+       "published_at": "2026-12-08T05:26:00+00:00",
+       "observed_at": "2026-12-08T05:33:42.008400+00:00",
+       "odds": 2.26,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/vitaliy-zakharov-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/08-12-2026-viking-feyenoord-rotterdam",
+       "published_at": "2026-12-08T05:47:00+00:00",
+       "observed_at": "2026-12-08T05:53:42.338375+00:00",
+       "odds": 2.26,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/denis-oleynik",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/08-12-2026-viking-feyenoord-rotterdam",
+       "published_at": "2026-12-08T06:04:00+00:00",
+       "observed_at": "2026-12-08T06:15:42.382718+00:00",
+       "odds": 2.26,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/marsel-gafurov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/08-12-2026-viking-feyenoord-rotterdam",
+       "published_at": "2026-12-08T06:58:00+00:00",
+       "observed_at": "2026-12-08T06:59:42.568951+00:00",
+       "odds": 2.26,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/konstantin-bloxin",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/08-12-2026-viking-feyenoord-rotterdam",
+       "published_at": "2026-12-08T08:02:00+00:00",
+       "observed_at": "2026-12-08T08:07:53.396559+00:00",
+       "odds": 2.18,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/anton-bordovskiy",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/08-12-2026-viking-feyenoord-rotterdam",
+       "published_at": "2026-12-08T08:03:00+00:00",
+       "observed_at": "2026-12-08T08:07:53.396559+00:00",
+       "odds": 2.18,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/leonel-messi-5",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/08-12-2026-viking-feyenoord-rotterdam",
+       "published_at": "2026-12-08T08:28:00+00:00",
+       "observed_at": "2026-12-08T08:29:33.798608+00:00",
+       "odds": 2.18,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/kj-meels-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/08-12-2026-viking-feyenoord-rotterdam",
+       "published_at": "2026-12-08T08:47:00+00:00",
+       "observed_at": "2026-12-08T08:49:33.799557+00:00",
+       "odds": 2.18,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/sergey-poroshin",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/08-12-2026-viking-feyenoord-rotterdam",
+       "published_at": "2026-12-08T09:01:00+00:00",
+       "observed_at": "2026-12-08T09:09:41.488184+00:00",
+       "odds": 2.18,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/veniamin-skotarev",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/08-12-2026-viking-feyenoord-rotterdam",
+       "published_at": "2026-12-08T09:05:00+00:00",
+       "observed_at": "2026-12-08T09:09:41.488184+00:00",
+       "odds": 2.18,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/gennadiy-evrost",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/08-12-2026-viking-feyenoord-rotterdam",
+       "published_at": "2026-12-08T09:41:00+00:00",
+       "observed_at": "2026-12-08T15:51:08.717057+00:00",
+       "odds": 2.18,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/mikhail-burlakov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/08-12-2026-viking-feyenoord-rotterdam",
+       "published_at": "2026-12-08T10:06:00+00:00",
+       "observed_at": "2026-12-08T10:13:41.915800+00:00",
+       "odds": 2.18,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/vadim-fairuzov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/08-12-2026-viking-feyenoord-rotterdam",
+       "published_at": "2026-12-08T12:16:00+00:00",
+       "observed_at": "2026-12-08T12:21:43.442063+00:00",
+       "odds": 2.18,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/evgeniy-medvedev-10",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/08-12-2026-viking-feyenoord-rotterdam",
+       "published_at": "2026-12-08T12:37:00+00:00",
+       "observed_at": "2026-12-08T12:41:43.472494+00:00",
+       "odds": 2.18,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/krasava-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/08-12-2026-viking-feyenoord-rotterdam",
+       "published_at": "2026-12-08T12:37:00+00:00",
+       "observed_at": "2026-12-08T12:41:43.472494+00:00",
+       "odds": 2.18,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/andrei-krestovskii",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/08-12-2026-viking-feyenoord-rotterdam",
+       "published_at": "2026-12-08T12:38:00+00:00",
+       "observed_at": "2026-12-08T12:41:43.472494+00:00",
+       "odds": 2.18,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/atario-malen",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/08-12-2026-viking-feyenoord-rotterdam",
+       "published_at": "2026-12-08T13:40:00+00:00",
+       "observed_at": "2026-12-08T13:45:06.588442+00:00",
+       "odds": 2.18,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/vlad777",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/08-12-2026-viking-feyenoord-rotterdam",
+       "published_at": "2026-12-08T13:42:00+00:00",
+       "observed_at": "2026-12-08T13:45:06.588442+00:00",
+       "odds": 2.18,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/anushervon-murodov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/08-12-2026-viking-feyenoord-rotterdam",
+       "published_at": "2026-12-08T14:43:00+00:00",
+       "observed_at": "2026-12-08T14:47:06.637452+00:00",
+       "odds": 2.11,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksandr-koryakov-2",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/08-12-2026-viking-feyenoord-rotterdam",
+       "published_at": "2026-12-08T15:06:00+00:00",
+       "observed_at": "2026-12-08T15:07:08.684014+00:00",
+       "odds": 2.11,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksandr-komov-8",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/08-12-2026-viking-feyenoord-rotterdam",
+       "published_at": "2026-12-08T15:22:00+00:00",
+       "observed_at": "2026-12-08T15:29:08.463106+00:00",
+       "odds": 2.11,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksandr-kovalyov-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/08-12-2026-viking-feyenoord-rotterdam",
+       "published_at": "2026-12-08T15:45:00+00:00",
+       "observed_at": "2026-12-08T15:51:08.717057+00:00",
+       "odds": 2.11,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/nevro",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/08-12-2026-viking-feyenoord-rotterdam",
+       "published_at": "2026-12-08T16:32:00+00:00",
+       "observed_at": "2026-12-08T16:35:07.939461+00:00",
+       "odds": 2.11,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/max-alekseev",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/08-12-2026-viking-feyenoord-rotterdam",
+       "published_at": "2026-12-08T16:33:00+00:00",
+       "observed_at": "2026-12-08T16:35:07.939461+00:00",
+       "odds": 2.11,
+       "price_kind": "author_recorded"
+      }
+     ]
+    }
+   },
+   "football|UCL|401915372": {
+    "status": "open",
+    "id": "401915372",
+    "sport": "football",
+    "div": "UCL",
+    "kickoff": "2026-12-08T20:45:00+03:00",
+    "published_at": "2026-12-08T16:43:42.946694+00:00",
+    "msg_id": 11609,
+    "tip": {
+     "key": "O35",
+     "label": "ТБ 3.5",
+     "p": 0.578,
+     "odds": 1.65,
+     "est": false,
+     "stake": 0.5,
+     "strategy": "external_trial",
+     "selection_mode": "external_fallback",
+     "trial_expires_at": null,
+     "probability_origin": "baseline_model",
+     "model_edge": -0.04622,
+     "source_count": 5,
+     "source_refs": [
+      {
+       "author": "/predictors/aleksandr-pronikov-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/08-12-2026-villarreal-sabah",
+       "published_at": "2026-12-08T03:45:00+00:00",
+       "observed_at": "2026-12-08T03:49:26.221107+00:00",
+       "odds": 1.62,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/maksim-builov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/08-12-2026-villarreal-sabah",
+       "published_at": "2026-12-08T11:58:00+00:00",
+       "observed_at": "2026-12-08T11:59:43.155805+00:00",
+       "odds": 1.62,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/vitalii-bucminskii",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/08-12-2026-villarreal-sabah",
+       "published_at": "2026-12-08T12:17:00+00:00",
+       "observed_at": "2026-12-08T12:21:43.442063+00:00",
+       "odds": 1.62,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/anatolii-minaev",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/08-12-2026-villarreal-sabah",
+       "published_at": "2026-12-08T14:00:00+00:00",
+       "observed_at": "2026-12-08T14:05:06.689873+00:00",
+       "odds": 1.62,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/ruslan-afandiyev",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/08-12-2026-villarreal-sabah",
+       "published_at": "2026-12-08T14:45:00+00:00",
+       "observed_at": "2026-12-08T14:47:06.637452+00:00",
+       "odds": 1.62,
+       "price_kind": "author_recorded"
+      }
+     ]
+    }
    }
   }
  },
