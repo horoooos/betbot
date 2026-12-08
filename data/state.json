@@ -1572,7 +1572,7 @@
  "value_day": "2026-12-08",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-08",
- "site_stamp": "1782|11672|2026-12-09 00|6|8bef16ab57a46551",
+ "site_stamp": "1782|11673|2026-12-09 00|6|8bef16ab57a46551",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1608,7 +1608,9 @@
      "ffffff",
      "ffffff"
     ],
-    "label": "Победа: Суонси Сити"
+    "label": "Победа: Суонси Сити",
+    "win": false,
+    "score": "1:2"
    },
    {
     "sport": "hockey",
@@ -1706,12 +1708,12 @@
   "odds": 12.465056419301641,
   "day": "2026-12-08",
   "stake_pct": 0.5,
-  "done": false
+  "done": true
  },
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-09T00:39:29.387581+03:00",
+ "news_next": "2026-12-09T00:43:29.281494+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -1745,7 +1747,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 11672,
+ "dz_last": 11673,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -2086,7 +2088,7 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 11672,
+ "vk_story_last": 11673,
  "vk_story_err": null,
  "push_weekly": "2026-49",
  "vk_story_at": 1796763785.2433498,
@@ -3547,15 +3549,15 @@
   "model": {
    "weight": 0.0,
    "status": "baseline_better",
-   "settled_matches": 398,
+   "settled_matches": 400,
    "required_matches": 100,
-   "trained_at": "2026-12-08T21:37:29.387581+00:00",
+   "trained_at": "2026-12-08T21:41:29.281494+00:00",
    "candidate_weight": 0.0,
-   "train_matches": 306,
-   "validation_matches": 92,
-   "validation_from": "2026-12-04T00:00:00+00:00",
-   "validation_logloss": 3.0613258518694266,
-   "validation_baseline_logloss": 3.0613258518694266
+   "train_matches": 320,
+   "validation_matches": 80,
+   "validation_from": "2026-12-05T00:00:00+00:00",
+   "validation_logloss": 3.103387233340059,
+   "validation_baseline_logloss": 3.103387233340059
   },
   "sport_models": {
    "hockey": {
@@ -3629,7 +3631,7 @@
   "quote_matches": 511
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-09T00:39:28.743145+03:00",
+  "last_poll": "2026-12-09T00:41:29.281494+03:00",
   "cursor": "709",
   "posts": [
    {
@@ -4479,9 +4481,9 @@
    "401915372": "post",
    "401899500": "post",
    "401880111": "post",
-   "401880110": "in",
+   "401880110": "post",
    "401880109": "post",
-   "401880108": "in",
+   "401880108": "post",
    "401880107": "in",
    "401880105": "post",
    "401880112": "in",
@@ -112774,13 +112776,13 @@
   "usage_day": "2026-12-09",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 4,
-    "tokens": 3689,
-    "rate_limited": 1
+    "requests": 8,
+    "tokens": 7861,
+    "rate_limited": 2
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 3,
-    "tokens": 3498,
+    "requests": 7,
+    "tokens": 10576,
     "rate_limited": 0
    }
   },
@@ -112789,25 +112791,31 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1393
+    "tokens": 1575
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 780
+    "tokens": 873
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1306
+    "tokens": 2139
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1781
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1516
+    "tokens": 1724
    },
    {
     "provider": "GROQ_KEY",
@@ -112818,22 +112826,16 @@
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 920
+    "tokens": 989
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1272
+    "tokens": 2169
    }
   ],
   "checks": [
-   {
-    "id": "team-spirit-oderzhala-tretyu-pobedu-na-dreamleague-s30-pereigrav-komandu-xakoda",
-    "at": "2026-12-06T22:13:10.584210+00:00",
-    "status": "no_valid_draft",
-    "title": "Team Spirit одержала третью победу на DreamLeague S30, переиграв команду Xakoda и Zayac"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/rpl-obyasnila-rasstanovku-komand-s-ravnymi-ochkami-v-turnirnoy-tablice-2483326/",
     "at": "2026-12-06T22:15:14.937061+00:00",
@@ -113384,6 +113386,14 @@
     "title": "Виверос прибыл в Москву для завершения перехода в ЦСКА",
     "review_reason": "В абзаце 2 и 3 присутствуют утверждения, не подтверждённые предоставленными фрагментами. В частности, в абзаце 2 говорится о «действующем контракте с «Атлетико Паранаэнсе»», тогда как в источнике указано только срок контракта (S1.3) без уточнения стороны. В абзаце 3 содержится предположение «Теперь ожидается официальное объявление о подписании контракта с армейцами», которое не имеет подтверждения",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/viveros-cska-ochen-bolshoy-klub-v-rossii-rad-prisoedinitsya-k-nemu-2484102/",
+    "at": "2026-12-08T21:42:42.475629+00:00",
+    "status": "editor_rejected",
+    "title": "Виверос: «ЦСКА — очень большой клуб в России. Рад присоединиться к нему»",
+    "review_reason": "В абзаце 3 указаны числовые данные (возраст 26 лет, количество матчей 38, голы 22, передачи 4, срок контракта до конца июня 2028 года, стоимость 20 млн евро), однако в предоставленных фрагментах нет подтверждения возраста 26 лет. Фрагмент S1.12 содержит только статистику матчей, голов и передач, но не упоминает возраст. Поэтому требуемое подтверждение всех чисел отсутствует.",
+    "scores": null
    }
   ],
   "deferred": {
@@ -113416,7 +113426,13 @@
    "3fb5f89f91439b003001": "2026-12-09T00:57:29.387581+03:00",
    "958e396898e11c0cb4ce": "2026-12-09T00:57:29.387581+03:00",
    "f20b4cac5586dddac2f0": "2026-12-09T00:57:29.387581+03:00",
-   "e5b7b88cdce905644b3f": "2026-12-09T00:57:29.387581+03:00"
+   "e5b7b88cdce905644b3f": "2026-12-09T00:57:29.387581+03:00",
+   "4aace4e8bd0009a1d3ed": "2026-12-09T01:01:29.281494+03:00",
+   "81f016e1397ddc6e5cc4": "2026-12-09T01:01:29.281494+03:00",
+   "8c6579fcc200f85902c0": "2026-12-09T01:01:29.281494+03:00",
+   "55cf5dfe91ffe3a6ed79": "2026-12-09T01:01:29.281494+03:00",
+   "ed6f532d772832a75d83": "2026-12-09T01:01:29.281494+03:00",
+   "4a38d53beb0c00303181": "2026-12-09T01:01:29.281494+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
