@@ -509,7 +509,7 @@
   "https://www.sport-express.ru/hockey/nhl/news/makdevid-priznan-luchshim-sportsmenom-kanady-2026-goda-2484082/",
   "https://www.sport-express.ru/football/rfpl/news/viveros-cska-ochen-bolshoy-klub-v-rossii-rad-prisoedinitsya-k-nemu-2484102/"
  ],
- "news_i": 1,
+ "news_i": 4,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1716,7 +1716,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-09T01:39:29.178953+03:00",
+ "news_next": "2026-12-09T01:43:29.375232+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3635,7 +3635,7 @@
   "quote_matches": 513
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-09T01:39:28.915828+03:00",
+  "last_poll": "2026-12-09T01:41:29.375232+03:00",
   "cursor": "710",
   "posts": [
    {
@@ -112954,13 +112954,13 @@
   "usage_day": "2026-12-09",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 15,
-    "tokens": 15336,
+    "requests": 18,
+    "tokens": 19384,
     "rate_limited": 3
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 15,
-    "tokens": 22382,
+    "requests": 16,
+    "tokens": 24026,
     "rate_limited": 0
    }
   },
@@ -112968,48 +112968,29 @@
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
-    "status": 429
+    "status": 200,
+    "tokens": 1640
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 965
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1464
+    "tokens": 1644
    },
    {
     "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 957
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1445
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1637
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 811
+    "tokens": 1443
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/espn-napoli-popytaetsya-esche-raz-podpisat-pedro-iz-zenita-2483377/",
-    "at": "2026-12-07T05:08:42.910092+00:00",
-    "status": "editor_rejected",
-    "title": "ESPN: «Наполи» попытается еще раз подписать Педро из «Зенита»",
-    "review_reason": "Не все утверждения подтверждены источниками. В первом абзаце нет доказательства того, что Педро – 20‑летний игрок; возраст не упоминается в предоставленных фрагментах. Остальные абзацы также содержат детали (например, связь президента «Палмейраса» с агентом Нереса) без прямой поддержки в evidence.",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/espn-napoli-popytaetsya-esche-raz-podpisat-pedro-iz-zenita-2483377/",
     "at": "2026-12-07T05:30:52.564653+00:00",
@@ -113562,6 +113543,14 @@
     "title": "Виверос прибыл в Москву для завершения перехода в ЦСКА",
     "review_reason": "Параграф 3 содержит информацию о том, что Виверос присоединится к тренировочному процессу в начале января, о подготовке к первому чемпионатному туру и ожиданиях клуба, но в предоставленных источниках (S1.0‑S1.4) нет подтверждения этим утвержениям. Поэтому новость не может быть одобрена.",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/spain/news/konur-milan-lacio-i-komo-zainteresovany-v-priobretenii-vingera-betisa-antoni-2484077/",
+    "at": "2026-12-08T22:42:18.851328+00:00",
+    "status": "editor_rejected",
+    "title": "Источник: «Милан», «Лацио» и «Комо» заинтересованы в приобретении вингера «Бетиса» Антони",
+    "review_reason": "В тексте содержатся утверждения, которые не подтверждаются предоставленными фрагментами источника. В частности, сведения о переходе Антони в «Бетис» на правах аренды в январе 2025 года (S1.4) и последующем выкупе контракта в сентябре того же года (S1.5) относятся к будущим датам и не подтверждаются текущими фактами источника. Следовательно, новость содержит недостоверные детали.",
+    "scores": null
    }
   ],
   "deferred": {
@@ -113591,7 +113580,13 @@
    "71af77a82050f67e3380": "2026-12-09T01:51:28.936261+03:00",
    "81f016e1397ddc6e5cc4": "2026-12-09T01:53:29.178953+03:00",
    "395f8a6bac0d0deb60c5": "2026-12-09T01:53:29.178953+03:00",
-   "37fad9bd92a2ed1b7653": "2026-12-09T01:53:29.178953+03:00"
+   "37fad9bd92a2ed1b7653": "2026-12-09T01:53:29.178953+03:00",
+   "98da64549cde1603b72d": "2026-12-09T02:01:29.375232+03:00",
+   "fcd2ccf8c7cbbee94935": "2026-12-09T02:01:29.375232+03:00",
+   "8c292d5011488b8c88e1": "2026-12-09T02:01:29.375232+03:00",
+   "41aacd971a0cb42eab34": "2026-12-09T02:01:29.375232+03:00",
+   "9af557b68192563f17ec": "2026-12-09T02:01:29.375232+03:00",
+   "c9815aff095d4a9624c1": "2026-12-09T02:01:29.375232+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
