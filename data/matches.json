@@ -1,20 +1,4 @@
 {
- "401901999": {
-  "status": "waiting_data",
-  "kickoff": "2026-12-05T16:30:00+03:00",
-  "sport": "football",
-  "div": "RSA",
-  "reason": "edge_below_minimum",
-  "retry_at": 1796477463.263575
- },
- "401901995": {
-  "status": "waiting_data",
-  "kickoff": "2026-12-05T16:30:00+03:00",
-  "sport": "football",
-  "div": "RSA",
-  "reason": "no_qualified_real_market",
-  "retry_at": 1796477463.263575
- },
  "401874975": {
   "status": "waiting_data",
   "kickoff": "2026-12-05T17:00:00+03:00",
@@ -27663,11 +27647,826 @@
   "btn": 2
  },
  "401899502": {
-  "status": "waiting_data",
-  "kickoff": "2026-12-08T17:00:00+03:00",
-  "sport": "football",
+  "id": "401899502",
   "div": "I2",
-  "reason": "no_qualified_real_market",
-  "retry_at": 1796736703.171284
+  "slug": "ita.2",
+  "kickoff": "2026-12-08T17:00:00+03:00",
+  "state": "pre",
+  "completed": false,
+  "status": "reviewed",
+  "detail": "Scheduled",
+  "home": {
+   "id": "120",
+   "name": "Vicenza",
+   "short": "Vicenza",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/120.png",
+   "color": "1a1a1a",
+   "alt": "1a1a1a",
+   "form": "DDLDL",
+   "score": "0",
+   "ru": "Виченца"
+  },
+  "away": {
+   "id": "3991",
+   "name": "Mantova",
+   "short": "Mantova",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3991.png",
+   "color": "FF0000",
+   "alt": "FF0000",
+   "form": "DWWLD",
+   "score": "0",
+   "ru": "Мантова"
+  },
+  "odds": {
+   "H": 3.35,
+   "D": 3.55,
+   "A": 2.1,
+   "line": 2.5,
+   "over": 1.833,
+   "under": 1.909,
+   "spread_h": [
+    0.5,
+    1.714
+   ],
+   "spread_a": [
+    -0.5,
+    2.0
+   ]
+  },
+  "venue": "Romeo Menti di Vicenza",
+  "clock": "0'",
+  "goals": [],
+  "open": {
+   "D": 0.271
+  },
+  "top": false,
+  "lam": [
+   1.1714474157729282,
+   1.5514782643325604
+  ],
+  "probs": {
+   "H": 0.27792503576488437,
+   "D": 0.2706922459156219,
+   "A": 0.45138271831949384,
+   "1X": 0.548617281680506,
+   "12": 0.7293077540843782,
+   "X2": 0.7220749642351155,
+   "BTTS_Y": 0.553379785790288,
+   "BTTS_N": 0.4466202142097118,
+   "O15": 0.7650195365840059,
+   "U15": 0.23498046341599407,
+   "O25": 0.5119742903971235,
+   "U25": 0.4880257096028764,
+   "O35": 0.2909678812621377,
+   "U35": 0.7090321187378623,
+   "H_O05": 0.6900819485974893,
+   "H_O15": 0.32702924818063683,
+   "A_O05": 0.7880653912274578,
+   "A_O15": 0.4592534522570344,
+   "H-1.5": 0.11591242004652799,
+   "A+1.5": 0.8840875799534716,
+   "A-1.5": 0.23371321365039913,
+   "H+1.5": 0.7662867863496003,
+   "H-2.5": 0.03652736560831714,
+   "A-2.5": 0.09446663251088226,
+   "H+2.5": 0.9055333674891173,
+   "A+2.5": 0.9634726343916825,
+   "O45": 0.14052187453674914,
+   "U45": 0.8594781254632505,
+   "H_O25": 0.11438067433428414,
+   "A_O25": 0.20418116407420575,
+   "H&O15": 0.2105316887280248,
+   "A&O15": 0.3590280479056999,
+   "H&BTTS": 0.141222872957683,
+   "A&BTTS": 0.21669711288232382,
+   "1X&U35": 0.4041390274010028,
+   "X2&U35": 0.509051684664515,
+   "BTTS&O25": 0.4244536384279734,
+   "HT_H": 0.23148008604210663,
+   "HT_D": 0.42939807228070254,
+   "HT_A": 0.3391218416771909,
+   "HT_O05": 0.6976888763130332,
+   "HT_U05": 0.302311123686967,
+   "HT_O15": 0.3551494263381509,
+   "HT_U15": 0.6448505736618493
+  },
+  "scores": [
+   [
+    "1:1",
+    0.12892614736231478
+   ],
+   [
+    "1:2",
+    0.09260468302628147
+   ],
+   [
+    "0:1",
+    0.09235467041379387
+   ]
+  ],
+  "main": {
+   "key": "D",
+   "label": "Ничья",
+   "p": 0.2707,
+   "odds": 3.34,
+   "est": false,
+   "stake": 0.5,
+   "strategy": "external_trial",
+   "selection_mode": "external_fallback",
+   "trial_expires_at": null,
+   "probability_origin": "baseline_model",
+   "model_edge": -0.09589,
+   "source_count": 3,
+   "source_refs": [
+    {
+     "author": "/predictors/vasiliy-ivakhnov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/08-12-2026-l-r-vicenza-mantova",
+     "published_at": "2026-12-08T10:51:00+00:00",
+     "observed_at": "2026-12-08T13:23:43.706223+00:00",
+     "odds": 3.5,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/bender-ostap",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/08-12-2026-l-r-vicenza-mantova",
+     "published_at": "2026-12-08T11:06:00+00:00",
+     "observed_at": "2026-12-08T11:15:43.876684+00:00",
+     "odds": 3.5,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/krasava-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/08-12-2026-l-r-vicenza-mantova",
+     "published_at": "2026-12-08T12:25:00+00:00",
+     "observed_at": "2026-12-08T13:23:43.706223+00:00",
+     "odds": 3.5,
+     "price_kind": "author_recorded"
+    }
+   ]
+  },
+  "bold": {},
+  "value": null,
+  "odds_src": "среднее по букмекерам",
+  "model_w": 0.0,
+  "learned_n": 1776,
+  "stavka_signal": {
+   "status": "baseline_better",
+   "weight": 0.0,
+   "authors": 5,
+   "votes": {
+    "H": 2.0342398042470213,
+    "D": 3.0479475928254764
+   },
+   "source": "https://stavka.tv",
+   "snapshot": "I2|401899502"
+  },
+  "research": {
+   "articles": [],
+   "dossier": {
+    "observed_at": "2026-12-08T13:39:22.590669+00:00",
+    "kickoff": "2026-12-08T14:00:00+00:00",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.2/summary?event=401899502",
+    "status": "available",
+    "facts": {
+     "table": {
+      "2923": {
+       "rank": "1",
+       "gp": "15",
+       "w": "10",
+       "d": "4",
+       "l": "1",
+       "gd": "+16",
+       "pts": "34",
+       "of": 20,
+       "raw": {
+        "GP": "15",
+        "L": "1",
+        "GD": "+16",
+        "P": "34",
+        "D": "4",
+        "W": "10",
+        "R": "1",
+        "Total": "10-4-1"
+       },
+       "group": "Italian Serie B Standings"
+      },
+      "2573": {
+       "rank": "2",
+       "gp": "15",
+       "w": "10",
+       "d": "3",
+       "l": "2",
+       "gd": "+18",
+       "pts": "33",
+       "of": 20,
+       "raw": {
+        "GP": "15",
+        "L": "2",
+        "GD": "+18",
+        "P": "33",
+        "D": "3",
+        "W": "10",
+        "R": "2",
+        "Total": "10-3-2"
+       },
+       "group": "Italian Serie B Standings"
+      },
+      "3991": {
+       "rank": "3",
+       "gp": "15",
+       "w": "7",
+       "d": "5",
+       "l": "3",
+       "gd": "+6",
+       "pts": "26",
+       "of": 20,
+       "raw": {
+        "GP": "15",
+        "L": "3",
+        "GD": "+6",
+        "P": "26",
+        "D": "5",
+        "W": "7",
+        "R": "3",
+        "Total": "7-5-3"
+       },
+       "group": "Italian Serie B Standings"
+      },
+      "3346": {
+       "rank": "4",
+       "gp": "15",
+       "w": "6",
+       "d": "7",
+       "l": "2",
+       "gd": "+8",
+       "pts": "25",
+       "of": 20,
+       "raw": {
+        "GP": "15",
+        "L": "2",
+        "GD": "+8",
+        "P": "25",
+        "D": "7",
+        "W": "6",
+        "R": "4",
+        "Total": "6-7-2"
+       },
+       "group": "Italian Serie B Standings"
+      },
+      "4055": {
+       "rank": "5",
+       "gp": "15",
+       "w": "6",
+       "d": "5",
+       "l": "4",
+       "gd": "+8",
+       "pts": "23",
+       "of": 20,
+       "raw": {
+        "GP": "15",
+        "L": "4",
+        "GD": "+8",
+        "P": "23",
+        "D": "5",
+        "W": "6",
+        "R": "5",
+        "Total": "6-5-4"
+       },
+       "group": "Italian Serie B Standings"
+      },
+      "3956": {
+       "rank": "6",
+       "gp": "15",
+       "w": "6",
+       "d": "5",
+       "l": "4",
+       "gd": "+5",
+       "pts": "23",
+       "of": 20,
+       "raw": {
+        "GP": "15",
+        "L": "4",
+        "GD": "+5",
+        "P": "23",
+        "D": "5",
+        "W": "6",
+        "R": "6",
+        "Total": "6-5-4"
+       },
+       "group": "Italian Serie B Standings"
+      },
+      "3337": {
+       "rank": "7",
+       "gp": "15",
+       "w": "5",
+       "d": "7",
+       "l": "3",
+       "gd": "+2",
+       "pts": "22",
+       "of": 20,
+       "raw": {
+        "GP": "15",
+        "L": "3",
+        "GD": "+2",
+        "P": "22",
+        "D": "7",
+        "W": "5",
+        "R": "7",
+        "Total": "5-7-3"
+       },
+       "group": "Italian Serie B Standings"
+      },
+      "3988": {
+       "rank": "8",
+       "gp": "15",
+       "w": "7",
+       "d": "1",
+       "l": "7",
+       "gd": "+1",
+       "pts": "22",
+       "of": 20,
+       "raw": {
+        "GP": "15",
+        "L": "7",
+        "GD": "+1",
+        "P": "22",
+        "D": "1",
+        "W": "7",
+        "R": "8",
+        "Total": "7-1-7"
+       },
+       "group": "Italian Serie B Standings"
+      },
+      "4059": {
+       "rank": "9",
+       "gp": "16",
+       "w": "6",
+       "d": "4",
+       "l": "6",
+       "gd": "+5",
+       "pts": "22",
+       "of": 20,
+       "raw": {
+        "GP": "16",
+        "L": "6",
+        "GD": "+5",
+        "P": "22",
+        "D": "4",
+        "W": "6",
+        "R": "9",
+        "Total": "6-4-6"
+       },
+       "group": "Italian Serie B Standings"
+      },
+      "4050": {
+       "rank": "10",
+       "gp": "15",
+       "w": "5",
+       "d": "4",
+       "l": "6",
+       "gd": "+1",
+       "pts": "19",
+       "of": 20,
+       "raw": {
+        "GP": "15",
+        "L": "6",
+        "GD": "+1",
+        "P": "19",
+        "D": "4",
+        "W": "5",
+        "R": "10",
+        "Total": "5-4-6"
+       },
+       "group": "Italian Serie B Standings"
+      },
+      "11139": {
+       "rank": "11",
+       "gp": "15",
+       "w": "4",
+       "d": "7",
+       "l": "4",
+       "gd": "-3",
+       "pts": "19",
+       "of": 20,
+       "raw": {
+        "GP": "15",
+        "L": "4",
+        "GD": "-3",
+        "P": "19",
+        "D": "7",
+        "W": "4",
+        "R": "11",
+        "Total": "4-7-4"
+       },
+       "group": "Italian Serie B Standings"
+      },
+      "119": {
+       "rank": "12",
+       "gp": "15",
+       "w": "4",
+       "d": "6",
+       "l": "5",
+       "gd": "+3",
+       "pts": "18",
+       "of": 20,
+       "raw": {
+        "GP": "15",
+        "L": "5",
+        "GD": "+3",
+        "P": "18",
+        "D": "6",
+        "W": "4",
+        "R": "12",
+        "Total": "4-6-5"
+       },
+       "group": "Italian Serie B Standings"
+      },
+      "2734": {
+       "rank": "13",
+       "gp": "15",
+       "w": "5",
+       "d": "2",
+       "l": "8",
+       "gd": "-7",
+       "pts": "17",
+       "of": 20,
+       "raw": {
+        "GP": "15",
+        "L": "8",
+        "GD": "-7",
+        "P": "17",
+        "D": "2",
+        "W": "5",
+        "R": "13",
+        "Total": "5-2-8"
+       },
+       "group": "Italian Serie B Standings"
+      },
+      "3952": {
+       "rank": "14",
+       "gp": "16",
+       "w": "4",
+       "d": "5",
+       "l": "7",
+       "gd": "-7",
+       "pts": "17",
+       "of": 20,
+       "raw": {
+        "GP": "16",
+        "L": "7",
+        "GD": "-7",
+        "P": "17",
+        "D": "5",
+        "W": "4",
+        "R": "14",
+        "Total": "4-5-7"
+       },
+       "group": "Italian Serie B Standings"
+      },
+      "3257": {
+       "rank": "15",
+       "gp": "15",
+       "w": "4",
+       "d": "4",
+       "l": "7",
+       "gd": "-7",
+       "pts": "16",
+       "of": 20,
+       "raw": {
+        "GP": "15",
+        "L": "7",
+        "GD": "-7",
+        "P": "16",
+        "D": "4",
+        "W": "4",
+        "R": "15",
+        "Total": "4-4-7"
+       },
+       "group": "Italian Serie B Standings"
+      },
+      "3975": {
+       "rank": "16",
+       "gp": "15",
+       "w": "5",
+       "d": "4",
+       "l": "6",
+       "gd": "-4",
+       "pts": "15",
+       "of": 20,
+       "raw": {
+        "GP": "15",
+        "L": "6",
+        "GD": "-4",
+        "P": "15",
+        "D": "4",
+        "W": "5",
+        "R": "16",
+        "Total": "5-4-6"
+       },
+       "group": "Italian Serie B Standings"
+      },
+      "3345": {
+       "rank": "17",
+       "gp": "15",
+       "w": "4",
+       "d": "3",
+       "l": "8",
+       "gd": "-16",
+       "pts": "15",
+       "of": 20,
+       "raw": {
+        "GP": "15",
+        "L": "8",
+        "GD": "-16",
+        "P": "15",
+        "D": "3",
+        "W": "4",
+        "R": "17",
+        "Total": "4-3-8"
+       },
+       "group": "Italian Serie B Standings"
+      },
+      "11137": {
+       "rank": "18",
+       "gp": "15",
+       "w": "3",
+       "d": "5",
+       "l": "7",
+       "gd": "-5",
+       "pts": "14",
+       "of": 20,
+       "raw": {
+        "GP": "15",
+        "L": "7",
+        "GD": "-5",
+        "P": "14",
+        "D": "5",
+        "W": "3",
+        "R": "18",
+        "Total": "3-5-7"
+       },
+       "group": "Italian Serie B Standings"
+      },
+      "120": {
+       "rank": "19",
+       "gp": "15",
+       "w": "2",
+       "d": "6",
+       "l": "7",
+       "gd": "-11",
+       "pts": "12",
+       "of": 20,
+       "raw": {
+        "GP": "15",
+        "L": "7",
+        "GD": "-11",
+        "P": "12",
+        "D": "6",
+        "W": "2",
+        "R": "19",
+        "Total": "2-6-7"
+       },
+       "group": "Italian Serie B Standings"
+      },
+      "2574": {
+       "rank": "20",
+       "gp": "15",
+       "w": "2",
+       "d": "5",
+       "l": "8",
+       "gd": "-13",
+       "pts": "11",
+       "of": 20,
+       "raw": {
+        "GP": "15",
+        "L": "8",
+        "GD": "-13",
+        "P": "11",
+        "D": "5",
+        "W": "2",
+        "R": "20",
+        "Total": "2-5-8"
+       },
+       "group": "Italian Serie B Standings"
+      }
+     },
+     "last5": {
+      "120": [
+       {
+        "res": "L",
+        "gf": 1,
+        "ga": 4,
+        "opp": "Cremonese",
+        "home": true,
+        "date": "2026-11-08"
+       },
+       {
+        "res": "D",
+        "gf": 2,
+        "ga": 2,
+        "opp": "Ascoli",
+        "home": false,
+        "date": "2026-11-21"
+       },
+       {
+        "res": "L",
+        "gf": 0,
+        "ga": 1,
+        "opp": "Carrarese",
+        "home": true,
+        "date": "2026-11-24"
+       },
+       {
+        "res": "D",
+        "gf": 1,
+        "ga": 1,
+        "opp": "Cesena",
+        "home": true,
+        "date": "2026-11-28"
+       },
+       {
+        "res": "D",
+        "gf": 1,
+        "ga": 1,
+        "opp": "Padova",
+        "home": false,
+        "date": "2026-12-05"
+       }
+      ],
+      "3991": [
+       {
+        "res": "D",
+        "gf": 0,
+        "ga": 0,
+        "opp": "Hellas Verona",
+        "home": true,
+        "date": "2026-11-07"
+       },
+       {
+        "res": "L",
+        "gf": 1,
+        "ga": 4,
+        "opp": "US Avellino",
+        "home": false,
+        "date": "2026-11-22"
+       },
+       {
+        "res": "W",
+        "gf": 3,
+        "ga": 0,
+        "opp": "Arezzo",
+        "home": true,
+        "date": "2026-11-25"
+       },
+       {
+        "res": "W",
+        "gf": 2,
+        "ga": 0,
+        "opp": "Sudtirol",
+        "home": false,
+        "date": "2026-11-29"
+       },
+       {
+        "res": "D",
+        "gf": 2,
+        "ga": 2,
+        "opp": "Ascoli",
+        "home": true,
+        "date": "2026-12-05"
+       }
+      ]
+     },
+     "h2h": [
+      {
+       "date": "2010-03-27",
+       "home_id": "3991",
+       "hs": "1",
+       "as": "0"
+      },
+      {
+       "date": "2009-10-26",
+       "home_id": "120",
+       "hs": "1",
+       "as": "1"
+      },
+      {
+       "date": "2009-02-07",
+       "home_id": "120",
+       "hs": "1",
+       "as": "0"
+      },
+      {
+       "date": "2008-10-08",
+       "home_id": "3991",
+       "hs": "0",
+       "as": "0"
+      },
+      {
+       "date": "2008-02-12",
+       "home_id": "3991",
+       "hs": "2",
+       "as": "3"
+      }
+     ],
+     "lineups": {
+      "120": {
+       "formation": "3-5-2",
+       "starters": [
+        "Riccardo Gagno",
+        "Niccolò Brighenti",
+        "Riccardo Marchizza",
+        "Giuseppe Cuomo",
+        "Mattia Valoti",
+        "Loris Zonta",
+        "Marco Carraro",
+        "Filippo Costa",
+        "Lorenzo Caferri",
+        "Alessandro Pietrelli",
+        "Silvio Merkaj"
+       ]
+      },
+      "3991": {
+       "formation": "3-4-2-1",
+       "starters": [
+        "Francesco Bardi",
+        "Stefano Cella",
+        "Alessio Castellini",
+        "Tommaso Del Lungo",
+        "Rachid Kouda",
+        "Simone Trimboli",
+        "Fahem Benaissa-Yahia",
+        "Jonathan Silva",
+        "Matteo Spinaccè",
+        "Lorenzo Ignacchiti",
+        "Rares Ilie"
+       ]
+      }
+     },
+     "leaders": {
+      "120": [
+       [
+        "Goals",
+        "Tommaso Corazza",
+        "Matches: 13, Goals: 3"
+       ],
+       [
+        "Assists",
+        "Lorenzo Caferri",
+        "Matches: 15, Assists: 2"
+       ],
+       [
+        "Total Shots",
+        "Tommaso Corazza",
+        "19"
+       ]
+      ],
+      "3991": [
+       [
+        "Goals",
+        "Francesco Ruocco",
+        "Matches: 13, Goals: 5"
+       ],
+       [
+        "Assists",
+        "Alessio Castellini",
+        "Matches: 15, Assists: 5"
+       ],
+       [
+        "Total Shots",
+        "Francesco Ruocco",
+        "29"
+       ]
+      ]
+     },
+     "venue": "Romeo Menti di Vicenza",
+     "city": "Vicenza"
+    }
+   }
+  },
+  "extra": {
+   "corners": {
+    "home": 4.614789125408595,
+    "away": 4.051942916367696,
+    "total": 8.66673204177629,
+    "lines": {
+     "8.5": 0.4996983129770458,
+     "9.5": 0.36877367296530683,
+     "10.5": 0.25530479570053044
+    }
+   },
+   "cards": {
+    "total": 4.291666666666666,
+    "lines": {
+     "3.5": 0.6213458591045284,
+     "4.5": 0.4279507268293866,
+     "5.5": 0.2619532382932228
+    }
+   }
+  },
+  "msg_id": 11596,
+  "btn": 2
  }
 }
