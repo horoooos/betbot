@@ -1711,7 +1711,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-09T00:29:29.242163+03:00",
+ "news_next": "2026-12-09T00:33:29.543364+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3629,7 +3629,7 @@
   "quote_matches": 511
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-09T00:29:29.113211+03:00",
+  "last_poll": "2026-12-09T00:31:29.543364+03:00",
   "cursor": "709",
   "posts": [
    {
@@ -112768,26 +112768,16 @@
     ]
    }
   ],
-  "usage_day": "2026-12-08",
+  "usage_day": "2026-12-09",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 102,
-    "tokens": 119927,
-    "rate_limited": 9
+    "requests": 4,
+    "tokens": 3689,
+    "rate_limited": 1
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 70,
-    "tokens": 116636,
-    "rate_limited": 1
-   },
-   "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 1,
-    "tokens": 0,
-    "rate_limited": 1
-   },
-   "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 1,
-    "tokens": 2664,
+    "requests": 3,
+    "tokens": 3498,
     "rate_limited": 0
    }
   },
@@ -112796,28 +112786,45 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1786
+    "tokens": 1393
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 936
+    "tokens": 780
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 2063
+    "tokens": 1306
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1516
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 920
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1272
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/gendirektor-spartaka-nekrasov-o-porazhenii-ot-dinamo-schet-na-tablo-2483245/",
-    "at": "2026-12-06T22:11:17.860350+00:00",
-    "status": "topic_cooldown",
-    "title": "Гендиректор «Спартака» Некрасов — о поражении от «Динамо»: «Счет на табло»"
-   },
    {
     "id": "team-spirit-oderzhala-tretyu-pobedu-na-dreamleague-s30-pereigrav-komandu-xakoda",
     "at": "2026-12-06T22:13:10.584210+00:00",
@@ -113366,6 +113373,14 @@
     "status": "published",
     "title": "Источник: Бителло хочет перейти из «Динамо» в «Сантос», чтобы играть с Неймаром",
     "message_id": 11663
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/viveros-pribyl-v-moskvu-dlya-zaversheniya-perehoda-v-cska-2484098/",
+    "at": "2026-12-08T21:32:13.151907+00:00",
+    "status": "editor_rejected",
+    "title": "Виверос прибыл в Москву для завершения перехода в ЦСКА",
+    "review_reason": "В абзаце 2 и 3 присутствуют утверждения, не подтверждённые предоставленными фрагментами. В частности, в абзаце 2 говорится о «действующем контракте с «Атлетико Паранаэнсе»», тогда как в источнике указано только срок контракта (S1.3) без уточнения стороны. В абзаце 3 содержится предположение «Теперь ожидается официальное объявление о подписании контракта с армейцами», которое не имеет подтверждения",
+    "scores": null
    }
   ],
   "deferred": {
@@ -113380,7 +113395,13 @@
    "421362197b791c8fca23": "2026-12-09T00:47:29.242163+03:00",
    "9834d3a9cde8dbd7a7c2": "2026-12-09T00:47:29.242163+03:00",
    "5f65fc8ff66f6ccdd398": "2026-12-09T00:47:29.242163+03:00",
-   "7ce552ae2be0eb14d51d": "2026-12-09T00:47:29.242163+03:00"
+   "7ce552ae2be0eb14d51d": "2026-12-09T00:47:29.242163+03:00",
+   "69b35e44ea05e0ee119b": "2026-12-09T00:51:29.543364+03:00",
+   "0cd9ef457d03681f33c1": "2026-12-09T00:51:29.543364+03:00",
+   "6aedd93fb0c8953063d3": "2026-12-09T00:51:29.543364+03:00",
+   "37fad9bd92a2ed1b7653": "2026-12-09T00:51:29.543364+03:00",
+   "98da64549cde1603b72d": "2026-12-09T00:51:29.543364+03:00",
+   "fcd2ccf8c7cbbee94935": "2026-12-09T00:51:29.543364+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
