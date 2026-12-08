@@ -509,7 +509,7 @@
   "https://www.sport-express.ru/hockey/nhl/news/makdevid-priznan-luchshim-sportsmenom-kanady-2026-goda-2484082/",
   "https://www.sport-express.ru/football/rfpl/news/viveros-cska-ochen-bolshoy-klub-v-rossii-rad-prisoedinitsya-k-nemu-2484102/"
  ],
- "news_i": 4,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1716,7 +1716,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-09T01:55:29.139081+03:00",
+ "news_next": "2026-12-09T01:57:29.671204+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3636,7 +3636,7 @@
   "quote_matches": 514
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-09T01:53:29.139081+03:00",
+  "last_poll": "2026-12-09T01:55:29.671204+03:00",
   "cursor": "710",
   "posts": [
    {
@@ -112955,13 +112955,13 @@
   "usage_day": "2026-12-09",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 18,
-    "tokens": 19384,
-    "rate_limited": 3
+    "requests": 22,
+    "tokens": 22905,
+    "rate_limited": 4
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 16,
-    "tokens": 24026,
+    "requests": 18,
+    "tokens": 26482,
     "rate_limited": 0
    }
   },
@@ -112970,36 +112970,39 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1640
+    "tokens": 1337
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 965
+    "tokens": 721
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1463
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1644
+    "tokens": 966
    },
    {
     "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1443
+    "tokens": 1490
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/espn-napoli-popytaetsya-esche-raz-podpisat-pedro-iz-zenita-2483377/",
-    "at": "2026-12-07T05:30:52.564653+00:00",
-    "status": "editor_rejected",
-    "title": "ESPN: «Наполи» попытается еще раз подписать Педро из «Зенита»",
-    "review_reason": "В тексте присутствуют неподтверждённые факты: возраст игрока (20 лет) и некоторые детали предложения не имеют подтверждающих фрагментов в предоставленных источниках. Поэтому новость не может быть одобрена как полностью подтверждённая.",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/espn-napoli-popytaetsya-esche-raz-podpisat-pedro-iz-zenita-2483377/",
     "at": "2026-12-07T05:51:45.572162+00:00",
@@ -113552,12 +113555,17 @@
     "title": "Источник: «Милан», «Лацио» и «Комо» заинтересованы в приобретении вингера «Бетиса» Антони",
     "review_reason": "В тексте содержатся утверждения, которые не подтверждаются предоставленными фрагментами источника. В частности, сведения о переходе Антони в «Бетис» на правах аренды в январе 2025 года (S1.4) и последующем выкупе контракта в сентябре того же года (S1.5) относятся к будущим датам и не подтверждаются текущими фактами источника. Следовательно, новость содержит недостоверные детали.",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/viveros-pribyl-v-moskvu-dlya-zaversheniya-perehoda-v-cska-2484098/",
+    "at": "2026-12-08T22:56:14.573682+00:00",
+    "status": "body_too_thin",
+    "title": "Виверос прибыл в Москву для завершения перехода в ЦСКА",
+    "review_reason": "Материал слишком сухой: нужны минимум 3 разных содержательных абзаца и 550 знаков. Используй детали и контекст исходников без выдумок и повторов.",
+    "scores": null
    }
   ],
   "deferred": {
-   "81f016e1397ddc6e5cc4": "2026-12-09T01:53:29.178953+03:00",
-   "395f8a6bac0d0deb60c5": "2026-12-09T01:53:29.178953+03:00",
-   "37fad9bd92a2ed1b7653": "2026-12-09T01:53:29.178953+03:00",
    "98da64549cde1603b72d": "2026-12-09T02:01:29.375232+03:00",
    "fcd2ccf8c7cbbee94935": "2026-12-09T02:01:29.375232+03:00",
    "8c292d5011488b8c88e1": "2026-12-09T02:01:29.375232+03:00",
@@ -113587,7 +113595,13 @@
    "a5fae8964301c829b136": "2026-12-09T02:13:29.139081+03:00",
    "8f58bf5e5c594808034a": "2026-12-09T02:13:29.139081+03:00",
    "ddfee22460f5920d49cc": "2026-12-09T02:13:29.139081+03:00",
-   "57f688daf0ea0dadba29": "2026-12-09T02:13:29.139081+03:00"
+   "57f688daf0ea0dadba29": "2026-12-09T02:13:29.139081+03:00",
+   "c40ee736d15efa0e0987": "2026-12-09T02:15:29.671204+03:00",
+   "de85535b608c2662ff04": "2026-12-09T02:15:29.671204+03:00",
+   "71af77a82050f67e3380": "2026-12-09T02:15:29.671204+03:00",
+   "81f016e1397ddc6e5cc4": "2026-12-09T02:15:29.671204+03:00",
+   "395f8a6bac0d0deb60c5": "2026-12-09T02:15:29.671204+03:00",
+   "37fad9bd92a2ed1b7653": "2026-12-09T02:15:29.671204+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
