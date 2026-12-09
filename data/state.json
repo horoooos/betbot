@@ -1574,7 +1574,7 @@
  "value_day": "2026-12-08",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-08",
- "site_stamp": "1789|11730|2026-12-09 16|6|4559af493f9694df",
+ "site_stamp": "1789|11732|2026-12-09 16|6|a14661fa6f0b52e5",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1749,7 +1749,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 11730,
+ "dz_last": 11732,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -2090,7 +2090,7 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 11730,
+ "vk_story_last": 11732,
  "vk_story_err": null,
  "push_weekly": "2026-49",
  "vk_story_at": 1796821729.5951734,
@@ -3643,7 +3643,7 @@
   "quote_matches": 523
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-09T16:27:59.237174+03:00",
+  "last_poll": "2026-12-09T16:29:59.484959+03:00",
   "cursor": "712",
   "posts": [
    {
@@ -4603,37 +4603,6 @@
    "odds": 1.56,
    "edge": -0.07024,
    "estimated": true
-  },
-  "football|CDR|401936412": {
-   "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-02T17:24:38.875216+00:00",
-   "kickoff": "2026-12-02T20:30:00+03:00",
-   "sport": "football",
-   "id": "401936412",
-   "home": "Ceuta",
-   "away": "Cádiz",
-   "priced_markets": 6,
-   "market": "Обе забьют — да",
-   "probability": 0.5643,
-   "odds": 1.65,
-   "edge": -0.0689,
-   "estimated": true
-  },
-  "football|SP1|401882698": {
-   "reason": "published",
-   "checked_at": "2026-12-02T17:10:20.150463+00:00",
-   "kickoff": "2026-12-02T21:00:00+03:00",
-   "sport": "football",
-   "id": "401882698",
-   "home": "Реал Сосьедад",
-   "away": "Реал Мадрид",
-   "market": "П2",
-   "strategy": "external_trial",
-   "source_count": 13,
-   "probability": 0.656,
-   "odds": 1.43,
-   "edge": -0.06192,
-   "estimated": false
   },
   "tennis|WTA|186873": {
    "reason": "no_qualified_real_market",
@@ -12116,6 +12085,37 @@
    "probability": 0.5892,
    "odds": 1.58,
    "edge": -0.06906,
+   "estimated": true
+  },
+  "tennis|ATP|187759": {
+   "reason": "published",
+   "checked_at": "2026-12-09T13:30:27.761430+00:00",
+   "kickoff": "2026-12-09T17:30:00+03:00",
+   "sport": "tennis",
+   "id": "187759",
+   "home": "Рэй Сакамото",
+   "away": "Жан Кумстат",
+   "market": "Победа: Рэй Сакамото",
+   "strategy": "external_trial",
+   "source_count": 11,
+   "probability": 0.6357,
+   "odds": 1.49,
+   "edge": -0.05281,
+   "estimated": false
+  },
+  "esports|DOTA|1847937": {
+   "reason": "no_real_odds",
+   "checked_at": "2026-12-09T13:30:31.052399+00:00",
+   "kickoff": "2026-12-09T17:30:00+03:00",
+   "sport": "esports",
+   "id": "1847937",
+   "home": "Team Yandex",
+   "away": "DO KONCA",
+   "priced_markets": 0,
+   "market": "Всухую (2:0 или 0:2)",
+   "probability": 0.7544,
+   "odds": 1.23,
+   "edge": -0.07209,
    "estimated": true
   }
  },
@@ -53063,6 +53063,130 @@
     "settled_at": "2026-12-09T05:50:12.279958+00:00",
     "hit": false,
     "profit_pct": -0.5
+   },
+   "tennis|ATP|187759": {
+    "status": "open",
+    "id": "187759",
+    "sport": "tennis",
+    "div": "ATP",
+    "kickoff": "2026-12-09T17:30:00+03:00",
+    "published_at": "2026-12-09T13:30:24.175106+00:00",
+    "msg_id": 11731,
+    "tip": {
+     "key": "TN_W1",
+     "label": "Победа: Рэй Сакамото",
+     "p": 0.6357,
+     "odds": 1.49,
+     "est": false,
+     "stake": 0.5,
+     "strategy": "external_trial",
+     "selection_mode": "external_fallback",
+     "trial_expires_at": null,
+     "probability_origin": "baseline_model",
+     "model_edge": -0.05281,
+     "source_count": 11,
+     "source_refs": [
+      {
+       "author": "/predictors/emo-emooo",
+       "provider": null,
+       "source": "https://stavka.tv/matches/tennis/09-12-2026-sakamoto-rei-kumstat-jan",
+       "published_at": "2026-12-08T17:16:00+00:00",
+       "observed_at": "2026-12-08T21:03:29.469135+00:00",
+       "odds": 1.56,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/ruslan-afandiyev",
+       "provider": null,
+       "source": "https://stavka.tv/matches/tennis/09-12-2026-sakamoto-rei-kumstat-jan",
+       "published_at": "2026-12-08T17:47:00+00:00",
+       "observed_at": "2026-12-08T21:03:29.469135+00:00",
+       "odds": 1.56,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/egor-zybarev",
+       "provider": null,
+       "source": "https://stavka.tv/matches/tennis/09-12-2026-sakamoto-rei-kumstat-jan",
+       "published_at": "2026-12-08T19:42:00+00:00",
+       "observed_at": "2026-12-08T21:03:29.469135+00:00",
+       "odds": 1.56,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/yurii-siskin",
+       "provider": null,
+       "source": "https://stavka.tv/matches/tennis/09-12-2026-sakamoto-rei-kumstat-jan",
+       "published_at": "2026-12-09T00:33:00+00:00",
+       "observed_at": "2026-12-09T00:42:10.065028+00:00",
+       "odds": 1.52,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksei-rubcov-9",
+       "provider": null,
+       "source": "https://stavka.tv/matches/tennis/09-12-2026-sakamoto-rei-kumstat-jan",
+       "published_at": "2026-12-09T03:06:00+00:00",
+       "observed_at": "2026-12-09T03:26:10.055121+00:00",
+       "odds": 1.52,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/sergey-evtyukhin",
+       "provider": null,
+       "source": "https://stavka.tv/matches/tennis/09-12-2026-sakamoto-rei-kumstat-jan",
+       "published_at": "2026-12-09T05:51:00+00:00",
+       "observed_at": "2026-12-09T11:50:24.432416+00:00",
+       "odds": 1.51,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/kishulya",
+       "provider": null,
+       "source": "https://stavka.tv/matches/tennis/09-12-2026-sakamoto-rei-kumstat-jan",
+       "published_at": "2026-12-09T11:12:00+00:00",
+       "observed_at": "2026-12-09T11:50:24.432416+00:00",
+       "odds": 1.49,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/mtimshin",
+       "provider": null,
+       "source": "https://stavka.tv/matches/tennis/09-12-2026-sakamoto-rei-kumstat-jan",
+       "published_at": "2026-12-09T11:35:00+00:00",
+       "observed_at": "2026-12-09T11:50:24.432416+00:00",
+       "odds": 1.49,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/grant-reznor",
+       "provider": null,
+       "source": "https://stavka.tv/matches/tennis/09-12-2026-sakamoto-rei-kumstat-jan",
+       "published_at": "2026-12-09T11:46:00+00:00",
+       "observed_at": "2026-12-09T11:50:24.432416+00:00",
+       "odds": 1.48,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksey-marakin",
+       "provider": null,
+       "source": "https://stavka.tv/matches/tennis/09-12-2026-sakamoto-rei-kumstat-jan",
+       "published_at": "2026-12-09T12:34:00+00:00",
+       "observed_at": "2026-12-09T12:53:59.252464+00:00",
+       "odds": 1.5,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/ilya-serbin-4",
+       "provider": null,
+       "source": "https://stavka.tv/matches/tennis/09-12-2026-sakamoto-rei-kumstat-jan",
+       "published_at": "2026-12-09T13:13:00+00:00",
+       "observed_at": "2026-12-09T13:13:59.616037+00:00",
+       "odds": 1.5,
+       "price_kind": "author_recorded"
+      }
+     ]
+    }
    }
   }
  },
