@@ -18216,7 +18216,10 @@
    }
   },
   "msg_id": 11771,
-  "btn": 2
+  "btn": 2,
+  "close": {
+   "H": 0.5483
+  }
  },
  "401883120": {
   "status": "waiting_data",
@@ -18224,7 +18227,7 @@
   "sport": "football",
   "div": "SP2",
   "reason": "edge_below_minimum",
-  "retry_at": 1796845854.274238
+  "retry_at": 1796846574.531159
  },
  "401883122": {
   "status": "waiting_data",
@@ -18232,7 +18235,7 @@
   "sport": "football",
   "div": "SP2",
   "reason": "no_qualified_real_market",
-  "retry_at": 1796845854.274238
+  "retry_at": 1796846574.531159
  },
  "401883142": {
   "status": "waiting_data",
@@ -18240,15 +18243,1397 @@
   "sport": "football",
   "div": "SP2",
   "reason": "edge_below_minimum",
-  "retry_at": 1796845854.274238
+  "retry_at": 1796846574.531159
  },
  "401915367": {
-  "status": "waiting_data",
-  "kickoff": "2026-12-09T23:00:00+03:00",
-  "sport": "football",
+  "id": "401915367",
   "div": "UCL",
-  "reason": "no_qualified_real_market",
-  "retry_at": 1796845854.274238
+  "slug": "uefa.champions",
+  "kickoff": "2026-12-09T23:00:00+03:00",
+  "state": "pre",
+  "completed": false,
+  "status": "reviewed",
+  "detail": "Scheduled",
+  "home": {
+   "id": "359",
+   "name": "Arsenal",
+   "short": "Arsenal",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+   "color": "e20520",
+   "alt": "003399",
+   "form": "DDDDD",
+   "score": "0",
+   "ru": "Арсенал"
+  },
+  "away": {
+   "id": "86",
+   "name": "Real Madrid",
+   "short": "Real Madrid",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+   "color": "ffffff",
+   "alt": "1B4D3E",
+   "form": "DWLWW",
+   "score": "0",
+   "ru": "Реал Мадрид"
+  },
+  "odds": {
+   "H": 2.25,
+   "D": 3.9,
+   "A": 2.9,
+   "line": 2.5,
+   "over": 1.606,
+   "under": 2.35,
+   "spread_h": [
+    -0.5,
+    2.1
+   ],
+   "spread_a": [
+    0.5,
+    1.667
+   ]
+  },
+  "venue": "Emirates Stadium",
+  "clock": "0'",
+  "goals": [],
+  "open": {
+   "A": 0.3246
+  },
+  "top": false,
+  "lam": [
+   1.6573671061996862,
+   1.4351926716718044
+  ],
+  "probs": {
+   "H": 0.4208273187708198,
+   "D": 0.25455834635954544,
+   "A": 0.3246143348696348,
+   "1X": 0.675385665130365,
+   "12": 0.7454416536404542,
+   "X2": 0.57917268122918,
+   "BTTS_Y": 0.6253121103412174,
+   "BTTS_N": 0.3746878896587821,
+   "O15": 0.8228927746333276,
+   "U15": 0.17710722536667198,
+   "O25": 0.5972234845620756,
+   "U25": 0.402776515437924,
+   "O35": 0.37349453098320284,
+   "U35": 0.6265054690167972,
+   "H_O05": 0.809359471260968,
+   "H_O15": 0.49339812982038156,
+   "A_O05": 0.7619304239490126,
+   "A_O15": 0.4202547130526233,
+   "H-1.5": 0.22137880713571556,
+   "A+1.5": 0.7786211928642841,
+   "A-1.5": 0.15306016890668564,
+   "H+1.5": 0.846939831093314,
+   "H-2.5": 0.09234812222413925,
+   "A-2.5": 0.05630459605989892,
+   "H+2.5": 0.9436954039401007,
+   "A+2.5": 0.9076518777758603,
+   "O45": 0.20052074023737754,
+   "U45": 0.7994792597626225,
+   "H_O25": 0.23156616275320335,
+   "A_O25": 0.17506947486924693,
+   "H&O15": 0.3542430414417573,
+   "A&O15": 0.2681136019632617,
+   "H&BTTS": 0.2367799578510693,
+   "A&BTTS": 0.1879960212618395,
+   "1X&U35": 0.4234320608224216,
+   "X2&U35": 0.3736884445543007,
+   "BTTS&O25": 0.5087192891125291,
+   "HT_H": 0.32870890605096276,
+   "HT_D": 0.4028223242696589,
+   "HT_A": 0.26846876967937816,
+   "HT_O05": 0.7417537803339261,
+   "HT_U05": 0.2582462196660742,
+   "HT_O15": 0.414863823687182,
+   "HT_U15": 0.5851361763128179
+  },
+  "scores": [
+   [
+    "1:1",
+    0.11659282122868864
+   ],
+   [
+    "2:1",
+    0.08946162348307823
+   ],
+   [
+    "1:2",
+    0.0774690567578494
+   ]
+  ],
+  "main": {
+   "key": "A",
+   "label": "П2",
+   "p": 0.3246,
+   "odds": 2.9,
+   "est": false,
+   "stake": 0.5,
+   "strategy": "external_trial",
+   "selection_mode": "external_fallback",
+   "trial_expires_at": null,
+   "probability_origin": "baseline_model",
+   "model_edge": -0.05862,
+   "source_count": 19,
+   "source_refs": [
+    {
+     "author": "/predictors/roman-pavluchenko",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/09-12-2026-arsenal-real-madrid",
+     "published_at": "2026-12-08T07:20:00+00:00",
+     "observed_at": "2026-12-09T11:50:24.432416+00:00",
+     "odds": 2.99,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/first-name-second-name",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/09-12-2026-arsenal-real-madrid",
+     "published_at": "2026-12-08T19:16:00+00:00",
+     "observed_at": "2026-12-08T19:20:19.474321+00:00",
+     "odds": 3.05,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/dmitrii-68",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/09-12-2026-arsenal-real-madrid",
+     "published_at": "2026-12-08T19:37:00+00:00",
+     "observed_at": "2026-12-08T19:42:18.895038+00:00",
+     "odds": 3.05,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/nikita-afalinskiy",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/09-12-2026-arsenal-real-madrid",
+     "published_at": "2026-12-08T20:23:00+00:00",
+     "observed_at": "2026-12-08T20:42:19.621565+00:00",
+     "odds": 3.05,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/rados-nikiforov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/09-12-2026-arsenal-real-madrid",
+     "published_at": "2026-12-08T21:13:00+00:00",
+     "observed_at": "2026-12-08T21:25:29.203515+00:00",
+     "odds": 3.05,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/dmitrii-bartasuk",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/09-12-2026-arsenal-real-madrid",
+     "published_at": "2026-12-08T21:16:00+00:00",
+     "observed_at": "2026-12-08T21:25:29.203515+00:00",
+     "odds": 3.05,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/nikitarsk11",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/09-12-2026-arsenal-real-madrid",
+     "published_at": "2026-12-08T22:05:00+00:00",
+     "observed_at": "2026-12-08T22:07:29.340842+00:00",
+     "odds": 3.05,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/vitaliy-zakharov-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/09-12-2026-arsenal-real-madrid",
+     "published_at": "2026-12-09T03:14:00+00:00",
+     "observed_at": "2026-12-09T03:26:10.055121+00:00",
+     "odds": 3.05,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/vitalii-balandin",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/09-12-2026-arsenal-real-madrid",
+     "published_at": "2026-12-09T04:44:00+00:00",
+     "observed_at": "2026-12-09T04:48:11.009951+00:00",
+     "odds": 3.05,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/i-am-gamer",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/09-12-2026-arsenal-real-madrid",
+     "published_at": "2026-12-09T05:41:00+00:00",
+     "observed_at": "2026-12-09T05:48:12.368211+00:00",
+     "odds": 3.02,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/best-bets",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/09-12-2026-arsenal-real-madrid",
+     "published_at": "2026-12-09T13:08:00+00:00",
+     "observed_at": "2026-12-09T13:13:59.616037+00:00",
+     "odds": 3.02,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/maykl-ari",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/09-12-2026-arsenal-real-madrid",
+     "published_at": "2026-12-09T14:54:00+00:00",
+     "observed_at": "2026-12-09T14:59:59.847602+00:00",
+     "odds": 3.0,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/the-red",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/09-12-2026-arsenal-real-madrid",
+     "published_at": "2026-12-09T15:17:00+00:00",
+     "observed_at": "2026-12-09T15:20:00.184025+00:00",
+     "odds": 3.0,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/pux-i-prax",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/09-12-2026-arsenal-real-madrid",
+     "published_at": "2026-12-09T15:38:00+00:00",
+     "observed_at": "2026-12-09T15:42:00.303157+00:00",
+     "odds": 3.0,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/denis-kochergin",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/09-12-2026-arsenal-real-madrid",
+     "published_at": "2026-12-09T16:20:00+00:00",
+     "observed_at": "2026-12-09T16:24:00.711137+00:00",
+     "odds": 3.0,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/john-malkovich",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/09-12-2026-arsenal-real-madrid",
+     "published_at": "2026-12-09T16:40:00+00:00",
+     "observed_at": "2026-12-09T16:45:59.978414+00:00",
+     "odds": 3.0,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/minus-khaos",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/09-12-2026-arsenal-real-madrid",
+     "published_at": "2026-12-09T18:26:00+00:00",
+     "observed_at": "2026-12-09T18:30:54.619553+00:00",
+     "odds": 3.0,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/igor-kost",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/09-12-2026-arsenal-real-madrid",
+     "published_at": "2026-12-09T18:27:00+00:00",
+     "observed_at": "2026-12-09T18:30:54.619553+00:00",
+     "odds": 3.0,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/andrei-sokolov-27",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/09-12-2026-arsenal-real-madrid",
+     "published_at": "2026-12-09T18:45:00+00:00",
+     "observed_at": "2026-12-09T18:52:53.979647+00:00",
+     "odds": 3.0,
+     "price_kind": "author_recorded"
+    }
+   ]
+  },
+  "bold": {},
+  "value": null,
+  "odds_src": "DraftKings",
+  "model_w": 0.0,
+  "learned_n": 1792,
+  "stavka_signal": {
+   "status": "baseline_better",
+   "weight": 0.0,
+   "authors": 60,
+   "votes": {
+    "A": 18.821836437919355,
+    "D": 14.202326155863009,
+    "H": 18.00361257539473,
+    "U25": 4.915534052218287,
+    "O25": 3.983733921699053
+   },
+   "source": "https://stavka.tv",
+   "snapshot": "UCL|401915367"
+  },
+  "research": {
+   "articles": [
+    {
+     "id": "b002ee52c981592d06d845fe",
+     "kind": "context",
+     "provider": "vseprosport",
+     "source": "https://www.vseprosport.ru/news/2026/12/08/arsenal-real-madrid-stavka-konstantina-ulanova-9-dekabrja-2026-goda",
+     "sport": "football",
+     "div": "UCL",
+     "event_id": "401915367",
+     "kickoff": "2026-12-09T20:00:00+00:00",
+     "published_at": "2026-12-08T00:00:49+00:00",
+     "observed_at": "2026-12-08T14:23:38.496068+00:00",
+     "tables": []
+    },
+    {
+     "id": "f3c80e9f9cfe6a5d89af3d54",
+     "kind": "context",
+     "provider": "vseprosport",
+     "source": "https://www.vseprosport.ru/news/2026/12/08/arsenal-real-madrid-prognoz-kf-2-20-i-stavki-na-match-ligi-chempionov-9-dekabrja-2026-goda",
+     "sport": "football",
+     "div": "UCL",
+     "event_id": "401915367",
+     "kickoff": "2026-12-09T20:00:00+00:00",
+     "published_at": "2026-12-08T18:18:25+00:00",
+     "observed_at": "2026-12-08T22:15:54.746864+00:00",
+     "tables": []
+    },
+    {
+     "id": "7b50e745a120f54662993f7e",
+     "kind": "context",
+     "provider": "rb",
+     "source": "https://bookmaker-ratings.ru/tips/arsenal-real-madrid-prognoz-i-stavki-vladislava-radimova/",
+     "sport": "football",
+     "div": "UCL",
+     "event_id": "401915367",
+     "kickoff": "2026-12-09T20:00:00+00:00",
+     "published_at": "2026-12-08T12:22:47+00:00",
+     "observed_at": "2026-12-09T00:48:28.056757+00:00",
+     "tables": []
+    },
+    {
+     "id": "ab6eb5f26fccbaef7fe66154",
+     "kind": "context",
+     "provider": "livesport",
+     "source": "https://www.livesport.ru/tips/football/2026/12/09/arsenal-real-brave/",
+     "sport": "football",
+     "div": "UCL",
+     "event_id": "401915367",
+     "kickoff": "2026-12-09T20:00:00+00:00",
+     "published_at": "2026-12-09T10:00:00+00:00",
+     "observed_at": "2026-12-09T13:24:17.928461+00:00",
+     "tables": [
+      [
+       [
+        "",
+        "Букмекер",
+        "1",
+        "x",
+        "2",
+        "Новым игрокам",
+        ""
+       ],
+       [
+        "",
+        "",
+        "2.32",
+        "3.95",
+        "2.85",
+        "Фрибет",
+        "15 000 ₽"
+       ],
+       [
+        "",
+        "",
+        "2.17",
+        "3.73",
+        "2.91",
+        "Фрибет",
+        "30 000 ₽"
+       ],
+       [
+        "",
+        "",
+        "2.19",
+        "3.75",
+        "2.90",
+        "Фрибет всем",
+        "10 000 ₽"
+       ],
+       [
+        "",
+        "",
+        "1.91",
+        "4.06",
+        "3.51",
+        "Фрибет",
+        "1000 ₽"
+       ]
+      ]
+     ]
+    }
+   ],
+   "dossier": {
+    "observed_at": "2026-12-09T19:53:12.129488+00:00",
+    "kickoff": "2026-12-09T20:00:00+00:00",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/summary?event=401915367",
+    "status": "available",
+    "facts": {
+     "table": {
+      "83": {
+       "rank": "1",
+       "gp": "6",
+       "w": "5",
+       "d": "0",
+       "l": "1",
+       "gd": "+12",
+       "pts": "15",
+       "of": 36,
+       "raw": {
+        "GP": "6",
+        "L": "1",
+        "GD": "+12",
+        "P": "15",
+        "D": "0",
+        "W": "5",
+        "R": "1",
+        "Total": "5-0-1"
+       },
+       "group": "UEFA Champions League Standings"
+      },
+      "86": {
+       "rank": "2",
+       "gp": "5",
+       "w": "5",
+       "d": "0",
+       "l": "0",
+       "gd": "+10",
+       "pts": "15",
+       "of": 36,
+       "raw": {
+        "GP": "5",
+        "L": "0",
+        "GD": "+10",
+        "P": "15",
+        "D": "0",
+        "W": "5",
+        "R": "2",
+        "Total": "5-0-0"
+       },
+       "group": "UEFA Champions League Standings"
+      },
+      "160": {
+       "rank": "3",
+       "gp": "6",
+       "w": "4",
+       "d": "2",
+       "l": "0",
+       "gd": "+15",
+       "pts": "14",
+       "of": 36,
+       "raw": {
+        "GP": "6",
+        "L": "0",
+        "GD": "+15",
+        "P": "14",
+        "D": "2",
+        "W": "4",
+        "R": "3",
+        "Total": "4-2-0"
+       },
+       "group": "UEFA Champions League Standings"
+      },
+      "2572": {
+       "rank": "4",
+       "gp": "6",
+       "w": "4",
+       "d": "1",
+       "l": "1",
+       "gd": "+14",
+       "pts": "13",
+       "of": 36,
+       "raw": {
+        "GP": "6",
+        "L": "1",
+        "GD": "+14",
+        "P": "13",
+        "D": "1",
+        "W": "4",
+        "R": "4",
+        "Total": "4-1-1"
+       },
+       "group": "UEFA Champions League Standings"
+      },
+      "244": {
+       "rank": "5",
+       "gp": "6",
+       "w": "4",
+       "d": "1",
+       "l": "1",
+       "gd": "+4",
+       "pts": "13",
+       "of": 36,
+       "raw": {
+        "GP": "6",
+        "L": "1",
+        "GD": "+4",
+        "P": "13",
+        "D": "1",
+        "W": "4",
+        "R": "5",
+        "Total": "4-1-1"
+       },
+       "group": "UEFA Champions League Standings"
+      },
+      "364": {
+       "rank": "6",
+       "gp": "5",
+       "w": "4",
+       "d": "0",
+       "l": "1",
+       "gd": "+7",
+       "pts": "12",
+       "of": 36,
+       "raw": {
+        "GP": "5",
+        "L": "1",
+        "GD": "+7",
+        "P": "12",
+        "D": "0",
+        "W": "4",
+        "R": "6",
+        "Total": "4-0-1"
+       },
+       "group": "UEFA Champions League Standings"
+      },
+      "359": {
+       "rank": "7",
+       "gp": "5",
+       "w": "3",
+       "d": "2",
+       "l": "0",
+       "gd": "+5",
+       "pts": "11",
+       "of": 36,
+       "raw": {
+        "GP": "5",
+        "L": "0",
+        "GD": "+5",
+        "P": "11",
+        "D": "2",
+        "W": "3",
+        "R": "7",
+        "Total": "3-2-0"
+       },
+       "group": "UEFA Champions League Standings"
+      },
+      "2250": {
+       "rank": "8",
+       "gp": "6",
+       "w": "3",
+       "d": "2",
+       "l": "1",
+       "gd": "+4",
+       "pts": "11",
+       "of": 36,
+       "raw": {
+        "GP": "6",
+        "L": "1",
+        "GD": "+4",
+        "P": "11",
+        "D": "2",
+        "W": "3",
+        "R": "8",
+        "Total": "3-2-1"
+       },
+       "group": "UEFA Champions League Standings"
+      },
+      "362": {
+       "rank": "9",
+       "gp": "6",
+       "w": "3",
+       "d": "1",
+       "l": "2",
+       "gd": "+5",
+       "pts": "10",
+       "of": 36,
+       "raw": {
+        "GP": "6",
+        "L": "2",
+        "GD": "+5",
+        "P": "10",
+        "D": "1",
+        "W": "3",
+        "R": "9",
+        "Total": "3-1-2"
+       },
+       "group": "UEFA Champions League Standings"
+      },
+      "382": {
+       "rank": "10",
+       "gp": "6",
+       "w": "3",
+       "d": "1",
+       "l": "2",
+       "gd": "+4",
+       "pts": "10",
+       "of": 36,
+       "raw": {
+        "GP": "6",
+        "L": "2",
+        "GD": "+4",
+        "P": "10",
+        "D": "1",
+        "W": "3",
+        "R": "10",
+        "Total": "3-1-2"
+       },
+       "group": "UEFA Champions League Standings"
+      },
+      "124": {
+       "rank": "11",
+       "gp": "5",
+       "w": "3",
+       "d": "1",
+       "l": "1",
+       "gd": "+2",
+       "pts": "10",
+       "of": 36,
+       "raw": {
+        "GP": "5",
+        "L": "1",
+        "GD": "+2",
+        "P": "10",
+        "D": "1",
+        "W": "3",
+        "R": "11",
+        "Total": "3-1-1"
+       },
+       "group": "UEFA Champions League Standings"
+      },
+      "432": {
+       "rank": "12",
+       "gp": "6",
+       "w": "3",
+       "d": "1",
+       "l": "2",
+       "gd": "0",
+       "pts": "10",
+       "of": 36,
+       "raw": {
+        "GP": "6",
+        "L": "2",
+        "GD": "0",
+        "P": "10",
+        "D": "1",
+        "W": "3",
+        "R": "12",
+        "Total": "3-1-2"
+       },
+       "group": "UEFA Champions League Standings"
+      },
+      "110": {
+       "rank": "13",
+       "gp": "5",
+       "w": "3",
+       "d": "0",
+       "l": "2",
+       "gd": "+4",
+       "pts": "9",
+       "of": 36,
+       "raw": {
+        "GP": "5",
+        "L": "2",
+        "GD": "+4",
+        "P": "9",
+        "D": "0",
+        "W": "3",
+        "R": "13",
+        "Total": "3-0-2"
+       },
+       "group": "UEFA Champions League Standings"
+      },
+      "570": {
+       "rank": "14",
+       "gp": "6",
+       "w": "3",
+       "d": "0",
+       "l": "3",
+       "gd": "0",
+       "pts": "9",
+       "of": 36,
+       "raw": {
+        "GP": "6",
+        "L": "3",
+        "GD": "0",
+        "P": "9",
+        "D": "0",
+        "W": "3",
+        "R": "14",
+        "Total": "3-0-3"
+       },
+       "group": "UEFA Champions League Standings"
+      },
+      "102": {
+       "rank": "15",
+       "gp": "6",
+       "w": "3",
+       "d": "0",
+       "l": "3",
+       "gd": "-3",
+       "pts": "9",
+       "of": 36,
+       "raw": {
+        "GP": "6",
+        "L": "3",
+        "GD": "-3",
+        "P": "9",
+        "D": "0",
+        "W": "3",
+        "R": "15",
+        "Total": "3-0-3"
+       },
+       "group": "UEFA Champions League Standings"
+      },
+      "132": {
+       "rank": "16",
+       "gp": "6",
+       "w": "2",
+       "d": "2",
+       "l": "2",
+       "gd": "+4",
+       "pts": "8",
+       "of": 36,
+       "raw": {
+        "GP": "6",
+        "L": "2",
+        "GD": "+4",
+        "P": "8",
+        "D": "2",
+        "W": "2",
+        "R": "16",
+        "Total": "2-2-2"
+       },
+       "group": "UEFA Champions League Standings"
+      },
+      "360": {
+       "rank": "17",
+       "gp": "6",
+       "w": "2",
+       "d": "2",
+       "l": "2",
+       "gd": "0",
+       "pts": "8",
+       "of": 36,
+       "raw": {
+        "GP": "6",
+        "L": "2",
+        "GD": "0",
+        "P": "8",
+        "D": "2",
+        "W": "2",
+        "R": "17",
+        "Total": "2-2-2"
+       },
+       "group": "UEFA Champions League Standings"
+      },
+      "436": {
+       "rank": "18",
+       "gp": "5",
+       "w": "2",
+       "d": "2",
+       "l": "1",
+       "gd": "-4",
+       "pts": "8",
+       "of": 36,
+       "raw": {
+        "GP": "5",
+        "L": "1",
+        "GD": "-4",
+        "P": "8",
+        "D": "2",
+        "W": "2",
+        "R": "18",
+        "Total": "2-2-1"
+       },
+       "group": "UEFA Champions League Standings"
+      },
+      "493": {
+       "rank": "19",
+       "gp": "6",
+       "w": "2",
+       "d": "1",
+       "l": "3",
+       "gd": "+2",
+       "pts": "7",
+       "of": 36,
+       "raw": {
+        "GP": "6",
+        "L": "3",
+        "GD": "+2",
+        "P": "7",
+        "D": "1",
+        "W": "2",
+        "R": "19",
+        "Total": "2-1-3"
+       },
+       "group": "UEFA Champions League Standings"
+      },
+      "134": {
+       "rank": "20",
+       "gp": "5",
+       "w": "2",
+       "d": "1",
+       "l": "2",
+       "gd": "+1",
+       "pts": "7",
+       "of": 36,
+       "raw": {
+        "GP": "5",
+        "L": "2",
+        "GD": "+1",
+        "P": "7",
+        "D": "1",
+        "W": "2",
+        "R": "20",
+        "Total": "2-1-2"
+       },
+       "group": "UEFA Champions League Standings"
+      },
+      "1068": {
+       "rank": "21",
+       "gp": "5",
+       "w": "2",
+       "d": "1",
+       "l": "2",
+       "gd": "+1",
+       "pts": "7",
+       "of": 36,
+       "raw": {
+        "GP": "5",
+        "L": "2",
+        "GD": "+1",
+        "P": "7",
+        "D": "1",
+        "W": "2",
+        "R": "21",
+        "Total": "2-1-2"
+       },
+       "group": "UEFA Champions League Standings"
+      },
+      "510": {
+       "rank": "22",
+       "gp": "6",
+       "w": "2",
+       "d": "1",
+       "l": "3",
+       "gd": "-2",
+       "pts": "7",
+       "of": 36,
+       "raw": {
+        "GP": "6",
+        "L": "3",
+        "GD": "-2",
+        "P": "7",
+        "D": "1",
+        "W": "2",
+        "R": "22",
+        "Total": "2-1-3"
+       },
+       "group": "UEFA Champions League Standings"
+      },
+      "114": {
+       "rank": "23",
+       "gp": "6",
+       "w": "2",
+       "d": "1",
+       "l": "3",
+       "gd": "-4",
+       "pts": "7",
+       "of": 36,
+       "raw": {
+        "GP": "6",
+        "L": "3",
+        "GD": "-4",
+        "P": "7",
+        "D": "1",
+        "W": "2",
+        "R": "23",
+        "Total": "2-1-3"
+       },
+       "group": "UEFA Champions League Standings"
+      },
+      "11420": {
+       "rank": "24",
+       "gp": "6",
+       "w": "2",
+       "d": "1",
+       "l": "3",
+       "gd": "-4",
+       "pts": "7",
+       "of": 36,
+       "raw": {
+        "GP": "6",
+        "L": "3",
+        "GD": "-4",
+        "P": "7",
+        "D": "1",
+        "W": "2",
+        "R": "24",
+        "Total": "2-1-3"
+       },
+       "group": "UEFA Champions League Standings"
+      },
+      "2980": {
+       "rank": "25",
+       "gp": "5",
+       "w": "2",
+       "d": "1",
+       "l": "2",
+       "gd": "-4",
+       "pts": "7",
+       "of": 36,
+       "raw": {
+        "GP": "5",
+        "L": "2",
+        "GD": "-4",
+        "P": "7",
+        "D": "1",
+        "W": "2",
+        "R": "25",
+        "Total": "2-1-2"
+       },
+       "group": "UEFA Champions League Standings"
+      },
+      "104": {
+       "rank": "26",
+       "gp": "6",
+       "w": "1",
+       "d": "3",
+       "l": "2",
+       "gd": "+2",
+       "pts": "6",
+       "of": 36,
+       "raw": {
+        "GP": "6",
+        "L": "2",
+        "GD": "+2",
+        "P": "6",
+        "D": "3",
+        "W": "1",
+        "R": "26",
+        "Total": "1-3-2"
+       },
+       "group": "UEFA Champions League Standings"
+      },
+      "4411": {
+       "rank": "27",
+       "gp": "5",
+       "w": "2",
+       "d": "0",
+       "l": "3",
+       "gd": "0",
+       "pts": "6",
+       "of": 36,
+       "raw": {
+        "GP": "5",
+        "L": "3",
+        "GD": "0",
+        "P": "6",
+        "D": "0",
+        "W": "2",
+        "R": "27",
+        "Total": "2-0-3"
+       },
+       "group": "UEFA Champions League Standings"
+      },
+      "437": {
+       "rank": "28",
+       "gp": "5",
+       "w": "2",
+       "d": "0",
+       "l": "3",
+       "gd": "0",
+       "pts": "6",
+       "of": 36,
+       "raw": {
+        "GP": "5",
+        "L": "3",
+        "GD": "0",
+        "P": "6",
+        "D": "0",
+        "W": "2",
+        "R": "28",
+        "Total": "2-0-3"
+       },
+       "group": "UEFA Champions League Standings"
+      },
+      "494": {
+       "rank": "29",
+       "gp": "6",
+       "w": "1",
+       "d": "1",
+       "l": "4",
+       "gd": "-3",
+       "pts": "4",
+       "of": 36,
+       "raw": {
+        "GP": "6",
+        "L": "4",
+        "GD": "-3",
+        "P": "4",
+        "D": "1",
+        "W": "1",
+        "R": "29",
+        "Total": "1-1-4"
+       },
+       "group": "UEFA Champions League Standings"
+      },
+      "166": {
+       "rank": "30",
+       "gp": "5",
+       "w": "1",
+       "d": "1",
+       "l": "3",
+       "gd": "-5",
+       "pts": "4",
+       "of": 36,
+       "raw": {
+        "GP": "5",
+        "L": "3",
+        "GD": "-5",
+        "P": "4",
+        "D": "1",
+        "W": "1",
+        "R": "30",
+        "Total": "1-1-3"
+       },
+       "group": "UEFA Champions League Standings"
+      },
+      "148": {
+       "rank": "31",
+       "gp": "5",
+       "w": "1",
+       "d": "1",
+       "l": "3",
+       "gd": "-5",
+       "pts": "4",
+       "of": 36,
+       "raw": {
+        "GP": "5",
+        "L": "3",
+        "GD": "-5",
+        "P": "4",
+        "D": "1",
+        "W": "1",
+        "R": "31",
+        "Total": "1-1-3"
+       },
+       "group": "UEFA Champions League Standings"
+      },
+      "887": {
+       "rank": "32",
+       "gp": "6",
+       "w": "1",
+       "d": "1",
+       "l": "4",
+       "gd": "-7",
+       "pts": "4",
+       "of": 36,
+       "raw": {
+        "GP": "6",
+        "L": "4",
+        "GD": "-7",
+        "P": "4",
+        "D": "1",
+        "W": "1",
+        "R": "32",
+        "Total": "1-1-4"
+       },
+       "group": "UEFA Champions League Standings"
+      },
+      "142": {
+       "rank": "33",
+       "gp": "6",
+       "w": "1",
+       "d": "0",
+       "l": "5",
+       "gd": "-9",
+       "pts": "3",
+       "of": 36,
+       "raw": {
+        "GP": "6",
+        "L": "5",
+        "GD": "-9",
+        "P": "3",
+        "D": "0",
+        "W": "1",
+        "R": "33",
+        "Total": "1-0-5"
+       },
+       "group": "UEFA Champions League Standings"
+      },
+      "21922": {
+       "rank": "34",
+       "gp": "6",
+       "w": "1",
+       "d": "0",
+       "l": "5",
+       "gd": "-11",
+       "pts": "3",
+       "of": 36,
+       "raw": {
+        "GP": "6",
+        "L": "5",
+        "GD": "-11",
+        "P": "3",
+        "D": "0",
+        "W": "1",
+        "R": "34",
+        "Total": "1-0-5"
+       },
+       "group": "UEFA Champions League Standings"
+      },
+      "175": {
+       "rank": "35",
+       "gp": "5",
+       "w": "1",
+       "d": "0",
+       "l": "4",
+       "gd": "-14",
+       "pts": "3",
+       "of": 36,
+       "raw": {
+        "GP": "5",
+        "L": "4",
+        "GD": "-14",
+        "P": "3",
+        "D": "0",
+        "W": "1",
+        "R": "35",
+        "Total": "1-0-4"
+       },
+       "group": "UEFA Champions League Standings"
+      },
+      "521": {
+       "rank": "36",
+       "gp": "6",
+       "w": "0",
+       "d": "0",
+       "l": "6",
+       "gd": "-21",
+       "pts": "0",
+       "of": 36,
+       "raw": {
+        "GP": "6",
+        "L": "6",
+        "GD": "-21",
+        "P": "0",
+        "D": "0",
+        "W": "0",
+        "R": "36",
+        "Total": "0-0-6"
+       },
+       "group": "UEFA Champions League Standings"
+      }
+     },
+     "last5": {
+      "359": [
+       {
+        "res": "D",
+        "gf": 2,
+        "ga": 2,
+        "opp": "Newcastle United",
+        "home": false,
+        "date": "2026-11-21"
+       },
+       {
+        "res": "D",
+        "gf": 1,
+        "ga": 1,
+        "opp": "Borussia Dortmund",
+        "home": true,
+        "date": "2026-11-24"
+       },
+       {
+        "res": "D",
+        "gf": 2,
+        "ga": 2,
+        "opp": "Manchester City",
+        "home": true,
+        "date": "2026-11-29"
+       },
+       {
+        "res": "D",
+        "gf": 1,
+        "ga": 1,
+        "opp": "Brentford",
+        "home": false,
+        "date": "2026-12-02"
+       },
+       {
+        "res": "D",
+        "gf": 1,
+        "ga": 1,
+        "opp": "Tottenham Hotspur",
+        "home": false,
+        "date": "2026-12-06"
+       }
+      ],
+      "86": [
+       {
+        "res": "W",
+        "gf": 2,
+        "ga": 1,
+        "opp": "Celta Vigo",
+        "home": true,
+        "date": "2026-11-21"
+       },
+       {
+        "res": "W",
+        "gf": 5,
+        "ga": 1,
+        "opp": "PSV Eindhoven",
+        "home": true,
+        "date": "2026-11-24"
+       },
+       {
+        "res": "L",
+        "gf": 1,
+        "ga": 2,
+        "opp": "Alavés",
+        "home": true,
+        "date": "2026-11-28"
+       },
+       {
+        "res": "W",
+        "gf": 4,
+        "ga": 0,
+        "opp": "Real Sociedad",
+        "home": false,
+        "date": "2026-12-02"
+       },
+       {
+        "res": "D",
+        "gf": 1,
+        "ga": 1,
+        "opp": "Athletic Club",
+        "home": false,
+        "date": "2026-12-06"
+       }
+      ]
+     },
+     "h2h": [
+      {
+       "date": "2025-04-16",
+       "home_id": "86",
+       "hs": "1",
+       "as": "2"
+      },
+      {
+       "date": "2025-04-08",
+       "home_id": "359",
+       "hs": "3",
+       "as": "0"
+      },
+      {
+       "date": "2019-07-23",
+       "home_id": "86",
+       "hs": "2",
+       "as": "2"
+      },
+      {
+       "date": "2006-03-08",
+       "home_id": "359",
+       "hs": "0",
+       "as": "0"
+      },
+      {
+       "date": "2006-02-21",
+       "home_id": "86",
+       "hs": "0",
+       "as": "1"
+      }
+     ],
+     "lineups": {
+      "359": {
+       "formation": "4-2-3-1",
+       "starters": [
+        "David Raya",
+        "Jurriën Timber",
+        "Piero Hincapié",
+        "Gabriel Magalhães",
+        "Ezri Konsa",
+        "Martin Ødegaard",
+        "Christos Tzolis",
+        "Declan Rice",
+        "Myles Lewis-Skelly",
+        "Noni Madueke",
+        "Viktor Gyökeres"
+       ]
+      },
+      "86": {
+       "formation": "4-2-3-1",
+       "starters": [
+        "Thibaut Courtois",
+        "Dean Huijsen",
+        "Federico Valverde",
+        "Marc Cucurella",
+        "Ibrahima Konaté",
+        "Yan Diomande",
+        "Eduardo Camavinga",
+        "Aurélien Tchouaméni",
+        "Jude Bellingham",
+        "Arda Güler",
+        "Kylian Mbappé"
+       ]
+      }
+     },
+     "leaders": {
+      "359": [
+       [
+        "Goals",
+        "Viktor Gyökeres",
+        "Matches: 5, Goals: 2"
+       ],
+       [
+        "Assists",
+        "Noni Madueke",
+        "Matches: 5, Assists: 2"
+       ],
+       [
+        "Total Shots",
+        "Eberechi Eze",
+        "12"
+       ]
+      ],
+      "86": [
+       [
+        "Goals",
+        "Kylian Mbappé",
+        "Matches: 5, Goals: 6"
+       ],
+       [
+        "Assists",
+        "Brahim Díaz",
+        "Matches: 4, Assists: 4"
+       ],
+       [
+        "Total Shots",
+        "Kylian Mbappé",
+        "28"
+       ]
+      ]
+     },
+     "venue": "Emirates Stadium",
+     "city": "London"
+    }
+   }
+  },
+  "msg_id": 11775,
+  "btn": 2,
+  "close": {
+   "A": 0.3246
+  }
  },
  "401915368": {
   "status": "waiting_data",
@@ -18256,15 +19641,15 @@
   "sport": "football",
   "div": "UCL",
   "reason": "edge_below_minimum",
-  "retry_at": 1796845854.274238
+  "retry_at": 1796846574.531159
  },
  "401915281": {
   "status": "waiting_data",
   "kickoff": "2026-12-09T23:00:00+03:00",
   "sport": "football",
   "div": "UCL",
-  "reason": "edge_below_minimum",
-  "retry_at": 1796845854.274238
+  "reason": "no_qualified_real_market",
+  "retry_at": 1796846574.531159
  },
  "401915370": {
   "status": "waiting_data",
@@ -18272,7 +19657,7 @@
   "sport": "football",
   "div": "UCL",
   "reason": "no_qualified_real_market",
-  "retry_at": 1796845854.274238
+  "retry_at": 1796846574.531159
  },
  "401915369": {
   "status": "waiting_data",
@@ -18280,7 +19665,7 @@
   "sport": "football",
   "div": "UCL",
   "reason": "no_qualified_real_market",
-  "retry_at": 1796845854.274238
+  "retry_at": 1796846574.531159
  },
  "401915366": {
   "status": "waiting_data",
@@ -18288,7 +19673,7 @@
   "sport": "football",
   "div": "UCL",
   "reason": "no_qualified_real_market",
-  "retry_at": 1796845854.274238
+  "retry_at": 1796846574.531159
  },
  "401915365": {
   "status": "waiting_data",
@@ -18296,6 +19681,6 @@
   "sport": "football",
   "div": "UCL",
   "reason": "no_qualified_real_market",
-  "retry_at": 1796845854.274238
+  "retry_at": 1796846574.531159
  }
 }
