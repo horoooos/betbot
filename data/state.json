@@ -1715,7 +1715,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-09T15:25:59.685435+03:00",
+ "news_next": "2026-12-09T15:29:59.354572+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3641,7 +3641,7 @@
   "quote_matches": 523
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-09T15:25:59.089899+03:00",
+  "last_poll": "2026-12-09T15:27:59.354572+03:00",
   "cursor": "712",
   "posts": [
    {
@@ -114235,13 +114235,13 @@
   "usage_day": "2026-12-09",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 33,
-    "tokens": 34508,
-    "rate_limited": 6
+    "requests": 39,
+    "tokens": 40721,
+    "rate_limited": 7
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 25,
-    "tokens": 38094,
+    "requests": 29,
+    "tokens": 44011,
     "rate_limited": 0
    }
   },
@@ -114250,36 +114250,45 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1856
+    "tokens": 1408
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 885
+    "tokens": 769
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 2305
+    "tokens": 1588
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1541
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 930
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1671
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/semin-schitaet-semaka-glavnym-kozyrem-zenita-v-borbe-za-chempionstvo-v-rpl-2483507/",
-    "at": "2026-12-07T13:11:41.263245+00:00",
-    "status": "editor_rejected",
-    "title": "Семин считает Семака главным козырем «Зенита» в борьбе за чемпионство в РПЛ",
-    "review_reason": "В тексте содержатся неверные сведения, не подтверждённые предоставленными источниками: утверждение о возобновлении чемпионата в конце февраля 2027 года (S1.10) противоречит реальному календарю текущего сезона, а также указание, что «Зенит» отстаёт на один балл после 17 туров (S1.9) не согласуется с данными о лидирующей позиции «Динамо» (S1.8) без указания точного положения «Зенита». Поскольку ключ",
-    "scores": null
-   },
-   {
-    "id": "virtus-pro-navi-i-twisted-minds-sygrayut-v-grand-finale-pubg-global-championship",
-    "at": "2026-12-07T13:19:36.190676+00:00",
-    "status": "no_valid_draft",
-    "title": "Virtus.pro, NAVI и Twisted Minds сыграют в гранд-финале PUBG Global Championship 2026"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/gendirektor-dinamo-pivovarov-zayavil-chto-klub-nameren-usilit-sostav-zimoy-2483417/",
     "at": "2026-12-07T13:20:11.024514+00:00",
@@ -114827,6 +114836,20 @@
     "at": "2026-12-09T12:24:53.890842+00:00",
     "status": "photo_unavailable",
     "title": "Команды Сбера по CS2 и Dota 2 ChristoFire выступят на Кубке России"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/shpilevskiy-vstupilsya-za-karsedo-tak-otnositsya-k-treneram-nelzya-2484324/",
+    "at": "2026-12-09T12:28:35.891060+00:00",
+    "status": "photo_unavailable",
+    "title": "Шпилевский вступился за Карседо: «Так относиться к тренерам нельзя»"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/guberniev-shvarc-bolshoy-molodec-no-ya-ne-veryu-chto-dinamo-sohranit-pervoe-mesto-po-itogam-sezona-2484323/",
+    "at": "2026-12-09T12:29:02.296851+00:00",
+    "status": "unsupported_name",
+    "title": "Губерниев: «Шварц — большой молодец, но я не верю, что «Динамо» сохранит первое место по итогам сезона»",
+    "review_reason": "",
+    "scores": null
    }
   ],
   "deferred": {
@@ -114841,7 +114864,13 @@
    "6fed9cc74d504173b6e6": "2026-12-09T15:43:59.685435+03:00",
    "3f2256316980cf70b9d4": "2026-12-09T15:43:59.685435+03:00",
    "bede46c6737feffe6cde": "2026-12-09T15:43:59.685435+03:00",
-   "29003fda9abe9b0afabe": "2026-12-09T15:43:59.685435+03:00"
+   "29003fda9abe9b0afabe": "2026-12-09T15:43:59.685435+03:00",
+   "c77695d19a9cd856e5a2": "2026-12-09T15:47:59.354572+03:00",
+   "69ff9f867e9df99c98a5": "2026-12-09T15:47:59.354572+03:00",
+   "4b91c0b07387ffa6293d": "2026-12-09T15:47:59.354572+03:00",
+   "05d20350b54a4826f598": "2026-12-09T15:47:59.354572+03:00",
+   "545d0af4559f9e87731a": "2026-12-09T15:47:59.354572+03:00",
+   "b03f9de193780b6089f2": "2026-12-09T15:47:59.354572+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
