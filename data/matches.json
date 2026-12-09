@@ -14682,7 +14682,7 @@
   "kickoff": "2026-12-09T20:45:00+03:00",
   "state": "pre",
   "completed": false,
-  "status": "reviewed",
+  "status": "done",
   "detail": "Scheduled",
   "home": {
    "id": "244",
@@ -16149,7 +16149,10 @@
   "btn": 2,
   "close": {
    "H": 0.3497
-  }
+  },
+  "main_hit": false,
+  "bold_hit": null,
+  "value_hit": null
  },
  "401915282": {
   "id": "401915282",
@@ -18153,12 +18156,1015 @@
   "retry_at": 1796845134.693256
  },
  "401880101": {
-  "status": "waiting_data",
-  "kickoff": "2026-12-09T23:00:00+03:00",
-  "sport": "football",
+  "id": "401880101",
   "div": "E1",
-  "reason": "no_qualified_real_market",
-  "retry_at": 1796845134.693256
+  "slug": "eng.2",
+  "kickoff": "2026-12-09T23:00:00+03:00",
+  "state": "pre",
+  "completed": false,
+  "status": "reviewed",
+  "detail": "Scheduled",
+  "home": {
+   "id": "376",
+   "name": "Southampton",
+   "short": "Southampton",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/376.png",
+   "color": "ED1A3B",
+   "alt": "f1ee13",
+   "form": "DWDWL",
+   "score": "0",
+   "ru": "Саутгемптон"
+  },
+  "away": {
+   "id": "379",
+   "name": "Burnley",
+   "short": "Burnley",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/379.png",
+   "color": "6C1D45",
+   "alt": "00FFFF",
+   "form": "DWLDL",
+   "score": "0",
+   "ru": "Бернли"
+  },
+  "odds": {
+   "H": 1.741,
+   "D": 4.2,
+   "A": 4.3,
+   "line": 3.5,
+   "over": 2.4,
+   "under": 1.571,
+   "spread_h": [
+    -0.5,
+    1.69
+   ],
+   "spread_a": [
+    0.5,
+    2.05
+   ]
+  },
+  "venue": "St. Mary's Stadium",
+  "clock": "0'",
+  "goals": [],
+  "open": {
+   "H": 0.5483
+  },
+  "top": false,
+  "lam": [
+   2.0620489361478564,
+   1.1757284811050257
+  ],
+  "probs": {
+   "H": 0.5702264582311877,
+   "D": 0.22545258489479386,
+   "A": 0.20432095687401813,
+   "1X": 0.7956790431259816,
+   "12": 0.7745474151052057,
+   "X2": 0.42977354176881194,
+   "BTTS_Y": 0.6110758029376953,
+   "BTTS_N": 0.3889241970623043,
+   "O15": 0.8412739366769293,
+   "U15": 0.1587260633230701,
+   "O25": 0.6279204467971972,
+   "U25": 0.37207955320280234,
+   "O35": 0.4058730689201624,
+   "U35": 0.5941269310798375,
+   "H_O05": 0.8728055095068046,
+   "H_O15": 0.6105242457014435,
+   "A_O05": 0.6914058914988257,
+   "A_O15": 0.3285830090327814,
+   "H-1.5": 0.35007848960965215,
+   "A+1.5": 0.6499215103903475,
+   "A-1.5": 0.08207034710091525,
+   "H+1.5": 0.9179296528990843,
+   "H-2.5": 0.1750917548231207,
+   "A-2.5": 0.02518226798720011,
+   "H+2.5": 0.9748177320127993,
+   "A+2.5": 0.824908245176879,
+   "O45": 0.22613807250754217,
+   "U45": 0.7738619274924581,
+   "H_O25": 0.3401058452007639,
+   "A_O25": 0.11529241077680658,
+   "H&O15": 0.49690093698266713,
+   "A&O15": 0.1657848167315331,
+   "H&BTTS": 0.3084967516620785,
+   "A&BTTS": 0.12399086831288764,
+   "1X&U35": 0.46188700920030235,
+   "X2&U35": 0.2818788994943535,
+   "BTTS&O25": 0.5083012272549413,
+   "HT_H": 0.426963180793456,
+   "HT_D": 0.3804139148267756,
+   "HT_A": 0.19262290437976842,
+   "HT_O05": 0.7579173442156435,
+   "HT_U05": 0.24208265578435562,
+   "HT_O15": 0.436829618582773,
+   "HT_U15": 0.5631703814172273
+  },
+  "scores": [
+   [
+    "1:1",
+    0.10277457568275405
+   ],
+   [
+    "2:1",
+    0.09811398354151402
+   ],
+   [
+    "2:0",
+    0.08344952522482073
+   ]
+  ],
+  "main": {
+   "key": "H",
+   "label": "П1",
+   "p": 0.5702,
+   "odds": 1.64,
+   "est": false,
+   "stake": 0.5,
+   "strategy": "external_trial",
+   "selection_mode": "external_fallback",
+   "trial_expires_at": null,
+   "probability_origin": "baseline_model",
+   "model_edge": -0.06483,
+   "source_count": 13,
+   "source_refs": [
+    {
+     "author": "/predictors/demid-b",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/09-12-2026-southampton-burnley",
+     "published_at": "2026-12-08T23:34:00+00:00",
+     "observed_at": "2026-12-08T23:51:31.434031+00:00",
+     "odds": 1.58,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/gulnara-engelevna",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/09-12-2026-southampton-burnley",
+     "published_at": "2026-12-09T02:19:00+00:00",
+     "observed_at": "2026-12-09T02:24:10.285166+00:00",
+     "odds": 1.58,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/viktor-kirov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/09-12-2026-southampton-burnley",
+     "published_at": "2026-12-09T03:18:00+00:00",
+     "observed_at": "2026-12-09T03:26:10.055121+00:00",
+     "odds": 1.58,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/marina-sol",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/09-12-2026-southampton-burnley",
+     "published_at": "2026-12-09T03:50:00+00:00",
+     "observed_at": "2026-12-09T05:08:11.904249+00:00",
+     "odds": 1.58,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/serz-markov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/09-12-2026-southampton-burnley",
+     "published_at": "2026-12-09T04:00:00+00:00",
+     "observed_at": "2026-12-09T04:08:10.253016+00:00",
+     "odds": 1.58,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/aleksandr-mamaev-8",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/09-12-2026-southampton-burnley",
+     "published_at": "2026-12-09T04:05:00+00:00",
+     "observed_at": "2026-12-09T04:08:10.253016+00:00",
+     "odds": 1.58,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/ilya-sorokin-5",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/09-12-2026-southampton-burnley",
+     "published_at": "2026-12-09T04:20:00+00:00",
+     "observed_at": "2026-12-09T04:28:10.819322+00:00",
+     "odds": 1.58,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/rus-vv",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/09-12-2026-southampton-burnley",
+     "published_at": "2026-12-09T04:48:00+00:00",
+     "observed_at": "2026-12-09T05:08:11.904249+00:00",
+     "odds": 1.58,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/danilinsergey4444",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/09-12-2026-southampton-burnley",
+     "published_at": "2026-12-09T04:56:00+00:00",
+     "observed_at": "2026-12-09T05:08:11.904249+00:00",
+     "odds": 1.58,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/fonbet-plus",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/09-12-2026-southampton-burnley",
+     "published_at": "2026-12-09T05:23:00+00:00",
+     "observed_at": "2026-12-09T05:28:11.945694+00:00",
+     "odds": 1.58,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/slava-elsukov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/09-12-2026-southampton-burnley",
+     "published_at": "2026-12-09T05:41:00+00:00",
+     "observed_at": "2026-12-09T05:48:12.368211+00:00",
+     "odds": 1.58,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/maks-egorov-7",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/09-12-2026-southampton-burnley",
+     "published_at": "2026-12-09T12:09:00+00:00",
+     "observed_at": "2026-12-09T12:11:59.086554+00:00",
+     "odds": 1.58,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/dima-popoff",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/09-12-2026-southampton-burnley",
+     "published_at": "2026-12-09T12:49:00+00:00",
+     "observed_at": "2026-12-09T12:53:59.252464+00:00",
+     "odds": 1.58,
+     "price_kind": "author_recorded"
+    }
+   ]
+  },
+  "bold": {},
+  "value": null,
+  "odds_src": "среднее по букмекерам",
+  "model_w": 0.0,
+  "learned_n": 1791,
+  "stavka_signal": {
+   "status": "baseline_better",
+   "weight": 0.0,
+   "authors": 14,
+   "votes": {
+    "H": 13.11351008162202,
+    "D": 1.0017942540949274
+   },
+   "source": "https://stavka.tv",
+   "snapshot": "E1|401880101"
+  },
+  "research": {
+   "articles": [
+    {
+     "id": "19f3258927dd6cbfe4156bae",
+     "kind": "context",
+     "provider": "metaratings",
+     "source": "https://metaratings.ru/prognozy/futbol/sautgempton-bernli-prognoz-na-match-chempionshipa-9-dekabrya-2026-goda/",
+     "sport": "football",
+     "div": "E1",
+     "event_id": "401880101",
+     "kickoff": "2026-12-09T20:00:00+00:00",
+     "published_at": "2026-12-08T13:32:53+00:00",
+     "observed_at": "2026-12-08T22:47:49.434987+00:00",
+     "tables": []
+    }
+   ],
+   "dossier": {
+    "observed_at": "2026-12-09T19:37:29.584870+00:00",
+    "kickoff": "2026-12-09T20:00:00+00:00",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/summary?event=401880101",
+    "status": "available",
+    "facts": {
+     "table": {
+      "380": {
+       "rank": "1",
+       "gp": "20",
+       "w": "12",
+       "d": "5",
+       "l": "3",
+       "gd": "+16",
+       "pts": "41",
+       "of": 24,
+       "raw": {
+        "GP": "20",
+        "L": "3",
+        "GD": "+16",
+        "P": "41",
+        "D": "5",
+        "W": "12",
+        "R": "1",
+        "Total": "12-5-3"
+       },
+       "group": "English League Championship Standings"
+      },
+      "369": {
+       "rank": "2",
+       "gp": "20",
+       "w": "11",
+       "d": "6",
+       "l": "3",
+       "gd": "+14",
+       "pts": "39",
+       "of": 24,
+       "raw": {
+        "GP": "20",
+        "L": "3",
+        "GD": "+14",
+        "P": "39",
+        "D": "6",
+        "W": "11",
+        "R": "2",
+        "Total": "11-6-3"
+       },
+       "group": "English League Championship Standings"
+      },
+      "383": {
+       "rank": "3",
+       "gp": "20",
+       "w": "11",
+       "d": "6",
+       "l": "3",
+       "gd": "+13",
+       "pts": "39",
+       "of": 24,
+       "raw": {
+        "GP": "20",
+        "L": "3",
+        "GD": "+13",
+        "P": "39",
+        "D": "6",
+        "W": "11",
+        "R": "3",
+        "Total": "11-6-3"
+       },
+       "group": "English League Championship Standings"
+      },
+      "336": {
+       "rank": "4",
+       "gp": "19",
+       "w": "12",
+       "d": "2",
+       "l": "5",
+       "gd": "+8",
+       "pts": "38",
+       "of": 24,
+       "raw": {
+        "GP": "19",
+        "L": "5",
+        "GD": "+8",
+        "P": "38",
+        "D": "2",
+        "W": "12",
+        "R": "4",
+        "Total": "12-2-5"
+       },
+       "group": "English League Championship Standings"
+      },
+      "392": {
+       "rank": "5",
+       "gp": "20",
+       "w": "9",
+       "d": "6",
+       "l": "5",
+       "gd": "+12",
+       "pts": "33",
+       "of": 24,
+       "raw": {
+        "GP": "20",
+        "L": "5",
+        "GD": "+12",
+        "P": "33",
+        "D": "6",
+        "W": "9",
+        "R": "5",
+        "Total": "9-6-5"
+       },
+       "group": "English League Championship Standings"
+      },
+      "318": {
+       "rank": "6",
+       "gp": "20",
+       "w": "10",
+       "d": "3",
+       "l": "7",
+       "gd": "+7",
+       "pts": "33",
+       "of": 24,
+       "raw": {
+        "GP": "20",
+        "L": "7",
+        "GD": "+7",
+        "P": "33",
+        "D": "3",
+        "W": "10",
+        "R": "6",
+        "Total": "10-3-7"
+       },
+       "group": "English League Championship Standings"
+      },
+      "376": {
+       "rank": "7",
+       "gp": "19",
+       "w": "10",
+       "d": "5",
+       "l": "4",
+       "gd": "+15",
+       "pts": "31",
+       "of": 24,
+       "raw": {
+        "GP": "19",
+        "L": "4",
+        "GD": "+15",
+        "P": "31",
+        "D": "5",
+        "W": "10",
+        "R": "7",
+        "Total": "10-5-4"
+       },
+       "group": "English League Championship Standings"
+      },
+      "398": {
+       "rank": "8",
+       "gp": "20",
+       "w": "7",
+       "d": "8",
+       "l": "5",
+       "gd": "+6",
+       "pts": "29",
+       "of": 24,
+       "raw": {
+        "GP": "20",
+        "L": "5",
+        "GD": "+6",
+        "P": "29",
+        "D": "8",
+        "W": "7",
+        "R": "8",
+        "Total": "7-8-5"
+       },
+       "group": "English League Championship Standings"
+      },
+      "334": {
+       "rank": "9",
+       "gp": "20",
+       "w": "7",
+       "d": "8",
+       "l": "5",
+       "gd": "+5",
+       "pts": "29",
+       "of": 24,
+       "raw": {
+        "GP": "20",
+        "L": "5",
+        "GD": "+5",
+        "P": "29",
+        "D": "8",
+        "W": "7",
+        "R": "9",
+        "Total": "7-8-5"
+       },
+       "group": "English League Championship Standings"
+      },
+      "352": {
+       "rank": "10",
+       "gp": "20",
+       "w": "7",
+       "d": "8",
+       "l": "5",
+       "gd": "+2",
+       "pts": "29",
+       "of": 24,
+       "raw": {
+        "GP": "20",
+        "L": "5",
+        "GD": "+2",
+        "P": "29",
+        "D": "8",
+        "W": "7",
+        "R": "10",
+        "Total": "7-8-5"
+       },
+       "group": "English League Championship Standings"
+      },
+      "365": {
+       "rank": "11",
+       "gp": "20",
+       "w": "8",
+       "d": "5",
+       "l": "7",
+       "gd": "-1",
+       "pts": "29",
+       "of": 24,
+       "raw": {
+        "GP": "20",
+        "L": "7",
+        "GD": "-1",
+        "P": "29",
+        "D": "5",
+        "W": "8",
+        "R": "11",
+        "Total": "8-5-7"
+       },
+       "group": "English League Championship Standings"
+      },
+      "371": {
+       "rank": "12",
+       "gp": "20",
+       "w": "7",
+       "d": "7",
+       "l": "6",
+       "gd": "+12",
+       "pts": "28",
+       "of": 24,
+       "raw": {
+        "GP": "20",
+        "L": "6",
+        "GD": "+12",
+        "P": "28",
+        "D": "7",
+        "W": "7",
+        "R": "12",
+        "Total": "7-7-6"
+       },
+       "group": "English League Championship Standings"
+      },
+      "381": {
+       "rank": "13",
+       "gp": "20",
+       "w": "8",
+       "d": "4",
+       "l": "8",
+       "gd": "+9",
+       "pts": "28",
+       "of": 24,
+       "raw": {
+        "GP": "20",
+        "L": "8",
+        "GD": "+9",
+        "P": "28",
+        "D": "4",
+        "W": "8",
+        "R": "13",
+        "Total": "8-4-8"
+       },
+       "group": "English League Championship Standings"
+      },
+      "358": {
+       "rank": "14",
+       "gp": "20",
+       "w": "8",
+       "d": "3",
+       "l": "9",
+       "gd": "-6",
+       "pts": "27",
+       "of": 24,
+       "raw": {
+        "GP": "20",
+        "L": "9",
+        "GD": "-6",
+        "P": "27",
+        "D": "3",
+        "W": "8",
+        "R": "14",
+        "Total": "8-3-9"
+       },
+       "group": "English League Championship Standings"
+      },
+      "385": {
+       "rank": "15",
+       "gp": "19",
+       "w": "7",
+       "d": "5",
+       "l": "7",
+       "gd": "0",
+       "pts": "26",
+       "of": 24,
+       "raw": {
+        "GP": "19",
+        "L": "7",
+        "GD": "0",
+        "P": "26",
+        "D": "5",
+        "W": "7",
+        "R": "15",
+        "Total": "7-5-7"
+       },
+       "group": "English League Championship Standings"
+      },
+      "372": {
+       "rank": "16",
+       "gp": "20",
+       "w": "6",
+       "d": "5",
+       "l": "9",
+       "gd": "-9",
+       "pts": "23",
+       "of": 24,
+       "raw": {
+        "GP": "20",
+        "L": "9",
+        "GD": "-9",
+        "P": "23",
+        "D": "5",
+        "W": "6",
+        "R": "16",
+        "Total": "6-5-9"
+       },
+       "group": "English League Championship Standings"
+      },
+      "391": {
+       "rank": "17",
+       "gp": "20",
+       "w": "6",
+       "d": "4",
+       "l": "10",
+       "gd": "-6",
+       "pts": "22",
+       "of": 24,
+       "raw": {
+        "GP": "20",
+        "L": "10",
+        "GD": "-6",
+        "P": "22",
+        "D": "4",
+        "W": "6",
+        "R": "17",
+        "Total": "6-4-10"
+       },
+       "group": "English League Championship Standings"
+      },
+      "347": {
+       "rank": "18",
+       "gp": "20",
+       "w": "5",
+       "d": "7",
+       "l": "8",
+       "gd": "-7",
+       "pts": "22",
+       "of": 24,
+       "raw": {
+        "GP": "20",
+        "L": "8",
+        "GD": "-7",
+        "P": "22",
+        "D": "7",
+        "W": "5",
+        "R": "18",
+        "Total": "5-7-8"
+       },
+       "group": "English League Championship Standings"
+      },
+      "333": {
+       "rank": "19",
+       "gp": "19",
+       "w": "5",
+       "d": "4",
+       "l": "10",
+       "gd": "-13",
+       "pts": "19",
+       "of": 24,
+       "raw": {
+        "GP": "19",
+        "L": "10",
+        "GD": "-13",
+        "P": "19",
+        "D": "4",
+        "W": "5",
+        "R": "19",
+        "Total": "5-4-10"
+       },
+       "group": "English League Championship Standings"
+      },
+      "395": {
+       "rank": "20",
+       "gp": "20",
+       "w": "4",
+       "d": "5",
+       "l": "11",
+       "gd": "-16",
+       "pts": "17",
+       "of": 24,
+       "raw": {
+        "GP": "20",
+        "L": "11",
+        "GD": "-16",
+        "P": "17",
+        "D": "5",
+        "W": "4",
+        "R": "20",
+        "Total": "4-5-11"
+       },
+       "group": "English League Championship Standings"
+      },
+      "314": {
+       "rank": "21",
+       "gp": "19",
+       "w": "4",
+       "d": "4",
+       "l": "11",
+       "gd": "-17",
+       "pts": "16",
+       "of": 24,
+       "raw": {
+        "GP": "19",
+        "L": "11",
+        "GD": "-17",
+        "P": "16",
+        "D": "4",
+        "W": "4",
+        "R": "21",
+        "Total": "4-4-11"
+       },
+       "group": "English League Championship Standings"
+      },
+      "379": {
+       "rank": "22",
+       "gp": "19",
+       "w": "2",
+       "d": "9",
+       "l": "8",
+       "gd": "-10",
+       "pts": "15",
+       "of": 24,
+       "raw": {
+        "GP": "19",
+        "L": "8",
+        "GD": "-10",
+        "P": "15",
+        "D": "9",
+        "W": "2",
+        "R": "22",
+        "Total": "2-9-8"
+       },
+       "group": "English League Championship Standings"
+      },
+      "394": {
+       "rank": "23",
+       "gp": "19",
+       "w": "3",
+       "d": "5",
+       "l": "11",
+       "gd": "-13",
+       "pts": "14",
+       "of": 24,
+       "raw": {
+        "GP": "19",
+        "L": "11",
+        "GD": "-13",
+        "P": "14",
+        "D": "5",
+        "W": "3",
+        "R": "23",
+        "Total": "3-5-11"
+       },
+       "group": "English League Championship Standings"
+      },
+      "374": {
+       "rank": "24",
+       "gp": "19",
+       "w": "2",
+       "d": "6",
+       "l": "11",
+       "gd": "-21",
+       "pts": "12",
+       "of": 24,
+       "raw": {
+        "GP": "19",
+        "L": "11",
+        "GD": "-21",
+        "P": "12",
+        "D": "6",
+        "W": "2",
+        "R": "24",
+        "Total": "2-6-11"
+       },
+       "group": "English League Championship Standings"
+      }
+     },
+     "last5": {
+      "376": [
+       {
+        "res": "L",
+        "gf": 0,
+        "ga": 1,
+        "opp": "Preston North End",
+        "home": false,
+        "date": "2026-11-07"
+       },
+       {
+        "res": "W",
+        "gf": 2,
+        "ga": 0,
+        "opp": "Derby County",
+        "home": true,
+        "date": "2026-11-21"
+       },
+       {
+        "res": "D",
+        "gf": 1,
+        "ga": 1,
+        "opp": "Sheffield United",
+        "home": false,
+        "date": "2026-11-24"
+       },
+       {
+        "res": "W",
+        "gf": 2,
+        "ga": 0,
+        "opp": "Middlesbrough",
+        "home": true,
+        "date": "2026-11-27"
+       },
+       {
+        "res": "L",
+        "gf": 1,
+        "ga": 4,
+        "opp": "Wolverhampton Wanderers",
+        "home": false,
+        "date": "2026-12-05"
+       }
+      ],
+      "379": [
+       {
+        "res": "L",
+        "gf": 4,
+        "ga": 5,
+        "opp": "Cardiff City",
+        "home": false,
+        "date": "2026-11-07"
+       },
+       {
+        "res": "D",
+        "gf": 2,
+        "ga": 2,
+        "opp": "Blackburn Rovers",
+        "home": true,
+        "date": "2026-11-22"
+       },
+       {
+        "res": "L",
+        "gf": 0,
+        "ga": 2,
+        "opp": "Birmingham City",
+        "home": true,
+        "date": "2026-11-25"
+       },
+       {
+        "res": "W",
+        "gf": 1,
+        "ga": 0,
+        "opp": "Millwall",
+        "home": false,
+        "date": "2026-11-28"
+       },
+       {
+        "res": "D",
+        "gf": 1,
+        "ga": 1,
+        "opp": "Preston North End",
+        "home": true,
+        "date": "2026-12-06"
+       }
+      ]
+     },
+     "h2h": [
+      {
+       "date": "2025-02-08",
+       "home_id": "376",
+       "hs": "0",
+       "as": "1"
+      },
+      {
+       "date": "2022-04-21",
+       "home_id": "379",
+       "hs": "2",
+       "as": "0"
+      },
+      {
+       "date": "2021-10-23",
+       "home_id": "376",
+       "hs": "2",
+       "as": "2"
+      },
+      {
+       "date": "2021-04-04",
+       "home_id": "376",
+       "hs": "3",
+       "as": "2"
+      },
+      {
+       "date": "2020-09-26",
+       "home_id": "379",
+       "hs": "0",
+       "as": "1"
+      }
+     ],
+     "lineups": {
+      "376": {
+       "formation": "4-2-3-1",
+       "starters": [
+        "Daniel Peretz",
+        "James Bree",
+        "Keven Schlotterbeck",
+        "Zach Abbott",
+        "Welington",
+        "Lewis Dobbin",
+        "Caspar Jander",
+        "Kuryu Matsuki",
+        "Finn Azaz",
+        "James Ward-Prowse",
+        "Cyle Larin"
+       ]
+      },
+      "379": {
+       "formation": "4-3-3",
+       "starters": [
+        "Max Weiß",
+        "Kyle Walker",
+        "Lucas Pires",
+        "Bashir Humphreys",
+        "Anel Ahmedhodzic",
+        "Josh Laurent",
+        "Reo Hatate",
+        "Josh Cullen",
+        "Largie Ramazani",
+        "Jaydon Banel",
+        "Andreas Hountondji"
+       ]
+      }
+     },
+     "leaders": {
+      "376": [
+       [
+        "Goals",
+        "Cyle Larin",
+        "Matches: 15, Goals: 8"
+       ],
+       [
+        "Assists",
+        "Finn Azaz",
+        "Matches: 19, Assists: 6"
+       ],
+       [
+        "Total Shots",
+        "Finn Azaz",
+        "47"
+       ]
+      ],
+      "379": [
+       [
+        "Goals",
+        "Largie Ramazani",
+        "Matches: 16, Goals: 5"
+       ],
+       [
+        "Assists",
+        "Lucas Pires",
+        "Matches: 15, Assists: 6"
+       ],
+       [
+        "Total Shots",
+        "Largie Ramazani",
+        "50"
+       ]
+      ]
+     },
+     "venue": "St. Mary's Stadium",
+     "city": "Southampton"
+    }
+   }
+  },
+  "extra": {
+   "corners": {
+    "home": 5.516085989621942,
+    "away": 4.7988644070469855,
+    "total": 10.314950396668927,
+    "lines": {
+     "8.5": 0.7015056043310617,
+     "9.5": 0.5808033939262512,
+     "10.5": 0.4562996626168594
+    }
+   },
+   "cards": {
+    "total": 4.380263157894737,
+    "lines": {
+     "3.5": 0.6371011973507468,
+     "4.5": 0.4450285815313574,
+     "5.5": 0.27676286098852876
+    }
+   }
+  },
+  "msg_id": 11771,
+  "btn": 2
  },
  "401883120": {
   "status": "waiting_data",
@@ -18166,7 +19172,7 @@
   "sport": "football",
   "div": "SP2",
   "reason": "edge_below_minimum",
-  "retry_at": 1796845134.693256
+  "retry_at": 1796845854.274238
  },
  "401883122": {
   "status": "waiting_data",
@@ -18174,7 +19180,7 @@
   "sport": "football",
   "div": "SP2",
   "reason": "no_qualified_real_market",
-  "retry_at": 1796845134.693256
+  "retry_at": 1796845854.274238
  },
  "401883142": {
   "status": "waiting_data",
@@ -18182,7 +19188,7 @@
   "sport": "football",
   "div": "SP2",
   "reason": "edge_below_minimum",
-  "retry_at": 1796845134.693256
+  "retry_at": 1796845854.274238
  },
  "401915367": {
   "status": "waiting_data",
@@ -18190,15 +19196,15 @@
   "sport": "football",
   "div": "UCL",
   "reason": "no_qualified_real_market",
-  "retry_at": 1796845134.693256
+  "retry_at": 1796845854.274238
  },
  "401915368": {
   "status": "waiting_data",
   "kickoff": "2026-12-09T23:00:00+03:00",
   "sport": "football",
   "div": "UCL",
-  "reason": "no_qualified_real_market",
-  "retry_at": 1796845134.693256
+  "reason": "edge_below_minimum",
+  "retry_at": 1796845854.274238
  },
  "401915281": {
   "status": "waiting_data",
@@ -18206,7 +19212,7 @@
   "sport": "football",
   "div": "UCL",
   "reason": "edge_below_minimum",
-  "retry_at": 1796845134.693256
+  "retry_at": 1796845854.274238
  },
  "401915370": {
   "status": "waiting_data",
@@ -18214,7 +19220,7 @@
   "sport": "football",
   "div": "UCL",
   "reason": "no_qualified_real_market",
-  "retry_at": 1796845134.693256
+  "retry_at": 1796845854.274238
  },
  "401915369": {
   "status": "waiting_data",
@@ -18222,7 +19228,7 @@
   "sport": "football",
   "div": "UCL",
   "reason": "no_qualified_real_market",
-  "retry_at": 1796845134.693256
+  "retry_at": 1796845854.274238
  },
  "401915366": {
   "status": "waiting_data",
@@ -18230,7 +19236,7 @@
   "sport": "football",
   "div": "UCL",
   "reason": "no_qualified_real_market",
-  "retry_at": 1796845134.693256
+  "retry_at": 1796845854.274238
  },
  "401915365": {
   "status": "waiting_data",
@@ -18238,6 +19244,6 @@
   "sport": "football",
   "div": "UCL",
   "reason": "no_qualified_real_market",
-  "retry_at": 1796845134.693256
+  "retry_at": 1796845854.274238
  }
 }

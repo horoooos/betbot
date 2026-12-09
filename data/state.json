@@ -1574,7 +1574,7 @@
  "value_day": "2026-12-08",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-08",
- "site_stamp": "1791|11770|2026-12-09 22|6|0672b8eebe9b4fef",
+ "site_stamp": "1792|11774|2026-12-09 22|6|69e6fee64f6b21b0",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1747,7 +1747,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 11770,
+ "dz_last": 11774,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -3577,15 +3577,15 @@
   "model": {
    "weight": 0.0,
    "status": "baseline_better",
-   "settled_matches": 411,
+   "settled_matches": 412,
    "required_matches": 100,
-   "trained_at": "2026-12-09T19:34:53.974092+00:00",
+   "trained_at": "2026-12-09T19:40:54.274238+00:00",
    "candidate_weight": 0.0,
    "train_matches": 320,
-   "validation_matches": 91,
+   "validation_matches": 92,
    "validation_from": "2026-12-05T00:00:00+00:00",
-   "validation_logloss": 3.1460041647362686,
-   "validation_baseline_logloss": 3.1460041647362686
+   "validation_logloss": 3.1407882406214616,
+   "validation_baseline_logloss": 3.1407882406214616
   },
   "sport_models": {
    "hockey": {
@@ -3659,7 +3659,7 @@
   "quote_matches": 524
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-09T22:38:54.621569+03:00",
+  "last_poll": "2026-12-09T22:40:54.274238+03:00",
   "cursor": "724",
   "posts": [
    {
@@ -4525,7 +4525,7 @@
    "1847938": "in",
    "1847939": "pre",
    "401902006": "post",
-   "401915283": "in",
+   "401915283": "post",
    "401915282": "post",
    "401899503": "in",
    "401882849": "in",
@@ -11973,23 +11973,24 @@
    "estimated": false
   },
   "football|E1|401880101": {
-   "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-09T19:29:18.303993+00:00",
+   "reason": "published",
+   "checked_at": "2026-12-09T19:41:24.569259+00:00",
    "kickoff": "2026-12-09T23:00:00+03:00",
    "sport": "football",
    "id": "401880101",
    "home": "Саутгемптон",
    "away": "Бернли",
-   "priced_markets": 5,
-   "market": "Обе забьют — да",
-   "probability": 0.6111,
-   "odds": 1.52,
-   "edge": -0.07113,
-   "estimated": true
+   "market": "П1",
+   "strategy": "external_trial",
+   "source_count": 13,
+   "probability": 0.5702,
+   "odds": 1.64,
+   "edge": -0.06487,
+   "estimated": false
   },
   "football|SP2|401883120": {
    "reason": "edge_below_minimum",
-   "checked_at": "2026-12-09T19:29:18.947548+00:00",
+   "checked_at": "2026-12-09T19:41:25.229950+00:00",
    "kickoff": "2026-12-09T23:00:00+03:00",
    "sport": "football",
    "id": "401883120",
@@ -12004,7 +12005,7 @@
   },
   "football|SP2|401883122": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-09T19:29:19.578155+00:00",
+   "checked_at": "2026-12-09T19:41:25.842583+00:00",
    "kickoff": "2026-12-09T23:00:00+03:00",
    "sport": "football",
    "id": "401883122",
@@ -12019,7 +12020,7 @@
   },
   "football|SP2|401883142": {
    "reason": "edge_below_minimum",
-   "checked_at": "2026-12-09T19:29:20.206273+00:00",
+   "checked_at": "2026-12-09T19:41:26.463278+00:00",
    "kickoff": "2026-12-09T23:00:00+03:00",
    "sport": "football",
    "id": "401883142",
@@ -12034,7 +12035,7 @@
   },
   "football|UCL|401915367": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-09T19:29:21.435280+00:00",
+   "checked_at": "2026-12-09T19:41:27.682122+00:00",
    "kickoff": "2026-12-09T23:00:00+03:00",
    "sport": "football",
    "id": "401915367",
@@ -12048,23 +12049,23 @@
    "estimated": true
   },
   "football|UCL|401915368": {
-   "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-09T19:29:22.068751+00:00",
+   "reason": "edge_below_minimum",
+   "checked_at": "2026-12-09T19:41:28.310412+00:00",
    "kickoff": "2026-12-09T23:00:00+03:00",
    "sport": "football",
    "id": "401915368",
    "home": "Боруссия Д",
    "away": "Интер",
    "priced_markets": 6,
-   "market": "ТБ 2.5",
-   "probability": 0.6555,
-   "odds": 1.42,
-   "edge": -0.06919,
-   "estimated": true
+   "market": "ТМ 3.5",
+   "probability": 0.5512,
+   "odds": 1.74,
+   "edge": -0.04091,
+   "estimated": false
   },
   "football|UCL|401915281": {
    "reason": "edge_below_minimum",
-   "checked_at": "2026-12-09T19:29:23.285957+00:00",
+   "checked_at": "2026-12-09T19:41:29.558895+00:00",
    "kickoff": "2026-12-09T23:00:00+03:00",
    "sport": "football",
    "id": "401915281",
@@ -12079,7 +12080,7 @@
   },
   "football|UCL|401915370": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-09T19:29:24.535896+00:00",
+   "checked_at": "2026-12-09T19:41:30.783844+00:00",
    "kickoff": "2026-12-09T23:00:00+03:00",
    "sport": "football",
    "id": "401915370",
@@ -12094,7 +12095,7 @@
   },
   "football|UCL|401915369": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-09T19:29:25.795193+00:00",
+   "checked_at": "2026-12-09T19:41:32.040171+00:00",
    "kickoff": "2026-12-09T23:00:00+03:00",
    "sport": "football",
    "id": "401915369",
@@ -12102,14 +12103,14 @@
    "away": "Порту",
    "priced_markets": 6,
    "market": "Ф2 (+1.5)",
-   "probability": 0.6616,
+   "probability": 0.6589,
    "odds": 1.41,
-   "edge": -0.06714,
+   "edge": -0.07095,
    "estimated": true
   },
   "football|UCL|401915366": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-09T19:29:26.421359+00:00",
+   "checked_at": "2026-12-09T19:41:32.666507+00:00",
    "kickoff": "2026-12-09T23:00:00+03:00",
    "sport": "football",
    "id": "401915366",
@@ -12117,14 +12118,14 @@
    "away": "Атлетико",
    "priced_markets": 6,
    "market": "Обе забьют — да",
-   "probability": 0.6547,
-   "odds": 1.42,
-   "edge": -0.07033,
+   "probability": 0.6427,
+   "odds": 1.45,
+   "edge": -0.06808,
    "estimated": true
   },
   "football|UCL|401915365": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-09T19:29:27.655752+00:00",
+   "checked_at": "2026-12-09T19:41:33.915529+00:00",
    "kickoff": "2026-12-09T23:00:00+03:00",
    "sport": "football",
    "id": "401915365",
@@ -12132,14 +12133,14 @@
    "away": "Лилль",
    "priced_markets": 6,
    "market": "Обе забьют — да",
-   "probability": 0.6591,
-   "odds": 1.41,
-   "edge": -0.07067,
+   "probability": 0.6492,
+   "odds": 1.43,
+   "edge": -0.07164,
    "estimated": true
   },
   "tennis|ATP|187752": {
    "reason": "insufficient_history_or_odds",
-   "checked_at": "2026-12-09T19:29:30.135219+00:00",
+   "checked_at": "2026-12-09T19:41:42.927136+00:00",
    "kickoff": "2026-12-09T23:00:00+03:00",
    "sport": "tennis",
    "id": "187752",
@@ -53893,6 +53894,148 @@
        "published_at": "2026-12-09T16:54:00+00:00",
        "observed_at": "2026-12-09T17:08:00.491680+00:00",
        "odds": 1.9,
+       "price_kind": "author_recorded"
+      }
+     ]
+    }
+   },
+   "football|E1|401880101": {
+    "status": "open",
+    "id": "401880101",
+    "sport": "football",
+    "div": "E1",
+    "kickoff": "2026-12-09T23:00:00+03:00",
+    "published_at": "2026-12-09T19:41:20.960487+00:00",
+    "msg_id": 11771,
+    "tip": {
+     "key": "H",
+     "label": "П1",
+     "p": 0.5702,
+     "odds": 1.64,
+     "est": false,
+     "stake": 0.5,
+     "strategy": "external_trial",
+     "selection_mode": "external_fallback",
+     "trial_expires_at": null,
+     "probability_origin": "baseline_model",
+     "model_edge": -0.06483,
+     "source_count": 13,
+     "source_refs": [
+      {
+       "author": "/predictors/demid-b",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/09-12-2026-southampton-burnley",
+       "published_at": "2026-12-08T23:34:00+00:00",
+       "observed_at": "2026-12-08T23:51:31.434031+00:00",
+       "odds": 1.58,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/gulnara-engelevna",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/09-12-2026-southampton-burnley",
+       "published_at": "2026-12-09T02:19:00+00:00",
+       "observed_at": "2026-12-09T02:24:10.285166+00:00",
+       "odds": 1.58,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/viktor-kirov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/09-12-2026-southampton-burnley",
+       "published_at": "2026-12-09T03:18:00+00:00",
+       "observed_at": "2026-12-09T03:26:10.055121+00:00",
+       "odds": 1.58,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/marina-sol",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/09-12-2026-southampton-burnley",
+       "published_at": "2026-12-09T03:50:00+00:00",
+       "observed_at": "2026-12-09T05:08:11.904249+00:00",
+       "odds": 1.58,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/serz-markov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/09-12-2026-southampton-burnley",
+       "published_at": "2026-12-09T04:00:00+00:00",
+       "observed_at": "2026-12-09T04:08:10.253016+00:00",
+       "odds": 1.58,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksandr-mamaev-8",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/09-12-2026-southampton-burnley",
+       "published_at": "2026-12-09T04:05:00+00:00",
+       "observed_at": "2026-12-09T04:08:10.253016+00:00",
+       "odds": 1.58,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/ilya-sorokin-5",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/09-12-2026-southampton-burnley",
+       "published_at": "2026-12-09T04:20:00+00:00",
+       "observed_at": "2026-12-09T04:28:10.819322+00:00",
+       "odds": 1.58,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/rus-vv",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/09-12-2026-southampton-burnley",
+       "published_at": "2026-12-09T04:48:00+00:00",
+       "observed_at": "2026-12-09T05:08:11.904249+00:00",
+       "odds": 1.58,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/danilinsergey4444",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/09-12-2026-southampton-burnley",
+       "published_at": "2026-12-09T04:56:00+00:00",
+       "observed_at": "2026-12-09T05:08:11.904249+00:00",
+       "odds": 1.58,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/fonbet-plus",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/09-12-2026-southampton-burnley",
+       "published_at": "2026-12-09T05:23:00+00:00",
+       "observed_at": "2026-12-09T05:28:11.945694+00:00",
+       "odds": 1.58,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/slava-elsukov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/09-12-2026-southampton-burnley",
+       "published_at": "2026-12-09T05:41:00+00:00",
+       "observed_at": "2026-12-09T05:48:12.368211+00:00",
+       "odds": 1.58,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/maks-egorov-7",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/09-12-2026-southampton-burnley",
+       "published_at": "2026-12-09T12:09:00+00:00",
+       "observed_at": "2026-12-09T12:11:59.086554+00:00",
+       "odds": 1.58,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/dima-popoff",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/09-12-2026-southampton-burnley",
+       "published_at": "2026-12-09T12:49:00+00:00",
+       "observed_at": "2026-12-09T12:53:59.252464+00:00",
+       "odds": 1.58,
        "price_kind": "author_recorded"
       }
      ]
