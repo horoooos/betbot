@@ -508,7 +508,7 @@
   "alliance-otpravila-v-zapas-ves-sostav-po-cs2",
   "https://www.sport-express.ru/football/rfpl/news/tashuev-dinamo-zasluzhivaet-pervoe-mesto-eto-chempionskaya-komanda-2484416/"
  ],
- "news_i": 1,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1713,7 +1713,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-09T20:14:00.308878+03:00",
+ "news_next": "2026-12-09T20:18:00.472174+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3651,7 +3651,7 @@
   "quote_matches": 524
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-09T20:13:59.918679+03:00",
+  "last_poll": "2026-12-09T20:16:00.472174+03:00",
   "cursor": "721",
   "posts": [
    {
@@ -12071,7 +12071,7 @@
   },
   "football|RSA|401902006": {
    "reason": "edge_below_minimum",
-   "checked_at": "2026-12-09T17:06:19.718650+00:00",
+   "checked_at": "2026-12-09T17:16:19.531050+00:00",
    "kickoff": "2026-12-09T20:30:00+03:00",
    "sport": "football",
    "id": "401902006",
@@ -115376,13 +115376,23 @@
   "usage_day": "2026-12-09",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 72,
-    "tokens": 84433,
-    "rate_limited": 10
+    "requests": 74,
+    "tokens": 86598,
+    "rate_limited": 11
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 48,
-    "tokens": 84800,
+    "requests": 53,
+    "tokens": 92045,
+    "rate_limited": 1
+   },
+   "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
+    "requests": 1,
+    "tokens": 0,
+    "rate_limited": 1
+   },
+   "local_cpu/Qwen2.5-3B-Q4_K_M": {
+    "requests": 1,
+    "tokens": 2764,
     "rate_limited": 0
    }
   },
@@ -115391,19 +115401,7 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 3089
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 987
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 3944
+    "tokens": 2165
    },
    {
     "provider": "GROQ_KEY",
@@ -115414,16 +115412,44 @@
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 2973
+    "tokens": 1149
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 3023
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 2215
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 858
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2764
    }
   ],
   "checks": [
-   {
-    "id": "team-liquid-pobedila-navi-na-dreamleague-season-30",
-    "at": "2026-12-07T16:46:24.126998+00:00",
-    "status": "no_valid_draft",
-    "title": "Team Liquid победила NAVI на DreamLeague Season 30"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/trener-fakela-bidzhiev-nazval-stoprocentnym-penalti-v-vorota-voronezhcev-v-matche-s-rostovom-2483580/",
     "at": "2026-12-07T16:49:09.533656+00:00",
@@ -115983,6 +116009,14 @@
     "title": "FURIA и FUT точно не выиграют PGL Major Singapore 2026 — всему виной проклятие 3:0",
     "review_reason": "В тексте делаются конкретные утверждения о том, что команды FURIA Esports и FUT Esports прошли групповой этап PGL Major Singapore 2026 без единого поражения (параграф 0), а также о процентных шансах этих команд на победу, основанных на статистике прошлых мейджоров (параграфы 1‑3). В предоставленных источниках нет ни одного фрагмента, подтверждающего, что именно FURIA и FUT прошли групповой этап бе",
     "scores": null
+   },
+   {
+    "id": "okolo-77-dogovornykh-matchei-v-kibersporte-prikhodit-sya-na-cs2-boss-322-mafii",
+    "at": "2026-12-09T17:18:01.794153+00:00",
+    "status": "quantity_relation_mismatch",
+    "title": "Около 77% договорных матчей в киберспорте приходится на CS2 — «босс 322-мафии»",
+    "review_reason": "",
+    "scores": null
    }
   ],
   "deferred": {
@@ -115997,7 +116031,13 @@
    "d2e45bd8709290726769": "2026-12-09T20:32:00.308878+03:00",
    "104c3dfd0a34a37f9942": "2026-12-09T20:32:00.308878+03:00",
    "72a6dfe87074402b59a6": "2026-12-09T20:32:00.308878+03:00",
-   "38275064ce9f0d6a6d98": "2026-12-09T20:32:00.308878+03:00"
+   "38275064ce9f0d6a6d98": "2026-12-09T20:32:00.308878+03:00",
+   "e35e3c1277e1b42c218d": "2026-12-09T20:36:00.472174+03:00",
+   "7d3c978246062f3e259a": "2026-12-09T20:36:00.472174+03:00",
+   "4cb9f34747f4199b0fe9": "2026-12-09T20:36:00.472174+03:00",
+   "3e66a8cbe29b38583ca2": "2026-12-09T20:36:00.472174+03:00",
+   "40c89c89757080830e86": "2026-12-09T20:36:00.472174+03:00",
+   "e3875e4ece9f57804895": "2026-12-09T20:36:00.472174+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
