@@ -1574,7 +1574,7 @@
  "value_day": "2026-12-08",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-08",
- "site_stamp": "1795|11798|2026-12-10 00|6|8e7cc25eef4fda49",
+ "site_stamp": "1796|11801|2026-12-10 00|6|47289f4c7485dc69",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1751,7 +1751,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 11798,
+ "dz_last": 11801,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -3590,15 +3590,15 @@
   "model": {
    "weight": 0.0,
    "status": "baseline_better",
-   "settled_matches": 425,
+   "settled_matches": 426,
    "required_matches": 100,
-   "trained_at": "2026-12-09T21:56:06.487473+00:00",
+   "trained_at": "2026-12-09T21:58:06.448749+00:00",
    "candidate_weight": 0.0,
    "train_matches": 320,
-   "validation_matches": 105,
+   "validation_matches": 106,
    "validation_from": "2026-12-05T00:00:00+00:00",
-   "validation_logloss": 3.1193108624637653,
-   "validation_baseline_logloss": 3.1193108624637653
+   "validation_logloss": 3.1330882786326137,
+   "validation_baseline_logloss": 3.1330882786326137
   },
   "sport_models": {
    "hockey": {
@@ -3672,7 +3672,7 @@
   "quote_matches": 529
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-10T00:56:06.487473+03:00",
+  "last_poll": "2026-12-10T00:58:06.448749+03:00",
   "cursor": "727",
   "posts": [
    {
@@ -4546,9 +4546,9 @@
    "401880104": "post",
    "401880103": "post",
    "401880102": "post",
-   "401880101": "in",
+   "401880101": "post",
    "401883120": "post",
-   "401883122": "in",
+   "401883122": "post",
    "401883142": "post",
    "401915367": "post",
    "401915368": "in",
@@ -4648,21 +4648,6 @@
    "probability": 0.596,
    "odds": 1.56,
    "edge": -0.07024,
-   "estimated": true
-  },
-  "football|E0|401879217": {
-   "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-02T19:58:25.979558+00:00",
-   "kickoff": "2026-12-02T23:15:00+03:00",
-   "sport": "football",
-   "id": "401879217",
-   "home": "Ньюкасл",
-   "away": "Манчестер Юнайтед",
-   "priced_markets": 5,
-   "market": "Обе забьют — да",
-   "probability": 0.6611,
-   "odds": 1.41,
-   "edge": -0.06785,
    "estimated": true
   },
   "football|SP1|401882700": {
@@ -12159,6 +12144,21 @@
    "id": "187752",
    "home": "Мартин Ландалусе",
    "away": "Жоел Жосеф Шуаерзлер"
+  },
+  "football|FRI|401936213": {
+   "reason": "no_qualified_real_market",
+   "checked_at": "2026-12-09T21:58:25.899455+00:00",
+   "kickoff": "2026-12-10T02:00:00+03:00",
+   "sport": "football",
+   "id": "401936213",
+   "home": "Сборная Peru",
+   "away": "Сборная Панамы",
+   "priced_markets": 7,
+   "market": "Обе забьют — нет",
+   "probability": 0.5844,
+   "odds": 1.59,
+   "edge": -0.0708,
+   "estimated": true
   }
  },
  "source_trial": {
@@ -54064,7 +54064,7 @@
     }
    },
    "football|UCL|401915367": {
-    "status": "open",
+    "status": "settled",
     "id": "401915367",
     "sport": "football",
     "div": "UCL",
@@ -54257,7 +54257,10 @@
        "price_kind": "author_recorded"
       }
      ]
-    }
+    },
+    "settled_at": "2026-12-09T21:58:06.448749+00:00",
+    "hit": true,
+    "profit_pct": 0.95
    }
   }
  },
