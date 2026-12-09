@@ -1574,7 +1574,7 @@
  "value_day": "2026-12-08",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-08",
- "site_stamp": "1790|11745|2026-12-09 19|6|3afa6cf704b9b361",
+ "site_stamp": "1790|11749|2026-12-09 19|6|1122de3c4db83517",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1749,7 +1749,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 11745,
+ "dz_last": 11749,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -3652,7 +3652,7 @@
   "quote_matches": 524
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-09T19:42:00.421366+03:00",
+  "last_poll": "2026-12-09T19:43:59.963603+03:00",
   "cursor": "718",
   "posts": [
    {
@@ -4632,21 +4632,6 @@
    "edge": -0.07024,
    "estimated": true
   },
-  "tennis|WTA|186873": {
-   "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-02T18:09:49.921568+00:00",
-   "kickoff": "2026-12-02T21:30:00+03:00",
-   "sport": "tennis",
-   "id": "186873",
-   "home": "Сарах Илиев",
-   "away": "Чжан Шуай",
-   "priced_markets": 2,
-   "market": "Будет 2 сета",
-   "probability": 0.673,
-   "odds": 1.38,
-   "edge": -0.07126,
-   "estimated": true
-  },
   "esports|DOTA|1847851": {
    "reason": "no_real_odds",
    "checked_at": "2026-12-02T19:08:37.959720+00:00",
@@ -4675,21 +4660,6 @@
    "probability": 0.5101,
    "odds": 1.82,
    "edge": -0.07162,
-   "estimated": true
-  },
-  "esports|DOTA|1847848": {
-   "reason": "no_real_odds",
-   "checked_at": "2026-12-02T17:44:27.360976+00:00",
-   "kickoff": "2026-12-02T21:00:00+03:00",
-   "sport": "esports",
-   "id": "1847848",
-   "home": "Natus Vincere",
-   "away": "Yellow Submarine",
-   "priced_markets": 0,
-   "market": "Всухую (2:0 или 0:2)",
-   "probability": 0.5036,
-   "odds": 1.85,
-   "edge": -0.06834,
    "estimated": true
   },
   "football|CDR|401936425": {
@@ -12133,7 +12103,7 @@
   },
   "football|RSA|401902006": {
    "reason": "edge_below_minimum",
-   "checked_at": "2026-12-09T16:32:19.923210+00:00",
+   "checked_at": "2026-12-09T16:44:19.648927+00:00",
    "kickoff": "2026-12-09T20:30:00+03:00",
    "sport": "football",
    "id": "401902006",
@@ -12144,6 +12114,38 @@
    "probability": 0.5726,
    "odds": 1.65,
    "edge": -0.05521,
+   "estimated": false
+  },
+  "football|UCL|401915283": {
+   "reason": "published",
+   "checked_at": "2026-12-09T16:44:30.383795+00:00",
+   "kickoff": "2026-12-09T20:45:00+03:00",
+   "sport": "football",
+   "id": "401915283",
+   "home": "Бетис",
+   "away": "Комо",
+   "market": "П1",
+   "strategy": "external_trial",
+   "source_count": 35,
+   "probability": 0.3566,
+   "odds": 2.7,
+   "edge": -0.03718,
+   "estimated": false
+  },
+  "football|UCL|401915282": {
+   "reason": "published",
+   "checked_at": "2026-12-09T16:44:41.022286+00:00",
+   "kickoff": "2026-12-09T20:45:00+03:00",
+   "sport": "football",
+   "id": "401915282",
+   "home": "Слован",
+   "away": "Шахтёр",
+   "market": "ТМ 2.5",
+   "strategy": "external_trial",
+   "source_count": 3,
+   "probability": 0.4838,
+   "odds": 1.95,
+   "edge": -0.05659,
    "estimated": false
   }
  },
@@ -53218,6 +53220,398 @@
     "settled_at": "2026-12-09T16:40:00.234736+00:00",
     "hit": false,
     "profit_pct": -0.5
+   },
+   "football|UCL|401915283": {
+    "status": "open",
+    "id": "401915283",
+    "sport": "football",
+    "div": "UCL",
+    "kickoff": "2026-12-09T20:45:00+03:00",
+    "published_at": "2026-12-09T16:44:26.828613+00:00",
+    "msg_id": 11746,
+    "tip": {
+     "key": "H",
+     "label": "П1",
+     "p": 0.3566,
+     "odds": 2.7,
+     "est": false,
+     "stake": 0.5,
+     "strategy": "external_trial",
+     "selection_mode": "external_fallback",
+     "trial_expires_at": null,
+     "probability_origin": "baseline_model",
+     "model_edge": -0.03716,
+     "source_count": 35,
+     "source_refs": [
+      {
+       "author": "/predictors/dmitrii-68",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/09-12-2026-real-betis-como-1907-",
+       "published_at": "2026-12-08T19:36:00+00:00",
+       "observed_at": "2026-12-08T19:42:18.895038+00:00",
+       "odds": 2.71,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/radel-garayshin-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/09-12-2026-real-betis-como-1907-",
+       "published_at": "2026-12-08T20:02:00+00:00",
+       "observed_at": "2026-12-08T20:22:19.521085+00:00",
+       "odds": 2.71,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/maksim-cerevko-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/09-12-2026-real-betis-como-1907-",
+       "published_at": "2026-12-08T20:07:00+00:00",
+       "observed_at": "2026-12-08T20:22:19.521085+00:00",
+       "odds": 2.71,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/anastasia03",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/09-12-2026-real-betis-como-1907-",
+       "published_at": "2026-12-08T20:34:00+00:00",
+       "observed_at": "2026-12-08T20:42:19.621565+00:00",
+       "odds": 2.71,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/koroleva-tancpola",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/09-12-2026-real-betis-como-1907-",
+       "published_at": "2026-12-08T20:42:00+00:00",
+       "observed_at": "2026-12-08T20:42:19.621565+00:00",
+       "odds": 2.71,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/venom-li",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/09-12-2026-real-betis-como-1907-",
+       "published_at": "2026-12-08T20:58:00+00:00",
+       "observed_at": "2026-12-08T21:03:29.469135+00:00",
+       "odds": 2.71,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/dmitrii-bartasuk",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/09-12-2026-real-betis-como-1907-",
+       "published_at": "2026-12-08T21:11:00+00:00",
+       "observed_at": "2026-12-08T21:25:29.203515+00:00",
+       "odds": 2.71,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/misha-trynkin",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/09-12-2026-real-betis-como-1907-",
+       "published_at": "2026-12-08T21:17:00+00:00",
+       "observed_at": "2026-12-08T21:25:29.203515+00:00",
+       "odds": 2.71,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/sergei-zilkin",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/09-12-2026-real-betis-como-1907-",
+       "published_at": "2026-12-08T22:24:00+00:00",
+       "observed_at": "2026-12-08T22:29:28.884789+00:00",
+       "odds": 2.6,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksey-samoylov-4",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/09-12-2026-real-betis-como-1907-",
+       "published_at": "2026-12-08T22:56:00+00:00",
+       "observed_at": "2026-12-08T23:09:29.928880+00:00",
+       "odds": 2.6,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksandr-lebed-8",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/09-12-2026-real-betis-como-1907-",
+       "published_at": "2026-12-08T23:35:00+00:00",
+       "observed_at": "2026-12-08T23:51:31.434031+00:00",
+       "odds": 2.6,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/vladimir-tyumenev-5",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/09-12-2026-real-betis-como-1907-",
+       "published_at": "2026-12-08T23:48:00+00:00",
+       "observed_at": "2026-12-08T23:51:31.434031+00:00",
+       "odds": 2.6,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/ivan-422",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/09-12-2026-real-betis-como-1907-",
+       "published_at": "2026-12-09T01:40:00+00:00",
+       "observed_at": "2026-12-09T01:42:10.806516+00:00",
+       "odds": 2.6,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/vitaliy-zakharov-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/09-12-2026-real-betis-como-1907-",
+       "published_at": "2026-12-09T01:50:00+00:00",
+       "observed_at": "2026-12-09T02:02:10.914306+00:00",
+       "odds": 2.6,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/gulnara-engelevna",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/09-12-2026-real-betis-como-1907-",
+       "published_at": "2026-12-09T02:17:00+00:00",
+       "observed_at": "2026-12-09T02:24:10.285166+00:00",
+       "odds": 2.6,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/nik-krik",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/09-12-2026-real-betis-como-1907-",
+       "published_at": "2026-12-09T02:52:00+00:00",
+       "observed_at": "2026-12-09T03:04:10.545992+00:00",
+       "odds": 2.6,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/andrei-suxov-6",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/09-12-2026-real-betis-como-1907-",
+       "published_at": "2026-12-09T02:55:00+00:00",
+       "observed_at": "2026-12-09T03:04:10.545992+00:00",
+       "odds": 2.6,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/vadikandrop",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/09-12-2026-real-betis-como-1907-",
+       "published_at": "2026-12-09T03:15:00+00:00",
+       "observed_at": "2026-12-09T03:26:10.055121+00:00",
+       "odds": 2.6,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/bigben621",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/09-12-2026-real-betis-como-1907-",
+       "published_at": "2026-12-09T04:05:00+00:00",
+       "observed_at": "2026-12-09T04:08:10.253016+00:00",
+       "odds": 2.6,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/vitaliy-gayvoronskiy-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/09-12-2026-real-betis-como-1907-",
+       "published_at": "2026-12-09T04:17:00+00:00",
+       "observed_at": "2026-12-09T04:28:10.819322+00:00",
+       "odds": 2.6,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/anton-buglakov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/09-12-2026-real-betis-como-1907-",
+       "published_at": "2026-12-09T04:39:00+00:00",
+       "observed_at": "2026-12-09T04:48:11.009951+00:00",
+       "odds": 2.6,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/artem-z",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/09-12-2026-real-betis-como-1907-",
+       "published_at": "2026-12-09T05:00:00+00:00",
+       "observed_at": "2026-12-09T05:08:11.904249+00:00",
+       "odds": 2.6,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/artem-dolzhenko",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/09-12-2026-real-betis-como-1907-",
+       "published_at": "2026-12-09T05:24:00+00:00",
+       "observed_at": "2026-12-09T05:28:11.945694+00:00",
+       "odds": 2.6,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/evgenii-rozkov-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/09-12-2026-real-betis-como-1907-",
+       "published_at": "2026-12-09T05:42:00+00:00",
+       "observed_at": "2026-12-09T05:48:12.368211+00:00",
+       "odds": 2.6,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/ruslan-afandiyev",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/09-12-2026-real-betis-como-1907-",
+       "published_at": "2026-12-09T12:27:00+00:00",
+       "observed_at": "2026-12-09T12:33:59.125655+00:00",
+       "odds": 2.6,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/andrei-smetana",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/09-12-2026-real-betis-como-1907-",
+       "published_at": "2026-12-09T12:29:00+00:00",
+       "observed_at": "2026-12-09T12:33:59.125655+00:00",
+       "odds": 2.6,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/evgenii-gusarov-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/09-12-2026-real-betis-como-1907-",
+       "published_at": "2026-12-09T12:49:00+00:00",
+       "observed_at": "2026-12-09T12:53:59.252464+00:00",
+       "odds": 2.6,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/roman-zelenskii",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/09-12-2026-real-betis-como-1907-",
+       "published_at": "2026-12-09T13:11:00+00:00",
+       "observed_at": "2026-12-09T13:13:59.616037+00:00",
+       "odds": 2.6,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/maksimka-kaper",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/09-12-2026-real-betis-como-1907-",
+       "published_at": "2026-12-09T13:55:00+00:00",
+       "observed_at": "2026-12-09T13:57:59.359978+00:00",
+       "odds": 2.6,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/mikhail-burlakov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/09-12-2026-real-betis-como-1907-",
+       "published_at": "2026-12-09T14:16:00+00:00",
+       "observed_at": "2026-12-09T14:19:58.831148+00:00",
+       "odds": 2.6,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/nikolay-korotkevich",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/09-12-2026-real-betis-como-1907-",
+       "published_at": "2026-12-09T14:17:00+00:00",
+       "observed_at": "2026-12-09T14:19:58.831148+00:00",
+       "odds": 2.6,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/andrey-kulyazin-3",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/09-12-2026-real-betis-como-1907-",
+       "published_at": "2026-12-09T15:15:00+00:00",
+       "observed_at": "2026-12-09T15:20:00.184025+00:00",
+       "odds": 2.6,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/londonskiy",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/09-12-2026-real-betis-como-1907-",
+       "published_at": "2026-12-09T15:17:00+00:00",
+       "observed_at": "2026-12-09T15:20:00.184025+00:00",
+       "odds": 2.6,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/evgeniy-voronin-6",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/09-12-2026-real-betis-como-1907-",
+       "published_at": "2026-12-09T15:37:00+00:00",
+       "observed_at": "2026-12-09T15:42:00.303157+00:00",
+       "odds": 2.68,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksandr-fedorov-41",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/09-12-2026-real-betis-como-1907-",
+       "published_at": "2026-12-09T16:19:00+00:00",
+       "observed_at": "2026-12-09T16:24:00.711137+00:00",
+       "odds": 2.68,
+       "price_kind": "author_recorded"
+      }
+     ]
+    }
+   },
+   "football|UCL|401915282": {
+    "status": "open",
+    "id": "401915282",
+    "sport": "football",
+    "div": "UCL",
+    "kickoff": "2026-12-09T20:45:00+03:00",
+    "published_at": "2026-12-09T16:44:37.477823+00:00",
+    "msg_id": 11748,
+    "tip": {
+     "key": "U25",
+     "label": "ТМ 2.5",
+     "p": 0.4838,
+     "odds": 1.95,
+     "est": false,
+     "stake": 0.5,
+     "strategy": "external_trial",
+     "selection_mode": "external_fallback",
+     "trial_expires_at": null,
+     "probability_origin": "baseline_model",
+     "model_edge": -0.05658,
+     "source_count": 3,
+     "source_refs": [
+      {
+       "author": "expert:василии пинаев",
+       "provider": "livesport",
+       "source": "https://www.livesport.ru/tips/football/2026/12/09/slovan-bratislava-shakhtdon/",
+       "published_at": "2026-12-08T07:45:00+00:00",
+       "observed_at": "2026-12-08T11:48:08.185974+00:00",
+       "odds": 2.25,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/sergei-exp",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/09-12-2026-slovan-bratislava-shakhtar-donetsk",
+       "published_at": "2026-12-08T10:42:00+00:00",
+       "observed_at": "2026-12-09T04:48:11.009951+00:00",
+       "odds": 2.24,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/nasi-ozidaniia",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/09-12-2026-slovan-bratislava-shakhtar-donetsk",
+       "published_at": "2026-12-09T03:27:00+00:00",
+       "observed_at": "2026-12-09T04:48:11.009951+00:00",
+       "odds": 2.15,
+       "price_kind": "author_recorded"
+      }
+     ]
+    }
    }
   }
  },
