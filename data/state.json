@@ -508,7 +508,7 @@
   "v-dota-2-obnaruzhili-sekretnuyu-bitvu-s-aganimom-v-balagane-bezumiya",
   "https://www.sport-express.ru/football/rfpl/news/zyryanov-otvetil-na-vopros-o-prodlenii-kontraktov-s-sobolevym-barriosom-i-santosom-2484487/"
  ],
- "news_i": 1,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1714,7 +1714,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-10T14:26:04.622335+03:00",
+ "news_next": "2026-12-10T14:28:26.145151+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3689,7 +3689,7 @@
   "quote_matches": 551
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-10T14:24:26.821885+03:00",
+  "last_poll": "2026-12-10T14:26:26.145151+03:00",
   "cursor": "738",
   "posts": [
    {
@@ -116644,13 +116644,13 @@
   "usage_day": "2026-12-10",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 86,
-    "tokens": 97384,
+    "requests": 90,
+    "tokens": 102712,
     "rate_limited": 11
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 68,
-    "tokens": 105040,
+    "requests": 70,
+    "tokens": 108948,
     "rate_limited": 3
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -116672,60 +116672,42 @@
   "last_ai_events": [
    {
     "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1727
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1018
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1844
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 200,
-    "tokens": 3670
+    "tokens": 1647
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 946
+    "tokens": 962
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1812
+    "tokens": 1964
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1754
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 965
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1944
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/viveros-pribyl-v-moskvu-dlya-zaversheniya-perehoda-v-cska-2484098/",
-    "at": "2026-12-08T21:32:13.151907+00:00",
-    "status": "editor_rejected",
-    "title": "Виверос прибыл в Москву для завершения перехода в ЦСКА",
-    "review_reason": "В абзаце 2 и 3 присутствуют утверждения, не подтверждённые предоставленными фрагментами. В частности, в абзаце 2 говорится о «действующем контракте с «Атлетико Паранаэнсе»», тогда как в источнике указано только срок контракта (S1.3) без уточнения стороны. В абзаце 3 содержится предположение «Теперь ожидается официальное объявление о подписании контракта с армейцами», которое не имеет подтверждения",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/viveros-cska-ochen-bolshoy-klub-v-rossii-rad-prisoedinitsya-k-nemu-2484102/",
     "at": "2026-12-08T21:42:42.475629+00:00",
@@ -117288,22 +117270,23 @@
     "status": "published",
     "title": "Зырянов рассказал, по какому принципу «Зенит» будет продлевать контракты с футболистами",
     "message_id": 11840
+   },
+   {
+    "id": "smozhet-li-fut-vybit-navi-v-chetvertfinale-pgl-major-singapore-2026",
+    "at": "2026-12-10T11:27:07.014923+00:00",
+    "status": "editor_rejected",
+    "title": "Сможет ли FUT выбить NAVI в четвертьфинале PGL Major Singapore 2026?",
+    "review_reason": "В абзаце 1 утверждается, что NAVI занимает шестое место в рейтинге Valve, однако в предоставленных источниках (S1.4) указана позиция клуба Aleksib, а не команды NAVI. Отсутствие подтверждения этого факта делает новость неполной и недостоверной.",
+    "scores": null
    }
   ],
   "deferred": {
-   "c1ec868b526af4204570": "2026-12-10T14:06:04.535045+03:00",
-   "28f2eb90151c0f52d932": "2026-12-10T14:06:04.535045+03:00",
-   "7cecf55cac6cb02579f8": "2026-12-10T14:06:04.535045+03:00",
-   "6d54687b0c45ccfd0f14": "2026-12-10T14:06:04.535045+03:00",
-   "dfbce9cf28b25ec2b841": "2026-12-10T14:06:04.535045+03:00",
-   "870c737118f964377932": "2026-12-10T14:06:04.535045+03:00",
-   "6999cb9d6e46ab8261b7": "2026-12-10T14:00:04.554868+03:00",
-   "6057e262d1615118c9d2": "2026-12-10T14:10:04.554868+03:00",
-   "bd0cee28adddfa522eb2": "2026-12-10T14:10:04.554868+03:00",
-   "b9fd5cc45b9118345cd8": "2026-12-10T14:10:04.554868+03:00",
-   "e2f44a1f28effd0f9418": "2026-12-10T14:10:04.554868+03:00",
-   "de87237833f785507f62": "2026-12-10T14:10:04.554868+03:00",
-   "d664f867b5cd208aaccb": "2026-12-10T14:14:04.622335+03:00"
+   "870c737118f964377932": "2026-12-10T14:46:26.145151+03:00",
+   "54b05f4d330183726853": "2026-12-10T14:46:26.145151+03:00",
+   "4e868d58b7f7444e0606": "2026-12-10T14:46:26.145151+03:00",
+   "c1ec868b526af4204570": "2026-12-10T14:46:26.145151+03:00",
+   "28f2eb90151c0f52d932": "2026-12-10T14:46:26.145151+03:00",
+   "7cecf55cac6cb02579f8": "2026-12-10T14:46:26.145151+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
