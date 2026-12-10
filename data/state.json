@@ -508,7 +508,7 @@
   "tseremoniya-otkrytiya-pgl-major-singapore-2026",
   "krimbo-podvel-itogi-vystupleniya-nip-na-meidzhore-iznachalno-my-dazhe-ne-dumali"
  ],
- "news_i": 0,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1714,7 +1714,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-10T17:10:43.831720+03:00",
+ "news_next": "2026-12-10T17:13:33.783370+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3675,10 +3675,10 @@
    }
   },
   "source": {
-   "last_success": "2026-12-10T13:50:43.410258+00:00",
+   "last_success": "2026-12-10T14:11:33.783370+00:00",
    "parsed": 350,
-   "added": 53,
-   "discovered_matches": 46,
+   "added": 38,
+   "discovered_matches": 40,
    "pages": 18,
    "errors": [],
    "parsed_by_sport": {
@@ -3691,13 +3691,13 @@
    }
   },
   "error": null,
-  "tips": 40930,
+  "tips": 40947,
   "snapshots": 952,
-  "unmapped_markets": 59996,
+  "unmapped_markets": 60017,
   "quote_matches": 552
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-10T17:09:34.756392+03:00",
+  "last_poll": "2026-12-10T17:11:33.783370+03:00",
   "cursor": "740",
   "posts": [
    {
@@ -117108,13 +117108,13 @@
   "usage_day": "2026-12-10",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 134,
-    "tokens": 151080,
-    "rate_limited": 16
+    "requests": 139,
+    "tokens": 156390,
+    "rate_limited": 17
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 100,
-    "tokens": 156347,
+    "requests": 104,
+    "tokens": 163619,
     "rate_limited": 4
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -117138,36 +117138,39 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1990
+    "tokens": 1948
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 892
+    "tokens": 1083
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 2603
+    "tokens": 2535
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 2042
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 987
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/hockey/kubok-pervogo-kanala/news/rotenberg-o-vybore-kapitana-v-rossii-25-gusev-prines-nam-pobedu-v-2018-godu-2484327/",
-    "at": "2026-12-09T13:07:08.935898+00:00",
-    "status": "published",
-    "title": "Ротенберг о выборе капитана в «России 25»: «Гусев принес нам победу в 2018 году»",
-    "message_id": 11730
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/nigmatullin-vspomnil-kak-sorval-ovacii-posle-razgromnogo-porazheniya-ne-dumal-chto-moya-lozh-zaydet-tak-daleko-2484348/",
-    "at": "2026-12-09T13:37:00.565874+00:00",
-    "status": "published",
-    "title": "Нигматуллин вспомнил, как сорвал овации после разгромного поражения: «Не думал, что моя ложь зайдет так далеко»",
-    "message_id": 11733
-   },
    {
     "id": "https://www.sport-express.ru/basketball/nba/news/obozrevatel-new-york-post-nazval-demina-glavnym-razocharovaniem-bruklina-2484234/",
     "at": "2026-12-09T14:06:58.299162+00:00",
@@ -117723,21 +117726,29 @@
     "status": "published",
     "title": "Krimbo подвел итоги выступления NIP на мейджоре: «Изначально мы даже не думали о попадании на мейджор»",
     "message_id": 11852
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/kobelev-dinamo-idet-po-chempionskomu-grafiku-no-esche-nichego-ne-resheno-2484654/",
+    "at": "2026-12-10T14:12:34.349968+00:00",
+    "status": "photo_unavailable",
+    "title": "Кобелев: «Динамо» идет по чемпионскому графику, но еще ничего не решено»"
+   },
+   {
+    "id": "donk-posle-porazheniya-mouz-ot-spirit-na-meidzhore-to-chto-kto-to-iz-nashei-pary",
+    "at": "2026-12-10T14:12:49.112822+00:00",
+    "status": "quantity_relation_mismatch",
+    "title": "Donk после поражения MOUZ от Spirit на мейджоре: «То, что кто-то из нашей пары вылетел в групповой стадии, — это немного грустно»",
+    "review_reason": "",
+    "scores": null
    }
   ],
   "deferred": {
-   "1f6212d82ebb62863102": "2026-12-10T16:56:43.041503+03:00",
-   "eb83b2596b1fddc6fbf1": "2026-12-10T16:56:43.041503+03:00",
-   "6d54687b0c45ccfd0f14": "2026-12-10T16:56:43.041503+03:00",
-   "b92b66e1b8fdc1efb4d4": "2026-12-10T16:46:43.041503+03:00",
-   "cd59614b95da9d5d5c5a": "2026-12-10T16:56:43.041503+03:00",
-   "54b05f4d330183726853": "2026-12-10T16:56:43.041503+03:00",
-   "6999cb9d6e46ab8261b7": "2026-12-10T16:58:43.913510+03:00",
-   "bd0cee28adddfa522eb2": "2026-12-10T16:58:43.913510+03:00",
-   "b9fd5cc45b9118345cd8": "2026-12-10T16:58:43.913510+03:00",
-   "e2f44a1f28effd0f9418": "2026-12-10T16:58:43.913510+03:00",
-   "a9b189b565473ca1ab02": "2026-12-10T16:58:43.913510+03:00",
-   "057085ac3e84283038f6": "2026-12-10T16:58:43.913510+03:00"
+   "1f6212d82ebb62863102": "2026-12-10T17:31:33.783370+03:00",
+   "eb83b2596b1fddc6fbf1": "2026-12-10T17:31:33.783370+03:00",
+   "6d54687b0c45ccfd0f14": "2026-12-10T17:31:33.783370+03:00",
+   "701eff1108d56397036e": "2026-12-10T17:31:33.783370+03:00",
+   "cd59614b95da9d5d5c5a": "2026-12-10T17:31:33.783370+03:00",
+   "54b05f4d330183726853": "2026-12-10T17:31:33.783370+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
