@@ -508,7 +508,7 @@
   "xakoda-pro-dota-2-krasavchiki-na-razrabakh-vse-chto-v-posledneye-vremya-oni",
   "v-dota-2-obnaruzhili-sekretnuyu-bitvu-s-aganimom-v-balagane-bezumiya"
  ],
- "news_i": 2,
+ "news_i": 0,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1714,7 +1714,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-10T13:44:04.712195+03:00",
+ "news_next": "2026-12-10T13:48:04.535045+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3687,7 +3687,7 @@
   "quote_matches": 550
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-10T13:44:04.386966+03:00",
+  "last_poll": "2026-12-10T13:46:04.535045+03:00",
   "cursor": "736",
   "posts": [
    {
@@ -116593,13 +116593,13 @@
   "usage_day": "2026-12-10",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 70,
-    "tokens": 81112,
-    "rate_limited": 8
+    "requests": 76,
+    "tokens": 87515,
+    "rate_limited": 9
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 51,
-    "tokens": 79971,
+    "requests": 57,
+    "tokens": 89353,
     "rate_limited": 2
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -116623,38 +116623,39 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1628
+    "tokens": 1660
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 909
+    "status": 429
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 2169
+    "tokens": 1084
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 2031
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1760
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 939
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/basketball/nba/news/tramp-poblagodaril-vladelca-nyu-yorka-dolana-za-podarennyy-chempionskiy-persten-nba-2484017/",
-    "at": "2026-12-08T18:35:41.681834+00:00",
-    "status": "editor_rejected",
-    "title": "Трамп поблагодарил владельца «Нью-Йорка» Долана за подаренный чемпионский перстень НБА",
-    "review_reason": "Некоторые ключевые факты новости не подтверждены источниками: утверждение о том, что «Нью‑Йорк» впервые с 1973 года стал чемпионом НБА, победив «Сан‑Антонио» со счётом 4‑1, основывается на информации о сезоне‑2025/26 (S1.8), что является будущим событием и не может быть подтверждено текущими данными. Следовательно, содержание новости содержит недостоверные сведения.",
-    "scores": null
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/agent-paulu-barboza-zayavil-chto-poluzaschitnik-cska-matvey-kislyak-stoit-dorozhe-25-millionov-evro-2484035/",
-    "at": "2026-12-08T18:45:01.632523+00:00",
-    "status": "quantity_relation_mismatch",
-    "title": "Агент Барбоза: «Кисляк — высококлассный игрок, который стоит дороже 25 миллионов евро»",
-    "review_reason": "",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/england/news/gendirektor-manchester-siti-soriano-o-vozmozhnyh-sankciyah-protiv-kluba-menya-eto-ne-bespokoit-2484040/",
     "at": "2026-12-08T18:54:30.680907+00:00",
@@ -117208,29 +117209,31 @@
     "status": "published",
     "title": "В Dota 2 обнаружили секретную битву с Аганимом в «Балагане безумия»",
     "message_id": 11838
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/kobelev-dinamo-idet-po-chempionskomu-grafiku-no-esche-nichego-ne-resheno-2484654/",
+    "at": "2026-12-10T10:46:46.222309+00:00",
+    "status": "unsupported_name",
+    "title": "Кобелев: «Динамо» идет по чемпионскому графику, но еще ничего не решено»",
+    "review_reason": "",
+    "scores": null
+   },
+   {
+    "id": "smozhet-li-fut-vybit-navi-v-chetvertfinale-pgl-major-singapore-2026",
+    "at": "2026-12-10T10:47:07.863420+00:00",
+    "status": "quantity_relation_mismatch",
+    "title": "Сможет ли FUT выбить NAVI в четвертьфинале PGL Major Singapore 2026?",
+    "review_reason": "",
+    "scores": null
    }
   ],
   "deferred": {
-   "6d54687b0c45ccfd0f14": "2026-12-10T13:21:22.257199+03:00",
-   "c1ec868b526af4204570": "2026-12-10T13:21:22.257199+03:00",
-   "28f2eb90151c0f52d932": "2026-12-10T13:21:22.257199+03:00",
-   "7cecf55cac6cb02579f8": "2026-12-10T13:21:22.257199+03:00",
-   "e33c6ee13cc730e95b8f": "2026-12-10T13:21:22.257199+03:00",
-   "bd0cee28adddfa522eb2": "2026-12-10T13:25:22.516733+03:00",
-   "b9fd5cc45b9118345cd8": "2026-12-10T13:25:22.516733+03:00",
-   "e2f44a1f28effd0f9418": "2026-12-10T13:25:22.516733+03:00",
-   "de87237833f785507f62": "2026-12-10T13:25:22.516733+03:00",
-   "dc8a97fe7dcb222bf9e9": "2026-12-10T13:25:22.516733+03:00",
-   "b9fe879a4d557fae4386": "2026-12-10T13:25:22.516733+03:00",
-   "dfbce9cf28b25ec2b841": "2026-12-10T13:27:22.632771+03:00",
-   "6057e262d1615118c9d2": "2026-12-10T13:27:22.632771+03:00",
-   "69151bbd1788adf97124": "2026-12-10T13:27:22.632771+03:00",
-   "06a8669858645c857a9e": "2026-12-10T13:27:22.632771+03:00",
-   "d664f867b5cd208aaccb": "2026-12-10T13:27:22.632771+03:00",
-   "3277ea7d24002c4436db": "2026-12-10T13:31:50.518602+03:00",
-   "14d6b2131ea9f42dd52a": "2026-12-10T13:31:50.518602+03:00",
-   "870c737118f964377932": "2026-12-10T13:21:50.518602+03:00",
-   "41a73f1b88cea08dbf43": "2026-12-10T13:31:50.518602+03:00"
+   "c1ec868b526af4204570": "2026-12-10T14:06:04.535045+03:00",
+   "28f2eb90151c0f52d932": "2026-12-10T14:06:04.535045+03:00",
+   "7cecf55cac6cb02579f8": "2026-12-10T14:06:04.535045+03:00",
+   "6d54687b0c45ccfd0f14": "2026-12-10T14:06:04.535045+03:00",
+   "dfbce9cf28b25ec2b841": "2026-12-10T14:06:04.535045+03:00",
+   "870c737118f964377932": "2026-12-10T14:06:04.535045+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
