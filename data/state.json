@@ -3641,15 +3641,15 @@
   "model": {
    "weight": 0.0,
    "status": "baseline_better",
-   "settled_matches": 435,
+   "settled_matches": 436,
    "required_matches": 100,
-   "trained_at": "2026-12-10T21:52:49.257657+00:00",
+   "trained_at": "2026-12-10T21:54:49.479773+00:00",
    "candidate_weight": 0.0,
    "train_matches": 320,
-   "validation_matches": 115,
+   "validation_matches": 116,
    "validation_from": "2026-12-05T00:00:00+00:00",
-   "validation_logloss": 3.101265286208335,
-   "validation_baseline_logloss": 3.101265286208335
+   "validation_logloss": 3.0983978981369007,
+   "validation_baseline_logloss": 3.0983978981369007
   },
   "sport_models": {
    "hockey": {
@@ -3723,7 +3723,7 @@
   "quote_matches": 560
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-11T00:52:49.257657+03:00",
+  "last_poll": "2026-12-11T00:54:49.479773+03:00",
   "cursor": "751",
   "posts": [
    {
@@ -4626,18 +4626,18 @@
    "401915492": "in",
    "401915491": "post",
    "401915486": "post",
-   "401915510": "in",
-   "401915485": "in",
-   "401915489": "in",
-   "401915490": "in",
+   "401915510": "post",
+   "401915485": "post",
+   "401915489": "post",
+   "401915490": "post",
    "401915795": "post",
-   "401915732": "in",
-   "401915629": "in",
-   "401915794": "in",
-   "401915792": "in",
+   "401915732": "post",
+   "401915629": "post",
+   "401915794": "post",
+   "401915792": "post",
    "401915793": "post",
-   "401915628": "in",
-   "401915630": "in",
+   "401915628": "post",
+   "401915630": "post",
    "1847942": "pre",
    "401938871": "pre",
    "401915249": "pre",
@@ -55619,7 +55619,7 @@
     }
    },
    "football|UEL|401915491": {
-    "status": "open",
+    "status": "settled",
     "id": "401915491",
     "sport": "football",
     "div": "UEL",
@@ -55668,7 +55668,10 @@
        "price_kind": "author_recorded"
       }
      ]
-    }
+    },
+    "settled_at": "2026-12-10T21:54:49.479773+00:00",
+    "hit": true,
+    "profit_pct": 0.625
    }
   }
  },
