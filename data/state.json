@@ -1715,7 +1715,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-10T14:40:43.670730+03:00",
+ "news_next": "2026-12-10T14:48:43.905393+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3690,7 +3690,7 @@
   "quote_matches": 551
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-10T14:40:43.615098+03:00",
+  "last_poll": "2026-12-10T14:42:43.905393+03:00",
   "cursor": "738",
   "posts": [
    {
@@ -12125,7 +12125,7 @@
   },
   "esports|CS2|1817177": {
    "reason": "no_real_odds",
-   "checked_at": "2026-12-10T11:33:00.451380+00:00",
+   "checked_at": "2026-12-10T11:43:00.936220+00:00",
    "kickoff": "2026-12-10T15:00:00+03:00",
    "sport": "esports",
    "id": "1817177",
@@ -116700,13 +116700,13 @@
   "usage_day": "2026-12-10",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 99,
-    "tokens": 111920,
+    "requests": 102,
+    "tokens": 116115,
     "rate_limited": 13
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 81,
-    "tokens": 124678,
+    "requests": 82,
+    "tokens": 126625,
     "rate_limited": 4
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -116728,49 +116728,30 @@
   "last_ai_events": [
    {
     "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1762
+    "tokens": 1714
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 983
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 891
+    "tokens": 1947
    },
    {
     "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 2286
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1935
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 200,
-    "tokens": 775
+    "tokens": 1498
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/spain/news/konur-milan-lacio-i-komo-zainteresovany-v-priobretenii-vingera-betisa-antoni-2484077/",
-    "at": "2026-12-08T22:42:18.851328+00:00",
-    "status": "editor_rejected",
-    "title": "Источник: «Милан», «Лацио» и «Комо» заинтересованы в приобретении вингера «Бетиса» Антони",
-    "review_reason": "В тексте содержатся утверждения, которые не подтверждаются предоставленными фрагментами источника. В частности, сведения о переходе Антони в «Бетис» на правах аренды в январе 2025 года (S1.4) и последующем выкупе контракта в сентябре того же года (S1.5) относятся к будущим датам и не подтверждаются текущими фактами источника. Следовательно, новость содержит недостоверные детали.",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/viveros-pribyl-v-moskvu-dlya-zaversheniya-perehoda-v-cska-2484098/",
     "at": "2026-12-08T22:56:14.573682+00:00",
@@ -117331,6 +117312,14 @@
     "title": "Гришин: «Личка — неплохой вариант для ЦСКА»",
     "review_reason": "Параграф 4 содержит утверждения о необходимости стабильности и ясной тактики клуба, которые не подтверждены ни одним из предоставленных фрагментов доказательств.",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/agent-tyukavina-kostya-dostoyno-provel-2026-god-stanovitsya-nastoyaschim-liderom-dinamo-2484637/",
+    "at": "2026-12-10T11:43:32.580255+00:00",
+    "status": "editor_rejected",
+    "title": "Агент Тюкавина: «Костя достойно провел 2026 год, становится настоящим лидером «Динамо»",
+    "review_reason": "В тексте есть противоречивые данные: в фрагменте S1.4 указано, что за первую часть сезона игрок уже забил 11 голов, тогда как в S1.9 говорится, что за весь сезон‑2026/27 он сыграл 21 матч и забил 10 голов. Эти факты не могут одновременно быть верными, поэтому новость не может быть подтверждена полностью.",
+    "scores": null
    }
   ],
   "deferred": {
@@ -117365,7 +117354,12 @@
    "b9fe879a4d557fae4386": "2026-12-10T14:58:43.670730+03:00",
    "69151bbd1788adf97124": "2026-12-10T14:58:43.670730+03:00",
    "06a8669858645c857a9e": "2026-12-10T14:58:43.670730+03:00",
-   "3277ea7d24002c4436db": "2026-12-10T14:58:43.670730+03:00"
+   "3277ea7d24002c4436db": "2026-12-10T14:58:43.670730+03:00",
+   "14d6b2131ea9f42dd52a": "2026-12-10T15:02:43.905393+03:00",
+   "b0de5be65401ac9376aa": "2026-12-10T15:02:43.905393+03:00",
+   "9a89e5d5df28fdbd8fd4": "2026-12-10T15:02:43.905393+03:00",
+   "2856edcfe0c4b6dea05a": "2026-12-10T15:02:43.905393+03:00",
+   "0f7704fa965693ca3e24": "2026-12-10T15:02:43.905393+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
