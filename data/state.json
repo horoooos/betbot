@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/champions-league/news/kilian-mbappe-florian-toven-david-yurasek-i-salvador-zini-pretenduyut-na-zvanie-igroka-nedeli-v-lige-chempionov-2484590/",
   "https://www.sport-express.ru/basketball/russia/news/gensek-rfb-dyachok-pryamoy-kontakt-kirilenko-s-rukovodstvom-fiba-pozvolyaet-nam-nayti-optimalnoe-reshenie-2484596/"
  ],
- "news_i": 4,
+ "news_i": 2,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1714,7 +1714,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-10T12:27:22.785446+03:00",
+ "news_next": "2026-12-10T12:31:22.144765+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3682,7 +3682,7 @@
   "quote_matches": 550
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-10T12:27:22.035855+03:00",
+  "last_poll": "2026-12-10T12:29:22.144765+03:00",
   "cursor": "735",
   "posts": [
    {
@@ -116479,53 +116479,31 @@
   "usage_day": "2026-12-10",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 41,
-    "tokens": 48397,
-    "rate_limited": 4
+    "requests": 45,
+    "tokens": 52214,
+    "rate_limited": 5
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 24,
-    "tokens": 41077,
+    "requests": 31,
+    "tokens": 50765,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
     "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1681
+    "tokens": 1720
    },
    {
     "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 657
+    "tokens": 902
    }
   ],
   "checks": [
-   {
-    "id": "sqreen-nazval-dva-kluba-kotorym-nuzhno-raspustit-sostavy-po-dota-2-v-2027-godu",
-    "at": "2026-12-08T12:35:22.380862+00:00",
-    "status": "paragraph_number_mismatch",
-    "title": "SQreen назвал два клуба, которым нужно распустить составы по Dota 2 в 2027 году",
-    "review_reason": "Неверно выбраны подтверждения чисел для абзацев: [{\"index\": 1, \"numbers\": [\"1\"]}]. Проверь candidate_evidence, выбери фрагменты с этими числами и тем же событием. Сам текст и числа не меняй.",
-    "scores": null
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/nigmatullin-razocharovan-rezultatami-spartaka-v-etom-sezone-trenery-menyayutsya-a-itog-ostaetsya-tem-zhe-2483846/",
-    "at": "2026-12-08T12:38:43.296448+00:00",
-    "status": "published",
-    "title": "Нигматуллин разочарован результатами «Спартака» в этом сезоне: «Тренеры меняются, а итог остается тем же»",
-    "message_id": 11589
-   },
-   {
-    "id": "https://www.sport-express.ru/basketball/vtb-league/news/zubkov-vernulsya-v-obschuyu-gruppu-mba-i-mozhet-sygrat-vo-vladivostoke-2483848/",
-    "at": "2026-12-08T13:12:41.546610+00:00",
-    "status": "published",
-    "title": "Зубков вернулся в общую группу МБА и может сыграть во Владивостоке",
-    "message_id": 11594
-   },
    {
     "id": "https://www.sport-express.ru/football/transfers/news/travma-luki-redzhani-mozhet-sorvat-zimoy-transfernye-plany-dortmundskoy-borussii-2483801/",
     "at": "2026-12-08T13:43:58.451166+00:00",
@@ -117076,6 +117054,26 @@
     "at": "2026-12-10T09:25:54.853523+00:00",
     "status": "copyeditor_unavailable",
     "title": "Смогут ли NIP обыграть G2 и впервые с 2015 года выйти в полуфинал мейджора?"
+   },
+   {
+    "id": "tseremoniya-otkrytiya-pgl-major-singapore-2026",
+    "at": "2026-12-10T09:30:04.089673+00:00",
+    "status": "editor_rejected",
+    "title": "Церемония открытия PGL Major Singapore 2026",
+    "review_reason": "В первом абзаце утверждается, что открытие прошло в Singapore Indoor Stadium, однако в предоставленных источниках нет подтверждения места проведения (нет фрагмента, содержащего «Singapore Indoor Stadium»). Следовательно, факт не подтверждён.",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/grishin-lichka-neplohoy-variant-dlya-cska-2484639/",
+    "at": "2026-12-10T09:30:10.566819+00:00",
+    "status": "copyeditor_unavailable",
+    "title": "Гришин: «Личка — неплохой вариант для ЦСКА»"
+   },
+   {
+    "id": "v-dota-2-obnaruzhili-sekretnuyu-bitvu-s-aganimom-v-balagane-bezumiya",
+    "at": "2026-12-10T09:30:18.481497+00:00",
+    "status": "copyeditor_unavailable",
+    "title": "В Dota 2 обнаружили секретную битву с Аганимом в «Балагане безумия»"
    }
   ],
   "deferred": {
@@ -117090,7 +117088,11 @@
    "28f2eb90151c0f52d932": "2026-12-10T12:45:22.785446+03:00",
    "7cecf55cac6cb02579f8": "2026-12-10T12:45:22.785446+03:00",
    "e33c6ee13cc730e95b8f": "2026-12-10T12:45:22.785446+03:00",
-   "69151bbd1788adf97124": "2026-12-10T12:45:22.785446+03:00"
+   "69151bbd1788adf97124": "2026-12-10T12:45:22.785446+03:00",
+   "dfbce9cf28b25ec2b841": "2026-12-10T12:49:22.144765+03:00",
+   "d664f867b5cd208aaccb": "2026-12-10T12:49:22.144765+03:00",
+   "06a8669858645c857a9e": "2026-12-10T12:39:22.144765+03:00",
+   "4a0e71824ec287fca461": "2026-12-10T12:39:22.144765+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
