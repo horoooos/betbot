@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/basketball/russia/news/gensek-rfb-dyachok-pryamoy-kontakt-kirilenko-s-rukovodstvom-fiba-pozvolyaet-nam-nayti-optimalnoe-reshenie-2484596/",
   "xakoda-pro-dota-2-krasavchiki-na-razrabakh-vse-chto-v-posledneye-vremya-oni"
  ],
- "news_i": 4,
+ "news_i": 2,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1714,7 +1714,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-10T13:07:22.516733+03:00",
+ "news_next": "2026-12-10T13:09:22.632771+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3496,7 +3496,7 @@
   "external_sources": {
    "providers": {
     "legalbet": {
-     "at": "2026-12-10T09:35:22.835102+00:00",
+     "at": "2026-12-10T10:07:22.632771+00:00",
      "status": "ok",
      "discovered": 0,
      "pages": 0,
@@ -3507,29 +3507,29 @@
      "contexts": 0
     },
     "livesport": {
-     "at": "2026-12-10T09:35:22.835102+00:00",
+     "at": "2026-12-10T10:07:22.632771+00:00",
      "status": "ok",
-     "discovered": 27,
+     "discovered": 30,
      "pages": 6,
-     "opinions": 0,
-     "mapped": 0,
-     "articles_available": 49,
-     "next_offset": 12,
+     "opinions": 6,
+     "mapped": 2,
+     "articles_available": 53,
+     "next_offset": 18,
      "contexts": 6
     },
     "metaratings": {
-     "at": "2026-12-10T09:35:22.835102+00:00",
+     "at": "2026-12-10T10:07:22.632771+00:00",
      "status": "ok",
      "discovered": 10,
      "pages": 6,
      "opinions": 24,
      "mapped": 0,
      "articles_available": 28,
-     "next_offset": 6,
+     "next_offset": 12,
      "contexts": 6
     },
     "rb": {
-     "at": "2026-12-10T09:35:22.835102+00:00",
+     "at": "2026-12-10T10:07:22.632771+00:00",
      "status": "ok",
      "discovered": 2,
      "pages": 2,
@@ -3540,7 +3540,7 @@
      "contexts": 1
     },
     "vseprosport": {
-     "at": "2026-12-10T09:35:22.835102+00:00",
+     "at": "2026-12-10T10:07:22.632771+00:00",
      "status": "ok",
      "discovered": 6,
      "pages": 4,
@@ -3685,7 +3685,7 @@
   "quote_matches": 550
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-10T13:05:22.516733+03:00",
+  "last_poll": "2026-12-10T13:07:22.632771+03:00",
   "cursor": "735",
   "posts": [
    {
@@ -116514,13 +116514,28 @@
   "usage_day": "2026-12-10",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 54,
-    "tokens": 62959,
-    "rate_limited": 5
+    "requests": 63,
+    "tokens": 72874,
+    "rate_limited": 7
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 33,
-    "tokens": 53960,
+    "requests": 41,
+    "tokens": 64740,
+    "rate_limited": 1
+   },
+   "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
+    "requests": 1,
+    "tokens": 0,
+    "rate_limited": 1
+   },
+   "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
+    "requests": 1,
+    "tokens": 4436,
+    "rate_limited": 0
+   },
+   "local_cpu/Qwen2.5-3B-Q4_K_M": {
+    "requests": 1,
+    "tokens": 2110,
     "rate_limited": 0
    }
   },
@@ -116529,31 +116544,39 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1647
+    "tokens": 1401
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 805
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1665
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1459
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 951
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-viveros-pribyl-v-moskvu-dlya-prohozhdeniya-medosmotra-pered-perehodom-v-cska-2483931/",
-    "at": "2026-12-08T15:18:44.849111+00:00",
-    "status": "published",
-    "title": "Источник: Виверос прибыл в Москву для прохождения медосмотра перед переходом в ЦСКА",
-    "message_id": 11601
-   },
-   {
-    "id": "boombl4-podvel-itogi-sezona-dlya-betboom-team-my-vystupili-nepozvolitelno-na-ewc",
-    "at": "2026-12-08T15:48:07.880682+00:00",
-    "status": "published",
-    "title": "Boombl4 подвел итоги сезона для BETBOOM TEAM: «Мы выступили непозволительно на EWC, ESL Pro League и мейджоре»",
-    "message_id": 11602
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/dmitriy-kuznecov-prokommentiroval-vozmozhnuyu-otstavku-glavnogo-trenera-cska-dmitriya-igdisamova-2483986/",
-    "at": "2026-12-08T16:20:02.589817+00:00",
-    "status": "published",
-    "title": "Кузнецов о возможном увольнении Игдисамова из ЦСКА: «После четырех поражений подряд многих тренеров убирают»",
-    "message_id": 11606
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/kuznecov-o-porazhenii-cska-ot-rodiny-uzhasnyy-den-i-uzhasnyy-match-2483990/",
     "at": "2026-12-08T16:57:42.163306+00:00",
@@ -117101,6 +117124,28 @@
     "at": "2026-12-10T10:02:42.130960+00:00",
     "status": "no_valid_draft",
     "title": "Сможет ли FUT выбить NAVI в четвертьфинале PGL Major Singapore 2026?"
+   },
+   {
+    "id": "smogut-li-nip-obygrat-g2-i-vpervyye-s-2015-goda-vyiti-v-polufinal-meidzhora",
+    "at": "2026-12-10T10:08:25.463369+00:00",
+    "status": "editor_rejected",
+    "title": "Смогут ли NIP обыграть G2 и впервые с 2015 года выйти в полуфинал мейджора?",
+    "review_reason": "Утверждение о том, что победа NIP позволит им впервые с 2015 года выйти в полуфинал мейджора, не подтверждается ни одним из предоставленных фрагментов. Все остальные факты подтверждены, но отсутствие доказательства ключевого факта делает новость неполной.",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/grishin-lichka-neplohoy-variant-dlya-cska-2484639/",
+    "at": "2026-12-10T10:11:21.656562+00:00",
+    "status": "photo_unavailable",
+    "title": "Гришин: «Личка — неплохой вариант для ЦСКА»"
+   },
+   {
+    "id": "tseremoniya-otkrytiya-pgl-major-singapore-2026",
+    "at": "2026-12-10T10:11:36.461084+00:00",
+    "status": "editor_rejected",
+    "title": "Церемония открытия PGL Major Singapore 2026",
+    "review_reason": "Последний абзац содержит утверждения, не подтверждённые ни одним из предоставленных источников (нет доказательства, что организаторы и участники сосредоточены на борьбе за главный трофей, который будет определён в ближайшие дни).",
+    "scores": null
    }
   ],
   "deferred": {
@@ -117115,7 +117160,12 @@
    "e2f44a1f28effd0f9418": "2026-12-10T13:25:22.516733+03:00",
    "de87237833f785507f62": "2026-12-10T13:25:22.516733+03:00",
    "dc8a97fe7dcb222bf9e9": "2026-12-10T13:25:22.516733+03:00",
-   "b9fe879a4d557fae4386": "2026-12-10T13:25:22.516733+03:00"
+   "b9fe879a4d557fae4386": "2026-12-10T13:25:22.516733+03:00",
+   "dfbce9cf28b25ec2b841": "2026-12-10T13:27:22.632771+03:00",
+   "6057e262d1615118c9d2": "2026-12-10T13:27:22.632771+03:00",
+   "69151bbd1788adf97124": "2026-12-10T13:27:22.632771+03:00",
+   "06a8669858645c857a9e": "2026-12-10T13:27:22.632771+03:00",
+   "d664f867b5cd208aaccb": "2026-12-10T13:27:22.632771+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
