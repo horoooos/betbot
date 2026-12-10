@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/basketball/russia/news/gensek-rfb-dyachok-pryamoy-kontakt-kirilenko-s-rukovodstvom-fiba-pozvolyaet-nam-nayti-optimalnoe-reshenie-2484596/",
   "xakoda-pro-dota-2-krasavchiki-na-razrabakh-vse-chto-v-posledneye-vremya-oni"
  ],
- "news_i": 2,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1714,7 +1714,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-10T13:09:22.632771+03:00",
+ "news_next": "2026-12-10T13:13:50.518602+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3685,7 +3685,7 @@
   "quote_matches": 550
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-10T13:07:22.632771+03:00",
+  "last_poll": "2026-12-10T13:11:50.518602+03:00",
   "cursor": "735",
   "posts": [
    {
@@ -12134,7 +12134,7 @@
   },
   "esports|DOTA|1847939": {
    "reason": "no_real_odds",
-   "checked_at": "2026-12-10T09:59:41.438275+00:00",
+   "checked_at": "2026-12-10T10:12:09.457817+00:00",
    "kickoff": "2026-12-10T14:00:00+03:00",
    "sport": "esports",
    "id": "1847939",
@@ -116514,23 +116514,23 @@
   "usage_day": "2026-12-10",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 63,
-    "tokens": 72874,
-    "rate_limited": 7
+    "requests": 68,
+    "tokens": 78575,
+    "rate_limited": 8
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 41,
-    "tokens": 64740,
-    "rate_limited": 1
+    "requests": 50,
+    "tokens": 77802,
+    "rate_limited": 2
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 1,
+    "requests": 2,
     "tokens": 0,
-    "rate_limited": 1
+    "rate_limited": 2
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 1,
-    "tokens": 4436,
+    "requests": 2,
+    "tokens": 7295,
     "rate_limited": 0
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
@@ -116542,63 +116542,52 @@
   "last_ai_events": [
    {
     "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1401
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 805
+    "tokens": 1712
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1665
+    "tokens": 913
    },
    {
     "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1459
+    "tokens": 2008
    },
    {
     "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "model": "openai/gpt-oss-120b",
     "status": 429
    },
    {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 200,
+    "tokens": 2859
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1075
+   },
+   {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 951
+    "tokens": 1863
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/kuznecov-o-porazhenii-cska-ot-rodiny-uzhasnyy-den-i-uzhasnyy-match-2483990/",
-    "at": "2026-12-08T16:57:42.163306+00:00",
-    "status": "semantic_duplicate",
-    "title": "Кузнецов о поражении ЦСКА от «Родины»: «Ужасный день и ужасный матч»",
-    "message_id": 11606
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/tyukavin-o-vozmozhnom-perehode-v-zenit-eta-istoriya-v-proshlom-2484004/",
-    "at": "2026-12-08T17:02:29.148103+00:00",
-    "status": "published",
-    "title": "Тюкавин о возможном переходе в «Зенит»: «Эта история — в прошлом»",
-    "message_id": 11612
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/var-v-rpl-chasche-drugih-oshibki-sudey-nahodyat-bulanov-karasev-i-levnikov-2484020/",
-    "at": "2026-12-08T17:33:47.615652+00:00",
-    "status": "editor_rejected",
-    "title": "ВАР в РПЛ: чаще других ошибки судей находят Буланов, Карасев и Левников",
-    "review_reason": "Некоторые ключевые утверждения не подтверждены предоставленными фрагментами. В частности, в источниках нет информации о сезоне «2026/27», а также о том, что в матчах 17‑го тура было 63 вмешательства (это указано, но без привязки к конкретному туру). Кроме того, некоторые детали о количестве назначений в роли ВАР и АВАР, а также о статистике ассистентов, требуют отдельного подтверждения, которое в ",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/var-v-rpl-chasche-drugih-oshibki-sudey-nahodyat-bulanov-karasev-i-levnikov-2484020/",
     "at": "2026-12-08T17:56:16.826240+00:00",
@@ -117146,11 +117135,32 @@
     "title": "Церемония открытия PGL Major Singapore 2026",
     "review_reason": "Последний абзац содержит утверждения, не подтверждённые ни одним из предоставленных источников (нет доказательства, что организаторы и участники сосредоточены на борьбе за главный трофей, который будет определён в ближайшие дни).",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/agent-tyukavina-kostya-dostoyno-provel-2026-god-stanovitsya-nastoyaschim-liderom-dinamo-2484637/",
+    "at": "2026-12-10T10:12:34.556264+00:00",
+    "status": "editor_rejected",
+    "title": "Агент Тюкавина: «Костя достойно провел 2026 год, становится настоящим лидером «Динамо»",
+    "review_reason": "В тексте указано, что форвард забил 10 голов в первой части сезона (абзац 0, 3), однако в источнике S1.4 говорится, что он уже забил 11 голов. Данное утверждение не подтверждено предоставленными фрагментами. Кроме того, в абзаце 4 упоминается лидерство «Динамо» после 17 туров, но в источнике S1.12 указано только количество очков без указания позиции в таблице, что тоже не подтверждено.",
+    "scores": null
+   },
+   {
+    "id": "smozhet-li-fut-vybit-navi-v-chetvertfinale-pgl-major-singapore-2026",
+    "at": "2026-12-10T10:12:47.214821+00:00",
+    "status": "no_valid_draft",
+    "title": "Сможет ли FUT выбить NAVI в четвертьфинале PGL Major Singapore 2026?"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/zyryanov-otvetil-na-vopros-o-prodlenii-kontraktov-s-sobolevym-barriosom-i-santosom-2484487/",
+    "at": "2026-12-10T10:13:51.371820+00:00",
+    "status": "editor_rejected",
+    "title": "Зырянов рассказал, по какому принципу «Зенит» будет продлевать контракты с футболистами",
+    "review_reason": "В первом абзаце утверждается, что Зырянов рассказал, какие критерии клуб будет учитывать при продлении договоров. В предоставленных источниках нет прямого подтверждения наличия описания этих критериев; присутствует лишь общая фраза о работе в интересах клуба (S1.5), которая не указана в candidate_evidence. Поэтому факт не подтверждён.",
+    "scores": null
    }
   ],
   "deferred": {
    "6d54687b0c45ccfd0f14": "2026-12-10T13:21:22.257199+03:00",
-   "870c737118f964377932": "2026-12-10T13:11:22.257199+03:00",
    "c1ec868b526af4204570": "2026-12-10T13:21:22.257199+03:00",
    "28f2eb90151c0f52d932": "2026-12-10T13:21:22.257199+03:00",
    "7cecf55cac6cb02579f8": "2026-12-10T13:21:22.257199+03:00",
@@ -117165,7 +117175,11 @@
    "6057e262d1615118c9d2": "2026-12-10T13:27:22.632771+03:00",
    "69151bbd1788adf97124": "2026-12-10T13:27:22.632771+03:00",
    "06a8669858645c857a9e": "2026-12-10T13:27:22.632771+03:00",
-   "d664f867b5cd208aaccb": "2026-12-10T13:27:22.632771+03:00"
+   "d664f867b5cd208aaccb": "2026-12-10T13:27:22.632771+03:00",
+   "3277ea7d24002c4436db": "2026-12-10T13:31:50.518602+03:00",
+   "14d6b2131ea9f42dd52a": "2026-12-10T13:31:50.518602+03:00",
+   "870c737118f964377932": "2026-12-10T13:21:50.518602+03:00",
+   "41a73f1b88cea08dbf43": "2026-12-10T13:31:50.518602+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
