@@ -18655,39 +18655,2396 @@
   "sport": "football",
   "div": "E2",
   "reason": "no_qualified_real_market",
-  "retry_at": 1796932133.531353
+  "retry_at": 1796932848.559601
  },
  "401915493": {
-  "status": "waiting_data",
-  "kickoff": "2026-12-10T23:00:00+03:00",
-  "sport": "football",
+  "id": "401915493",
   "div": "UEL",
-  "reason": "no_qualified_real_market",
-  "retry_at": 1796932133.531353
+  "slug": "uefa.europa",
+  "kickoff": "2026-12-10T23:00:00+03:00",
+  "state": "pre",
+  "completed": false,
+  "status": "reviewed",
+  "detail": "Scheduled",
+  "home": {
+   "id": "103",
+   "name": "AC Milan",
+   "short": "Milan",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
+   "color": "e4002b",
+   "alt": "ffffff",
+   "form": "WWWWW",
+   "score": "0",
+   "ru": "Милан"
+  },
+  "away": {
+   "id": "366",
+   "name": "Sunderland",
+   "short": "Sunderland",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+   "color": "EB172B",
+   "alt": "FFB6C1",
+   "form": "WLLDD",
+   "score": "0",
+   "ru": "Сандерленд"
+  },
+  "odds": {
+   "H": 1.909,
+   "D": 3.55,
+   "A": 4.2,
+   "line": 2.5,
+   "over": 1.952,
+   "under": 1.833,
+   "spread_h": [
+    -0.5,
+    1.8
+   ],
+   "spread_a": [
+    0.5,
+    1.87
+   ]
+  },
+  "venue": "San Siro",
+  "clock": "0'",
+  "goals": [],
+  "open": {
+   "H": 0.5023
+  },
+  "top": false,
+  "lam": [
+   1.6012877952984965,
+   1.0079518107386878
+  ],
+  "probs": {
+   "H": 0.5023276902068251,
+   "D": 0.26881917722909376,
+   "A": 0.22885313256408138,
+   "1X": 0.7711468674359186,
+   "12": 0.7311808227709063,
+   "X2": 0.4976723097931752,
+   "BTTS_Y": 0.5164900633844808,
+   "BTTS_N": 0.4835099366155192,
+   "O15": 0.743896182804347,
+   "U15": 0.25610381719565306,
+   "O25": 0.48388695860089054,
+   "U25": 0.5161130413991097,
+   "O35": 0.266009286524711,
+   "U35": 0.7339907134752892,
+   "H_O05": 0.7983631077961332,
+   "H_O15": 0.475484413228163,
+   "A_O05": 0.6350342625681086,
+   "A_O15": 0.26716638666605375,
+   "H-1.5": 0.26957669398255013,
+   "A+1.5": 0.73042330601745,
+   "A-1.5": 0.08586582599097524,
+   "H+1.5": 0.9141341740090247,
+   "H-2.5": 0.11304894625313883,
+   "A-2.5": 0.023845779436680613,
+   "H+2.5": 0.9761542205633194,
+   "A+2.5": 0.8869510537468613,
+   "O45": 0.12388552371162351,
+   "U45": 0.8761144762883766,
+   "H_O25": 0.2169735567413618,
+   "A_O25": 0.08176984085201786,
+   "H&O15": 0.39399016530635916,
+   "A&O15": 0.16417953328913304,
+   "H&BTTS": 0.22045464579517243,
+   "A&BTTS": 0.11030893338045347,
+   "1X&U35": 0.5595137214735048,
+   "X2&U35": 0.38584852053035085,
+   "BTTS&O25": 0.38821122787615353,
+   "HT_H": 0.36762229237555805,
+   "HT_D": 0.4348216633869053,
+   "HT_A": 0.19755604423753653,
+   "HT_O05": 0.6828392942793814,
+   "HT_U05": 0.3171607057206184,
+   "HT_O15": 0.33609464145861057,
+   "HT_U15": 0.6639053585413892
+  },
+  "scores": [
+   [
+    "1:1",
+    0.12827883550832758
+   ],
+   [
+    "1:0",
+    0.10833752490046589
+   ],
+   [
+    "2:1",
+    0.09509783967342056
+   ]
+  ],
+  "main": {
+   "key": "H",
+   "label": "П1",
+   "p": 0.5023,
+   "odds": 1.91,
+   "est": false,
+   "stake": 0.5,
+   "strategy": "external_trial",
+   "selection_mode": "external_fallback",
+   "trial_expires_at": null,
+   "probability_origin": "baseline_model",
+   "model_edge": -0.04055,
+   "source_count": 41,
+   "source_refs": [
+    {
+     "author": "/predictors/evgenii-kalasnik",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/10-12-2026-milan-sunderland",
+     "published_at": "2026-12-09T14:55:00+00:00",
+     "observed_at": "2026-12-09T14:59:59.847602+00:00",
+     "odds": 1.82,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/maks-volman",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/10-12-2026-milan-sunderland",
+     "published_at": "2026-12-09T15:11:00+00:00",
+     "observed_at": "2026-12-10T04:56:04.381271+00:00",
+     "odds": 1.82,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/denis-cg",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/10-12-2026-milan-sunderland",
+     "published_at": "2026-12-09T17:06:00+00:00",
+     "observed_at": "2026-12-09T17:08:00.491680+00:00",
+     "odds": 1.82,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/gevorg-danielyan-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/10-12-2026-milan-sunderland",
+     "published_at": "2026-12-09T19:15:00+00:00",
+     "observed_at": "2026-12-10T04:56:04.381271+00:00",
+     "odds": 1.82,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/aleksei-gubanov-2",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/10-12-2026-milan-sunderland",
+     "published_at": "2026-12-09T21:31:00+00:00",
+     "observed_at": "2026-12-09T21:40:06.146198+00:00",
+     "odds": 1.82,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/irina-petrova-7",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/10-12-2026-milan-sunderland",
+     "published_at": "2026-12-10T01:58:00+00:00",
+     "observed_at": "2026-12-10T04:56:04.381271+00:00",
+     "odds": 1.82,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/pavel-novoselov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/10-12-2026-milan-sunderland",
+     "published_at": "2026-12-10T03:25:00+00:00",
+     "observed_at": "2026-12-10T03:34:02.972737+00:00",
+     "odds": 1.83,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/viktor-kirov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/10-12-2026-milan-sunderland",
+     "published_at": "2026-12-10T03:28:00+00:00",
+     "observed_at": "2026-12-10T03:34:02.972737+00:00",
+     "odds": 1.83,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/demid-b",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/10-12-2026-milan-sunderland",
+     "published_at": "2026-12-10T04:13:00+00:00",
+     "observed_at": "2026-12-10T04:16:03.359770+00:00",
+     "odds": 1.83,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/dmitriy-arshaulov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/10-12-2026-milan-sunderland",
+     "published_at": "2026-12-10T04:29:00+00:00",
+     "observed_at": "2026-12-10T04:36:04.263953+00:00",
+     "odds": 1.83,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/dmitry-fedotov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/10-12-2026-milan-sunderland",
+     "published_at": "2026-12-10T04:32:00+00:00",
+     "observed_at": "2026-12-10T04:36:04.263953+00:00",
+     "odds": 1.83,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/mikhail-litvinov-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/10-12-2026-milan-sunderland",
+     "published_at": "2026-12-10T04:50:00+00:00",
+     "observed_at": "2026-12-10T04:56:04.381271+00:00",
+     "odds": 1.83,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/moneyball-mlb",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/10-12-2026-milan-sunderland",
+     "published_at": "2026-12-10T05:36:00+00:00",
+     "observed_at": "2026-12-10T05:38:04.682983+00:00",
+     "odds": 1.83,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/ostap-metelev",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/10-12-2026-milan-sunderland",
+     "published_at": "2026-12-10T05:54:00+00:00",
+     "observed_at": "2026-12-10T06:00:04.699657+00:00",
+     "odds": 1.83,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/igor-batalov-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/10-12-2026-milan-sunderland",
+     "published_at": "2026-12-10T05:57:00+00:00",
+     "observed_at": "2026-12-10T06:00:04.699657+00:00",
+     "odds": 1.83,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/trezvyi-master",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/10-12-2026-milan-sunderland",
+     "published_at": "2026-12-10T09:29:00+00:00",
+     "observed_at": "2026-12-10T09:35:22.835102+00:00",
+     "odds": 1.91,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/kotov-mark",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/10-12-2026-milan-sunderland",
+     "published_at": "2026-12-10T09:30:00+00:00",
+     "observed_at": "2026-12-10T09:35:22.835102+00:00",
+     "odds": 1.91,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/sergey-poroshin",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/10-12-2026-milan-sunderland",
+     "published_at": "2026-12-10T10:11:00+00:00",
+     "observed_at": "2026-12-10T10:18:04.100367+00:00",
+     "odds": 1.91,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/kyle-hudlin",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/10-12-2026-milan-sunderland",
+     "published_at": "2026-12-10T10:12:00+00:00",
+     "observed_at": "2026-12-10T10:18:04.100367+00:00",
+     "odds": 1.91,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/igor-kovalcuk-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/10-12-2026-milan-sunderland",
+     "published_at": "2026-12-10T10:33:00+00:00",
+     "observed_at": "2026-12-10T10:38:04.308969+00:00",
+     "odds": 1.91,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/dima-siriaev",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/10-12-2026-milan-sunderland",
+     "published_at": "2026-12-10T11:16:00+00:00",
+     "observed_at": "2026-12-10T11:20:25.934526+00:00",
+     "odds": 1.91,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/superman-vanda",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/10-12-2026-milan-sunderland",
+     "published_at": "2026-12-10T11:35:00+00:00",
+     "observed_at": "2026-12-10T11:40:43.615098+00:00",
+     "odds": 1.91,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/nphne-aa-aa-k76xc42n",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/10-12-2026-milan-sunderland",
+     "published_at": "2026-12-10T11:55:00+00:00",
+     "observed_at": "2026-12-10T12:02:43.882314+00:00",
+     "odds": 1.91,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/mark-kotov-2",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/10-12-2026-milan-sunderland",
+     "published_at": "2026-12-10T12:43:00+00:00",
+     "observed_at": "2026-12-10T12:46:43.487941+00:00",
+     "odds": 1.91,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/stepan-toporkov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/10-12-2026-milan-sunderland",
+     "published_at": "2026-12-10T12:45:00+00:00",
+     "observed_at": "2026-12-10T12:46:43.487941+00:00",
+     "odds": 1.91,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/yura-oleinikov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/10-12-2026-milan-sunderland",
+     "published_at": "2026-12-10T13:06:00+00:00",
+     "observed_at": "2026-12-10T13:08:43.671994+00:00",
+     "odds": 1.91,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/alexander-ageev",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/10-12-2026-milan-sunderland",
+     "published_at": "2026-12-10T13:44:00+00:00",
+     "observed_at": "2026-12-10T13:50:43.410258+00:00",
+     "odds": 1.91,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/sergey-stepanov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/10-12-2026-milan-sunderland",
+     "published_at": "2026-12-10T14:05:00+00:00",
+     "observed_at": "2026-12-10T14:11:33.783370+00:00",
+     "odds": 1.91,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/vladimir-tyumenev-2",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/10-12-2026-milan-sunderland",
+     "published_at": "2026-12-10T14:25:00+00:00",
+     "observed_at": "2026-12-10T14:31:34.081404+00:00",
+     "odds": 1.91,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/roma-gladskix",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/10-12-2026-milan-sunderland",
+     "published_at": "2026-12-10T14:29:00+00:00",
+     "observed_at": "2026-12-10T14:31:34.081404+00:00",
+     "odds": 1.91,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/oleg-zakharevskiy",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/10-12-2026-milan-sunderland",
+     "published_at": "2026-12-10T14:47:00+00:00",
+     "observed_at": "2026-12-10T14:51:34.675120+00:00",
+     "odds": 1.91,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/sergei-picuzkin",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/10-12-2026-milan-sunderland",
+     "published_at": "2026-12-10T15:51:00+00:00",
+     "observed_at": "2026-12-10T15:53:35.171577+00:00",
+     "odds": 1.91,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/dmitriy-borodin-2",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/10-12-2026-milan-sunderland",
+     "published_at": "2026-12-10T17:14:00+00:00",
+     "observed_at": "2026-12-10T17:19:35.376592+00:00",
+     "odds": 1.91,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/evgenii-kr",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/10-12-2026-milan-sunderland",
+     "published_at": "2026-12-10T17:34:00+00:00",
+     "observed_at": "2026-12-10T17:39:35.622086+00:00",
+     "odds": 1.91,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/tvorets-bet",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/10-12-2026-milan-sunderland",
+     "published_at": "2026-12-10T17:35:00+00:00",
+     "observed_at": "2026-12-10T17:39:35.622086+00:00",
+     "odds": 1.91,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/real-madrid-cf-real-madrid-cf",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/10-12-2026-milan-sunderland",
+     "published_at": "2026-12-10T18:22:00+00:00",
+     "observed_at": "2026-12-10T18:23:35.717576+00:00",
+     "odds": 1.91,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/egor-nosov-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/10-12-2026-milan-sunderland",
+     "published_at": "2026-12-10T18:34:00+00:00",
+     "observed_at": "2026-12-10T18:43:35.750991+00:00",
+     "odds": 1.91,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/kirill-spartakov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/10-12-2026-milan-sunderland",
+     "published_at": "2026-12-10T18:35:00+00:00",
+     "observed_at": "2026-12-10T18:43:35.750991+00:00",
+     "odds": 1.91,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/dmitrii-562",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/10-12-2026-milan-sunderland",
+     "published_at": "2026-12-10T18:36:00+00:00",
+     "observed_at": "2026-12-10T18:43:35.750991+00:00",
+     "odds": 1.91,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/aleksandr-tkachenko-14",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/10-12-2026-milan-sunderland",
+     "published_at": "2026-12-10T18:55:00+00:00",
+     "observed_at": "2026-12-10T19:03:43.857325+00:00",
+     "odds": 1.99,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/andrei-ostroumov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/10-12-2026-milan-sunderland",
+     "published_at": "2026-12-10T18:56:00+00:00",
+     "observed_at": "2026-12-10T19:03:43.857325+00:00",
+     "odds": 1.99,
+     "price_kind": "author_recorded"
+    }
+   ]
+  },
+  "bold": {},
+  "value": null,
+  "odds_src": "DraftKings",
+  "model_w": 0.0,
+  "learned_n": 1801,
+  "stavka_signal": {
+   "status": "baseline_better",
+   "weight": 0.0,
+   "authors": 52,
+   "votes": {
+    "H": 41.208371093470106,
+    "D": 1.9852024228626126,
+    "A": 0.9303474692864886,
+    "O25": 6.117578426101901,
+    "U25": 1.957560492654337
+   },
+   "source": "https://stavka.tv",
+   "snapshot": "UEL|401915493"
+  },
+  "research": {
+   "articles": [
+    {
+     "id": "c9ad117c65790fa12f5eab88",
+     "kind": "context",
+     "provider": "vseprosport",
+     "source": "https://www.vseprosport.ru/news/2026/12/09/milan-sanderlend-stavka-ivana-kornijchuka-10-dekabrja-2026-goda",
+     "sport": "football",
+     "div": "UEL",
+     "event_id": "401915493",
+     "kickoff": "2026-12-10T20:00:00+00:00",
+     "published_at": "2026-12-09T08:40:58+00:00",
+     "observed_at": "2026-12-09T14:26:30.689486+00:00",
+     "tables": []
+    },
+    {
+     "id": "fe4ac48c10da264cf4bcc935",
+     "kind": "context",
+     "provider": "livesport",
+     "source": "https://www.livesport.ru/tips/football/2026/12/10/milan-sunderland/",
+     "sport": "football",
+     "div": "UEL",
+     "event_id": "401915493",
+     "kickoff": "2026-12-10T20:00:00+00:00",
+     "published_at": "2026-12-09T10:00:00+00:00",
+     "observed_at": "2026-12-09T14:56:22.528473+00:00",
+     "tables": [
+      [
+       [
+        "",
+        "Букмекер",
+        "1",
+        "x",
+        "2",
+        "Новым игрокам",
+        ""
+       ],
+       [
+        "",
+        "",
+        "1.75",
+        "3.90",
+        "4.60",
+        "Фрибет",
+        "15 000 ₽"
+       ],
+       [
+        "",
+        "",
+        "1.84",
+        "3.63",
+        "3.97",
+        "Фрибет",
+        "30 000 ₽"
+       ],
+       [
+        "",
+        "",
+        "1.84",
+        "3.60",
+        "4.00",
+        "Фрибет всем",
+        "10 000 ₽"
+       ]
+      ]
+     ]
+    },
+    {
+     "id": "3b4e849a5d0c4c0d45da7c3c",
+     "kind": "context",
+     "provider": "rb",
+     "source": "https://bookmaker-ratings.ru/tips/milan-sanderlend-prognoz-i-stavka-na-san-siro-budet-tesno/",
+     "sport": "football",
+     "div": "UEL",
+     "event_id": "401915493",
+     "kickoff": "2026-12-10T20:00:00+00:00",
+     "published_at": "2026-12-09T19:24:22+00:00",
+     "observed_at": "2026-12-10T14:13:55.830461+00:00",
+     "tables": []
+    }
+   ],
+   "dossier": {
+    "observed_at": "2026-12-10T19:39:09.375291+00:00",
+    "kickoff": "2026-12-10T20:00:00+00:00",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/summary?event=401915493",
+    "status": "available",
+    "facts": {
+     "last5": {
+      "103": [
+       {
+        "res": "W",
+        "gf": 2,
+        "ga": 1,
+        "opp": "Genoa",
+        "home": false,
+        "date": "2026-11-08"
+       },
+       {
+        "res": "W",
+        "gf": 5,
+        "ga": 1,
+        "opp": "Frosinone",
+        "home": true,
+        "date": "2026-11-22"
+       },
+       {
+        "res": "W",
+        "gf": 4,
+        "ga": 2,
+        "opp": "Olympiacos",
+        "home": false,
+        "date": "2026-11-26"
+       },
+       {
+        "res": "W",
+        "gf": 1,
+        "ga": 0,
+        "opp": "Cagliari",
+        "home": false,
+        "date": "2026-11-30"
+       },
+       {
+        "res": "W",
+        "gf": 1,
+        "ga": 0,
+        "opp": "Parma",
+        "home": true,
+        "date": "2026-12-06"
+       }
+      ],
+      "366": [
+       {
+        "res": "D",
+        "gf": 0,
+        "ga": 0,
+        "opp": "Aston Villa",
+        "home": false,
+        "date": "2026-11-21"
+       },
+       {
+        "res": "D",
+        "gf": 1,
+        "ga": 1,
+        "opp": "Jagiellonia Bialystok",
+        "home": true,
+        "date": "2026-11-26"
+       },
+       {
+        "res": "L",
+        "gf": 0,
+        "ga": 2,
+        "opp": "Tottenham Hotspur",
+        "home": true,
+        "date": "2026-11-29"
+       },
+       {
+        "res": "L",
+        "gf": 1,
+        "ga": 2,
+        "opp": "Liverpool",
+        "home": false,
+        "date": "2026-12-02"
+       },
+       {
+        "res": "W",
+        "gf": 1,
+        "ga": 0,
+        "opp": "Newcastle United",
+        "home": false,
+        "date": "2026-12-06"
+       }
+      ]
+     },
+     "lineups": {
+      "103": {
+       "formation": "3-4-2-1",
+       "starters": [
+        "Davide Bartesaghi",
+        "Koni De Winter",
+        "Filippo Terracciano",
+        "Yunus Musah",
+        "Omari Hutchinson",
+        "Ardon Jashari",
+        "Mike Maignan",
+        "Strahinja Pavlovic",
+        "Gonçalo Ramos",
+        "Francesco Camarda",
+        "Alphadjo Cissè"
+       ]
+      },
+      "366": {
+       "formation": "4-2-3-1",
+       "starters": [
+        "Robin Roefs",
+        "Thomas Meunier",
+        "Kevin Danso",
+        "Dayann Methalie",
+        "Luke O'Nien",
+        "Malick Fofana",
+        "Noah Sadiki",
+        "Jules Ahoka",
+        "Nilson Angulo",
+        "Chemsdine Talbi",
+        "Wilson Isidor"
+       ]
+      }
+     },
+     "leaders": {
+      "103": [
+       [
+        "Goals",
+        "Alphadjo Cissè",
+        "Matches: 5, Goals: 4"
+       ],
+       [
+        "Assists",
+        "Omari Hutchinson",
+        "Matches: 5, Assists: 3"
+       ],
+       [
+        "Total Shots",
+        "Alphadjo Cissè",
+        "11"
+       ]
+      ],
+      "366": [
+       [
+        "Goals",
+        "Tymur Tutierov",
+        "Matches: 3, Goals: 2"
+       ],
+       [
+        "Assists",
+        "Nilson Angulo",
+        "Matches: 5, Assists: 1"
+       ],
+       [
+        "Total Shots",
+        "Malick Fofana",
+        "11"
+       ]
+      ]
+     },
+     "venue": "San Siro",
+     "city": "Milano"
+    }
+   }
+  },
+  "msg_id": 11903,
+  "btn": 2
  },
  "401915488": {
   "status": "waiting_data",
   "kickoff": "2026-12-10T23:00:00+03:00",
   "sport": "football",
   "div": "UEL",
-  "reason": "no_qualified_real_market",
-  "retry_at": 1796932133.531353
+  "reason": "edge_below_minimum",
+  "retry_at": 1796932848.559601
  },
  "401915492": {
-  "status": "waiting_data",
-  "kickoff": "2026-12-10T23:00:00+03:00",
-  "sport": "football",
+  "id": "401915492",
   "div": "UEL",
-  "reason": "edge_below_minimum",
-  "retry_at": 1796932133.531353
+  "slug": "uefa.europa",
+  "kickoff": "2026-12-10T23:00:00+03:00",
+  "state": "pre",
+  "completed": false,
+  "status": "reviewed",
+  "detail": "Scheduled",
+  "home": {
+   "id": "131",
+   "name": "Bayer Leverkusen",
+   "short": "Leverkusen",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
+   "color": "DA0308",
+   "alt": "f9fbfc",
+   "form": "DLWWW",
+   "score": "0",
+   "ru": "Байер"
+  },
+  "away": {
+   "id": "1895",
+   "name": "Besiktas",
+   "short": "Besiktas",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1895.png",
+   "color": "ffffff",
+   "alt": "1a1a1a",
+   "form": "WDWWW",
+   "score": "0",
+   "ru": "Бешикташ"
+  },
+  "odds": {
+   "H": 1.385,
+   "D": 5.5,
+   "A": 7.0,
+   "line": 3.5,
+   "over": 1.8,
+   "under": 2.0,
+   "spread_h": [
+    -1.5,
+    1.909
+   ],
+   "spread_a": [
+    1.5,
+    1.8
+   ]
+  },
+  "venue": "BayArena",
+  "clock": "0'",
+  "goals": [],
+  "open": {
+   "O35": 0.5264
+  },
+  "top": false,
+  "lam": [
+   2.654896257092775,
+   1.1448059217246453
+  ],
+  "probs": {
+   "H": 0.689711694057325,
+   "D": 0.17417510815995937,
+   "A": 0.13611319778271574,
+   "1X": 0.8638868022172844,
+   "12": 0.8258248918400404,
+   "X2": 0.31028830594267515,
+   "BTTS_Y": 0.6392222066819889,
+   "BTTS_N": 0.3607777933180109,
+   "O15": 0.8980253913424795,
+   "U15": 0.10197460865752028,
+   "O25": 0.7310272673289081,
+   "U25": 0.2689727326710919,
+   "O35": 0.5264050138817888,
+   "U35": 0.4735949861182111,
+   "H_O05": 0.9296865645702165,
+   "H_O15": 0.7430116880243505,
+   "A_O05": 0.6817143034585748,
+   "A_O15": 0.31733895325769784,
+   "H-1.5": 0.48616931268555386,
+   "A+1.5": 0.5138306873144463,
+   "A-1.5": 0.05143973879229228,
+   "H+1.5": 0.9485602612077078,
+   "H-2.5": 0.29003193305106395,
+   "A-2.5": 0.014970307335786392,
+   "H+2.5": 0.9850296926642137,
+   "A+2.5": 0.7099680669489359,
+   "O45": 0.33202910831740184,
+   "U45": 0.6679708916825983,
+   "H_O25": 0.4952104725069127,
+   "A_O25": 0.10876942393747002,
+   "H&O15": 0.6357373288303478,
+   "A&O15": 0.1159342930053702,
+   "H&BTTS": 0.39924733616909736,
+   "A&BTTS": 0.09362110100613003,
+   "1X&U35": 0.39421986548891275,
+   "X2&U35": 0.18065776067880973,
+   "BTTS&O25": 0.565760905285675,
+   "HT_H": 0.5207768052274996,
+   "HT_D": 0.32838278864334985,
+   "HT_A": 0.15084040612915003,
+   "HT_O05": 0.8102034137907462,
+   "HT_U05": 0.18979658620925385,
+   "HT_O15": 0.5187187636638075,
+   "HT_U15": 0.481281236336192
+  },
+  "scores": [
+   [
+    "2:1",
+    0.09029265468436948
+   ],
+   [
+    "3:1",
+    0.07990587698816763
+   ],
+   [
+    "2:0",
+    0.07887158248477957
+   ]
+  ],
+  "main": {
+   "key": "O35",
+   "label": "ТБ 3.5",
+   "p": 0.5264,
+   "odds": 1.8,
+   "est": false,
+   "stake": 0.5,
+   "strategy": "external_trial",
+   "selection_mode": "external_fallback",
+   "trial_expires_at": null,
+   "probability_origin": "baseline_model",
+   "model_edge": -0.05247,
+   "source_count": 10,
+   "source_refs": [
+    {
+     "author": "expert:роман петренко",
+     "provider": "livesport",
+     "source": "https://www.livesport.ru/tips/football/2026/12/10/bayleverkusen-besiktas/",
+     "published_at": "2026-12-09T10:00:00+00:00",
+     "observed_at": "2026-12-09T15:28:20.349951+00:00",
+     "odds": 2.0,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/andrey-malko-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/10-12-2026-bayer-leverkusen-besiktas-istanbul",
+     "published_at": "2026-12-09T18:10:00+00:00",
+     "observed_at": "2026-12-09T18:10:54.593504+00:00",
+     "odds": 2.01,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/mikhaylo-pastukh",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/10-12-2026-bayer-leverkusen-besiktas-istanbul",
+     "published_at": "2026-12-09T18:50:00+00:00",
+     "observed_at": "2026-12-09T18:52:53.979647+00:00",
+     "odds": 2.01,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/aleksandr-pronikov-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/10-12-2026-bayer-leverkusen-besiktas-istanbul",
+     "published_at": "2026-12-10T05:34:00+00:00",
+     "observed_at": "2026-12-10T05:38:04.682983+00:00",
+     "odds": 1.99,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/nik-nik-23",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/10-12-2026-bayer-leverkusen-besiktas-istanbul",
+     "published_at": "2026-12-10T08:33:00+00:00",
+     "observed_at": "2026-12-10T08:35:22.021799+00:00",
+     "odds": 1.91,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/andrei-cepelev-2",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/10-12-2026-bayer-leverkusen-besiktas-istanbul",
+     "published_at": "2026-12-10T08:33:00+00:00",
+     "observed_at": "2026-12-10T08:35:22.021799+00:00",
+     "odds": 1.91,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/lucky-roger",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/10-12-2026-bayer-leverkusen-besiktas-istanbul",
+     "published_at": "2026-12-10T11:13:00+00:00",
+     "observed_at": "2026-12-10T11:20:25.934526+00:00",
+     "odds": 1.88,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/vasil-almashii",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/10-12-2026-bayer-leverkusen-besiktas-istanbul",
+     "published_at": "2026-12-10T12:43:00+00:00",
+     "observed_at": "2026-12-10T12:46:43.487941+00:00",
+     "odds": 1.88,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/d0cent-petrovich",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/10-12-2026-bayer-leverkusen-besiktas-istanbul",
+     "published_at": "2026-12-10T17:55:00+00:00",
+     "observed_at": "2026-12-10T18:01:35.695208+00:00",
+     "odds": 1.87,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/dmitrii-solovev-40",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/10-12-2026-bayer-leverkusen-besiktas-istanbul",
+     "published_at": "2026-12-10T18:18:00+00:00",
+     "observed_at": "2026-12-10T18:23:35.717576+00:00",
+     "odds": 1.87,
+     "price_kind": "author_recorded"
+    }
+   ]
+  },
+  "bold": {},
+  "value": null,
+  "odds_src": "DraftKings",
+  "model_w": 0.0,
+  "learned_n": 1801,
+  "stavka_signal": {
+   "status": "baseline_better",
+   "weight": 0.0,
+   "authors": 7,
+   "votes": {
+    "H": 5.139687281544317,
+    "A": 1.91531395658384
+   },
+   "source": "https://stavka.tv",
+   "snapshot": "UEL|401915492"
+  },
+  "research": {
+   "articles": [
+    {
+     "id": "28052fcccc804e4da083aa3a",
+     "kind": "context",
+     "provider": "livesport",
+     "source": "https://www.livesport.ru/tips/football/2026/12/10/bayleverkusen-besiktas/",
+     "sport": "football",
+     "div": "UEL",
+     "event_id": "401915492",
+     "kickoff": "2026-12-10T20:00:00+00:00",
+     "published_at": "2026-12-09T10:00:00+00:00",
+     "observed_at": "2026-12-09T15:28:20.349951+00:00",
+     "tables": [
+      [
+       [
+        "",
+        "Букмекер",
+        "1",
+        "x",
+        "2",
+        "Новым игрокам",
+        ""
+       ],
+       [
+        "",
+        "",
+        "1.50",
+        "4.90",
+        "5.80",
+        "Фрибет",
+        "15 000 ₽"
+       ],
+       [
+        "",
+        "",
+        "1.55",
+        "4.51",
+        "4.98",
+        "Фрибет",
+        "30 000 ₽"
+       ],
+       [
+        "",
+        "",
+        "1.55",
+        "4.50",
+        "5.00",
+        "Фрибет всем",
+        "10 000 ₽"
+       ]
+      ]
+     ]
+    }
+   ],
+   "dossier": {
+    "observed_at": "2026-12-10T19:39:09.435321+00:00",
+    "kickoff": "2026-12-10T20:00:00+00:00",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/summary?event=401915492",
+    "status": "available",
+    "facts": {
+     "table": {
+      "349": {
+       "rank": "1",
+       "gp": "5",
+       "w": "5",
+       "d": "0",
+       "l": "0",
+       "gd": "+10",
+       "pts": "15",
+       "of": 36,
+       "raw": {
+        "GP": "5",
+        "L": "0",
+        "GD": "+10",
+        "P": "15",
+        "D": "0",
+        "W": "5",
+        "R": "1",
+        "Total": "5-0-0"
+       },
+       "group": "UEFA Europa League Standings"
+      },
+      "111": {
+       "rank": "2",
+       "gp": "5",
+       "w": "4",
+       "d": "1",
+       "l": "0",
+       "gd": "+10",
+       "pts": "13",
+       "of": 36,
+       "raw": {
+        "GP": "5",
+        "L": "0",
+        "GD": "+10",
+        "P": "13",
+        "D": "1",
+        "W": "4",
+        "R": "2",
+        "Total": "4-1-0"
+       },
+       "group": "UEFA Europa League Standings"
+      },
+      "622": {
+       "rank": "3",
+       "gp": "5",
+       "w": "4",
+       "d": "1",
+       "l": "0",
+       "gd": "+8",
+       "pts": "13",
+       "of": 36,
+       "raw": {
+        "GP": "5",
+        "L": "0",
+        "GD": "+8",
+        "P": "13",
+        "D": "1",
+        "W": "4",
+        "R": "3",
+        "Total": "4-1-0"
+       },
+       "group": "UEFA Europa League Standings"
+      },
+      "131": {
+       "rank": "4",
+       "gp": "5",
+       "w": "4",
+       "d": "0",
+       "l": "1",
+       "gd": "+9",
+       "pts": "12",
+       "of": 36,
+       "raw": {
+        "GP": "5",
+        "L": "1",
+        "GD": "+9",
+        "P": "12",
+        "D": "0",
+        "W": "4",
+        "R": "4",
+        "Total": "4-0-1"
+       },
+       "group": "UEFA Europa League Standings"
+      },
+      "1929": {
+       "rank": "5",
+       "gp": "5",
+       "w": "4",
+       "d": "0",
+       "l": "1",
+       "gd": "+6",
+       "pts": "12",
+       "of": 36,
+       "raw": {
+        "GP": "5",
+        "L": "1",
+        "GD": "+6",
+        "P": "12",
+        "D": "0",
+        "W": "4",
+        "R": "5",
+        "Total": "4-0-1"
+       },
+       "group": "UEFA Europa League Standings"
+      },
+      "5807": {
+       "rank": "6",
+       "gp": "5",
+       "w": "3",
+       "d": "2",
+       "l": "0",
+       "gd": "+8",
+       "pts": "11",
+       "of": 36,
+       "raw": {
+        "GP": "5",
+        "L": "0",
+        "GD": "+8",
+        "P": "11",
+        "D": "2",
+        "W": "3",
+        "R": "6",
+        "Total": "3-2-0"
+       },
+       "group": "UEFA Europa League Standings"
+      },
+      "1895": {
+       "rank": "7",
+       "gp": "5",
+       "w": "3",
+       "d": "1",
+       "l": "1",
+       "gd": "+4",
+       "pts": "10",
+       "of": 36,
+       "raw": {
+        "GP": "5",
+        "L": "1",
+        "GD": "+4",
+        "P": "10",
+        "D": "1",
+        "W": "3",
+        "R": "7",
+        "Total": "3-1-1"
+       },
+       "group": "UEFA Europa League Standings"
+      },
+      "147": {
+       "rank": "8",
+       "gp": "5",
+       "w": "3",
+       "d": "1",
+       "l": "1",
+       "gd": "+1",
+       "pts": "10",
+       "of": 36,
+       "raw": {
+        "GP": "5",
+        "L": "1",
+        "GD": "+1",
+        "P": "10",
+        "D": "1",
+        "W": "3",
+        "R": "8",
+        "Total": "3-1-1"
+       },
+       "group": "UEFA Europa League Standings"
+      },
+      "435": {
+       "rank": "9",
+       "gp": "5",
+       "w": "3",
+       "d": "1",
+       "l": "1",
+       "gd": "+1",
+       "pts": "10",
+       "of": 36,
+       "raw": {
+        "GP": "5",
+        "L": "1",
+        "GD": "+1",
+        "P": "10",
+        "D": "1",
+        "W": "3",
+        "R": "9",
+        "Total": "3-1-1"
+       },
+       "group": "UEFA Europa League Standings"
+      },
+      "140": {
+       "rank": "10",
+       "gp": "5",
+       "w": "3",
+       "d": "0",
+       "l": "2",
+       "gd": "+5",
+       "pts": "9",
+       "of": 36,
+       "raw": {
+        "GP": "5",
+        "L": "2",
+        "GD": "+5",
+        "P": "9",
+        "D": "0",
+        "W": "3",
+        "R": "10",
+        "Total": "3-0-2"
+       },
+       "group": "UEFA Europa League Standings"
+      },
+      "441": {
+       "rank": "11",
+       "gp": "5",
+       "w": "3",
+       "d": "0",
+       "l": "2",
+       "gd": "+5",
+       "pts": "9",
+       "of": 36,
+       "raw": {
+        "GP": "5",
+        "L": "2",
+        "GD": "+5",
+        "P": "9",
+        "D": "0",
+        "W": "3",
+        "R": "11",
+        "Total": "3-0-2"
+       },
+       "group": "UEFA Europa League Standings"
+      },
+      "384": {
+       "rank": "12",
+       "gp": "5",
+       "w": "2",
+       "d": "2",
+       "l": "1",
+       "gd": "+4",
+       "pts": "8",
+       "of": 36,
+       "raw": {
+        "GP": "5",
+        "L": "1",
+        "GD": "+4",
+        "P": "8",
+        "D": "2",
+        "W": "2",
+        "R": "12",
+        "Total": "2-2-1"
+       },
+       "group": "UEFA Europa League Standings"
+      },
+      "366": {
+       "rank": "13",
+       "gp": "5",
+       "w": "2",
+       "d": "2",
+       "l": "1",
+       "gd": "0",
+       "pts": "8",
+       "of": 36,
+       "raw": {
+        "GP": "5",
+        "L": "1",
+        "GD": "0",
+        "P": "8",
+        "D": "2",
+        "W": "2",
+        "R": "13",
+        "Total": "2-2-1"
+       },
+       "group": "UEFA Europa League Standings"
+      },
+      "167": {
+       "rank": "14",
+       "gp": "5",
+       "w": "2",
+       "d": "2",
+       "l": "1",
+       "gd": "-1",
+       "pts": "8",
+       "of": 36,
+       "raw": {
+        "GP": "5",
+        "L": "1",
+        "GD": "-1",
+        "P": "8",
+        "D": "2",
+        "W": "2",
+        "R": "14",
+        "Total": "2-2-1"
+       },
+       "group": "UEFA Europa League Standings"
+      },
+      "7911": {
+       "rank": "15",
+       "gp": "5",
+       "w": "2",
+       "d": "1",
+       "l": "2",
+       "gd": "+2",
+       "pts": "7",
+       "of": 36,
+       "raw": {
+        "GP": "5",
+        "L": "2",
+        "GD": "+2",
+        "P": "7",
+        "D": "1",
+        "W": "2",
+        "R": "15",
+        "Total": "2-1-2"
+       },
+       "group": "UEFA Europa League Standings"
+      },
+      "490": {
+       "rank": "16",
+       "gp": "5",
+       "w": "2",
+       "d": "1",
+       "l": "2",
+       "gd": "0",
+       "pts": "7",
+       "of": 36,
+       "raw": {
+        "GP": "5",
+        "L": "2",
+        "GD": "0",
+        "P": "7",
+        "D": "1",
+        "W": "2",
+        "R": "16",
+        "Total": "2-1-2"
+       },
+       "group": "UEFA Europa League Standings"
+      },
+      "597": {
+       "rank": "17",
+       "gp": "5",
+       "w": "2",
+       "d": "1",
+       "l": "2",
+       "gd": "-1",
+       "pts": "7",
+       "of": 36,
+       "raw": {
+        "GP": "5",
+        "L": "2",
+        "GD": "-1",
+        "P": "7",
+        "D": "1",
+        "W": "2",
+        "R": "17",
+        "Total": "2-1-2"
+       },
+       "group": "UEFA Europa League Standings"
+      },
+      "2790": {
+       "rank": "18",
+       "gp": "5",
+       "w": "2",
+       "d": "1",
+       "l": "2",
+       "gd": "-3",
+       "pts": "7",
+       "of": 36,
+       "raw": {
+        "GP": "5",
+        "L": "2",
+        "GD": "-3",
+        "P": "7",
+        "D": "1",
+        "W": "2",
+        "R": "18",
+        "Total": "2-1-2"
+       },
+       "group": "UEFA Europa League Standings"
+      },
+      "11706": {
+       "rank": "19",
+       "gp": "5",
+       "w": "2",
+       "d": "0",
+       "l": "3",
+       "gd": "0",
+       "pts": "6",
+       "of": 36,
+       "raw": {
+        "GP": "5",
+        "L": "3",
+        "GD": "0",
+        "P": "6",
+        "D": "0",
+        "W": "2",
+        "R": "19",
+        "Total": "2-0-3"
+       },
+       "group": "UEFA Europa League Standings"
+      },
+      "103": {
+       "rank": "20",
+       "gp": "5",
+       "w": "2",
+       "d": "0",
+       "l": "3",
+       "gd": "-1",
+       "pts": "6",
+       "of": 36,
+       "raw": {
+        "GP": "5",
+        "L": "3",
+        "GD": "-1",
+        "P": "6",
+        "D": "0",
+        "W": "2",
+        "R": "20",
+        "Total": "2-0-3"
+       },
+       "group": "UEFA Europa League Standings"
+      },
+      "1010": {
+       "rank": "21",
+       "gp": "5",
+       "w": "2",
+       "d": "0",
+       "l": "3",
+       "gd": "-1",
+       "pts": "6",
+       "of": 36,
+       "raw": {
+        "GP": "5",
+        "L": "3",
+        "GD": "-1",
+        "P": "6",
+        "D": "0",
+        "W": "2",
+        "R": "21",
+        "Total": "2-0-3"
+       },
+       "group": "UEFA Europa League Standings"
+      },
+      "169": {
+       "rank": "22",
+       "gp": "5",
+       "w": "1",
+       "d": "3",
+       "l": "1",
+       "gd": "-1",
+       "pts": "6",
+       "of": 36,
+       "raw": {
+        "GP": "5",
+        "L": "1",
+        "GD": "-1",
+        "P": "6",
+        "D": "3",
+        "W": "1",
+        "R": "22",
+        "Total": "1-3-1"
+       },
+       "group": "UEFA Europa League Standings"
+      },
+      "21615": {
+       "rank": "23",
+       "gp": "5",
+       "w": "2",
+       "d": "0",
+       "l": "3",
+       "gd": "-3",
+       "pts": "6",
+       "of": 36,
+       "raw": {
+        "GP": "5",
+        "L": "3",
+        "GD": "-3",
+        "P": "6",
+        "D": "0",
+        "W": "2",
+        "R": "23",
+        "Total": "2-0-3"
+       },
+       "group": "UEFA Europa League Standings"
+      },
+      "176": {
+       "rank": "24",
+       "gp": "5",
+       "w": "2",
+       "d": "0",
+       "l": "3",
+       "gd": "-3",
+       "pts": "6",
+       "of": 36,
+       "raw": {
+        "GP": "5",
+        "L": "3",
+        "GD": "-3",
+        "P": "6",
+        "D": "0",
+        "W": "2",
+        "R": "24",
+        "Total": "2-0-3"
+       },
+       "group": "UEFA Europa League Standings"
+      },
+      "256": {
+       "rank": "25",
+       "gp": "5",
+       "w": "2",
+       "d": "0",
+       "l": "3",
+       "gd": "-4",
+       "pts": "6",
+       "of": 36,
+       "raw": {
+        "GP": "5",
+        "L": "3",
+        "GD": "-4",
+        "P": "6",
+        "D": "0",
+        "W": "2",
+        "R": "25",
+        "Total": "2-0-3"
+       },
+       "group": "UEFA Europa League Standings"
+      },
+      "617": {
+       "rank": "26",
+       "gp": "5",
+       "w": "2",
+       "d": "0",
+       "l": "3",
+       "gd": "-4",
+       "pts": "6",
+       "of": 36,
+       "raw": {
+        "GP": "5",
+        "L": "3",
+        "GD": "-4",
+        "P": "6",
+        "D": "0",
+        "W": "2",
+        "R": "26",
+        "Total": "2-0-3"
+       },
+       "group": "UEFA Europa League Standings"
+      },
+      "89": {
+       "rank": "27",
+       "gp": "5",
+       "w": "1",
+       "d": "2",
+       "l": "2",
+       "gd": "+4",
+       "pts": "5",
+       "of": 36,
+       "raw": {
+        "GP": "5",
+        "L": "2",
+        "GD": "+4",
+        "P": "5",
+        "D": "2",
+        "W": "1",
+        "R": "27",
+        "Total": "1-2-2"
+       },
+       "group": "UEFA Europa League Standings"
+      },
+      "3362": {
+       "rank": "28",
+       "gp": "5",
+       "w": "1",
+       "d": "2",
+       "l": "2",
+       "gd": "-4",
+       "pts": "5",
+       "of": 36,
+       "raw": {
+        "GP": "5",
+        "L": "2",
+        "GD": "-4",
+        "P": "5",
+        "D": "2",
+        "W": "1",
+        "R": "28",
+        "Total": "1-2-2"
+       },
+       "group": "UEFA Europa League Standings"
+      },
+      "433": {
+       "rank": "29",
+       "gp": "5",
+       "w": "1",
+       "d": "1",
+       "l": "3",
+       "gd": "-2",
+       "pts": "4",
+       "of": 36,
+       "raw": {
+        "GP": "5",
+        "L": "3",
+        "GD": "-2",
+        "P": "4",
+        "D": "1",
+        "W": "1",
+        "R": "29",
+        "Total": "1-1-3"
+       },
+       "group": "UEFA Europa League Standings"
+      },
+      "11505": {
+       "rank": "30",
+       "gp": "5",
+       "w": "1",
+       "d": "1",
+       "l": "3",
+       "gd": "-3",
+       "pts": "4",
+       "of": 36,
+       "raw": {
+        "GP": "5",
+        "L": "3",
+        "GD": "-3",
+        "P": "4",
+        "D": "1",
+        "W": "1",
+        "R": "30",
+        "Total": "1-1-3"
+       },
+       "group": "UEFA Europa League Standings"
+      },
+      "3746": {
+       "rank": "31",
+       "gp": "5",
+       "w": "1",
+       "d": "1",
+       "l": "3",
+       "gd": "-5",
+       "pts": "4",
+       "of": 36,
+       "raw": {
+        "GP": "5",
+        "L": "3",
+        "GD": "-5",
+        "P": "4",
+        "D": "1",
+        "W": "1",
+        "R": "31",
+        "Total": "1-1-3"
+       },
+       "group": "UEFA Europa League Standings"
+      },
+      "85": {
+       "rank": "32",
+       "gp": "5",
+       "w": "1",
+       "d": "0",
+       "l": "4",
+       "gd": "-3",
+       "pts": "3",
+       "of": 36,
+       "raw": {
+        "GP": "5",
+        "L": "4",
+        "GD": "-3",
+        "P": "3",
+        "D": "0",
+        "W": "1",
+        "R": "32",
+        "Total": "1-0-4"
+       },
+       "group": "UEFA Europa League Standings"
+      },
+      "987": {
+       "rank": "33",
+       "gp": "5",
+       "w": "0",
+       "d": "2",
+       "l": "3",
+       "gd": "-8",
+       "pts": "2",
+       "of": 36,
+       "raw": {
+        "GP": "5",
+        "L": "3",
+        "GD": "-8",
+        "P": "2",
+        "D": "2",
+        "W": "0",
+        "R": "33",
+        "Total": "0-2-3"
+       },
+       "group": "UEFA Europa League Standings"
+      },
+      "2990": {
+       "rank": "34",
+       "gp": "5",
+       "w": "0",
+       "d": "2",
+       "l": "3",
+       "gd": "-10",
+       "pts": "2",
+       "of": 36,
+       "raw": {
+        "GP": "5",
+        "L": "3",
+        "GD": "-10",
+        "P": "2",
+        "D": "2",
+        "W": "0",
+        "R": "34",
+        "Total": "0-2-3"
+       },
+       "group": "UEFA Europa League Standings"
+      },
+      "13083": {
+       "rank": "35",
+       "gp": "5",
+       "w": "0",
+       "d": "1",
+       "l": "4",
+       "gd": "-8",
+       "pts": "1",
+       "of": 36,
+       "raw": {
+        "GP": "5",
+        "L": "4",
+        "GD": "-8",
+        "P": "1",
+        "D": "1",
+        "W": "0",
+        "R": "35",
+        "Total": "0-1-4"
+       },
+       "group": "UEFA Europa League Standings"
+      },
+      "20024": {
+       "rank": "36",
+       "gp": "5",
+       "w": "0",
+       "d": "0",
+       "l": "5",
+       "gd": "-12",
+       "pts": "0",
+       "of": 36,
+       "raw": {
+        "GP": "5",
+        "L": "5",
+        "GD": "-12",
+        "P": "0",
+        "D": "0",
+        "W": "0",
+        "R": "36",
+        "Total": "0-0-5"
+       },
+       "group": "UEFA Europa League Standings"
+      }
+     },
+     "last5": {
+      "131": [
+       {
+        "res": "W",
+        "gf": 4,
+        "ga": 0,
+        "opp": "SC Paderborn 07",
+        "home": true,
+        "date": "2026-11-21"
+       },
+       {
+        "res": "W",
+        "gf": 2,
+        "ga": 0,
+        "opp": "Dinamo Zagreb",
+        "home": false,
+        "date": "2026-11-26"
+       },
+       {
+        "res": "W",
+        "gf": 2,
+        "ga": 1,
+        "opp": "Borussia Dortmund",
+        "home": false,
+        "date": "2026-11-29"
+       },
+       {
+        "res": "L",
+        "gf": 4,
+        "ga": 5,
+        "opp": "RB Leipzig",
+        "home": true,
+        "date": "2026-12-02"
+       },
+       {
+        "res": "W",
+        "gf": 3,
+        "ga": 1,
+        "opp": "Borussia Mönchengladbach",
+        "home": true,
+        "date": "2026-12-05"
+       }
+      ],
+      "1895": [
+       {
+        "res": "W",
+        "gf": 3,
+        "ga": 0,
+        "opp": "Genclerbirligi",
+        "home": true,
+        "date": "2026-11-08"
+       },
+       {
+        "res": "W",
+        "gf": 4,
+        "ga": 2,
+        "opp": "Konyaspor",
+        "home": false,
+        "date": "2026-11-22"
+       },
+       {
+        "res": "W",
+        "gf": 2,
+        "ga": 1,
+        "opp": "Hapoel Be'er",
+        "home": true,
+        "date": "2026-11-26"
+       },
+       {
+        "res": "D",
+        "gf": 1,
+        "ga": 1,
+        "opp": "Galatasaray",
+        "home": true,
+        "date": "2026-11-30"
+       },
+       {
+        "res": "W",
+        "gf": 6,
+        "ga": 2,
+        "opp": "Samsunspor",
+        "home": true,
+        "date": "2026-12-06"
+       }
+      ]
+     },
+     "h2h": [
+      {
+       "date": "2006-12-14",
+       "home_id": "131",
+       "hs": "2",
+       "as": "1"
+      }
+     ],
+     "lineups": {
+      "131": {
+       "formation": "4-2-3-1",
+       "starters": [
+        "Mark Flekken",
+        "Loïc Badé",
+        "Edmond Tapsoba",
+        "Guela Doué",
+        "Facundo Medina",
+        "Ezequiel Fernández",
+        "Afonso Moreira",
+        "Nathan Tella",
+        "Aleix García",
+        "Ibrahim Maza",
+        "Patrik Schick"
+       ]
+      },
+      "1895": {
+       "formation": "4-3-3",
+       "starters": [
+        "Alexander Nübel",
+        "Ridvan Yilmaz",
+        "Emir Han Topcu",
+        "Taylan Bulut",
+        "Tiago Djaló",
+        "Salih Özcan",
+        "Fabio Miretti",
+        "Orkun Kökçü",
+        "Oh Hyeon-Gyu",
+        "Ernest Poku",
+        "Leandro Trossard"
+       ]
+      }
+     },
+     "leaders": {
+      "131": [
+       [
+        "Goals",
+        "Patrik Schick",
+        "Matches: 5, Goals: 2"
+       ],
+       [
+        "Assists",
+        "Aleix García",
+        "Matches: 5, Assists: 1"
+       ],
+       [
+        "Total Shots",
+        "Aleix García",
+        "11"
+       ]
+      ],
+      "1895": [
+       [
+        "Goals",
+        "Junior Olaitan",
+        "Matches: 5, Goals: 3"
+       ],
+       [
+        "Assists",
+        "Junior Olaitan",
+        "Matches: 5, Assists: 3"
+       ],
+       [
+        "Total Shots",
+        "Junior Olaitan",
+        "12"
+       ]
+      ]
+     },
+     "venue": "BayArena",
+     "city": "Leverkusen"
+    }
+   }
+  },
+  "msg_id": 11905,
+  "btn": 2
  },
  "401915491": {
-  "status": "waiting_data",
-  "kickoff": "2026-12-10T23:00:00+03:00",
-  "sport": "football",
+  "id": "401915491",
   "div": "UEL",
-  "reason": "no_qualified_real_market",
-  "retry_at": 1796932133.531353
+  "slug": "uefa.europa",
+  "kickoff": "2026-12-10T23:00:00+03:00",
+  "state": "pre",
+  "completed": false,
+  "status": "reviewed",
+  "detail": "Scheduled",
+  "home": {
+   "id": "1929",
+   "name": "Benfica",
+   "short": "Benfica",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png",
+   "color": "ca281d",
+   "alt": "1a1a1a",
+   "form": "WWLWW",
+   "score": "0",
+   "ru": "Бенфика"
+  },
+  "away": {
+   "id": "1010",
+   "name": "OFI Crete",
+   "short": "OFI Crete",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1010.png",
+   "color": "FFFFFF",
+   "alt": "000000",
+   "form": "WWLLD",
+   "score": "0",
+   "ru": "ОФИ"
+  },
+  "odds": {
+   "H": 1.071,
+   "D": 14.0,
+   "A": 29.0,
+   "line": 4.5,
+   "over": 2.25,
+   "under": 1.645,
+   "spread_h": [
+    -3.5,
+    2.15
+   ],
+   "spread_a": [
+    3.5,
+    1.625
+   ]
+  },
+  "venue": "Estádio da Luz",
+  "clock": "0'",
+  "goals": [],
+  "open": {
+   "O45": 0.4229
+  },
+  "top": false,
+  "lam": [
+   3.647504216417375,
+   0.6221422183038988
+  ],
+  "probs": {
+   "H": 0.8986906239214083,
+   "D": 0.07416186600530612,
+   "A": 0.027147510073285933,
+   "1X": 0.9728524899267144,
+   "12": 0.9258381339946943,
+   "X2": 0.10130937607859206,
+   "BTTS_Y": 0.45366310694528833,
+   "BTTS_N": 0.5463368930547116,
+   "O15": 0.928733737641586,
+   "U15": 0.07126626235841409,
+   "O25": 0.798523082833693,
+   "U25": 0.20147691716630695,
+   "O35": 0.616824142191681,
+   "U35": 0.38317585780831886,
+   "H_O05": 0.9739071907772016,
+   "H_O15": 0.8787335591188693,
+   "A_O05": 0.46320672332560725,
+   "A_O15": 0.12924496340478211,
+   "H-1.5": 0.7656004662636272,
+   "A+1.5": 0.23439953373637304,
+   "A-1.5": 0.006555821225325172,
+   "H+1.5": 0.9934441787746751,
+   "H-2.5": 0.578628035499883,
+   "A-2.5": 0.001116241883748876,
+   "H+2.5": 0.9988837581162513,
+   "A+2.5": 0.4213719645001172,
+   "O45": 0.42287658366548136,
+   "U45": 0.5771234163345186,
+   "H_O25": 0.7051604477361088,
+   "A_O25": 0.025359108331874027,
+   "H&O15": 0.8501448066126642,
+   "A&O15": 0.020976257866095603,
+   "H&BTTS": 0.37844654008949513,
+   "A&BTTS": 0.01760389369296703,
+   "1X&U35": 0.3638445961620804,
+   "X2&U35": 0.07020755629752501,
+   "BTTS&O25": 0.4193360051364815,
+   "HT_H": 0.7143226662822274,
+   "HT_D": 0.23259039583860683,
+   "HT_A": 0.05308693787916616,
+   "HT_O05": 0.8482069323312952,
+   "HT_U05": 0.1517930676687049,
+   "HT_O15": 0.57766679969487,
+   "HT_U15": 0.42233320030513016
+  },
+  "scores": [
+   [
+    "3:0",
+    0.11328282324800842
+   ],
+   [
+    "4:0",
+    0.10329989386119372
+   ],
+   [
+    "2:0",
+    0.09317287920172132
+   ]
+  ],
+  "main": {
+   "key": "O45",
+   "label": "ТБ 4.5",
+   "p": 0.4229,
+   "odds": 2.25,
+   "est": false,
+   "stake": 0.5,
+   "strategy": "external_trial",
+   "selection_mode": "external_fallback",
+   "trial_expires_at": null,
+   "probability_origin": "baseline_model",
+   "model_edge": -0.04853,
+   "source_count": 3,
+   "source_refs": [
+    {
+     "author": "expert:роман петренко",
+     "provider": "livesport",
+     "source": "https://www.livesport.ru/tips/football/2026/12/10/benfica-ofi-crete/",
+     "published_at": "2026-12-09T10:00:00+00:00",
+     "observed_at": "2026-12-09T15:28:19.560648+00:00",
+     "odds": 2.5,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/aleksandr-maksimov-17",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/10-12-2026-benfica-lisbon-ofi",
+     "published_at": "2026-12-10T13:45:00+00:00",
+     "observed_at": "2026-12-10T13:50:43.410258+00:00",
+     "odds": 2.3,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/luciferik",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/10-12-2026-benfica-lisbon-ofi",
+     "published_at": "2026-12-10T13:45:00+00:00",
+     "observed_at": "2026-12-10T13:50:43.410258+00:00",
+     "odds": 2.3,
+     "price_kind": "author_recorded"
+    }
+   ]
+  },
+  "bold": {},
+  "value": null,
+  "odds_src": "DraftKings",
+  "model_w": 0.0,
+  "learned_n": 1801,
+  "stavka_signal": {
+   "status": "insufficient_opinions",
+   "weight": 0.0
+  },
+  "research": {
+   "articles": [
+    {
+     "id": "4e50dedeed292bad4877288b",
+     "kind": "context",
+     "provider": "livesport",
+     "source": "https://www.livesport.ru/tips/football/2026/12/10/benfica-ofi-crete/",
+     "sport": "football",
+     "div": "UEL",
+     "event_id": "401915491",
+     "kickoff": "2026-12-10T20:00:00+00:00",
+     "published_at": "2026-12-09T10:00:00+00:00",
+     "observed_at": "2026-12-09T15:28:19.560648+00:00",
+     "tables": [
+      [
+       [
+        "",
+        "Букмекер",
+        "1",
+        "x",
+        "2",
+        "Новым игрокам",
+        ""
+       ],
+       [
+        "",
+        "",
+        "1.14",
+        "9.00",
+        "17.00",
+        "Фрибет",
+        "15 000 ₽"
+       ]
+      ]
+     ]
+    }
+   ],
+   "dossier": {
+    "observed_at": "2026-12-10T19:39:09.449248+00:00",
+    "kickoff": "2026-12-10T20:00:00+00:00",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/summary?event=401915491",
+    "status": "available",
+    "facts": {
+     "last5": {
+      "1929": [
+       {
+        "res": "W",
+        "gf": 3,
+        "ga": 2,
+        "opp": "Estrela",
+        "home": false,
+        "date": "2026-11-08"
+       },
+       {
+        "res": "W",
+        "gf": 3,
+        "ga": 1,
+        "opp": "Torreense",
+        "home": false,
+        "date": "2026-11-22"
+       },
+       {
+        "res": "L",
+        "gf": 0,
+        "ga": 4,
+        "opp": "Viktoria Plzen",
+        "home": false,
+        "date": "2026-11-26"
+       },
+       {
+        "res": "W",
+        "gf": 4,
+        "ga": 0,
+        "opp": "FC Famalicao",
+        "home": true,
+        "date": "2026-11-30"
+       },
+       {
+        "res": "W",
+        "gf": 4,
+        "ga": 0,
+        "opp": "C.D. Nacional",
+        "home": false,
+        "date": "2026-12-05"
+       }
+      ],
+      "1010": [
+       {
+        "res": "D",
+        "gf": 0,
+        "ga": 0,
+        "opp": "Atromitos",
+        "home": true,
+        "date": "2026-11-08"
+       },
+       {
+        "res": "L",
+        "gf": 0,
+        "ga": 2,
+        "opp": "Panathinaikos",
+        "home": false,
+        "date": "2026-11-22"
+       },
+       {
+        "res": "L",
+        "gf": 1,
+        "ga": 3,
+        "opp": "Anderlecht",
+        "home": true,
+        "date": "2026-11-26"
+       },
+       {
+        "res": "W",
+        "gf": 1,
+        "ga": 0,
+        "opp": "Levadiakos",
+        "home": true,
+        "date": "2026-11-29"
+       },
+       {
+        "res": "W",
+        "gf": 2,
+        "ga": 0,
+        "opp": "Iraklis",
+        "home": true,
+        "date": "2026-12-06"
+       }
+      ]
+     },
+     "lineups": {
+      "1929": {
+       "formation": "4-2-3-1",
+       "starters": [
+        "Anatoliy Trubin",
+        "Alexander Bah",
+        "Alessandro Circati",
+        "Tomás Araújo",
+        "Samuel Dahl",
+        "Fredrik Aursnes",
+        "Andreas Schjelderup",
+        "Gianluca Prestianni",
+        "João Palhinha",
+        "Claudio Echeverri",
+        "Vangelis Pavlidis"
+       ]
+      },
+      "1010": {
+       "formation": "3-4-2-1",
+       "starters": [
+        "Zisis Karachalios",
+        "Nicolaos Athanasiou",
+        "Thanasis Androutsos",
+        "Thiago Thomas Nuss",
+        "Taxiarchis Fountas",
+        "Konstantinos Kostoulas",
+        "Andreas Bouchalakis",
+        "Kresimir Krizmanic",
+        "Nikos Christogeorgos",
+        "Aitor Cantalapiedra",
+        "Christos Shelis"
+       ]
+      }
+     },
+     "leaders": {
+      "1929": [
+       [
+        "Goals",
+        "Jhon Durán",
+        "Matches: 4, Goals: 2"
+       ],
+       [
+        "Assists",
+        "Gianluca Prestianni",
+        "Matches: 4, Assists: 2"
+       ],
+       [
+        "Total Shots",
+        "Gianluca Prestianni",
+        "14"
+       ]
+      ],
+      "1010": [
+       [
+        "Goals",
+        "Taxiarchis Fountas",
+        "Matches: 5, Goals: 3"
+       ],
+       [
+        "Assists",
+        "Nicolaos Athanasiou",
+        "Matches: 5, Assists: 2"
+       ],
+       [
+        "Total Shots",
+        "Taxiarchis Fountas",
+        "8"
+       ]
+      ]
+     },
+     "venue": "Estádio da Luz",
+     "city": "Lisbon"
+    }
+   }
+  },
+  "msg_id": 11907,
+  "btn": 2
  },
  "401915486": {
   "status": "waiting_data",
@@ -18695,7 +21052,7 @@
   "sport": "football",
   "div": "UEL",
   "reason": "no_qualified_real_market",
-  "retry_at": 1796932133.531353
+  "retry_at": 1796932848.559601
  },
  "401915510": {
   "status": "waiting_data",
@@ -18703,7 +21060,7 @@
   "sport": "football",
   "div": "UEL",
   "reason": "edge_below_minimum",
-  "retry_at": 1796932133.531353
+  "retry_at": 1796932848.559601
  },
  "401915485": {
   "status": "waiting_data",
@@ -18711,7 +21068,7 @@
   "sport": "football",
   "div": "UEL",
   "reason": "no_qualified_real_market",
-  "retry_at": 1796932133.531353
+  "retry_at": 1796932848.559601
  },
  "401915489": {
   "status": "waiting_data",
@@ -18719,7 +21076,7 @@
   "sport": "football",
   "div": "UEL",
   "reason": "edge_below_minimum",
-  "retry_at": 1796932133.531353
+  "retry_at": 1796932848.559601
  },
  "401915490": {
   "status": "waiting_data",
@@ -18727,7 +21084,7 @@
   "sport": "football",
   "div": "UEL",
   "reason": "no_qualified_real_market",
-  "retry_at": 1796932133.531353
+  "retry_at": 1796932848.559601
  },
  "401915795": {
   "status": "waiting_data",
@@ -18735,7 +21092,7 @@
   "sport": "football",
   "div": "UECL",
   "reason": "no_qualified_real_market",
-  "retry_at": 1796932133.531353
+  "retry_at": 1796932848.559601
  },
  "401915732": {
   "status": "waiting_data",
@@ -18743,7 +21100,7 @@
   "sport": "football",
   "div": "UECL",
   "reason": "edge_below_minimum",
-  "retry_at": 1796932133.531353
+  "retry_at": 1796932848.559601
  },
  "401915629": {
   "status": "waiting_data",
@@ -18751,7 +21108,7 @@
   "sport": "football",
   "div": "UECL",
   "reason": "no_qualified_real_market",
-  "retry_at": 1796932133.531353
+  "retry_at": 1796932848.559601
  },
  "401915794": {
   "status": "waiting_data",
@@ -18759,7 +21116,7 @@
   "sport": "football",
   "div": "UECL",
   "reason": "no_qualified_real_market",
-  "retry_at": 1796932133.531353
+  "retry_at": 1796932848.559601
  },
  "401915792": {
   "status": "waiting_data",
@@ -18767,7 +21124,7 @@
   "sport": "football",
   "div": "UECL",
   "reason": "edge_below_minimum",
-  "retry_at": 1796932133.531353
+  "retry_at": 1796932848.559601
  },
  "401915793": {
   "status": "waiting_data",
@@ -18775,7 +21132,7 @@
   "sport": "football",
   "div": "UECL",
   "reason": "edge_below_minimum",
-  "retry_at": 1796932133.531353
+  "retry_at": 1796932848.559601
  },
  "401915628": {
   "status": "waiting_data",
@@ -18783,7 +21140,7 @@
   "sport": "football",
   "div": "UECL",
   "reason": "no_qualified_real_market",
-  "retry_at": 1796932133.531353
+  "retry_at": 1796932848.559601
  },
  "401915630": {
   "status": "waiting_data",
@@ -18791,6 +21148,6 @@
   "sport": "football",
   "div": "UECL",
   "reason": "no_qualified_real_market",
-  "retry_at": 1796932133.531353
+  "retry_at": 1796932848.559601
  }
 }
