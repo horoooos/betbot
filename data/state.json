@@ -1715,7 +1715,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-10T14:38:43.588250+03:00",
+ "news_next": "2026-12-10T14:40:43.670730+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3501,7 +3501,7 @@
   "external_sources": {
    "providers": {
     "legalbet": {
-     "at": "2026-12-10T11:08:26.044435+00:00",
+     "at": "2026-12-10T11:38:43.670730+00:00",
      "status": "ok",
      "discovered": 0,
      "pages": 0,
@@ -3512,29 +3512,29 @@
      "contexts": 0
     },
     "livesport": {
-     "at": "2026-12-10T11:08:26.044435+00:00",
+     "at": "2026-12-10T11:38:43.670730+00:00",
      "status": "ok",
      "discovered": 29,
      "pages": 6,
-     "opinions": 0,
-     "mapped": 0,
+     "opinions": 4,
+     "mapped": 2,
      "articles_available": 53,
-     "next_offset": 30,
-     "contexts": 5
+     "next_offset": 7,
+     "contexts": 4
     },
     "metaratings": {
-     "at": "2026-12-10T11:08:26.044435+00:00",
+     "at": "2026-12-10T11:38:43.670730+00:00",
      "status": "ok",
      "discovered": 10,
      "pages": 6,
      "opinions": 24,
      "mapped": 0,
      "articles_available": 28,
-     "next_offset": 14,
+     "next_offset": 10,
      "contexts": 6
     },
     "rb": {
-     "at": "2026-12-10T11:08:26.044435+00:00",
+     "at": "2026-12-10T11:38:43.670730+00:00",
      "status": "ok",
      "discovered": 2,
      "pages": 2,
@@ -3545,7 +3545,7 @@
      "contexts": 1
     },
     "vseprosport": {
-     "at": "2026-12-10T11:08:26.044435+00:00",
+     "at": "2026-12-10T11:38:43.670730+00:00",
      "status": "ok",
      "discovered": 6,
      "pages": 4,
@@ -3690,7 +3690,7 @@
   "quote_matches": 551
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-10T14:36:43.588250+03:00",
+  "last_poll": "2026-12-10T14:38:43.670730+03:00",
   "cursor": "738",
   "posts": [
    {
@@ -116700,18 +116700,18 @@
   "usage_day": "2026-12-10",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 95,
-    "tokens": 108110,
-    "rate_limited": 12
+    "requests": 99,
+    "tokens": 111920,
+    "rate_limited": 13
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 73,
-    "tokens": 113367,
-    "rate_limited": 3
+    "requests": 81,
+    "tokens": 124678,
+    "rate_limited": 4
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 3,
-    "tokens": 0,
+    "requests": 4,
+    "tokens": 775,
     "rate_limited": 3
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
@@ -116728,27 +116728,41 @@
   "last_ai_events": [
    {
     "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1463
+    "tokens": 1762
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 891
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 2286
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1935
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 200,
+    "tokens": 775
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/viveros-cska-ochen-bolshoy-klub-v-rossii-rad-prisoedinitsya-k-nemu-2484102/",
-    "at": "2026-12-08T22:34:20.470771+00:00",
-    "status": "semantic_duplicate",
-    "title": "Виверос: «ЦСКА — очень большой клуб в России. Рад присоединиться к нему»",
-    "message_id": 11601
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/viveros-pribyl-v-moskvu-dlya-zaversheniya-perehoda-v-cska-2484098/",
-    "at": "2026-12-08T22:34:37.556478+00:00",
-    "status": "editor_rejected",
-    "title": "Виверос прибыл в Москву для завершения перехода в ЦСКА",
-    "review_reason": "Параграф 3 содержит информацию о том, что Виверос присоединится к тренировочному процессу в начале января, о подготовке к первому чемпионатному туру и ожиданиях клуба, но в предоставленных источниках (S1.0‑S1.4) нет подтверждения этим утвержениям. Поэтому новость не может быть одобрена.",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/spain/news/konur-milan-lacio-i-komo-zainteresovany-v-priobretenii-vingera-betisa-antoni-2484077/",
     "at": "2026-12-08T22:42:18.851328+00:00",
@@ -117301,6 +117315,22 @@
     "at": "2026-12-10T11:37:17.957725+00:00",
     "status": "no_valid_draft",
     "title": "G2 Esports выбила Ninjas in Pyjamas из PGL Major Singapore 2026"
+   },
+   {
+    "id": "tseremoniya-otkrytiya-pgl-major-singapore-2026",
+    "at": "2026-12-10T11:39:45.437876+00:00",
+    "status": "editor_rejected",
+    "title": "Церемония открытия PGL Major Singapore 2026",
+    "review_reason": "Последний абзац содержит утверждения о комментариях организаторов и подготовке команд, которые не подтверждены предоставленными источниками.",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/grishin-lichka-neplohoy-variant-dlya-cska-2484639/",
+    "at": "2026-12-10T11:40:07.910327+00:00",
+    "status": "editor_rejected",
+    "title": "Гришин: «Личка — неплохой вариант для ЦСКА»",
+    "review_reason": "Параграф 4 содержит утверждения о необходимости стабильности и ясной тактики клуба, которые не подтверждены ни одним из предоставленных фрагментов доказательств.",
+    "scores": null
    }
   ],
   "deferred": {
@@ -117329,7 +117359,13 @@
    "0449c4fcda2ef3461a82": "2026-12-10T14:56:43.588250+03:00",
    "9d09ec5c6ceec97167a5": "2026-12-10T14:56:43.588250+03:00",
    "656c34fe04dbcc3258c0": "2026-12-10T14:56:43.588250+03:00",
-   "dc8a97fe7dcb222bf9e9": "2026-12-10T14:56:43.588250+03:00"
+   "dc8a97fe7dcb222bf9e9": "2026-12-10T14:56:43.588250+03:00",
+   "87cdf13d8ca593879b73": "2026-12-10T14:58:43.670730+03:00",
+   "d664f867b5cd208aaccb": "2026-12-10T14:58:43.670730+03:00",
+   "b9fe879a4d557fae4386": "2026-12-10T14:58:43.670730+03:00",
+   "69151bbd1788adf97124": "2026-12-10T14:58:43.670730+03:00",
+   "06a8669858645c857a9e": "2026-12-10T14:58:43.670730+03:00",
+   "3277ea7d24002c4436db": "2026-12-10T14:58:43.670730+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
