@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/champions-league/news/trener-liverpulya-iraola-o-porazhenii-ot-portu-my-prekrasno-igrali-80-minut-2484652/",
   "https://www.sport-express.ru/football/champions-league/news/arsenal-ostalsya-favoritom-ligi-chempionov-posle-porazheniya-ot-reala-prognoz-opta-posle-6-turov-obschego-etapa-2026-27-2484686/"
  ],
- "news_i": 3,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1714,7 +1714,7 @@
  "streak_day": {
   "2026-12-01": 2
  },
- "news_next": "2026-12-10T18:27:35.673026+03:00",
+ "news_next": "2026-12-10T18:31:35.231940+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3701,7 +3701,7 @@
   "quote_matches": 553
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-10T18:27:35.615349+03:00",
+  "last_poll": "2026-12-10T18:29:35.231940+03:00",
   "cursor": "743",
   "posts": [
    {
@@ -117267,13 +117267,13 @@
   "usage_day": "2026-12-10",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 156,
-    "tokens": 178377,
-    "rate_limited": 18
+    "requests": 163,
+    "tokens": 184824,
+    "rate_limited": 20
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 113,
-    "tokens": 180880,
+    "requests": 121,
+    "tokens": 193235,
     "rate_limited": 4
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -117297,33 +117297,45 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1563
+    "tokens": 1564
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 881
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1810
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1790
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 938
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1751
    }
   ],
   "checks": [
-   {
-    "id": "furia-i-fut-tochno-ne-vyigrayut-pgl-major-singapore-2026-vsemu-vinoi-proklyatiye",
-    "at": "2026-12-09T16:31:01.541018+00:00",
-    "status": "editor_rejected",
-    "title": "FURIA и FUT точно не выиграют PGL Major Singapore 2026 — всему виной проклятие 3:0",
-    "review_reason": "В тексте сделаны утверждения, которые не подтверждены предоставленными фрагментами. В частности, нет доказательств, что команды FURIA Esports и FUT Esports действительно прошли групповую стадию PGL Major Singapore 2026 без поражений (отсутствуют ссылки на такие данные). Кроме того, некоторые цифры и выводы в абзацах (например, «за пять турниров на новой версии шутера ни одна команда, прошедшая гру",
-    "scores": null
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/tashuev-dinamo-zasluzhivaet-pervoe-mesto-eto-chempionskaya-komanda-2484416/",
-    "at": "2026-12-09T16:34:49.472935+00:00",
-    "status": "published",
-    "title": "Ташуев: «Динамо» заслуживает первое место. Это чемпионская команда»",
-    "message_id": 11744
-   },
-   {
-    "id": "furia-i-fut-tochno-ne-vyigrayut-pgl-major-singapore-2026-vsemu-vinoi-proklyatiye",
-    "at": "2026-12-09T17:12:42.659768+00:00",
-    "status": "editor_rejected",
-    "title": "FURIA и FUT точно не выиграют PGL Major Singapore 2026 — всему виной проклятие 3:0",
-    "review_reason": "В тексте делаются конкретные утверждения о том, что команды FURIA Esports и FUT Esports прошли групповой этап PGL Major Singapore 2026 без единого поражения (параграф 0), а также о процентных шансах этих команд на победу, основанных на статистике прошлых мейджоров (параграфы 1‑3). В предоставленных источниках нет ни одного фрагмента, подтверждающего, что именно FURIA и FUT прошли групповой этап бе",
-    "scores": null
-   },
    {
     "id": "okolo-77-dogovornykh-matchei-v-kibersporte-prikhodit-sya-na-cs2-boss-322-mafii",
     "at": "2026-12-09T17:18:01.794153+00:00",
@@ -117872,6 +117884,24 @@
     "at": "2026-12-10T15:26:12.414265+00:00",
     "status": "no_valid_draft",
     "title": "Natus Vincere сыграют с G2 Esports в полуфинале PGL Major Singapore 2026 — FUT Esports покинула турнир"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/kobelev-dinamo-idet-po-chempionskomu-grafiku-no-esche-nichego-ne-resheno-2484654/",
+    "at": "2026-12-10T15:30:30.641904+00:00",
+    "status": "photo_unavailable",
+    "title": "Кобелев: «Динамо» идет по чемпионскому графику, но еще ничего не решено»"
+   },
+   {
+    "id": "donk-posle-porazheniya-mouz-ot-spirit-na-meidzhore-to-chto-kto-to-iz-nashei-pary",
+    "at": "2026-12-10T15:30:45.819333+00:00",
+    "status": "no_valid_draft",
+    "title": "Donk после поражения MOUZ от Spirit на мейджоре: «То, что кто-то из нашей пары вылетел в групповой стадии, — это немного грустно»"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/agent-konstantina-tyukavina-prokommentiroval-vozmozhnyy-uhod-napadayuschego-iz-dinamo-v-zimnee-transfernoe-okno-2484741/",
+    "at": "2026-12-10T15:31:10.859804+00:00",
+    "status": "photo_unavailable",
+    "title": "Агент Тюкавина — о будущем игрока: «Интерес всегда есть, но дергаться абы куда точно никто не будет»"
    }
   ],
   "deferred": {
@@ -117886,7 +117916,12 @@
    "cd59614b95da9d5d5c5a": "2026-12-10T18:45:35.673026+03:00",
    "5e6c9eb890edc65f0e53": "2026-12-10T18:45:35.673026+03:00",
    "bfd153172aa5857f024c": "2026-12-10T18:45:35.673026+03:00",
-   "818e3fdd10547f65219a": "2026-12-10T18:45:35.673026+03:00"
+   "818e3fdd10547f65219a": "2026-12-10T18:45:35.673026+03:00",
+   "1f6212d82ebb62863102": "2026-12-10T18:49:35.231940+03:00",
+   "6d54687b0c45ccfd0f14": "2026-12-10T18:49:35.231940+03:00",
+   "701eff1108d56397036e": "2026-12-10T18:39:35.231940+03:00",
+   "a926dcadacb16d1a771b": "2026-12-10T18:49:35.231940+03:00",
+   "c47e6c7cf2c39e7ce610": "2026-12-10T18:49:35.231940+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
