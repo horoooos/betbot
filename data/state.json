@@ -1722,7 +1722,7 @@
  "streak_day": {
   "2026-12-11": 1
  },
- "news_next": "2026-12-11T08:51:56.221450+03:00",
+ "news_next": "2026-12-11T08:59:56.439766+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3731,7 +3731,7 @@
   "quote_matches": 571
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-11T08:51:55.922203+03:00",
+  "last_poll": "2026-12-11T08:53:56.439766+03:00",
   "cursor": "755",
   "posts": [
    {
@@ -119727,74 +119727,41 @@
   "usage_day": "2026-12-11",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 29,
+    "requests": 30,
     "tokens": 31541,
-    "rate_limited": 7
+    "rate_limited": 8
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 27,
-    "tokens": 48614,
+    "requests": 33,
+    "tokens": 57261,
+    "rate_limited": 0
+   },
+   "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
+    "requests": 1,
+    "tokens": 0,
+    "rate_limited": 1
+   },
+   "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
+    "requests": 1,
+    "tokens": 3500,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
     "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1778
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 958
+    "tokens": 1825
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 2053
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 429
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 2004
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 959
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 2399
+    "tokens": 974
    }
   ],
   "checks": [
-   {
-    "id": "g2-esports-vybila-ninjas-in-pyjamas-iz-pgl-major-singapore-2026",
-    "at": "2026-12-10T11:37:17.957725+00:00",
-    "status": "no_valid_draft",
-    "title": "G2 Esports выбила Ninjas in Pyjamas из PGL Major Singapore 2026"
-   },
-   {
-    "id": "tseremoniya-otkrytiya-pgl-major-singapore-2026",
-    "at": "2026-12-10T11:39:45.437876+00:00",
-    "status": "editor_rejected",
-    "title": "Церемония открытия PGL Major Singapore 2026",
-    "review_reason": "Последний абзац содержит утверждения о комментариях организаторов и подготовке команд, которые не подтверждены предоставленными источниками.",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/grishin-lichka-neplohoy-variant-dlya-cska-2484639/",
     "at": "2026-12-10T11:40:07.910327+00:00",
@@ -120321,6 +120288,20 @@
     "title": "Аршавин — об обмене Дивеева и Гонду: «Сейчас это выглядит аферой века, Игорь — лидер «Зенита»»",
     "review_reason": "В абзаце 0 присутствует утверждение «со временем превратилась в настоящий скандал», которое не подтверждается ни одним из предоставленных фрагментов evidence. Кроме того, в абзаце 1 и 2 делаются выводы о «не было катастрофой с самого начала» и о том, что Дивеев «стал ключевым игроком обороны «Зенита» в осенней части сезона», которые также не имеют прямой поддержки в указанных фрагментах. Поскольку",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/arshavin-ob-udalenii-glushenkova-v-matche-s-baltikoy-maks-podvel-zenit-2484948/",
+    "at": "2026-12-11T05:55:22.914811+00:00",
+    "status": "editor_rejected",
+    "title": "Аршавин об удалении Глушенкова в матче с «Балтикой»: «Макс подвел «Зенит»",
+    "review_reason": "Paragraph 2 claims Arshavin noted that the coaching staff considers the dismissal a key factor, but the provided evidence only contains Arshavin's personal opinion (S1.3–S1.6) and does not mention the coaching staff's view.",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/arshavin-priznalsya-chto-emu-nravitsya-igra-spartaka-shli-by-pervymi-esli-by-barko-byl-v-poslednih-matchah-2484947/",
+    "at": "2026-12-11T05:55:40.011125+00:00",
+    "status": "copyeditor_unavailable",
+    "title": "Аршавин признался, что ему нравится игра «Спартака»: «Шли бы первыми, если бы Барко был в последних матчах»"
    }
   ],
   "deferred": {
@@ -120350,7 +120331,13 @@
    "ff6d931c069da2039c50": "2026-12-11T09:09:56.221450+03:00",
    "e648e18ccadb4a881a2a": "2026-12-11T09:09:56.221450+03:00",
    "90d0e19bae47d80e43a8": "2026-12-11T08:59:56.221450+03:00",
-   "b67daba65aeb76284f85": "2026-12-11T09:09:56.221450+03:00"
+   "b67daba65aeb76284f85": "2026-12-11T09:09:56.221450+03:00",
+   "235eb12deb53bd2fb532": "2026-12-11T09:13:56.439766+03:00",
+   "06a044c1a875a3dbdb78": "2026-12-11T09:13:56.439766+03:00",
+   "c7ad4a16d3c8f2863a45": "2026-12-11T09:13:56.439766+03:00",
+   "68fb917156ec66a84691": "2026-12-11T09:13:56.439766+03:00",
+   "f47f945570328551c429": "2026-12-11T09:13:56.439766+03:00",
+   "ae2a89ffaaad738acd94": "2026-12-11T09:03:56.439766+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
