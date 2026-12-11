@@ -1,4 +1,4 @@
-import json,sys,tempfile,unittest,subprocess
+import json,sys,tempfile,unittest,subprocess,os
 from pathlib import Path
 from unittest.mock import patch
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'tools'))
@@ -26,12 +26,14 @@ class RunnerHealthTests(unittest.TestCase):
     def test_real_private_checkout_compacts_without_losing_state(self):
         with tempfile.TemporaryDirectory() as td:
             base=Path(td);origin=base/'origin';repo=base/'repo'
-            def run(*args,cwd=base):return subprocess.check_output(['git',*args],cwd=cwd,stderr=subprocess.DEVNULL,text=True).strip()
+            env={k:v for k,v in os.environ.items() if not k.startswith('GIT_CONFIG')}
+            def run(*args,cwd=base):return subprocess.check_output(['git',*args],cwd=cwd,text=True,env=env).strip()
             run('init','--bare','--initial-branch=main',str(origin));run('clone',origin.as_uri(),str(repo))
             run('config','user.email','qa@example.test',cwd=repo);run('config','user.name','QA',cwd=repo)
             for i in range(3):
                 (repo/'state.txt').write_text(str(i));run('add','.',cwd=repo);run('commit','-m',str(i),cwd=repo)
             run('push','origin','main',cwd=repo)
-            self.assertEqual(health.compact(repo),'compacted')
+            with patch.object(health,'git',side_effect=lambda repo,*args:run(*args,cwd=repo)):
+                self.assertEqual(health.compact(repo),'compacted')
             self.assertEqual((repo/'state.txt').read_text(),'2')
             self.assertEqual(run('rev-list','--count','HEAD',cwd=repo),'1')
