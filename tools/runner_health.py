@@ -37,6 +37,7 @@ def maintain(repo=ROOT,do_compact=False):
     return report
 
 def heartbeat(phase,exit_code=None,repo=ROOT):
+    if phase=='running':recover_mirror(repo)
     path=repo/'docs/bot-health.json';path.parent.mkdir(parents=True,exist_ok=True)
     try:record=json.loads(path.read_text(encoding='utf-8'))
     except (OSError,ValueError):record={}
@@ -48,6 +49,19 @@ def heartbeat(phase,exit_code=None,repo=ROOT):
     else:record.update(completed_at=now,exit_code=exit_code)
     temp=path.with_suffix('.tmp');temp.write_text(json.dumps(record,ensure_ascii=False),encoding='utf-8');temp.replace(path)
     return record
+
+def recover_mirror(repo=ROOT):
+    """Apply an explicit, reviewed watermark once; never roll back newer delivery state."""
+    marker=repo/'data/runtime-recovery.json';statefile=repo/'data/state.json'
+    if not marker.exists() or not statefile.exists():return False
+    repair=json.loads(marker.read_text(encoding='utf-8'));state=json.loads(statefile.read_text(encoding='utf-8'))
+    if state.get('runtime_recovery')==repair.get('id'):return False
+    floor=repair.get('confirmed_mirror_source_id')
+    if not repair.get('id') or not isinstance(floor,int) or floor<=0:raise ValueError('Invalid reviewed recovery checkpoint')
+    state['dz_last']=max(int(state.get('dz_last') or 0),floor)
+    state['runtime_recovery']=repair['id']
+    temp=statefile.with_suffix('.tmp');temp.write_text(json.dumps(state,ensure_ascii=False),encoding='utf-8');temp.replace(statefile)
+    return True
 
 if __name__=='__main__':
     parser=argparse.ArgumentParser();parser.add_argument('mode',choices=['maintain','heartbeat'])

@@ -5,6 +5,15 @@ sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'tools'))
 import runner_health as health
 
 class RunnerHealthTests(unittest.TestCase):
+    def test_reviewed_mirror_checkpoint_is_applied_once_without_rolling_back_newer_state(self):
+        with tempfile.TemporaryDirectory() as td:
+            root=Path(td);(root/'data').mkdir()
+            (root/'data/runtime-recovery.json').write_text(json.dumps({'id':'repair','confirmed_mirror_source_id':12023}))
+            state=root/'data/state.json';state.write_text(json.dumps({'dz_last':12000,'forecast':{'preserved':True}}))
+            self.assertTrue(health.recover_mirror(root));self.assertFalse(health.recover_mirror(root))
+            record=json.loads(state.read_text());self.assertEqual(record['dz_last'],12023);self.assertTrue(record['forecast']['preserved'])
+            state.write_text(json.dumps({'dz_last':12050}))
+            health.recover_mirror(root);self.assertEqual(json.loads(state.read_text())['dz_last'],12050)
     def test_completed_and_failed_cycles_are_distinguished(self):
         with tempfile.TemporaryDirectory() as td:
             root=Path(td)
