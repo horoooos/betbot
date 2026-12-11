@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/arshavin-poshutil-o-reakcii-gazzaeva-na-sem-propuschennyh-myachey-cska-berezuckih-vymyl-by-i-vysushil-2484892/",
   "https://www.sport-express.ru/football/rfpl/news/arshavin-o-sudeystve-arbitry-prosto-ne-ponimayut-futbol-a-esk-poteryal-avtoritet-uzhe-davno-2484944/"
  ],
- "news_i": 3,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1722,7 +1722,7 @@
  "streak_day": {
   "2026-12-11": 1
  },
- "news_next": "2026-12-11T09:17:55.862287+03:00",
+ "news_next": "2026-12-11T09:19:56.898803+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3731,7 +3731,7 @@
   "quote_matches": 572
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-11T09:15:56.776139+03:00",
+  "last_poll": "2026-12-11T09:17:56.898803+03:00",
   "cursor": "755",
   "posts": [
    {
@@ -119730,23 +119730,23 @@
   "usage_day": "2026-12-11",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 39,
-    "tokens": 39751,
-    "rate_limited": 11
+    "requests": 43,
+    "tokens": 43952,
+    "rate_limited": 12
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 52,
-    "tokens": 86484,
-    "rate_limited": 2
-   },
-   "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 3,
-    "tokens": 0,
+    "requests": 62,
+    "tokens": 100640,
     "rate_limited": 3
    },
+   "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
+    "requests": 4,
+    "tokens": 0,
+    "rate_limited": 4
+   },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 3,
-    "tokens": 10761,
+    "requests": 4,
+    "tokens": 14598,
     "rate_limited": 0
    }
   },
@@ -119755,25 +119755,13 @@
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1833
+    "tokens": 1584
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1004
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 2370
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 2001
+    "tokens": 1060
    },
    {
     "provider": "GROQ_KEY",
@@ -119789,39 +119777,28 @@
     "provider": "OPENROUTER_KEY",
     "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 200,
-    "tokens": 2558
+    "tokens": 3837
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1627
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 770
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 2214
+    "tokens": 1792
    }
   ],
   "checks": [
-   {
-    "id": "tseremoniya-otkrytiya-pgl-major-singapore-2026",
-    "at": "2026-12-10T12:29:27.505125+00:00",
-    "status": "quantity_relation_mismatch",
-    "title": "Церемония открытия PGL Major Singapore 2026",
-    "review_reason": "",
-    "scores": null
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rus_d1/news/arbitr-lyubimov-priznalsya-v-poluchenii-500-tysyach-rubley-ot-averyanova-iskrenne-raskaivayus-2484693/",
-    "at": "2026-12-10T12:29:53.234206+00:00",
-    "status": "published",
-    "title": "Арбитр Любимов признался в получении 500 тысяч рублей от Аверьянова: «Искренне раскаиваюсь»",
-    "message_id": 11846
-   },
-   {
-    "id": "g2-esports-vybila-ninjas-in-pyjamas-iz-pgl-major-singapore-2026",
-    "at": "2026-12-10T13:03:21.611924+00:00",
-    "status": "body_too_thin",
-    "title": "G2 Esports выбила Ninjas in Pyjamas из PGL Major Singapore 2026",
-    "review_reason": "Материал слишком сухой: нужны минимум 3 разных содержательных абзаца и 550 знаков. Используй детали и контекст исходников без выдумок и повторов.",
-    "scores": null
-   },
    {
     "id": "tseremoniya-otkrytiya-pgl-major-singapore-2026",
     "at": "2026-12-10T13:05:48.336225+00:00",
@@ -120340,15 +120317,31 @@
     "title": "Аршавин — об обмене Дивеева и Гонду: «Сейчас это выглядит аферой века, Игорь — лидер «Зенита»»",
     "review_reason": "В последнем абзаце (index 4) делается утверждение о мнении экспертов, однако в предоставленных источниках нет ни одного фрагмента, подтверждающего наличие таких комментариев. Все остальные абзацы подтверждены соответствующими фрагментами, но отсутствие доказательств для одного из абзацев делает новость неполной.",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/arshavin-rasskazal-o-slozhnostyah-peregovorov-po-prodleniyu-kontrakta-adamova-mozhet-v-drugih-klubah-agentu-dayut-bolshe-2484953/",
+    "at": "2026-12-11T06:18:39.302764+00:00",
+    "status": "editor_rejected",
+    "title": "Аршавин рассказал о сложностях переговоров по продлению контракта Адамова: «Может, в других клубах агенту дают больше»",
+    "review_reason": "В тексте присутствуют утверждения, которые не подтверждены предоставленными фрагментами. Например, в абзаце 1 говорится, что Константин Зырянов сделал запрос «после своего назначения», однако в источниках нет упоминания о его назначении. Аналогично, в абзаце 2 упоминается «отношения с агентом в контексте истории с Данилом Круговым», но прямого подтверждения этой связи в представленных фрагментах н",
+    "scores": null
+   },
+   {
+    "id": "resident-evil-requiem-poluchit-echoes-of-spencer-dlc-s-krisom-redfildom",
+    "at": "2026-12-11T06:18:53.081053+00:00",
+    "status": "no_valid_draft",
+    "title": "Resident Evil Requiem получит Echoes of Spencer — DLC с Крисом Редфилдом"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/arshavin-ob-udalenii-glushenkova-v-matche-s-baltikoy-maks-podvel-zenit-2484948/",
+    "at": "2026-12-11T06:19:55.446076+00:00",
+    "status": "editor_rejected",
+    "title": "Аршавин об удалении Глушенкова в матче с «Балтикой»: «Макс подвел «Зенит»",
+    "review_reason": "Абзацы 1, 2 и 4 содержат утверждения, не подтверждённые источником: детали о творческом потенциале, ключевом звене, мнении тренерского штаба, счёте 0:0 (в источнике 1:1), а также прогноз о поиске альтернатив. Абзац 3 добавляет не подтверждённые детали о внутренних санкциях (штраф, ограничение тренировок). Только абзац 0 и частично абзац 3 опираются на доказательную базу.",
+    "scores": null
    }
   ],
   "deferred": {
-   "235eb12deb53bd2fb532": "2026-12-11T09:13:56.439766+03:00",
-   "06a044c1a875a3dbdb78": "2026-12-11T09:13:56.439766+03:00",
-   "c7ad4a16d3c8f2863a45": "2026-12-11T09:13:56.439766+03:00",
-   "68fb917156ec66a84691": "2026-12-11T09:13:56.439766+03:00",
-   "f47f945570328551c429": "2026-12-11T09:13:56.439766+03:00",
-   "90d0e19bae47d80e43a8": "2026-12-11T09:11:56.389901+03:00",
    "5760b56db0c07ea761a2": "2026-12-11T09:21:56.389901+03:00",
    "a9160f432ab75bbb1755": "2026-12-11T09:21:56.389901+03:00",
    "58171ef6a6832c6a4563": "2026-12-11T09:21:56.389901+03:00",
@@ -120369,7 +120362,10 @@
    "ff6d931c069da2039c50": "2026-12-11T09:31:55.862287+03:00",
    "e648e18ccadb4a881a2a": "2026-12-11T09:31:55.862287+03:00",
    "b67daba65aeb76284f85": "2026-12-11T09:31:55.862287+03:00",
-   "32f67b7b56e3c27eeff0": "2026-12-11T09:31:55.862287+03:00"
+   "32f67b7b56e3c27eeff0": "2026-12-11T09:31:55.862287+03:00",
+   "6c7e511ec32fba10e933": "2026-12-11T09:37:56.898803+03:00",
+   "90d0e19bae47d80e43a8": "2026-12-11T09:27:56.898803+03:00",
+   "f47f945570328551c429": "2026-12-11T09:37:56.898803+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
