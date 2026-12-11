@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/arshavin-poshutil-o-reakcii-gazzaeva-na-sem-propuschennyh-myachey-cska-berezuckih-vymyl-by-i-vysushil-2484892/",
   "https://www.sport-express.ru/football/rfpl/news/arshavin-o-sudeystve-arbitry-prosto-ne-ponimayut-futbol-a-esk-poteryal-avtoritet-uzhe-davno-2484944/"
  ],
- "news_i": 3,
+ "news_i": 5,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1722,7 +1722,7 @@
  "streak_day": {
   "2026-12-11": 1
  },
- "news_next": "2026-12-11T09:03:56.389901+03:00",
+ "news_next": "2026-12-11T09:07:56.371018+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3709,10 +3709,10 @@
    }
   },
   "source": {
-   "last_success": "2026-12-11T05:45:56.201559+00:00",
-   "parsed": 369,
-   "added": 61,
-   "discovered_matches": 32,
+   "last_success": "2026-12-11T06:05:56.371018+00:00",
+   "parsed": 376,
+   "added": 53,
+   "discovered_matches": 33,
    "pages": 20,
    "errors": [],
    "parsed_by_sport": {
@@ -3725,13 +3725,13 @@
    }
   },
   "error": null,
-  "tips": 42229,
+  "tips": 42263,
   "snapshots": 993,
-  "unmapped_markets": 62061,
-  "quote_matches": 571
+  "unmapped_markets": 62080,
+  "quote_matches": 572
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-11T09:03:56.347348+03:00",
+  "last_poll": "2026-12-11T09:05:56.371018+03:00",
   "cursor": "755",
   "posts": [
    {
@@ -119730,13 +119730,13 @@
   "usage_day": "2026-12-11",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 31,
-    "tokens": 32877,
-    "rate_limited": 8
+    "requests": 34,
+    "tokens": 35458,
+    "rate_limited": 9
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 33,
-    "tokens": 57261,
+    "requests": 37,
+    "tokens": 63986,
     "rate_limited": 0
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -119755,18 +119755,45 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1336
+    "tokens": 1630
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 951
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1991
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1759
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 920
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 2055
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/agent-tyukavina-kostya-dostoyno-provel-2026-god-stanovitsya-nastoyaschim-liderom-dinamo-2484637/",
-    "at": "2026-12-10T11:43:32.580255+00:00",
-    "status": "editor_rejected",
-    "title": "Агент Тюкавина: «Костя достойно провел 2026 год, становится настоящим лидером «Динамо»",
-    "review_reason": "В тексте есть противоречивые данные: в фрагменте S1.4 указано, что за первую часть сезона игрок уже забил 11 голов, тогда как в S1.9 говорится, что за весь сезон‑2026/27 он сыграл 21 матч и забил 10 голов. Эти факты не могут одновременно быть верными, поэтому новость не может быть подтверждена полностью.",
-    "scores": null
-   },
    {
     "id": "smozhet-li-fut-vybit-navi-v-chetvertfinale-pgl-major-singapore-2026",
     "at": "2026-12-10T11:51:53.213240+00:00",
@@ -120297,15 +120324,17 @@
     "at": "2026-12-11T06:03:01.254291+00:00",
     "status": "no_valid_draft",
     "title": "Resident Evil Requiem получит Echoes of Spencer — DLC с Крисом Редфилдом"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/arshavin-sobolev-monstr-napadeniya-zenita-bezuslovno-ves-god-provodit-na-vysokom-urovne-2484952/",
+    "at": "2026-12-11T06:06:48.094095+00:00",
+    "status": "unsupported_name",
+    "title": "Аршавин: «Соболев — монстр нападения «Зенита»? Безусловно. Весь год проводит на высоком уровне»",
+    "review_reason": "",
+    "scores": null
    }
   ],
   "deferred": {
-   "bb414b5640adc83a5c9a": "2026-12-11T09:03:56.667122+03:00",
-   "4569b706b968fc72ef28": "2026-12-11T09:03:56.667122+03:00",
-   "baa9eec8da9066ee5c8a": "2026-12-11T09:03:56.667122+03:00",
-   "b5443d90346a292667fd": "2026-12-11T09:03:56.667122+03:00",
-   "30169b7f7bc52d499371": "2026-12-11T09:03:56.667122+03:00",
-   "fe5cc8692dc6f2811b4c": "2026-12-11T09:03:56.667122+03:00",
    "f0f22caa8f16e4d8b4e1": "2026-12-11T09:07:56.044056+03:00",
    "c1d35de93fe35a33f2ac": "2026-12-11T09:07:56.044056+03:00",
    "6058c2438c023df33dfe": "2026-12-11T09:07:56.044056+03:00",
@@ -120320,13 +120349,18 @@
    "c7ad4a16d3c8f2863a45": "2026-12-11T09:13:56.439766+03:00",
    "68fb917156ec66a84691": "2026-12-11T09:13:56.439766+03:00",
    "f47f945570328551c429": "2026-12-11T09:13:56.439766+03:00",
-   "ae2a89ffaaad738acd94": "2026-12-11T09:03:56.439766+03:00",
    "90d0e19bae47d80e43a8": "2026-12-11T09:11:56.389901+03:00",
    "5760b56db0c07ea761a2": "2026-12-11T09:21:56.389901+03:00",
    "a9160f432ab75bbb1755": "2026-12-11T09:21:56.389901+03:00",
    "58171ef6a6832c6a4563": "2026-12-11T09:21:56.389901+03:00",
    "e6ce3faf3eb982d6ae69": "2026-12-11T09:21:56.389901+03:00",
-   "8961379d11b78da2646e": "2026-12-11T09:21:56.389901+03:00"
+   "8961379d11b78da2646e": "2026-12-11T09:21:56.389901+03:00",
+   "c88882c094e92642179f": "2026-12-11T09:25:56.371018+03:00",
+   "83bbf9d4c374c655da59": "2026-12-11T09:25:56.371018+03:00",
+   "15b7dcebdaf9dc017ab8": "2026-12-11T09:25:56.371018+03:00",
+   "6be245dc7201fb23ab13": "2026-12-11T09:25:56.371018+03:00",
+   "59a373e2a77dd53360b8": "2026-12-11T09:25:56.371018+03:00",
+   "7d445fdb51fd66ada53a": "2026-12-11T09:25:56.371018+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
