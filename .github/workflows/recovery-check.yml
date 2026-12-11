@@ -1,0 +1,39 @@
+name: Verify bot runner recovery
+on:
+  push:
+    branches: [codex/runner-recovery]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install --no-cache-dir -r requirements.txt PyYAML
+      - run: python -m unittest discover -s tests
+      - name: Validate loop shell and storage diagnostics
+        run: |
+          python - <<'PY'
+          import yaml,subprocess
+          value=yaml.safe_load(open('.github/workflows/daily.yml'))
+          script=next(v['run'] for v in value['jobs']['run']['steps'] if v.get('name')=='Bot loop')
+          subprocess.run(['bash','-n'],input=script,text=True,check=True)
+          PY
+          python tools/runner_health.py maintain
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --ignore-scripts && npx playwright install --with-deps chromium
+        working-directory: tools/browser-qa
+      - run: node tools/browser-qa/recovery.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: recovery-check
+          path: work/recovery-check
+          retention-days: 3
