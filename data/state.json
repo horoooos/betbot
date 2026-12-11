@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/arshavin-poshutil-o-reakcii-gazzaeva-na-sem-propuschennyh-myachey-cska-berezuckih-vymyl-by-i-vysushil-2484892/",
   "https://www.sport-express.ru/football/rfpl/news/arshavin-o-sudeystve-arbitry-prosto-ne-ponimayut-futbol-a-esk-poteryal-avtoritet-uzhe-davno-2484944/"
  ],
- "news_i": 5,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1722,7 +1722,7 @@
  "streak_day": {
   "2026-12-11": 1
  },
- "news_next": "2026-12-11T09:07:56.371018+03:00",
+ "news_next": "2026-12-11T09:09:56.557552+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3731,7 +3731,7 @@
   "quote_matches": 572
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-11T09:05:56.371018+03:00",
+  "last_poll": "2026-12-11T09:07:56.557552+03:00",
   "cursor": "755",
   "posts": [
    {
@@ -119730,45 +119730,27 @@
   "usage_day": "2026-12-11",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 34,
+    "requests": 35,
     "tokens": 35458,
-    "rate_limited": 9
+    "rate_limited": 10
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 37,
-    "tokens": 63986,
-    "rate_limited": 0
-   },
-   "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 1,
-    "tokens": 0,
+    "requests": 43,
+    "tokens": 72265,
     "rate_limited": 1
    },
+   "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
+    "requests": 2,
+    "tokens": 0,
+    "rate_limited": 2
+   },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 1,
-    "tokens": 3500,
+    "requests": 2,
+    "tokens": 8203,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1630
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 951
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1991
-   },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
@@ -119778,29 +119760,50 @@
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1759
+    "tokens": 1901
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 920
+    "tokens": 1040
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 2055
+    "tokens": 2342
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1998
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 998
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 200,
+    "tokens": 4703
    }
   ],
   "checks": [
-   {
-    "id": "smozhet-li-fut-vybit-navi-v-chetvertfinale-pgl-major-singapore-2026",
-    "at": "2026-12-10T11:51:53.213240+00:00",
-    "status": "published",
-    "title": "Сможет ли FUT выбить NAVI в четвертьфинале PGL Major Singapore 2026?",
-    "message_id": 11844
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/kobelev-dinamo-idet-po-chempionskomu-grafiku-no-esche-nichego-ne-resheno-2484654/",
     "at": "2026-12-10T12:25:31.250509+00:00",
@@ -120332,15 +120335,17 @@
     "title": "Аршавин: «Соболев — монстр нападения «Зенита»? Безусловно. Весь год проводит на высоком уровне»",
     "review_reason": "",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/arshavin-o-vozmozhnom-boe-mostovogo-i-sluckogo-nadeyus-etogo-ne-budet-vse-zashlo-slishkom-daleko-2484950/",
+    "at": "2026-12-11T06:09:25.058573+00:00",
+    "status": "editor_rejected",
+    "title": "Аршавин — о возможном бое Мостового и Слуцкого: «Надеюсь, этого не будет, все зашло слишком далеко»",
+    "review_reason": "Не все утверждения в тексте подтверждены предоставленными фрагментами. В частности, в абзаце 2 говорится, что Аршавин считает Слуцкого незаинтересованным в конфликте, однако в источниках нет прямого подтверждения этой позиции. Поэтому новость не может быть одобрена.",
+    "scores": null
    }
   ],
   "deferred": {
-   "f0f22caa8f16e4d8b4e1": "2026-12-11T09:07:56.044056+03:00",
-   "c1d35de93fe35a33f2ac": "2026-12-11T09:07:56.044056+03:00",
-   "6058c2438c023df33dfe": "2026-12-11T09:07:56.044056+03:00",
-   "f60d155b2b5214ee1106": "2026-12-11T09:07:56.044056+03:00",
-   "4454a0fec83aa478c7e1": "2026-12-11T09:07:56.044056+03:00",
-   "32f67b7b56e3c27eeff0": "2026-12-11T09:07:56.044056+03:00",
    "ff6d931c069da2039c50": "2026-12-11T09:09:56.221450+03:00",
    "e648e18ccadb4a881a2a": "2026-12-11T09:09:56.221450+03:00",
    "b67daba65aeb76284f85": "2026-12-11T09:09:56.221450+03:00",
@@ -120360,7 +120365,13 @@
    "15b7dcebdaf9dc017ab8": "2026-12-11T09:25:56.371018+03:00",
    "6be245dc7201fb23ab13": "2026-12-11T09:25:56.371018+03:00",
    "59a373e2a77dd53360b8": "2026-12-11T09:25:56.371018+03:00",
-   "7d445fdb51fd66ada53a": "2026-12-11T09:25:56.371018+03:00"
+   "7d445fdb51fd66ada53a": "2026-12-11T09:25:56.371018+03:00",
+   "889e1b2bd7db70fb2649": "2026-12-11T09:27:56.557552+03:00",
+   "f0f22caa8f16e4d8b4e1": "2026-12-11T09:27:56.557552+03:00",
+   "c1d35de93fe35a33f2ac": "2026-12-11T09:27:56.557552+03:00",
+   "6058c2438c023df33dfe": "2026-12-11T09:27:56.557552+03:00",
+   "f60d155b2b5214ee1106": "2026-12-11T09:27:56.557552+03:00",
+   "4454a0fec83aa478c7e1": "2026-12-11T09:27:56.557552+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
