@@ -508,7 +508,7 @@
   "razrabotchiki-cs2-postavili-molodoy-v-shapku-profilya-v-x-posle-pobedy-furia-nad",
   "https://www.sport-express.ru/football/rfpl/news/globo-zenit-sdelal-predlozhenie-o-transfere-napadayuschego-al-hilyalya-sezara-2485260/"
  ],
- "news_i": 0,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1722,7 +1722,7 @@
  "streak_day": {
   "2026-12-11": 1
  },
- "news_next": "2026-12-12T01:11:26.582334+03:00",
+ "news_next": "2026-12-12T01:15:26.112200+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3735,7 +3735,7 @@
   "quote_matches": 578
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-12T01:11:25.966120+03:00",
+  "last_poll": "2026-12-12T01:13:26.112200+03:00",
   "cursor": "757",
   "posts": [
    {
@@ -4644,7 +4644,7 @@
    "401878924": "post",
    "401880099": "post",
    "401882773": "post",
-   "401885375": "in",
+   "401885375": "post",
    "401921357": "in",
    "1817179": "pre",
    "1847946": "pre",
@@ -119925,69 +119925,31 @@
   "usage_day": "2026-12-12",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 17,
+    "requests": 18,
     "tokens": 18216,
-    "rate_limited": 3
+    "rate_limited": 4
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 14,
-    "tokens": 21856,
+    "requests": 18,
+    "tokens": 27488,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
     "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1614
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 913
+    "tokens": 1873
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1778
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 429
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1869
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 931
+    "tokens": 996
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/champions-league/news/arsenal-ostalsya-favoritom-ligi-chempionov-posle-porazheniya-ot-reala-prognoz-opta-posle-6-turov-obschego-etapa-2026-27-2484686/",
-    "at": "2026-12-10T14:50:29.053635+00:00",
-    "status": "published",
-    "title": "«Арсенал» остался фаворитом Лиги чемпионов по версии Opta после поражения от «Реала»",
-    "message_id": 11857
-   },
-   {
-    "id": "hally-igrokam-spirit-o-vykhode-v-plei-off-meidzhora-posle-dvukh-porazhenii",
-    "at": "2026-12-10T15:24:36.576886+00:00",
-    "status": "editor_rejected",
-    "title": "Hally — игрокам Spirit о выходе в плей-офф мейджора после двух поражений подряд: «Огромное уважение за то, что не опустили руки»",
-    "review_reason": "Заголовок содержит утверждение о «вылете с 2:0», которое не подтверждается ни одним из предоставленных фрагментов evidence. Все остальные абзацы могут быть подтверждены, но заголовок требует корректировки или удаления неподтверждённого факта.",
-    "scores": null
-   },
    {
     "id": "natus-vincere-sygrayut-s-g2-esports-v-polufinale-pgl-major-singapore-2026-fut",
     "at": "2026-12-10T15:26:12.414265+00:00",
@@ -120514,6 +120476,18 @@
     "title": "YEKINDAR после победы над Team Spirit: «Было невероятно сложно»",
     "review_reason": "Факты в тексте не подтверждены источниками: S1.9 указывает, что FURIA обыграла Team Spirit в полуфинале, а не в четвертьфинале, как заявлено в заголовке и первом абзаце. Также утверждение о том, что победа «в пользу команды Марэка YEKINDAR Галинскиса» (S1.1) не соответствует формулировке источника, где YEKINDAR – игрок, а не команда. Другие детали (например, счет 2:1) подтверждаются только для пол",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/martial/boxing/professional/news/trener-zenita-semak-priehal-podderzhat-bivola-pered-chempionskim-boem-v-ekaterinburge-2485210/",
+    "at": "2026-12-11T22:14:01.358381+00:00",
+    "status": "copyeditor_unavailable",
+    "title": "Тренер «Зенита» Семак приехал поддержать Бивола перед чемпионским боем в Екатеринбурге"
+   },
+   {
+    "id": "fallen-posle-pobedy-nad-team-spirit-na-meidzhore-my-dolzhny-verit-chto-sposobny",
+    "at": "2026-12-11T22:14:24.730612+00:00",
+    "status": "copyeditor_unavailable",
+    "title": "FalleN после победы над Team Spirit на мейджоре: «Мы должны верить, что способны пройти до конца»"
    }
   ],
   "deferred": {
@@ -120528,7 +120502,13 @@
    "cea6c4370a787a219b48": "2026-12-12T01:29:26.582334+03:00",
    "6263a8a1285068b936ab": "2026-12-12T01:29:26.582334+03:00",
    "a3884e920181e1b5f3c9": "2026-12-12T01:29:26.582334+03:00",
-   "77160b28b4b9669ce9df": "2026-12-12T01:29:26.582334+03:00"
+   "77160b28b4b9669ce9df": "2026-12-12T01:29:26.582334+03:00",
+   "b522481e3468dfc642a2": "2026-12-12T01:33:26.112200+03:00",
+   "85e26ddec7acdfd00bc8": "2026-12-12T01:33:26.112200+03:00",
+   "1c79b7b3fcb9e1e7f78c": "2026-12-12T01:33:26.112200+03:00",
+   "eebfeeedb27df9f1eac1": "2026-12-12T01:23:26.112200+03:00",
+   "b2604330a6e57c5fdee8": "2026-12-12T01:23:26.112200+03:00",
+   "b0b004bb606f1504152b": "2026-12-12T01:33:26.112200+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
