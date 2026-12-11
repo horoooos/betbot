@@ -24,7 +24,8 @@ try {
  await page.route('**/fb.js*',r=>r.fulfill({contentType:'text/javascript',body:`
  export const db={};export const ref=(_,p)=>p;export const get=async()=>({val:()=>null});
  export const set=async()=>{};export const remove=async()=>{};
- export const onValue=(_,cb)=>cb({val:()=>null,forEach:()=>{},size:0});
+ export const onValue=(_,cb)=>queueMicrotask(()=>cb({val:()=>null,forEach:()=>{},size:0}));
+ export const watchOnline=cb=>queueMicrotask(()=>cb(0,[]));export const watchPresence=cb=>queueMicrotask(()=>cb({}));
  export const onUser=cb=>queueMicrotask(()=>cb({uid:'local-qa'},{}));
  export const isAdmin=async()=>true;export const login=()=>{};export const logout=()=>{};`}));
  await page.route('**/main/docs/matches.json',r=>r.fulfill({json:[]}));
