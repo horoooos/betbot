@@ -1722,7 +1722,7 @@
  "streak_day": {
   "2026-12-11": 1
  },
- "news_next": "2026-12-11T09:09:56.557552+03:00",
+ "news_next": "2026-12-11T09:17:55.862287+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3731,7 +3731,7 @@
   "quote_matches": 572
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-11T09:09:55.953672+03:00",
+  "last_poll": "2026-12-11T09:11:55.862287+03:00",
   "cursor": "755",
   "posts": [
    {
@@ -119730,61 +119730,50 @@
   "usage_day": "2026-12-11",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 35,
-    "tokens": 35458,
-    "rate_limited": 10
+    "requests": 39,
+    "tokens": 39751,
+    "rate_limited": 11
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 43,
-    "tokens": 72265,
-    "rate_limited": 1
-   },
-   "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 2,
-    "tokens": 0,
+    "requests": 52,
+    "tokens": 86484,
     "rate_limited": 2
    },
+   "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
+    "requests": 3,
+    "tokens": 0,
+    "rate_limited": 3
+   },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 2,
-    "tokens": 8203,
+    "requests": 3,
+    "tokens": 10761,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
     "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 429
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1833
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1901
+    "tokens": 1004
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1040
+    "tokens": 2370
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 2342
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1998
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 998
+    "tokens": 2001
    },
    {
     "provider": "GROQ_KEY",
@@ -119800,24 +119789,16 @@
     "provider": "OPENROUTER_KEY",
     "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 200,
-    "tokens": 4703
+    "tokens": 2558
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 2214
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/kobelev-dinamo-idet-po-chempionskomu-grafiku-no-esche-nichego-ne-resheno-2484654/",
-    "at": "2026-12-10T12:25:31.250509+00:00",
-    "status": "photo_unavailable",
-    "title": "Кобелев: «Динамо» идет по чемпионскому графику, но еще ничего не решено»"
-   },
-   {
-    "id": "g2-esports-vybila-ninjas-in-pyjamas-iz-pgl-major-singapore-2026",
-    "at": "2026-12-10T12:25:43.161849+00:00",
-    "status": "quantity_relation_mismatch",
-    "title": "G2 Esports выбила Ninjas in Pyjamas из PGL Major Singapore 2026",
-    "review_reason": "",
-    "scores": null
-   },
    {
     "id": "tseremoniya-otkrytiya-pgl-major-singapore-2026",
     "at": "2026-12-10T12:29:27.505125+00:00",
@@ -120343,12 +120324,25 @@
     "title": "Аршавин — о возможном бое Мостового и Слуцкого: «Надеюсь, этого не будет, все зашло слишком далеко»",
     "review_reason": "Не все утверждения в тексте подтверждены предоставленными фрагментами. В частности, в абзаце 2 говорится, что Аршавин считает Слуцкого незаинтересованным в конфликте, однако в источниках нет прямого подтверждения этой позиции. Поэтому новость не может быть одобрена.",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/arshavin-protiv-rasshireniya-rpl-mne-nravitsya-chto-bolotnyh-matchey-stalo-menshe-2484951/",
+    "at": "2026-12-11T06:12:39.504252+00:00",
+    "status": "editor_rejected",
+    "title": "Аршавин против расширения РПЛ: «Мне нравится, что «болотных матчей» стало меньше»",
+    "review_reason": "Не найдены подтверждения в предоставленных фрагментах того, что Андрей Аршавин является бывшим капитаном сборной России, а также отсутствуют источники, подтверждающие, что интервью было дано именно «Спорт‑Экспрессу». Остальные утверждения частично подтверждаются, но из‑за недостающих фактов новость не может быть одобрена.",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/arshavin-ob-obmene-diveeva-i-gondu-seychas-eto-vyglyadit-aferoy-veka-igor-lider-zenita-2484949/",
+    "at": "2026-12-11T06:13:39.986647+00:00",
+    "status": "editor_rejected",
+    "title": "Аршавин — об обмене Дивеева и Гонду: «Сейчас это выглядит аферой века, Игорь — лидер «Зенита»»",
+    "review_reason": "В последнем абзаце (index 4) делается утверждение о мнении экспертов, однако в предоставленных источниках нет ни одного фрагмента, подтверждающего наличие таких комментариев. Все остальные абзацы подтверждены соответствующими фрагментами, но отсутствие доказательств для одного из абзацев делает новость неполной.",
+    "scores": null
    }
   ],
   "deferred": {
-   "ff6d931c069da2039c50": "2026-12-11T09:09:56.221450+03:00",
-   "e648e18ccadb4a881a2a": "2026-12-11T09:09:56.221450+03:00",
-   "b67daba65aeb76284f85": "2026-12-11T09:09:56.221450+03:00",
    "235eb12deb53bd2fb532": "2026-12-11T09:13:56.439766+03:00",
    "06a044c1a875a3dbdb78": "2026-12-11T09:13:56.439766+03:00",
    "c7ad4a16d3c8f2863a45": "2026-12-11T09:13:56.439766+03:00",
@@ -120371,7 +120365,11 @@
    "c1d35de93fe35a33f2ac": "2026-12-11T09:27:56.557552+03:00",
    "6058c2438c023df33dfe": "2026-12-11T09:27:56.557552+03:00",
    "f60d155b2b5214ee1106": "2026-12-11T09:27:56.557552+03:00",
-   "4454a0fec83aa478c7e1": "2026-12-11T09:27:56.557552+03:00"
+   "4454a0fec83aa478c7e1": "2026-12-11T09:27:56.557552+03:00",
+   "ff6d931c069da2039c50": "2026-12-11T09:31:55.862287+03:00",
+   "e648e18ccadb4a881a2a": "2026-12-11T09:31:55.862287+03:00",
+   "b67daba65aeb76284f85": "2026-12-11T09:31:55.862287+03:00",
+   "32f67b7b56e3c27eeff0": "2026-12-11T09:31:55.862287+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
