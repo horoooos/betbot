@@ -3661,22 +3661,22 @@
    "hockey": {
     "status": "active",
     "weight": 0.05,
-    "settled_matches": 162,
+    "settled_matches": 163,
     "required_matches": 100,
-    "trained_at": "2026-12-11T02:45:53.776160+00:00",
+    "trained_at": "2026-12-11T02:47:53.863896+00:00",
     "candidate_weight": 0.05,
     "train_matches": 126,
-    "validation_matches": 36,
+    "validation_matches": 37,
     "validation_from": "2026-12-05T00:00:00+00:00",
-    "validation_logloss": 0.5708427258764961,
-    "validation_baseline_logloss": 0.5726029725858905
+    "validation_logloss": 0.580228443351235,
+    "validation_baseline_logloss": 0.5821495976191606
    },
    "basketball": {
     "status": "active",
     "weight": 0.30000000000000004,
     "settled_matches": 145,
     "required_matches": 100,
-    "trained_at": "2026-12-11T02:45:53.776160+00:00",
+    "trained_at": "2026-12-11T02:47:53.863896+00:00",
     "candidate_weight": 0.30000000000000004,
     "train_matches": 115,
     "validation_matches": 30,
@@ -3689,21 +3689,21 @@
     "weight": 0.0,
     "settled_matches": 22,
     "required_matches": 100,
-    "trained_at": "2026-12-11T02:45:53.776160+00:00"
+    "trained_at": "2026-12-11T02:47:53.863896+00:00"
    },
    "esports:CS2": {
     "status": "collecting",
     "weight": 0.0,
     "settled_matches": 0,
     "required_matches": 100,
-    "trained_at": "2026-12-11T02:45:53.776160+00:00"
+    "trained_at": "2026-12-11T02:47:53.863896+00:00"
    },
    "esports:DOTA": {
     "status": "collecting",
     "weight": 0.0,
     "settled_matches": 0,
     "required_matches": 100,
-    "trained_at": "2026-12-11T02:45:53.776160+00:00"
+    "trained_at": "2026-12-11T02:47:53.863896+00:00"
    }
   },
   "source": {
@@ -3729,7 +3729,7 @@
   "quote_matches": 568
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-11T05:45:53.776160+03:00",
+  "last_poll": "2026-12-11T05:47:53.863896+03:00",
   "cursor": "754",
   "posts": [
    {
@@ -4554,13 +4554,13 @@
    "401892895": "post",
    "401892896": "post",
    "401892897": "in",
-   "401892898": "in",
-   "401892899": "in",
+   "401892898": "post",
+   "401892899": "post",
    "401892900": "post",
    "401892901": "post",
    "401892902": "in",
    "401892903": "in",
-   "401892904": "pre",
+   "401892904": "in",
    "401937107": "post",
    "401937108": "post",
    "401937109": "post",
@@ -55991,7 +55991,7 @@
     "profit_pct": 0.385
    },
    "hockey|NHL|401892895": {
-    "status": "open",
+    "status": "settled",
     "id": "401892895",
     "sport": "hockey",
     "div": "NHL",
@@ -56094,7 +56094,10 @@
        "price_kind": "author_recorded"
       }
      ]
-    }
+    },
+    "settled_at": "2026-12-11T02:47:53.863896+00:00",
+    "hit": false,
+    "profit_pct": -0.5
    },
    "hockey|NHL|401892896": {
     "status": "settled",
