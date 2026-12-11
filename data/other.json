@@ -4462,23 +4462,436 @@
   "sport": "hockey",
   "div": "NHL",
   "reason": "edge_below_minimum",
-  "retry_at": 1796957032.806212
+  "retry_at": 1796957634.427658
  },
  "NBA|401937114": {
-  "status": "waiting_data",
-  "kickoff": "2026-12-11T06:00:00+03:00",
-  "sport": "basketball",
+  "id": "401937114",
   "div": "NBA",
-  "reason": "no_qualified_real_market",
-  "retry_at": 1796957032.806212
+  "sport": "basketball",
+  "kickoff": "2026-12-11T06:00:00+03:00",
+  "state": "pre",
+  "completed": false,
+  "status": "reviewed",
+  "detail": "Thu, December 10th at 10:00 PM EST",
+  "clock": "0.0",
+  "period": 0,
+  "home": {
+   "id": "9",
+   "name": "Golden State Warriors",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
+   "color": "fdb927",
+   "score": "0",
+   "record": "12-10",
+   "periods": [],
+   "ru": "Голден Стэйт"
+  },
+  "away": {
+   "id": "7",
+   "name": "Denver Nuggets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
+   "color": "0e2240",
+   "score": "0",
+   "record": "12-9",
+   "periods": [],
+   "ru": "Денвер Наггетс"
+  },
+  "odds": {
+   "H": 2.1,
+   "A": 1.769,
+   "line": 234.5,
+   "over": 1.935,
+   "under": 1.885,
+   "spread": 1.5,
+   "sp_h": 1.943,
+   "sp_a": 1.877
+  },
+  "probs": {
+   "BB_ML_H": 0.47144383877448803,
+   "BB_ML_A": 0.528556161225512,
+   "BB_SPR_H": 0.5212770975566206,
+   "BB_SPR_A": 0.47872290244337945,
+   "BB_O227.5": 0.6597440535491568,
+   "BB_U227.5": 0.3402559464508432,
+   "BB_O234.5": 0.5,
+   "BB_U234.5": 0.5,
+   "BB_O241.5": 0.3402559464508432,
+   "BB_U241.5": 0.6597440535491568
+  },
+  "labels": {
+   "BB_ML_H": "П1 (с ОТ)",
+   "BB_ML_A": "П2 (с ОТ)",
+   "BB_SPR_H": "Ф1 (+1.5)",
+   "BB_SPR_A": "Ф2 (-1.5)",
+   "BB_O227.5": "ТБ 227.5",
+   "BB_U227.5": "ТМ 227.5",
+   "BB_O234.5": "ТБ 234.5",
+   "BB_U234.5": "ТМ 234.5",
+   "BB_O241.5": "ТБ 241.5",
+   "BB_U241.5": "ТМ 241.5"
+  },
+  "real": {
+   "BB_ML_H": 2.1,
+   "BB_ML_A": 1.769,
+   "BB_SPR_H": 1.943,
+   "BB_SPR_A": 1.877,
+   "BB_O234.5": 1.935,
+   "BB_U234.5": 1.885
+  },
+  "center": "Ожидаемый счёт 117 : 118 · комбинированная оценка",
+  "bar": [
+   0.47144383877448803,
+   0,
+   0.528556161225512
+  ],
+  "model": {
+   "mu": -0.8596909905728793,
+   "T": 234.5,
+   "external_weight": 0.30000000000000004
+  },
+  "stavka_signal": {
+   "status": "active",
+   "weight": 0.30000000000000004,
+   "authors": 36,
+   "group": "basketball",
+   "snapshot": "NBA|401937114",
+   "source": "https://stavka.tv"
+  },
+  "research": {
+   "articles": [],
+   "dossier": null
+  },
+  "main": {
+   "key": "BB_ML_H",
+   "label": "П1 (с ОТ)",
+   "p": 0.4714,
+   "odds": 2.1,
+   "est": false,
+   "stake": 0.5,
+   "strategy": "external_trial",
+   "selection_mode": "external_fallback",
+   "trial_expires_at": null,
+   "probability_origin": "baseline_model",
+   "model_edge": -0.00997,
+   "source_count": 19,
+   "source_refs": [
+    {
+     "author": "/predictors/artem-z",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/11-12-2026-golden-state-warriors-denver-nuggets",
+     "published_at": "2026-12-10T06:12:00+00:00",
+     "observed_at": "2026-12-10T06:20:05.179676+00:00",
+     "odds": 1.94,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/nba-fspa",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/11-12-2026-golden-state-warriors-denver-nuggets",
+     "published_at": "2026-12-10T11:30:00+00:00",
+     "observed_at": "2026-12-10T11:40:43.615098+00:00",
+     "odds": 1.94,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/sprinter-v-marafone-2",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/11-12-2026-golden-state-warriors-denver-nuggets",
+     "published_at": "2026-12-10T11:41:00+00:00",
+     "observed_at": "2026-12-10T12:02:43.882314+00:00",
+     "odds": 1.94,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/alexander-ageev",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/11-12-2026-golden-state-warriors-denver-nuggets",
+     "published_at": "2026-12-10T13:50:00+00:00",
+     "observed_at": "2026-12-10T14:11:33.783370+00:00",
+     "odds": 1.92,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/schastlivchik-veselyy",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/11-12-2026-golden-state-warriors-denver-nuggets",
+     "published_at": "2026-12-10T14:03:00+00:00",
+     "observed_at": "2026-12-10T14:11:33.783370+00:00",
+     "odds": 1.92,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/niks-12",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/11-12-2026-golden-state-warriors-denver-nuggets",
+     "published_at": "2026-12-10T14:48:00+00:00",
+     "observed_at": "2026-12-10T14:51:34.675120+00:00",
+     "odds": 1.88,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/vyaceslav-strunkin",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/11-12-2026-golden-state-warriors-denver-nuggets",
+     "published_at": "2026-12-10T17:38:00+00:00",
+     "observed_at": "2026-12-10T17:39:35.622086+00:00",
+     "odds": 1.93,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/skrytyi-genii",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/11-12-2026-golden-state-warriors-denver-nuggets",
+     "published_at": "2026-12-10T18:27:00+00:00",
+     "observed_at": "2026-12-10T18:43:35.750991+00:00",
+     "odds": 1.93,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/maksim-pogodin-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/11-12-2026-golden-state-warriors-denver-nuggets",
+     "published_at": "2026-12-10T18:41:00+00:00",
+     "observed_at": "2026-12-10T19:03:43.857325+00:00",
+     "odds": 2.03,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/vadim-gushhin",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/11-12-2026-golden-state-warriors-denver-nuggets",
+     "published_at": "2026-12-10T18:44:00+00:00",
+     "observed_at": "2026-12-10T19:03:43.857325+00:00",
+     "odds": 2.03,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/vladislav-122",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/11-12-2026-golden-state-warriors-denver-nuggets",
+     "published_at": "2026-12-10T19:26:00+00:00",
+     "observed_at": "2026-12-10T19:44:48.711739+00:00",
+     "odds": 2.04,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/paul-skenes",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/11-12-2026-golden-state-warriors-denver-nuggets",
+     "published_at": "2026-12-10T20:12:00+00:00",
+     "observed_at": "2026-12-10T20:25:23.750892+00:00",
+     "odds": 2.04,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/emo-emooo",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/11-12-2026-golden-state-warriors-denver-nuggets",
+     "published_at": "2026-12-10T21:22:00+00:00",
+     "observed_at": "2026-12-10T21:30:49.445268+00:00",
+     "odds": 2.04,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/kirpic-krasnyi-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/11-12-2026-golden-state-warriors-denver-nuggets",
+     "published_at": "2026-12-10T22:03:00+00:00",
+     "observed_at": "2026-12-10T22:12:50.563836+00:00",
+     "odds": 2.04,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/oleg-kovanev-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/11-12-2026-golden-state-warriors-denver-nuggets",
+     "published_at": "2026-12-10T22:32:00+00:00",
+     "observed_at": "2026-12-10T22:34:50.252675+00:00",
+     "odds": 2.04,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/evgeniy-drobiazko",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/11-12-2026-golden-state-warriors-denver-nuggets",
+     "published_at": "2026-12-10T23:07:00+00:00",
+     "observed_at": "2026-12-10T23:15:55.614875+00:00",
+     "odds": 2.04,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/vitaliy-zakharov-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/11-12-2026-golden-state-warriors-denver-nuggets",
+     "published_at": "2026-12-11T01:30:00+00:00",
+     "observed_at": "2026-12-11T01:41:51.149337+00:00",
+     "odds": 2.04,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/roman-mytarkin",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/11-12-2026-golden-state-warriors-denver-nuggets",
+     "published_at": "2026-12-11T01:35:00+00:00",
+     "observed_at": "2026-12-11T01:41:51.149337+00:00",
+     "odds": 2.04,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/beshennyy-farmatsevt",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/11-12-2026-golden-state-warriors-denver-nuggets",
+     "published_at": "2026-12-11T02:01:00+00:00",
+     "observed_at": "2026-12-11T02:21:52.143646+00:00",
+     "odds": 2.04,
+     "price_kind": "author_recorded"
+    }
+   ]
+  },
+  "bold": {},
+  "open": {
+   "BB_ML_H": 0.4503
+  },
+  "top": false,
+  "msg_id": 11980,
+  "btn": 2
  },
  "NBA|401937115": {
-  "status": "waiting_data",
-  "kickoff": "2026-12-11T06:00:00+03:00",
-  "sport": "basketball",
+  "id": "401937115",
   "div": "NBA",
-  "reason": "no_qualified_real_market",
-  "retry_at": 1796957032.806212
+  "sport": "basketball",
+  "kickoff": "2026-12-11T06:00:00+03:00",
+  "state": "pre",
+  "completed": false,
+  "status": "reviewed",
+  "detail": "Thu, December 10th at 10:00 PM EST",
+  "clock": "0.0",
+  "period": 0,
+  "home": {
+   "id": "13",
+   "name": "Los Angeles Lakers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
+   "color": "552583",
+   "score": "0",
+   "record": "18-5",
+   "periods": [],
+   "ru": "Лейкерс"
+  },
+  "away": {
+   "id": "26",
+   "name": "Utah Jazz",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
+   "color": "4e008e",
+   "score": "0",
+   "record": "6-18",
+   "periods": [],
+   "ru": "Юта Джаз"
+  },
+  "odds": {
+   "H": 1.461,
+   "A": 2.8,
+   "line": 224.5,
+   "over": 1.943,
+   "under": 1.877,
+   "spread": -5.5,
+   "sp_h": 1.877,
+   "sp_a": 1.943
+  },
+  "probs": {
+   "BB_ML_H": 0.6717665385579195,
+   "BB_ML_A": 0.32823346144208054,
+   "BB_SPR_H": 0.49459969516040264,
+   "BB_SPR_A": 0.5054003048395974,
+   "BB_O217.5": 0.6597440535491568,
+   "BB_U217.5": 0.3402559464508432,
+   "BB_O224.5": 0.5,
+   "BB_U224.5": 0.5,
+   "BB_O231.5": 0.3402559464508432,
+   "BB_U231.5": 0.6597440535491568
+  },
+  "labels": {
+   "BB_ML_H": "П1 (с ОТ)",
+   "BB_ML_A": "П2 (с ОТ)",
+   "BB_SPR_H": "Ф1 (-5.5)",
+   "BB_SPR_A": "Ф2 (+5.5)",
+   "BB_O217.5": "ТБ 217.5",
+   "BB_U217.5": "ТМ 217.5",
+   "BB_O224.5": "ТБ 224.5",
+   "BB_U224.5": "ТМ 224.5",
+   "BB_O231.5": "ТБ 231.5",
+   "BB_U231.5": "ТМ 231.5"
+  },
+  "real": {
+   "BB_ML_H": 1.461,
+   "BB_ML_A": 2.8,
+   "BB_SPR_H": 1.877,
+   "BB_SPR_A": 1.943,
+   "BB_O224.5": 1.943,
+   "BB_U224.5": 1.877
+  },
+  "center": "Ожидаемый счёт 115 : 110 · комбинированная оценка",
+  "bar": [
+   0.6717665385579195,
+   0,
+   0.32823346144208054
+  ],
+  "model": {
+   "mu": 5.337556357217874,
+   "T": 224.5,
+   "external_weight": 0.30000000000000004
+  },
+  "stavka_signal": {
+   "status": "active",
+   "weight": 0.30000000000000004,
+   "authors": 3,
+   "group": "basketball",
+   "snapshot": "NBA|401937115",
+   "source": "https://stavka.tv"
+  },
+  "research": {
+   "articles": [],
+   "dossier": null
+  },
+  "main": {
+   "key": "BB_ML_H",
+   "label": "П1 (с ОТ)",
+   "p": 0.6718,
+   "odds": 1.46,
+   "est": false,
+   "stake": 0.5,
+   "strategy": "external_trial",
+   "selection_mode": "external_fallback",
+   "trial_expires_at": null,
+   "probability_origin": "baseline_model",
+   "model_edge": -0.01922,
+   "source_count": 2,
+   "source_refs": [
+    {
+     "author": "/predictors/misa-steskin",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/11-12-2026-los-angeles-lakers-utah-jazz",
+     "published_at": "2026-12-10T18:42:00+00:00",
+     "observed_at": "2026-12-10T21:08:49.580125+00:00",
+     "odds": 1.38,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/margarita-winning",
+     "provider": null,
+     "source": "https://stavka.tv/matches/basketball/11-12-2026-los-angeles-lakers-utah-jazz",
+     "published_at": "2026-12-11T02:16:00+00:00",
+     "observed_at": "2026-12-11T02:21:52.143646+00:00",
+     "odds": 1.42,
+     "price_kind": "author_recorded"
+    }
+   ]
+  },
+  "bold": {},
+  "open": {
+   "BB_ML_H": 0.6766
+  },
+  "top": false,
+  "msg_id": 11982,
+  "btn": 2
  },
  "NBA|401937116": {
   "status": "waiting_data",
@@ -4486,7 +4899,7 @@
   "sport": "basketball",
   "div": "NBA",
   "reason": "no_qualified_real_market",
-  "retry_at": 1796957032.806212
+  "retry_at": 1796957634.427658
  },
  "NBA|401937117": {
   "status": "waiting_data",
