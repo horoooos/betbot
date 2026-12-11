@@ -508,7 +508,7 @@
   "razrabotchiki-cs2-postavili-molodoy-v-shapku-profilya-v-x-posle-pobedy-furia-nad",
   "https://www.sport-express.ru/football/rfpl/news/globo-zenit-sdelal-predlozhenie-o-transfere-napadayuschego-al-hilyalya-sezara-2485260/"
  ],
- "news_i": 3,
+ "news_i": 0,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1722,7 +1722,7 @@
  "streak_day": {
   "2026-12-11": 1
  },
- "news_next": "2026-12-12T01:09:26.509274+03:00",
+ "news_next": "2026-12-12T01:11:26.582334+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3735,7 +3735,7 @@
   "quote_matches": 578
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-12T01:07:26.509274+03:00",
+  "last_poll": "2026-12-12T01:09:26.582334+03:00",
   "cursor": "757",
   "posts": [
    {
@@ -4549,7 +4549,7 @@
    "187750": "post",
    "187751": "post",
    "187754": "post",
-   "187755": "in",
+   "187755": "post",
    "187756": "post",
    "187757": "post",
    "187760": "post",
@@ -119925,13 +119925,13 @@
   "usage_day": "2026-12-12",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 12,
-    "tokens": 13297,
-    "rate_limited": 2
+    "requests": 17,
+    "tokens": 18216,
+    "rate_limited": 3
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 10,
-    "tokens": 15630,
+    "requests": 14,
+    "tokens": 21856,
     "rate_limited": 0
    }
   },
@@ -119940,32 +119940,39 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1686
+    "tokens": 1614
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 632
+    "tokens": 913
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1778
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1869
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 931
    }
   ],
   "checks": [
-   {
-    "id": "natus-vincere-sygrayut-s-g2-esports-v-polufinale-pgl-major-singapore-2026-fut",
-    "at": "2026-12-10T14:44:29.271506+00:00",
-    "status": "quantity_relation_mismatch",
-    "title": "Natus Vincere сыграют с G2 Esports в полуфинале PGL Major Singapore 2026 — FUT Esports покинула турнир",
-    "review_reason": "",
-    "scores": null
-   },
-   {
-    "id": "donk-posle-porazheniya-mouz-ot-spirit-na-meidzhore-to-chto-kto-to-iz-nashei-pary",
-    "at": "2026-12-10T14:48:15.342994+00:00",
-    "status": "quantity_relation_mismatch",
-    "title": "Donk после поражения MOUZ от Spirit на мейджоре: «То, что кто-то из нашей пары вылетел в групповой стадии, — это немного грустно»",
-    "review_reason": "",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/champions-league/news/arsenal-ostalsya-favoritom-ligi-chempionov-posle-porazheniya-ot-reala-prognoz-opta-posle-6-turov-obschego-etapa-2026-27-2484686/",
     "at": "2026-12-10T14:50:29.053635+00:00",
@@ -120493,6 +120500,20 @@
     "at": "2026-12-11T22:08:05.212808+00:00",
     "status": "copyeditor_unavailable",
     "title": "Molodoy после выхода в полуфинал мейджора: «Надо до конца верить в себя и в процесс»"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/kanchelskis-spartak-vryad-li-budet-borotsya-za-chempionstvo-v-etom-sezone-2485272/",
+    "at": "2026-12-11T22:10:09.176828+00:00",
+    "status": "photo_unavailable",
+    "title": "Канчельскис: «Спартак» вряд ли будет бороться за чемпионство в этом сезоне»"
+   },
+   {
+    "id": "yekindar-posle-pobedy-nad-team-spirit-bylo-neveroyatno-slozhno",
+    "at": "2026-12-11T22:10:26.477921+00:00",
+    "status": "editor_rejected",
+    "title": "YEKINDAR после победы над Team Spirit: «Было невероятно сложно»",
+    "review_reason": "Факты в тексте не подтверждены источниками: S1.9 указывает, что FURIA обыграла Team Spirit в полуфинале, а не в четвертьфинале, как заявлено в заголовке и первом абзаце. Также утверждение о том, что победа «в пользу команды Марэка YEKINDAR Галинскиса» (S1.1) не соответствует формулировке источника, где YEKINDAR – игрок, а не команда. Другие детали (например, счет 2:1) подтверждаются только для пол",
+    "scores": null
    }
   ],
   "deferred": {
@@ -120501,7 +120522,13 @@
    "b5dca32390d3402f2337": "2026-12-12T01:27:26.509274+03:00",
    "f07b01cea7c85490a07b": "2026-12-12T01:27:26.509274+03:00",
    "3a64ad30550235df13ff": "2026-12-12T01:27:26.509274+03:00",
-   "fe971bf3252f29aed10b": "2026-12-12T01:27:26.509274+03:00"
+   "fe971bf3252f29aed10b": "2026-12-12T01:27:26.509274+03:00",
+   "24e03d92ca9432e53023": "2026-12-12T01:29:26.582334+03:00",
+   "629635998f06f896e0c8": "2026-12-12T01:29:26.582334+03:00",
+   "cea6c4370a787a219b48": "2026-12-12T01:29:26.582334+03:00",
+   "6263a8a1285068b936ab": "2026-12-12T01:29:26.582334+03:00",
+   "a3884e920181e1b5f3c9": "2026-12-12T01:29:26.582334+03:00",
+   "77160b28b4b9669ce9df": "2026-12-12T01:29:26.582334+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
