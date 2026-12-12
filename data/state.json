@@ -508,7 +508,7 @@
   "molodoy-posle-vykhoda-v-final-meidzhora-ya-nemnogo-ogorchen-arenoi-vozmozhno-v",
   "https://www.sport-express.ru/football/foreign/news/v-chempionate-argentiny-primenyat-tehnologiyu-poluavtomaticheskogo-opredeleniya-ofsayda-2485493/"
  ],
- "news_i": 4,
+ "news_i": 0,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1717,7 +1717,7 @@
  "streak_day": {
   "2026-12-11": 1
  },
- "news_next": "2026-12-12T19:51:20.155182+03:00",
+ "news_next": "2026-12-12T19:54:33.620594+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3681,15 +3681,15 @@
   "model": {
    "weight": 0.0,
    "status": "baseline_better",
-   "settled_matches": 455,
+   "settled_matches": 456,
    "required_matches": 100,
-   "trained_at": "2026-12-12T16:30:33.581059+00:00",
+   "trained_at": "2026-12-12T16:52:33.620594+00:00",
    "candidate_weight": 0.0,
    "train_matches": 356,
-   "validation_matches": 99,
+   "validation_matches": 100,
    "validation_from": "2026-12-06T00:00:00+00:00",
-   "validation_logloss": 3.0488626966074373,
-   "validation_baseline_logloss": 3.0488626966074373
+   "validation_logloss": 3.0422875932094025,
+   "validation_baseline_logloss": 3.0422875932094025
   },
   "sport_models": {
    "hockey": {
@@ -3763,7 +3763,7 @@
   "quote_matches": 609
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-12T19:50:33.572601+03:00",
+  "last_poll": "2026-12-12T19:52:33.620594+03:00",
   "cursor": "772",
   "posts": [
    {
@@ -4649,14 +4649,14 @@
    "401881225": "post",
    "401881217": "post",
    "401879206": "in",
-   "401878744": "in",
+   "401878744": "post",
    "401878743": "in",
    "401878742": "pre",
    "401880100": "in",
    "401880098": "in",
-   "401880097": "in",
+   "401880097": "post",
    "401880095": "in",
-   "401880092": "in",
+   "401880092": "post",
    "401880090": "in",
    "401880089": "in",
    "401880706": "in",
@@ -4668,14 +4668,14 @@
    "401880065": "in",
    "401880064": "in",
    "401880063": "in",
-   "401881228": "in",
-   "401881227": "in",
+   "401881228": "post",
+   "401881227": "post",
    "401881226": "in",
    "401881224": "in",
    "401881223": "in",
    "401881222": "in",
    "401881221": "in",
-   "401881220": "in",
+   "401881220": "post",
    "401881219": "in",
    "401881218": "in",
    "401882771": "post",
@@ -4729,7 +4729,7 @@
    "401878510": "post",
    "401878509": "post",
    "401878508": "in",
-   "401878507": "in",
+   "401878507": "post",
    "401881727": "in",
    "401881729": "pre",
    "401938808": "pre",
@@ -12309,7 +12309,7 @@
   },
   "football|I1|401874982": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-12T16:41:27.742689+00:00",
+   "checked_at": "2026-12-12T16:53:01.779956+00:00",
    "kickoff": "2026-12-12T20:00:00+03:00",
    "sport": "football",
    "id": "401874982",
@@ -12339,7 +12339,7 @@
   },
   "football|E0|401878742": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-12T16:41:29.829914+00:00",
+   "checked_at": "2026-12-12T16:53:03.849945+00:00",
    "kickoff": "2026-12-12T20:30:00+03:00",
    "sport": "football",
    "id": "401878742",
@@ -12354,7 +12354,7 @@
   },
   "football|SP1|401882770": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-12T16:41:31.955899+00:00",
+   "checked_at": "2026-12-12T16:53:05.831941+00:00",
    "kickoff": "2026-12-12T20:30:00+03:00",
    "sport": "football",
    "id": "401882770",
@@ -12369,7 +12369,7 @@
   },
   "football|SP2|401882288": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-12T16:41:32.997662+00:00",
+   "checked_at": "2026-12-12T16:53:06.871907+00:00",
    "kickoff": "2026-12-12T20:30:00+03:00",
    "sport": "football",
    "id": "401882288",
@@ -12384,7 +12384,7 @@
   },
   "football|D1|401884705": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-12T16:41:34.030114+00:00",
+   "checked_at": "2026-12-12T16:53:07.917537+00:00",
    "kickoff": "2026-12-12T20:30:00+03:00",
    "sport": "football",
    "id": "401884705",
@@ -122163,23 +122163,17 @@
   "usage_day": "2026-12-12",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 128,
+    "requests": 129,
     "tokens": 139783,
-    "rate_limited": 22
+    "rate_limited": 23
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 100,
-    "tokens": 164445,
+    "requests": 102,
+    "tokens": 166973,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 2133
-   },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
@@ -122189,24 +122183,16 @@
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1022
+    "tokens": 1603
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 2691
+    "tokens": 925
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/arshavin-ob-udalenii-glushenkova-v-matche-s-baltikoy-maks-podvel-zenit-2484948/",
-    "at": "2026-12-11T05:55:22.914811+00:00",
-    "status": "editor_rejected",
-    "title": "Аршавин об удалении Глушенкова в матче с «Балтикой»: «Макс подвел «Зенит»",
-    "review_reason": "Paragraph 2 claims Arshavin noted that the coaching staff considers the dismissal a key factor, but the provided evidence only contains Arshavin's personal opinion (S1.3–S1.6) and does not mention the coaching staff's view.",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/arshavin-priznalsya-chto-emu-nravitsya-igra-spartaka-shli-by-pervymi-esli-by-barko-byl-v-poslednih-matchah-2484947/",
     "at": "2026-12-11T05:55:40.011125+00:00",
@@ -122754,20 +122740,21 @@
     "status": "published",
     "title": "В чемпионате Аргентины применят технологию полуавтоматического определения офсайда",
     "message_id": 12140
+   },
+   {
+    "id": "nafany-posle-porazheniya-v-polufinale-pgl-major-singapore-2026-mozhet-byt-ne",
+    "at": "2026-12-12T16:53:40.676098+00:00",
+    "status": "copyeditor_unavailable",
+    "title": "Nafany после поражения в полуфинале PGL Major Singapore 2026: «Может быть, не сегодня, может быть, не завтра, но однажды…»"
    }
   ],
   "deferred": {
-   "7b61c6cecebb7ca9a81e": "2026-12-12T19:42:19.932561+03:00",
-   "7804367641ab55e3b467": "2026-12-12T19:42:19.932561+03:00",
-   "13c5f7ed0f5c98748e4a": "2026-12-12T19:42:19.932561+03:00",
-   "db76d61fdd639a844a72": "2026-12-12T19:42:19.932561+03:00",
-   "2c660f2ad2e33524f47a": "2026-12-12T19:42:19.932561+03:00",
-   "ff68becafde3d1bd8130": "2026-12-12T19:42:19.932561+03:00",
-   "90679200097a7e2a987a": "2026-12-12T19:44:20.155182+03:00",
-   "16539d88ff62ca92d188": "2026-12-12T19:44:20.155182+03:00",
-   "48b35724ef1afab3b534": "2026-12-12T19:44:20.155182+03:00",
-   "6962879aea735bca45ff": "2026-12-12T19:44:20.155182+03:00",
-   "d644ad93d867fcd9fead": "2026-12-12T19:44:20.155182+03:00"
+   "f98f49cc7411ce92d8cd": "2026-12-12T20:12:33.620594+03:00",
+   "fae7b41ac6700f50f978": "2026-12-12T20:12:33.620594+03:00",
+   "1d596f7aca170db688d2": "2026-12-12T20:12:33.620594+03:00",
+   "9614cbd51678fb47329a": "2026-12-12T20:12:33.620594+03:00",
+   "b11cc8d61783fa544ce3": "2026-12-12T20:12:33.620594+03:00",
+   "c2e9a5ce8ed87077745f": "2026-12-12T20:02:33.620594+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
