@@ -1576,7 +1576,7 @@
  "value_day": "2026-12-10",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-10",
- "site_stamp": "1818|12049|2026-12-12 06|6|8a738d1c532337a3",
+ "site_stamp": "1818|12051|2026-12-12 06|6|ff55c1ecaa111a3a",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1757,7 +1757,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 12049,
+ "dz_last": 12051,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -2098,7 +2098,7 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 12049,
+ "vk_story_last": 12051,
  "vk_story_err": null,
  "push_weekly": "2026-49",
  "vk_story_at": 1797027620.620956,
@@ -3737,7 +3737,7 @@
   "quote_matches": 593
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-12T06:57:17.704624+03:00",
+  "last_poll": "2026-12-12T06:59:17.741415+03:00",
   "cursor": "758",
   "posts": [
    {
@@ -4746,37 +4746,6 @@
   }
  },
  "forecast_decisions": {
-  "hockey|NHL|401892852": {
-   "reason": "published",
-   "checked_at": "2026-12-04T02:40:52.239308+00:00",
-   "kickoff": "2026-12-04T06:00:00+03:00",
-   "sport": "hockey",
-   "id": "401892852",
-   "home": "Сиэтл",
-   "away": "Даллас",
-   "market": "П2 (с ОТ и буллитами)",
-   "strategy": "external_trial",
-   "source_count": 7,
-   "probability": 0.6751,
-   "odds": 1.42,
-   "edge": -0.04136,
-   "estimated": false
-  },
-  "hockey|NHL|401892853": {
-   "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-04T02:52:40.935177+00:00",
-   "kickoff": "2026-12-04T06:00:00+03:00",
-   "sport": "hockey",
-   "id": "401892853",
-   "home": "Вегас",
-   "away": "Юта",
-   "priced_markets": 4,
-   "market": "ТМ 7.5",
-   "probability": 0.6522,
-   "odds": 1.43,
-   "edge": -0.06735,
-   "estimated": true
-  },
   "hockey|NHL|401892854": {
    "reason": "published",
    "checked_at": "2026-12-04T02:52:52.008150+00:00",
@@ -12279,6 +12248,37 @@
    "odds": 1.83,
    "edge": -0.06963,
    "estimated": false
+  },
+  "football|JPN|401877495": {
+   "reason": "published",
+   "checked_at": "2026-12-12T03:59:51.486047+00:00",
+   "kickoff": "2026-12-12T08:00:00+03:00",
+   "sport": "football",
+   "id": "401877495",
+   "home": "Сересо Осака",
+   "away": "Матида Зельвия",
+   "market": "П2",
+   "strategy": "external_trial",
+   "source_count": 13,
+   "probability": 0.4788,
+   "odds": 1.92,
+   "edge": -0.0807,
+   "estimated": false
+  },
+  "football|JPN|401877519": {
+   "reason": "no_qualified_real_market",
+   "checked_at": "2026-12-12T03:59:52.583086+00:00",
+   "kickoff": "2026-12-12T08:00:00+03:00",
+   "sport": "football",
+   "id": "401877519",
+   "home": "Симидзу Эс-Палс",
+   "away": "Vissel Kobe",
+   "priced_markets": 3,
+   "market": "ТМ 2.5",
+   "probability": 0.5351,
+   "odds": 1.74,
+   "edge": -0.06893,
+   "estimated": true
   }
  },
  "source_trial": {
@@ -57026,6 +57026,148 @@
        "published_at": "2026-12-12T00:37:00+00:00",
        "observed_at": "2026-12-12T00:44:17.483315+00:00",
        "odds": 1.8,
+       "price_kind": "author_recorded"
+      }
+     ]
+    }
+   },
+   "football|JPN|401877495": {
+    "status": "open",
+    "id": "401877495",
+    "sport": "football",
+    "div": "JPN",
+    "kickoff": "2026-12-12T08:00:00+03:00",
+    "published_at": "2026-12-12T03:59:48.052463+00:00",
+    "msg_id": 12050,
+    "tip": {
+     "key": "A",
+     "label": "П2",
+     "p": 0.4788,
+     "odds": 1.92,
+     "est": false,
+     "stake": 0.5,
+     "strategy": "external_trial",
+     "selection_mode": "external_fallback",
+     "trial_expires_at": null,
+     "probability_origin": "baseline_model",
+     "model_edge": -0.08069,
+     "source_count": 13,
+     "source_refs": [
+      {
+       "author": "/predictors/-2209",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/12-12-2026-cerezo-osaka-machida-zelvia",
+       "published_at": "2026-12-11T01:08:00+00:00",
+       "observed_at": "2026-12-11T01:19:51.106514+00:00",
+       "odds": 1.95,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksandr-tkacenko-5",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/12-12-2026-cerezo-osaka-machida-zelvia",
+       "published_at": "2026-12-11T04:10:00+00:00",
+       "observed_at": "2026-12-11T04:23:55.256537+00:00",
+       "odds": 1.95,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/nenastradamus-zatovanga",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/12-12-2026-cerezo-osaka-machida-zelvia",
+       "published_at": "2026-12-11T04:42:00+00:00",
+       "observed_at": "2026-12-11T04:43:55.440825+00:00",
+       "odds": 1.95,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/miru-mir-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/12-12-2026-cerezo-osaka-machida-zelvia",
+       "published_at": "2026-12-11T05:08:00+00:00",
+       "observed_at": "2026-12-11T06:05:56.371018+00:00",
+       "odds": 1.95,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/salam-aleikum",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/12-12-2026-cerezo-osaka-machida-zelvia",
+       "published_at": "2026-12-11T05:56:00+00:00",
+       "observed_at": "2026-12-11T06:05:56.371018+00:00",
+       "odds": 1.95,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/timofei-tereshhenko",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/12-12-2026-cerezo-osaka-machida-zelvia",
+       "published_at": "2026-12-11T05:58:00+00:00",
+       "observed_at": "2026-12-11T06:05:56.371018+00:00",
+       "odds": 1.95,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/dmitrii-reznikov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/12-12-2026-cerezo-osaka-machida-zelvia",
+       "published_at": "2026-12-11T09:20:00+00:00",
+       "observed_at": "2026-12-12T03:33:17.368594+00:00",
+       "odds": 1.95,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/vladimir-prikhodko",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/12-12-2026-cerezo-osaka-machida-zelvia",
+       "published_at": "2026-12-11T17:23:00+00:00",
+       "observed_at": "2026-12-12T03:33:17.368594+00:00",
+       "odds": 1.87,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/artem-lasin",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/12-12-2026-cerezo-osaka-machida-zelvia",
+       "published_at": "2026-12-11T17:50:00+00:00",
+       "observed_at": "2026-12-12T03:33:17.368594+00:00",
+       "odds": 1.87,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/andrei-sokolov-27",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/12-12-2026-cerezo-osaka-machida-zelvia",
+       "published_at": "2026-12-12T00:11:00+00:00",
+       "observed_at": "2026-12-12T00:24:17.396531+00:00",
+       "odds": 1.87,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksandr-golovchenko-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/12-12-2026-cerezo-osaka-machida-zelvia",
+       "published_at": "2026-12-12T00:39:00+00:00",
+       "observed_at": "2026-12-12T00:44:17.483315+00:00",
+       "odds": 1.87,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/zeka-xacikov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/12-12-2026-cerezo-osaka-machida-zelvia",
+       "published_at": "2026-12-12T02:46:00+00:00",
+       "observed_at": "2026-12-12T02:51:17.652652+00:00",
+       "odds": 1.87,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/anton-ponikarov-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/12-12-2026-cerezo-osaka-machida-zelvia",
+       "published_at": "2026-12-12T02:47:00+00:00",
+       "observed_at": "2026-12-12T02:51:17.652652+00:00",
+       "odds": 1.87,
        "price_kind": "author_recorded"
       }
      ]
