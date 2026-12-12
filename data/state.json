@@ -1576,7 +1576,7 @@
  "value_day": "2026-12-10",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-10",
- "site_stamp": "1820|12064|2026-12-12 08|6|60b60b07401386b5",
+ "site_stamp": "1820|12066|2026-12-12 08|6|3263335cbce09510",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1723,7 +1723,7 @@
  "streak_day": {
   "2026-12-11": 1
  },
- "news_next": "2026-12-12T08:57:51.035898+03:00",
+ "news_next": "2026-12-12T09:01:50.886564+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -1758,7 +1758,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 12064,
+ "dz_last": 12066,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -2099,7 +2099,7 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 12064,
+ "vk_story_last": 12066,
  "vk_story_err": null,
  "push_weekly": "2026-49",
  "vk_story_at": 1797052015.4595296,
@@ -3740,7 +3740,7 @@
   "quote_matches": 595
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-12T08:57:50.900836+03:00",
+  "last_poll": "2026-12-12T08:59:50.886564+03:00",
   "cursor": "758",
   "posts": [
    {
@@ -4752,21 +4752,6 @@
   }
  },
  "forecast_decisions": {
-  "basketball|NBA|401910089": {
-   "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-04T02:52:53.331073+00:00",
-   "kickoff": "2026-12-04T06:00:00+03:00",
-   "sport": "basketball",
-   "id": "401910089",
-   "home": "Портленд",
-   "away": "Юта Джаз",
-   "priced_markets": 6,
-   "market": "ТМ 233.5",
-   "probability": 0.6597,
-   "odds": 1.41,
-   "edge": -0.06982,
-   "estimated": true
-  },
   "esports|CS2|1817162": {
    "reason": "no_real_odds",
    "checked_at": "2026-12-04T03:54:43.704130+00:00",
@@ -12284,6 +12269,22 @@
    "odds": 1.56,
    "edge": -0.0679,
    "estimated": true
+  },
+  "football|JPN|401877496": {
+   "reason": "published",
+   "checked_at": "2026-12-12T06:00:29.027924+00:00",
+   "kickoff": "2026-12-12T10:00:00+03:00",
+   "sport": "football",
+   "id": "401877496",
+   "home": "Gamba Osaka",
+   "away": "Токио Верди",
+   "market": "П1",
+   "strategy": "external_trial",
+   "source_count": 5,
+   "probability": 0.5301,
+   "odds": 1.74,
+   "edge": -0.07763,
+   "estimated": false
   }
  },
  "source_trial": {
@@ -57179,6 +57180,76 @@
        "published_at": "2026-12-12T02:47:00+00:00",
        "observed_at": "2026-12-12T02:51:17.652652+00:00",
        "odds": 1.87,
+       "price_kind": "author_recorded"
+      }
+     ]
+    }
+   },
+   "football|JPN|401877496": {
+    "status": "open",
+    "id": "401877496",
+    "sport": "football",
+    "div": "JPN",
+    "kickoff": "2026-12-12T10:00:00+03:00",
+    "published_at": "2026-12-12T06:00:25.348216+00:00",
+    "msg_id": 12065,
+    "tip": {
+     "key": "H",
+     "label": "П1",
+     "p": 0.5301,
+     "odds": 1.74,
+     "est": false,
+     "stake": 0.5,
+     "strategy": "external_trial",
+     "selection_mode": "external_fallback",
+     "trial_expires_at": null,
+     "probability_origin": "baseline_model",
+     "model_edge": -0.07766,
+     "source_count": 5,
+     "source_refs": [
+      {
+       "author": "/predictors/-2209",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/12-12-2026-gamba-osaka-tokyo-verdy",
+       "published_at": "2026-12-11T01:10:00+00:00",
+       "observed_at": "2026-12-11T01:19:51.106514+00:00",
+       "odds": 1.73,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/ochen-vajno",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/12-12-2026-gamba-osaka-tokyo-verdy",
+       "published_at": "2026-12-11T02:39:00+00:00",
+       "observed_at": "2026-12-11T02:41:54.665243+00:00",
+       "odds": 1.73,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/vladislav-122",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/12-12-2026-gamba-osaka-tokyo-verdy",
+       "published_at": "2026-12-11T03:21:00+00:00",
+       "observed_at": "2026-12-11T03:23:54.314114+00:00",
+       "odds": 1.73,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/maksim-afanasev-4",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/12-12-2026-gamba-osaka-tokyo-verdy",
+       "published_at": "2026-12-11T03:38:00+00:00",
+       "observed_at": "2026-12-11T03:43:54.786852+00:00",
+       "odds": 1.73,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/vpered-tekstilshik",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/12-12-2026-gamba-osaka-tokyo-verdy",
+       "published_at": "2026-12-11T06:22:00+00:00",
+       "observed_at": "2026-12-11T06:26:05.552676+00:00",
+       "odds": 1.73,
        "price_kind": "author_recorded"
       }
      ]
@@ -121223,18 +121294,6 @@
    }
   ],
   "deferred": {
-   "2d047d3913b74f15d903": "2026-12-12T08:55:51.141280+03:00",
-   "b20b5b950fbed739b28f": "2026-12-12T08:55:51.141280+03:00",
-   "965064df30d43b7356e0": "2026-12-12T08:55:51.141280+03:00",
-   "e1c6799402b948f971e4": "2026-12-12T08:55:51.141280+03:00",
-   "ad706eb7b6bf5f260aa6": "2026-12-12T08:55:51.141280+03:00",
-   "ebde81582232aa20a447": "2026-12-12T08:55:51.141280+03:00",
-   "1a3799a77ff40accde7a": "2026-12-12T08:57:51.337878+03:00",
-   "bfb3b8d2209e4aeff809": "2026-12-12T08:57:51.337878+03:00",
-   "c28749ea5affa23792ed": "2026-12-12T08:57:51.337878+03:00",
-   "8f94a1dbf6d8fe53d608": "2026-12-12T08:57:51.337878+03:00",
-   "db6d6094c6827a8e1680": "2026-12-12T08:57:51.337878+03:00",
-   "8af17e2316b30aec5cff": "2026-12-12T08:57:51.337878+03:00",
    "b7ca9ff5afab7f90ab0d": "2026-12-12T09:01:51.836975+03:00",
    "df62eedd1674d71fb2e1": "2026-12-12T09:01:51.836975+03:00",
    "a619e661a3c3a747bb98": "2026-12-12T09:01:51.836975+03:00",
@@ -121244,7 +121303,13 @@
    "3c3578a9be7d44e64768": "2026-12-12T09:05:50.914113+03:00",
    "9ac13cb1f18e5914bbb5": "2026-12-12T09:05:50.914113+03:00",
    "4d6fe66570bf9ba410fd": "2026-12-12T09:05:50.914113+03:00",
-   "f99a3ed4121b0ab53f7e": "2026-12-12T09:05:50.914113+03:00"
+   "f99a3ed4121b0ab53f7e": "2026-12-12T09:05:50.914113+03:00",
+   "1a3799a77ff40accde7a": "2026-12-12T09:19:50.886564+03:00",
+   "c28749ea5affa23792ed": "2026-12-12T09:19:50.886564+03:00",
+   "8f94a1dbf6d8fe53d608": "2026-12-12T09:19:50.886564+03:00",
+   "db6d6094c6827a8e1680": "2026-12-12T09:19:50.886564+03:00",
+   "8af17e2316b30aec5cff": "2026-12-12T09:19:50.886564+03:00",
+   "2d047d3913b74f15d903": "2026-12-12T09:19:50.886564+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
