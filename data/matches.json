@@ -21097,15 +21097,814 @@
   "sport": "football",
   "div": "N1",
   "reason": "no_qualified_real_market",
-  "retry_at": 1797088416.804513
+  "retry_at": 1797089022.132815
  },
  "401885373": {
-  "status": "waiting_data",
-  "kickoff": "2026-12-12T18:30:00+03:00",
-  "sport": "football",
+  "id": "401885373",
   "div": "P1",
-  "reason": "edge_below_minimum",
-  "retry_at": 1797088416.804513
+  "slug": "por.1",
+  "kickoff": "2026-12-12T18:30:00+03:00",
+  "state": "pre",
+  "completed": false,
+  "status": "reviewed",
+  "detail": "Scheduled",
+  "home": {
+   "id": "12216",
+   "name": "Estoril",
+   "short": "Estoril",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12216.png",
+   "color": "ffea01",
+   "alt": "293dc2",
+   "form": "DLLLL",
+   "score": "0",
+   "ru": "Эшторил"
+  },
+  "away": {
+   "id": "12215",
+   "name": "Santa Clara",
+   "short": "Santa Clara",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12215.png",
+   "color": "C60000",
+   "alt": "ddbf64",
+   "form": "DWLWL",
+   "score": "0",
+   "ru": "Санта-Клара"
+  },
+  "odds": {
+   "H": 2.85,
+   "D": 3.25,
+   "A": 2.5,
+   "line": 2.5,
+   "over": 2.0,
+   "under": 1.769,
+   "spread_h": [
+    0.5,
+    1.526
+   ],
+   "spread_a": [
+    -0.5,
+    2.35
+   ]
+  },
+  "venue": "Estádio António Coimbra da Mota",
+  "clock": "0'",
+  "goals": [],
+  "open": {
+   "A": 0.3796
+  },
+  "top": false,
+  "lam": [
+   1.2106065744720467,
+   1.3074747763799555
+  ],
+  "probs": {
+   "H": 0.33252724894469005,
+   "D": 0.28893799054367864,
+   "A": 0.3785347605116316,
+   "1X": 0.6214652394883687,
+   "12": 0.711062009456322,
+   "X2": 0.6674727510553102,
+   "BTTS_Y": 0.5223032854359327,
+   "BTTS_N": 0.47769671456406754,
+   "O15": 0.7266008046757232,
+   "U15": 0.2733991953242773,
+   "O25": 0.46081646159087647,
+   "U25": 0.5391835384091238,
+   "O35": 0.24629572660576873,
+   "U35": 0.7537042733942314,
+   "H_O05": 0.7019835243437894,
+   "H_O15": 0.3412028196133913,
+   "A_O05": 0.7294976873972597,
+   "A_O15": 0.3758227367167304,
+   "H-1.5": 0.14461969377717337,
+   "A+1.5": 0.8553803062228269,
+   "A-1.5": 0.1747747467391774,
+   "H+1.5": 0.8252252532608229,
+   "H-2.5": 0.047517110113080775,
+   "A-2.5": 0.06151088420448994,
+   "H+2.5": 0.9384891157955101,
+   "A+2.5": 0.9524828898869195,
+   "O45": 0.11125056107150272,
+   "U45": 0.8887494389284974,
+   "H_O25": 0.12282107306875246,
+   "A_O25": 0.14461219819062207,
+   "H&O15": 0.24514316180883178,
+   "A&O15": 0.2833417260180968,
+   "H&BTTS": 0.1528470100368337,
+   "A&BTTS": 0.1713403585503047,
+   "1X&U35": 0.4761600677522022,
+   "X2&U35": 0.5061733051250842,
+   "BTTS&O25": 0.384496259647762,
+   "HT_H": 0.2607312668523473,
+   "HT_D": 0.45032333997306767,
+   "HT_A": 0.2889453931745849,
+   "HT_O05": 0.6697211167212771,
+   "HT_U05": 0.33027888327872323,
+   "HT_O15": 0.3213411722477296,
+   "HT_U15": 0.6786588277522703
+  },
+  "scores": [
+   [
+    "1:1",
+    0.13780702578817075
+   ],
+   [
+    "0:1",
+    0.09519303449353474
+   ],
+   [
+    "0:0",
+    0.09082207369488425
+   ]
+  ],
+  "main": {
+   "key": "A",
+   "label": "П2",
+   "p": 0.3785,
+   "odds": 2.45,
+   "est": false,
+   "stake": 0.5,
+   "strategy": "external_trial",
+   "selection_mode": "external_fallback",
+   "trial_expires_at": null,
+   "probability_origin": "baseline_model",
+   "model_edge": -0.07259,
+   "source_count": 6,
+   "source_refs": [
+    {
+     "author": "/predictors/artem-iakovlev",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/12-12-2026-estoril-praia-santa-clara-azores",
+     "published_at": "2026-12-12T03:30:00+00:00",
+     "observed_at": "2026-12-12T03:33:17.368594+00:00",
+     "odds": 2.36,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/ksv-sport",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/12-12-2026-estoril-praia-santa-clara-azores",
+     "published_at": "2026-12-12T04:08:00+00:00",
+     "observed_at": "2026-12-12T04:15:18.092204+00:00",
+     "odds": 2.36,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/romashka",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/12-12-2026-estoril-praia-santa-clara-azores",
+     "published_at": "2026-12-12T04:57:00+00:00",
+     "observed_at": "2026-12-12T04:57:51.653826+00:00",
+     "odds": 2.36,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/andrei-suxov-6",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/12-12-2026-estoril-praia-santa-clara-azores",
+     "published_at": "2026-12-12T10:46:00+00:00",
+     "observed_at": "2026-12-12T10:52:42.765428+00:00",
+     "odds": 2.58,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/sergey-skokshin",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/12-12-2026-estoril-praia-santa-clara-azores",
+     "published_at": "2026-12-12T10:48:00+00:00",
+     "observed_at": "2026-12-12T10:52:42.765428+00:00",
+     "odds": 2.58,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/king-ofthe-hill",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/12-12-2026-estoril-praia-santa-clara-azores",
+     "published_at": "2026-12-12T14:34:00+00:00",
+     "observed_at": "2026-12-12T14:39:43.025378+00:00",
+     "odds": 2.58,
+     "price_kind": "author_recorded"
+    }
+   ]
+  },
+  "bold": {},
+  "value": null,
+  "odds_src": "среднее по букмекерам",
+  "model_w": 0.0,
+  "learned_n": 1827,
+  "stavka_signal": {
+   "status": "baseline_better",
+   "weight": 0.0,
+   "authors": 6,
+   "votes": {
+    "A": 5.902119053972322
+   },
+   "source": "https://stavka.tv",
+   "snapshot": "P1|401885373"
+  },
+  "research": {
+   "articles": [],
+   "dossier": {
+    "observed_at": "2026-12-12T14:59:58.212523+00:00",
+    "kickoff": "2026-12-12T15:30:00+00:00",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/summary?event=401885373",
+    "status": "available",
+    "facts": {
+     "table": {
+      "437": {
+       "rank": "1",
+       "gp": "13",
+       "w": "12",
+       "d": "1",
+       "l": "0",
+       "gd": "+24",
+       "pts": "37",
+       "of": 18,
+       "raw": {
+        "GP": "13",
+        "L": "0",
+        "GD": "+24",
+        "P": "37",
+        "D": "1",
+        "W": "12",
+        "R": "1",
+        "Total": "12-1-0"
+       },
+       "group": "Portuguese Primeira Liga Standings"
+      },
+      "1929": {
+       "rank": "2",
+       "gp": "13",
+       "w": "11",
+       "d": "1",
+       "l": "1",
+       "gd": "+28",
+       "pts": "34",
+       "of": 18,
+       "raw": {
+        "GP": "13",
+        "L": "1",
+        "GD": "+28",
+        "P": "34",
+        "D": "1",
+        "W": "11",
+        "R": "2",
+        "Total": "11-1-1"
+       },
+       "group": "Portuguese Primeira Liga Standings"
+      },
+      "2250": {
+       "rank": "3",
+       "gp": "13",
+       "w": "8",
+       "d": "3",
+       "l": "2",
+       "gd": "+12",
+       "pts": "27",
+       "of": 18,
+       "raw": {
+        "GP": "13",
+        "L": "2",
+        "GD": "+12",
+        "P": "27",
+        "D": "3",
+        "W": "8",
+        "R": "3",
+        "Total": "8-3-2"
+       },
+       "group": "Portuguese Primeira Liga Standings"
+      },
+      "12215": {
+       "rank": "4",
+       "gp": "13",
+       "w": "7",
+       "d": "4",
+       "l": "2",
+       "gd": "+10",
+       "pts": "25",
+       "of": 18,
+       "raw": {
+        "GP": "13",
+        "L": "2",
+        "GD": "+10",
+        "P": "25",
+        "D": "4",
+        "W": "7",
+        "R": "4",
+        "Total": "7-4-2"
+       },
+       "group": "Portuguese Primeira Liga Standings"
+      },
+      "15784": {
+       "rank": "5",
+       "gp": "14",
+       "w": "6",
+       "d": "4",
+       "l": "4",
+       "gd": "+4",
+       "pts": "22",
+       "of": 18,
+       "raw": {
+        "GP": "14",
+        "L": "4",
+        "GD": "+4",
+        "P": "22",
+        "D": "4",
+        "W": "6",
+        "R": "5",
+        "Total": "6-4-4"
+       },
+       "group": "Portuguese Primeira Liga Standings"
+      },
+      "3699": {
+       "rank": "6",
+       "gp": "13",
+       "w": "6",
+       "d": "3",
+       "l": "4",
+       "gd": "+4",
+       "pts": "21",
+       "of": 18,
+       "raw": {
+        "GP": "13",
+        "L": "4",
+        "GD": "+4",
+        "P": "21",
+        "D": "3",
+        "W": "6",
+        "R": "6",
+        "Total": "6-3-4"
+       },
+       "group": "Portuguese Primeira Liga Standings"
+      },
+      "21607": {
+       "rank": "7",
+       "gp": "14",
+       "w": "6",
+       "d": "3",
+       "l": "5",
+       "gd": "-1",
+       "pts": "21",
+       "of": 18,
+       "raw": {
+        "GP": "14",
+        "L": "5",
+        "GD": "-1",
+        "P": "21",
+        "D": "3",
+        "W": "6",
+        "R": "7",
+        "Total": "6-3-5"
+       },
+       "group": "Portuguese Primeira Liga Standings"
+      },
+      "2994": {
+       "rank": "8",
+       "gp": "13",
+       "w": "6",
+       "d": "3",
+       "l": "4",
+       "gd": "+3",
+       "pts": "21",
+       "of": 18,
+       "raw": {
+        "GP": "13",
+        "L": "4",
+        "GD": "+3",
+        "P": "21",
+        "D": "3",
+        "W": "6",
+        "R": "8",
+        "Total": "6-3-4"
+       },
+       "group": "Portuguese Primeira Liga Standings"
+      },
+      "21613": {
+       "rank": "9",
+       "gp": "13",
+       "w": "5",
+       "d": "3",
+       "l": "5",
+       "gd": "+2",
+       "pts": "18",
+       "of": 18,
+       "raw": {
+        "GP": "13",
+        "L": "5",
+        "GD": "+2",
+        "P": "18",
+        "D": "3",
+        "W": "5",
+        "R": "9",
+        "Total": "5-3-5"
+       },
+       "group": "Portuguese Primeira Liga Standings"
+      },
+      "12698": {
+       "rank": "10",
+       "gp": "13",
+       "w": "4",
+       "d": "4",
+       "l": "5",
+       "gd": "-1",
+       "pts": "16",
+       "of": 18,
+       "raw": {
+        "GP": "13",
+        "L": "5",
+        "GD": "-1",
+        "P": "16",
+        "D": "4",
+        "W": "4",
+        "R": "10",
+        "Total": "4-4-5"
+       },
+       "group": "Portuguese Primeira Liga Standings"
+      },
+      "3696": {
+       "rank": "11",
+       "gp": "13",
+       "w": "4",
+       "d": "2",
+       "l": "7",
+       "gd": "-9",
+       "pts": "14",
+       "of": 18,
+       "raw": {
+        "GP": "13",
+        "L": "7",
+        "GD": "-9",
+        "P": "14",
+        "D": "2",
+        "W": "4",
+        "R": "11",
+        "Total": "4-2-7"
+       },
+       "group": "Portuguese Primeira Liga Standings"
+      },
+      "21610": {
+       "rank": "12",
+       "gp": "13",
+       "w": "3",
+       "d": "5",
+       "l": "5",
+       "gd": "-4",
+       "pts": "14",
+       "of": 18,
+       "raw": {
+        "GP": "13",
+        "L": "5",
+        "GD": "-4",
+        "P": "14",
+        "D": "5",
+        "W": "3",
+        "R": "12",
+        "Total": "3-5-5"
+       },
+       "group": "Portuguese Primeira Liga Standings"
+      },
+      "3472": {
+       "rank": "13",
+       "gp": "13",
+       "w": "4",
+       "d": "1",
+       "l": "8",
+       "gd": "-11",
+       "pts": "13",
+       "of": 18,
+       "raw": {
+        "GP": "13",
+        "L": "8",
+        "GD": "-11",
+        "P": "13",
+        "D": "1",
+        "W": "4",
+        "R": "13",
+        "Total": "4-1-8"
+       },
+       "group": "Portuguese Primeira Liga Standings"
+      },
+      "5309": {
+       "rank": "14",
+       "gp": "13",
+       "w": "2",
+       "d": "5",
+       "l": "6",
+       "gd": "-1",
+       "pts": "11",
+       "of": 18,
+       "raw": {
+        "GP": "13",
+        "L": "6",
+        "GD": "-1",
+        "P": "11",
+        "D": "5",
+        "W": "2",
+        "R": "14",
+        "Total": "2-5-6"
+       },
+       "group": "Portuguese Primeira Liga Standings"
+      },
+      "21581": {
+       "rank": "15",
+       "gp": "13",
+       "w": "2",
+       "d": "4",
+       "l": "7",
+       "gd": "-14",
+       "pts": "10",
+       "of": 18,
+       "raw": {
+        "GP": "13",
+        "L": "7",
+        "GD": "-14",
+        "P": "10",
+        "D": "4",
+        "W": "2",
+        "R": "15",
+        "Total": "2-4-7"
+       },
+       "group": "Portuguese Primeira Liga Standings"
+      },
+      "3822": {
+       "rank": "16",
+       "gp": "13",
+       "w": "2",
+       "d": "3",
+       "l": "8",
+       "gd": "-15",
+       "pts": "9",
+       "of": 18,
+       "raw": {
+        "GP": "13",
+        "L": "8",
+        "GD": "-15",
+        "P": "9",
+        "D": "3",
+        "W": "2",
+        "R": "16",
+        "Total": "2-3-8"
+       },
+       "group": "Portuguese Primeira Liga Standings"
+      },
+      "552": {
+       "rank": "17",
+       "gp": "12",
+       "w": "2",
+       "d": "2",
+       "l": "8",
+       "gd": "-14",
+       "pts": "8",
+       "of": 18,
+       "raw": {
+        "GP": "12",
+        "L": "8",
+        "GD": "-14",
+        "P": "8",
+        "D": "2",
+        "W": "2",
+        "R": "17",
+        "Total": "2-2-8"
+       },
+       "group": "Portuguese Primeira Liga Standings"
+      },
+      "12216": {
+       "rank": "18",
+       "gp": "12",
+       "w": "0",
+       "d": "3",
+       "l": "9",
+       "gd": "-17",
+       "pts": "3",
+       "of": 18,
+       "raw": {
+        "GP": "12",
+        "L": "9",
+        "GD": "-17",
+        "P": "3",
+        "D": "3",
+        "W": "0",
+        "R": "18",
+        "Total": "0-3-9"
+       },
+       "group": "Portuguese Primeira Liga Standings"
+      }
+     },
+     "last5": {
+      "12216": [
+       {
+        "res": "L",
+        "gf": 1,
+        "ga": 3,
+        "opp": "Moreirense",
+        "home": true,
+        "date": "2026-10-25"
+       },
+       {
+        "res": "L",
+        "gf": 0,
+        "ga": 4,
+        "opp": "FC Porto",
+        "home": false,
+        "date": "2026-10-31"
+       },
+       {
+        "res": "L",
+        "gf": 2,
+        "ga": 3,
+        "opp": "Felgueiras 1932",
+        "home": true,
+        "date": "2026-11-21"
+       },
+       {
+        "res": "L",
+        "gf": 1,
+        "ga": 4,
+        "opp": "Gil Vicente",
+        "home": false,
+        "date": "2026-11-29"
+       },
+       {
+        "res": "D",
+        "gf": 0,
+        "ga": 0,
+        "opp": "Vitória de Guimaraes",
+        "home": true,
+        "date": "2026-12-06"
+       }
+      ],
+      "12215": [
+       {
+        "res": "W",
+        "gf": 2,
+        "ga": 0,
+        "opp": "Maritimo",
+        "home": false,
+        "date": "2026-11-01"
+       },
+       {
+        "res": "L",
+        "gf": 1,
+        "ga": 2,
+        "opp": "Gil Vicente",
+        "home": true,
+        "date": "2026-11-08"
+       },
+       {
+        "res": "L",
+        "gf": 2,
+        "ga": 2,
+        "opp": "Real Valladolid",
+        "home": false,
+        "date": "2026-11-11"
+       },
+       {
+        "res": "W",
+        "gf": 2,
+        "ga": 0,
+        "opp": "Moreirense",
+        "home": false,
+        "date": "2026-11-28"
+       },
+       {
+        "res": "D",
+        "gf": 2,
+        "ga": 2,
+        "opp": "FC Porto",
+        "home": true,
+        "date": "2026-12-05"
+       }
+      ]
+     },
+     "h2h": [
+      {
+       "date": "2026-01-31",
+       "home_id": "12215",
+       "hs": "2",
+       "as": "4"
+      },
+      {
+       "date": "2025-09-06",
+       "home_id": "12216",
+       "hs": "0",
+       "as": "1"
+      },
+      {
+       "date": "2025-01-18",
+       "home_id": "12215",
+       "hs": "2",
+       "as": "3"
+      },
+      {
+       "date": "2024-08-11",
+       "home_id": "12216",
+       "hs": "1",
+       "as": "4"
+      },
+      {
+       "date": "2023-04-30",
+       "home_id": "12216",
+       "hs": "3",
+       "as": "0"
+      }
+     ],
+     "lineups": {
+      "12216": {
+       "formation": "3-5-2",
+       "starters": [
+        "Yanis Begraoui",
+        "Rafik Guitane",
+        "Stelios Andreou",
+        "Tiago Brito",
+        "Jordan Holsgrove",
+        "Axel Camblan",
+        "Ricard Sánchez",
+        "Samuel Amissah",
+        "João Carvalho",
+        "Martin Turk",
+        "Ferro"
+       ]
+      },
+      "12215": {
+       "formation": "4-2-3-1",
+       "starters": [
+        "Lucas França",
+        "Pedro Pacheco",
+        "Tiago Duarte",
+        "Guilherme Romão",
+        "Emanuel Moreira",
+        "Djé",
+        "Pedro Ferreira",
+        "Brenner",
+        "Daniel Borges",
+        "Vinícius Lopes",
+        "Gonçalo Paciência"
+       ]
+      }
+     },
+     "leaders": {
+      "12216": [
+       [
+        "Goals",
+        "Yanis Begraoui",
+        "Matches: 9, Goals: 3"
+       ],
+       [
+        "Assists",
+        "João Carvalho",
+        "Matches: 11, Assists: 1"
+       ],
+       [
+        "Total Shots",
+        "João Carvalho",
+        "25"
+       ]
+      ],
+      "12215": [
+       [
+        "Goals",
+        "Gonçalo Paciência",
+        "Matches: 11, Goals: 5"
+       ],
+       [
+        "Assists",
+        "Djé",
+        "Matches: 12, Assists: 3"
+       ],
+       [
+        "Total Shots",
+        "Gonçalo Paciência",
+        "27"
+       ]
+      ]
+     },
+     "venue": "Estádio António Coimbra da Mota",
+     "city": "Estoril"
+    }
+   }
+  },
+  "extra": {
+   "corners": {
+    "home": 5.449573520050922,
+    "away": 4.5160025461489495,
+    "total": 9.965576066199873,
+    "lines": {
+     "8.5": 0.6632909075450877,
+     "9.5": 0.5377561614952739,
+     "10.5": 0.412653555424223
+    }
+   },
+   "cards": {
+    "total": 4.675,
+    "lines": {
+     "3.5": 0.6863640599940297,
+     "4.5": 0.5007595537115106,
+     "5.5": 0.32721934033735467
+    }
+   }
+  },
+  "msg_id": 12127,
+  "btn": 2
  },
  "401896803": {
   "status": "waiting_data",
@@ -21113,7 +21912,7 @@
   "sport": "football",
   "div": "G1",
   "reason": "edge_below_minimum",
-  "retry_at": 1797088416.804513
+  "retry_at": 1797089022.132815
  },
  "401888227": {
   "status": "waiting_data",
@@ -21138,5 +21937,21 @@
   "div": "KSA",
   "reason": "no_qualified_real_market",
   "retry_at": 1797088781.226288
+ },
+ "401899498": {
+  "status": "waiting_data",
+  "kickoff": "2026-12-12T19:15:00+03:00",
+  "sport": "football",
+  "div": "I2",
+  "reason": "no_qualified_real_market",
+  "retry_at": 1797089022.132815
+ },
+ "401876370": {
+  "status": "waiting_data",
+  "kickoff": "2026-12-12T19:15:00+03:00",
+  "sport": "football",
+  "div": "F1",
+  "reason": "edge_below_minimum",
+  "retry_at": 1797089022.132815
  }
 }
