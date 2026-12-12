@@ -21988,12 +21988,1092 @@
   "retry_at": 1797095813.66337
  },
  "401878742": {
-  "status": "waiting_data",
-  "kickoff": "2026-12-12T20:30:00+03:00",
-  "sport": "football",
+  "id": "401878742",
   "div": "E0",
-  "reason": "no_qualified_real_market",
-  "retry_at": 1797095574.107685
+  "slug": "eng.1",
+  "kickoff": "2026-12-12T20:30:00+03:00",
+  "state": "pre",
+  "completed": false,
+  "status": "reviewed",
+  "detail": "Scheduled",
+  "home": {
+   "id": "382",
+   "name": "Manchester City",
+   "short": "Man City",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+   "color": "99c5ea",
+   "alt": "000000",
+   "form": "LDWDD",
+   "score": "0",
+   "ru": "Манчестер Сити"
+  },
+  "away": {
+   "id": "363",
+   "name": "Chelsea",
+   "short": "Chelsea",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+   "color": "144992",
+   "alt": "FFFFFF",
+   "form": "WWLLL",
+   "score": "0",
+   "ru": "Челси"
+  },
+  "odds": {
+   "H": 1.645,
+   "D": 4.4,
+   "A": 4.7,
+   "line": 3.5,
+   "over": 2.25,
+   "under": 1.645,
+   "spread_h": [
+    -0.5,
+    1.588
+   ],
+   "spread_a": [
+    0.5,
+    2.2
+   ]
+  },
+  "venue": "Etihad Stadium",
+  "clock": "0'",
+  "goals": [],
+  "open": {
+   "H": 0.579
+  },
+  "top": false,
+  "lam": [
+   2.1984655416443752,
+   1.2134414004731426
+  ],
+  "probs": {
+   "H": 0.5902844653302712,
+   "D": 0.21433397899576284,
+   "A": 0.1953815556739663,
+   "1X": 0.8046184443260342,
+   "12": 0.7856660210042379,
+   "X2": 0.40971553466972915,
+   "BTTS_Y": 0.6318688116326329,
+   "BTTS_N": 0.3681311883673679,
+   "O15": 0.8615383960551657,
+   "U15": 0.1384616039448351,
+   "O25": 0.662544640999446,
+   "U25": 0.3374553590005547,
+   "O35": 0.44423320057786575,
+   "U35": 0.5557667994221344,
+   "H_O05": 0.8890245059502586,
+   "H_O15": 0.6450487063149394,
+   "A_O05": 0.7028271523901137,
+   "A_O15": 0.34222531600377987,
+   "H-1.5": 0.3741580920759401,
+   "A+1.5": 0.6258419079240604,
+   "A-1.5": 0.0792442597610066,
+   "H+1.5": 0.920755740238994,
+   "H-2.5": 0.19524995102255627,
+   "A-2.5": 0.02474025752790053,
+   "H+2.5": 0.9752597424721001,
+   "A+2.5": 0.8047500489774442,
+   "O45": 0.2580186207983501,
+   "U45": 0.7419813792016502,
+   "H_O25": 0.37686251206824817,
+   "A_O25": 0.12344071732487025,
+   "H&O15": 0.52481973191533,
+   "A&O15": 0.16240183843633416,
+   "H&BTTS": 0.3331287710126455,
+   "A&BTTS": 0.12442321491648557,
+   "1X&U35": 0.4353085297535391,
+   "X2&U35": 0.25549179405376266,
+   "BTTS&O25": 0.5368524405397271,
+   "HT_H": 0.4439418695399244,
+   "HT_D": 0.36703349657036394,
+   "HT_A": 0.1890246338897118,
+   "HT_O05": 0.7753134624713587,
+   "HT_U05": 0.22468653752864123,
+   "HT_O15": 0.4632462413612963,
+   "HT_U15": 0.536753758638704
+  },
+  "scores": [
+   [
+    "2:1",
+    0.09670843413881848
+   ],
+   [
+    "1:1",
+    0.0950163710929057
+   ],
+   [
+    "2:0",
+    0.07969765503394735
+   ]
+  ],
+  "main": {
+   "key": "H",
+   "label": "П1",
+   "p": 0.5903,
+   "odds": 1.59,
+   "est": false,
+   "stake": 0.5,
+   "strategy": "external_trial",
+   "selection_mode": "external_fallback",
+   "trial_expires_at": null,
+   "probability_origin": "baseline_model",
+   "model_edge": -0.06145,
+   "source_count": 17,
+   "source_refs": [
+    {
+     "author": "/predictors/alan-sirer",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/12-12-2026-manchester-city-chelsea",
+     "published_at": "2026-12-11T08:49:00+00:00",
+     "observed_at": "2026-12-12T01:04:17.877099+00:00",
+     "odds": 1.56,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/viktor-loginov-2",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/12-12-2026-manchester-city-chelsea",
+     "published_at": "2026-12-11T09:41:00+00:00",
+     "observed_at": "2026-12-12T01:04:17.877099+00:00",
+     "odds": 1.62,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "expert:александр москвин",
+     "provider": "metaratings",
+     "source": "https://metaratings.ru/prognozy/futbol/manchester-siti-chelsi-prognoz-na-match-apl-12-dekabrya-2026-goda/",
+     "published_at": "2026-12-11T15:16:41+00:00",
+     "observed_at": "2026-12-11T20:57:45.492100+00:00",
+     "odds": 1.61,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/oleg-m-3",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/12-12-2026-manchester-city-chelsea",
+     "published_at": "2026-12-11T20:54:00+00:00",
+     "observed_at": "2026-12-11T20:57:08.671715+00:00",
+     "odds": 1.62,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/piter-krauc",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/12-12-2026-manchester-city-chelsea",
+     "published_at": "2026-12-11T21:48:00+00:00",
+     "observed_at": "2026-12-12T01:04:17.877099+00:00",
+     "odds": 1.62,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/slava-elsukov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/12-12-2026-manchester-city-chelsea",
+     "published_at": "2026-12-11T22:14:00+00:00",
+     "observed_at": "2026-12-11T22:17:26.280006+00:00",
+     "odds": 1.62,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/gennadii-sovetskix",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/12-12-2026-manchester-city-chelsea",
+     "published_at": "2026-12-11T23:20:00+00:00",
+     "observed_at": "2026-12-11T23:21:28.342808+00:00",
+     "odds": 1.62,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/aleksandr-evmenenko",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/12-12-2026-manchester-city-chelsea",
+     "published_at": "2026-12-11T23:52:00+00:00",
+     "observed_at": "2026-12-12T00:02:17.524341+00:00",
+     "odds": 1.62,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/andrei-vladimirovic-14",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/12-12-2026-manchester-city-chelsea",
+     "published_at": "2026-12-12T01:02:00+00:00",
+     "observed_at": "2026-12-12T01:04:17.877099+00:00",
+     "odds": 1.62,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/rodion-frolov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/12-12-2026-manchester-city-chelsea",
+     "published_at": "2026-12-12T02:22:00+00:00",
+     "observed_at": "2026-12-12T02:29:18.007897+00:00",
+     "odds": 1.62,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/maykl-ari",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/12-12-2026-manchester-city-chelsea",
+     "published_at": "2026-12-12T03:49:00+00:00",
+     "observed_at": "2026-12-12T03:53:17.417305+00:00",
+     "odds": 1.62,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/maksim-b-2",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/12-12-2026-manchester-city-chelsea",
+     "published_at": "2026-12-12T06:17:00+00:00",
+     "observed_at": "2026-12-12T06:21:52.760137+00:00",
+     "odds": 1.62,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/aleksandr-vanturin-7",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/12-12-2026-manchester-city-chelsea",
+     "published_at": "2026-12-12T08:47:00+00:00",
+     "observed_at": "2026-12-12T08:50:26.060870+00:00",
+     "odds": 1.62,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/sasa-ermakov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/12-12-2026-manchester-city-chelsea",
+     "published_at": "2026-12-12T09:49:00+00:00",
+     "observed_at": "2026-12-12T09:52:42.070075+00:00",
+     "odds": 1.62,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/dmitrii-mortvicev",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/12-12-2026-manchester-city-chelsea",
+     "published_at": "2026-12-12T11:29:00+00:00",
+     "observed_at": "2026-12-12T11:33:09.554663+00:00",
+     "odds": 1.62,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/dmitriy-borodin-2",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/12-12-2026-manchester-city-chelsea",
+     "published_at": "2026-12-12T13:32:00+00:00",
+     "observed_at": "2026-12-12T13:38:13.161738+00:00",
+     "odds": 1.66,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/aleksandr-kurbanov-2",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/12-12-2026-manchester-city-chelsea",
+     "published_at": "2026-12-12T16:01:00+00:00",
+     "observed_at": "2026-12-12T16:02:20.051984+00:00",
+     "odds": 1.66,
+     "price_kind": "author_recorded"
+    }
+   ]
+  },
+  "bold": {},
+  "value": null,
+  "odds_src": "среднее по букмекерам",
+  "model_w": 0.0,
+  "learned_n": 1829,
+  "stavka_signal": {
+   "status": "baseline_better",
+   "weight": 0.0,
+   "authors": 22,
+   "votes": {
+    "H": 16.062635525782536,
+    "D": 2.0586490058915725,
+    "A": 1.0000599897647546,
+    "O25": 1.9700348080679317,
+    "U25": 0.9820846646688921
+   },
+   "source": "https://stavka.tv",
+   "snapshot": "E0|401878742"
+  },
+  "research": {
+   "articles": [
+    {
+     "id": "b7e81bca30b57a7bd15aa0e2",
+     "kind": "context",
+     "provider": "livesport",
+     "source": "https://www.livesport.ru/tips/football/2026/12/12/mcity-chelsea/",
+     "sport": "football",
+     "div": "E0",
+     "event_id": "401878742",
+     "kickoff": "2026-12-12T17:30:00+00:00",
+     "published_at": "2026-12-11T07:30:00+00:00",
+     "observed_at": "2026-12-11T20:57:42.702857+00:00",
+     "tables": [
+      [
+       [
+        "",
+        "Букмекер",
+        "1",
+        "x",
+        "2",
+        "Новым игрокам",
+        ""
+       ],
+       [
+        "",
+        "",
+        "1.62",
+        "4.50",
+        "4.80",
+        "Фрибет",
+        "15 000 ₽"
+       ],
+       [
+        "",
+        "",
+        "1.60",
+        "4.29",
+        "4.68",
+        "Фрибет",
+        "30 000 ₽"
+       ],
+       [
+        "",
+        "",
+        "1.61",
+        "4.30",
+        "4.70",
+        "Фрибет всем",
+        "10 000 ₽"
+       ],
+       [
+        "",
+        "",
+        "1.57",
+        "4.60",
+        "4.95",
+        "Фрибет",
+        "1000 ₽"
+       ]
+      ]
+     ]
+    },
+    {
+     "id": "3cb15563f499206977a252cc",
+     "kind": "context",
+     "provider": "metaratings",
+     "source": "https://metaratings.ru/prognozy/futbol/manchester-siti-chelsi-prognoz-na-match-apl-12-dekabrya-2026-goda/",
+     "sport": "football",
+     "div": "E0",
+     "event_id": "401878742",
+     "kickoff": "2026-12-12T17:30:00+00:00",
+     "published_at": "2026-12-11T15:16:41+00:00",
+     "observed_at": "2026-12-11T20:57:45.492100+00:00",
+     "tables": []
+    },
+    {
+     "id": "7f06a173944925e0a4886d09",
+     "kind": "context",
+     "provider": "livesport",
+     "source": "https://www.livesport.ru/tips/football/2026/12/12/mcity-chelsea-brave/",
+     "sport": "football",
+     "div": "E0",
+     "event_id": "401878742",
+     "kickoff": "2026-12-12T17:30:00+00:00",
+     "published_at": "2026-12-12T04:30:00+00:00",
+     "observed_at": "2026-12-12T04:42:16.193680+00:00",
+     "tables": [
+      [
+       [
+        "",
+        "Букмекер",
+        "1",
+        "x",
+        "2",
+        "Новым игрокам",
+        ""
+       ],
+       [
+        "",
+        "",
+        "1.60",
+        "4.60",
+        "4.90",
+        "Фрибет",
+        "15 000 ₽"
+       ],
+       [
+        "",
+        "",
+        "1.60",
+        "4.29",
+        "4.68",
+        "Фрибет",
+        "30 000 ₽"
+       ],
+       [
+        "",
+        "",
+        "1.61",
+        "4.30",
+        "4.70",
+        "Фрибет всем",
+        "10 000 ₽"
+       ],
+       [
+        "",
+        "",
+        "1.57",
+        "4.60",
+        "4.95",
+        "Фрибет",
+        "1000 ₽"
+       ]
+      ]
+     ]
+    }
+   ],
+   "dossier": {
+    "observed_at": "2026-12-12T17:07:14.884561+00:00",
+    "kickoff": "2026-12-12T17:30:00+00:00",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401878742",
+    "status": "available",
+    "facts": {
+     "table": {
+      "359": {
+       "rank": "1",
+       "gp": "14",
+       "w": "9",
+       "d": "4",
+       "l": "1",
+       "gd": "+10",
+       "pts": "31",
+       "of": 20,
+       "raw": {
+        "GP": "14",
+        "L": "1",
+        "GD": "+10",
+        "P": "31",
+        "D": "4",
+        "W": "9",
+        "R": "1",
+        "Total": "9-4-1"
+       },
+       "group": "English Premier League Standings"
+      },
+      "382": {
+       "rank": "2",
+       "gp": "14",
+       "w": "8",
+       "d": "3",
+       "l": "3",
+       "gd": "+10",
+       "pts": "27",
+       "of": 20,
+       "raw": {
+        "GP": "14",
+        "L": "3",
+        "GD": "+10",
+        "P": "27",
+        "D": "3",
+        "W": "8",
+        "R": "2",
+        "Total": "8-3-3"
+       },
+       "group": "English Premier League Standings"
+      },
+      "364": {
+       "rank": "3",
+       "gp": "15",
+       "w": "7",
+       "d": "5",
+       "l": "3",
+       "gd": "+6",
+       "pts": "26",
+       "of": 20,
+       "raw": {
+        "GP": "15",
+        "L": "3",
+        "GD": "+6",
+        "P": "26",
+        "D": "5",
+        "W": "7",
+        "R": "3",
+        "Total": "7-5-3"
+       },
+       "group": "English Premier League Standings"
+      },
+      "337": {
+       "rank": "4",
+       "gp": "15",
+       "w": "6",
+       "d": "7",
+       "l": "2",
+       "gd": "+15",
+       "pts": "25",
+       "of": 20,
+       "raw": {
+        "GP": "15",
+        "L": "2",
+        "GD": "+15",
+        "P": "25",
+        "D": "7",
+        "W": "6",
+        "R": "4",
+        "Total": "6-7-2"
+       },
+       "group": "English Premier League Standings"
+      },
+      "331": {
+       "rank": "5",
+       "gp": "14",
+       "w": "7",
+       "d": "3",
+       "l": "4",
+       "gd": "+16",
+       "pts": "24",
+       "of": 20,
+       "raw": {
+        "GP": "14",
+        "L": "4",
+        "GD": "+16",
+        "P": "24",
+        "D": "3",
+        "W": "7",
+        "R": "5",
+        "Total": "7-3-4"
+       },
+       "group": "English Premier League Standings"
+      },
+      "357": {
+       "rank": "6",
+       "gp": "15",
+       "w": "6",
+       "d": "6",
+       "l": "3",
+       "gd": "+7",
+       "pts": "24",
+       "of": 20,
+       "raw": {
+        "GP": "15",
+        "L": "3",
+        "GD": "+7",
+        "P": "24",
+        "D": "6",
+        "W": "6",
+        "R": "6",
+        "Total": "6-6-3"
+       },
+       "group": "English Premier League Standings"
+      },
+      "363": {
+       "rank": "7",
+       "gp": "14",
+       "w": "7",
+       "d": "1",
+       "l": "6",
+       "gd": "+3",
+       "pts": "22",
+       "of": 20,
+       "raw": {
+        "GP": "14",
+        "L": "6",
+        "GD": "+3",
+        "P": "22",
+        "D": "1",
+        "W": "7",
+        "R": "7",
+        "Total": "7-1-6"
+       },
+       "group": "English Premier League Standings"
+      },
+      "349": {
+       "rank": "8",
+       "gp": "14",
+       "w": "6",
+       "d": "4",
+       "l": "4",
+       "gd": "+3",
+       "pts": "22",
+       "of": 20,
+       "raw": {
+        "GP": "14",
+        "L": "4",
+        "GD": "+3",
+        "P": "22",
+        "D": "4",
+        "W": "6",
+        "R": "8",
+        "Total": "6-4-4"
+       },
+       "group": "English Premier League Standings"
+      },
+      "361": {
+       "rank": "9",
+       "gp": "15",
+       "w": "6",
+       "d": "4",
+       "l": "5",
+       "gd": "+1",
+       "pts": "22",
+       "of": 20,
+       "raw": {
+        "GP": "15",
+        "L": "5",
+        "GD": "+1",
+        "P": "22",
+        "D": "4",
+        "W": "6",
+        "R": "9",
+        "Total": "6-4-5"
+       },
+       "group": "English Premier League Standings"
+      },
+      "306": {
+       "rank": "10",
+       "gp": "14",
+       "w": "5",
+       "d": "6",
+       "l": "3",
+       "gd": "+5",
+       "pts": "21",
+       "of": 20,
+       "raw": {
+        "GP": "14",
+        "L": "3",
+        "GD": "+5",
+        "P": "21",
+        "D": "6",
+        "W": "5",
+        "R": "10",
+        "Total": "5-6-3"
+       },
+       "group": "English Premier League Standings"
+      },
+      "367": {
+       "rank": "11",
+       "gp": "14",
+       "w": "5",
+       "d": "5",
+       "l": "4",
+       "gd": "+3",
+       "pts": "20",
+       "of": 20,
+       "raw": {
+        "GP": "14",
+        "L": "4",
+        "GD": "+3",
+        "P": "20",
+        "D": "5",
+        "W": "5",
+        "R": "11",
+        "Total": "5-5-4"
+       },
+       "group": "English Premier League Standings"
+      },
+      "362": {
+       "rank": "12",
+       "gp": "14",
+       "w": "4",
+       "d": "7",
+       "l": "3",
+       "gd": "-2",
+       "pts": "19",
+       "of": 20,
+       "raw": {
+        "GP": "14",
+        "L": "3",
+        "GD": "-2",
+        "P": "19",
+        "D": "7",
+        "W": "4",
+        "R": "12",
+        "Total": "4-7-3"
+       },
+       "group": "English Premier League Standings"
+      },
+      "368": {
+       "rank": "13",
+       "gp": "14",
+       "w": "4",
+       "d": "6",
+       "l": "4",
+       "gd": "-3",
+       "pts": "18",
+       "of": 20,
+       "raw": {
+        "GP": "14",
+        "L": "4",
+        "GD": "-3",
+        "P": "18",
+        "D": "6",
+        "W": "4",
+        "R": "13",
+        "Total": "4-6-4"
+       },
+       "group": "English Premier League Standings"
+      },
+      "388": {
+       "rank": "14",
+       "gp": "14",
+       "w": "5",
+       "d": "0",
+       "l": "9",
+       "gd": "-11",
+       "pts": "15",
+       "of": 20,
+       "raw": {
+        "GP": "14",
+        "L": "9",
+        "GD": "-11",
+        "P": "15",
+        "D": "0",
+        "W": "5",
+        "R": "14",
+        "Total": "5-0-9"
+       },
+       "group": "English Premier League Standings"
+      },
+      "393": {
+       "rank": "15",
+       "gp": "14",
+       "w": "3",
+       "d": "5",
+       "l": "6",
+       "gd": "-5",
+       "pts": "14",
+       "of": 20,
+       "raw": {
+        "GP": "14",
+        "L": "6",
+        "GD": "-5",
+        "P": "14",
+        "D": "5",
+        "W": "3",
+        "R": "15",
+        "Total": "3-5-6"
+       },
+       "group": "English Premier League Standings"
+      },
+      "370": {
+       "rank": "16",
+       "gp": "15",
+       "w": "2",
+       "d": "7",
+       "l": "6",
+       "gd": "-5",
+       "pts": "13",
+       "of": 20,
+       "raw": {
+        "GP": "15",
+        "L": "6",
+        "GD": "-5",
+        "P": "13",
+        "D": "7",
+        "W": "2",
+        "R": "16",
+        "Total": "2-7-6"
+       },
+       "group": "English Premier League Standings"
+      },
+      "366": {
+       "rank": "17",
+       "gp": "14",
+       "w": "3",
+       "d": "3",
+       "l": "8",
+       "gd": "-11",
+       "pts": "12",
+       "of": 20,
+       "raw": {
+        "GP": "14",
+        "L": "8",
+        "GD": "-11",
+        "P": "12",
+        "D": "3",
+        "W": "3",
+        "R": "17",
+        "Total": "3-3-8"
+       },
+       "group": "English Premier League Standings"
+      },
+      "373": {
+       "rank": "18",
+       "gp": "15",
+       "w": "3",
+       "d": "3",
+       "l": "9",
+       "gd": "-13",
+       "pts": "12",
+       "of": 20,
+       "raw": {
+        "GP": "15",
+        "L": "9",
+        "GD": "-13",
+        "P": "12",
+        "D": "3",
+        "W": "3",
+        "R": "18",
+        "Total": "3-3-9"
+       },
+       "group": "English Premier League Standings"
+      },
+      "360": {
+       "rank": "19",
+       "gp": "14",
+       "w": "2",
+       "d": "5",
+       "l": "7",
+       "gd": "-12",
+       "pts": "11",
+       "of": 20,
+       "raw": {
+        "GP": "14",
+        "L": "7",
+        "GD": "-12",
+        "P": "11",
+        "D": "5",
+        "W": "2",
+        "R": "19",
+        "Total": "2-5-7"
+       },
+       "group": "English Premier League Standings"
+      },
+      "384": {
+       "rank": "20",
+       "gp": "14",
+       "w": "2",
+       "d": "2",
+       "l": "10",
+       "gd": "-17",
+       "pts": "8",
+       "of": 20,
+       "raw": {
+        "GP": "14",
+        "L": "10",
+        "GD": "-17",
+        "P": "8",
+        "D": "2",
+        "W": "2",
+        "R": "20",
+        "Total": "2-2-10"
+       },
+       "group": "English Premier League Standings"
+      }
+     },
+     "last5": {
+      "382": [
+       {
+        "res": "D",
+        "gf": 2,
+        "ga": 2,
+        "opp": "Napoli",
+        "home": true,
+        "date": "2026-11-24"
+       },
+       {
+        "res": "D",
+        "gf": 2,
+        "ga": 2,
+        "opp": "Arsenal",
+        "home": false,
+        "date": "2026-11-29"
+       },
+       {
+        "res": "W",
+        "gf": 2,
+        "ga": 0,
+        "opp": "Leeds United",
+        "home": true,
+        "date": "2026-12-02"
+       },
+       {
+        "res": "D",
+        "gf": 1,
+        "ga": 1,
+        "opp": "Brentford",
+        "home": false,
+        "date": "2026-12-05"
+       },
+       {
+        "res": "L",
+        "gf": 1,
+        "ga": 2,
+        "opp": "Barcelona",
+        "home": false,
+        "date": "2026-12-08"
+       }
+      ],
+      "363": [
+       {
+        "res": "L",
+        "gf": 0,
+        "ga": 1,
+        "opp": "Sunderland",
+        "home": false,
+        "date": "2026-11-08"
+       },
+       {
+        "res": "L",
+        "gf": 1,
+        "ga": 4,
+        "opp": "Leeds United",
+        "home": true,
+        "date": "2026-11-21"
+       },
+       {
+        "res": "L",
+        "gf": 2,
+        "ga": 3,
+        "opp": "Nottingham Forest",
+        "home": false,
+        "date": "2026-11-27"
+       },
+       {
+        "res": "W",
+        "gf": 2,
+        "ga": 1,
+        "opp": "Crystal Palace",
+        "home": true,
+        "date": "2026-12-02"
+       },
+       {
+        "res": "W",
+        "gf": 3,
+        "ga": 0,
+        "opp": "Liverpool",
+        "home": true,
+        "date": "2026-12-05"
+       }
+      ]
+     },
+     "h2h": [
+      {
+       "date": "2026-05-16",
+       "home_id": "363",
+       "hs": "0",
+       "as": "1"
+      },
+      {
+       "date": "2026-04-12",
+       "home_id": "363",
+       "hs": "0",
+       "as": "3"
+      },
+      {
+       "date": "2026-01-04",
+       "home_id": "382",
+       "hs": "1",
+       "as": "1"
+      },
+      {
+       "date": "2025-01-25",
+       "home_id": "382",
+       "hs": "3",
+       "as": "1"
+      },
+      {
+       "date": "2024-08-18",
+       "home_id": "363",
+       "hs": "0",
+       "as": "2"
+      }
+     ],
+     "lineups": {
+      "382": {
+       "formation": "4-2-3-1",
+       "starters": [
+        "Gianluigi Donnarumma",
+        "Marc Guéhi",
+        "Rúben Dias",
+        "Josko Gvardiol",
+        "Abdukodir Khusanov",
+        "Enzo Fernández",
+        "Ayyoub Bouaddi",
+        "Elliot Anderson",
+        "Erling Haaland",
+        "Jérémy Doku",
+        "Antoine Semenyo"
+       ]
+      },
+      "363": {
+       "formation": "4-2-3-1",
+       "starters": [
+        "Emiliano Martínez",
+        "Levi Colwill",
+        "Josh Acheampong",
+        "Pep Chavarría",
+        "Marco Palestra",
+        "Morgan Rogers",
+        "Romeo Lavia",
+        "Moisés Caicedo",
+        "Emmanuel Emegha",
+        "Pedro Neto",
+        "Cole Palmer"
+       ]
+      }
+     },
+     "leaders": {
+      "382": [
+       [
+        "Goals",
+        "Erling Haaland",
+        "Matches: 14, Goals: 12"
+       ],
+       [
+        "Assists",
+        "Josko Gvardiol",
+        "Matches: 14, Assists: 4"
+       ],
+       [
+        "Total Shots",
+        "Erling Haaland",
+        "48"
+       ]
+      ],
+      "363": [
+       [
+        "Goals",
+        "Morgan Rogers",
+        "Matches: 14, Goals: 5"
+       ],
+       [
+        "Assists",
+        "Cole Palmer",
+        "Matches: 14, Assists: 3"
+       ],
+       [
+        "Total Shots",
+        "Cole Palmer",
+        "39"
+       ]
+      ]
+     },
+     "venue": "Etihad Stadium",
+     "city": "Manchester"
+    }
+   }
+  },
+  "extra": {
+   "corners": {
+    "home": 5.716529894490035,
+    "away": 4.955838218053927,
+    "total": 10.672368112543962,
+    "lines": {
+     "8.5": 0.7376212528514688,
+     "9.5": 0.6229027274012507,
+     "10.5": 0.500470894107953
+    }
+   },
+   "cards": {
+    "total": 4.425,
+    "lines": {
+     "3.5": 0.6448925090177906,
+     "4.5": 0.4536040467327729,
+     "5.5": 0.28431375761053235
+    }
+   }
+  },
+  "msg_id": 12152,
+  "btn": 2
  },
  "401882770": {
   "status": "waiting_data",
@@ -22001,7 +23081,7 @@
   "sport": "football",
   "div": "SP1",
   "reason": "no_qualified_real_market",
-  "retry_at": 1797095574.107685
+  "retry_at": 1797096174.134694
  },
  "401882288": {
   "status": "waiting_data",
@@ -22009,7 +23089,7 @@
   "sport": "football",
   "div": "SP2",
   "reason": "no_qualified_real_market",
-  "retry_at": 1797095574.107685
+  "retry_at": 1797096174.134694
  },
  "401884705": {
   "status": "waiting_data",
@@ -22017,7 +23097,7 @@
   "sport": "football",
   "div": "D1",
   "reason": "no_qualified_real_market",
-  "retry_at": 1797095574.107685
+  "retry_at": 1797096174.134694
  },
  "401875513": {
   "status": "waiting_data",
