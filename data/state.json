@@ -1570,7 +1570,7 @@
  "value_day": "2026-12-10",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-10",
- "site_stamp": "1821|12070|2026-12-12 10|6|da9798380ae67d23",
+ "site_stamp": "1821|12072|2026-12-12 10|6|6083dd38b7c84ad8",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1752,7 +1752,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 12070,
+ "dz_last": 12072,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -2093,7 +2093,7 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 12070,
+ "vk_story_last": 12072,
  "vk_story_err": null,
  "push_weekly": "2026-49",
  "vk_story_at": 1797056933.0093691,
@@ -3736,7 +3736,7 @@
   "quote_matches": 599
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-12T10:36:26.178705+03:00",
+  "last_poll": "2026-12-12T10:38:25.957192+03:00",
   "cursor": "759",
   "posts": [
    {
@@ -4760,21 +4760,6 @@
   }
  },
  "forecast_decisions": {
-  "esports|CS2|1817162": {
-   "reason": "no_real_odds",
-   "checked_at": "2026-12-04T03:54:43.704130+00:00",
-   "kickoff": "2026-12-04T07:00:00+03:00",
-   "sport": "esports",
-   "id": "1817162",
-   "home": "MOUZ",
-   "away": "Nemiga",
-   "priced_markets": 0,
-   "market": "Победа: Nemiga",
-   "probability": 0.5077,
-   "odds": 1.83,
-   "edge": -0.07091,
-   "estimated": true
-  },
   "esports|CS2|1817159": {
    "reason": "no_real_odds",
    "checked_at": "2026-12-04T03:54:46.937005+00:00",
@@ -12292,6 +12277,22 @@
    "probability": 0.5301,
    "odds": 1.74,
    "edge": -0.07763,
+   "estimated": false
+  },
+  "football|AUS|401892124": {
+   "reason": "published",
+   "checked_at": "2026-12-12T07:38:57.678448+00:00",
+   "kickoff": "2026-12-12T11:40:00+03:00",
+   "sport": "football",
+   "id": "401892124",
+   "home": "Мельбурн Виктори",
+   "away": "Ньюкасл Юнайтед Джетс",
+   "market": "X2",
+   "strategy": "external_trial",
+   "source_count": 4,
+   "probability": 0.5586,
+   "odds": 1.69,
+   "edge": -0.05597,
    "estimated": false
   }
  },
@@ -57261,6 +57262,67 @@
        "published_at": "2026-12-11T06:22:00+00:00",
        "observed_at": "2026-12-11T06:26:05.552676+00:00",
        "odds": 1.73,
+       "price_kind": "author_recorded"
+      }
+     ]
+    }
+   },
+   "football|AUS|401892124": {
+    "status": "open",
+    "id": "401892124",
+    "sport": "football",
+    "div": "AUS",
+    "kickoff": "2026-12-12T11:40:00+03:00",
+    "published_at": "2026-12-12T07:38:54.162186+00:00",
+    "msg_id": 12071,
+    "tip": {
+     "key": "X2",
+     "label": "X2",
+     "p": 0.5586,
+     "odds": 1.69,
+     "est": false,
+     "stake": 0.5,
+     "strategy": "external_trial",
+     "selection_mode": "external_fallback",
+     "trial_expires_at": null,
+     "probability_origin": "baseline_model",
+     "model_edge": -0.05604,
+     "source_count": 4,
+     "source_refs": [
+      {
+       "author": "/predictors/sportivnyi-paren",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/12-12-2026-melbourne-victory-newcastle-jets",
+       "published_at": "2026-12-11T06:31:00+00:00",
+       "observed_at": "2026-12-12T07:28:25.746604+00:00",
+       "odds": 1.82,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/arsen-pichakchyan",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/12-12-2026-melbourne-victory-newcastle-jets",
+       "published_at": "2026-12-11T12:21:00+00:00",
+       "observed_at": "2026-12-12T07:28:25.746604+00:00",
+       "odds": 1.82,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/anton-filin-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/12-12-2026-melbourne-victory-newcastle-jets",
+       "published_at": "2026-12-11T18:34:00+00:00",
+       "observed_at": "2026-12-12T07:28:25.746604+00:00",
+       "odds": 1.82,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/artem-bloxin",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/12-12-2026-melbourne-victory-newcastle-jets",
+       "published_at": "2026-12-11T20:20:00+00:00",
+       "observed_at": "2026-12-12T07:28:25.746604+00:00",
+       "odds": 1.82,
        "price_kind": "author_recorded"
       }
      ]
