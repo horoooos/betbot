@@ -3586,63 +3586,65 @@
   "external_sources": {
    "providers": {
     "legalbet": {
-     "at": "2026-12-12T19:26:06.895599+00:00",
-     "status": "markup_changed",
+     "at": "2026-12-12T19:57:03.592394+00:00",
+     "status": "ok",
      "discovered": 0,
      "pages": 0,
      "opinions": 0,
      "mapped": 0,
-     "articles_available": 0
+     "articles_available": 1,
+     "next_offset": 0,
+     "contexts": 0
     },
     "livesport": {
-     "at": "2026-12-12T19:26:06.895599+00:00",
+     "at": "2026-12-12T19:57:03.592394+00:00",
      "status": "ok",
-     "discovered": 23,
+     "discovered": 26,
      "pages": 6,
-     "opinions": 6,
+     "opinions": 8,
      "mapped": 4,
      "articles_available": 33,
-     "next_offset": 14,
+     "next_offset": 20,
      "contexts": 6
     },
     "metaratings": {
-     "at": "2026-12-12T19:26:06.895599+00:00",
+     "at": "2026-12-12T19:57:03.592394+00:00",
      "status": "ok",
-     "discovered": 14,
+     "discovered": 15,
      "pages": 6,
      "opinions": 24,
-     "mapped": 4,
-     "articles_available": 38,
-     "next_offset": 15,
+     "mapped": 0,
+     "articles_available": 40,
+     "next_offset": 6,
      "contexts": 6
     },
     "rb": {
-     "at": "2026-12-12T19:26:06.895599+00:00",
+     "at": "2026-12-12T19:57:03.592394+00:00",
      "status": "ok",
-     "discovered": 1,
-     "pages": 1,
+     "discovered": 2,
+     "pages": 2,
      "opinions": 0,
      "mapped": 0,
-     "articles_available": 1,
-     "next_offset": 1,
+     "articles_available": 2,
+     "next_offset": 3,
      "contexts": 1
     },
     "vseprosport": {
-     "at": "2026-12-12T19:26:06.895599+00:00",
+     "at": "2026-12-12T19:57:03.592394+00:00",
      "status": "ok",
-     "discovered": 6,
+     "discovered": 5,
      "pages": 3,
      "opinions": 0,
      "mapped": 0,
      "articles_available": 10,
-     "next_offset": 11,
-     "page_errors": 3,
+     "next_offset": 6,
+     "page_errors": 2,
      "contexts": 3
     }
    },
    "opinions": 266,
    "snapshots": 0,
-   "contexts": 814,
+   "contexts": 819,
    "model": {
     "weight": 0.0,
     "status": "collecting",
@@ -3773,7 +3775,7 @@
   "quote_matches": 614
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-12T22:54:13.225283+03:00",
+  "last_poll": "2026-12-12T22:57:03.592394+03:00",
   "cursor": "778",
   "posts": [
    {
@@ -58216,7 +58218,7 @@
     "profit_pct": -0.5
    },
    "football|P1|401885371": {
-    "status": "open",
+    "status": "settled",
     "id": "401885371",
     "sport": "football",
     "div": "P1",
@@ -58274,7 +58276,10 @@
        "price_kind": "author_recorded"
       }
      ]
-    }
+    },
+    "settled_at": "2026-12-12T19:57:03.592394+00:00",
+    "hit": false,
+    "profit_pct": -0.5
    },
    "football|E0|401878742": {
     "status": "settled",
