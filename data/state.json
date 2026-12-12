@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/larin-ne-verit-v-chempionstvo-dinamo-zenit-yavnyy-favorit-no-komanda-shvarca-sostavit-konkurenciyu-2485494/",
   "saw-o-navi-v-matche-protiv-g2-oni-vyshli-reshitelnymi-smelymi-i-smogli-nas"
  ],
- "news_i": 1,
+ "news_i": 5,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1717,7 +1717,7 @@
  "streak_day": {
   "2026-12-11": 1
  },
- "news_next": "2026-12-12T17:20:58.779241+03:00",
+ "news_next": "2026-12-12T17:22:58.855321+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3753,7 +3753,7 @@
   "quote_matches": 607
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-12T17:18:58.779241+03:00",
+  "last_poll": "2026-12-12T17:20:58.855321+03:00",
   "cursor": "769",
   "posts": [
    {
@@ -4637,7 +4637,7 @@
    "401880093": "in",
    "401880091": "in",
    "401880705": "in",
-   "401880062": "in",
+   "401880062": "post",
    "401881225": "in",
    "401881217": "in",
    "401879206": "pre",
@@ -121778,13 +121778,13 @@
   "usage_day": "2026-12-12",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 110,
-    "tokens": 120599,
-    "rate_limited": 18
+    "requests": 115,
+    "tokens": 125997,
+    "rate_limited": 19
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 85,
-    "tokens": 139907,
+    "requests": 91,
+    "tokens": 149390,
     "rate_limited": 0
    }
   },
@@ -121793,7 +121793,7 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1629
+    "tokens": 1648
    },
    {
     "provider": "GROQ_KEY",
@@ -121804,37 +121804,34 @@
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1134
+    "tokens": 1002
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1923
+    "tokens": 2027
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1670
+    "tokens": 1850
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 873
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1851
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/italy/news/napadayuschiy-romy-doniell-malen-priznan-luchshim-igrokom-noyabrya-2026-goda-v-chempionate-italii-sezona-2026-27-2484885/",
-    "at": "2026-12-10T21:33:45.736560+00:00",
-    "status": "published",
-    "title": "Мален признан лучшим игроком ноября в чемпионате Италии",
-    "message_id": 11930
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/arshavin-glushenkov-kinul-yakor-ya-s-etim-yakorem-igral-vsegda-2484893/",
-    "at": "2026-12-10T22:15:35.184581+00:00",
-    "status": "editor_rejected",
-    "title": "Аршавин: «Глушенков кинул якорь? Я с этим якорем играл всегда»",
-    "review_reason": "В тексте сделаны утверждения, которые не подтверждены предоставленными фрагментами. Например, в абзаце 0 говорится, что Аршавин ответил на вопрос, нужно ли «перевоспитывать» Глушенкова, но в источниках нет прямого подтверждения его ответа на этот вопрос. Аналогично, в остальных абзацах присутствуют выводы и интерпретации (о необходимости особого подхода, о влиянии забитых голов и т.д.), которые не",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/arshavin-poshutil-o-reakcii-gazzaeva-na-sem-propuschennyh-myachey-cska-berezuckih-vymyl-by-i-vysushil-2484892/",
     "at": "2026-12-10T22:19:41.664144+00:00",
@@ -122380,16 +122377,24 @@
     "title": "Аналитики: FalleN обыграет 1w Team и выйдет во второй финал мейджора подряд",
     "review_reason": "",
     "scores": null
+   },
+   {
+    "id": "yellow-submarine-i-team-spirit-academy-pouchastvuyut-na-cis-battle-5",
+    "at": "2026-12-12T14:21:40.805734+00:00",
+    "status": "quantity_relation_mismatch",
+    "title": "Yellow Submarine и Team Spirit Academy поучаствуют на CIS Battle 5",
+    "review_reason": "",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/hockey/world/news/glava-mid-finlyandii-zayavila-chto-rossiya-ne-sygraet-na-chm-2027-po-hokkeyu-2485488/",
+    "at": "2026-12-12T14:21:56.148114+00:00",
+    "status": "photo_unavailable",
+    "title": "Глава МИД Финляндии заявила, что Россия не сыграет на ЧМ-2027 по хоккею"
    }
   ],
   "deferred": {
    "17cfee367c5821357718": "2026-12-12T17:54:13.686536+03:00",
-   "f98f49cc7411ce92d8cd": "2026-12-12T17:20:36.951174+03:00",
-   "fae7b41ac6700f50f978": "2026-12-12T17:20:36.951174+03:00",
-   "3391daf26b34d329aa4c": "2026-12-12T17:20:36.951174+03:00",
-   "6d48432627112dba99df": "2026-12-12T17:20:36.951174+03:00",
-   "1d596f7aca170db688d2": "2026-12-12T17:20:36.951174+03:00",
-   "9614cbd51678fb47329a": "2026-12-12T17:20:36.951174+03:00",
    "077a088a87bac3133e38": "2026-12-12T17:24:36.284668+03:00",
    "859e9c797d89d79f208d": "2026-12-12T17:24:36.284668+03:00",
    "58ac2e4aa1319f590c22": "2026-12-12T17:24:36.284668+03:00",
@@ -122415,7 +122420,13 @@
    "22f2f1528d9f3e2fbbc0": "2026-12-12T17:38:58.779241+03:00",
    "3f1342c09409a4a54d9d": "2026-12-12T17:38:58.779241+03:00",
    "f13998aeef5ca5df7592": "2026-12-12T17:38:58.779241+03:00",
-   "c3b25928d14b8f329fe9": "2026-12-12T17:38:58.779241+03:00"
+   "c3b25928d14b8f329fe9": "2026-12-12T17:38:58.779241+03:00",
+   "fd08bd2eda7bbeb2135b": "2026-12-12T17:40:58.855321+03:00",
+   "05a187cc6c4a8e7529e9": "2026-12-12T17:40:58.855321+03:00",
+   "f7af2b53193c7e8240bd": "2026-12-12T17:40:58.855321+03:00",
+   "a94a819695eee19d7b4c": "2026-12-12T17:40:58.855321+03:00",
+   "f98f49cc7411ce92d8cd": "2026-12-12T17:40:58.855321+03:00",
+   "fae7b41ac6700f50f978": "2026-12-12T17:40:58.855321+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
