@@ -1576,7 +1576,7 @@
  "value_day": "2026-12-12",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-12",
- "site_stamp": "1834|12214|2026-12-13 01|6|051c0b41fedbc0ac",
+ "site_stamp": "1835|12216|2026-12-13 01|6|5b61608b9ef92580",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1757,7 +1757,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 12214,
+ "dz_last": 12216,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -3598,7 +3598,7 @@
   "external_sources": {
    "providers": {
     "legalbet": {
-     "at": "2026-12-12T21:58:04.379403+00:00",
+     "at": "2026-12-12T22:28:20.975068+00:00",
      "status": "ok",
      "discovered": 0,
      "pages": 0,
@@ -3609,29 +3609,29 @@
      "contexts": 0
     },
     "livesport": {
-     "at": "2026-12-12T21:58:04.379403+00:00",
+     "at": "2026-12-12T22:28:20.975068+00:00",
      "status": "ok",
      "discovered": 19,
      "pages": 6,
      "opinions": 8,
-     "mapped": 5,
+     "mapped": 4,
      "articles_available": 26,
-     "next_offset": 6,
+     "next_offset": 12,
      "contexts": 6
     },
     "metaratings": {
-     "at": "2026-12-12T21:58:04.379403+00:00",
+     "at": "2026-12-12T22:28:20.975068+00:00",
      "status": "ok",
-     "discovered": 15,
+     "discovered": 16,
      "pages": 6,
      "opinions": 24,
      "mapped": 1,
      "articles_available": 38,
-     "next_offset": 17,
+     "next_offset": 7,
      "contexts": 6
     },
     "rb": {
-     "at": "2026-12-12T21:58:04.379403+00:00",
+     "at": "2026-12-12T22:28:20.975068+00:00",
      "status": "unavailable",
      "discovered": 0,
      "pages": 0,
@@ -3640,21 +3640,21 @@
      "error": "ValueError"
     },
     "vseprosport": {
-     "at": "2026-12-12T21:58:04.379403+00:00",
+     "at": "2026-12-12T22:28:20.975068+00:00",
      "status": "ok",
-     "discovered": 5,
-     "pages": 3,
+     "discovered": 6,
+     "pages": 4,
      "opinions": 0,
      "mapped": 0,
      "articles_available": 10,
      "next_offset": 6,
      "page_errors": 2,
-     "contexts": 3
+     "contexts": 4
     }
    },
    "opinions": 269,
    "snapshots": 0,
-   "contexts": 825,
+   "contexts": 826,
    "model": {
     "weight": 0.0,
     "status": "collecting",
@@ -3703,15 +3703,15 @@
   "model": {
    "weight": 0.0,
    "status": "baseline_better",
-   "settled_matches": 474,
+   "settled_matches": 475,
    "required_matches": 100,
-   "trained_at": "2026-12-12T21:56:05.146565+00:00",
+   "trained_at": "2026-12-12T22:28:20.975068+00:00",
    "candidate_weight": 0.0,
    "train_matches": 356,
-   "validation_matches": 118,
+   "validation_matches": 119,
    "validation_from": "2026-12-06T00:00:00+00:00",
-   "validation_logloss": 3.018775876064865,
-   "validation_baseline_logloss": 3.018775876064865
+   "validation_logloss": 3.0183443992652426,
+   "validation_baseline_logloss": 3.0183443992652426
   },
   "sport_models": {
    "hockey": {
@@ -3785,7 +3785,7 @@
   "quote_matches": 619
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-13T01:24:04.642552+03:00",
+  "last_poll": "2026-12-13T01:28:20.975068+03:00",
   "cursor": "782",
   "posts": [
    {
@@ -4732,7 +4732,7 @@
    "401875515": "post",
    "401885373": "post",
    "401885371": "post",
-   "401885372": "in",
+   "401885372": "post",
    "401888226": "post",
    "401888227": "post",
    "401878923": "post",
@@ -4891,21 +4891,6 @@
   }
  },
  "forecast_decisions": {
-  "esports|DOTA|1847905": {
-   "reason": "no_real_odds",
-   "checked_at": "2026-12-05T14:25:48.185821+00:00",
-   "kickoff": "2026-12-05T17:30:00+03:00",
-   "sport": "esports",
-   "id": "1847905",
-   "home": "Team Yandex",
-   "away": "Natus Vincere",
-   "priced_markets": 0,
-   "market": "Всухую (2:0 или 0:2)",
-   "probability": 0.6938,
-   "odds": 1.34,
-   "edge": -0.07031,
-   "estimated": true
-  },
   "esports|DOTA|1847904": {
    "reason": "no_real_odds",
    "checked_at": "2026-12-05T14:25:48.822199+00:00",
@@ -12429,6 +12414,21 @@
    "odds": 3.76,
    "edge": -0.04947,
    "estimated": false
+  },
+  "football|USA|401938766": {
+   "reason": "no_qualified_real_market",
+   "checked_at": "2026-12-12T22:28:59.512124+00:00",
+   "kickoff": "2026-12-13T02:30:00+03:00",
+   "sport": "football",
+   "id": "401938766",
+   "home": "Нью-Инглэнд Революшн",
+   "away": "Шарлотт",
+   "priced_markets": 3,
+   "market": "Обе забьют — да",
+   "probability": 0.5738,
+   "odds": 1.62,
+   "edge": -0.07044,
+   "estimated": true
   }
  },
  "source_trial": {
