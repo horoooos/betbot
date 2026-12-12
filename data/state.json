@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/larin-ne-verit-v-chempionstvo-dinamo-zenit-yavnyy-favorit-no-komanda-shvarca-sostavit-konkurenciyu-2485494/",
   "saw-o-navi-v-matche-protiv-g2-oni-vyshli-reshitelnymi-smelymi-i-smogli-nas"
  ],
- "news_i": 4,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1717,7 +1717,7 @@
  "streak_day": {
   "2026-12-11": 1
  },
- "news_next": "2026-12-12T17:08:36.934478+03:00",
+ "news_next": "2026-12-12T17:12:36.901724+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3753,7 +3753,7 @@
   "quote_matches": 607
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-12T17:08:36.754023+03:00",
+  "last_poll": "2026-12-12T17:10:36.901724+03:00",
   "cursor": "768",
   "posts": [
    {
@@ -4735,7 +4735,6 @@
    "401900858": "pre",
    "187762": "pre",
    "187763": "pre",
-   "1817178": "in",
    "1847945": "in",
    "401877507": "pre",
    "401877506": "pre",
@@ -4820,7 +4819,9 @@
    "401875028": "pre",
    "401876368": "pre",
    "401882769": "pre",
-   "401883087": "pre"
+   "401883087": "pre",
+   "1817180": "pre",
+   "1817185": "pre"
   },
   "daily": {
    "day": "2026-12-12"
@@ -121777,17 +121778,35 @@
   "usage_day": "2026-12-12",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 105,
-    "tokens": 116393,
-    "rate_limited": 16
+    "requests": 108,
+    "tokens": 118970,
+    "rate_limited": 17
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 78,
-    "tokens": 128484,
+    "requests": 82,
+    "tokens": 135180,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1703
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 874
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1965
+   },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
@@ -121797,22 +121816,22 @@
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1529
+    "tokens": 1836
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 905
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1990
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/kdk-rfs-diskvalificiroval-glushenkova-na-dva-matcha-za-udalenie-v-igre-s-baltikoy-2484799/",
-    "at": "2026-12-10T20:40:54.549090+00:00",
-    "status": "photo_unavailable",
-    "title": "КДК РФС дисквалифицировал Глушенкова на два матча за удаление в игре с «Балтикой»"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/zaschitnik-cska-reys-obyasnil-slozhnosti-s-adaptaciey-vysokim-urovnem-rpl-2484803/",
-    "at": "2026-12-10T20:44:11.813585+00:00",
-    "status": "photo_unavailable",
-    "title": "Защитник ЦСКА Рейс объяснил сложности с адаптацией высоким уровнем РПЛ"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/kdk-rfs-diskvalificiroval-talalaeva-mladshego-na-dva-matcha-rpl-2484800/",
     "at": "2026-12-10T21:00:14.159696+00:00",
@@ -122358,15 +122377,23 @@
     "at": "2026-12-12T14:07:16.414989+00:00",
     "status": "no_valid_draft",
     "title": "Yellow Submarine и Team Spirit Academy поучаствуют на CIS Battle 5"
+   },
+   {
+    "id": "furia-esports-vyigrala-u-1w-team-v-polufinale-pgl-major-singapore-2026",
+    "at": "2026-12-12T14:11:26.198496+00:00",
+    "status": "topic_cooldown",
+    "title": "FURIA Esports выиграла у 1w Team в полуфинале PGL Major Singapore 2026"
+   },
+   {
+    "id": "mezii-o-vylete-vitality-iz-meidzhora-eto-ne-vina-kapitana-ili-kakogo-to-odnogo",
+    "at": "2026-12-12T14:11:34.960440+00:00",
+    "status": "quantity_relation_mismatch",
+    "title": "Mezii о вылете Vitality из мейджора: «Это не вина капитана или какого-то одного игрока»",
+    "review_reason": "",
+    "scores": null
    }
   ],
   "deferred": {
-   "48b35724ef1afab3b534": "2026-12-12T17:10:13.960387+03:00",
-   "6962879aea735bca45ff": "2026-12-12T17:10:13.960387+03:00",
-   "d644ad93d867fcd9fead": "2026-12-12T17:10:13.960387+03:00",
-   "2c7c3d73833b6f2a72f4": "2026-12-12T17:10:13.960387+03:00",
-   "44913cb4fb28d00e00bf": "2026-12-12T17:10:13.960387+03:00",
-   "ad7d5ceec0a294e9c89b": "2026-12-12T17:10:13.960387+03:00",
    "17cfee367c5821357718": "2026-12-12T17:54:13.686536+03:00",
    "c1b4c9a78b3b2d1e86c6": "2026-12-12T17:14:13.686536+03:00",
    "05a187cc6c4a8e7529e9": "2026-12-12T17:14:13.686536+03:00",
@@ -122396,7 +122423,13 @@
    "67038eaccbaef6abbd07": "2026-12-12T17:26:36.934478+03:00",
    "6a651bcc6e22390ebde9": "2026-12-12T17:26:36.934478+03:00",
    "932f4eb6d00d424ad04e": "2026-12-12T17:26:36.934478+03:00",
-   "3eaba31fa3beaf6225e4": "2026-12-12T17:26:36.934478+03:00"
+   "3eaba31fa3beaf6225e4": "2026-12-12T17:26:36.934478+03:00",
+   "2f5b123bab740007214c": "2026-12-12T17:30:36.901724+03:00",
+   "0fad0dbfb7152416b424": "2026-12-12T18:10:36.901724+03:00",
+   "e14e9394f2721d1c6ec9": "2026-12-12T17:30:36.901724+03:00",
+   "48b35724ef1afab3b534": "2026-12-12T17:30:36.901724+03:00",
+   "6962879aea735bca45ff": "2026-12-12T17:30:36.901724+03:00",
+   "d644ad93d867fcd9fead": "2026-12-12T17:30:36.901724+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
