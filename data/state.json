@@ -508,7 +508,7 @@
   "nafany-posle-porazheniya-v-polufinale-pgl-major-singapore-2026-mozhet-byt-ne",
   "https://www.sport-express.ru/football/rfpl/news/yuriy-semin-oproverg-informaciyu-o-zavershenii-trenerskoy-karery-kak-nastroenie-ne-budet-trenirovat-tak-zavershu-2485594/"
  ],
- "news_i": 4,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1713,7 +1713,7 @@
  "streak_day": {
   "2026-12-11": 1
  },
- "news_next": "2026-12-12T21:30:32.479384+03:00",
+ "news_next": "2026-12-12T21:34:07.173638+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3764,7 +3764,7 @@
   "quote_matches": 612
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-12T21:30:06.863635+03:00",
+  "last_poll": "2026-12-12T21:32:07.173638+03:00",
   "cursor": "774",
   "posts": [
    {
@@ -4692,7 +4692,7 @@
    "401899495": "post",
    "401899493": "post",
    "401899498": "post",
-   "401899492": "pre",
+   "401899492": "in",
    "401884709": "post",
    "401884703": "post",
    "401884701": "post",
@@ -4730,7 +4730,7 @@
    "401878508": "post",
    "401878507": "post",
    "401881727": "post",
-   "401881729": "pre",
+   "401881729": "in",
    "401938808": "pre",
    "401938766": "pre",
    "401938810": "pre",
@@ -122589,13 +122589,13 @@
   "usage_day": "2026-12-12",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 143,
-    "tokens": 156017,
-    "rate_limited": 24
+    "requests": 147,
+    "tokens": 160091,
+    "rate_limited": 25
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 108,
-    "tokens": 176148,
+    "requests": 112,
+    "tokens": 182380,
     "rate_limited": 0
    }
   },
@@ -122604,30 +122604,51 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1525
+    "tokens": 1526
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 904
+    "tokens": 935
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1649
+    "tokens": 1740
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1965
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1613
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 953
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1574
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/arshavin-rasskazal-o-slozhnostyah-peregovorov-po-prodleniyu-kontrakta-adamova-mozhet-v-drugih-klubah-agentu-dayut-bolshe-2484953/",
-    "at": "2026-12-11T06:18:39.302764+00:00",
-    "status": "editor_rejected",
-    "title": "Аршавин рассказал о сложностях переговоров по продлению контракта Адамова: «Может, в других клубах агенту дают больше»",
-    "review_reason": "В тексте присутствуют утверждения, которые не подтверждены предоставленными фрагментами. Например, в абзаце 1 говорится, что Константин Зырянов сделал запрос «после своего назначения», однако в источниках нет упоминания о его назначении. Аналогично, в абзаце 2 упоминается «отношения с агентом в контексте истории с Данилом Круговым», но прямого подтверждения этой связи в представленных фрагментах н",
-    "scores": null
-   },
    {
     "id": "resident-evil-requiem-poluchit-echoes-of-spencer-dlc-s-krisom-redfildom",
     "at": "2026-12-11T06:18:53.081053+00:00",
@@ -123168,20 +123189,23 @@
     "status": "published",
     "title": "Юрий Семин опроверг информацию о завершении тренерской карьеры",
     "message_id": 12164
+   },
+   {
+    "id": "neimar-furia-v-finale-meidzhora",
+    "at": "2026-12-12T18:32:58.078294+00:00",
+    "status": "paragraph_number_mismatch",
+    "title": "Неймар: «FURIA в финале мейджора 😍»",
+    "review_reason": "Неверно выбраны подтверждения чисел для абзацев: [{\"index\": 1, \"numbers\": [\"2\"]}, {\"index\": 3, \"numbers\": [\"2026\"]}]. Проверь candidate_evidence, выбери фрагменты с этими числами и тем же событием. Сам текст и числа не меняй.",
+    "scores": null
    }
   ],
   "deferred": {
-   "7b61c6cecebb7ca9a81e": "2026-12-12T21:19:32.348690+03:00",
-   "7804367641ab55e3b467": "2026-12-12T21:19:32.348690+03:00",
-   "13c5f7ed0f5c98748e4a": "2026-12-12T21:19:32.348690+03:00",
-   "db76d61fdd639a844a72": "2026-12-12T21:19:32.348690+03:00",
-   "2c660f2ad2e33524f47a": "2026-12-12T21:19:32.348690+03:00",
-   "ff68becafde3d1bd8130": "2026-12-12T21:19:32.348690+03:00",
-   "f3ee99e2d38a3984e36a": "2026-12-12T21:21:32.479384+03:00",
-   "90679200097a7e2a987a": "2026-12-12T21:21:32.479384+03:00",
-   "16539d88ff62ca92d188": "2026-12-12T21:21:32.479384+03:00",
-   "48b35724ef1afab3b534": "2026-12-12T21:21:32.479384+03:00",
-   "6962879aea735bca45ff": "2026-12-12T21:21:32.479384+03:00"
+   "785ed1715cd753ea01a7": "2026-12-12T21:52:07.173638+03:00",
+   "afadf6156f8e6a57bc97": "2026-12-12T21:52:07.173638+03:00",
+   "253efbaf290adf056667": "2026-12-12T21:52:07.173638+03:00",
+   "b11cc8d61783fa544ce3": "2026-12-12T21:52:07.173638+03:00",
+   "94349b02082a68e4218e": "2026-12-12T21:52:07.173638+03:00",
+   "f3ee99e2d38a3984e36a": "2026-12-12T21:52:07.173638+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
