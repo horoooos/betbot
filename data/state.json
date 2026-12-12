@@ -508,7 +508,7 @@
   "saw-o-navi-v-matche-protiv-g2-oni-vyshli-reshitelnymi-smelymi-i-smogli-nas",
   "mezii-o-vylete-vitality-iz-meidzhora-eto-ne-vina-kapitana-ili-kakogo-to-odnogo"
  ],
- "news_i": 1,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1570,7 +1570,7 @@
  "value_day": "2026-12-12",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-12",
- "site_stamp": "1826|12123|2026-12-12 18|6|64dc9f17c48ad07f",
+ "site_stamp": "1827|12125|2026-12-12 18|6|f2f40da0fd9ee9d7",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1717,7 +1717,7 @@
  "streak_day": {
   "2026-12-11": 1
  },
- "news_next": "2026-12-12T18:05:36.804513+03:00",
+ "news_next": "2026-12-12T18:07:41.283194+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -1753,7 +1753,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 12123,
+ "dz_last": 12125,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -2094,7 +2094,7 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 12123,
+ "vk_story_last": 12125,
  "vk_story_err": null,
  "push_weekly": "2026-49",
  "vk_story_at": 1797086097.3761864,
@@ -3674,15 +3674,15 @@
   "model": {
    "weight": 0.0,
    "status": "baseline_better",
-   "settled_matches": 451,
+   "settled_matches": 453,
    "required_matches": 100,
-   "trained_at": "2026-12-12T14:57:36.610157+00:00",
+   "trained_at": "2026-12-12T15:05:41.283194+00:00",
    "candidate_weight": 0.0,
    "train_matches": 356,
-   "validation_matches": 95,
+   "validation_matches": 97,
    "validation_from": "2026-12-06T00:00:00+00:00",
-   "validation_logloss": 3.02979095739803,
-   "validation_baseline_logloss": 3.02979095739803
+   "validation_logloss": 3.0401760942460556,
+   "validation_baseline_logloss": 3.0401760942460556
   },
   "sport_models": {
    "hockey": {
@@ -3756,7 +3756,7 @@
   "quote_matches": 608
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-12T18:03:36.804513+03:00",
+  "last_poll": "2026-12-12T18:05:41.283194+03:00",
   "cursor": "769",
   "posts": [
    {
@@ -4672,7 +4672,7 @@
    "401881220": "in",
    "401881219": "in",
    "401881218": "in",
-   "401882771": "in",
+   "401882771": "post",
    "401882767": "pre",
    "401882770": "pre",
    "401882775": "pre",
@@ -122017,8 +122017,8 @@
   "usage_day": "2026-12-12",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 117,
-    "tokens": 128526,
+    "requests": 119,
+    "tokens": 130753,
     "rate_limited": 19
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
@@ -122032,30 +122032,16 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1687
+    "tokens": 1400
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 842
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1985
+    "tokens": 827
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/basketball/nba/news/forvard-san-antonio-keldon-dzhonson-iz-za-travmy-propustit-final-kubka-nba-protiv-bostona-12-dekabrya-2026-2484887/",
-    "at": "2026-12-10T22:49:30.550067+00:00",
-    "status": "paragraph_number_mismatch",
-    "title": "Джонсон пропустит финал Кубка НБА из-за травмы",
-    "review_reason": "Неверно выбраны подтверждения чисел для абзацев: [{\"index\": 3, \"numbers\": [\"4:00\"]}]. Проверь candidate_evidence, выбери фрагменты с этими числами и тем же событием. Сам текст и числа не меняй.",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/arshavin-glushenkov-kinul-yakor-ya-s-etim-yakorem-igral-vsegda-2484893/",
     "at": "2026-12-10T23:01:33.843883+00:00",
@@ -122607,6 +122593,12 @@
     "status": "published",
     "title": "Mezii о вылете Vitality из мейджора: «Это не вина капитана или какого-то одного игрока»",
     "message_id": 12118
+   },
+   {
+    "id": "team-spirit-pokinula-dreamleague-season-30-posle-porazheniya-ot-1w-team",
+    "at": "2026-12-12T15:07:19.767556+00:00",
+    "status": "copyeditor_unavailable",
+    "title": "Team Spirit покинула DreamLeague Season 30 после поражения от 1w Team"
    }
   ],
   "deferred": {
@@ -122616,7 +122608,13 @@
    "d644ad93d867fcd9fead": "2026-12-12T18:23:36.804513+03:00",
    "2c7c3d73833b6f2a72f4": "2026-12-12T18:23:36.804513+03:00",
    "44913cb4fb28d00e00bf": "2026-12-12T18:23:36.804513+03:00",
-   "ad7d5ceec0a294e9c89b": "2026-12-12T18:23:36.804513+03:00"
+   "ad7d5ceec0a294e9c89b": "2026-12-12T18:23:36.804513+03:00",
+   "1babfea5e5bbba79b355": "2026-12-12T18:15:41.283194+03:00",
+   "7804367641ab55e3b467": "2026-12-12T18:25:41.283194+03:00",
+   "56bcbfa52c8426474afd": "2026-12-12T18:25:41.283194+03:00",
+   "1ba03bb62006040ba9df": "2026-12-12T18:25:41.283194+03:00",
+   "38cccec054f38a057b6a": "2026-12-12T18:25:41.283194+03:00",
+   "cafc0db2dc4542b128ba": "2026-12-12T18:25:41.283194+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
