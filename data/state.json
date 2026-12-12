@@ -1576,7 +1576,7 @@
  "value_day": "2026-12-12",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-12",
- "site_stamp": "1835|12221|2026-12-13 02|6|a0e3978feaf63ceb",
+ "site_stamp": "1835|12222|2026-12-13 02|6|a0e3978feaf63ceb",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1664,7 +1664,9 @@
      "003e7e",
      "000000"
     ],
-    "label": "Победа: Тампа-Бэй (с ОТ)"
+    "label": "Победа: Тампа-Бэй (с ОТ)",
+    "win": false,
+    "score": "1:2"
    },
    {
     "sport": "football",
@@ -1687,7 +1689,9 @@
      "212121",
      "212121"
     ],
-    "label": "Победа: Пескара"
+    "label": "Победа: Пескара",
+    "win": true,
+    "score": "1:0"
    },
    {
     "sport": "hockey",
@@ -1716,7 +1720,7 @@
   "odds": 11.498495467776241,
   "day": "2026-12-12",
   "stake_pct": 0.5,
-  "done": false
+  "done": true
  },
  "streak_day": {
   "2026-12-11": 1
@@ -1757,7 +1761,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 12221,
+ "dz_last": 12222,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -3719,22 +3723,22 @@
    "hockey": {
     "status": "baseline_better",
     "weight": 0.0,
-    "settled_matches": 173,
+    "settled_matches": 174,
     "required_matches": 100,
-    "trained_at": "2026-12-12T23:17:22.345774+00:00",
+    "trained_at": "2026-12-12T23:25:22.434106+00:00",
     "candidate_weight": 0.0,
     "train_matches": 135,
-    "validation_matches": 38,
+    "validation_matches": 39,
     "validation_from": "2026-12-06T00:00:00+00:00",
-    "validation_logloss": 0.5908681338957773,
-    "validation_baseline_logloss": 0.5908681338957773
+    "validation_logloss": 0.5881253999345961,
+    "validation_baseline_logloss": 0.5881253999345961
    },
    "basketball": {
     "status": "active",
     "weight": 0.30000000000000004,
     "settled_matches": 155,
     "required_matches": 100,
-    "trained_at": "2026-12-12T23:17:22.345774+00:00",
+    "trained_at": "2026-12-12T23:25:22.434106+00:00",
     "candidate_weight": 0.30000000000000004,
     "train_matches": 115,
     "validation_matches": 40,
@@ -3747,21 +3751,21 @@
     "weight": 0.0,
     "settled_matches": 23,
     "required_matches": 100,
-    "trained_at": "2026-12-12T23:17:22.345774+00:00"
+    "trained_at": "2026-12-12T23:25:22.434106+00:00"
    },
    "esports:CS2": {
     "status": "collecting",
     "weight": 0.0,
     "settled_matches": 0,
     "required_matches": 100,
-    "trained_at": "2026-12-12T23:17:22.345774+00:00"
+    "trained_at": "2026-12-12T23:25:22.434106+00:00"
    },
    "esports:DOTA": {
     "status": "collecting",
     "weight": 0.0,
     "settled_matches": 0,
     "required_matches": 100,
-    "trained_at": "2026-12-12T23:17:22.345774+00:00"
+    "trained_at": "2026-12-12T23:25:22.434106+00:00"
    }
   },
   "source": {
@@ -3787,7 +3791,7 @@
   "quote_matches": 620
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-13T02:23:22.650657+03:00",
+  "last_poll": "2026-12-13T02:25:22.434106+03:00",
   "cursor": "783",
   "posts": [
    {
@@ -4636,7 +4640,7 @@
    "401892125": "post",
    "401892909": "post",
    "401892910": "post",
-   "401892911": "in",
+   "401892911": "post",
    "401892912": "post",
    "401892913": "pre",
    "401892914": "pre",
@@ -4755,8 +4759,8 @@
    "401938808": "in",
    "401938766": "pre",
    "401938810": "pre",
-   "401921356": "in",
-   "401921331": "in",
+   "401921356": "post",
+   "401921331": "post",
    "401915247": "pre",
    "401900855": "post",
    "401900861": "post",
