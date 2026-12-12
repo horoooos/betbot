@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/agenty-viverosa-transfer-v-cska-budet-zavershen-2485440/",
   "https://www.sport-express.ru/hockey/khl/news/lukashenko-ob-igre-minskogo-dinamo-osoboy-radosti-i-gordosti-za-komandu-ne-oschuschayu-2485452/"
  ],
- "news_i": 1,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1570,7 +1570,7 @@
  "value_day": "2026-12-12",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-12",
- "site_stamp": "1823|12090|2026-12-12 13|6|d022221c94825271",
+ "site_stamp": "1823|12091|2026-12-12 13|6|d022221c94825271",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1717,7 +1717,7 @@
  "streak_day": {
   "2026-12-11": 1
  },
- "news_next": "2026-12-12T13:54:42.765428+03:00",
+ "news_next": "2026-12-12T13:58:42.489707+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -1753,7 +1753,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 12090,
+ "dz_last": 12091,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -2094,7 +2094,7 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 12090,
+ "vk_story_last": 12091,
  "vk_story_err": null,
  "push_weekly": "2026-49",
  "vk_story_at": 1797071133.6250215,
@@ -3747,7 +3747,7 @@
   "quote_matches": 603
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-12T13:54:42.170842+03:00",
+  "last_poll": "2026-12-12T13:56:42.489707+03:00",
   "cursor": "763",
   "posts": [
    {
@@ -121145,13 +121145,13 @@
   "usage_day": "2026-12-12",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 61,
-    "tokens": 69808,
-    "rate_limited": 7
+    "requests": 65,
+    "tokens": 74129,
+    "rate_limited": 8
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 45,
-    "tokens": 74585,
+    "requests": 48,
+    "tokens": 79206,
     "rate_limited": 0
    }
   },
@@ -121160,40 +121160,45 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1456
+    "tokens": 1636
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 821
+    "tokens": 1013
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1486
+    "tokens": 1814
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1577
+    "tokens": 1672
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 619
+    "tokens": 944
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1863
    }
   ],
   "checks": [
-   {
-    "id": "sunpayus-posle-vyleta-fut-iz-meidzhora-my-dovolny-tem-kak-proveli-turnir-i-kak",
-    "at": "2026-12-10T18:14:21.169514+00:00",
-    "status": "no_valid_draft",
-    "title": "SunPayus после вылета FUT из мейджора: «Мы довольны тем, как провели турнир и как прогрессировали»"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/agent-konstantina-tyukavina-prokommentiroval-vozmozhnyy-uhod-napadayuschego-iz-dinamo-v-zimnee-transfernoe-okno-2484741/",
     "at": "2026-12-10T18:14:51.730120+00:00",
@@ -121732,6 +121737,14 @@
     "title": "NAVI прошли в финал PGL Major Singapore 2026 после победы над G2 Esports",
     "review_reason": "",
     "scores": null
+   },
+   {
+    "id": "analitiki-fallen-obygrayet-1w-team-i-vyidet-vo-vtoroi-final-meidzhora-podryad",
+    "at": "2026-12-12T10:58:05.224524+00:00",
+    "status": "editor_rejected",
+    "title": "Аналитики: FalleN обыграет 1w Team и выйдет во второй финал мейджора подряд",
+    "review_reason": "Параграф 2 содержит утверждения, не подтверждённые предоставленными фрагментами: нет доказательств, что эксперты считают опыт и форму FURIA гарантируют выход во второй финал подряд. Существующие источники лишь говорят о шансах 1w Team и коэффициентах, но не подтверждают прогнозы о втором финале FURIA.",
+    "scores": null
    }
   ],
   "deferred": {
@@ -121746,7 +121759,13 @@
    "d8f7a41b12cadf5d9afe": "2026-12-12T14:12:42.765428+03:00",
    "17cfee367c5821357718": "2026-12-12T14:12:42.765428+03:00",
    "3317fb9fc65bca6b4236": "2026-12-12T14:12:42.765428+03:00",
-   "817f14a9d6938869d750": "2026-12-12T14:12:42.765428+03:00"
+   "817f14a9d6938869d750": "2026-12-12T14:12:42.765428+03:00",
+   "c1b4c9a78b3b2d1e86c6": "2026-12-12T14:16:42.489707+03:00",
+   "3b8e74ed046b7a464772": "2026-12-12T14:16:42.489707+03:00",
+   "64094b92e4da3bc6ba52": "2026-12-12T14:16:42.489707+03:00",
+   "2d047d3913b74f15d903": "2026-12-12T14:16:42.489707+03:00",
+   "b20b5b950fbed739b28f": "2026-12-12T14:16:42.489707+03:00",
+   "67038eaccbaef6abbd07": "2026-12-12T14:16:42.489707+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
