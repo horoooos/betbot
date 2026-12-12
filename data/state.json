@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/yuriy-semin-oproverg-informaciyu-o-zavershenii-trenerskoy-karery-kak-nastroenie-ne-budet-trenirovat-tak-zavershu-2485594/",
   "team-spirit-pokinula-dreamleague-season-30-posle-porazheniya-ot-1w-team"
  ],
- "news_i": 4,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1713,7 +1713,7 @@
  "streak_day": {
   "2026-12-11": 1
  },
- "news_next": "2026-12-12T22:12:06.931575+03:00",
+ "news_next": "2026-12-12T22:16:06.947602+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3763,7 +3763,7 @@
   "quote_matches": 613
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-12T22:12:06.584641+03:00",
+  "last_poll": "2026-12-12T22:14:06.947602+03:00",
   "cursor": "776",
   "posts": [
    {
@@ -122585,71 +122585,31 @@
   "usage_day": "2026-12-12",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 151,
-    "tokens": 164503,
-    "rate_limited": 25
+    "requests": 154,
+    "tokens": 167075,
+    "rate_limited": 26
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 114,
-    "tokens": 185706,
+    "requests": 120,
+    "tokens": 194784,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
     "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1365
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 721
+    "tokens": 1771
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1677
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1517
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 809
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1649
+    "tokens": 979
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/arshavin-ob-udalenii-glushenkova-v-matche-s-baltikoy-maks-podvel-zenit-2484948/",
-    "at": "2026-12-11T06:19:55.446076+00:00",
-    "status": "editor_rejected",
-    "title": "Аршавин об удалении Глушенкова в матче с «Балтикой»: «Макс подвел «Зенит»",
-    "review_reason": "Абзацы 1, 2 и 4 содержат утверждения, не подтверждённые источником: детали о творческом потенциале, ключевом звене, мнении тренерского штаба, счёте 0:0 (в источнике 1:1), а также прогноз о поиске альтернатив. Абзац 3 добавляет не подтверждённые детали о внутренних санкциях (штраф, ограничение тренировок). Только абзац 0 и частично абзац 3 опираются на доказательную базу.",
-    "scores": null
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/arshavin-priznalsya-chto-emu-nravitsya-igra-spartaka-shli-by-pervymi-esli-by-barko-byl-v-poslednih-matchah-2484947/",
-    "at": "2026-12-11T06:20:49.459759+00:00",
-    "status": "unsupported_name",
-    "title": "Аршавин признался, что ему нравится игра «Спартака»: «Шли бы первыми, если бы Барко был в последних матчах»",
-    "review_reason": "",
-    "scores": null
-   },
    {
     "id": "molodoy-posle-vykhoda-v-polufinal-meidzhora-nado-do-kontsa-verit-v-sebya-i-v",
     "at": "2026-12-11T20:59:17.117752+00:00",
@@ -123183,6 +123143,20 @@
     "status": "published",
     "title": "Team Spirit покинула DreamLeague Season 30 после поражения от 1w Team",
     "message_id": 12168
+   },
+   {
+    "id": "neimar-furia-v-finale-meidzhora",
+    "at": "2026-12-12T19:14:58.981470+00:00",
+    "status": "paragraph_number_mismatch",
+    "title": "Неймар: «FURIA в финале мейджора 😍»",
+    "review_reason": "Неверно выбраны подтверждения чисел для абзацев: [{\"index\": 1, \"numbers\": [\"2\"]}]. Проверь candidate_evidence, выбери фрагменты с этими числами и тем же событием. Сам текст и числа не меняй.",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/martial/boxing/professional/news/bivol-obratilsya-k-bolelschikam-zenita-posle-pobedy-nad-smitom-poyasa-u-nas-v-sankt-peterburg-edut-2485633/",
+    "at": "2026-12-12T19:15:04.442665+00:00",
+    "status": "copyeditor_unavailable",
+    "title": "Бивол обратился к болельщикам «Зенита» после победы над Смитом: «Пояса у нас, в Санкт-Петербург едут»"
    }
   ],
   "deferred": {
@@ -123197,7 +123171,13 @@
    "90679200097a7e2a987a": "2026-12-12T22:30:06.931575+03:00",
    "16539d88ff62ca92d188": "2026-12-12T22:30:06.931575+03:00",
    "f796abe16d68f501271e": "2026-12-12T22:30:06.931575+03:00",
-   "ceaa17197bbd7eb58231": "2026-12-12T22:30:06.931575+03:00"
+   "ceaa17197bbd7eb58231": "2026-12-12T22:30:06.931575+03:00",
+   "785ed1715cd753ea01a7": "2026-12-12T22:34:06.947602+03:00",
+   "afadf6156f8e6a57bc97": "2026-12-12T22:34:06.947602+03:00",
+   "253efbaf290adf056667": "2026-12-12T22:34:06.947602+03:00",
+   "b11cc8d61783fa544ce3": "2026-12-12T22:34:06.947602+03:00",
+   "94349b02082a68e4218e": "2026-12-12T22:34:06.947602+03:00",
+   "7f242cbc1347fb4de69f": "2026-12-12T22:24:06.947602+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
