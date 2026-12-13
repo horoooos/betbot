@@ -1572,7 +1572,7 @@
  "value_day": "2026-12-13",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-13",
- "site_stamp": "1851|12348|2026-12-13 18|6|f4bee7e8d5377a11",
+ "site_stamp": "1851|12350|2026-12-13 18|6|06e879fc96ae5162",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1756,7 +1756,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 12348,
+ "dz_last": 12350,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -3732,15 +3732,15 @@
   "model": {
    "weight": 0.0,
    "status": "baseline_better",
-   "settled_matches": 485,
+   "settled_matches": 487,
    "required_matches": 100,
-   "trained_at": "2026-12-13T15:53:25.970017+00:00",
+   "trained_at": "2026-12-13T15:55:26.656209+00:00",
    "candidate_weight": 0.0,
    "train_matches": 386,
-   "validation_matches": 97,
+   "validation_matches": 99,
    "validation_from": "2026-12-07T00:00:00+00:00",
-   "validation_logloss": 3.0805412270052184,
-   "validation_baseline_logloss": 3.0805412270052184
+   "validation_logloss": 3.08276889678335,
+   "validation_baseline_logloss": 3.08276889678335
   },
   "sport_models": {
    "hockey": {
@@ -3814,7 +3814,7 @@
   "quote_matches": 653
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-13T18:53:25.970017+03:00",
+  "last_poll": "2026-12-13T18:55:26.656209+03:00",
   "cursor": "795",
   "posts": [
    {
@@ -4797,10 +4797,10 @@
    "401878745": "in",
    "401878741": "in",
    "401880096": "post",
-   "401874766": "in",
-   "401899497": "in",
+   "401874766": "post",
+   "401899497": "post",
    "401899491": "post",
-   "401899490": "in",
+   "401899490": "post",
    "401876372": "in",
    "401884706": "in",
    "401878918": "in",
@@ -12392,7 +12392,7 @@
   },
   "football|I2|401899499": {
    "reason": "edge_below_minimum",
-   "checked_at": "2026-12-13T15:45:56.822757+00:00",
+   "checked_at": "2026-12-13T15:55:49.408658+00:00",
    "kickoff": "2026-12-13T19:15:00+03:00",
    "sport": "football",
    "id": "401899499",
@@ -12406,19 +12406,20 @@
    "estimated": false
   },
   "football|F1|401876369": {
-   "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-13T15:45:58.260107+00:00",
+   "reason": "published",
+   "checked_at": "2026-12-13T15:56:01.123011+00:00",
    "kickoff": "2026-12-13T19:15:00+03:00",
    "sport": "football",
    "id": "401876369",
    "home": "Ренн",
    "away": "Монако",
-   "priced_markets": 5,
-   "market": "Обе забьют — да",
-   "probability": 0.6187,
-   "odds": 1.5,
-   "edge": -0.07195,
-   "estimated": true
+   "market": "ТБ 2.5",
+   "strategy": "external_trial",
+   "source_count": 22,
+   "probability": 0.5862,
+   "odds": 1.59,
+   "edge": -0.06794,
+   "estimated": false
   },
   "football|E0|401879208": {
    "reason": "no_qualified_real_market",
@@ -60521,7 +60522,7 @@
     "profit_pct": -0.5
    },
    "football|E0|401878746": {
-    "status": "open",
+    "status": "settled",
     "id": "401878746",
     "sport": "football",
     "div": "E0",
@@ -60822,7 +60823,10 @@
        "price_kind": "author_recorded"
       }
      ]
-    }
+    },
+    "settled_at": "2026-12-13T15:55:26.656209+00:00",
+    "hit": true,
+    "profit_pct": 0.29
    },
    "football|SP2|401883090": {
     "status": "open",
@@ -61148,6 +61152,229 @@
        "published_at": "2026-12-13T15:03:00+00:00",
        "observed_at": "2026-12-13T15:07:26.794494+00:00",
        "odds": 1.94,
+       "price_kind": "author_recorded"
+      }
+     ]
+    }
+   },
+   "football|F1|401876369": {
+    "status": "open",
+    "id": "401876369",
+    "sport": "football",
+    "div": "F1",
+    "kickoff": "2026-12-13T19:15:00+03:00",
+    "published_at": "2026-12-13T15:55:57.535785+00:00",
+    "msg_id": 12349,
+    "tip": {
+     "key": "O25",
+     "label": "ТБ 2.5",
+     "p": 0.5862,
+     "odds": 1.59,
+     "est": false,
+     "stake": 0.5,
+     "strategy": "external_trial",
+     "selection_mode": "external_fallback",
+     "trial_expires_at": null,
+     "probability_origin": "baseline_model",
+     "model_edge": -0.06787,
+     "source_count": 22,
+     "source_refs": [
+      {
+       "author": "expert:александр москвин",
+       "provider": "metaratings",
+       "source": "https://metaratings.ru/prognozy/futbol/renn-monako-prognoz-na-match-ligi-1-13-dekabrya-2026-goda/",
+       "published_at": "2026-12-12T18:18:19+00:00",
+       "observed_at": "2026-12-12T20:27:28.282103+00:00",
+       "odds": 1.62,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/max-47",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/13-12-2026-stade-rennes-monaco",
+       "published_at": "2026-12-12T21:35:00+00:00",
+       "observed_at": "2026-12-12T21:36:03.549505+00:00",
+       "odds": 1.55,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/azenit-100",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/13-12-2026-stade-rennes-monaco",
+       "published_at": "2026-12-12T22:36:00+00:00",
+       "observed_at": "2026-12-12T22:39:07.245119+00:00",
+       "odds": 1.55,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/rodion-makin",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/13-12-2026-stade-rennes-monaco",
+       "published_at": "2026-12-12T23:51:00+00:00",
+       "observed_at": "2026-12-13T00:03:22.315359+00:00",
+       "odds": 1.55,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/sergei-rozkov-8",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/13-12-2026-stade-rennes-monaco",
+       "published_at": "2026-12-13T01:32:00+00:00",
+       "observed_at": "2026-12-13T01:48:48.743842+00:00",
+       "odds": 1.55,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/margarita-winning",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/13-12-2026-stade-rennes-monaco",
+       "published_at": "2026-12-13T01:38:00+00:00",
+       "observed_at": "2026-12-13T01:48:48.743842+00:00",
+       "odds": 1.55,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/vasya-siluyanov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/13-12-2026-stade-rennes-monaco",
+       "published_at": "2026-12-13T02:43:00+00:00",
+       "observed_at": "2026-12-13T02:52:48.660742+00:00",
+       "odds": 1.55,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksandr-mamaev-8",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/13-12-2026-stade-rennes-monaco",
+       "published_at": "2026-12-13T05:13:00+00:00",
+       "observed_at": "2026-12-13T05:18:32.813712+00:00",
+       "odds": 1.55,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/evgenii-kalasnik",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/13-12-2026-stade-rennes-monaco",
+       "published_at": "2026-12-13T05:34:00+00:00",
+       "observed_at": "2026-12-13T05:38:33.076522+00:00",
+       "odds": 1.55,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/kamila-rozhdestvenskaya",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/13-12-2026-stade-rennes-monaco",
+       "published_at": "2026-12-13T05:56:00+00:00",
+       "observed_at": "2026-12-13T05:58:33.397863+00:00",
+       "odds": 1.55,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/tanya-9",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/13-12-2026-stade-rennes-monaco",
+       "published_at": "2026-12-13T06:34:00+00:00",
+       "observed_at": "2026-12-13T06:41:01.441577+00:00",
+       "odds": 1.55,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/zbs-stavka",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/13-12-2026-stade-rennes-monaco",
+       "published_at": "2026-12-13T06:56:00+00:00",
+       "observed_at": "2026-12-13T07:01:18.587872+00:00",
+       "odds": 1.55,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksandr-rukhlyadev",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/13-12-2026-stade-rennes-monaco",
+       "published_at": "2026-12-13T07:40:00+00:00",
+       "observed_at": "2026-12-13T07:43:19.076867+00:00",
+       "odds": 1.55,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/denis-levykin",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/13-12-2026-stade-rennes-monaco",
+       "published_at": "2026-12-13T11:51:00+00:00",
+       "observed_at": "2026-12-13T11:56:49.187543+00:00",
+       "odds": 1.5,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/ilya-emelyanov-3",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/13-12-2026-stade-rennes-monaco",
+       "published_at": "2026-12-13T11:52:00+00:00",
+       "observed_at": "2026-12-13T11:56:49.187543+00:00",
+       "odds": 1.5,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/igor-tomaity-5",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/13-12-2026-stade-rennes-monaco",
+       "published_at": "2026-12-13T12:35:00+00:00",
+       "observed_at": "2026-12-13T12:40:49.049352+00:00",
+       "odds": 1.5,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/lyuba-lyu",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/13-12-2026-stade-rennes-monaco",
+       "published_at": "2026-12-13T13:43:00+00:00",
+       "observed_at": "2026-12-13T13:47:19.276559+00:00",
+       "odds": 1.5,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/nina-khramova",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/13-12-2026-stade-rennes-monaco",
+       "published_at": "2026-12-13T14:39:00+00:00",
+       "observed_at": "2026-12-13T15:49:26.443450+00:00",
+       "odds": 1.5,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/gazonokosilka",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/13-12-2026-stade-rennes-monaco",
+       "published_at": "2026-12-13T14:44:00+00:00",
+       "observed_at": "2026-12-13T14:47:26.372479+00:00",
+       "odds": 1.5,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleks-var",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/13-12-2026-stade-rennes-monaco",
+       "published_at": "2026-12-13T15:00:00+00:00",
+       "observed_at": "2026-12-13T15:07:26.794494+00:00",
+       "odds": 1.5,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/ali-aslan",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/13-12-2026-stade-rennes-monaco",
+       "published_at": "2026-12-13T15:24:00+00:00",
+       "observed_at": "2026-12-13T15:29:25.913244+00:00",
+       "odds": 1.5,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/sergei-andreev-14",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/13-12-2026-stade-rennes-monaco",
+       "published_at": "2026-12-13T15:26:00+00:00",
+       "observed_at": "2026-12-13T15:29:25.913244+00:00",
+       "odds": 1.5,
        "price_kind": "author_recorded"
       }
      ]
