@@ -25140,12 +25140,1157 @@
   "retry_at": 1797168888.565852
  },
  "401878746": {
-  "status": "waiting_data",
-  "kickoff": "2026-12-13T17:00:00+03:00",
-  "sport": "football",
+  "id": "401878746",
   "div": "E0",
-  "reason": "edge_below_minimum",
-  "retry_at": 1797168649.080339
+  "slug": "eng.1",
+  "kickoff": "2026-12-13T17:00:00+03:00",
+  "state": "pre",
+  "completed": false,
+  "status": "reviewed",
+  "detail": "Scheduled",
+  "home": {
+   "id": "359",
+   "name": "Arsenal",
+   "short": "Arsenal",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+   "color": "e20520",
+   "alt": "003399",
+   "form": "LDDDD",
+   "score": "0",
+   "ru": "Арсенал"
+  },
+  "away": {
+   "id": "349",
+   "name": "AFC Bournemouth",
+   "short": "Bournemouth",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+   "color": "f42727",
+   "alt": "B57EDC",
+   "form": "LLDWW",
+   "score": "0",
+   "ru": "Борнмут"
+  },
+  "odds": {
+   "H": 1.645,
+   "D": 4.1,
+   "A": 5.25,
+   "line": 2.5,
+   "over": 1.741,
+   "under": 2.1,
+   "spread_h": [
+    -0.5,
+    1.571
+   ],
+   "spread_a": [
+    0.5,
+    2.25
+   ]
+  },
+  "venue": "Emirates Stadium",
+  "clock": "0'",
+  "goals": [],
+  "open": {
+   "H": 0.5824
+  },
+  "top": false,
+  "lam": [
+   1.8964571799725383,
+   0.9252693981718672
+  ],
+  "probs": {
+   "H": 0.5930990209522128,
+   "D": 0.23640828817812537,
+   "A": 0.1704926908696623,
+   "1X": 0.8295073091303383,
+   "12": 0.7635917118218752,
+   "X2": 0.40690097904778766,
+   "BTTS_Y": 0.5213316056943123,
+   "BTTS_N": 0.4786683943056881,
+   "O15": 0.7809472113848365,
+   "U15": 0.21905278861516425,
+   "O25": 0.5357068920907216,
+   "U25": 0.46429310790927875,
+   "O35": 0.31289648930949054,
+   "U35": 0.6871035106905095,
+   "H_O05": 0.8498997832220433,
+   "H_O15": 0.5652411493980516,
+   "A_O05": 0.603575389562065,
+   "A_O15": 0.23677582884163895,
+   "H-1.5": 0.35601590004185707,
+   "A+1.5": 0.6439840999581431,
+   "A-1.5": 0.05909897488352075,
+   "H+1.5": 0.9409010251164798,
+   "H-2.5": 0.1709673085269833,
+   "A-2.5": 0.015049970272441572,
+   "H+2.5": 0.9849500297275592,
+   "A+2.5": 0.8290326914730173,
+   "O45": 0.15571898045577595,
+   "U45": 0.844281019544224,
+   "H_O25": 0.29531969441970973,
+   "A_O25": 0.06708162444289226,
+   "H&O15": 0.4886063458780946,
+   "A&O15": 0.12378901023882022,
+   "H&BTTS": 0.2645308434244814,
+   "A&BTTS": 0.0882489070019097,
+   "1X&U35": 0.5587678849751374,
+   "X2&U35": 0.3089577334148466,
+   "BTTS&O25": 0.4085659309050419,
+   "HT_H": 0.431616875410574,
+   "HT_D": 0.40589973849478983,
+   "HT_A": 0.1624833860946362,
+   "HT_O05": 0.7111208405261263,
+   "HT_U05": 0.2888791594738738,
+   "HT_O15": 0.37041756037225115,
+   "HT_U15": 0.6295824396277487
+  },
+  "scores": [
+   [
+    "1:1",
+    0.11276567478926991
+   ],
+   [
+    "2:0",
+    0.1070035076386297
+   ],
+   [
+    "1:0",
+    0.10449267507411748
+   ]
+  ],
+  "main": {
+   "key": "H",
+   "label": "П1",
+   "p": 0.5931,
+   "odds": 1.58,
+   "est": false,
+   "stake": 0.5,
+   "strategy": "external_trial",
+   "selection_mode": "external_fallback",
+   "trial_expires_at": null,
+   "probability_origin": "baseline_model",
+   "model_edge": -0.0629,
+   "source_count": 31,
+   "source_refs": [
+    {
+     "author": "/predictors/azat-galimov-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-arsenal-bournemouth",
+     "published_at": "2026-12-12T09:26:00+00:00",
+     "observed_at": "2026-12-12T09:32:26.096201+00:00",
+     "odds": 1.64,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/alan-sirer",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-arsenal-bournemouth",
+     "published_at": "2026-12-12T12:11:00+00:00",
+     "observed_at": "2026-12-12T12:15:54.375748+00:00",
+     "odds": 1.65,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/viktor-loginov-2",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-arsenal-bournemouth",
+     "published_at": "2026-12-12T12:29:00+00:00",
+     "observed_at": "2026-12-13T13:02:48.772880+00:00",
+     "odds": 1.65,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/dinormis",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-arsenal-bournemouth",
+     "published_at": "2026-12-12T12:52:00+00:00",
+     "observed_at": "2026-12-12T12:56:13.191778+00:00",
+     "odds": 1.65,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/igor-467",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-arsenal-bournemouth",
+     "published_at": "2026-12-12T19:03:00+00:00",
+     "observed_at": "2026-12-12T19:08:06.402760+00:00",
+     "odds": 1.65,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/ilya-novogorodtsev-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-arsenal-bournemouth",
+     "published_at": "2026-12-12T19:48:00+00:00",
+     "observed_at": "2026-12-12T19:50:07.123545+00:00",
+     "odds": 1.65,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/pavel-sirokostup",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-arsenal-bournemouth",
+     "published_at": "2026-12-12T21:36:00+00:00",
+     "observed_at": "2026-12-12T21:36:03.549505+00:00",
+     "odds": 1.65,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/musa-2",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-arsenal-bournemouth",
+     "published_at": "2026-12-12T21:50:00+00:00",
+     "observed_at": "2026-12-12T21:56:05.146565+00:00",
+     "odds": 1.65,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/storm1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-arsenal-bournemouth",
+     "published_at": "2026-12-12T21:52:00+00:00",
+     "observed_at": "2026-12-12T21:56:05.146565+00:00",
+     "odds": 1.65,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/aleksandr-vanturin-7",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-arsenal-bournemouth",
+     "published_at": "2026-12-12T22:37:00+00:00",
+     "observed_at": "2026-12-12T22:39:07.245119+00:00",
+     "odds": 1.65,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/sergei-sadovskii",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-arsenal-bournemouth",
+     "published_at": "2026-12-13T00:42:00+00:00",
+     "observed_at": "2026-12-13T00:45:22.833862+00:00",
+     "odds": 1.65,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/vyaceslav-strunkin-3",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-arsenal-bournemouth",
+     "published_at": "2026-12-13T00:58:00+00:00",
+     "observed_at": "2026-12-13T01:06:48.015933+00:00",
+     "odds": 1.65,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/sasa-ermakov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-arsenal-bournemouth",
+     "published_at": "2026-12-13T02:47:00+00:00",
+     "observed_at": "2026-12-13T02:52:48.660742+00:00",
+     "odds": 1.65,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/yurii-mititel",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-arsenal-bournemouth",
+     "published_at": "2026-12-13T03:31:00+00:00",
+     "observed_at": "2026-12-13T03:36:14.801010+00:00",
+     "odds": 1.65,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/tsizhi-ihor",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-arsenal-bournemouth",
+     "published_at": "2026-12-13T04:09:00+00:00",
+     "observed_at": "2026-12-13T04:16:15.744229+00:00",
+     "odds": 1.65,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/max-m-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-arsenal-bournemouth",
+     "published_at": "2026-12-13T04:50:00+00:00",
+     "observed_at": "2026-12-13T04:58:15.452581+00:00",
+     "odds": 1.65,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/misa-vinters",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-arsenal-bournemouth",
+     "published_at": "2026-12-13T05:33:00+00:00",
+     "observed_at": "2026-12-13T05:38:33.076522+00:00",
+     "odds": 1.65,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/volodia-carik",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-arsenal-bournemouth",
+     "published_at": "2026-12-13T05:35:00+00:00",
+     "observed_at": "2026-12-13T05:38:33.076522+00:00",
+     "odds": 1.65,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/anatolii-smelyov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-arsenal-bournemouth",
+     "published_at": "2026-12-13T06:12:00+00:00",
+     "observed_at": "2026-12-13T06:19:01.512550+00:00",
+     "odds": 1.65,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/aleksandr-martynkin-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-arsenal-bournemouth",
+     "published_at": "2026-12-13T06:12:00+00:00",
+     "observed_at": "2026-12-13T06:19:01.512550+00:00",
+     "odds": 1.65,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/velikii-mag",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-arsenal-bournemouth",
+     "published_at": "2026-12-13T07:40:00+00:00",
+     "observed_at": "2026-12-13T07:43:19.076867+00:00",
+     "odds": 1.65,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/irina-bagaeva",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-arsenal-bournemouth",
+     "published_at": "2026-12-13T08:23:00+00:00",
+     "observed_at": "2026-12-13T08:27:18.916427+00:00",
+     "odds": 1.65,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/stepan-toporkov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-arsenal-bournemouth",
+     "published_at": "2026-12-13T08:40:00+00:00",
+     "observed_at": "2026-12-13T13:02:48.772880+00:00",
+     "odds": 1.65,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/sports-fantast2",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-arsenal-bournemouth",
+     "published_at": "2026-12-13T10:25:00+00:00",
+     "observed_at": "2026-12-13T10:32:04.827222+00:00",
+     "odds": 1.65,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/aleksandr-aliev-2",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-arsenal-bournemouth",
+     "published_at": "2026-12-13T11:09:00+00:00",
+     "observed_at": "2026-12-13T11:14:48.769429+00:00",
+     "odds": 1.65,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/artem-nikolaev-2",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-arsenal-bournemouth",
+     "published_at": "2026-12-13T11:33:00+00:00",
+     "observed_at": "2026-12-13T11:36:49.169398+00:00",
+     "odds": 1.65,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/vasilii-ryzkov-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-arsenal-bournemouth",
+     "published_at": "2026-12-13T11:50:00+00:00",
+     "observed_at": "2026-12-13T11:56:49.187543+00:00",
+     "odds": 1.65,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/vyacheslav-yurkin",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-arsenal-bournemouth",
+     "published_at": "2026-12-13T12:16:00+00:00",
+     "observed_at": "2026-12-13T12:18:49.112653+00:00",
+     "odds": 1.65,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/alexandr-champion",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-arsenal-bournemouth",
+     "published_at": "2026-12-13T12:57:00+00:00",
+     "observed_at": "2026-12-13T13:02:48.772880+00:00",
+     "odds": 1.65,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/yanis-bananis",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-arsenal-bournemouth",
+     "published_at": "2026-12-13T13:00:00+00:00",
+     "observed_at": "2026-12-13T13:02:48.772880+00:00",
+     "odds": 1.65,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/maksim-pogodin-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-arsenal-bournemouth",
+     "published_at": "2026-12-13T13:15:00+00:00",
+     "observed_at": "2026-12-13T13:24:48.565852+00:00",
+     "odds": 1.65,
+     "price_kind": "author_recorded"
+    }
+   ]
+  },
+  "bold": {},
+  "value": null,
+  "odds_src": "среднее по букмекерам",
+  "model_w": 0.0,
+  "learned_n": 1848,
+  "stavka_signal": {
+   "status": "baseline_better",
+   "weight": 0.0,
+   "authors": 43,
+   "votes": {
+    "H": 31.012741093342523,
+    "D": 0.996243783120934,
+    "A": 3.02819258686503,
+    "O25": 6.065136928689274,
+    "U25": 1.996179593314905
+   },
+   "source": "https://stavka.tv",
+   "snapshot": "E0|401878746"
+  },
+  "research": {
+   "articles": [
+    {
+     "id": "2d5b882d2715f36e73a79aa6",
+     "kind": "context",
+     "provider": "metaratings",
+     "source": "https://metaratings.ru/prognozy/futbol/arsenal-bornmut-prognoz-na-match-apl-13-dekabrya-2026-goda/",
+     "sport": "football",
+     "div": "E0",
+     "event_id": "401878746",
+     "kickoff": "2026-12-13T14:00:00+00:00",
+     "published_at": "2026-12-11T10:55:00+00:00",
+     "observed_at": "2026-12-12T08:46:53.610263+00:00",
+     "tables": []
+    },
+    {
+     "id": "dfba9ee7acf473ee90544577",
+     "kind": "context",
+     "provider": "livesport",
+     "source": "https://www.livesport.ru/tips/football/2026/12/13/arsenal-bournemouth/",
+     "sport": "football",
+     "div": "E0",
+     "event_id": "401878746",
+     "kickoff": "2026-12-13T14:00:00+00:00",
+     "published_at": "2026-12-12T04:00:00+00:00",
+     "observed_at": "2026-12-12T09:16:49.075016+00:00",
+     "tables": [
+      [
+       [
+        "",
+        "Букмекер",
+        "1",
+        "x",
+        "2",
+        "Новым игрокам",
+        ""
+       ],
+       [
+        "",
+        "",
+        "1.62",
+        "4.10",
+        "5.40",
+        "Фрибет",
+        "15 000 ₽"
+       ],
+       [
+        "",
+        "",
+        "1.55",
+        "4.01",
+        "5.39",
+        "Фрибет",
+        "30 000 ₽"
+       ],
+       [
+        "",
+        "",
+        "1.58",
+        "4.00",
+        "5.40",
+        "Фрибет всем",
+        "10 000 ₽"
+       ],
+       [
+        "",
+        "",
+        "1.59",
+        "4.02",
+        "5.44",
+        "Фрибет",
+        "1000 ₽"
+       ]
+      ]
+     ]
+    }
+   ],
+   "dossier": {
+    "observed_at": "2026-12-13T13:21:06.197428+00:00",
+    "kickoff": "2026-12-13T14:00:00+00:00",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401878746",
+    "status": "available",
+    "facts": {
+     "table": {
+      "359": {
+       "rank": "1",
+       "gp": "14",
+       "w": "9",
+       "d": "4",
+       "l": "1",
+       "gd": "+10",
+       "pts": "31",
+       "of": 20,
+       "raw": {
+        "GP": "14",
+        "L": "1",
+        "GD": "+10",
+        "P": "31",
+        "D": "4",
+        "W": "9",
+        "R": "1",
+        "Total": "9-4-1"
+       },
+       "group": "English Premier League Standings"
+      },
+      "382": {
+       "rank": "2",
+       "gp": "15",
+       "w": "8",
+       "d": "4",
+       "l": "3",
+       "gd": "+10",
+       "pts": "28",
+       "of": 20,
+       "raw": {
+        "GP": "15",
+        "L": "3",
+        "GD": "+10",
+        "P": "28",
+        "D": "4",
+        "W": "8",
+        "R": "2",
+        "Total": "8-4-3"
+       },
+       "group": "English Premier League Standings"
+      },
+      "364": {
+       "rank": "3",
+       "gp": "15",
+       "w": "7",
+       "d": "5",
+       "l": "3",
+       "gd": "+6",
+       "pts": "26",
+       "of": 20,
+       "raw": {
+        "GP": "15",
+        "L": "3",
+        "GD": "+6",
+        "P": "26",
+        "D": "5",
+        "W": "7",
+        "R": "3",
+        "Total": "7-5-3"
+       },
+       "group": "English Premier League Standings"
+      },
+      "337": {
+       "rank": "4",
+       "gp": "15",
+       "w": "6",
+       "d": "7",
+       "l": "2",
+       "gd": "+15",
+       "pts": "25",
+       "of": 20,
+       "raw": {
+        "GP": "15",
+        "L": "2",
+        "GD": "+15",
+        "P": "25",
+        "D": "7",
+        "W": "6",
+        "R": "4",
+        "Total": "6-7-2"
+       },
+       "group": "English Premier League Standings"
+      },
+      "331": {
+       "rank": "5",
+       "gp": "14",
+       "w": "7",
+       "d": "3",
+       "l": "4",
+       "gd": "+16",
+       "pts": "24",
+       "of": 20,
+       "raw": {
+        "GP": "14",
+        "L": "4",
+        "GD": "+16",
+        "P": "24",
+        "D": "3",
+        "W": "7",
+        "R": "5",
+        "Total": "7-3-4"
+       },
+       "group": "English Premier League Standings"
+      },
+      "357": {
+       "rank": "6",
+       "gp": "15",
+       "w": "6",
+       "d": "6",
+       "l": "3",
+       "gd": "+7",
+       "pts": "24",
+       "of": 20,
+       "raw": {
+        "GP": "15",
+        "L": "3",
+        "GD": "+7",
+        "P": "24",
+        "D": "6",
+        "W": "6",
+        "R": "6",
+        "Total": "6-6-3"
+       },
+       "group": "English Premier League Standings"
+      },
+      "363": {
+       "rank": "7",
+       "gp": "15",
+       "w": "7",
+       "d": "2",
+       "l": "6",
+       "gd": "+3",
+       "pts": "23",
+       "of": 20,
+       "raw": {
+        "GP": "15",
+        "L": "6",
+        "GD": "+3",
+        "P": "23",
+        "D": "2",
+        "W": "7",
+        "R": "7",
+        "Total": "7-2-6"
+       },
+       "group": "English Premier League Standings"
+      },
+      "349": {
+       "rank": "8",
+       "gp": "14",
+       "w": "6",
+       "d": "4",
+       "l": "4",
+       "gd": "+3",
+       "pts": "22",
+       "of": 20,
+       "raw": {
+        "GP": "14",
+        "L": "4",
+        "GD": "+3",
+        "P": "22",
+        "D": "4",
+        "W": "6",
+        "R": "8",
+        "Total": "6-4-4"
+       },
+       "group": "English Premier League Standings"
+      },
+      "361": {
+       "rank": "9",
+       "gp": "15",
+       "w": "6",
+       "d": "4",
+       "l": "5",
+       "gd": "+1",
+       "pts": "22",
+       "of": 20,
+       "raw": {
+        "GP": "15",
+        "L": "5",
+        "GD": "+1",
+        "P": "22",
+        "D": "4",
+        "W": "6",
+        "R": "9",
+        "Total": "6-4-5"
+       },
+       "group": "English Premier League Standings"
+      },
+      "306": {
+       "rank": "10",
+       "gp": "14",
+       "w": "5",
+       "d": "6",
+       "l": "3",
+       "gd": "+5",
+       "pts": "21",
+       "of": 20,
+       "raw": {
+        "GP": "14",
+        "L": "3",
+        "GD": "+5",
+        "P": "21",
+        "D": "6",
+        "W": "5",
+        "R": "10",
+        "Total": "5-6-3"
+       },
+       "group": "English Premier League Standings"
+      },
+      "367": {
+       "rank": "11",
+       "gp": "14",
+       "w": "5",
+       "d": "5",
+       "l": "4",
+       "gd": "+3",
+       "pts": "20",
+       "of": 20,
+       "raw": {
+        "GP": "14",
+        "L": "4",
+        "GD": "+3",
+        "P": "20",
+        "D": "5",
+        "W": "5",
+        "R": "11",
+        "Total": "5-5-4"
+       },
+       "group": "English Premier League Standings"
+      },
+      "362": {
+       "rank": "12",
+       "gp": "14",
+       "w": "4",
+       "d": "7",
+       "l": "3",
+       "gd": "-2",
+       "pts": "19",
+       "of": 20,
+       "raw": {
+        "GP": "14",
+        "L": "3",
+        "GD": "-2",
+        "P": "19",
+        "D": "7",
+        "W": "4",
+        "R": "12",
+        "Total": "4-7-3"
+       },
+       "group": "English Premier League Standings"
+      },
+      "368": {
+       "rank": "13",
+       "gp": "14",
+       "w": "4",
+       "d": "6",
+       "l": "4",
+       "gd": "-3",
+       "pts": "18",
+       "of": 20,
+       "raw": {
+        "GP": "14",
+        "L": "4",
+        "GD": "-3",
+        "P": "18",
+        "D": "6",
+        "W": "4",
+        "R": "13",
+        "Total": "4-6-4"
+       },
+       "group": "English Premier League Standings"
+      },
+      "388": {
+       "rank": "14",
+       "gp": "14",
+       "w": "5",
+       "d": "0",
+       "l": "9",
+       "gd": "-11",
+       "pts": "15",
+       "of": 20,
+       "raw": {
+        "GP": "14",
+        "L": "9",
+        "GD": "-11",
+        "P": "15",
+        "D": "0",
+        "W": "5",
+        "R": "14",
+        "Total": "5-0-9"
+       },
+       "group": "English Premier League Standings"
+      },
+      "393": {
+       "rank": "15",
+       "gp": "14",
+       "w": "3",
+       "d": "5",
+       "l": "6",
+       "gd": "-5",
+       "pts": "14",
+       "of": 20,
+       "raw": {
+        "GP": "14",
+        "L": "6",
+        "GD": "-5",
+        "P": "14",
+        "D": "5",
+        "W": "3",
+        "R": "15",
+        "Total": "3-5-6"
+       },
+       "group": "English Premier League Standings"
+      },
+      "370": {
+       "rank": "16",
+       "gp": "15",
+       "w": "2",
+       "d": "7",
+       "l": "6",
+       "gd": "-5",
+       "pts": "13",
+       "of": 20,
+       "raw": {
+        "GP": "15",
+        "L": "6",
+        "GD": "-5",
+        "P": "13",
+        "D": "7",
+        "W": "2",
+        "R": "16",
+        "Total": "2-7-6"
+       },
+       "group": "English Premier League Standings"
+      },
+      "366": {
+       "rank": "17",
+       "gp": "14",
+       "w": "3",
+       "d": "3",
+       "l": "8",
+       "gd": "-11",
+       "pts": "12",
+       "of": 20,
+       "raw": {
+        "GP": "14",
+        "L": "8",
+        "GD": "-11",
+        "P": "12",
+        "D": "3",
+        "W": "3",
+        "R": "17",
+        "Total": "3-3-8"
+       },
+       "group": "English Premier League Standings"
+      },
+      "373": {
+       "rank": "18",
+       "gp": "15",
+       "w": "3",
+       "d": "3",
+       "l": "9",
+       "gd": "-13",
+       "pts": "12",
+       "of": 20,
+       "raw": {
+        "GP": "15",
+        "L": "9",
+        "GD": "-13",
+        "P": "12",
+        "D": "3",
+        "W": "3",
+        "R": "18",
+        "Total": "3-3-9"
+       },
+       "group": "English Premier League Standings"
+      },
+      "360": {
+       "rank": "19",
+       "gp": "14",
+       "w": "2",
+       "d": "5",
+       "l": "7",
+       "gd": "-12",
+       "pts": "11",
+       "of": 20,
+       "raw": {
+        "GP": "14",
+        "L": "7",
+        "GD": "-12",
+        "P": "11",
+        "D": "5",
+        "W": "2",
+        "R": "19",
+        "Total": "2-5-7"
+       },
+       "group": "English Premier League Standings"
+      },
+      "384": {
+       "rank": "20",
+       "gp": "14",
+       "w": "2",
+       "d": "2",
+       "l": "10",
+       "gd": "-17",
+       "pts": "8",
+       "of": 20,
+       "raw": {
+        "GP": "14",
+        "L": "10",
+        "GD": "-17",
+        "P": "8",
+        "D": "2",
+        "W": "2",
+        "R": "20",
+        "Total": "2-2-10"
+       },
+       "group": "English Premier League Standings"
+      }
+     },
+     "last5": {
+      "359": [
+       {
+        "res": "D",
+        "gf": 1,
+        "ga": 1,
+        "opp": "Borussia Dortmund",
+        "home": true,
+        "date": "2026-11-24"
+       },
+       {
+        "res": "D",
+        "gf": 2,
+        "ga": 2,
+        "opp": "Manchester City",
+        "home": true,
+        "date": "2026-11-29"
+       },
+       {
+        "res": "D",
+        "gf": 1,
+        "ga": 1,
+        "opp": "Brentford",
+        "home": false,
+        "date": "2026-12-02"
+       },
+       {
+        "res": "D",
+        "gf": 1,
+        "ga": 1,
+        "opp": "Tottenham Hotspur",
+        "home": false,
+        "date": "2026-12-06"
+       },
+       {
+        "res": "L",
+        "gf": 2,
+        "ga": 4,
+        "opp": "Real Madrid",
+        "home": true,
+        "date": "2026-12-09"
+       }
+      ],
+      "349": [
+       {
+        "res": "W",
+        "gf": 2,
+        "ga": 1,
+        "opp": "Celta Vigo",
+        "home": false,
+        "date": "2026-11-26"
+       },
+       {
+        "res": "W",
+        "gf": 2,
+        "ga": 1,
+        "opp": "Fulham",
+        "home": false,
+        "date": "2026-11-29"
+       },
+       {
+        "res": "D",
+        "gf": 0,
+        "ga": 0,
+        "opp": "Brighton & Hove Albion",
+        "home": true,
+        "date": "2026-12-02"
+       },
+       {
+        "res": "L",
+        "gf": 0,
+        "ga": 2,
+        "opp": "Hull City",
+        "home": true,
+        "date": "2026-12-05"
+       },
+       {
+        "res": "L",
+        "gf": 2,
+        "ga": 3,
+        "opp": "Viktoria Plzen",
+        "home": true,
+        "date": "2026-12-10"
+       }
+      ]
+     },
+     "h2h": [
+      {
+       "date": "2026-04-11",
+       "home_id": "359",
+       "hs": "1",
+       "as": "2"
+      },
+      {
+       "date": "2026-01-03",
+       "home_id": "349",
+       "hs": "2",
+       "as": "3"
+      },
+      {
+       "date": "2025-05-03",
+       "home_id": "359",
+       "hs": "1",
+       "as": "2"
+      },
+      {
+       "date": "2024-10-19",
+       "home_id": "349",
+       "hs": "2",
+       "as": "0"
+      },
+      {
+       "date": "2024-07-25",
+       "home_id": "359",
+       "hs": "1",
+       "as": "1"
+      }
+     ],
+     "lineups": {
+      "359": {
+       "formation": "4-2-3-1",
+       "starters": [
+        "David Raya",
+        "Gabriel Magalhães",
+        "William Saliba",
+        "Riccardo Calafiori",
+        "Ben White",
+        "Martin Ødegaard",
+        "Bruno Guimarães",
+        "Declan Rice",
+        "Kai Havertz",
+        "Christos Tzolis",
+        "Noni Madueke"
+       ]
+      },
+      "349": {
+       "formation": "4-2-3-1",
+       "starters": [
+        "Djordje Petrovic",
+        "António Silva",
+        "James Hill",
+        "Adrien Truffert",
+        "Adam Smith",
+        "Justin Kluivert",
+        "Alex Scott",
+        "Tyler Adams",
+        "Evanilson",
+        "Marcus Tavernier",
+        "Rayan"
+       ]
+      }
+     },
+     "leaders": {
+      "359": [
+       [
+        "Goals",
+        "Kai Havertz",
+        "Matches: 14, Goals: 4"
+       ],
+       [
+        "Assists",
+        "Declan Rice",
+        "Matches: 13, Assists: 6"
+       ],
+       [
+        "Total Shots",
+        "Noni Madueke",
+        "24"
+       ]
+      ],
+      "349": [
+       [
+        "Goals",
+        "Evanilson",
+        "Matches: 14, Goals: 6"
+       ],
+       [
+        "Assists",
+        "Evanilson",
+        "Matches: 14, Assists: 5"
+       ],
+       [
+        "Total Shots",
+        "Rayan",
+        "40"
+       ]
+      ]
+     },
+     "venue": "Emirates Stadium",
+     "city": "London"
+    }
+   }
+  },
+  "extra": {
+   "corners": {
+    "home": 3.919906213364595,
+    "away": 4.246565064478311,
+    "total": 8.166471277842906,
+    "lines": {
+     "8.5": 0.43067653566980635,
+     "9.5": 0.3042339101641528,
+     "10.5": 0.2009749032154563
+    }
+   },
+   "cards": {
+    "total": 4.425,
+    "lines": {
+     "3.5": 0.6448925090177906,
+     "4.5": 0.4536040467327729,
+     "5.5": 0.28431375761053235
+    }
+   }
+  },
+  "msg_id": 12312,
+  "btn": 2
  },
  "401878745": {
   "status": "waiting_data",
@@ -25153,7 +26298,7 @@
   "sport": "football",
   "div": "E0",
   "reason": "edge_below_minimum",
-  "retry_at": 1797168649.080339
+  "retry_at": 1797169368.406607
  },
  "401878741": {
   "status": "waiting_data",
@@ -25161,7 +26306,7 @@
   "sport": "football",
   "div": "E0",
   "reason": "edge_below_minimum",
-  "retry_at": 1797168649.080339
+  "retry_at": 1797169368.406607
  },
  "401880096": {
   "status": "waiting_data",
@@ -25169,7 +26314,7 @@
   "sport": "football",
   "div": "E1",
   "reason": "no_qualified_real_market",
-  "retry_at": 1797168649.080339
+  "retry_at": 1797169368.406607
  },
  "401874766": {
   "status": "waiting_data",
@@ -25177,7 +26322,7 @@
   "sport": "football",
   "div": "I1",
   "reason": "no_qualified_real_market",
-  "retry_at": 1797168649.080339
+  "retry_at": 1797169368.406607
  },
  "401899497": {
   "status": "waiting_data",
@@ -25185,7 +26330,7 @@
   "sport": "football",
   "div": "I2",
   "reason": "edge_below_minimum",
-  "retry_at": 1797168649.080339
+  "retry_at": 1797169368.406607
  },
  "401899491": {
   "status": "waiting_data",
@@ -25193,7 +26338,7 @@
   "sport": "football",
   "div": "I2",
   "reason": "no_qualified_real_market",
-  "retry_at": 1797168649.080339
+  "retry_at": 1797169368.406607
  },
  "401899490": {
   "status": "waiting_data",
@@ -25201,7 +26346,7 @@
   "sport": "football",
   "div": "I2",
   "reason": "edge_below_minimum",
-  "retry_at": 1797168649.080339
+  "retry_at": 1797169368.406607
  },
  "401876372": {
   "status": "waiting_data",
@@ -25209,7 +26354,7 @@
   "sport": "football",
   "div": "F1",
   "reason": "edge_below_minimum",
-  "retry_at": 1797168649.080339
+  "retry_at": 1797169368.406607
  },
  "401884706": {
   "status": "waiting_data",
