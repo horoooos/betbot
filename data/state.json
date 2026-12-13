@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/smorodskaya-v-pervoy-chasti-chempionata-ni-odna-komanda-ne-vpechatlila-svoey-igroy-2485762/",
   "https://www.sport-express.ru/basketball/nba/news/vashington-sharlott-schet-90-96-rezultat-matcha-nba-13-dekabrya-2026-2485708/"
  ],
- "news_i": 5,
+ "news_i": 2,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1718,7 +1718,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-13T12:06:18.939546+03:00",
+ "news_next": "2026-12-13T12:10:04.172902+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3788,7 +3788,7 @@
   "quote_matches": 643
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-13T12:06:03.939573+03:00",
+  "last_poll": "2026-12-13T12:08:04.172902+03:00",
   "cursor": "785",
   "posts": [
    {
@@ -123706,56 +123706,45 @@
   "usage_day": "2026-12-13",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 41,
-    "tokens": 44747,
-    "rate_limited": 7
+    "requests": 47,
+    "tokens": 51253,
+    "rate_limited": 8
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 31,
-    "tokens": 49773,
+    "requests": 38,
+    "tokens": 58752,
+    "rate_limited": 1
+   },
+   "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
+    "requests": 1,
+    "tokens": 0,
+    "rate_limited": 1
+   },
+   "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
+    "requests": 1,
+    "tokens": 2061,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
     "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1574
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 964
-   },
-   {
-    "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 200,
-    "tokens": 1802
+    "tokens": 2061
    }
   ],
   "checks": [
-   {
-    "id": "team-spirit-ili-1w-team-kto-pobedit-v-matche-na-dreamleague-season-30",
-    "at": "2026-12-12T08:21:17.942988+00:00",
-    "status": "no_valid_draft",
-    "title": "Team Spirit или 1w Team — кто победит в матче на DreamLeague Season 30?"
-   },
-   {
-    "id": "https://www.sport-express.ru/hockey/nhl/news/luchshie-bombardiry-nhl-12-dekabrya-2026-top-10-lidery-po-ochkam-makdevid-drayzaytl-kaprizov-2485392/",
-    "at": "2026-12-12T08:27:45.770598+00:00",
-    "status": "published",
-    "title": "Лучшие бомбардиры НХЛ на 12 декабря: Макдэвид лидирует, Капризов остается третьим",
-    "message_id": 12075
-   },
-   {
-    "id": "https://www.sport-express.ru/football/spain/news/romano-real-sohranit-vinisiusa-kak-minimum-do-konca-sezona-2485387/",
-    "at": "2026-12-12T08:57:48.454015+00:00",
-    "status": "copyeditor_unavailable",
-    "title": "Романо: «Реал» сохранит Винисиуса как минимум до конца сезона"
-   },
    {
     "id": "team-spirit-ili-1w-team-kto-pobedit-v-matche-na-dreamleague-season-30",
     "at": "2026-12-12T08:59:06.252775+00:00",
@@ -124287,22 +124276,36 @@
     "status": "published",
     "title": "«Шарлотт» прервал победную серию «Вашингтона»",
     "message_id": 12275
+   },
+   {
+    "id": "kassad-pered-finalom-meidzhora-u-b1ad3-yest-shans-raz-i-navsegda-postavit-tochku",
+    "at": "2026-12-13T09:08:47.770922+00:00",
+    "status": "editor_rejected",
+    "title": "Kassad перед финалом мейджора: «У B1ad3 есть шанс раз и навсегда поставить точку в спорах о том, кто является величайшим тренером»",
+    "review_reason": "В абзаце 1 присутствует утверждение о том, что «кто‑то из игроков «розовых» считает себя аутсайдером», которое не подтверждается ни одним из предоставленных фрагментов evidence. Поэтому новость не может быть одобрена.",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/agent-eks-forvarda-zenita-azmuna-soobschil-o-nachale-peregovorov-s-lokomotivom-2485775/",
+    "at": "2026-12-13T09:08:56.842684+00:00",
+    "status": "unsupported_name",
+    "title": "Агент экс-форварда «Зенита» Азмуна сообщил о начале переговоров с «Локомотивом»",
+    "review_reason": "",
+    "scores": null
+   },
+   {
+    "id": "furia-esports-ili-natus-vincere-kto-stanet-chempionom-pgl-major-singapore-2026",
+    "at": "2026-12-13T09:09:38.669766+00:00",
+    "status": "no_valid_draft",
+    "title": "FURIA Esports или Natus Vincere — кто станет чемпионом PGL Major Singapore 2026?"
    }
   ],
   "deferred": {
-   "e58883c4eceae4815256": "2026-12-13T11:41:18.879609+03:00",
-   "c3f0f24d766ce9247458": "2026-12-13T11:41:18.879609+03:00",
-   "7efdd6901e254f22505a": "2026-12-13T11:41:18.879609+03:00",
-   "05eb4ec1622af00f8962": "2026-12-13T11:41:18.879609+03:00",
-   "e7d0d55e879d9f8b5a69": "2026-12-13T11:41:18.879609+03:00",
-   "9b9c6babe3efbf40d2a3": "2026-12-13T11:41:18.879609+03:00",
-   "8c1e5dc017d969132383": "2026-12-13T11:47:18.916427+03:00",
-   "96b4832e57abe8aa20bc": "2026-12-13T11:47:18.916427+03:00",
-   "c35f84f2cbe125c5f8ce": "2026-12-13T11:47:18.916427+03:00",
-   "4d3e755694ade3c01fdf": "2026-12-13T11:47:18.916427+03:00",
-   "5d36c48636b71f053b0e": "2026-12-13T11:47:18.916427+03:00",
-   "13b36046acca21ea83ba": "2026-12-13T11:47:18.916427+03:00",
-   "54e4275a69caa9fcc09e": "2026-12-13T11:55:18.939546+03:00"
+   "ac5dbed00d6851d85683": "2026-12-13T12:28:04.172902+03:00",
+   "8c1e5dc017d969132383": "2026-12-13T12:28:04.172902+03:00",
+   "47f5d93ad462d7d133cb": "2026-12-13T12:28:04.172902+03:00",
+   "a8213dc7bc2b03248a8c": "2026-12-13T12:28:04.172902+03:00",
+   "e58883c4eceae4815256": "2026-12-13T12:18:04.172902+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
