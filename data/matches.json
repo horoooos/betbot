@@ -27429,15 +27429,1003 @@
   "sport": "football",
   "div": "I2",
   "reason": "edge_below_minimum",
-  "retry_at": 1797186056.893636
+  "retry_at": 1797186657.010567
  },
  "401884702": {
-  "status": "waiting_data",
-  "kickoff": "2026-12-13T21:30:00+03:00",
-  "sport": "football",
+  "id": "401884702",
   "div": "D1",
-  "reason": "no_qualified_real_market",
-  "retry_at": 1797186056.893636
+  "slug": "ger.1",
+  "kickoff": "2026-12-13T21:30:00+03:00",
+  "state": "pre",
+  "completed": false,
+  "status": "reviewed",
+  "detail": "Scheduled",
+  "home": {
+   "id": "137",
+   "name": "Werder Bremen",
+   "short": "Bremen",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
+   "color": "03915c",
+   "alt": "ffffff",
+   "form": "LDWLW",
+   "score": "0",
+   "ru": "Вердер"
+  },
+  "away": {
+   "id": "131",
+   "name": "Bayer Leverkusen",
+   "short": "Leverkusen",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
+   "color": "DA0308",
+   "alt": "f9fbfc",
+   "form": "WWLWW",
+   "score": "0",
+   "ru": "Байер"
+  },
+  "odds": {
+   "H": 3.8,
+   "D": 3.8,
+   "A": 1.8,
+   "line": 3.5,
+   "over": 1.952,
+   "under": 1.833,
+   "spread_h": [
+    0.5,
+    1.952
+   ],
+   "spread_a": [
+    -0.5,
+    1.769
+   ]
+  },
+  "venue": "Weserstadion",
+  "clock": "0'",
+  "goals": [],
+  "open": {
+   "A": 0.5209
+  },
+  "top": false,
+  "lam": [
+   1.4736098425805535,
+   2.1090289287499187
+  ],
+  "probs": {
+   "H": 0.2611140663014556,
+   "D": 0.22346933000890387,
+   "A": 0.5154166036896406,
+   "1X": 0.48458339631035946,
+   "12": 0.7765306699910963,
+   "X2": 0.7388859336985447,
+   "BTTS_Y": 0.6842607309641952,
+   "BTTS_N": 0.3157392690358052,
+   "O15": 0.8795031995429018,
+   "U15": 0.12049680045709862,
+   "O25": 0.6941630787988645,
+   "U25": 0.30583692120113587,
+   "O35": 0.48108261666315705,
+   "U35": 0.5189173833368432,
+   "H_O05": 0.7709029068420633,
+   "H_O15": 0.4333031754579329,
+   "A_O05": 0.878642607369369,
+   "A_O15": 0.6226963555937053,
+   "H-1.5": 0.12039728462936314,
+   "A+1.5": 0.8796027153706372,
+   "A-1.5": 0.31104218464263694,
+   "H+1.5": 0.6889578153573637,
+   "H-2.5": 0.043914546372724524,
+   "A-2.5": 0.1543802538579009,
+   "H+2.5": 0.8456197461420994,
+   "A+2.5": 0.9560854536272757,
+   "O45": 0.29023503539805684,
+   "U45": 0.7097649646019433,
+   "H_O25": 0.18455803194783008,
+   "A_O25": 0.3527973309937125,
+   "H&O15": 0.22705643401573522,
+   "A&O15": 0.4636926522710257,
+   "H&BTTS": 0.17447189042358752,
+   "A&BTTS": 0.3210347272844668,
+   "1X&U35": 0.2707732588457954,
+   "X2&U35": 0.37617931795990917,
+   "BTTS&O25": 0.5909407542480971,
+   "HT_H": 0.23564941897432914,
+   "HT_D": 0.3662446636219382,
+   "HT_A": 0.39810591740373263,
+   "HT_O05": 0.7905072489562331,
+   "HT_U05": 0.20949275104376663,
+   "HT_O15": 0.4890388958792014,
+   "HT_U15": 0.5109611041207986
+  },
+  "scores": [
+   [
+    "1:1",
+    0.09331997671609815
+   ],
+   [
+    "1:2",
+    0.09111783820579622
+   ],
+   [
+    "2:2",
+    0.06713607160736186
+   ]
+  ],
+  "main": {
+   "key": "A",
+   "label": "П2",
+   "p": 0.5154,
+   "odds": 1.82,
+   "est": false,
+   "stake": 0.5,
+   "strategy": "external_trial",
+   "selection_mode": "external_fallback",
+   "trial_expires_at": null,
+   "probability_origin": "baseline_model",
+   "model_edge": -0.06194,
+   "source_count": 21,
+   "source_refs": [
+    {
+     "author": "/predictors/vladimir-nevozmutimyy",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-werder-bremen-bayer-leverkusen",
+     "published_at": "2026-12-12T19:44:00+00:00",
+     "observed_at": "2026-12-12T19:50:07.123545+00:00",
+     "odds": 1.83,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/aleksandr-vanturin-7",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-werder-bremen-bayer-leverkusen",
+     "published_at": "2026-12-12T22:35:00+00:00",
+     "observed_at": "2026-12-12T22:39:07.245119+00:00",
+     "odds": 1.83,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/igor-prokopenko-2",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-werder-bremen-bayer-leverkusen",
+     "published_at": "2026-12-12T22:51:00+00:00",
+     "observed_at": "2026-12-12T22:59:07.396037+00:00",
+     "odds": 1.83,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/stepa-2",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-werder-bremen-bayer-leverkusen",
+     "published_at": "2026-12-13T01:14:00+00:00",
+     "observed_at": "2026-12-13T01:26:48.742541+00:00",
+     "odds": 1.83,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/sergei-butenko-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-werder-bremen-bayer-leverkusen",
+     "published_at": "2026-12-13T05:13:00+00:00",
+     "observed_at": "2026-12-13T05:18:32.813712+00:00",
+     "odds": 1.83,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/evgenii-sipilin-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-werder-bremen-bayer-leverkusen",
+     "published_at": "2026-12-13T06:33:00+00:00",
+     "observed_at": "2026-12-13T06:41:01.441577+00:00",
+     "odds": 1.83,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/niki-lauda-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-werder-bremen-bayer-leverkusen",
+     "published_at": "2026-12-13T08:21:00+00:00",
+     "observed_at": "2026-12-13T08:27:18.916427+00:00",
+     "odds": 1.89,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/stepan-toporkov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-werder-bremen-bayer-leverkusen",
+     "published_at": "2026-12-13T08:43:00+00:00",
+     "observed_at": "2026-12-13T08:48:04.817261+00:00",
+     "odds": 1.89,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/andrei-makarov-26",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-werder-bremen-bayer-leverkusen",
+     "published_at": "2026-12-13T09:09:00+00:00",
+     "observed_at": "2026-12-13T09:10:04.174934+00:00",
+     "odds": 1.89,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/gleb-mugattarov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-werder-bremen-bayer-leverkusen",
+     "published_at": "2026-12-13T09:44:00+00:00",
+     "observed_at": "2026-12-13T09:50:04.529792+00:00",
+     "odds": 1.89,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/prosto-krasava-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-werder-bremen-bayer-leverkusen",
+     "published_at": "2026-12-13T11:52:00+00:00",
+     "observed_at": "2026-12-13T11:56:49.187543+00:00",
+     "odds": 1.89,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/aleksandr-koryakov-2",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-werder-bremen-bayer-leverkusen",
+     "published_at": "2026-12-13T14:05:00+00:00",
+     "observed_at": "2026-12-13T14:07:25.263747+00:00",
+     "odds": 1.89,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/beshennyy-farmatsevt",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-werder-bremen-bayer-leverkusen",
+     "published_at": "2026-12-13T15:05:00+00:00",
+     "observed_at": "2026-12-13T15:07:26.794494+00:00",
+     "odds": 1.89,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/aleksandr-nerkin-4",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-werder-bremen-bayer-leverkusen",
+     "published_at": "2026-12-13T15:47:00+00:00",
+     "observed_at": "2026-12-13T15:49:26.443450+00:00",
+     "odds": 1.89,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/denis-gudov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-werder-bremen-bayer-leverkusen",
+     "published_at": "2026-12-13T16:03:00+00:00",
+     "observed_at": "2026-12-13T16:09:26.468656+00:00",
+     "odds": 1.89,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/foot-ball",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-werder-bremen-bayer-leverkusen",
+     "published_at": "2026-12-13T16:28:00+00:00",
+     "observed_at": "2026-12-13T16:30:39.138219+00:00",
+     "odds": 1.89,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/marat-iskandarov-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-werder-bremen-bayer-leverkusen",
+     "published_at": "2026-12-13T16:48:00+00:00",
+     "observed_at": "2026-12-13T16:52:39.041799+00:00",
+     "odds": 1.89,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/vitalii-dolbin",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-werder-bremen-bayer-leverkusen",
+     "published_at": "2026-12-13T17:08:00+00:00",
+     "observed_at": "2026-12-13T17:14:39.026315+00:00",
+     "odds": 1.89,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/lily-evans",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-werder-bremen-bayer-leverkusen",
+     "published_at": "2026-12-13T17:52:00+00:00",
+     "observed_at": "2026-12-13T17:58:38.892641+00:00",
+     "odds": 1.84,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/skayz999",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-werder-bremen-bayer-leverkusen",
+     "published_at": "2026-12-13T18:12:00+00:00",
+     "observed_at": "2026-12-13T18:18:56.356792+00:00",
+     "odds": 1.84,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/pavel-kareliya",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-werder-bremen-bayer-leverkusen",
+     "published_at": "2026-12-13T18:14:00+00:00",
+     "observed_at": "2026-12-13T18:18:56.356792+00:00",
+     "odds": 1.84,
+     "price_kind": "author_recorded"
+    }
+   ]
+  },
+  "bold": {},
+  "value": null,
+  "odds_src": "среднее по букмекерам",
+  "model_w": 0.0,
+  "learned_n": 1853,
+  "stavka_signal": {
+   "status": "baseline_better",
+   "weight": 0.0,
+   "authors": 23,
+   "votes": {
+    "A": 20.92870599623297,
+    "H": 2.003859453208022
+   },
+   "source": "https://stavka.tv",
+   "snapshot": "D1|401884702"
+  },
+  "research": {
+   "articles": [
+    {
+     "id": "56aed8c94a0a692d0df786bc",
+     "kind": "context",
+     "provider": "livesport",
+     "source": "https://www.livesport.ru/tips/football/2026/12/13/werder-bayleverkusen/",
+     "sport": "football",
+     "div": "D1",
+     "event_id": "401884702",
+     "kickoff": "2026-12-13T18:30:00+00:00",
+     "published_at": "2026-12-12T08:30:00+00:00",
+     "observed_at": "2026-12-12T14:23:24.842278+00:00",
+     "tables": [
+      [
+       [
+        "",
+        "Букмекер",
+        "1",
+        "x",
+        "2",
+        "Новым игрокам",
+        ""
+       ],
+       [
+        "",
+        "",
+        "3.23",
+        "3.94",
+        "1.97",
+        "Фрибет",
+        "30 000 ₽"
+       ],
+       [
+        "",
+        "",
+        "3.25",
+        "3.95",
+        "1.97",
+        "Фрибет всем",
+        "10 000 ₽"
+       ],
+       [
+        "",
+        "",
+        "3.62",
+        "4.21",
+        "1.83",
+        "Фрибет",
+        "1000 ₽"
+       ]
+      ]
+     ]
+    }
+   ],
+   "dossier": {
+    "observed_at": "2026-12-13T18:07:13.819509+00:00",
+    "kickoff": "2026-12-13T18:30:00+00:00",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/summary?event=401884702",
+    "status": "available",
+    "facts": {
+     "table": {
+      "124": {
+       "rank": "1",
+       "gp": "13",
+       "w": "9",
+       "d": "3",
+       "l": "1",
+       "gd": "+12",
+       "pts": "30",
+       "of": 18,
+       "raw": {
+        "GP": "13",
+        "L": "1",
+        "GD": "+12",
+        "P": "30",
+        "D": "3",
+        "W": "9",
+        "R": "1",
+        "Total": "9-3-1"
+       },
+       "group": "German Bundesliga Standings"
+      },
+      "126": {
+       "rank": "2",
+       "gp": "13",
+       "w": "8",
+       "d": "3",
+       "l": "2",
+       "gd": "+14",
+       "pts": "27",
+       "of": 18,
+       "raw": {
+        "GP": "13",
+        "L": "2",
+        "GD": "+14",
+        "P": "27",
+        "D": "3",
+        "W": "8",
+        "R": "2",
+        "Total": "8-3-2"
+       },
+       "group": "German Bundesliga Standings"
+      },
+      "132": {
+       "rank": "3",
+       "gp": "12",
+       "w": "7",
+       "d": "5",
+       "l": "0",
+       "gd": "+21",
+       "pts": "26",
+       "of": 18,
+       "raw": {
+        "GP": "12",
+        "L": "0",
+        "GD": "+21",
+        "P": "26",
+        "D": "5",
+        "W": "7",
+        "R": "3",
+        "Total": "7-5-0"
+       },
+       "group": "German Bundesliga Standings"
+      },
+      "131": {
+       "rank": "4",
+       "gp": "12",
+       "w": "8",
+       "d": "1",
+       "l": "3",
+       "gd": "+10",
+       "pts": "25",
+       "of": 18,
+       "raw": {
+        "GP": "12",
+        "L": "3",
+        "GD": "+10",
+        "P": "25",
+        "D": "1",
+        "W": "8",
+        "R": "4",
+        "Total": "8-1-3"
+       },
+       "group": "German Bundesliga Standings"
+      },
+      "11420": {
+       "rank": "5",
+       "gp": "13",
+       "w": "7",
+       "d": "1",
+       "l": "5",
+       "gd": "+13",
+       "pts": "22",
+       "of": 18,
+       "raw": {
+        "GP": "13",
+        "L": "5",
+        "GD": "+13",
+        "P": "22",
+        "D": "1",
+        "W": "7",
+        "R": "5",
+        "Total": "7-1-5"
+       },
+       "group": "German Bundesliga Standings"
+      },
+      "125": {
+       "rank": "6",
+       "gp": "13",
+       "w": "5",
+       "d": "5",
+       "l": "3",
+       "gd": "-3",
+       "pts": "20",
+       "of": 18,
+       "raw": {
+        "GP": "13",
+        "L": "3",
+        "GD": "-3",
+        "P": "20",
+        "D": "5",
+        "W": "5",
+        "R": "6",
+        "Total": "5-5-3"
+       },
+       "group": "German Bundesliga Standings"
+      },
+      "137": {
+       "rank": "7",
+       "gp": "12",
+       "w": "5",
+       "d": "4",
+       "l": "3",
+       "gd": "+5",
+       "pts": "19",
+       "of": 18,
+       "raw": {
+        "GP": "12",
+        "L": "3",
+        "GD": "+5",
+        "P": "19",
+        "D": "4",
+        "W": "5",
+        "R": "7",
+        "Total": "5-4-3"
+       },
+       "group": "German Bundesliga Standings"
+      },
+      "10388": {
+       "rank": "8",
+       "gp": "13",
+       "w": "6",
+       "d": "1",
+       "l": "6",
+       "gd": "-1",
+       "pts": "19",
+       "of": 18,
+       "raw": {
+        "GP": "13",
+        "L": "6",
+        "GD": "-1",
+        "P": "19",
+        "D": "1",
+        "W": "6",
+        "R": "8",
+        "Total": "6-1-6"
+       },
+       "group": "German Bundesliga Standings"
+      },
+      "3841": {
+       "rank": "9",
+       "gp": "13",
+       "w": "5",
+       "d": "3",
+       "l": "5",
+       "gd": "+6",
+       "pts": "18",
+       "of": 18,
+       "raw": {
+        "GP": "13",
+        "L": "5",
+        "GD": "+6",
+        "P": "18",
+        "D": "3",
+        "W": "5",
+        "R": "9",
+        "Total": "5-3-5"
+       },
+       "group": "German Bundesliga Standings"
+      },
+      "134": {
+       "rank": "10",
+       "gp": "13",
+       "w": "5",
+       "d": "2",
+       "l": "6",
+       "gd": "-2",
+       "pts": "17",
+       "of": 18,
+       "raw": {
+        "GP": "13",
+        "L": "6",
+        "GD": "-2",
+        "P": "17",
+        "D": "2",
+        "W": "5",
+        "R": "10",
+        "Total": "5-2-6"
+       },
+       "group": "German Bundesliga Standings"
+      },
+      "122": {
+       "rank": "11",
+       "gp": "13",
+       "w": "4",
+       "d": "4",
+       "l": "5",
+       "gd": "+2",
+       "pts": "16",
+       "of": 18,
+       "raw": {
+        "GP": "13",
+        "L": "5",
+        "GD": "+2",
+        "P": "16",
+        "D": "4",
+        "W": "4",
+        "R": "11",
+        "Total": "4-4-5"
+       },
+       "group": "German Bundesliga Standings"
+      },
+      "2950": {
+       "rank": "12",
+       "gp": "13",
+       "w": "5",
+       "d": "1",
+       "l": "7",
+       "gd": "-3",
+       "pts": "16",
+       "of": 18,
+       "raw": {
+        "GP": "13",
+        "L": "7",
+        "GD": "-3",
+        "P": "16",
+        "D": "1",
+        "W": "5",
+        "R": "12",
+        "Total": "5-1-7"
+       },
+       "group": "German Bundesliga Standings"
+      },
+      "127": {
+       "rank": "13",
+       "gp": "13",
+       "w": "5",
+       "d": "1",
+       "l": "7",
+       "gd": "-15",
+       "pts": "16",
+       "of": 18,
+       "raw": {
+        "GP": "13",
+        "L": "7",
+        "GD": "-15",
+        "P": "16",
+        "D": "1",
+        "W": "5",
+        "R": "13",
+        "Total": "5-1-7"
+       },
+       "group": "German Bundesliga Standings"
+      },
+      "3307": {
+       "rank": "14",
+       "gp": "13",
+       "w": "3",
+       "d": "4",
+       "l": "6",
+       "gd": "-4",
+       "pts": "13",
+       "of": 18,
+       "raw": {
+        "GP": "13",
+        "L": "6",
+        "GD": "-4",
+        "P": "13",
+        "D": "4",
+        "W": "3",
+        "R": "14",
+        "Total": "3-4-6"
+       },
+       "group": "German Bundesliga Standings"
+      },
+      "7911": {
+       "rank": "15",
+       "gp": "12",
+       "w": "4",
+       "d": "1",
+       "l": "7",
+       "gd": "-6",
+       "pts": "13",
+       "of": 18,
+       "raw": {
+        "GP": "12",
+        "L": "7",
+        "GD": "-6",
+        "P": "13",
+        "D": "1",
+        "W": "4",
+        "R": "15",
+        "Total": "4-1-7"
+       },
+       "group": "German Bundesliga Standings"
+      },
+      "133": {
+       "rank": "16",
+       "gp": "13",
+       "w": "2",
+       "d": "4",
+       "l": "7",
+       "gd": "-12",
+       "pts": "10",
+       "of": 18,
+       "raw": {
+        "GP": "13",
+        "L": "7",
+        "GD": "-12",
+        "P": "10",
+        "D": "4",
+        "W": "2",
+        "R": "16",
+        "Total": "2-4-7"
+       },
+       "group": "German Bundesliga Standings"
+      },
+      "598": {
+       "rank": "17",
+       "gp": "13",
+       "w": "1",
+       "d": "4",
+       "l": "8",
+       "gd": "-21",
+       "pts": "7",
+       "of": 18,
+       "raw": {
+        "GP": "13",
+        "L": "8",
+        "GD": "-21",
+        "P": "7",
+        "D": "4",
+        "W": "1",
+        "R": "17",
+        "Total": "1-4-8"
+       },
+       "group": "German Bundesliga Standings"
+      },
+      "268": {
+       "rank": "18",
+       "gp": "13",
+       "w": "1",
+       "d": "3",
+       "l": "9",
+       "gd": "-16",
+       "pts": "6",
+       "of": 18,
+       "raw": {
+        "GP": "13",
+        "L": "9",
+        "GD": "-16",
+        "P": "6",
+        "D": "3",
+        "W": "1",
+        "R": "18",
+        "Total": "1-3-9"
+       },
+       "group": "German Bundesliga Standings"
+      }
+     },
+     "last5": {
+      "137": [
+       {
+        "res": "W",
+        "gf": 2,
+        "ga": 0,
+        "opp": "TSG Hoffenheim",
+        "home": true,
+        "date": "2026-10-31"
+       },
+       {
+        "res": "L",
+        "gf": 0,
+        "ga": 1,
+        "opp": "VfB Stuttgart",
+        "home": false,
+        "date": "2026-11-07"
+       },
+       {
+        "res": "W",
+        "gf": 4,
+        "ga": 0,
+        "opp": "Hamburg SV",
+        "home": true,
+        "date": "2026-11-22"
+       },
+       {
+        "res": "D",
+        "gf": 3,
+        "ga": 3,
+        "opp": "Borussia Mönchengladbach",
+        "home": true,
+        "date": "2026-11-27"
+       },
+       {
+        "res": "L",
+        "gf": 1,
+        "ga": 2,
+        "opp": "Eintracht Frankfurt",
+        "home": false,
+        "date": "2026-12-05"
+       }
+      ],
+      "131": [
+       {
+        "res": "W",
+        "gf": 2,
+        "ga": 0,
+        "opp": "Dinamo Zagreb",
+        "home": false,
+        "date": "2026-11-26"
+       },
+       {
+        "res": "W",
+        "gf": 2,
+        "ga": 1,
+        "opp": "Borussia Dortmund",
+        "home": false,
+        "date": "2026-11-29"
+       },
+       {
+        "res": "L",
+        "gf": 4,
+        "ga": 5,
+        "opp": "RB Leipzig",
+        "home": true,
+        "date": "2026-12-02"
+       },
+       {
+        "res": "W",
+        "gf": 3,
+        "ga": 1,
+        "opp": "Borussia Mönchengladbach",
+        "home": true,
+        "date": "2026-12-05"
+       },
+       {
+        "res": "W",
+        "gf": 4,
+        "ga": 0,
+        "opp": "Besiktas",
+        "home": true,
+        "date": "2026-12-10"
+       }
+      ]
+     },
+     "h2h": [
+      {
+       "date": "2026-01-24",
+       "home_id": "131",
+       "hs": "1",
+       "as": "0"
+      },
+      {
+       "date": "2025-08-30",
+       "home_id": "137",
+       "hs": "3",
+       "as": "3"
+      },
+      {
+       "date": "2025-03-08",
+       "home_id": "131",
+       "hs": "0",
+       "as": "2"
+      },
+      {
+       "date": "2024-10-26",
+       "home_id": "137",
+       "hs": "2",
+       "as": "2"
+      },
+      {
+       "date": "2024-04-14",
+       "home_id": "131",
+       "hs": "5",
+       "as": "0"
+      }
+     ],
+     "lineups": {
+      "137": {
+       "formation": "4-2-3-1",
+       "starters": [
+        "Karl Hein",
+        "Marco Friedl",
+        "Amos Pieper",
+        "Arthur",
+        "Mick Schmetgens",
+        "Eren Dinkci",
+        "Chuki",
+        "Youri Regeer",
+        "Ludovit Reis",
+        "Marco Grüll",
+        "Niclas Füllkrug"
+       ]
+      },
+      "131": {
+       "formation": "4-2-3-1",
+       "starters": [
+        "Mark Flekken",
+        "Jarell Quansah",
+        "Miguel Gutiérrez",
+        "Loïc Badé",
+        "Edmond Tapsoba",
+        "Aleix García",
+        "Ibrahim Maza",
+        "Moussa Diaby",
+        "Afonso Moreira",
+        "Ezequiel Fernández",
+        "Christian Kofane"
+       ]
+      }
+     },
+     "leaders": {
+      "137": [
+       [
+        "Goals",
+        "Niclas Füllkrug",
+        "Matches: 12, Goals: 11"
+       ],
+       [
+        "Assists",
+        "Marco Grüll",
+        "Matches: 10, Assists: 6"
+       ],
+       [
+        "Total Shots",
+        "Niclas Füllkrug",
+        "44"
+       ]
+      ],
+      "131": [
+       [
+        "Goals",
+        "Patrik Schick",
+        "Matches: 12, Goals: 13"
+       ],
+       [
+        "Assists",
+        "Miguel Gutiérrez",
+        "Matches: 12, Assists: 4"
+       ],
+       [
+        "Total Shots",
+        "Patrik Schick",
+        "49"
+       ]
+      ]
+     },
+     "venue": "Weserstadion",
+     "city": "Bremen"
+    }
+   }
+  },
+  "extra": {
+   "corners": {
+    "home": 2.719028968371268,
+    "away": 9.28451374519657,
+    "total": 12.003542713567837,
+    "lines": {
+     "8.5": 0.8452042114282268,
+     "9.5": 0.7579172082417202,
+     "10.5": 0.653141881132864
+    }
+   },
+   "cards": {
+    "total": 3.725,
+    "lines": {
+     "3.5": 0.5110523203976658,
+     "4.5": 0.3176120362159527,
+     "5.5": 0.17349902450057586
+    }
+   }
+  },
+  "msg_id": 12380,
+  "btn": 2
  },
  "401879207": {
   "status": "waiting_data",
@@ -27445,7 +28433,7 @@
   "sport": "football",
   "div": "E0",
   "reason": "no_qualified_real_market",
-  "retry_at": 1797185936.715215
+  "retry_at": 1797186657.010567
  },
  "401875520": {
   "status": "waiting_data",
@@ -27453,7 +28441,7 @@
   "sport": "football",
   "div": "N1",
   "reason": "no_qualified_real_market",
-  "retry_at": 1797185936.715215
+  "retry_at": 1797186657.010567
  },
  "401921311": {
   "status": "waiting_data",
@@ -27461,6 +28449,6 @@
   "sport": "football",
   "div": "ECU",
   "reason": "edge_below_minimum",
-  "retry_at": 1797185936.715215
+  "retry_at": 1797186657.010567
  }
 }
