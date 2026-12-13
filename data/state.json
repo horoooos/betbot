@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/yuriy-semin-ya-svoyu-trenerskuyu-kareru-zakonchil-79-vse-zh-uzhe-2485591/",
   "https://www.sport-express.ru/football/rfpl/news/napadayuschiy-i-kapitan-dzhon-kordoba-priznan-luchshim-igrokom-krasnodara-v-noyabre-i-dekabre-2026-goda-2485676/"
  ],
- "news_i": 4,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1724,7 +1724,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-13T08:50:33.631312+03:00",
+ "news_next": "2026-12-13T08:58:33.242514+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3790,7 +3790,7 @@
   "quote_matches": 636
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-13T08:50:33.488321+03:00",
+  "last_poll": "2026-12-13T08:52:33.242514+03:00",
   "cursor": "784",
   "posts": [
    {
@@ -123664,13 +123664,13 @@
   "usage_day": "2026-12-13",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 12,
+    "requests": 13,
     "tokens": 14634,
-    "rate_limited": 1
+    "rate_limited": 2
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 7,
-    "tokens": 12567,
+    "requests": 9,
+    "tokens": 15030,
     "rate_limited": 0
    }
   },
@@ -123678,29 +123678,22 @@
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1633
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 973
+    "status": 429
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1757
+    "tokens": 1576
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 887
    }
   ],
   "checks": [
-   {
-    "id": "emotsii-igrokov-furia-posle-pobedy-nad-team-spirit-na-pgl-major-singapore-2026",
-    "at": "2026-12-11T22:16:21.866636+00:00",
-    "status": "copyeditor_unavailable",
-    "title": "Эмоции игроков FURIA после победы над Team Spirit на PGL Major Singapore 2026"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-cska-ne-nameren-prodavat-kislyaka-deshevle-35-millionov-evro-2485273/",
     "at": "2026-12-11T22:16:28.514647+00:00",
@@ -124241,15 +124234,15 @@
     "status": "published",
     "title": "Кордоба признан лучшим игроком «Краснодара» в ноябре-декабре",
     "message_id": 12217
+   },
+   {
+    "id": "https://www.sport-express.ru/hockey/nhl/news/kolorado-vashington-schet-i-rezultat-matcha-nhl-13-dekabrya-2026-2485723/",
+    "at": "2026-12-13T05:53:39.720158+00:00",
+    "status": "copyeditor_unavailable",
+    "title": "«Вашингтон» победил «Колорадо», Овечкин не набрал очков"
    }
   ],
   "deferred": {
-   "05eb4ec1622af00f8962": "2026-12-13T08:50:33.455612+03:00",
-   "5e66d04cb28fb79f87fb": "2026-12-13T08:50:33.455612+03:00",
-   "220928a44a353c225814": "2026-12-13T08:50:33.455612+03:00",
-   "39eb097b3f0740eacce7": "2026-12-13T08:50:33.455612+03:00",
-   "9adcdd802fcdcf2962d4": "2026-12-13T08:50:33.455612+03:00",
-   "2eb4836cfbdf519f6ec2": "2026-12-13T08:50:33.455612+03:00",
    "f31a989bbc62c9a75728": "2026-12-13T08:54:32.942976+03:00",
    "d7fd3391ac3101036e47": "2026-12-13T08:54:32.942976+03:00",
    "54e4275a69caa9fcc09e": "2026-12-13T09:00:33.248277+03:00",
@@ -124260,7 +124253,12 @@
    "9b5ca962d083931eab58": "2026-12-13T09:08:33.631312+03:00",
    "84ea2d9213f55ca08135": "2026-12-13T09:08:33.631312+03:00",
    "28a12c013a4f4d7d6d12": "2026-12-13T09:08:33.631312+03:00",
-   "3b525bf0eb1d17187d74": "2026-12-13T09:08:33.631312+03:00"
+   "3b525bf0eb1d17187d74": "2026-12-13T09:08:33.631312+03:00",
+   "4d3e755694ade3c01fdf": "2026-12-13T09:12:33.242514+03:00",
+   "5d36c48636b71f053b0e": "2026-12-13T09:12:33.242514+03:00",
+   "1194417a52d840a5aa52": "2026-12-13T09:12:33.242514+03:00",
+   "d8ab520b3d7635df920a": "2026-12-13T09:12:33.242514+03:00",
+   "c3f0f24d766ce9247458": "2026-12-13T09:02:33.242514+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
