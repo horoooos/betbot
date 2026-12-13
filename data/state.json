@@ -1572,7 +1572,7 @@
  "value_day": "2026-12-13",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-13",
- "site_stamp": "1852|12364|2026-12-13 20|6|5bd1f11b9fe31f76",
+ "site_stamp": "1852|12366|2026-12-13 20|6|54eaec81b85a24f8",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1748,7 +1748,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 12364,
+ "dz_last": 12366,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -3809,7 +3809,7 @@
   "quote_matches": 654
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-13T20:10:38.494928+03:00",
+  "last_poll": "2026-12-13T20:12:38.781404+03:00",
   "cursor": "797",
   "posts": [
    {
@@ -12342,15 +12342,16 @@
    "estimated": false
   },
   "football|SP1|401882768": {
-   "reason": "edge_below_minimum",
-   "checked_at": "2026-12-13T17:01:07.687621+00:00",
+   "reason": "published",
+   "checked_at": "2026-12-13T17:13:11.631662+00:00",
    "kickoff": "2026-12-13T20:30:00+03:00",
    "sport": "football",
    "id": "401882768",
    "home": "Реал Сосьедад",
    "away": "Хетафе",
-   "priced_markets": 5,
    "market": "П1",
+   "strategy": "external_trial",
+   "source_count": 18,
    "probability": 0.6121,
    "odds": 1.53,
    "edge": -0.06349,
@@ -12358,7 +12359,7 @@
   },
   "football|SP2|401883092": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-13T17:01:08.776421+00:00",
+   "checked_at": "2026-12-13T17:13:12.871828+00:00",
    "kickoff": "2026-12-13T20:30:00+03:00",
    "sport": "football",
    "id": "401883092",
@@ -12373,7 +12374,7 @@
   },
   "football|SP2|401883088": {
    "reason": "edge_below_minimum",
-   "checked_at": "2026-12-13T17:01:09.871162+00:00",
+   "checked_at": "2026-12-13T17:13:14.103179+00:00",
    "kickoff": "2026-12-13T20:30:00+03:00",
    "sport": "football",
    "id": "401883088",
@@ -12388,7 +12389,7 @@
   },
   "football|B1|401878916": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-13T17:01:10.964508+00:00",
+   "checked_at": "2026-12-13T17:13:15.334191+00:00",
    "kickoff": "2026-12-13T20:30:00+03:00",
    "sport": "football",
    "id": "401878916",
@@ -12403,7 +12404,7 @@
   },
   "football|G1|401896709": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-13T17:01:12.057797+00:00",
+   "checked_at": "2026-12-13T17:13:16.556800+00:00",
    "kickoff": "2026-12-13T20:30:00+03:00",
    "sport": "football",
    "id": "401896709",
@@ -60823,7 +60824,7 @@
     "profit_pct": 0.29
    },
    "football|SP2|401883090": {
-    "status": "open",
+    "status": "settled",
     "id": "401883090",
     "sport": "football",
     "div": "SP2",
@@ -60872,7 +60873,10 @@
        "price_kind": "author_recorded"
       }
      ]
-    }
+    },
+    "settled_at": "2026-12-13T17:12:38.781404+00:00",
+    "hit": true,
+    "profit_pct": 1.08
    },
    "football|D1|401884707": {
     "status": "open",
@@ -61369,6 +61373,193 @@
        "published_at": "2026-12-13T15:26:00+00:00",
        "observed_at": "2026-12-13T15:29:25.913244+00:00",
        "odds": 1.5,
+       "price_kind": "author_recorded"
+      }
+     ]
+    }
+   },
+   "football|SP1|401882768": {
+    "status": "open",
+    "id": "401882768",
+    "sport": "football",
+    "div": "SP1",
+    "kickoff": "2026-12-13T20:30:00+03:00",
+    "published_at": "2026-12-13T17:13:08.070198+00:00",
+    "msg_id": 12365,
+    "tip": {
+     "key": "H",
+     "label": "П1",
+     "p": 0.6121,
+     "odds": 1.53,
+     "est": false,
+     "stake": 0.5,
+     "strategy": "external_trial",
+     "selection_mode": "external_fallback",
+     "trial_expires_at": null,
+     "probability_origin": "baseline_model",
+     "model_edge": -0.06354,
+     "source_count": 18,
+     "source_refs": [
+      {
+       "author": "/predictors/maks-mel-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/13-12-2026-real-sociedad-getafe",
+       "published_at": "2026-12-12T22:12:00+00:00",
+       "observed_at": "2026-12-12T22:18:04.534856+00:00",
+       "odds": 1.56,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/sergey-vavilov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/13-12-2026-real-sociedad-getafe",
+       "published_at": "2026-12-13T03:51:00+00:00",
+       "observed_at": "2026-12-13T03:56:15.451196+00:00",
+       "odds": 1.56,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/rostislav-samaro",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/13-12-2026-real-sociedad-getafe",
+       "published_at": "2026-12-13T03:53:00+00:00",
+       "observed_at": "2026-12-13T03:56:15.451196+00:00",
+       "odds": 1.56,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/svetlana-dubova",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/13-12-2026-real-sociedad-getafe",
+       "published_at": "2026-12-13T06:14:00+00:00",
+       "observed_at": "2026-12-13T06:19:01.512550+00:00",
+       "odds": 1.56,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/evgeniya-moskvina",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/13-12-2026-real-sociedad-getafe",
+       "published_at": "2026-12-13T07:17:00+00:00",
+       "observed_at": "2026-12-13T07:23:19.029139+00:00",
+       "odds": 1.56,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/an-leo",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/13-12-2026-real-sociedad-getafe",
+       "published_at": "2026-12-13T08:22:00+00:00",
+       "observed_at": "2026-12-13T08:27:18.916427+00:00",
+       "odds": 1.56,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/fff-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/13-12-2026-real-sociedad-getafe",
+       "published_at": "2026-12-13T08:43:00+00:00",
+       "observed_at": "2026-12-13T08:48:04.817261+00:00",
+       "odds": 1.56,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/misel-kostyl",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/13-12-2026-real-sociedad-getafe",
+       "published_at": "2026-12-13T09:44:00+00:00",
+       "observed_at": "2026-12-13T09:50:04.529792+00:00",
+       "odds": 1.56,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksei-medvedev-12",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/13-12-2026-real-sociedad-getafe",
+       "published_at": "2026-12-13T10:06:00+00:00",
+       "observed_at": "2026-12-13T10:10:04.621342+00:00",
+       "odds": 1.56,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/oleg-kadoshnikov-2",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/13-12-2026-real-sociedad-getafe",
+       "published_at": "2026-12-13T11:10:00+00:00",
+       "observed_at": "2026-12-13T11:14:48.769429+00:00",
+       "odds": 1.56,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/vasilii-ryzkov-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/13-12-2026-real-sociedad-getafe",
+       "published_at": "2026-12-13T11:51:00+00:00",
+       "observed_at": "2026-12-13T11:56:49.187543+00:00",
+       "odds": 1.56,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/yuriy-andrianov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/13-12-2026-real-sociedad-getafe",
+       "published_at": "2026-12-13T12:17:00+00:00",
+       "observed_at": "2026-12-13T12:18:49.112653+00:00",
+       "odds": 1.56,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/denis-loza",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/13-12-2026-real-sociedad-getafe",
+       "published_at": "2026-12-13T14:41:00+00:00",
+       "observed_at": "2026-12-13T14:47:26.372479+00:00",
+       "odds": 1.56,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/sergei-kravcenko-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/13-12-2026-real-sociedad-getafe",
+       "published_at": "2026-12-13T14:45:00+00:00",
+       "observed_at": "2026-12-13T14:47:26.372479+00:00",
+       "odds": 1.56,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/sasha-k",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/13-12-2026-real-sociedad-getafe",
+       "published_at": "2026-12-13T16:27:00+00:00",
+       "observed_at": "2026-12-13T16:30:39.138219+00:00",
+       "odds": 1.53,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/maksim-builov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/13-12-2026-real-sociedad-getafe",
+       "published_at": "2026-12-13T16:45:00+00:00",
+       "observed_at": "2026-12-13T16:52:39.041799+00:00",
+       "odds": 1.62,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/nas-nedogonyat",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/13-12-2026-real-sociedad-getafe",
+       "published_at": "2026-12-13T16:49:00+00:00",
+       "observed_at": "2026-12-13T16:52:39.041799+00:00",
+       "odds": 1.62,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/dailymaster",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/13-12-2026-real-sociedad-getafe",
+       "published_at": "2026-12-13T16:51:00+00:00",
+       "observed_at": "2026-12-13T16:52:39.041799+00:00",
+       "odds": 1.62,
        "price_kind": "author_recorded"
       }
      ]

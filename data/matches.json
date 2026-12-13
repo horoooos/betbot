@@ -29494,12 +29494,1026 @@
   "retry_at": 1797180878.704106
  },
  "401882768": {
-  "status": "waiting_data",
-  "kickoff": "2026-12-13T20:30:00+03:00",
-  "sport": "football",
+  "id": "401882768",
   "div": "SP1",
-  "reason": "edge_below_minimum",
-  "retry_at": 1797181838.746819
+  "slug": "esp.1",
+  "kickoff": "2026-12-13T20:30:00+03:00",
+  "state": "pre",
+  "completed": false,
+  "status": "reviewed",
+  "detail": "Scheduled",
+  "home": {
+   "id": "89",
+   "name": "Real Sociedad",
+   "short": "Real Sociedad",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+   "color": "3366CC",
+   "alt": "000000",
+   "form": "WLLLL",
+   "score": "0",
+   "ru": "Реал Сосьедад"
+  },
+  "away": {
+   "id": "2922",
+   "name": "Getafe",
+   "short": "Getafe",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
+   "color": "0000ff",
+   "alt": "7F1734",
+   "form": "WLLDL",
+   "score": "0",
+   "ru": "Хетафе"
+  },
+  "odds": {
+   "H": 1.625,
+   "D": 3.95,
+   "A": 5.5,
+   "line": 2.5,
+   "over": 1.69,
+   "under": 2.2,
+   "spread_h": [
+    -0.5,
+    1.571
+   ],
+   "spread_a": [
+    0.5,
+    2.25
+   ]
+  },
+  "venue": "Reale Arena",
+  "clock": "0'",
+  "goals": [],
+  "open": {
+   "H": 0.588
+  },
+  "top": false,
+  "lam": [
+   1.9331273508061166,
+   0.8813470286875342
+  ],
+  "probs": {
+   "H": 0.6120631865057554,
+   "D": 0.23106189547230901,
+   "A": 0.1568749180219358,
+   "1X": 0.8431250819780645,
+   "12": 0.7689381045276911,
+   "X2": 0.38793681349424497,
+   "BTTS_Y": 0.5091855416307816,
+   "BTTS_N": 0.49081445836921844,
+   "O15": 0.7795428425547866,
+   "U15": 0.22045715744521344,
+   "O25": 0.5339866673214858,
+   "U25": 0.4660133326785143,
+   "O35": 0.3112803205714337,
+   "U35": 0.6887196794285664,
+   "H_O05": 0.8553041432911597,
+   "H_O15": 0.5755886251389777,
+   "A_O05": 0.58577543550378,
+   "A_O15": 0.22069984637564855,
+   "H-1.5": 0.37329864799520035,
+   "A+1.5": 0.6267013520047993,
+   "A-1.5": 0.05246274956576859,
+   "H+1.5": 0.9475372504342315,
+   "H-2.5": 0.18250748443345272,
+   "A-2.5": 0.012804712435175752,
+   "H+2.5": 0.9871952875648243,
+   "A+2.5": 0.8174925155665469,
+   "O45": 0.15457999380177073,
+   "U45": 0.8454200061982291,
+   "H_O25": 0.305225765846534,
+   "A_O25": 0.05982070351343376,
+   "H&O15": 0.5043675324225482,
+   "A&O15": 0.11221937749577127,
+   "H&BTTS": 0.26594458484537714,
+   "A&BTTS": 0.0802850241489373,
+   "1X&U35": 0.5689463750860765,
+   "X2&U35": 0.29816595936223533,
+   "BTTS&O25": 0.3988988494468784,
+   "HT_H": 0.4439214587469,
+   "HT_D": 0.40331197682601255,
+   "HT_A": 0.15276656442708753,
+   "HT_O05": 0.7104092781789795,
+   "HT_U05": 0.2895907218210203,
+   "HT_O15": 0.3690465283046628,
+   "HT_U15": 0.6309534716953371
+  },
+  "scores": [
+   [
+    "2:0",
+    0.11199093764636535
+   ],
+   [
+    "1:1",
+    0.11028669218390341
+   ],
+   [
+    "1:0",
+    0.10769565408320701
+   ]
+  ],
+  "main": {
+   "key": "H",
+   "label": "П1",
+   "p": 0.6121,
+   "odds": 1.53,
+   "est": false,
+   "stake": 0.5,
+   "strategy": "external_trial",
+   "selection_mode": "external_fallback",
+   "trial_expires_at": null,
+   "probability_origin": "baseline_model",
+   "model_edge": -0.06354,
+   "source_count": 18,
+   "source_refs": [
+    {
+     "author": "/predictors/maks-mel-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-real-sociedad-getafe",
+     "published_at": "2026-12-12T22:12:00+00:00",
+     "observed_at": "2026-12-12T22:18:04.534856+00:00",
+     "odds": 1.56,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/sergey-vavilov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-real-sociedad-getafe",
+     "published_at": "2026-12-13T03:51:00+00:00",
+     "observed_at": "2026-12-13T03:56:15.451196+00:00",
+     "odds": 1.56,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/rostislav-samaro",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-real-sociedad-getafe",
+     "published_at": "2026-12-13T03:53:00+00:00",
+     "observed_at": "2026-12-13T03:56:15.451196+00:00",
+     "odds": 1.56,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/svetlana-dubova",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-real-sociedad-getafe",
+     "published_at": "2026-12-13T06:14:00+00:00",
+     "observed_at": "2026-12-13T06:19:01.512550+00:00",
+     "odds": 1.56,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/evgeniya-moskvina",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-real-sociedad-getafe",
+     "published_at": "2026-12-13T07:17:00+00:00",
+     "observed_at": "2026-12-13T07:23:19.029139+00:00",
+     "odds": 1.56,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/an-leo",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-real-sociedad-getafe",
+     "published_at": "2026-12-13T08:22:00+00:00",
+     "observed_at": "2026-12-13T08:27:18.916427+00:00",
+     "odds": 1.56,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/fff-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-real-sociedad-getafe",
+     "published_at": "2026-12-13T08:43:00+00:00",
+     "observed_at": "2026-12-13T08:48:04.817261+00:00",
+     "odds": 1.56,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/misel-kostyl",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-real-sociedad-getafe",
+     "published_at": "2026-12-13T09:44:00+00:00",
+     "observed_at": "2026-12-13T09:50:04.529792+00:00",
+     "odds": 1.56,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/aleksei-medvedev-12",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-real-sociedad-getafe",
+     "published_at": "2026-12-13T10:06:00+00:00",
+     "observed_at": "2026-12-13T10:10:04.621342+00:00",
+     "odds": 1.56,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/oleg-kadoshnikov-2",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-real-sociedad-getafe",
+     "published_at": "2026-12-13T11:10:00+00:00",
+     "observed_at": "2026-12-13T11:14:48.769429+00:00",
+     "odds": 1.56,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/vasilii-ryzkov-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-real-sociedad-getafe",
+     "published_at": "2026-12-13T11:51:00+00:00",
+     "observed_at": "2026-12-13T11:56:49.187543+00:00",
+     "odds": 1.56,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/yuriy-andrianov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-real-sociedad-getafe",
+     "published_at": "2026-12-13T12:17:00+00:00",
+     "observed_at": "2026-12-13T12:18:49.112653+00:00",
+     "odds": 1.56,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/denis-loza",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-real-sociedad-getafe",
+     "published_at": "2026-12-13T14:41:00+00:00",
+     "observed_at": "2026-12-13T14:47:26.372479+00:00",
+     "odds": 1.56,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/sergei-kravcenko-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-real-sociedad-getafe",
+     "published_at": "2026-12-13T14:45:00+00:00",
+     "observed_at": "2026-12-13T14:47:26.372479+00:00",
+     "odds": 1.56,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/sasha-k",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-real-sociedad-getafe",
+     "published_at": "2026-12-13T16:27:00+00:00",
+     "observed_at": "2026-12-13T16:30:39.138219+00:00",
+     "odds": 1.53,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/maksim-builov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-real-sociedad-getafe",
+     "published_at": "2026-12-13T16:45:00+00:00",
+     "observed_at": "2026-12-13T16:52:39.041799+00:00",
+     "odds": 1.62,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/nas-nedogonyat",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-real-sociedad-getafe",
+     "published_at": "2026-12-13T16:49:00+00:00",
+     "observed_at": "2026-12-13T16:52:39.041799+00:00",
+     "odds": 1.62,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/dailymaster",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-real-sociedad-getafe",
+     "published_at": "2026-12-13T16:51:00+00:00",
+     "observed_at": "2026-12-13T16:52:39.041799+00:00",
+     "odds": 1.62,
+     "price_kind": "author_recorded"
+    }
+   ]
+  },
+  "bold": {},
+  "value": null,
+  "odds_src": "среднее по букмекерам",
+  "model_w": 0.0,
+  "learned_n": 1852,
+  "stavka_signal": {
+   "status": "baseline_better",
+   "weight": 0.0,
+   "authors": 25,
+   "votes": {
+    "H": 18.000774967138597,
+    "A": 2.024867181879981,
+    "O25": 2.029640397754676,
+    "U25": 2.9807585032697386
+   },
+   "source": "https://stavka.tv",
+   "snapshot": "SP1|401882768"
+  },
+  "research": {
+   "articles": [
+    {
+     "id": "aa315cf9d9a945c6b1689002",
+     "kind": "context",
+     "provider": "livesport",
+     "source": "https://www.livesport.ru/tips/football/2026/12/13/sociedad-getafe/",
+     "sport": "football",
+     "div": "SP1",
+     "event_id": "401882768",
+     "kickoff": "2026-12-13T17:30:00+00:00",
+     "published_at": "2026-12-12T07:30:00+00:00",
+     "observed_at": "2026-12-12T11:49:30.146872+00:00",
+     "tables": [
+      [
+       [
+        "",
+        "Букмекер",
+        "1",
+        "x",
+        "2",
+        "Новым игрокам",
+        ""
+       ],
+       [
+        "",
+        "",
+        "1.55",
+        "4.30",
+        "5.90",
+        "Фрибет",
+        "15 000 ₽"
+       ],
+       [
+        "",
+        "",
+        "1.61",
+        "4.03",
+        "5.18",
+        "Фрибет",
+        "30 000 ₽"
+       ],
+       [
+        "",
+        "",
+        "1.58",
+        "4.00",
+        "5.20",
+        "Фрибет всем",
+        "10 000 ₽"
+       ],
+       [
+        "",
+        "",
+        "1.52",
+        "4.26",
+        "5.88",
+        "Фрибет",
+        "1000 ₽"
+       ]
+      ]
+     ]
+    }
+   ],
+   "dossier": {
+    "observed_at": "2026-12-13T17:08:55.971424+00:00",
+    "kickoff": "2026-12-13T17:30:00+00:00",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/summary?event=401882768",
+    "status": "available",
+    "facts": {
+     "table": {
+      "83": {
+       "rank": "1",
+       "gp": "17",
+       "w": "16",
+       "d": "0",
+       "l": "1",
+       "gd": "+50",
+       "pts": "48",
+       "of": 20,
+       "raw": {
+        "GP": "17",
+        "L": "1",
+        "GD": "+50",
+        "P": "48",
+        "D": "0",
+        "W": "16",
+        "R": "1",
+        "Total": "16-0-1"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "86": {
+       "rank": "2",
+       "gp": "16",
+       "w": "12",
+       "d": "1",
+       "l": "3",
+       "gd": "+25",
+       "pts": "37",
+       "of": 20,
+       "raw": {
+        "GP": "16",
+        "L": "3",
+        "GD": "+25",
+        "P": "37",
+        "D": "1",
+        "W": "12",
+        "R": "2",
+        "Total": "12-1-3"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "1068": {
+       "rank": "3",
+       "gp": "17",
+       "w": "11",
+       "d": "2",
+       "l": "4",
+       "gd": "+15",
+       "pts": "35",
+       "of": 20,
+       "raw": {
+        "GP": "17",
+        "L": "4",
+        "GD": "+15",
+        "P": "35",
+        "D": "2",
+        "W": "11",
+        "R": "3",
+        "Total": "11-2-4"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "244": {
+       "rank": "4",
+       "gp": "16",
+       "w": "9",
+       "d": "4",
+       "l": "3",
+       "gd": "+5",
+       "pts": "31",
+       "of": 20,
+       "raw": {
+        "GP": "16",
+        "L": "3",
+        "GD": "+5",
+        "P": "31",
+        "D": "4",
+        "W": "9",
+        "R": "4",
+        "Total": "9-4-3"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "243": {
+       "rank": "5",
+       "gp": "16",
+       "w": "7",
+       "d": "5",
+       "l": "4",
+       "gd": "+5",
+       "pts": "26",
+       "of": 20,
+       "raw": {
+        "GP": "16",
+        "L": "4",
+        "GD": "+5",
+        "P": "26",
+        "D": "5",
+        "W": "7",
+        "R": "5",
+        "Total": "7-5-4"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "102": {
+       "rank": "6",
+       "gp": "16",
+       "w": "7",
+       "d": "3",
+       "l": "6",
+       "gd": "+6",
+       "pts": "24",
+       "of": 20,
+       "raw": {
+        "GP": "16",
+        "L": "6",
+        "GD": "+6",
+        "P": "24",
+        "D": "3",
+        "W": "7",
+        "R": "6",
+        "Total": "7-3-6"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "93": {
+       "rank": "7",
+       "gp": "15",
+       "w": "6",
+       "d": "5",
+       "l": "4",
+       "gd": "+9",
+       "pts": "23",
+       "of": 20,
+       "raw": {
+        "GP": "15",
+        "L": "4",
+        "GD": "+9",
+        "P": "23",
+        "D": "5",
+        "W": "6",
+        "R": "7",
+        "Total": "6-5-4"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "89": {
+       "rank": "8",
+       "gp": "16",
+       "w": "7",
+       "d": "1",
+       "l": "8",
+       "gd": "-8",
+       "pts": "22",
+       "of": 20,
+       "raw": {
+        "GP": "16",
+        "L": "8",
+        "GD": "-8",
+        "P": "22",
+        "D": "1",
+        "W": "7",
+        "R": "8",
+        "Total": "7-1-8"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "96": {
+       "rank": "9",
+       "gp": "16",
+       "w": "5",
+       "d": "6",
+       "l": "5",
+       "gd": "+1",
+       "pts": "21",
+       "of": 20,
+       "raw": {
+        "GP": "16",
+        "L": "5",
+        "GD": "+1",
+        "P": "21",
+        "D": "6",
+        "W": "5",
+        "R": "9",
+        "Total": "5-6-5"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "87": {
+       "rank": "10",
+       "gp": "16",
+       "w": "6",
+       "d": "3",
+       "l": "7",
+       "gd": "-11",
+       "pts": "21",
+       "of": 20,
+       "raw": {
+        "GP": "16",
+        "L": "7",
+        "GD": "-11",
+        "P": "21",
+        "D": "3",
+        "W": "6",
+        "R": "10",
+        "Total": "6-3-7"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "97": {
+       "rank": "11",
+       "gp": "15",
+       "w": "5",
+       "d": "4",
+       "l": "6",
+       "gd": "-8",
+       "pts": "19",
+       "of": 20,
+       "raw": {
+        "GP": "15",
+        "L": "6",
+        "GD": "-8",
+        "P": "19",
+        "D": "4",
+        "W": "5",
+        "R": "11",
+        "Total": "5-4-6"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "90": {
+       "rank": "12",
+       "gp": "15",
+       "w": "4",
+       "d": "6",
+       "l": "5",
+       "gd": "-4",
+       "pts": "18",
+       "of": 20,
+       "raw": {
+        "GP": "15",
+        "L": "5",
+        "GD": "-4",
+        "P": "18",
+        "D": "6",
+        "W": "4",
+        "R": "12",
+        "Total": "4-6-5"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "101": {
+       "rank": "13",
+       "gp": "16",
+       "w": "5",
+       "d": "3",
+       "l": "8",
+       "gd": "-12",
+       "pts": "18",
+       "of": 20,
+       "raw": {
+        "GP": "16",
+        "L": "8",
+        "GD": "-12",
+        "P": "18",
+        "D": "3",
+        "W": "5",
+        "R": "13",
+        "Total": "5-3-8"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "88": {
+       "rank": "14",
+       "gp": "15",
+       "w": "4",
+       "d": "5",
+       "l": "6",
+       "gd": "0",
+       "pts": "17",
+       "of": 20,
+       "raw": {
+        "GP": "15",
+        "L": "6",
+        "GD": "0",
+        "P": "17",
+        "D": "5",
+        "W": "4",
+        "R": "14",
+        "Total": "4-5-6"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "94": {
+       "rank": "15",
+       "gp": "16",
+       "w": "4",
+       "d": "5",
+       "l": "7",
+       "gd": "-8",
+       "pts": "17",
+       "of": 20,
+       "raw": {
+        "GP": "16",
+        "L": "7",
+        "GD": "-8",
+        "P": "17",
+        "D": "5",
+        "W": "4",
+        "R": "15",
+        "Total": "4-5-7"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "85": {
+       "rank": "16",
+       "gp": "15",
+       "w": "2",
+       "d": "7",
+       "l": "6",
+       "gd": "-5",
+       "pts": "13",
+       "of": 20,
+       "raw": {
+        "GP": "15",
+        "L": "6",
+        "GD": "-5",
+        "P": "13",
+        "D": "7",
+        "W": "2",
+        "R": "16",
+        "Total": "2-7-6"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "1538": {
+       "rank": "17",
+       "gp": "16",
+       "w": "2",
+       "d": "7",
+       "l": "7",
+       "gd": "-8",
+       "pts": "13",
+       "of": 20,
+       "raw": {
+        "GP": "16",
+        "L": "7",
+        "GD": "-8",
+        "P": "13",
+        "D": "7",
+        "W": "2",
+        "R": "17",
+        "Total": "2-7-7"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "2922": {
+       "rank": "18",
+       "gp": "15",
+       "w": "3",
+       "d": "4",
+       "l": "8",
+       "gd": "-16",
+       "pts": "13",
+       "of": 20,
+       "raw": {
+        "GP": "15",
+        "L": "8",
+        "GD": "-16",
+        "P": "13",
+        "D": "4",
+        "W": "3",
+        "R": "18",
+        "Total": "3-4-8"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "3751": {
+       "rank": "19",
+       "gp": "16",
+       "w": "2",
+       "d": "6",
+       "l": "8",
+       "gd": "-9",
+       "pts": "12",
+       "of": 20,
+       "raw": {
+        "GP": "16",
+        "L": "8",
+        "GD": "-9",
+        "P": "12",
+        "D": "6",
+        "W": "2",
+        "R": "19",
+        "Total": "2-6-8"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "99": {
+       "rank": "20",
+       "gp": "16",
+       "w": "0",
+       "d": "5",
+       "l": "11",
+       "gd": "-27",
+       "pts": "5",
+       "of": 20,
+       "raw": {
+        "GP": "16",
+        "L": "11",
+        "GD": "-27",
+        "P": "5",
+        "D": "5",
+        "W": "0",
+        "R": "20",
+        "Total": "0-5-11"
+       },
+       "group": "Spanish LALIGA Standings"
+      }
+     },
+     "last5": {
+      "89": [
+       {
+        "res": "L",
+        "gf": 1,
+        "ga": 2,
+        "opp": "Crystal Palace",
+        "home": false,
+        "date": "2026-11-26"
+       },
+       {
+        "res": "L",
+        "gf": 2,
+        "ga": 4,
+        "opp": "Sevilla",
+        "home": true,
+        "date": "2026-11-29"
+       },
+       {
+        "res": "L",
+        "gf": 0,
+        "ga": 4,
+        "opp": "Real Madrid",
+        "home": true,
+        "date": "2026-12-02"
+       },
+       {
+        "res": "L",
+        "gf": 1,
+        "ga": 3,
+        "opp": "Villarreal",
+        "home": false,
+        "date": "2026-12-05"
+       },
+       {
+        "res": "W",
+        "gf": 3,
+        "ga": 2,
+        "opp": "Torreense",
+        "home": true,
+        "date": "2026-12-10"
+       }
+      ],
+      "2922": [
+       {
+        "res": "L",
+        "gf": 0,
+        "ga": 1,
+        "opp": "Iberia 1999",
+        "home": false,
+        "date": "2026-11-26"
+       },
+       {
+        "res": "D",
+        "gf": 0,
+        "ga": 0,
+        "opp": "Espanyol",
+        "home": false,
+        "date": "2026-11-30"
+       },
+       {
+        "res": "L",
+        "gf": 0,
+        "ga": 1,
+        "opp": "Real Ávila",
+        "home": false,
+        "date": "2026-12-03"
+       },
+       {
+        "res": "L",
+        "gf": 0,
+        "ga": 3,
+        "opp": "Valencia",
+        "home": true,
+        "date": "2026-12-06"
+       },
+       {
+        "res": "W",
+        "gf": 4,
+        "ga": 1,
+        "opp": "Inter D'Escaldes",
+        "home": true,
+        "date": "2026-12-10"
+       }
+      ]
+     },
+     "h2h": [
+      {
+       "date": "2026-04-22",
+       "home_id": "89",
+       "hs": "0",
+       "as": "1"
+      },
+      {
+       "date": "2026-01-09",
+       "home_id": "2922",
+       "hs": "1",
+       "as": "2"
+      },
+      {
+       "date": "2025-01-26",
+       "home_id": "89",
+       "hs": "0",
+       "as": "3"
+      },
+      {
+       "date": "2024-09-01",
+       "home_id": "2922",
+       "hs": "0",
+       "as": "0"
+      },
+      {
+       "date": "2024-04-21",
+       "home_id": "2922",
+       "hs": "1",
+       "as": "1"
+      }
+     ],
+     "lineups": {
+      "89": {
+       "formation": "4-2-3-1",
+       "starters": [
+        "Álex Remiro",
+        "Mamadou Sarr",
+        "Jon Martín",
+        "Aihen Muñoz",
+        "Jon Aramburu",
+        "Mikel Oyarzabal",
+        "Carlos Soler",
+        "Jon Gorrotxategi",
+        "Orri Óskarsson",
+        "Job Ochieng",
+        "Takefusa Kubo"
+       ]
+      },
+      "2922": {
+       "formation": "4-4-2",
+       "starters": [
+        "David Soria",
+        "Zaid Romero",
+        "Nemanja Gudelj",
+        "Johan Mojica",
+        "Andrés García",
+        "Mario Martín",
+        "Francho Serrano",
+        "Ivan Azón",
+        "Ramón Terrats",
+        "Martín Satriano",
+        "Enes Ünal"
+       ]
+      }
+     },
+     "leaders": {
+      "89": [
+       [
+        "Goals",
+        "Luka Sucic",
+        "Matches: 15, Goals: 6"
+       ],
+       [
+        "Assists",
+        "Mikel Oyarzabal",
+        "Matches: 15, Assists: 5"
+       ],
+       [
+        "Total Shots",
+        "Mikel Oyarzabal",
+        "39"
+       ]
+      ],
+      "2922": [
+       [
+        "Goals",
+        "Martín Satriano",
+        "Matches: 15, Goals: 3"
+       ],
+       [
+        "Assists",
+        "Martín Satriano",
+        "Matches: 15, Assists: 2"
+       ],
+       [
+        "Total Shots",
+        "Martín Satriano",
+        "32"
+       ]
+      ]
+     },
+     "venue": "Reale Arena",
+     "city": "San Sebastian"
+    }
+   }
+  },
+  "extra": {
+   "corners": {
+    "home": 5.715925925925926,
+    "away": 4.032777777777778,
+    "total": 9.748703703703704,
+    "lines": {
+     "8.5": 0.6381865152745745,
+     "9.5": 0.5102629422897973,
+     "10.5": 0.3855540413150256
+    }
+   },
+   "cards": {
+    "total": 4.949999999999999,
+    "lines": {
+     "3.5": 0.7278850907207078,
+     "4.5": 0.5506899252403475,
+     "5.5": 0.37526671141479073
+    }
+   }
+  },
+  "msg_id": 12365,
+  "btn": 2
  },
  "401883092": {
   "status": "waiting_data",
@@ -29507,7 +30521,7 @@
   "sport": "football",
   "div": "SP2",
   "reason": "no_qualified_real_market",
-  "retry_at": 1797181838.746819
+  "retry_at": 1797182558.781404
  },
  "401883088": {
   "status": "waiting_data",
@@ -29515,7 +30529,7 @@
   "sport": "football",
   "div": "SP2",
   "reason": "edge_below_minimum",
-  "retry_at": 1797181838.746819
+  "retry_at": 1797182558.781404
  },
  "401878916": {
   "status": "waiting_data",
@@ -29523,7 +30537,7 @@
   "sport": "football",
   "div": "B1",
   "reason": "no_qualified_real_market",
-  "retry_at": 1797181838.746819
+  "retry_at": 1797182558.781404
  },
  "401896709": {
   "status": "waiting_data",
@@ -29531,7 +30545,7 @@
   "sport": "football",
   "div": "G1",
   "reason": "no_qualified_real_market",
-  "retry_at": 1797181838.746819
+  "retry_at": 1797182558.781404
  },
  "401885367": {
   "status": "waiting_data",
