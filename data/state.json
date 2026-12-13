@@ -509,7 +509,7 @@
   "pgl-major-singapore-2026-voshel-v-top-3-meidzhorov-po-kolichestvu-zritelei",
   "https://www.sport-express.ru/football/rfpl/news/kanchelskis-cska-uzhasno-provel-koncovku-goda-eto-sereznyy-argument-chtoby-ubrat-igdisamova-2485977/"
  ],
- "news_i": 5,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1715,7 +1715,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-14T01:57:28.874374+03:00",
+ "news_next": "2026-12-14T01:59:29.599994+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3825,7 +3825,7 @@
   "quote_matches": 669
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-14T01:55:28.874374+03:00",
+  "last_poll": "2026-12-14T01:57:29.599994+03:00",
   "cursor": "804",
   "posts": [
    {
@@ -125666,13 +125666,13 @@
   "usage_day": "2026-12-14",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 14,
-    "tokens": 13901,
-    "rate_limited": 3
+    "requests": 17,
+    "tokens": 16293,
+    "rate_limited": 4
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 12,
-    "tokens": 18204,
+    "requests": 15,
+    "tokens": 22528,
     "rate_limited": 0
    }
   },
@@ -125681,30 +125681,39 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1588
+    "tokens": 1531
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 947
+    "tokens": 861
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1756
+    "tokens": 1725
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1674
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 925
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/agent-eks-forvarda-zenita-azmuna-soobschil-o-nachale-peregovorov-s-lokomotivom-2485775/",
-    "at": "2026-12-13T09:08:56.842684+00:00",
-    "status": "unsupported_name",
-    "title": "Агент экс-форварда «Зенита» Азмуна сообщил о начале переговоров с «Локомотивом»",
-    "review_reason": "",
-    "scores": null
-   },
    {
     "id": "furia-esports-ili-natus-vincere-kto-stanet-chempionom-pgl-major-singapore-2026",
     "at": "2026-12-13T09:09:38.669766+00:00",
@@ -126226,6 +126235,14 @@
     "status": "semantic_duplicate",
     "title": "Канчельскис: «ЦСКА ужасно провел концовку года. Это серьезный аргумент, чтобы убрать Игдисамова»",
     "message_id": 11606
+   },
+   {
+    "id": "anubis-stala-samoi-nepopulyarnoi-kartoi-na-pgl-major-singapore-2026-dust2",
+    "at": "2026-12-13T22:58:13.543329+00:00",
+    "status": "quantity_relation_mismatch",
+    "title": "Anubis стала самой непопулярной картой на PGL Major Singapore 2026 — Dust2 выбирали чаще всего",
+    "review_reason": "",
+    "scores": null
    }
   ],
   "deferred": {
@@ -126263,7 +126280,13 @@
    "214301c4a48565768aad": "2026-12-14T02:15:28.874374+03:00",
    "55658e02d8337da492b6": "2026-12-14T02:15:28.874374+03:00",
    "815c9a415c0c7faa5588": "2026-12-14T02:15:28.874374+03:00",
-   "247d66d5b4156634c0a4": "2026-12-14T02:15:28.874374+03:00"
+   "247d66d5b4156634c0a4": "2026-12-14T02:15:28.874374+03:00",
+   "eb29bbe12e79f8b36960": "2026-12-14T02:17:29.599994+03:00",
+   "2a6d386cb24b16c905b0": "2026-12-14T02:17:29.599994+03:00",
+   "8d49104d73235d405276": "2026-12-14T02:17:29.599994+03:00",
+   "cf48227afcf69977098f": "2026-12-14T02:17:29.599994+03:00",
+   "fd5d501d0953d0ddd75a": "2026-12-14T02:17:29.599994+03:00",
+   "9294f02928f512346ec8": "2026-12-14T02:17:29.599994+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
