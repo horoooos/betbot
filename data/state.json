@@ -1570,7 +1570,7 @@
  "value_day": "2026-12-13",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-13",
- "site_stamp": "1849|12327|2026-12-13 17|6|c28837b1d6cd61b8",
+ "site_stamp": "1849|12329|2026-12-13 17|6|c137bee688d415ee",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1754,7 +1754,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 12327,
+ "dz_last": 12329,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -3806,7 +3806,7 @@
   "quote_matches": 650
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-13T17:33:26.232734+03:00",
+  "last_poll": "2026-12-13T17:35:26.677072+03:00",
   "cursor": "794",
   "posts": [
    {
@@ -12386,7 +12386,7 @@
   },
   "football|SP1|401882774": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-13T14:23:49.253758+00:00",
+   "checked_at": "2026-12-13T14:35:49.602107+00:00",
    "kickoff": "2026-12-13T18:15:00+03:00",
    "sport": "football",
    "id": "401882774",
@@ -12394,24 +12394,25 @@
    "away": "Атлетик",
    "priced_markets": 6,
    "market": "Обе забьют — да",
-   "probability": 0.5448,
-   "odds": 1.71,
-   "edge": -0.06839,
+   "probability": 0.5333,
+   "odds": 1.74,
+   "edge": -0.07206,
    "estimated": true
   },
   "football|SP2|401883090": {
-   "reason": "edge_below_minimum",
-   "checked_at": "2026-12-13T14:23:50.802562+00:00",
+   "reason": "published",
+   "checked_at": "2026-12-13T14:36:01.594121+00:00",
    "kickoff": "2026-12-13T18:15:00+03:00",
    "sport": "football",
    "id": "401883090",
    "home": "Granada",
    "away": "Жирона",
-   "priced_markets": 5,
-   "market": "ТМ 2.5",
-   "probability": 0.5377,
-   "odds": 1.72,
-   "edge": -0.07516,
+   "market": "Ничья",
+   "strategy": "external_trial",
+   "source_count": 3,
+   "probability": 0.2886,
+   "odds": 3.16,
+   "edge": -0.08802,
    "estimated": false
   },
   "football|P1|401885374": {
@@ -60809,6 +60810,58 @@
        "published_at": "2026-12-13T13:15:00+00:00",
        "observed_at": "2026-12-13T13:24:48.565852+00:00",
        "odds": 1.65,
+       "price_kind": "author_recorded"
+      }
+     ]
+    }
+   },
+   "football|SP2|401883090": {
+    "status": "open",
+    "id": "401883090",
+    "sport": "football",
+    "div": "SP2",
+    "kickoff": "2026-12-13T18:15:00+03:00",
+    "published_at": "2026-12-13T14:35:57.603789+00:00",
+    "msg_id": 12328,
+    "tip": {
+     "key": "D",
+     "label": "Ничья",
+     "p": 0.2886,
+     "odds": 3.16,
+     "est": false,
+     "stake": 0.5,
+     "strategy": "external_trial",
+     "selection_mode": "external_fallback",
+     "trial_expires_at": null,
+     "probability_origin": "baseline_model",
+     "model_edge": -0.08816,
+     "source_count": 3,
+     "source_refs": [
+      {
+       "author": "/predictors/yurii-savvateev",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/13-12-2026-granada-girona",
+       "published_at": "2026-12-12T13:01:00+00:00",
+       "observed_at": "2026-12-12T22:18:04.534856+00:00",
+       "odds": 3.3,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/favorit",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/13-12-2026-granada-girona",
+       "published_at": "2026-12-12T19:03:00+00:00",
+       "observed_at": "2026-12-12T22:18:04.534856+00:00",
+       "odds": 3.3,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/xxz-xxz",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/13-12-2026-granada-girona",
+       "published_at": "2026-12-13T06:48:00+00:00",
+       "observed_at": "2026-12-13T08:48:04.817261+00:00",
+       "odds": 3.3,
        "price_kind": "author_recorded"
       }
      ]

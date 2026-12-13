@@ -26400,15 +26400,867 @@
   "sport": "football",
   "div": "SP1",
   "reason": "no_qualified_real_market",
-  "retry_at": 1797172406.397497
+  "retry_at": 1797173126.677072
  },
  "401883090": {
-  "status": "waiting_data",
-  "kickoff": "2026-12-13T18:15:00+03:00",
-  "sport": "football",
+  "id": "401883090",
   "div": "SP2",
-  "reason": "edge_below_minimum",
-  "retry_at": 1797172406.397497
+  "slug": "esp.2",
+  "kickoff": "2026-12-13T18:15:00+03:00",
+  "state": "pre",
+  "completed": false,
+  "status": "reviewed",
+  "detail": "Scheduled",
+  "home": {
+   "id": "3747",
+   "name": "Granada",
+   "short": "Granada",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3747.png",
+   "color": "C8142F",
+   "alt": "3366CC",
+   "form": "LDWWD",
+   "score": "0",
+   "ru": "Granada"
+  },
+  "away": {
+   "id": "9812",
+   "name": "Girona",
+   "short": "Girona",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9812.png",
+   "color": "C60000",
+   "alt": "004996",
+   "form": "WWLWW",
+   "score": "0",
+   "ru": "Жирона"
+  },
+  "odds": {
+   "H": 3.05,
+   "D": 3.2,
+   "A": 2.4,
+   "line": 2.5,
+   "over": 2.05,
+   "under": 1.741,
+   "spread_h": [
+    0.5,
+    1.571
+   ],
+   "spread_a": [
+    -0.5,
+    2.25
+   ]
+  },
+  "venue": "Nuevo Estadio de Los Cármenes",
+  "clock": "0'",
+  "goals": [],
+  "open": {
+   "D": 0.2891
+  },
+  "top": false,
+  "lam": [
+   1.2139451793749292,
+   1.3099748554679758
+  ],
+  "probs": {
+   "H": 0.33293983937638194,
+   "D": 0.28855656189564055,
+   "A": 0.37850359872797734,
+   "1X": 0.6214964012720225,
+   "12": 0.7114434381043592,
+   "X2": 0.6670601606236184,
+   "BTTS_Y": 0.5234907273523828,
+   "BTTS_N": 0.4765092726476172,
+   "O15": 0.7277719498719787,
+   "U15": 0.27222805012802126,
+   "O25": 0.46230779043017645,
+   "U25": 0.5376922095698236,
+   "O35": 0.24754893860414803,
+   "U35": 0.7524510613958522,
+   "H_O05": 0.7029768240120647,
+   "H_O15": 0.3424069713588797,
+   "A_O05": 0.7301731191628343,
+   "A_O15": 0.3767066899367936,
+   "H-1.5": 0.14503810135552267,
+   "A+1.5": 0.8549618986444779,
+   "A-1.5": 0.1749312547714312,
+   "H+1.5": 0.8250687452285689,
+   "H-2.5": 0.0477541572427233,
+   "A-2.5": 0.06164715989257634,
+   "H+2.5": 0.9383528401074238,
+   "A+2.5": 0.952245842757277,
+   "O45": 0.11204039640825486,
+   "U45": 0.8879596035917451,
+   "H_O25": 0.1235509541307484,
+   "A_O25": 0.14519062266771154,
+   "H&O15": 0.2458443477753672,
+   "A&O15": 0.28371182437845466,
+   "H&BTTS": 0.15345374271669993,
+   "A&BTTS": 0.1718212069175258,
+   "1X&U35": 0.47538884980297313,
+   "X2&U35": 0.505048281138554,
+   "BTTS&O25": 0.3858454419841913,
+   "HT_H": 0.26113491433638647,
+   "HT_D": 0.44978157133721175,
+   "HT_A": 0.2890835143264017,
+   "HT_O05": 0.6705492518491274,
+   "HT_U05": 0.3294507481508721,
+   "HT_O15": 0.32231658647111394,
+   "HT_U15": 0.677683413528886
+  },
+  "scores": [
+   [
+    "1:1",
+    0.13764528536819148
+   ],
+   [
+    "0:1",
+    0.09479177434952285
+   ],
+   [
+    "0:0",
+    0.09034078417748355
+   ]
+  ],
+  "main": {
+   "key": "D",
+   "label": "Ничья",
+   "p": 0.2886,
+   "odds": 3.16,
+   "est": false,
+   "stake": 0.5,
+   "strategy": "external_trial",
+   "selection_mode": "external_fallback",
+   "trial_expires_at": null,
+   "probability_origin": "baseline_model",
+   "model_edge": -0.08816,
+   "source_count": 3,
+   "source_refs": [
+    {
+     "author": "/predictors/yurii-savvateev",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-granada-girona",
+     "published_at": "2026-12-12T13:01:00+00:00",
+     "observed_at": "2026-12-12T22:18:04.534856+00:00",
+     "odds": 3.3,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/favorit",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-granada-girona",
+     "published_at": "2026-12-12T19:03:00+00:00",
+     "observed_at": "2026-12-12T22:18:04.534856+00:00",
+     "odds": 3.3,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/xxz-xxz",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/13-12-2026-granada-girona",
+     "published_at": "2026-12-13T06:48:00+00:00",
+     "observed_at": "2026-12-13T08:48:04.817261+00:00",
+     "odds": 3.3,
+     "price_kind": "author_recorded"
+    }
+   ]
+  },
+  "bold": {},
+  "value": null,
+  "odds_src": "среднее по букмекерам",
+  "model_w": 0.0,
+  "learned_n": 1849,
+  "stavka_signal": {
+   "status": "baseline_better",
+   "weight": 0.0,
+   "authors": 8,
+   "votes": {
+    "A": 2.94094352909369,
+    "D": 3.2770217805967894,
+    "H": 1.9958471636938049
+   },
+   "source": "https://stavka.tv",
+   "snapshot": "SP2|401883090"
+  },
+  "research": {
+   "articles": [],
+   "dossier": {
+    "observed_at": "2026-12-13T14:21:45.355359+00:00",
+    "kickoff": "2026-12-13T15:15:00+00:00",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/summary?event=401883090",
+    "status": "available",
+    "facts": {
+     "table": {
+      "4438": {
+       "rank": "1",
+       "gp": "17",
+       "w": "12",
+       "d": "4",
+       "l": "1",
+       "gd": "+25",
+       "pts": "40",
+       "of": 22,
+       "raw": {
+        "GP": "17",
+        "L": "1",
+        "GD": "+25",
+        "P": "40",
+        "D": "4",
+        "W": "12",
+        "R": "1",
+        "Total": "12-4-1"
+       },
+       "group": "Spanish LALIGA 2 Standings"
+      },
+      "6832": {
+       "rank": "2",
+       "gp": "18",
+       "w": "12",
+       "d": "3",
+       "l": "3",
+       "gd": "+15",
+       "pts": "39",
+       "of": 22,
+       "raw": {
+        "GP": "18",
+        "L": "3",
+        "GD": "+15",
+        "P": "39",
+        "D": "3",
+        "W": "12",
+        "R": "2",
+        "Total": "12-3-3"
+       },
+       "group": "Spanish LALIGA 2 Standings"
+      },
+      "3747": {
+       "rank": "3",
+       "gp": "17",
+       "w": "9",
+       "d": "4",
+       "l": "4",
+       "gd": "+7",
+       "pts": "31",
+       "of": 22,
+       "raw": {
+        "GP": "17",
+        "L": "4",
+        "GD": "+7",
+        "P": "31",
+        "D": "4",
+        "W": "9",
+        "R": "3",
+        "Total": "9-4-4"
+       },
+       "group": "Spanish LALIGA 2 Standings"
+      },
+      "9812": {
+       "rank": "4",
+       "gp": "17",
+       "w": "9",
+       "d": "3",
+       "l": "5",
+       "gd": "+13",
+       "pts": "30",
+       "of": 22,
+       "raw": {
+        "GP": "17",
+        "L": "5",
+        "GD": "+13",
+        "P": "30",
+        "D": "3",
+        "W": "9",
+        "R": "4",
+        "Total": "9-3-5"
+       },
+       "group": "Spanish LALIGA 2 Standings"
+      },
+      "12597": {
+       "rank": "5",
+       "gp": "17",
+       "w": "9",
+       "d": "3",
+       "l": "5",
+       "gd": "+2",
+       "pts": "30",
+       "of": 22,
+       "raw": {
+        "GP": "17",
+        "L": "5",
+        "GD": "+2",
+        "P": "30",
+        "D": "3",
+        "W": "9",
+        "R": "5",
+        "Total": "9-3-5"
+       },
+       "group": "Spanish LALIGA 2 Standings"
+      },
+      "8447": {
+       "rank": "6",
+       "gp": "17",
+       "w": "9",
+       "d": "2",
+       "l": "6",
+       "gd": "+8",
+       "pts": "29",
+       "of": 22,
+       "raw": {
+        "GP": "17",
+        "L": "6",
+        "GD": "+8",
+        "P": "29",
+        "D": "2",
+        "W": "9",
+        "R": "6",
+        "Total": "9-2-6"
+       },
+       "group": "Spanish LALIGA 2 Standings"
+      },
+      "84": {
+       "rank": "7",
+       "gp": "17",
+       "w": "7",
+       "d": "7",
+       "l": "3",
+       "gd": "+8",
+       "pts": "28",
+       "of": 22,
+       "raw": {
+        "GP": "17",
+        "L": "3",
+        "GD": "+8",
+        "P": "28",
+        "D": "7",
+        "W": "7",
+        "R": "7",
+        "Total": "7-7-3"
+       },
+       "group": "Spanish LALIGA 2 Standings"
+      },
+      "3752": {
+       "rank": "8",
+       "gp": "17",
+       "w": "8",
+       "d": "4",
+       "l": "5",
+       "gd": "+7",
+       "pts": "28",
+       "of": 22,
+       "raw": {
+        "GP": "17",
+        "L": "5",
+        "GD": "+7",
+        "P": "28",
+        "D": "4",
+        "W": "8",
+        "R": "8",
+        "Total": "8-4-5"
+       },
+       "group": "Spanish LALIGA 2 Standings"
+      },
+      "98": {
+       "rank": "9",
+       "gp": "18",
+       "w": "8",
+       "d": "3",
+       "l": "7",
+       "gd": "-1",
+       "pts": "27",
+       "of": 22,
+       "raw": {
+        "GP": "18",
+        "L": "7",
+        "GD": "-1",
+        "P": "27",
+        "D": "3",
+        "W": "8",
+        "R": "9",
+        "Total": "8-3-7"
+       },
+       "group": "Spanish LALIGA 2 Standings"
+      },
+      "92": {
+       "rank": "10",
+       "gp": "18",
+       "w": "7",
+       "d": "4",
+       "l": "7",
+       "gd": "-1",
+       "pts": "25",
+       "of": 22,
+       "raw": {
+        "GP": "18",
+        "L": "7",
+        "GD": "-1",
+        "P": "25",
+        "D": "4",
+        "W": "7",
+        "R": "10",
+        "Total": "7-4-7"
+       },
+       "group": "Spanish LALIGA 2 Standings"
+      },
+      "3788": {
+       "rank": "11",
+       "gp": "17",
+       "w": "7",
+       "d": "3",
+       "l": "7",
+       "gd": "-4",
+       "pts": "24",
+       "of": 22,
+       "raw": {
+        "GP": "17",
+        "L": "7",
+        "GD": "-4",
+        "P": "24",
+        "D": "3",
+        "W": "7",
+        "R": "11",
+        "Total": "7-3-7"
+       },
+       "group": "Spanish LALIGA 2 Standings"
+      },
+      "245": {
+       "rank": "12",
+       "gp": "17",
+       "w": "5",
+       "d": "8",
+       "l": "4",
+       "gd": "-2",
+       "pts": "23",
+       "of": 22,
+       "raw": {
+        "GP": "17",
+        "L": "4",
+        "GD": "-2",
+        "P": "23",
+        "D": "8",
+        "W": "5",
+        "R": "12",
+        "Total": "5-8-4"
+       },
+       "group": "Spanish LALIGA 2 Standings"
+      },
+      "95": {
+       "rank": "13",
+       "gp": "17",
+       "w": "6",
+       "d": "4",
+       "l": "7",
+       "gd": "+1",
+       "pts": "22",
+       "of": 22,
+       "raw": {
+        "GP": "17",
+        "L": "7",
+        "GD": "+1",
+        "P": "22",
+        "D": "4",
+        "W": "6",
+        "R": "13",
+        "Total": "6-4-7"
+       },
+       "group": "Spanish LALIGA 2 Standings"
+      },
+      "11487": {
+       "rank": "14",
+       "gp": "18",
+       "w": "4",
+       "d": "10",
+       "l": "4",
+       "gd": "-1",
+       "pts": "22",
+       "of": 22,
+       "raw": {
+        "GP": "18",
+        "L": "4",
+        "GD": "-1",
+        "P": "22",
+        "D": "10",
+        "W": "4",
+        "R": "14",
+        "Total": "4-10-4"
+       },
+       "group": "Spanish LALIGA 2 Standings"
+      },
+      "7320": {
+       "rank": "15",
+       "gp": "17",
+       "w": "6",
+       "d": "3",
+       "l": "8",
+       "gd": "-5",
+       "pts": "21",
+       "of": 22,
+       "raw": {
+        "GP": "17",
+        "L": "8",
+        "GD": "-5",
+        "P": "21",
+        "D": "3",
+        "W": "6",
+        "R": "15",
+        "Total": "6-3-8"
+       },
+       "group": "Spanish LALIGA 2 Standings"
+      },
+      "17534": {
+       "rank": "16",
+       "gp": "18",
+       "w": "5",
+       "d": "5",
+       "l": "8",
+       "gd": "-10",
+       "pts": "20",
+       "of": 22,
+       "raw": {
+        "GP": "18",
+        "L": "8",
+        "GD": "-10",
+        "P": "20",
+        "D": "5",
+        "W": "5",
+        "R": "16",
+        "Total": "5-5-8"
+       },
+       "group": "Spanish LALIGA 2 Standings"
+      },
+      "2737": {
+       "rank": "17",
+       "gp": "18",
+       "w": "5",
+       "d": "3",
+       "l": "10",
+       "gd": "-7",
+       "pts": "18",
+       "of": 22,
+       "raw": {
+        "GP": "18",
+        "L": "10",
+        "GD": "-7",
+        "P": "18",
+        "D": "3",
+        "W": "5",
+        "R": "17",
+        "Total": "5-3-10"
+       },
+       "group": "Spanish LALIGA 2 Standings"
+      },
+      "20179": {
+       "rank": "18",
+       "gp": "17",
+       "w": "5",
+       "d": "2",
+       "l": "10",
+       "gd": "-9",
+       "pts": "17",
+       "of": 22,
+       "raw": {
+        "GP": "17",
+        "L": "10",
+        "GD": "-9",
+        "P": "17",
+        "D": "2",
+        "W": "5",
+        "R": "18",
+        "Total": "5-2-10"
+       },
+       "group": "Spanish LALIGA 2 Standings"
+      },
+      "131858": {
+       "rank": "19",
+       "gp": "18",
+       "w": "3",
+       "d": "7",
+       "l": "8",
+       "gd": "-8",
+       "pts": "16",
+       "of": 22,
+       "raw": {
+        "GP": "18",
+        "L": "8",
+        "GD": "-8",
+        "P": "16",
+        "D": "7",
+        "W": "3",
+        "R": "19",
+        "Total": "3-7-8"
+       },
+       "group": "Spanish LALIGA 2 Standings"
+      },
+      "20983": {
+       "rank": "20",
+       "gp": "18",
+       "w": "4",
+       "d": "4",
+       "l": "10",
+       "gd": "-11",
+       "pts": "16",
+       "of": 22,
+       "raw": {
+        "GP": "18",
+        "L": "10",
+        "GD": "-11",
+        "P": "16",
+        "D": "4",
+        "W": "4",
+        "R": "20",
+        "Total": "4-4-10"
+       },
+       "group": "Spanish LALIGA 2 Standings"
+      },
+      "3842": {
+       "rank": "21",
+       "gp": "18",
+       "w": "3",
+       "d": "6",
+       "l": "9",
+       "gd": "-2",
+       "pts": "15",
+       "of": 22,
+       "raw": {
+        "GP": "18",
+        "L": "9",
+        "GD": "-2",
+        "P": "15",
+        "D": "6",
+        "W": "3",
+        "R": "21",
+        "Total": "3-6-9"
+       },
+       "group": "Spanish LALIGA 2 Standings"
+      },
+      "5404": {
+       "rank": "22",
+       "gp": "18",
+       "w": "1",
+       "d": "4",
+       "l": "13",
+       "gd": "-25",
+       "pts": "7",
+       "of": 22,
+       "raw": {
+        "GP": "18",
+        "L": "13",
+        "GD": "-25",
+        "P": "7",
+        "D": "4",
+        "W": "1",
+        "R": "22",
+        "Total": "1-4-13"
+       },
+       "group": "Spanish LALIGA 2 Standings"
+      }
+     },
+     "last5": {
+      "3747": [
+       {
+        "res": "D",
+        "gf": 1,
+        "ga": 1,
+        "opp": "CD Sabadell",
+        "home": false,
+        "date": "2026-11-21"
+       },
+       {
+        "res": "W",
+        "gf": 3,
+        "ga": 1,
+        "opp": "Ceuta",
+        "home": true,
+        "date": "2026-11-29"
+       },
+       {
+        "res": "W",
+        "gf": 2,
+        "ga": 0,
+        "opp": "Almería",
+        "home": false,
+        "date": "2026-12-02"
+       },
+       {
+        "res": "D",
+        "gf": 0,
+        "ga": 0,
+        "opp": "Sporting Gijón",
+        "home": false,
+        "date": "2026-12-06"
+       },
+       {
+        "res": "L",
+        "gf": 0,
+        "ga": 2,
+        "opp": "Tenerife",
+        "home": true,
+        "date": "2026-12-09"
+       }
+      ],
+      "9812": [
+       {
+        "res": "W",
+        "gf": 2,
+        "ga": 1,
+        "opp": "Real Oviedo",
+        "home": false,
+        "date": "2026-11-14"
+       },
+       {
+        "res": "W",
+        "gf": 2,
+        "ga": 1,
+        "opp": "Eibar",
+        "home": true,
+        "date": "2026-11-22"
+       },
+       {
+        "res": "L",
+        "gf": 2,
+        "ga": 3,
+        "opp": "Eldense",
+        "home": false,
+        "date": "2026-11-28"
+       },
+       {
+        "res": "W",
+        "gf": 3,
+        "ga": 2,
+        "opp": "Huesca",
+        "home": false,
+        "date": "2026-12-01"
+       },
+       {
+        "res": "W",
+        "gf": 2,
+        "ga": 0,
+        "opp": "Real Valladolid",
+        "home": true,
+        "date": "2026-12-06"
+       }
+      ]
+     },
+     "h2h": [
+      {
+       "date": "2024-05-24",
+       "home_id": "9812",
+       "hs": "7",
+       "as": "0"
+      },
+      {
+       "date": "2023-09-18",
+       "home_id": "3747",
+       "hs": "2",
+       "as": "4"
+      },
+      {
+       "date": "2011-03-01",
+       "home_id": "9812",
+       "hs": "2",
+       "as": "0"
+      },
+      {
+       "date": "2010-10-03",
+       "home_id": "3747",
+       "hs": "2",
+       "as": "1"
+      }
+     ],
+     "lineups": {
+      "3747": {
+       "formation": "4-3-3",
+       "starters": [
+        "Alberto Flores",
+        "Manu Lama",
+        "Juanjo",
+        "Sergio López",
+        "Baila Diallo",
+        "Rubén Alcaraz",
+        "Pedro Alemañ",
+        "Gerard Gumbau",
+        "Sergio Rodelas",
+        "Kader Bamba",
+        "Jorge Pascual Medina"
+       ]
+      },
+      "9812": {
+       "formation": "4-4-2",
+       "starters": [
+        "Paulo Gazzaniga",
+        "Mateu Morey",
+        "Alejandro Francés",
+        "Álex Moreno",
+        "David López",
+        "Yáser Asprilla",
+        "Izan González",
+        "Unai Hernandez",
+        "Fran Beltrán",
+        "Vladyslav Vanat",
+        "Carles Pérez"
+       ]
+      }
+     },
+     "leaders": {
+      "3747": [
+       [
+        "Goals",
+        "Jorge Pascual Medina",
+        "Matches: 16, Goals: 6"
+       ],
+       [
+        "Assists",
+        "Gerard Gumbau",
+        "Matches: 17, Assists: 3"
+       ],
+       [
+        "Total Shots",
+        "Jorge Pascual Medina",
+        "35"
+       ]
+      ],
+      "9812": [
+       [
+        "Goals",
+        "Vladyslav Vanat",
+        "Matches: 12, Goals: 7"
+       ],
+       [
+        "Assists",
+        "Álex Moreno",
+        "Matches: 16, Assists: 2"
+       ],
+       [
+        "Total Shots",
+        "Yáser Asprilla",
+        "26"
+       ]
+      ]
+     },
+     "venue": "Nuevo Estadio de Los Cármenes",
+     "city": "Granada"
+    }
+   }
+  },
+  "extra": {
+   "corners": {
+    "home": 3.621321737468342,
+    "away": 4.217862092034213,
+    "total": 7.839183829502556,
+    "lines": {
+     "8.5": 0.38501709869195566,
+     "9.5": 0.2636334112255123,
+     "10.5": 0.16847850723027868
+    }
+   },
+   "cards": {
+    "total": 5.402941176470588,
+    "lines": {
+     "3.5": 0.7870573806654622,
+     "4.5": 0.6271596955620407,
+     "5.5": 0.45437613818851985
+    }
+   }
+  },
+  "msg_id": 12328,
+  "btn": 2
  },
  "401885374": {
   "status": "waiting_data",
