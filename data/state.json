@@ -1724,7 +1724,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-13T09:41:01.475932+03:00",
+ "news_next": "2026-12-13T09:49:01.387476+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3790,7 +3790,7 @@
   "quote_matches": 640
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-13T09:41:01.441577+03:00",
+  "last_poll": "2026-12-13T09:43:01.387476+03:00",
   "cursor": "784",
   "posts": [
    {
@@ -123664,17 +123664,41 @@
   "usage_day": "2026-12-13",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 13,
-    "tokens": 14634,
-    "rate_limited": 2
+    "requests": 16,
+    "tokens": 17248,
+    "rate_limited": 3
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 9,
-    "tokens": 15030,
+    "requests": 13,
+    "tokens": 21295,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1613
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1001
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1900
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1614
+   },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
@@ -123684,22 +123708,16 @@
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1576
+    "tokens": 1769
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 887
+    "tokens": 982
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-cska-ne-nameren-prodavat-kislyaka-deshevle-35-millionov-evro-2485273/",
-    "at": "2026-12-11T22:16:28.514647+00:00",
-    "status": "copyeditor_unavailable",
-    "title": "Источник: ЦСКА не намерен продавать Кисляка дешевле 35 миллионов евро"
-   },
    {
     "id": "tn1r-podvel-itogi-vystupleniya-spirit-na-meidzhore-khotelos-konechno-i-tut",
     "at": "2026-12-11T22:18:31.068378+00:00",
@@ -124240,6 +124258,14 @@
     "at": "2026-12-13T05:53:39.720158+00:00",
     "status": "copyeditor_unavailable",
     "title": "«Вашингтон» победил «Колорадо», Овечкин не набрал очков"
+   },
+   {
+    "id": "https://www.sport-express.ru/basketball/nba/news/vashington-sharlott-schet-90-96-rezultat-matcha-nba-13-dekabrya-2026-2485708/",
+    "at": "2026-12-13T06:44:12.645756+00:00",
+    "status": "editor_rejected",
+    "title": "«Шарлотт» прервал победную серию «Вашингтона»",
+    "review_reason": "В абзаце 2 указаны квартальные результаты (19:33, 29:17, 24:15), которые не подтверждаются ни одним из предоставленных фрагментов. В источнике S1.6 указаны результаты кварталов как 33:19, 25:24, 17:29, 15:24, что противоречит заявленным цифрам. Поскольку требуемые числа не найдены в существующих доказательствах, новость не может быть одобрена.",
+    "scores": null
    }
   ],
   "deferred": {
@@ -124263,7 +124289,9 @@
    "9b5ca962d083931eab58": "2026-12-13T09:59:01.475932+03:00",
    "84ea2d9213f55ca08135": "2026-12-13T09:59:01.475932+03:00",
    "28a12c013a4f4d7d6d12": "2026-12-13T09:59:01.475932+03:00",
-   "4d3e755694ade3c01fdf": "2026-12-13T09:59:01.475932+03:00"
+   "4d3e755694ade3c01fdf": "2026-12-13T09:59:01.475932+03:00",
+   "5d36c48636b71f053b0e": "2026-12-13T10:03:01.387476+03:00",
+   "1194417a52d840a5aa52": "2026-12-13T10:03:01.387476+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
