@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/smorodskaya-v-pervoy-chasti-chempionata-ni-odna-komanda-ne-vpechatlila-svoey-igroy-2485762/",
   "https://www.sport-express.ru/basketball/nba/news/vashington-sharlott-schet-90-96-rezultat-matcha-nba-13-dekabrya-2026-2485708/"
  ],
- "news_i": 3,
+ "news_i": 0,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1718,7 +1718,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-13T12:12:04.174934+03:00",
+ "news_next": "2026-12-13T12:16:04.806002+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3788,7 +3788,7 @@
   "quote_matches": 644
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-13T12:12:04.102909+03:00",
+  "last_poll": "2026-12-13T12:14:04.806002+03:00",
   "cursor": "785",
   "posts": [
    {
@@ -123706,13 +123706,13 @@
   "usage_day": "2026-12-13",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 47,
-    "tokens": 51253,
+    "requests": 52,
+    "tokens": 56941,
     "rate_limited": 8
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 38,
-    "tokens": 58752,
+    "requests": 41,
+    "tokens": 63969,
     "rate_limited": 1
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -123729,34 +123729,36 @@
   "last_ai_events": [
    {
     "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 2061
+    "tokens": 1445
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 821
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1833
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1789
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1264
    }
   ],
   "checks": [
-   {
-    "id": "team-spirit-ili-1w-team-kto-pobedit-v-matche-na-dreamleague-season-30",
-    "at": "2026-12-12T08:59:06.252775+00:00",
-    "status": "no_valid_draft",
-    "title": "Team Spirit или 1w Team — кто победит в матче на DreamLeague Season 30?"
-   },
-   {
-    "id": "dota-vse-yeshche-luchshe-chem-cs-nepomnyashchii-pozdravil-sindarova-s-pobedoi-v",
-    "at": "2026-12-12T09:13:27.169979+00:00",
-    "status": "no_valid_draft",
-    "title": "«Dota все еще лучше, чем CS 😌» — Непомнящий поздравил Синдарова с победой в матче за шахматную корону"
-   },
    {
     "id": "team-spirit-ili-1w-team-kto-pobedit-v-matche-na-dreamleague-season-30",
     "at": "2026-12-12T09:13:41.073143+00:00",
@@ -124298,6 +124300,20 @@
     "at": "2026-12-13T09:09:38.669766+00:00",
     "status": "no_valid_draft",
     "title": "FURIA Esports или Natus Vincere — кто станет чемпионом PGL Major Singapore 2026?"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/rfs-pozdravil-prezidenta-organizacii-dyukova-s-dnem-rozhdeniya-2485761/",
+    "at": "2026-12-13T09:14:53.327514+00:00",
+    "status": "photo_unavailable",
+    "title": "РФС поздравил президента организации Дюкова с днем рождения"
+   },
+   {
+    "id": "valve-vypustit-novyi-kontent-dlya-cs2-v-2027-godu",
+    "at": "2026-12-13T09:15:08.351414+00:00",
+    "status": "paragraph_number_mismatch",
+    "title": "Valve выпустит новый контент для CS2 в 2027 году",
+    "review_reason": "Неверно выбраны подтверждения чисел для абзацев: [{\"index\": 0, \"numbers\": [\"2\"]}]. Проверь candidate_evidence, выбери фрагменты с этими числами и тем же событием. Сам текст и числа не меняй.",
+    "scores": null
    }
   ],
   "deferred": {
@@ -124311,7 +124327,13 @@
    "e7d0d55e879d9f8b5a69": "2026-12-13T12:30:04.174934+03:00",
    "9b9c6babe3efbf40d2a3": "2026-12-13T12:30:04.174934+03:00",
    "9f08f8b5b4839f242506": "2026-12-13T12:30:04.174934+03:00",
-   "e2167921db6d48b88ac9": "2026-12-13T12:30:04.174934+03:00"
+   "e2167921db6d48b88ac9": "2026-12-13T12:30:04.174934+03:00",
+   "96b4832e57abe8aa20bc": "2026-12-13T12:34:04.806002+03:00",
+   "c35f84f2cbe125c5f8ce": "2026-12-13T12:34:04.806002+03:00",
+   "4d3e755694ade3c01fdf": "2026-12-13T12:34:04.806002+03:00",
+   "5d36c48636b71f053b0e": "2026-12-13T12:34:04.806002+03:00",
+   "865694463cc91713000e": "2026-12-13T12:34:04.806002+03:00",
+   "95cd4be4bb4848990e95": "2026-12-13T12:34:04.806002+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
