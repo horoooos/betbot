@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/grishin-esli-kislyaku-i-uhodit-iz-cska-to-tolko-v-klub-vystupayuschiy-v-lige-chempionov-2486281/",
   "https://www.sport-express.ru/football/rfpl/news/cska-soobschil-o-sryve-perehoda-napadayuschego-viverosa-2486323/"
  ],
- "news_i": 1,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1723,7 +1723,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-14T23:35:42.647566+03:00",
+ "news_next": "2026-12-14T23:39:02.899070+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3865,7 +3865,7 @@
   "quote_matches": 680
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-14T23:35:03.150078+03:00",
+  "last_poll": "2026-12-14T23:37:02.899070+03:00",
   "cursor": "822",
   "posts": [
    {
@@ -127892,13 +127892,13 @@
   "usage_day": "2026-12-14",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 123,
-    "tokens": 141503,
-    "rate_limited": 22
+    "requests": 127,
+    "tokens": 145407,
+    "rate_limited": 23
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 108,
-    "tokens": 178086,
+    "requests": 110,
+    "tokens": 180831,
     "rate_limited": 1
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -127917,34 +127917,39 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1617
+    "tokens": 1496
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 890
+    "tokens": 859
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1687
+    "tokens": 1796
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1549
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 2090
+    "tokens": 949
    }
   ],
   "checks": [
-   {
-    "id": "im-posle-porazheniya-v-finale-meidzhora-konets-istorii",
-    "at": "2026-12-13T20:12:07.135397+00:00",
-    "status": "topic_cooldown",
-    "title": "IM после поражения в финале мейджора: «Конец истории»"
-   },
    {
     "id": "dastan-o-finale-meidzhora-furia-monstry",
     "at": "2026-12-13T20:12:10.192468+00:00",
@@ -128473,25 +128478,23 @@
     "status": "published",
     "title": "ЦСКА сообщил о срыве перехода нападающего Вивероса",
     "message_id": 12510
+   },
+   {
+    "id": "navi-vernulis-v-top-5-reitinga-hltv-org-posle-uchastiya-v-finale-pgl-major",
+    "at": "2026-12-14T20:37:49.687643+00:00",
+    "status": "quantity_relation_mismatch",
+    "title": "NAVI вернулись в топ-5 рейтинга HLTV.org после участия в финале PGL Major Singapore 2026",
+    "review_reason": "",
+    "scores": null
    }
   ],
   "deferred": {
-   "b05c5cceae19ddcc5c7c": "2026-12-14T23:09:42.609934+03:00",
-   "ccef5a0b2194df5f59d6": "2026-12-14T23:19:42.609934+03:00",
-   "2c3f117a49cb9ee4820c": "2026-12-14T23:19:42.609934+03:00",
-   "5b7af5424ece4ad13b54": "2026-12-14T23:19:42.609934+03:00",
-   "327d6a2e7bc4222eef14": "2026-12-14T23:19:42.609934+03:00",
-   "947c57b765fc00c85573": "2026-12-14T23:19:42.609934+03:00",
-   "cd85883e7e3585a64e72": "2026-12-14T23:23:42.571644+03:00",
-   "e67eb060f602f18b40fa": "2026-12-14T23:23:42.571644+03:00",
-   "7c355bdda8c9b71ca703": "2026-12-14T23:23:42.571644+03:00",
-   "aae306afde6bcf5fcb17": "2026-12-14T23:23:42.571644+03:00",
-   "b06e52976117a6328ff0": "2026-12-14T23:13:42.571644+03:00",
-   "ddf34de1f8215a4a335a": "2026-12-14T23:23:42.571644+03:00",
-   "0aab215626e396e046fb": "2026-12-14T23:25:42.647566+03:00",
-   "540e2de829637c34101e": "2026-12-14T23:25:42.647566+03:00",
-   "aab8fdc1a61dbb4b9eb3": "2026-12-14T23:25:42.647566+03:00",
-   "460c11705b0b4a3242fc": "2026-12-14T23:25:42.647566+03:00"
+   "cd1cb4af66f32387b6e0": "2026-12-14T23:57:02.899070+03:00",
+   "ccef5a0b2194df5f59d6": "2026-12-14T23:57:02.899070+03:00",
+   "404beab1af0dd2825219": "2026-12-14T23:57:02.899070+03:00",
+   "c576c70689ff51fcde87": "2026-12-14T23:57:02.899070+03:00",
+   "2c3f117a49cb9ee4820c": "2026-12-14T23:57:02.899070+03:00",
+   "5b7af5424ece4ad13b54": "2026-12-14T23:57:02.899070+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
