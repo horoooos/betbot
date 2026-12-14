@@ -1582,7 +1582,7 @@
  "value_day": "2026-12-14",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-14",
- "site_stamp": "1863|12468|2026-12-14 18|6|d4cfae87ecfafa6c",
+ "site_stamp": "1863|12470|2026-12-14 18|6|ac3c76b0bc3f05d5",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1767,7 +1767,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 12468,
+ "dz_last": 12470,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -2108,7 +2108,7 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 12468,
+ "vk_story_last": 12470,
  "vk_story_err": null,
  "push_weekly": "2026-49",
  "vk_story_at": 1797262806.93244,
@@ -3857,7 +3857,7 @@
   "quote_matches": 680
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-14T18:57:00.426879+03:00",
+  "last_poll": "2026-12-14T18:59:00.613385+03:00",
   "cursor": "811",
   "posts": [
    {
@@ -4849,36 +4849,6 @@
   }
  },
  "forecast_decisions": {
-  "esports|CS2|1817173": {
-   "reason": "no_real_odds",
-   "checked_at": "2026-12-06T12:07:40.033157+00:00",
-   "kickoff": "2026-12-06T15:20:00+03:00",
-   "sport": "esports",
-   "id": "1817173",
-   "home": "MOUZ",
-   "away": "Spirit",
-   "priced_markets": 0,
-   "market": "MOUZ возьмёт хотя бы карту",
-   "probability": 0.5569,
-   "odds": 1.67,
-   "edge": -0.06998,
-   "estimated": true
-  },
-  "football|D2|401885037": {
-   "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-06T12:17:26.827699+00:00",
-   "kickoff": "2026-12-06T15:30:00+03:00",
-   "sport": "football",
-   "id": "401885037",
-   "home": "St. Pauli",
-   "away": "Хайденхайм",
-   "priced_markets": 5,
-   "market": "Обе забьют — да",
-   "probability": 0.628,
-   "odds": 1.48,
-   "edge": -0.07056,
-   "estimated": true
-  },
   "football|D2|401885035": {
    "reason": "no_qualified_real_market",
    "checked_at": "2026-12-06T12:17:27.663234+00:00",
@@ -12390,6 +12360,37 @@
    "odds": 1.77,
    "edge": -0.06756,
    "estimated": true
+  },
+  "football|T1|401888228": {
+   "reason": "published",
+   "checked_at": "2026-12-14T15:59:33.668767+00:00",
+   "kickoff": "2026-12-14T20:00:00+03:00",
+   "sport": "football",
+   "id": "401888228",
+   "home": "Газиантеп",
+   "away": "Бешикташ",
+   "market": "П2",
+   "strategy": "external_trial",
+   "source_count": 9,
+   "probability": 0.6245,
+   "odds": 1.47,
+   "edge": -0.08198,
+   "estimated": false
+  },
+  "football|G1|401896711": {
+   "reason": "edge_below_minimum",
+   "checked_at": "2026-12-14T15:59:34.672337+00:00",
+   "kickoff": "2026-12-14T20:00:00+03:00",
+   "sport": "football",
+   "id": "401896711",
+   "home": "Kifisia",
+   "away": "ОФИ",
+   "priced_markets": 5,
+   "market": "ТМ 2.5",
+   "probability": 0.5291,
+   "odds": 1.75,
+   "edge": -0.07408,
+   "estimated": false
   }
  },
  "source_trial": {
@@ -62549,6 +62550,112 @@
     "settled_at": "2026-12-14T02:50:05.853239+00:00",
     "hit": true,
     "profit_pct": 0.205
+   },
+   "football|T1|401888228": {
+    "status": "open",
+    "id": "401888228",
+    "sport": "football",
+    "div": "T1",
+    "kickoff": "2026-12-14T20:00:00+03:00",
+    "published_at": "2026-12-14T15:59:30.144971+00:00",
+    "msg_id": 12469,
+    "tip": {
+     "key": "A",
+     "label": "П2",
+     "p": 0.6245,
+     "odds": 1.47,
+     "est": false,
+     "stake": 0.5,
+     "strategy": "external_trial",
+     "selection_mode": "external_fallback",
+     "trial_expires_at": null,
+     "probability_origin": "baseline_model",
+     "model_edge": -0.08191,
+     "source_count": 9,
+     "source_refs": [
+      {
+       "author": "/predictors/artem-278",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/14-12-2026-gaziantep-besiktas-istanbul",
+       "published_at": "2026-12-13T18:28:00+00:00",
+       "observed_at": "2026-12-13T18:39:23.480602+00:00",
+       "odds": 1.49,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/viktor-viktorov-12",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/14-12-2026-gaziantep-besiktas-istanbul",
+       "published_at": "2026-12-13T20:18:00+00:00",
+       "observed_at": "2026-12-13T20:25:35.050150+00:00",
+       "odds": 1.49,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/demid-b",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/14-12-2026-gaziantep-besiktas-istanbul",
+       "published_at": "2026-12-13T21:15:00+00:00",
+       "observed_at": "2026-12-13T21:29:29.824339+00:00",
+       "odds": 1.49,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/vitalii-dolbin",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/14-12-2026-gaziantep-besiktas-istanbul",
+       "published_at": "2026-12-13T21:18:00+00:00",
+       "observed_at": "2026-12-13T21:29:29.824339+00:00",
+       "odds": 1.49,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/andrey-abramov-6",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/14-12-2026-gaziantep-besiktas-istanbul",
+       "published_at": "2026-12-14T03:00:00+00:00",
+       "observed_at": "2026-12-14T03:04:05.924772+00:00",
+       "odds": 1.49,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/igor-miskin",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/14-12-2026-gaziantep-besiktas-istanbul",
+       "published_at": "2026-12-14T06:05:00+00:00",
+       "observed_at": "2026-12-14T06:11:59.458194+00:00",
+       "odds": 1.49,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/miska-kozevnikov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/14-12-2026-gaziantep-besiktas-istanbul",
+       "published_at": "2026-12-14T12:03:00+00:00",
+       "observed_at": "2026-12-14T12:09:05.608939+00:00",
+       "odds": 1.49,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/igor-467",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/14-12-2026-gaziantep-besiktas-istanbul",
+       "published_at": "2026-12-14T12:38:00+00:00",
+       "observed_at": "2026-12-14T12:49:33.572654+00:00",
+       "odds": 1.49,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksei-zigalenko-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/14-12-2026-gaziantep-besiktas-istanbul",
+       "published_at": "2026-12-14T14:47:00+00:00",
+       "observed_at": "2026-12-14T14:51:59.931075+00:00",
+       "odds": 1.49,
+       "price_kind": "author_recorded"
+      }
+     ]
+    }
    }
   }
  },
