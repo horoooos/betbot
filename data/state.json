@@ -1582,7 +1582,7 @@
  "value_day": "2026-12-14",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-14",
- "site_stamp": "1864|12496|2026-12-14 21|6|6068f5c74cd0dc98",
+ "site_stamp": "1864|12499|2026-12-14 21|6|c0320fbd5011c962",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1759,7 +1759,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 12496,
+ "dz_last": 12499,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -2100,14 +2100,14 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 12496,
+ "vk_story_last": 12497,
  "vk_story_err": null,
  "push_weekly": "2026-49",
- "vk_story_at": 1797272690.7272134,
- "vk_story_url": "https://vk.com/story-228963529_456239420",
+ "vk_story_at": 1797274868.0851276,
+ "vk_story_url": "https://vk.com/story-228963529_456239421",
  "vk_story_day": {
   "date": "2026-12-14",
-  "count": 14
+  "count": 15
  },
  "vk_legacy_pending": [
   {
@@ -3861,7 +3861,7 @@
   "quote_matches": 680
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-14T21:57:42.173968+03:00",
+  "last_poll": "2026-12-14T21:59:42.508769+03:00",
   "cursor": "818",
   "posts": [
    {
@@ -4804,7 +4804,7 @@
    "401910113": "pre",
    "401910114": "pre",
    "401888228": "post",
-   "401896711": "in",
+   "401896711": "post",
    "401875032": "in",
    "401882289": "pre",
    "401874783": "pre",
@@ -4846,36 +4846,6 @@
   }
  },
  "forecast_decisions": {
-  "football|T1|401888233": {
-   "reason": "edge_below_minimum",
-   "checked_at": "2026-12-06T12:49:31.230621+00:00",
-   "kickoff": "2026-12-06T16:00:00+03:00",
-   "sport": "football",
-   "id": "401888233",
-   "home": "Генчлербирлиги",
-   "away": "Эюпспор",
-   "priced_markets": 5,
-   "market": "П1",
-   "probability": 0.6502,
-   "odds": 1.41,
-   "edge": -0.08322,
-   "estimated": false
-  },
-  "football|G1|401896806": {
-   "reason": "edge_below_minimum",
-   "checked_at": "2026-12-06T12:49:32.050515+00:00",
-   "kickoff": "2026-12-06T16:00:00+03:00",
-   "sport": "football",
-   "id": "401896806",
-   "home": "Каламата",
-   "away": "Левадиакос",
-   "priced_markets": 5,
-   "market": "ТМ 2.5",
-   "probability": 0.562,
-   "odds": 1.64,
-   "edge": -0.07832,
-   "estimated": false
-  },
   "football|DNK|401874733": {
    "reason": "no_qualified_real_market",
    "checked_at": "2026-12-06T12:49:32.881123+00:00",
@@ -12382,6 +12352,37 @@
    "probability": 0.5266,
    "odds": 1.77,
    "edge": -0.06792,
+   "estimated": true
+  },
+  "football|E0|401879205": {
+   "reason": "published",
+   "checked_at": "2026-12-14T19:00:22.797470+00:00",
+   "kickoff": "2026-12-14T23:00:00+03:00",
+   "sport": "football",
+   "id": "401879205",
+   "home": "Халл Сити",
+   "away": "Тоттенхэм",
+   "market": "П2",
+   "strategy": "external_trial",
+   "source_count": 56,
+   "probability": 0.5372,
+   "odds": 1.74,
+   "edge": -0.06527,
+   "estimated": false
+  },
+  "football|SP1|401882772": {
+   "reason": "no_qualified_real_market",
+   "checked_at": "2026-12-14T19:00:24.113959+00:00",
+   "kickoff": "2026-12-14T23:00:00+03:00",
+   "sport": "football",
+   "id": "401882772",
+   "home": "Эспаньол",
+   "away": "Сельта",
+   "priced_markets": 5,
+   "market": "1X",
+   "probability": 0.6625,
+   "odds": 1.4,
+   "edge": -0.0725,
    "estimated": true
   }
  },
@@ -62544,7 +62545,7 @@
     "profit_pct": 0.205
    },
    "football|T1|401888228": {
-    "status": "open",
+    "status": "settled",
     "id": "401888228",
     "sport": "football",
     "div": "T1",
@@ -62647,7 +62648,10 @@
        "price_kind": "author_recorded"
       }
      ]
-    }
+    },
+    "settled_at": "2026-12-14T18:59:42.508769+00:00",
+    "hit": true,
+    "profit_pct": 0.235
    },
    "football|I1|401875032": {
     "status": "open",
@@ -63864,6 +63868,535 @@
        "published_at": "2026-12-14T17:53:00+00:00",
        "observed_at": "2026-12-14T17:59:41.893161+00:00",
        "odds": 1.6,
+       "price_kind": "author_recorded"
+      }
+     ]
+    }
+   },
+   "football|E0|401879205": {
+    "status": "open",
+    "id": "401879205",
+    "sport": "football",
+    "div": "E0",
+    "kickoff": "2026-12-14T23:00:00+03:00",
+    "published_at": "2026-12-14T19:00:19.159698+00:00",
+    "msg_id": 12498,
+    "tip": {
+     "key": "A",
+     "label": "П2",
+     "p": 0.5372,
+     "odds": 1.74,
+     "est": false,
+     "stake": 0.5,
+     "strategy": "external_trial",
+     "selection_mode": "external_fallback",
+     "trial_expires_at": null,
+     "probability_origin": "baseline_model",
+     "model_edge": -0.06529,
+     "source_count": 56,
+     "source_refs": [
+      {
+       "author": "/predictors/anton-solovev-5",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/14-12-2026-hull-city-tottenham-hotspur",
+       "published_at": "2026-12-13T19:28:00+00:00",
+       "observed_at": "2026-12-13T19:41:35.222210+00:00",
+       "odds": 1.82,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/anton-buglakov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/14-12-2026-hull-city-tottenham-hotspur",
+       "published_at": "2026-12-13T20:52:00+00:00",
+       "observed_at": "2026-12-13T21:09:12.324342+00:00",
+       "odds": 1.82,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksei-gubanov-2",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/14-12-2026-hull-city-tottenham-hotspur",
+       "published_at": "2026-12-13T21:05:00+00:00",
+       "observed_at": "2026-12-13T21:09:12.324342+00:00",
+       "odds": 1.82,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/miki-maus-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/14-12-2026-hull-city-tottenham-hotspur",
+       "published_at": "2026-12-13T21:07:00+00:00",
+       "observed_at": "2026-12-13T21:09:12.324342+00:00",
+       "odds": 1.82,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/nowkam",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/14-12-2026-hull-city-tottenham-hotspur",
+       "published_at": "2026-12-13T21:25:00+00:00",
+       "observed_at": "2026-12-13T21:29:29.824339+00:00",
+       "odds": 1.82,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/oleg-vasilyev",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/14-12-2026-hull-city-tottenham-hotspur",
+       "published_at": "2026-12-13T21:39:00+00:00",
+       "observed_at": "2026-12-13T21:51:28.978123+00:00",
+       "odds": 1.82,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/vitaliy-gayvoronskiy-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/14-12-2026-hull-city-tottenham-hotspur",
+       "published_at": "2026-12-13T21:44:00+00:00",
+       "observed_at": "2026-12-13T21:51:28.978123+00:00",
+       "odds": 1.82,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/gennadiy-sovetskikh",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/14-12-2026-hull-city-tottenham-hotspur",
+       "published_at": "2026-12-13T23:17:00+00:00",
+       "observed_at": "2026-12-13T23:35:28.931924+00:00",
+       "odds": 1.82,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/janiks-ozilinshs",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/14-12-2026-hull-city-tottenham-hotspur",
+       "published_at": "2026-12-14T00:58:00+00:00",
+       "observed_at": "2026-12-14T01:20:27.335413+00:00",
+       "odds": 1.82,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/oleg-slyunkov-14",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/14-12-2026-hull-city-tottenham-hotspur",
+       "published_at": "2026-12-14T01:53:00+00:00",
+       "observed_at": "2026-12-14T02:00:27.580970+00:00",
+       "odds": 1.82,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/sergey-rozhkov-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/14-12-2026-hull-city-tottenham-hotspur",
+       "published_at": "2026-12-14T01:54:00+00:00",
+       "observed_at": "2026-12-14T02:00:27.580970+00:00",
+       "odds": 1.82,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksandr-vanturin-7",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/14-12-2026-hull-city-tottenham-hotspur",
+       "published_at": "2026-12-14T01:55:00+00:00",
+       "observed_at": "2026-12-14T02:00:27.580970+00:00",
+       "odds": 1.82,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksandra-kuropatkina",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/14-12-2026-hull-city-tottenham-hotspur",
+       "published_at": "2026-12-14T03:13:00+00:00",
+       "observed_at": "2026-12-14T03:24:06.974203+00:00",
+       "odds": 1.82,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/anatoliii",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/14-12-2026-hull-city-tottenham-hotspur",
+       "published_at": "2026-12-14T03:23:00+00:00",
+       "observed_at": "2026-12-14T03:46:06.516778+00:00",
+       "odds": 1.82,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/vitalii-7",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/14-12-2026-hull-city-tottenham-hotspur",
+       "published_at": "2026-12-14T03:24:00+00:00",
+       "observed_at": "2026-12-14T03:46:06.516778+00:00",
+       "odds": 1.82,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/sergei-rozkov-7",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/14-12-2026-hull-city-tottenham-hotspur",
+       "published_at": "2026-12-14T03:34:00+00:00",
+       "observed_at": "2026-12-14T03:46:06.516778+00:00",
+       "odds": 1.82,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/maguk55",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/14-12-2026-hull-city-tottenham-hotspur",
+       "published_at": "2026-12-14T04:02:00+00:00",
+       "observed_at": "2026-12-14T04:06:06.909024+00:00",
+       "odds": 1.82,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/success-essence",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/14-12-2026-hull-city-tottenham-hotspur",
+       "published_at": "2026-12-14T04:02:00+00:00",
+       "observed_at": "2026-12-14T04:06:06.909024+00:00",
+       "odds": 1.82,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/igor-soldatkin",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/14-12-2026-hull-city-tottenham-hotspur",
+       "published_at": "2026-12-14T04:15:00+00:00",
+       "observed_at": "2026-12-14T04:28:06.406811+00:00",
+       "odds": 1.82,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/andrei-belov-6",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/14-12-2026-hull-city-tottenham-hotspur",
+       "published_at": "2026-12-14T04:17:00+00:00",
+       "observed_at": "2026-12-14T04:28:06.406811+00:00",
+       "odds": 1.82,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/yurii-mititel",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/14-12-2026-hull-city-tottenham-hotspur",
+       "published_at": "2026-12-14T04:34:00+00:00",
+       "observed_at": "2026-12-14T04:48:06.424349+00:00",
+       "odds": 1.82,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/evgeniya-simonova-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/14-12-2026-hull-city-tottenham-hotspur",
+       "published_at": "2026-12-14T05:10:00+00:00",
+       "observed_at": "2026-12-14T05:29:41.969661+00:00",
+       "odds": 1.88,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/first-name-second-name",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/14-12-2026-hull-city-tottenham-hotspur",
+       "published_at": "2026-12-14T05:24:00+00:00",
+       "observed_at": "2026-12-14T05:29:41.969661+00:00",
+       "odds": 1.88,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/anton-salixov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/14-12-2026-hull-city-tottenham-hotspur",
+       "published_at": "2026-12-14T05:27:00+00:00",
+       "observed_at": "2026-12-14T05:29:41.969661+00:00",
+       "odds": 1.88,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/vyacheslav-nezhdanov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/14-12-2026-hull-city-tottenham-hotspur",
+       "published_at": "2026-12-14T05:59:00+00:00",
+       "observed_at": "2026-12-14T06:11:59.458194+00:00",
+       "odds": 1.88,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/iaroslav-mitkov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/14-12-2026-hull-city-tottenham-hotspur",
+       "published_at": "2026-12-14T06:51:00+00:00",
+       "observed_at": "2026-12-14T06:53:59.150354+00:00",
+       "odds": 1.88,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/nikolay-kolevich",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/14-12-2026-hull-city-tottenham-hotspur",
+       "published_at": "2026-12-14T07:30:00+00:00",
+       "observed_at": "2026-12-14T07:38:28.636270+00:00",
+       "odds": 1.88,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/luchshiyvsvoem-dele",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/14-12-2026-hull-city-tottenham-hotspur",
+       "published_at": "2026-12-14T07:42:00+00:00",
+       "observed_at": "2026-12-14T07:58:44.302875+00:00",
+       "odds": 1.88,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/misel-kostyl",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/14-12-2026-hull-city-tottenham-hotspur",
+       "published_at": "2026-12-14T07:57:00+00:00",
+       "observed_at": "2026-12-14T07:58:44.302875+00:00",
+       "odds": 1.88,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/tymur-akhmedov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/14-12-2026-hull-city-tottenham-hotspur",
+       "published_at": "2026-12-14T08:00:00+00:00",
+       "observed_at": "2026-12-14T08:18:44.614382+00:00",
+       "odds": 1.88,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksandr-novikov-63",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/14-12-2026-hull-city-tottenham-hotspur",
+       "published_at": "2026-12-14T08:09:00+00:00",
+       "observed_at": "2026-12-14T08:18:44.614382+00:00",
+       "odds": 1.92,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/nas-nedogonyat",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/14-12-2026-hull-city-tottenham-hotspur",
+       "published_at": "2026-12-14T09:31:00+00:00",
+       "observed_at": "2026-12-14T09:41:10.665747+00:00",
+       "odds": 1.81,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/skrytyi-genii",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/14-12-2026-hull-city-tottenham-hotspur",
+       "published_at": "2026-12-14T09:31:00+00:00",
+       "observed_at": "2026-12-14T09:41:10.665747+00:00",
+       "odds": 1.81,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/geralt-riviiskii",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/14-12-2026-hull-city-tottenham-hotspur",
+       "published_at": "2026-12-14T10:35:00+00:00",
+       "observed_at": "2026-12-14T10:45:05.728073+00:00",
+       "odds": 1.81,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/valya-zena",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/14-12-2026-hull-city-tottenham-hotspur",
+       "published_at": "2026-12-14T11:17:00+00:00",
+       "observed_at": "2026-12-14T11:29:05.022401+00:00",
+       "odds": 1.81,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/vlidli-sivkov-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/14-12-2026-hull-city-tottenham-hotspur",
+       "published_at": "2026-12-14T11:41:00+00:00",
+       "observed_at": "2026-12-14T11:49:05.412917+00:00",
+       "odds": 1.87,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksandr-novichkov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/14-12-2026-hull-city-tottenham-hotspur",
+       "published_at": "2026-12-14T11:52:00+00:00",
+       "observed_at": "2026-12-14T12:09:05.608939+00:00",
+       "odds": 1.87,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/beshennyy-farmatsevt",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/14-12-2026-hull-city-tottenham-hotspur",
+       "published_at": "2026-12-14T12:34:00+00:00",
+       "observed_at": "2026-12-14T12:49:33.572654+00:00",
+       "odds": 1.87,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/bogdan-bondarenko-10",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/14-12-2026-hull-city-tottenham-hotspur",
+       "published_at": "2026-12-14T12:39:00+00:00",
+       "observed_at": "2026-12-14T12:49:33.572654+00:00",
+       "odds": 1.87,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksandr-golovchenko-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/14-12-2026-hull-city-tottenham-hotspur",
+       "published_at": "2026-12-14T13:25:00+00:00",
+       "observed_at": "2026-12-14T13:29:57.810131+00:00",
+       "odds": 1.87,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/gabar",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/14-12-2026-hull-city-tottenham-hotspur",
+       "published_at": "2026-12-14T13:47:00+00:00",
+       "observed_at": "2026-12-14T13:49:57.995962+00:00",
+       "odds": 1.87,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/mr-xx-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/14-12-2026-hull-city-tottenham-hotspur",
+       "published_at": "2026-12-14T14:05:00+00:00",
+       "observed_at": "2026-12-14T14:09:59.332900+00:00",
+       "odds": 1.87,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/sergei-alnikov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/14-12-2026-hull-city-tottenham-hotspur",
+       "published_at": "2026-12-14T14:30:00+00:00",
+       "observed_at": "2026-12-14T14:31:59.773858+00:00",
+       "odds": 1.87,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/uglovoi-multik",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/14-12-2026-hull-city-tottenham-hotspur",
+       "published_at": "2026-12-14T14:45:00+00:00",
+       "observed_at": "2026-12-14T14:51:59.931075+00:00",
+       "odds": 1.87,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksei-zigalenko-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/14-12-2026-hull-city-tottenham-hotspur",
+       "published_at": "2026-12-14T14:45:00+00:00",
+       "observed_at": "2026-12-14T14:51:59.931075+00:00",
+       "odds": 1.87,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/stanislav-marchenko",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/14-12-2026-hull-city-tottenham-hotspur",
+       "published_at": "2026-12-14T15:04:00+00:00",
+       "observed_at": "2026-12-14T15:12:01.643714+00:00",
+       "odds": 1.87,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/mixail-gunin-3",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/14-12-2026-hull-city-tottenham-hotspur",
+       "published_at": "2026-12-14T15:49:00+00:00",
+       "observed_at": "2026-12-14T15:53:00.799269+00:00",
+       "odds": 1.87,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/akim-bobrov-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/14-12-2026-hull-city-tottenham-hotspur",
+       "published_at": "2026-12-14T16:08:00+00:00",
+       "observed_at": "2026-12-14T16:15:00.203933+00:00",
+       "odds": 1.87,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/maksim-sokolov-5",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/14-12-2026-hull-city-tottenham-hotspur",
+       "published_at": "2026-12-14T16:31:00+00:00",
+       "observed_at": "2026-12-14T16:35:00.932214+00:00",
+       "odds": 1.87,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/dmitriy-borodin-2",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/14-12-2026-hull-city-tottenham-hotspur",
+       "published_at": "2026-12-14T16:53:00+00:00",
+       "observed_at": "2026-12-14T16:57:00.737729+00:00",
+       "odds": 1.87,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/chestnyy-sport",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/14-12-2026-hull-city-tottenham-hotspur",
+       "published_at": "2026-12-14T17:13:00+00:00",
+       "observed_at": "2026-12-14T17:19:00.031743+00:00",
+       "odds": 1.87,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/igor-kost-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/14-12-2026-hull-city-tottenham-hotspur",
+       "published_at": "2026-12-14T17:29:00+00:00",
+       "observed_at": "2026-12-14T17:39:00.033527+00:00",
+       "odds": 1.87,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleks-rozhkov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/14-12-2026-hull-city-tottenham-hotspur",
+       "published_at": "2026-12-14T17:29:00+00:00",
+       "observed_at": "2026-12-14T17:39:00.033527+00:00",
+       "odds": 1.87,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/ruslan-babaev-5",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/14-12-2026-hull-city-tottenham-hotspur",
+       "published_at": "2026-12-14T17:56:00+00:00",
+       "observed_at": "2026-12-14T17:59:41.893161+00:00",
+       "odds": 1.87,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/kristina-glotkina",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/14-12-2026-hull-city-tottenham-hotspur",
+       "published_at": "2026-12-14T18:14:00+00:00",
+       "observed_at": "2026-12-14T18:19:42.697328+00:00",
+       "odds": 1.87,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/dmitrii-68",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/14-12-2026-hull-city-tottenham-hotspur",
+       "published_at": "2026-12-14T18:16:00+00:00",
+       "observed_at": "2026-12-14T18:19:42.697328+00:00",
+       "odds": 1.87,
        "price_kind": "author_recorded"
       }
      ]
