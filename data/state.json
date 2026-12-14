@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/cybersport/esports/news/kubok-rossii-sbera-2026-po-dota-2-ultimate-strike-ww-stala-chempionom-intervyu-s-igrokom-2486111/",
   "ns-obyasnil-pochemu-sokrashcheniye-investitsii-ot-bk-v-kibersporte-mozhet-poiti"
  ],
- "news_i": 6,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1731,7 +1731,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-14T17:21:59.138307+03:00",
+ "news_next": "2026-12-14T17:23:59.226584+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3851,7 +3851,7 @@
   "quote_matches": 679
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-14T17:19:59.138307+03:00",
+  "last_poll": "2026-12-14T17:21:59.226584+03:00",
   "cursor": "810",
   "posts": [
    {
@@ -125950,13 +125950,13 @@
   "usage_day": "2026-12-14",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 66,
-    "tokens": 63862,
-    "rate_limited": 16
+    "requests": 69,
+    "tokens": 68215,
+    "rate_limited": 17
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 74,
-    "tokens": 108668,
+    "requests": 76,
+    "tokens": 115616,
     "rate_limited": 1
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -125975,30 +125975,33 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1523
+    "tokens": 3184
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 854
+    "tokens": 1169
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1587
+    "tokens": 4001
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 2947
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/france/news/safonov-o-pobede-pszh-v-parizhskom-derbi-obrazcovaya-igra-s-nashey-storony-2485848/",
-    "at": "2026-12-13T14:56:39.318383+00:00",
-    "status": "editor_rejected",
-    "title": "Сафонов — о победе «ПСЖ» в парижском дерби: «Образцовая игра с нашей стороны»",
-    "review_reason": "В тексте присутствуют неподтверждённые или противоречивые сведения. Нет доказательства счёта матча (2:0) в представленных фрагментах. Утверждение о том, что ПСЖ был победителем двух предыдущих встреч, противоречит evidence S1.4, где указано, что предыдущие встречи выиграли парижане. Кроме того, некоторые детали (например, «победитель двух предыдущих встреч» и «выбил ПСЖ из Кубка в прошлом сезоне»)",
-    "scores": null
-   },
    {
     "id": "furia-esports-obygrala-navi-v-finale-pgl-major-singapore-2026",
     "at": "2026-12-13T14:58:28.248469+00:00",
@@ -126523,6 +126526,14 @@
     "at": "2026-12-14T14:21:27.132475+00:00",
     "status": "photo_unavailable",
     "title": "Ташуев: «Бердыев для «Локомотива» станет находкой, он усилит клуб»"
+   },
+   {
+    "id": "professionalnaya-stsena-cs2-zashla-v-tupik-final-meidzhora-yeto-naglyadno",
+    "at": "2026-12-14T14:22:46.747773+00:00",
+    "status": "editor_rejected",
+    "title": "Профессиональная сцена CS2 зашла в тупик — финал мейджора это наглядно показал",
+    "review_reason": "Ключевые факты новости не подтверждены предоставленными фрагментами. В частности, отсутствие доказательства того, что PGL Major Singapore 2026 выиграла команда FURIA, а также отсутствие подтверждения победы над Natus Vincere. Другие утверждения (например, о личных достижениях игроков, статистике Team Vitality и комментариях экспертов) также не имеют соответствующих подтверждающих фрагментов в evid",
+    "scores": null
    }
   ],
   "deferred": {
@@ -126543,7 +126554,13 @@
    "725f46b1aca61d00bca4": "2026-12-14T17:39:59.138307+03:00",
    "9bf12140cec2452c4bea": "2026-12-14T17:39:59.138307+03:00",
    "65a0614b2278e3e356ea": "2026-12-14T17:39:59.138307+03:00",
-   "0aab215626e396e046fb": "2026-12-14T17:39:59.138307+03:00"
+   "0aab215626e396e046fb": "2026-12-14T17:39:59.138307+03:00",
+   "4ca81fe22aed1314dee4": "2026-12-14T17:41:59.226584+03:00",
+   "c266f7e873f90659980f": "2026-12-14T17:41:59.226584+03:00",
+   "fb87dc614ec511bd22ac": "2026-12-14T17:41:59.226584+03:00",
+   "4d6dd39c41e220a69f10": "2026-12-14T17:41:59.226584+03:00",
+   "f10c4027fa7596851a3c": "2026-12-14T17:41:59.226584+03:00",
+   "ca374b58fa418799a3eb": "2026-12-14T17:41:59.226584+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
