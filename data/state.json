@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/istochnik-amerika-nachala-peregovory-s-dinamo-po-transferu-chavesa-2486282/",
   "https://www.sport-express.ru/football/rfpl/news/kuznecov-schitaet-chto-kislyaku-stoit-perehodit-v-komandu-iz-top-5-evropeyskih-chempionatov-2486297/"
  ],
- "news_i": 4,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1582,7 +1582,7 @@
  "value_day": "2026-12-14",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-14",
- "site_stamp": "1863|12492|2026-12-14 21|6|e7a36c2017b043d1",
+ "site_stamp": "1863|12493|2026-12-14 21|6|e7a36c2017b043d1",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1723,7 +1723,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-14T21:48:42.784716+03:00",
+ "news_next": "2026-12-14T21:51:42.538831+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -1759,7 +1759,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 12492,
+ "dz_last": 12493,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -2100,7 +2100,7 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 12492,
+ "vk_story_last": 12493,
  "vk_story_err": null,
  "push_weekly": "2026-49",
  "vk_story_at": 1797272690.7272134,
@@ -3859,7 +3859,7 @@
   "quote_matches": 680
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-14T21:47:42.902090+03:00",
+  "last_poll": "2026-12-14T21:49:42.538831+03:00",
   "cursor": "818",
   "posts": [
    {
@@ -127244,13 +127244,13 @@
   "usage_day": "2026-12-14",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 106,
-    "tokens": 120019,
-    "rate_limited": 20
+    "requests": 111,
+    "tokens": 125873,
+    "rate_limited": 21
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 97,
-    "tokens": 158992,
+    "requests": 100,
+    "tokens": 163742,
     "rate_limited": 1
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -127269,40 +127269,45 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1615
+    "tokens": 1640
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 917
+    "tokens": 925
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1665
+    "tokens": 1987
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1866
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1935
+    "tokens": 955
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1808
    }
   ],
   "checks": [
-   {
-    "id": "furia-esports-obygrala-navi-v-finale-pgl-major-singapore-2026",
-    "at": "2026-12-13T19:18:30.841765+00:00",
-    "status": "topic_cooldown",
-    "title": "FURIA Esports обыграла NAVI в финале PGL Major Singapore 2026"
-   },
-   {
-    "id": "b1t-unichtozhil-furia-v-klatche-1v5-v-finale-pgl-major-singapore-2026",
-    "at": "2026-12-13T19:18:33.230279+00:00",
-    "status": "topic_cooldown",
-    "title": "B1t уничтожил FURIA в клатче 1v5 в финале PGL Major Singapore 2026"
-   },
    {
     "id": "makazze-zavershil-tretyu-kartu-finala-meidzhora-protiv-furia-yeisom",
     "at": "2026-12-13T19:26:59.532654+00:00",
@@ -127820,18 +127825,29 @@
     "status": "published",
     "title": "Кузнецов считает, что Кисляку стоит переходить в команду из топ-5 европейских чемпионатов",
     "message_id": 12488
+   },
+   {
+    "id": "overdrive-insani-zamenit-aleksib-v-navi",
+    "at": "2026-12-14T18:51:06.462699+00:00",
+    "status": "no_valid_draft",
+    "title": "OverDrive: insani заменит Aleksib в NAVI"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/grishin-esli-kislyaku-i-uhodit-iz-cska-to-tolko-v-klub-vystupayuschiy-v-lige-chempionov-2486281/",
+    "at": "2026-12-14T18:51:24.662368+00:00",
+    "status": "editor_rejected",
+    "title": "Гришин: «Если Кисляку и уходить из ЦСКА, то только в клуб, выступающий в Лиге чемпионов»",
+    "review_reason": "В абзаце 0 заявлены факты, которые не подтверждены выбранными фрагментами: указаны сведения о контракте до 2029 года и оценке стоимости 25 млн евро, однако в тексте абзаца их нет. В абзаце 1 присутствуют утверждения о сумме предложения, которой в источниках нет (S1.3 и S1.4 говорят лишь о необходимости предложения, но не о сумме). В абзаце 2 приводятся детали о «внешних факторах», которых в источн",
+    "scores": null
    }
   ],
   "deferred": {
-   "88643671b73ce0fdc975": "2026-12-14T21:39:42.697328+03:00",
-   "b4e44be403cfb873ceee": "2026-12-14T21:39:42.697328+03:00",
-   "0aab215626e396e046fb": "2026-12-14T21:39:42.697328+03:00",
-   "b05c5cceae19ddcc5c7c": "2026-12-14T21:29:42.697328+03:00",
-   "6f533fec96f92b37daf1": "2026-12-14T21:39:42.697328+03:00",
-   "5b7af5424ece4ad13b54": "2026-12-14T21:39:42.697328+03:00",
-   "cd85883e7e3585a64e72": "2026-12-14T21:41:42.784716+03:00",
-   "e67eb060f602f18b40fa": "2026-12-14T21:41:42.784716+03:00",
-   "7c355bdda8c9b71ca703": "2026-12-14T21:41:42.784716+03:00"
+   "dd41931eceb44aac3e8f": "2026-12-14T22:09:42.538831+03:00",
+   "88643671b73ce0fdc975": "2026-12-14T22:09:42.538831+03:00",
+   "b4e44be403cfb873ceee": "2026-12-14T22:09:42.538831+03:00",
+   "0aab215626e396e046fb": "2026-12-14T22:09:42.538831+03:00",
+   "b05c5cceae19ddcc5c7c": "2026-12-14T21:59:42.538831+03:00",
+   "6f533fec96f92b37daf1": "2026-12-14T22:09:42.538831+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
