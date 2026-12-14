@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/eschenko-nazval-glushenkova-i-karpukasa-luchshimi-igrokami-rpl-na-dannyy-moment-2486093/",
   "https://www.sport-express.ru/football/rus_cup/news/match-za-superkubok-rossii-po-futbolu-sostoitsya-10-iyulya-2027-goda-2486114/"
  ],
- "news_i": 0,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1731,7 +1731,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-14T14:33:05.212522+03:00",
+ "news_next": "2026-12-14T14:35:05.675359+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3847,7 +3847,7 @@
   "quote_matches": 677
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-14T14:31:05.057126+03:00",
+  "last_poll": "2026-12-14T14:33:05.675359+03:00",
   "cursor": "807",
   "posts": [
    {
@@ -125925,13 +125925,13 @@
   "usage_day": "2026-12-14",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 37,
-    "tokens": 34360,
-    "rate_limited": 10
+    "requests": 41,
+    "tokens": 38461,
+    "rate_limited": 11
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 42,
-    "tokens": 60675,
+    "requests": 45,
+    "tokens": 65150,
     "rate_limited": 1
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -125948,46 +125948,47 @@
   "last_ai_events": [
    {
     "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1532
+    "tokens": 1553
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 865
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 911
+    "tokens": 1764
    },
    {
     "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1863
+    "tokens": 1683
    },
    {
     "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "model": "qwen/qwen3.8-27b",
     "status": 429
    },
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 908
    },
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1832
+    "tokens": 1803
    }
   ],
   "checks": [
-   {
-    "id": "kassad-pered-finalom-meidzhora-u-b1ad3-yest-shans-raz-i-navsegda-postavit-tochku",
-    "at": "2026-12-13T12:53:27.437117+00:00",
-    "status": "topic_cooldown",
-    "title": "Kassad перед финалом мейджора: «У B1ad3 есть шанс раз и навсегда поставить точку в спорах о том, кто является величайшим тренером»"
-   },
    {
     "id": "furia-esports-ili-natus-vincere-kto-stanet-chempionom-pgl-major-singapore-2026",
     "at": "2026-12-13T12:53:29.953340+00:00",
@@ -126510,28 +126511,30 @@
     "title": "Сезон РПЛ-2027/28 пройдет с 18 июля 2027 года по 21 мая 2028-го",
     "review_reason": "Последний абзац содержит утверждение о словах представителей РФС, которое не подтверждается ни одним из предоставленных фрагментов evidence.",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/grishin-igdisamova-nuzhno-ubirat-on-ne-upravlyaet-komandoy-2486121/",
+    "at": "2026-12-14T11:33:52.814722+00:00",
+    "status": "quality_threshold",
+    "title": "Гришин: «Игдисамова нужно убирать, он не управляет командой»",
+    "review_reason": "Исправь замечания: complete_sentences. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
    }
   ],
   "deferred": {
    "3a00d7a46af8473e0321": "2026-12-14T15:05:05.098215+03:00",
-   "c80f1e160a6181f868bb": "2026-12-14T14:27:05.406278+03:00",
-   "0c26ea258d620cbd1e56": "2026-12-14T14:27:05.406278+03:00",
-   "28dad27dabdf3c56c5c5": "2026-12-14T14:27:05.406278+03:00",
-   "2db7f5af761696930665": "2026-12-14T14:27:05.406278+03:00",
-   "0bc053c4e91bdefec34f": "2026-12-14T14:27:05.406278+03:00",
-   "5b76f0d1e33ff99f888d": "2026-12-14T14:27:05.406278+03:00",
-   "d9a021f6aefcb53a4d4e": "2026-12-14T14:31:05.856914+03:00",
-   "ca77771d39d1ff21538b": "2026-12-14T14:31:05.856914+03:00",
-   "ba37fa4dc0c82b9d9861": "2026-12-14T14:31:05.856914+03:00",
-   "52ebdb8788a28be677c9": "2026-12-14T14:31:05.856914+03:00",
-   "431c5ab12dd3dbfd4a84": "2026-12-14T14:31:05.856914+03:00",
-   "c0b87ffa2de1b7863827": "2026-12-14T14:31:05.856914+03:00",
    "0ce2bce3af6b750e63e3": "2026-12-14T14:39:05.806507+03:00",
    "fa87f47cb30efd103925": "2026-12-14T14:39:05.806507+03:00",
    "a30fc101961af821af48": "2026-12-14T14:47:05.212522+03:00",
    "de3cb558e4ee28f693b6": "2026-12-14T14:47:05.212522+03:00",
    "185e89ec8c952286b6ad": "2026-12-14T14:47:05.212522+03:00",
-   "7c7e9d54a510e350f07e": "2026-12-14T14:47:05.212522+03:00"
+   "7c7e9d54a510e350f07e": "2026-12-14T14:47:05.212522+03:00",
+   "d9a021f6aefcb53a4d4e": "2026-12-14T14:53:05.675359+03:00",
+   "c80f1e160a6181f868bb": "2026-12-14T14:53:05.675359+03:00",
+   "0c26ea258d620cbd1e56": "2026-12-14T14:53:05.675359+03:00",
+   "28dad27dabdf3c56c5c5": "2026-12-14T14:53:05.675359+03:00",
+   "2db7f5af761696930665": "2026-12-14T14:53:05.675359+03:00",
+   "0bc053c4e91bdefec34f": "2026-12-14T14:53:05.675359+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
