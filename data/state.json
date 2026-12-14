@@ -1573,7 +1573,7 @@
  "value_day": "2026-12-13",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-13",
- "site_stamp": "1860|12436|2026-12-14 05|6|38bee9b7ba91f581",
+ "site_stamp": "1861|12439|2026-12-14 05|6|570dc60077549d33",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1685,7 +1685,9 @@
      "003e7e",
      "fc4c02"
     ],
-    "label": "Победа: Торонто (с ОТ)"
+    "label": "Победа: Торонто (с ОТ)",
+    "win": false,
+    "score": "3:4"
    },
    {
     "sport": "hockey",
@@ -1714,7 +1716,7 @@
   "odds": 17.833771866240003,
   "day": "2026-12-13",
   "stake_pct": 0.5,
-  "done": false
+  "done": true
  },
  "streak_day": {
   "2026-12-13": 1
@@ -1755,7 +1757,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 12436,
+ "dz_last": 12439,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -3761,22 +3763,22 @@
    "hockey": {
     "status": "baseline_better",
     "weight": 0.0,
-    "settled_matches": 184,
+    "settled_matches": 185,
     "required_matches": 100,
-    "trained_at": "2026-12-14T01:50:27.616039+00:00",
-    "candidate_weight": 0.05,
-    "train_matches": 142,
-    "validation_matches": 41,
-    "validation_from": "2026-12-07T00:00:00+00:00",
-    "validation_logloss": 0.6320017530708003,
-    "validation_baseline_logloss": 0.6320017530708003
+    "trained_at": "2026-12-14T02:40:05.255870+00:00",
+    "candidate_weight": 0.1,
+    "train_matches": 148,
+    "validation_matches": 37,
+    "validation_from": "2026-12-09T00:00:00+00:00",
+    "validation_logloss": 0.6309029120916527,
+    "validation_baseline_logloss": 0.6309029120916527
    },
    "basketball": {
     "status": "baseline_better",
     "weight": 0.0,
     "settled_matches": 167,
     "required_matches": 100,
-    "trained_at": "2026-12-14T01:50:27.616039+00:00",
+    "trained_at": "2026-12-14T02:40:05.255870+00:00",
     "candidate_weight": 0.35000000000000003,
     "train_matches": 130,
     "validation_matches": 37,
@@ -3789,21 +3791,21 @@
     "weight": 0.0,
     "settled_matches": 23,
     "required_matches": 100,
-    "trained_at": "2026-12-14T01:50:27.616039+00:00"
+    "trained_at": "2026-12-14T02:40:05.255870+00:00"
    },
    "esports:CS2": {
     "status": "collecting",
     "weight": 0.0,
     "settled_matches": 0,
     "required_matches": 100,
-    "trained_at": "2026-12-14T01:50:27.616039+00:00"
+    "trained_at": "2026-12-14T02:40:05.255870+00:00"
    },
    "esports:DOTA": {
     "status": "collecting",
     "weight": 0.0,
     "settled_matches": 0,
     "required_matches": 100,
-    "trained_at": "2026-12-14T01:50:27.616039+00:00"
+    "trained_at": "2026-12-14T02:40:05.255870+00:00"
    }
   },
   "source": {
@@ -3829,7 +3831,7 @@
   "quote_matches": 672
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-14T05:38:05.083398+03:00",
+  "last_poll": "2026-12-14T05:40:05.255870+03:00",
   "cursor": "805",
   "posts": [
    {
@@ -4658,7 +4660,7 @@
    "401877508": "post",
    "401892922": "post",
    "401892923": "post",
-   "401892924": "in",
+   "401892924": "post",
    "401892925": "in",
    "401910098": "post",
    "401910099": "post",
