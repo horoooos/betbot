@@ -3670,7 +3670,7 @@
   "external_sources": {
    "providers": {
     "legalbet": {
-     "at": "2026-12-14T15:20:54.236556+00:00",
+     "at": "2026-12-14T15:51:00.317964+00:00",
      "status": "ok",
      "discovered": 3,
      "pages": 3,
@@ -3681,18 +3681,18 @@
      "contexts": 3
     },
     "livesport": {
-     "at": "2026-12-14T15:20:54.236556+00:00",
+     "at": "2026-12-14T15:51:00.317964+00:00",
      "status": "ok",
      "discovered": 13,
      "pages": 6,
-     "opinions": 4,
-     "mapped": 2,
+     "opinions": 6,
+     "mapped": 3,
      "articles_available": 23,
-     "next_offset": 14,
-     "contexts": 2
+     "next_offset": 7,
+     "contexts": 4
     },
     "metaratings": {
-     "at": "2026-12-14T15:20:54.236556+00:00",
+     "at": "2026-12-14T15:51:00.317964+00:00",
      "status": "ok",
      "discovered": 5,
      "pages": 5,
@@ -3703,7 +3703,7 @@
      "contexts": 5
     },
     "rb": {
-     "at": "2026-12-14T15:20:54.236556+00:00",
+     "at": "2026-12-14T15:51:00.317964+00:00",
      "status": "unavailable",
      "discovered": 0,
      "pages": 0,
@@ -3712,16 +3712,16 @@
      "error": "ValueError"
     },
     "vseprosport": {
-     "at": "2026-12-14T15:20:54.236556+00:00",
+     "at": "2026-12-14T15:51:00.317964+00:00",
      "status": "ok",
-     "discovered": 8,
-     "pages": 3,
+     "discovered": 7,
+     "pages": 4,
      "opinions": 0,
      "mapped": 0,
-     "articles_available": 10,
-     "next_offset": 6,
-     "page_errors": 3,
-     "contexts": 2
+     "articles_available": 9,
+     "next_offset": 12,
+     "page_errors": 2,
+     "contexts": 4
     }
    },
    "opinions": 280,
@@ -3857,7 +3857,7 @@
   "quote_matches": 680
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-14T18:49:00.007146+03:00",
+  "last_poll": "2026-12-14T18:51:00.317964+03:00",
   "cursor": "811",
   "posts": [
    {
@@ -4849,21 +4849,6 @@
   }
  },
  "forecast_decisions": {
-  "football|E1|401880122": {
-   "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-06T11:50:31.774096+00:00",
-   "kickoff": "2026-12-06T15:00:00+03:00",
-   "sport": "football",
-   "id": "401880122",
-   "home": "Бернли",
-   "away": "Престон Норт Энд",
-   "priced_markets": 5,
-   "market": "ТМ 3.5",
-   "probability": 0.6463,
-   "odds": 1.44,
-   "edge": -0.06933,
-   "estimated": true
-  },
   "esports|CS2|1817173": {
    "reason": "no_real_odds",
    "checked_at": "2026-12-06T12:07:40.033157+00:00",
@@ -12389,6 +12374,21 @@
    "probability": 0.6166,
    "odds": 1.51,
    "edge": -0.06893,
+   "estimated": true
+  },
+  "tennis|WTA|187591": {
+   "reason": "no_qualified_real_market",
+   "checked_at": "2026-12-14T15:51:51.244346+00:00",
+   "kickoff": "2026-12-14T19:00:00+03:00",
+   "sport": "tennis",
+   "id": "187591",
+   "home": "Лиса Пигато",
+   "away": "Анета Лабуткова",
+   "priced_markets": 2,
+   "market": "Будет 2 сета",
+   "probability": 0.5268,
+   "odds": 1.77,
+   "edge": -0.06756,
    "estimated": true
   }
  },
