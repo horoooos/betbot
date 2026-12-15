@@ -508,7 +508,7 @@
   "team-spirit-do-konca-i-team-yandex-sygrayut-na-dreamleague-season-31",
   "https://www.sport-express.ru/football/rfpl/news/tarasov-o-vozmozhnom-transfere-kislyaka-v-galatasaray-nuzhno-probovat-i-pytatsya-razvivatsya-2486682/"
  ],
- "news_i": 3,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1717,7 +1717,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-16T00:38:29.480271+03:00",
+ "news_next": "2026-12-16T00:42:28.940758+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3908,7 +3908,7 @@
   "quote_matches": 688
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-16T00:38:29.104012+03:00",
+  "last_poll": "2026-12-16T00:40:28.940758+03:00",
   "cursor": "846",
   "posts": [
    {
@@ -4787,9 +4787,9 @@
    "401901991": "post",
    "401901989": "post",
    "401880825": "post",
-   "401880836": "in",
-   "401880818": "in",
-   "401881345": "in",
+   "401880836": "post",
+   "401880818": "post",
+   "401881345": "post",
    "401878520": "post",
    "401932185": "in",
    "401912258": "in",
@@ -129780,33 +129780,49 @@
   "usage_day": "2026-12-16",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 6,
+    "requests": 7,
     "tokens": 3580,
-    "rate_limited": 4
+    "rate_limited": 5
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 4,
-    "tokens": 4427,
-    "rate_limited": 1
+    "requests": 6,
+    "tokens": 6163,
+    "rate_limited": 2
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 5,
+    "requests": 6,
     "tokens": 0,
-    "rate_limited": 5
+    "rate_limited": 6
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 5,
+    "requests": 6,
     "tokens": 0,
-    "rate_limited": 5
+    "rate_limited": 6
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 8,
-    "tokens": 14762,
+    "requests": 10,
+    "tokens": 17647,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1736
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
     "provider": "OPENROUTER_KEY",
     "model": "google/gemma-4-31b-it:free",
     "status": 429
@@ -129820,38 +129836,16 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2123
+    "tokens": 986
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1144
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2439
+    "tokens": 1899
    }
   ],
   "checks": [
-   {
-    "id": "overdrive-insani-zamenit-aleksib-v-navi",
-    "at": "2026-12-14T20:00:21.659688+00:00",
-    "status": "no_valid_draft",
-    "title": "OverDrive: insani заменит Aleksib в NAVI"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/frolov-chasche-drugih-sudey-naznachaet-penalti-2486214/",
     "at": "2026-12-14T20:04:20.311292+00:00",
@@ -130422,15 +130416,15 @@
     "at": "2026-12-15T21:32:09.861691+00:00",
     "status": "photo_unavailable",
     "title": "Мовсесьян рассказал о приглашениях «Спартака» на международные турниры"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/gavrilov-o-prodlenii-kontrakta-maksimenko-so-spartakom-menya-kak-bolelschika-ego-igra-ne-ochen-ustraivaet-2486631/",
+    "at": "2026-12-15T21:42:13.534527+00:00",
+    "status": "photo_unavailable",
+    "title": "Гаврилов — о продлении контракта Максименко со «Спартаком»: «Меня как болельщика его игра не очень устраивает»"
    }
   ],
   "deferred": {
-   "53f3a6e70294ee6497ca": "2026-12-16T00:38:07.787992+03:00",
-   "9b6e96ba70c2358cf3d2": "2026-12-16T00:38:07.787992+03:00",
-   "00714e5011d8300a080c": "2026-12-16T00:38:07.787992+03:00",
-   "47aecc31b51f8a63add0": "2026-12-16T00:38:07.787992+03:00",
-   "6b765b0554ecdcf9e21b": "2026-12-16T00:38:07.787992+03:00",
-   "74bdae0509c519a3b458": "2026-12-16T00:38:07.787992+03:00",
    "cf962b2be4463372c5a7": "2026-12-16T00:42:07.548081+03:00",
    "bceb7040fe71ab6ddcc4": "2026-12-16T00:42:07.548081+03:00",
    "bed71490785649c679bc": "2026-12-16T00:42:07.548081+03:00",
@@ -130452,7 +130446,13 @@
    "09d8d5b5b24972f6ebb1": "2026-12-16T00:56:29.480271+03:00",
    "70e5c2509aa4583223e1": "2026-12-16T00:56:29.480271+03:00",
    "80cceea7356a420a48de": "2026-12-16T00:56:29.480271+03:00",
-   "f8c5e6c372c49e43d436": "2026-12-16T00:56:29.480271+03:00"
+   "f8c5e6c372c49e43d436": "2026-12-16T00:56:29.480271+03:00",
+   "53f3a6e70294ee6497ca": "2026-12-16T01:00:28.940758+03:00",
+   "9b6e96ba70c2358cf3d2": "2026-12-16T01:00:28.940758+03:00",
+   "00714e5011d8300a080c": "2026-12-16T01:00:28.940758+03:00",
+   "47aecc31b51f8a63add0": "2026-12-16T01:00:28.940758+03:00",
+   "6b765b0554ecdcf9e21b": "2026-12-16T01:00:28.940758+03:00",
+   "74bdae0509c519a3b458": "2026-12-16T01:00:28.940758+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
