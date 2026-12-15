@@ -508,7 +508,7 @@
   "zywoo-pro-vitality-na-meidzhore-rezultat-poluchilsya-ne-tot-na-kotoryi-my",
   "https://www.sport-express.ru/football/rfpl/news/prokopov-samyy-strogiy-sudya-rpl-karasev-pokazyvaet-vdvoe-menshe-kartochek-2486440/"
  ],
- "news_i": 3,
+ "news_i": 5,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1713,7 +1713,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-15T12:24:48.745988+03:00",
+ "news_next": "2026-12-15T12:28:47.958208+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3690,7 +3690,7 @@
   "external_sources": {
    "providers": {
     "legalbet": {
-     "at": "2026-12-15T08:55:42.176518+00:00",
+     "at": "2026-12-15T09:26:47.958208+00:00",
      "status": "ok",
      "discovered": 1,
      "pages": 1,
@@ -3701,29 +3701,29 @@
      "contexts": 1
     },
     "livesport": {
-     "at": "2026-12-15T08:55:42.176518+00:00",
+     "at": "2026-12-15T09:26:47.958208+00:00",
      "status": "ok",
      "discovered": 7,
      "pages": 6,
      "opinions": 2,
      "mapped": 1,
      "articles_available": 30,
-     "next_offset": 12,
+     "next_offset": 11,
      "contexts": 6
     },
     "metaratings": {
-     "at": "2026-12-15T08:55:42.176518+00:00",
+     "at": "2026-12-15T09:26:47.958208+00:00",
      "status": "ok",
      "discovered": 1,
      "pages": 1,
      "opinions": 4,
      "mapped": 0,
-     "articles_available": 26,
+     "articles_available": 27,
      "next_offset": 1,
      "contexts": 1
     },
     "rb": {
-     "at": "2026-12-15T08:55:42.176518+00:00",
+     "at": "2026-12-15T09:26:47.958208+00:00",
      "status": "unavailable",
      "discovered": 0,
      "pages": 0,
@@ -3732,13 +3732,16 @@
      "error": "ValueError"
     },
     "vseprosport": {
-     "at": "2026-12-15T08:55:42.176518+00:00",
-     "status": "markup_changed",
-     "discovered": 0,
-     "pages": 0,
+     "at": "2026-12-15T09:26:47.958208+00:00",
+     "status": "ok",
+     "discovered": 4,
+     "pages": 3,
      "opinions": 0,
      "mapped": 0,
-     "articles_available": 0
+     "articles_available": 8,
+     "next_offset": 4,
+     "page_errors": 1,
+     "contexts": 3
     }
    },
    "opinions": 280,
@@ -3874,7 +3877,7 @@
   "quote_matches": 683
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-15T12:24:47.906789+03:00",
+  "last_poll": "2026-12-15T12:26:47.958208+03:00",
   "cursor": "833",
   "posts": [
    {
@@ -128644,13 +128647,23 @@
   "usage_day": "2026-12-15",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 40,
+    "requests": 41,
     "tokens": 47430,
-    "rate_limited": 5
+    "rate_limited": 6
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 33,
-    "tokens": 55442,
+    "requests": 38,
+    "tokens": 64050,
+    "rate_limited": 1
+   },
+   "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
+    "requests": 1,
+    "tokens": 0,
+    "rate_limited": 1
+   },
+   "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
+    "requests": 1,
+    "tokens": 1858,
     "rate_limited": 0
    }
   },
@@ -128658,31 +128671,50 @@
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1603
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 918
+    "status": 429
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1786
+    "tokens": 2212
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1247
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 2595
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 2554
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 200,
+    "tokens": 1858
    }
   ],
   "checks": [
-   {
-    "id": "anubis-stala-samoi-nepopulyarnoi-kartoi-na-pgl-major-singapore-2026-dust2",
-    "at": "2026-12-13T22:58:13.543329+00:00",
-    "status": "quantity_relation_mismatch",
-    "title": "Anubis стала самой непопулярной картой на PGL Major Singapore 2026 — Dust2 выбирали чаще всего",
-    "review_reason": "",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/hockey/nhl/news/kochetkov-povtoril-dostizhenie-nabokova-po-kolichestvu-pobed-na-starte-sezona-nhl-2486033/",
     "at": "2026-12-14T05:52:45.386344+00:00",
@@ -129222,6 +129254,14 @@
     "status": "published",
     "title": "Прокопов — самый строгий судья РПЛ. Карасев показывает вдвое меньше карточек",
     "message_id": 12586
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/shvarc-kuzmin-talalaev-kirichenko-i-alba-pretenduyut-na-nagradu-luchshemu-treneru-rpl-v-noyabre-dekabre-2486444/",
+    "at": "2026-12-15T09:28:23.630113+00:00",
+    "status": "editor_rejected",
+    "title": "Шварц, Кузьмин, Талалаев, Кириченко и Альба претендуют на награду лучшему тренеру РПЛ в ноябре-декабре",
+    "review_reason": "В тексте присутствуют утверждения, не подтверждённые предоставленными фрагментами evidence, либо указаны неверные идентификаторы. Например, во втором абзаце (index 1) приводятся результаты матчей «Балтики», «Ростова» и «Родины» (S1.10, S1.7, S1.15), которые не относятся к описываемой команде «Динамо» и не подтверждают заявленные факты о её результатах. Для каждого абзаца необходимо использовать то",
+    "scores": null
    }
   ],
   "deferred": {
@@ -129230,7 +129270,13 @@
    "38e472577953560c81c4": "2026-12-15T12:42:48.745988+03:00",
    "9e0dd7cf8e05b5de763e": "2026-12-15T12:42:48.745988+03:00",
    "aefea2f903d054739e6a": "2026-12-15T12:42:48.745988+03:00",
-   "6a2614ac512e7b7e04e2": "2026-12-15T12:42:48.745988+03:00"
+   "6a2614ac512e7b7e04e2": "2026-12-15T12:42:48.745988+03:00",
+   "89793f36a67b109b0783": "2026-12-15T12:46:47.958208+03:00",
+   "09420b2de2358105f66f": "2026-12-15T12:46:47.958208+03:00",
+   "977864532b480f6c852f": "2026-12-15T12:46:47.958208+03:00",
+   "8be09d2d1d06d87d3929": "2026-12-15T12:46:47.958208+03:00",
+   "e8300a6e2e545b27c970": "2026-12-15T12:46:47.958208+03:00",
+   "386a5585f2b3d60597a5": "2026-12-15T12:46:47.958208+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
