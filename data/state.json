@@ -508,7 +508,7 @@
   "mama-molodoy-o-pobede-syna-na-meidzhore-poplakala-minut-sorok-ot-radosti-ot",
   "https://www.sport-express.ru/football/rfpl/news/espn-krasnodar-gotovit-novoe-predlozhenie-po-transferu-karraskalya-2486589/"
  ],
- "news_i": 3,
+ "news_i": 5,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1713,7 +1713,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-15T20:06:30.798218+03:00",
+ "news_next": "2026-12-15T20:10:30.365472+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3896,7 +3896,7 @@
   "quote_matches": 684
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-15T20:06:30.725225+03:00",
+  "last_poll": "2026-12-15T20:08:30.365472+03:00",
   "cursor": "842",
   "posts": [
    {
@@ -129116,23 +129116,23 @@
   "usage_day": "2026-12-15",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 123,
-    "tokens": 133806,
-    "rate_limited": 26
+    "requests": 127,
+    "tokens": 138082,
+    "rate_limited": 27
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 118,
-    "tokens": 178553,
-    "rate_limited": 10
-   },
-   "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 13,
-    "tokens": 2482,
+    "requests": 121,
+    "tokens": 181346,
     "rate_limited": 11
    },
+   "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
+    "requests": 14,
+    "tokens": 2482,
+    "rate_limited": 12
+   },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 11,
-    "tokens": 34825,
+    "requests": 12,
+    "tokens": 38253,
     "rate_limited": 0
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
@@ -129146,13 +129146,36 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1638
+    "tokens": 1610
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 893
+    "tokens": 935
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1823
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1731
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 970
    },
    {
     "provider": "GROQ_KEY",
@@ -129160,19 +129183,18 @@
     "status": 429
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 200,
-    "tokens": 1694
+    "tokens": 3428
    }
   ],
   "checks": [
-   {
-    "id": "overdrive-insani-zamenit-aleksib-v-navi",
-    "at": "2026-12-14T15:05:17.378342+00:00",
-    "status": "no_valid_draft",
-    "title": "OverDrive: insani заменит Aleksib в NAVI"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/tashuev-berdyev-dlya-lokomotiva-stanet-nahodkoy-on-usilit-klub-2486202/",
     "at": "2026-12-14T15:05:35.556384+00:00",
@@ -129730,6 +129752,14 @@
     "status": "published",
     "title": "ESPN: «Краснодар» готовит новое предложение по трансферу Карраскаля",
     "message_id": 12611
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/olasa-chempionstvo-s-krasnodarom-odin-iz-schastlivyh-momentov-v-moey-zhizni-2486574/",
+    "at": "2026-12-15T17:09:36.976732+00:00",
+    "status": "editor_rejected",
+    "title": "Оласа: «Чемпионство с «Краснодаром» — один из счастливых моментов в моей жизни»",
+    "review_reason": "В представленных источниках нет подтверждения фактов о конкретном финальном матче сезона против «Динамо», о том, что он был решающим для завоевания чемпионства, о дате, счёте или иных деталях матча. Большинство заявлений в тексте (например, о «самом эмоциональном эпизоде», о «диком желании выйти на поле и победить», о праздновании города) не имеют прямой поддержки в указанных фрагментах. Поэтому с",
+    "scores": null
    }
   ],
   "deferred": {
@@ -129738,7 +129768,13 @@
    "013d14f93f708b08da19": "2026-12-15T20:24:30.798218+03:00",
    "bd9ccda2a7e3b21f231d": "2026-12-15T20:24:30.798218+03:00",
    "1f41a3b50e75ddf08778": "2026-12-15T20:24:30.798218+03:00",
-   "9c6c3304961d10f6f802": "2026-12-15T20:24:30.798218+03:00"
+   "9c6c3304961d10f6f802": "2026-12-15T20:24:30.798218+03:00",
+   "7c75fde5c2f2954d0ef0": "2026-12-15T20:28:30.365472+03:00",
+   "f792ee0b534b2a54feac": "2026-12-15T20:28:30.365472+03:00",
+   "39846a2fd0f01ee2ec91": "2026-12-15T20:28:30.365472+03:00",
+   "9c69b6514245a9dc7b6b": "2026-12-15T20:28:30.365472+03:00",
+   "43318ce80429292d7679": "2026-12-15T20:28:30.365472+03:00",
+   "aa831369547d75659916": "2026-12-15T20:28:30.365472+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
