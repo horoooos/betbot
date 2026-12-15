@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/gollandiya/news/dzhovanni-van-bronkhorst-pokinul-post-glavnogo-trenera-feyenoorda-posle-11-matchey-bez-pobed-2486514/",
   "mama-molodoy-o-pobede-syna-na-meidzhore-poplakala-minut-sorok-ot-radosti-ot"
  ],
- "news_i": 3,
+ "news_i": 5,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1713,7 +1713,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-15T19:30:20.470372+03:00",
+ "news_next": "2026-12-15T19:32:20.565427+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3894,7 +3894,7 @@
   "quote_matches": 684
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-15T19:28:20.470372+03:00",
+  "last_poll": "2026-12-15T19:30:20.565427+03:00",
   "cursor": "840",
   "posts": [
    {
@@ -129118,13 +129118,13 @@
   "usage_day": "2026-12-15",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 116,
-    "tokens": 125362,
-    "rate_limited": 25
+    "requests": 120,
+    "tokens": 129581,
+    "rate_limited": 26
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 114,
-    "tokens": 174014,
+    "requests": 117,
+    "tokens": 178553,
     "rate_limited": 9
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -129148,24 +129148,25 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1592
+    "tokens": 1597
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 889
+    "tokens": 901
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
-    "status": 429
+    "status": 200,
+    "tokens": 1752
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1706
+    "tokens": 1721
    },
    {
     "provider": "GROQ_KEY",
@@ -129173,44 +129174,19 @@
     "status": 429
    },
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 933
    },
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 2745
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 200,
-    "tokens": 2268
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 200,
-    "tokens": 4366
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2093
+    "tokens": 1854
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/frolov-chasche-drugih-sudey-naznachaet-penalti-2486214/",
-    "at": "2026-12-14T14:58:42.504872+00:00",
-    "status": "editor_rejected",
-    "title": "Фролов чаще других судей назначает пенальти",
-    "review_reason": "Paragraph 2 contains a claim that Inal Tanashov назначал пенальти в отношении «Родины» дважды, но в предоставленных источниках нет подтверждающего фрагмента для этого факта (S1.6 относится к судье из Нальчика, а не к Танашеву). Поэтому новость не полностью подтверждена.",
-    "scores": null
-   },
    {
     "id": "professionalnaya-stsena-cs2-zashla-v-tupik-final-meidzhora-yeto-naglyadno",
     "at": "2026-12-14T15:00:45.800537+00:00",
@@ -129767,6 +129743,14 @@
     "status": "published",
     "title": "Мама molodoy о победе сына на мейджоре: «Поплакала минут сорок от радости, от счастья, ещё ничего не понимая»",
     "message_id": 12607
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/olasa-chempionstvo-s-krasnodarom-odin-iz-schastlivyh-momentov-v-moey-zhizni-2486574/",
+    "at": "2026-12-15T16:30:56.749159+00:00",
+    "status": "editor_rejected",
+    "title": "Оласа: «Чемпионство с «Краснодаром» — один из счастливых моментов в моей жизни»",
+    "review_reason": "В тексте присутствуют утверждения, не подтверждённые предоставленными фрагментами. Например, в первом абзаце говорится о «завоевании золотых медалей», чего нет в доказательствах (S1.0‑S1.14). Также упоминаются детали финального матча против «Динамо», но в доказательствах указано лишь «Матч с «Динамо», когда на своём поле мы стали чемпионами» без уточнения, что это финальный матч сезона. Поскольку ",
+    "scores": null
    }
   ],
   "deferred": {
@@ -129775,7 +129759,13 @@
    "013d14f93f708b08da19": "2026-12-15T19:48:20.470372+03:00",
    "bd9ccda2a7e3b21f231d": "2026-12-15T19:48:20.470372+03:00",
    "ba15523ac02b1ebe9a13": "2026-12-15T19:48:20.470372+03:00",
-   "1f41a3b50e75ddf08778": "2026-12-15T19:48:20.470372+03:00"
+   "1f41a3b50e75ddf08778": "2026-12-15T19:48:20.470372+03:00",
+   "7c75fde5c2f2954d0ef0": "2026-12-15T19:50:20.565427+03:00",
+   "f792ee0b534b2a54feac": "2026-12-15T19:50:20.565427+03:00",
+   "a3312a41b7fa2832370d": "2026-12-15T19:50:20.565427+03:00",
+   "39846a2fd0f01ee2ec91": "2026-12-15T19:50:20.565427+03:00",
+   "9c69b6514245a9dc7b6b": "2026-12-15T19:50:20.565427+03:00",
+   "43318ce80429292d7679": "2026-12-15T19:50:20.565427+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
