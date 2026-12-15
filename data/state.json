@@ -508,7 +508,7 @@
   "team-spirit-do-konca-i-team-yandex-sygrayut-na-dreamleague-season-31",
   "https://www.sport-express.ru/football/rfpl/news/tarasov-o-vozmozhnom-transfere-kislyaka-v-galatasaray-nuzhno-probovat-i-pytatsya-razvivatsya-2486682/"
  ],
- "news_i": 3,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1576,7 +1576,7 @@
  "value_day": "2026-12-15",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-15",
- "site_stamp": "1879|12642|2026-12-16 01|6|df07b7a52a985ea7",
+ "site_stamp": "1880|12642|2026-12-16 01|6|a25d67718602b322",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1614,7 +1614,9 @@
      "04043d",
      "F9BED4"
     ],
-    "label": "Победа: Болонья"
+    "label": "Победа: Болонья",
+    "win": false,
+    "score": "1:1"
    },
    {
     "sport": "hockey",
@@ -1712,12 +1714,12 @@
   "odds": 15.257875012425043,
   "day": "2026-12-15",
   "stake_pct": 0.5,
-  "done": false
+  "done": true
  },
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-16T01:02:43.212860+03:00",
+ "news_next": "2026-12-16T01:17:33.425124+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3908,7 +3910,7 @@
   "quote_matches": 688
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-16T01:00:43.212860+03:00",
+  "last_poll": "2026-12-16T01:11:33.425124+03:00",
   "cursor": "846",
   "posts": [
    {
@@ -4792,7 +4794,7 @@
    "401881345": "post",
    "401878520": "post",
    "401932185": "post",
-   "401912258": "in",
+   "401912258": "post",
    "401892942": "pre",
    "401892943": "pre",
    "401892944": "pre",
@@ -129783,28 +129785,28 @@
   "usage_day": "2026-12-16",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 11,
-    "tokens": 4742,
-    "rate_limited": 8
+    "requests": 13,
+    "tokens": 6490,
+    "rate_limited": 9
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 9,
+    "requests": 10,
     "tokens": 7719,
-    "rate_limited": 4
+    "rate_limited": 5
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 16,
+    "requests": 21,
     "tokens": 0,
-    "rate_limited": 16
+    "rate_limited": 21
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 16,
+    "requests": 21,
     "tokens": 0,
-    "rate_limited": 16
+    "rate_limited": 21
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 25,
-    "tokens": 42817,
+    "requests": 31,
+    "tokens": 52316,
     "rate_limited": 0
    }
   },
@@ -129823,13 +129825,7 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2212
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 977
+    "tokens": 2347
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -129845,33 +129841,10 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2495
+    "tokens": 1402
    }
   ],
   "checks": [
-   {
-    "id": "navi-vernulis-v-top-5-reitinga-hltv-org-posle-uchastiya-v-finale-pgl-major",
-    "at": "2026-12-14T21:53:46.149940+00:00",
-    "status": "published",
-    "title": "NAVI вернулись в топ-5 рейтинга HLTV.org после участия в финале PGL Major Singapore 2026",
-    "message_id": 12529
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/agenty-viverosa-kevin-proydet-neobhodimoe-lechenie-nadeemsya-cska-podozhdet-2486349/",
-    "at": "2026-12-14T22:23:26.146912+00:00",
-    "status": "editor_rejected",
-    "title": "Агенты Вивероса: «Кевин пройдет необходимое лечение. Надеемся, ЦСКА подождет»",
-    "review_reason": "В тексте присутствуют утверждения, которые не подтверждены предоставленными фрагментами. Например, в первом абзаце говорится, что представители агентства объяснили отказ клуба медицинским фактором, а не подозрениями в инфекционных заболеваниях, однако в источниках нет прямого подтверждения, что агентство отвергало именно такие подозрения. Аналогично, в остальных абзацах есть детали (например, юрид",
-    "scores": null
-   },
-   {
-    "id": "https://www.sport-express.ru/obshchestvo/news/degtyarev-soglasoval-naznachenie-aleksandra-kerzhakova-na-post-ministra-sporta-leningradskoy-oblasti-2486331/",
-    "at": "2026-12-14T22:25:17.126139+00:00",
-    "status": "editor_rejected",
-    "title": "Дегтярев согласовал назначение Александра Кержакова на пост министра спорта Ленинградской области",
-    "review_reason": "Некоторые утверждения в тексте не подтверждены предоставленными фрагментами. Например, в абзаце 3 говорится о трофеях Кержакова в Испании и Швейцарии, но соответствующий факт содержится только в фрагменте S1.8, который не указан в candidate_evidence. Также перечислены команды, в которых Кержаков тренировал, но не все они подтверждены фрагментами (S1.9 покрывает лишь часть списка). Поскольку не все",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/spain/news/laporta-podtverdil-chto-barselona-otklonila-predlozhenie-pszh-po-yamalyu-na-250-millionov-evro-2486289/",
     "at": "2026-12-14T22:37:29.652501+00:00",
@@ -130420,31 +130393,40 @@
     "at": "2026-12-15T22:10:08.185829+00:00",
     "status": "photo_unavailable",
     "title": "Жамнов — победе «Спартака» над «Динамо»: «В таких играх нужны мусорные голы, чтобы кто-то полез на ворота»"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/gavrilov-o-prodlenii-kontrakta-maksimenko-so-spartakom-menya-kak-bolelschika-ego-igra-ne-ochen-ustraivaet-2486631/",
+    "at": "2026-12-15T22:14:54.681751+00:00",
+    "status": "photo_unavailable",
+    "title": "Гаврилов — о продлении контракта Максименко со «Спартаком»: «Меня как болельщика его игра не очень устраивает»"
+   },
+   {
+    "id": "https://www.sport-express.ru/basketball/nba/news/zaschitnik-yuty-darrin-piterson-propustit-odnu-dve-nedeli-iz-za-rastyazheniya-myshc-pahovoy-oblasti-2486718/",
+    "at": "2026-12-15T22:19:45.126103+00:00",
+    "status": "copyeditor_unavailable",
+    "title": "Питерсон пропустит одну-две недели из-за травмы"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/england/news/napadayuschiy-nikolas-dzhekson-pervym-s-2006-goda-oformil-vyezdnoy-het-trik-za-aston-villu-v-apl-2486724/",
+    "at": "2026-12-15T22:22:44.563558+00:00",
+    "status": "editor_rejected",
+    "title": "Джексон первым с 2006 года оформил выездной хет-трик за «Астон Виллу» в АПЛ",
+    "review_reason": "",
+    "scores": null
    }
   ],
   "deferred": {
-   "a353385fde0557f6d1db": "2026-12-16T01:03:08.753586+03:00",
-   "a1098fc14ca698cb29a6": "2026-12-16T01:03:08.753586+03:00",
-   "97ba235391e76cfb3f99": "2026-12-16T01:03:08.753586+03:00",
-   "cf962b2be4463372c5a7": "2026-12-16T01:03:08.753586+03:00",
-   "bceb7040fe71ab6ddcc4": "2026-12-16T01:03:08.753586+03:00",
-   "bed71490785649c679bc": "2026-12-16T01:03:08.753586+03:00",
-   "eb3a7a1e6540dae3afe5": "2026-12-16T01:07:08.840416+03:00",
-   "d7e5a9876318c507c101": "2026-12-16T01:07:08.840416+03:00",
-   "7613c7de3becce445689": "2026-12-16T01:07:08.840416+03:00",
-   "1b650e302896ae5717e9": "2026-12-16T01:07:08.840416+03:00",
-   "81ba88f3cd8d5cd71733": "2026-12-16T01:07:08.840416+03:00",
-   "52afb807010d65520e4e": "2026-12-16T01:07:08.840416+03:00",
    "68f00b448e01a4bb303a": "2026-12-16T01:16:06.669347+03:00",
    "fc51f642e4de8afaacee": "2026-12-16T01:16:06.669347+03:00",
    "603fc813d5cff4eaf2f6": "2026-12-16T01:16:06.669347+03:00",
    "6305af0f1fc5285fcf0c": "2026-12-16T01:16:06.669347+03:00",
    "860b4ab37f0dbf2a8c61": "2026-12-16T01:16:06.669347+03:00",
    "f0c23f4e7e877f3a7aaa": "2026-12-16T01:16:06.669347+03:00",
-   "24fc7c965c9478473923": "2026-12-16T01:10:43.212860+03:00",
    "fc31bcce4710c3bb0086": "2026-12-16T01:20:43.212860+03:00",
-   "53f3a6e70294ee6497ca": "2026-12-16T01:10:43.212860+03:00",
-   "70e5c2509aa4583223e1": "2026-12-16T01:20:43.212860+03:00"
+   "70e5c2509aa4583223e1": "2026-12-16T01:20:43.212860+03:00",
+   "53f3a6e70294ee6497ca": "2026-12-16T01:31:33.425124+03:00",
+   "24fc7c965c9478473923": "2026-12-16T01:21:33.425124+03:00",
+   "9b6e96ba70c2358cf3d2": "2026-12-16T01:31:33.425124+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
