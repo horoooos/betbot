@@ -508,7 +508,7 @@
   "team-spirit-do-konca-i-team-yandex-sygrayut-na-dreamleague-season-31",
   "https://www.sport-express.ru/football/rfpl/news/tarasov-o-vozmozhnom-transfere-kislyaka-v-galatasaray-nuzhno-probovat-i-pytatsya-razvivatsya-2486682/"
  ],
- "news_i": 3,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1715,7 +1715,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-16T00:18:07.656883+03:00",
+ "news_next": "2026-12-16T00:20:07.787992+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3906,7 +3906,7 @@
   "quote_matches": 687
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-16T00:16:07.656883+03:00",
+  "last_poll": "2026-12-16T00:18:07.787992+03:00",
   "cursor": "846",
   "posts": [
    {
@@ -129775,31 +129775,16 @@
     ]
    }
   ],
-  "usage_day": "2026-12-15",
+  "usage_day": "2026-12-16",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 155,
-    "tokens": 155218,
-    "rate_limited": 43
+    "requests": 2,
+    "tokens": 1711,
+    "rate_limited": 1
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 142,
-    "tokens": 196190,
-    "rate_limited": 23
-   },
-   "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 51,
-    "tokens": 2482,
-    "rate_limited": 49
-   },
-   "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 52,
-    "tokens": 67543,
-    "rate_limited": 31
-   },
-   "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 54,
-    "tokens": 97264,
+    "requests": 3,
+    "tokens": 4427,
     "rate_limited": 0
    }
   },
@@ -129808,29 +129793,33 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1799
+    "tokens": 1711
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1109
+    "status": 429
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1990
+    "tokens": 998
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1838
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1591
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/lopyreva-dopustila-chto-dzyuba-mozhet-stat-futbolnym-funkcionerom-2486307/",
-    "at": "2026-12-14T18:59:26.399418+00:00",
-    "status": "published",
-    "title": "Лопырева допустила, что Дзюба может стать футбольным функционером",
-    "message_id": 12497
-   },
    {
     "id": "overdrive-insani-zamenit-aleksib-v-navi",
     "at": "2026-12-14T19:30:33.619822+00:00",
@@ -130398,6 +130387,14 @@
     "status": "published",
     "title": "Тарасов — о возможном трансфере Кисляка в «Галатасарай»: «Нужно пробовать и пытаться развиваться»",
     "message_id": 12634
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/gavrilov-o-prodlenii-kontrakta-maksimenko-so-spartakom-menya-kak-bolelschika-ego-igra-ne-ochen-ustraivaet-2486631/",
+    "at": "2026-12-15T21:18:46.288607+00:00",
+    "status": "editor_rejected",
+    "title": "Гаврилов — о продлении контракта Максименко со «Спартаком»: «Меня как болельщика его игра не очень устраивает»",
+    "review_reason": "В тексте утверждается, что клуб продлил контракт Александра Максименко до 2030 года, однако в предоставленных фрагментах нет ни одного, подтверждающего эту дату или срок продления. Все остальные факты (недовольство Гаврилова, количество матчей, дебют 2017 года, статистика сезона‑2026/27) имеют подтверждения, но отсутствие подтверждения ключевого условия контракта делает новость неполной и недостов",
+    "scores": null
    }
   ],
   "deferred": {
@@ -130412,7 +130409,13 @@
    "f8c5e6c372c49e43d436": "2026-12-16T00:36:07.656883+03:00",
    "a353385fde0557f6d1db": "2026-12-16T00:36:07.656883+03:00",
    "a1098fc14ca698cb29a6": "2026-12-16T00:36:07.656883+03:00",
-   "97ba235391e76cfb3f99": "2026-12-16T00:36:07.656883+03:00"
+   "97ba235391e76cfb3f99": "2026-12-16T00:36:07.656883+03:00",
+   "53f3a6e70294ee6497ca": "2026-12-16T00:38:07.787992+03:00",
+   "9b6e96ba70c2358cf3d2": "2026-12-16T00:38:07.787992+03:00",
+   "00714e5011d8300a080c": "2026-12-16T00:38:07.787992+03:00",
+   "47aecc31b51f8a63add0": "2026-12-16T00:38:07.787992+03:00",
+   "6b765b0554ecdcf9e21b": "2026-12-16T00:38:07.787992+03:00",
+   "74bdae0509c519a3b458": "2026-12-16T00:38:07.787992+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
