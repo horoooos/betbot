@@ -508,7 +508,7 @@
   "team-spirit-do-konca-i-team-yandex-sygrayut-na-dreamleague-season-31",
   "https://www.sport-express.ru/football/rfpl/news/tarasov-o-vozmozhnom-transfere-kislyaka-v-galatasaray-nuzhno-probovat-i-pytatsya-razvivatsya-2486682/"
  ],
- "news_i": 3,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1715,7 +1715,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-16T00:24:07.548081+03:00",
+ "news_next": "2026-12-16T00:30:07.682407+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3719,7 +3719,7 @@
   "external_sources": {
    "providers": {
     "legalbet": {
-     "at": "2026-12-15T20:52:23.721489+00:00",
+     "at": "2026-12-15T21:24:07.682407+00:00",
      "status": "ok",
      "discovered": 0,
      "pages": 0,
@@ -3730,29 +3730,29 @@
      "contexts": 0
     },
     "livesport": {
-     "at": "2026-12-15T20:52:23.721489+00:00",
+     "at": "2026-12-15T21:24:07.682407+00:00",
      "status": "ok",
      "discovered": 12,
      "pages": 6,
-     "opinions": 8,
-     "mapped": 4,
-     "articles_available": 24,
-     "next_offset": 13,
+     "opinions": 4,
+     "mapped": 2,
+     "articles_available": 20,
+     "next_offset": 7,
      "contexts": 6
     },
     "metaratings": {
-     "at": "2026-12-15T20:52:23.721489+00:00",
+     "at": "2026-12-15T21:24:07.682407+00:00",
      "status": "ok",
      "discovered": 9,
      "pages": 6,
      "opinions": 24,
-     "mapped": 4,
+     "mapped": 0,
      "articles_available": 34,
-     "next_offset": 8,
+     "next_offset": 14,
      "contexts": 6
     },
     "rb": {
-     "at": "2026-12-15T20:52:23.721489+00:00",
+     "at": "2026-12-15T21:24:07.682407+00:00",
      "status": "unavailable",
      "discovered": 0,
      "pages": 0,
@@ -3761,7 +3761,7 @@
      "error": "ValueError"
     },
     "vseprosport": {
-     "at": "2026-12-15T20:52:23.721489+00:00",
+     "at": "2026-12-15T21:24:07.682407+00:00",
      "status": "ok",
      "discovered": 6,
      "pages": 5,
@@ -3906,7 +3906,7 @@
   "quote_matches": 687
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-16T00:22:07.548081+03:00",
+  "last_poll": "2026-12-16T00:24:07.682407+03:00",
   "cursor": "846",
   "posts": [
    {
@@ -129778,61 +129778,72 @@
   "usage_day": "2026-12-16",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 2,
-    "tokens": 1711,
-    "rate_limited": 1
+    "requests": 6,
+    "tokens": 3580,
+    "rate_limited": 4
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 3,
+    "requests": 4,
     "tokens": 4427,
+    "rate_limited": 1
+   },
+   "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
+    "requests": 5,
+    "tokens": 0,
+    "rate_limited": 5
+   },
+   "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
+    "requests": 5,
+    "tokens": 0,
+    "rate_limited": 5
+   },
+   "local_cpu/Qwen2.5-3B-Q4_K_M": {
+    "requests": 8,
+    "tokens": 14762,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1711
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
     "status": 429
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 998
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1838
+    "tokens": 2123
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1591
+    "tokens": 1144
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2439
    }
   ],
   "checks": [
-   {
-    "id": "overdrive-insani-zamenit-aleksib-v-navi",
-    "at": "2026-12-14T19:30:33.619822+00:00",
-    "status": "no_valid_draft",
-    "title": "OverDrive: insani заменит Aleksib в NAVI"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/grishin-esli-kislyaku-i-uhodit-iz-cska-to-tolko-v-klub-vystupayuschiy-v-lige-chempionov-2486281/",
-    "at": "2026-12-14T19:31:15.597516+00:00",
-    "status": "published",
-    "title": "Гришин: «Если Кисляку и уходить из ЦСКА, то только в клуб, выступающий в Лиге чемпионов»",
-    "message_id": 12507
-   },
    {
     "id": "overdrive-insani-zamenit-aleksib-v-navi",
     "at": "2026-12-14T20:00:21.659688+00:00",
@@ -130395,6 +130406,20 @@
     "title": "Гаврилов — о продлении контракта Максименко со «Спартаком»: «Меня как болельщика его игра не очень устраивает»",
     "review_reason": "В тексте утверждается, что клуб продлил контракт Александра Максименко до 2030 года, однако в предоставленных фрагментах нет ни одного, подтверждающего эту дату или срок продления. Все остальные факты (недовольство Гаврилова, количество матчей, дебют 2017 года, статистика сезона‑2026/27) имеют подтверждения, но отсутствие подтверждения ключевого условия контракта делает новость неполной и недостов",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-u-internasonala-net-sredstv-dlya-obyazatelnogo-vykupa-vilyagry-u-cska-2486680/",
+    "at": "2026-12-15T21:29:07.397107+00:00",
+    "status": "quality_threshold",
+    "title": "Источник: у «Интернасьонала» нет средств для обязательного выкупа Вильягры у ЦСКА",
+    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/movsesyan-rasskazal-o-priglasheniyah-spartaka-na-mezhdunarodnye-turniry-2486645/",
+    "at": "2026-12-15T21:32:09.861691+00:00",
+    "status": "photo_unavailable",
+    "title": "Мовсесьян рассказал о приглашениях «Спартака» на международные турниры"
    }
   ],
   "deferred": {
@@ -130421,7 +130446,11 @@
    "bed71490785649c679bc": "2026-12-16T00:42:07.548081+03:00",
    "81ba88f3cd8d5cd71733": "2026-12-16T00:42:07.548081+03:00",
    "52afb807010d65520e4e": "2026-12-16T00:42:07.548081+03:00",
-   "1f41a3b50e75ddf08778": "2026-12-16T00:42:07.548081+03:00"
+   "1f41a3b50e75ddf08778": "2026-12-16T00:42:07.548081+03:00",
+   "eb3a7a1e6540dae3afe5": "2026-12-16T00:44:07.682407+03:00",
+   "d7e5a9876318c507c101": "2026-12-16T00:44:07.682407+03:00",
+   "7613c7de3becce445689": "2026-12-16T00:44:07.682407+03:00",
+   "1b650e302896ae5717e9": "2026-12-16T00:44:07.682407+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
