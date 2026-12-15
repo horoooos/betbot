@@ -1717,7 +1717,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-16T00:45:08.753586+03:00",
+ "news_next": "2026-12-16T00:49:08.840416+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3908,7 +3908,7 @@
   "quote_matches": 688
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-16T00:45:08.027931+03:00",
+  "last_poll": "2026-12-16T00:47:08.840416+03:00",
   "cursor": "846",
   "posts": [
    {
@@ -129780,47 +129780,53 @@
   "usage_day": "2026-12-16",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 7,
-    "tokens": 3580,
-    "rate_limited": 5
+    "requests": 10,
+    "tokens": 4742,
+    "rate_limited": 7
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 6,
+    "requests": 7,
     "tokens": 6163,
-    "rate_limited": 2
+    "rate_limited": 3
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 6,
+    "requests": 12,
     "tokens": 0,
-    "rate_limited": 6
+    "rate_limited": 12
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 6,
+    "requests": 12,
     "tokens": 0,
-    "rate_limited": 6
+    "rate_limited": 12
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 10,
-    "tokens": 17647,
+    "requests": 20,
+    "tokens": 36179,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
     "status": 429
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1736
+    "tokens": 2213
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 429
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1239
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -129836,29 +129842,38 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 986
+    "tokens": 2224
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1899
+    "tokens": 2207
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1001
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2034
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/frolov-chasche-drugih-sudey-naznachaet-penalti-2486214/",
-    "at": "2026-12-14T20:04:20.311292+00:00",
-    "status": "no_valid_draft",
-    "title": "Фролов чаще других судей назначает пенальти"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/cska-soobschil-o-sryve-perehoda-napadayuschego-viverosa-2486323/",
-    "at": "2026-12-14T20:06:50.045209+00:00",
-    "status": "published",
-    "title": "ЦСКА сообщил о срыве перехода нападающего Вивероса",
-    "message_id": 12510
-   },
    {
     "id": "navi-vernulis-v-top-5-reitinga-hltv-org-posle-uchastiya-v-finale-pgl-major",
     "at": "2026-12-14T20:37:49.687643+00:00",
@@ -130422,13 +130437,21 @@
     "at": "2026-12-15T21:42:13.534527+00:00",
     "status": "photo_unavailable",
     "title": "Гаврилов — о продлении контракта Максименко со «Спартаком»: «Меня как болельщика его игра не очень устраивает»"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-u-internasonala-net-sredstv-dlya-obyazatelnogo-vykupa-vilyagry-u-cska-2486680/",
+    "at": "2026-12-15T21:51:25.304844+00:00",
+    "status": "photo_unavailable",
+    "title": "Источник: у «Интернасьонала» нет средств для обязательного выкупа Вильягры у ЦСКА"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/movsesyan-rasskazal-o-priglasheniyah-spartaka-na-mezhdunarodnye-turniry-2486645/",
+    "at": "2026-12-15T21:55:53.772208+00:00",
+    "status": "photo_unavailable",
+    "title": "Мовсесьян рассказал о приглашениях «Спартака» на международные турниры"
    }
   ],
   "deferred": {
-   "eb3a7a1e6540dae3afe5": "2026-12-16T00:44:07.682407+03:00",
-   "d7e5a9876318c507c101": "2026-12-16T00:44:07.682407+03:00",
-   "7613c7de3becce445689": "2026-12-16T00:44:07.682407+03:00",
-   "1b650e302896ae5717e9": "2026-12-16T00:44:07.682407+03:00",
    "fc31bcce4710c3bb0086": "2026-12-16T00:52:29.029854+03:00",
    "fc51f642e4de8afaacee": "2026-12-16T00:52:29.029854+03:00",
    "603fc813d5cff4eaf2f6": "2026-12-16T00:52:29.029854+03:00",
@@ -130452,7 +130475,13 @@
    "97ba235391e76cfb3f99": "2026-12-16T01:03:08.753586+03:00",
    "cf962b2be4463372c5a7": "2026-12-16T01:03:08.753586+03:00",
    "bceb7040fe71ab6ddcc4": "2026-12-16T01:03:08.753586+03:00",
-   "bed71490785649c679bc": "2026-12-16T01:03:08.753586+03:00"
+   "bed71490785649c679bc": "2026-12-16T01:03:08.753586+03:00",
+   "eb3a7a1e6540dae3afe5": "2026-12-16T01:07:08.840416+03:00",
+   "d7e5a9876318c507c101": "2026-12-16T01:07:08.840416+03:00",
+   "7613c7de3becce445689": "2026-12-16T01:07:08.840416+03:00",
+   "1b650e302896ae5717e9": "2026-12-16T01:07:08.840416+03:00",
+   "81ba88f3cd8d5cd71733": "2026-12-16T01:07:08.840416+03:00",
+   "52afb807010d65520e4e": "2026-12-16T01:07:08.840416+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
