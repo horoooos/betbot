@@ -508,7 +508,7 @@
   "team-spirit-do-konca-i-team-yandex-sygrayut-na-dreamleague-season-31",
   "https://www.sport-express.ru/football/rfpl/news/tarasov-o-vozmozhnom-transfere-kislyaka-v-galatasaray-nuzhno-probovat-i-pytatsya-razvivatsya-2486682/"
  ],
- "news_i": 4,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1576,7 +1576,7 @@
  "value_day": "2026-12-15",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-15",
- "site_stamp": "1879|12642|2026-12-16 00|6|f1e88a4ad2127523",
+ "site_stamp": "1879|12642|2026-12-16 01|6|df07b7a52a985ea7",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1717,7 +1717,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-16T00:58:06.669347+03:00",
+ "news_next": "2026-12-16T01:02:43.212860+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3908,7 +3908,7 @@
   "quote_matches": 688
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-16T00:56:06.669347+03:00",
+  "last_poll": "2026-12-16T01:00:43.212860+03:00",
   "cursor": "846",
   "posts": [
    {
@@ -65758,7 +65758,7 @@
     "profit_pct": 0.65
    },
    "football|ELC|401932185": {
-    "status": "open",
+    "status": "settled",
     "id": "401932185",
     "sport": "football",
     "div": "ELC",
@@ -65879,7 +65879,10 @@
        "price_kind": "author_recorded"
       }
      ]
-    }
+    },
+    "settled_at": "2026-12-15T22:00:43.212860+00:00",
+    "hit": true,
+    "profit_pct": 0.385
    },
    "football|CIT|401912258": {
     "status": "open",
@@ -129780,28 +129783,28 @@
   "usage_day": "2026-12-16",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 10,
+    "requests": 11,
     "tokens": 4742,
-    "rate_limited": 7
+    "rate_limited": 8
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 7,
-    "tokens": 6163,
-    "rate_limited": 3
+    "requests": 9,
+    "tokens": 7719,
+    "rate_limited": 4
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 12,
+    "requests": 16,
     "tokens": 0,
-    "rate_limited": 12
+    "rate_limited": 16
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 12,
+    "requests": 16,
     "tokens": 0,
-    "rate_limited": 12
+    "rate_limited": 16
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 20,
-    "tokens": 36179,
+    "requests": 25,
+    "tokens": 42817,
     "rate_limited": 0
    }
   },
@@ -129820,13 +129823,13 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2213
+    "tokens": 2212
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1239
+    "tokens": 977
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -129842,60 +129845,10 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2224
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2207
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1001
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2034
+    "tokens": 2495
    }
   ],
   "checks": [
-   {
-    "id": "navi-vernulis-v-top-5-reitinga-hltv-org-posle-uchastiya-v-finale-pgl-major",
-    "at": "2026-12-14T20:37:49.687643+00:00",
-    "status": "quantity_relation_mismatch",
-    "title": "NAVI вернулись в топ-5 рейтинга HLTV.org после участия в финале PGL Major Singapore 2026",
-    "review_reason": "",
-    "scores": null
-   },
-   {
-    "id": "https://www.sport-express.ru/hockey/nhl/news/mettyu-tkachak-propustit-matchi-floridy-v-regulyarnom-chempionate-nhl-s-filadelfiey-i-bostonom-dekabr-2026-2486344/",
-    "at": "2026-12-14T20:50:12.253688+00:00",
-    "status": "published",
-    "title": "Мэттью Ткачак пропустит матчи «Флориды» с «Филадельфией» и «Бостоном»",
-    "message_id": 12520
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/brazilskiy-zhurnalist-kasagrande-o-sryve-transfera-viverosa-v-cska-zhalkaya-otgovorka-2486350/",
-    "at": "2026-12-14T21:22:17.092084+00:00",
-    "status": "published",
-    "title": "Бразильский журналист Касагранде о срыве трансфера Вивероса в ЦСКА: «Жалкая отговорка»",
-    "message_id": 12521
-   },
    {
     "id": "navi-vernulis-v-top-5-reitinga-hltv-org-posle-uchastiya-v-finale-pgl-major",
     "at": "2026-12-14T21:53:46.149940+00:00",
@@ -130449,21 +130402,27 @@
     "at": "2026-12-15T21:55:53.772208+00:00",
     "status": "photo_unavailable",
     "title": "Мовсесьян рассказал о приглашениях «Спартака» на международные турниры"
+   },
+   {
+    "id": "https://www.sport-express.ru/basketball/nba/news/zaschitnik-yuty-darrin-piterson-propustit-odnu-dve-nedeli-iz-za-rastyazheniya-myshc-pahovoy-oblasti-2486718/",
+    "at": "2026-12-15T22:03:12.500291+00:00",
+    "status": "copyeditor_unavailable",
+    "title": "Питерсон пропустит одну-две недели из-за травмы"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/gavrilov-o-prodlenii-kontrakta-maksimenko-so-spartakom-menya-kak-bolelschika-ego-igra-ne-ochen-ustraivaet-2486631/",
+    "at": "2026-12-15T22:07:07.963075+00:00",
+    "status": "no_valid_draft",
+    "title": "Гаврилов — о продлении контракта Максименко со «Спартаком»: «Меня как болельщика его игра не очень устраивает»"
+   },
+   {
+    "id": "https://www.sport-express.ru/hockey/khl/news/zhamnov-pobede-spartaka-nad-dinamo-v-takih-igrah-nuzhny-musornye-goly-chtoby-kto-to-polez-na-vorota-2486699/",
+    "at": "2026-12-15T22:10:08.185829+00:00",
+    "status": "photo_unavailable",
+    "title": "Жамнов — победе «Спартака» над «Динамо»: «В таких играх нужны мусорные голы, чтобы кто-то полез на ворота»"
    }
   ],
   "deferred": {
-   "24fc7c965c9478473923": "2026-12-16T00:56:29.480271+03:00",
-   "fa60e19cc0b6880c75e2": "2026-12-16T00:56:29.480271+03:00",
-   "09d8d5b5b24972f6ebb1": "2026-12-16T00:56:29.480271+03:00",
-   "70e5c2509aa4583223e1": "2026-12-16T00:56:29.480271+03:00",
-   "80cceea7356a420a48de": "2026-12-16T00:56:29.480271+03:00",
-   "f8c5e6c372c49e43d436": "2026-12-16T00:56:29.480271+03:00",
-   "53f3a6e70294ee6497ca": "2026-12-16T01:00:28.940758+03:00",
-   "9b6e96ba70c2358cf3d2": "2026-12-16T01:00:28.940758+03:00",
-   "00714e5011d8300a080c": "2026-12-16T01:00:28.940758+03:00",
-   "47aecc31b51f8a63add0": "2026-12-16T01:00:28.940758+03:00",
-   "6b765b0554ecdcf9e21b": "2026-12-16T01:00:28.940758+03:00",
-   "74bdae0509c519a3b458": "2026-12-16T01:00:28.940758+03:00",
    "a353385fde0557f6d1db": "2026-12-16T01:03:08.753586+03:00",
    "a1098fc14ca698cb29a6": "2026-12-16T01:03:08.753586+03:00",
    "97ba235391e76cfb3f99": "2026-12-16T01:03:08.753586+03:00",
@@ -130481,7 +130440,11 @@
    "603fc813d5cff4eaf2f6": "2026-12-16T01:16:06.669347+03:00",
    "6305af0f1fc5285fcf0c": "2026-12-16T01:16:06.669347+03:00",
    "860b4ab37f0dbf2a8c61": "2026-12-16T01:16:06.669347+03:00",
-   "f0c23f4e7e877f3a7aaa": "2026-12-16T01:16:06.669347+03:00"
+   "f0c23f4e7e877f3a7aaa": "2026-12-16T01:16:06.669347+03:00",
+   "24fc7c965c9478473923": "2026-12-16T01:10:43.212860+03:00",
+   "fc31bcce4710c3bb0086": "2026-12-16T01:20:43.212860+03:00",
+   "53f3a6e70294ee6497ca": "2026-12-16T01:10:43.212860+03:00",
+   "70e5c2509aa4583223e1": "2026-12-16T01:20:43.212860+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
