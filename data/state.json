@@ -506,9 +506,10 @@
   "https://www.sport-express.ru/football/rfpl/news/rodnina-raskritikovala-rossiyskiy-futbol-ne-vidno-ni-samootdachi-ni-zhelaniya-2486556/",
   "https://www.sport-express.ru/football/rfpl/news/zaschitnik-krasnodara-olasa-nam-vazhno-bylo-zavershit-pervuyu-chast-sezona-pobedoy-2486557/",
   "krl-srok-deistviya-kontrakta-w0nderful-s-navi-skoro-istechet-igrok-poka-ne",
-  "hltv-org-b1t-w0nderful-i-makazze-prodlili-kontrakty-s-navi"
+  "hltv-org-b1t-w0nderful-i-makazze-prodlili-kontrakty-s-navi",
+  "glava-navi-vysmeyal-slukh-ob-okonchanii-kontrakta-w0nderful"
  ],
- "news_i": 0,
+ "news_i": 2,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -3892,7 +3893,7 @@
   "quote_matches": 684
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-15T18:43:05.845548+03:00",
+  "last_poll": "2026-12-15T18:45:05.825372+03:00",
   "cursor": "838",
   "posts": [
    {
@@ -128899,23 +128900,23 @@
   "usage_day": "2026-12-15",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 102,
-    "tokens": 108925,
-    "rate_limited": 22
+    "requests": 107,
+    "tokens": 114048,
+    "rate_limited": 23
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 110,
-    "tokens": 172360,
-    "rate_limited": 6
+    "requests": 112,
+    "tokens": 174014,
+    "rate_limited": 7
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 10,
+    "requests": 11,
     "tokens": 2482,
-    "rate_limited": 8
+    "rate_limited": 9
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 5,
-    "tokens": 15731,
+    "requests": 6,
+    "tokens": 19366,
     "rate_limited": 0
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
@@ -128929,28 +128930,55 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1543
+    "tokens": 1635
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 923
+    "tokens": 886
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1650
+    "tokens": 1654
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1738
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 864
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 200,
+    "tokens": 3635
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/tashuev-berdyev-dlya-lokomotiva-stanet-nahodkoy-on-usilit-klub-2486202/",
-    "at": "2026-12-14T14:21:27.132475+00:00",
-    "status": "photo_unavailable",
-    "title": "Ташуев: «Бердыев для «Локомотива» станет находкой, он усилит клуб»"
-   },
    {
     "id": "professionalnaya-stsena-cs2-zashla-v-tupik-final-meidzhora-yeto-naglyadno",
     "at": "2026-12-14T14:22:46.747773+00:00",
@@ -129507,21 +129535,18 @@
     "status": "published",
     "title": "HLTV.org: b1t, w0nderful и makazze продлили контракты с NAVI",
     "message_id": 12605
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/espn-krasnodar-gotovit-novoe-predlozhenie-po-transferu-karraskalya-2486589/",
+    "at": "2026-12-15T15:45:58.821061+00:00",
+    "status": "editor_rejected",
+    "title": "ESPN: «Краснодар» готовит новое предложение по трансферу Карраскаля",
+    "review_reason": "В первом абзаце утверждается, что «Краснодар» готовит новое предложение по трансферу в зимнее трансферное окно, однако ни один из предоставленных фрагментов (S1.0‑S1.8) не подтверждает наличие зимнего окна или планов клуба именно на январь. Отсутствует доказательство этой детали, поэтому новость не может быть одобрена.",
+    "scores": null
    }
   ],
   "deferred": {
-   "bd9ccda2a7e3b21f231d": "2026-12-15T18:29:05.492287+03:00",
-   "ba15523ac02b1ebe9a13": "2026-12-15T18:29:05.492287+03:00",
-   "67c1b576ded2c4c93cc7": "2026-12-15T18:29:05.492287+03:00",
-   "751a7f59f97477cf2e83": "2026-12-15T18:29:05.492287+03:00",
-   "85f5dfde08358c8c519f": "2026-12-15T18:29:05.492287+03:00",
-   "77f492f33ec12fbc8ada": "2026-12-15T18:29:05.492287+03:00",
-   "f68ce8939dda2d41c93e": "2026-12-15T18:33:05.847315+03:00",
-   "a3312a41b7fa2832370d": "2026-12-15T18:33:05.847315+03:00",
-   "39846a2fd0f01ee2ec91": "2026-12-15T18:33:05.847315+03:00",
-   "43318ce80429292d7679": "2026-12-15T18:33:05.847315+03:00",
-   "a3011e5dec81996390d1": "2026-12-15T18:33:05.847315+03:00",
-   "89b7043fa005bfabafe2": "2026-12-15T18:33:05.847315+03:00"
+   "f785e941ae009bdfe484": "2026-12-15T19:05:05.825372+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
