@@ -513,7 +513,7 @@
   "https://www.sport-express.ru/football/rfpl/news/spartak-planiruet-provesti-mezhdunarodnyy-turnir-v-rossii-vesnoy-2027-goda-2486646/",
   "https://www.sport-express.ru/football/rfpl/news/olasa-nadeyus-kordoba-nikogda-ne-pokinet-krasnodar-2486567/"
  ],
- "news_i": 3,
+ "news_i": 6,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1718,7 +1718,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-15T21:36:00.627865+03:00",
+ "news_next": "2026-12-15T21:38:00.702788+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3903,7 +3903,7 @@
   "quote_matches": 685
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-15T21:34:00.627865+03:00",
+  "last_poll": "2026-12-15T21:36:00.702788+03:00",
   "cursor": "843",
   "posts": [
    {
@@ -129079,28 +129079,28 @@
   "usage_day": "2026-12-15",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 136,
+    "requests": 138,
     "tokens": 144516,
-    "rate_limited": 31
+    "rate_limited": 33
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 127,
+    "requests": 128,
     "tokens": 186349,
-    "rate_limited": 14
+    "rate_limited": 15
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 20,
+    "requests": 22,
     "tokens": 2482,
-    "rate_limited": 18
+    "rate_limited": 20
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 21,
+    "requests": 23,
     "tokens": 67543,
-    "rate_limited": 0
+    "rate_limited": 2
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 5,
-    "tokens": 8403,
+    "requests": 8,
+    "tokens": 13645,
     "rate_limited": 0
    }
   },
@@ -129123,8 +129123,18 @@
    {
     "provider": "OPENROUTER_KEY",
     "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 3345
+    "tokens": 2068
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -129134,52 +129144,22 @@
    {
     "provider": "OPENROUTER_KEY",
     "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 200,
-    "tokens": 2295
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 200,
-    "tokens": 4149
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
     "status": 429
    },
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 3455
+    "tokens": 1096
    },
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 3011
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 200,
-    "tokens": 3624
+    "tokens": 2078
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/noboa-udivilsya-liderstvu-dinamo-v-rpl-realno-2486245/",
-    "at": "2026-12-14T16:39:57.748025+00:00",
-    "status": "published",
-    "title": "Нобоа удивился лидерству «Динамо» в РПЛ: «Реально?!»",
-    "message_id": 12476
-   },
    {
     "id": "overdrive-insani-zamenit-aleksib-v-navi",
     "at": "2026-12-14T17:11:44.499943+00:00",
@@ -129742,10 +129722,15 @@
     "at": "2026-12-15T18:25:04.596726+00:00",
     "status": "topic_cooldown",
     "title": "Оласа: «С каждым годом уровень футбола в РПЛ растет»"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/gavrilov-o-prodlenii-kontrakta-maksimenko-so-spartakom-menya-kak-bolelschika-ego-igra-ne-ochen-ustraivaet-2486631/",
+    "at": "2026-12-15T18:39:25.562296+00:00",
+    "status": "photo_unavailable",
+    "title": "Гаврилов — о продлении контракта Максименко со «Спартаком»: «Меня как болельщика его игра не очень устраивает»"
    }
   ],
   "deferred": {
-   "ddb9d96dd3653c1039de": "2026-12-15T21:34:45.342762+03:00",
    "9c6c3304961d10f6f802": "2026-12-15T21:37:37.247348+03:00",
    "85f5dfde08358c8c519f": "2026-12-15T21:37:37.247348+03:00",
    "77f492f33ec12fbc8ada": "2026-12-15T21:37:37.247348+03:00",
@@ -129763,7 +129748,13 @@
    "013d14f93f708b08da19": "2026-12-15T21:54:00.627865+03:00",
    "bd9ccda2a7e3b21f231d": "2026-12-15T21:54:00.627865+03:00",
    "81ba88f3cd8d5cd71733": "2026-12-15T21:54:00.627865+03:00",
-   "1f41a3b50e75ddf08778": "2026-12-15T21:54:00.627865+03:00"
+   "1f41a3b50e75ddf08778": "2026-12-15T21:54:00.627865+03:00",
+   "53f3a6e70294ee6497ca": "2026-12-15T21:56:00.702788+03:00",
+   "f792ee0b534b2a54feac": "2026-12-15T21:56:00.702788+03:00",
+   "39846a2fd0f01ee2ec91": "2026-12-15T21:56:00.702788+03:00",
+   "9c69b6514245a9dc7b6b": "2026-12-15T21:56:00.702788+03:00",
+   "43318ce80429292d7679": "2026-12-15T21:56:00.702788+03:00",
+   "ddb9d96dd3653c1039de": "2026-12-15T21:56:00.702788+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
