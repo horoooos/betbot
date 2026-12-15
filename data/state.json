@@ -506,9 +506,10 @@
   "https://www.sport-express.ru/football/rfpl/news/aleksandr-maksimenko-prokommentiroval-prodlenie-kontrakta-so-spartakom-do-2030-goda-2486472/",
   "chopper-za-yetot-sezon-ya-by-postavil-team-spirit-uverennuyu-semerku",
   "https://www.sport-express.ru/football/rfpl/news/eschenko-pohvalil-spartak-za-prodlenie-kontrakta-s-maksimenko-ne-dumayu-chto-on-odin-vinovnik-propuschennyh-golov-2486524/",
-  "https://www.sport-express.ru/football/rfpl/news/orenburg-chempion-po-kartochkam-nikogo-v-rpl-ne-nakazyvayut-chasche-2486540/"
+  "https://www.sport-express.ru/football/rfpl/news/orenburg-chempion-po-kartochkam-nikogo-v-rpl-ne-nakazyvayut-chasche-2486540/",
+  "https://www.sport-express.ru/football/rfpl/news/tanashev-vpervye-vozglavil-reyting-futbolnyh-arbitrov-po-itogam-pervoy-chasti-sezona-2026-27-2486474/"
  ],
- "news_i": 3,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -3884,7 +3885,7 @@
   "quote_matches": 683
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-15T16:17:10.069167+03:00",
+  "last_poll": "2026-12-15T16:19:10.160676+03:00",
   "cursor": "835",
   "posts": [
    {
@@ -128616,13 +128617,13 @@
   "usage_day": "2026-12-15",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 82,
+    "requests": 83,
     "tokens": 87083,
-    "rate_limited": 17
+    "rate_limited": 18
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 98,
-    "tokens": 154534,
+    "requests": 102,
+    "tokens": 161853,
     "rate_limited": 4
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -128639,20 +128640,35 @@
   "last_ai_events": [
    {
     "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1571
+    "tokens": 2092
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 980
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 2245
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 2002
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/france/news/eks-trener-sbornoy-marokko-valid-regragi-vozglavil-renn-2486150/",
-    "at": "2026-12-14T13:18:47.661593+00:00",
-    "status": "editor_rejected",
-    "title": "Валид Реграги возглавил «Ренн»",
-    "review_reason": "Некоторые утверждения в тексте не подтверждаются источниками: в evidence S1.5 говорится о победе Марокко в Кубке африканских наций 2025 года, что невозможно подтвердить (событие будущего и не соответствует реальным результатам). Поэтому новость не может быть одобрена.",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/grishin-igdisamova-nuzhno-ubirat-on-ne-upravlyaet-komandoy-2486121/",
     "at": "2026-12-14T13:26:44.616995+00:00",
@@ -129204,6 +129220,14 @@
     "at": "2026-12-15T13:18:02.232900+00:00",
     "status": "no_valid_draft",
     "title": "«Балтика» может купить защитника сборной Гондураса за 100 тысяч долларов"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/stanislav-cherchesov-ni-odnogo-oficialnogo-ili-neoficialnogo-razgovora-s-rukovodstvom-lokomotiva-ne-bylo-2486516/",
+    "at": "2026-12-15T13:19:50.675261+00:00",
+    "status": "editor_rejected",
+    "title": "Станислав Черчесов: «Ни одного официального или неофициального разговора с руководством «Локомотива» не было»",
+    "review_reason": "Некоторые утверждения в тексте не подтверждены источниками: дата начала работы Черчесова в «Ахмате» (с августа 2025 года) и его отставка в начале ноября 2026 года (S1.10) находятся в будущем и не могут быть подтверждены текущими данными. Кроме того, в источнике нет информации о том, что Черчесов возглавлял сборные Казахстана и России одновременно, а также о его работе в «Легии», «Ференцварош», «Ку",
+    "scores": null
    }
   ],
   "deferred": {
@@ -129230,7 +129254,12 @@
    "85f5dfde08358c8c519f": "2026-12-15T16:37:10.069167+03:00",
    "8889d5fab1110f3bd1f5": "2026-12-15T16:37:10.069167+03:00",
    "493427b16b3ace876657": "2026-12-15T16:27:10.069167+03:00",
-   "90f9aec488915fc498cc": "2026-12-15T16:37:10.069167+03:00"
+   "90f9aec488915fc498cc": "2026-12-15T16:37:10.069167+03:00",
+   "47ff8f1490fa0b57d5a4": "2026-12-15T16:39:10.160676+03:00",
+   "0bb743b9e5b9161f08ca": "2026-12-15T16:39:10.160676+03:00",
+   "915331b0e6a88bd2ef59": "2026-12-15T16:39:10.160676+03:00",
+   "43a0e8368798291f1fe9": "2026-12-15T16:39:10.160676+03:00",
+   "863fb322daaea4c68449": "2026-12-15T16:39:10.160676+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
