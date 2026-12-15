@@ -1570,7 +1570,7 @@
  "value_day": "2026-12-15",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-15",
- "site_stamp": "1876|12600|2026-12-15 16|6|fee5537375a499de",
+ "site_stamp": "1876|12602|2026-12-15 16|6|7ded3d13c788d8c7",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1750,7 +1750,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 12600,
+ "dz_last": 12602,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -3886,7 +3886,7 @@
   "quote_matches": 683
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-15T16:47:41.031942+03:00",
+  "last_poll": "2026-12-15T16:49:41.176972+03:00",
   "cursor": "836",
   "posts": [
    {
@@ -4808,21 +4808,6 @@
   }
  },
  "forecast_decisions": {
-  "esports|DOTA|1847916": {
-   "reason": "no_real_odds",
-   "checked_at": "2026-12-06T14:20:20.831610+00:00",
-   "kickoff": "2026-12-06T17:30:00+03:00",
-   "sport": "esports",
-   "id": "1847916",
-   "home": "PARIVISION",
-   "away": "Aurora",
-   "priced_markets": 0,
-   "market": "Всухую (2:0 или 0:2)",
-   "probability": 0.5079,
-   "odds": 1.83,
-   "edge": -0.07054,
-   "estimated": true
-  },
   "football|DNK|401874543": {
    "reason": "no_qualified_real_market",
    "checked_at": "2026-12-06T14:52:51.945716+00:00",
@@ -12352,6 +12337,22 @@
    "odds": 1.83,
    "edge": -0.07182,
    "estimated": true
+  },
+  "football|KSA|401900851": {
+   "reason": "published",
+   "checked_at": "2026-12-15T13:50:17.622703+00:00",
+   "kickoff": "2026-12-15T17:50:00+03:00",
+   "sport": "football",
+   "id": "401900851",
+   "home": "Аль-Хазм",
+   "away": "Аль-Кадисия",
+   "market": "ТМ 3.5",
+   "strategy": "external_trial",
+   "source_count": 21,
+   "probability": 0.5181,
+   "odds": 1.8,
+   "edge": -0.06742,
+   "estimated": false
   }
  },
  "source_trial": {
@@ -65401,6 +65402,220 @@
     "settled_at": "2026-12-15T10:25:26.824472+00:00",
     "hit": true,
     "profit_pct": 0.305
+   },
+   "football|KSA|401900851": {
+    "status": "open",
+    "id": "401900851",
+    "sport": "football",
+    "div": "KSA",
+    "kickoff": "2026-12-15T17:50:00+03:00",
+    "published_at": "2026-12-15T13:50:13.985343+00:00",
+    "msg_id": 12601,
+    "tip": {
+     "key": "U35",
+     "label": "ТМ 3.5",
+     "p": 0.5181,
+     "odds": 1.8,
+     "est": false,
+     "stake": 0.5,
+     "strategy": "external_trial",
+     "selection_mode": "external_fallback",
+     "trial_expires_at": null,
+     "probability_origin": "baseline_model",
+     "model_edge": -0.06751,
+     "source_count": 21,
+     "source_refs": [
+      {
+       "author": "/predictors/stil-morskoi",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/15-12-2026-al-hazm-al-qadisiyah",
+       "published_at": "2026-12-14T09:38:00+00:00",
+       "observed_at": "2026-12-14T09:41:10.665747+00:00",
+       "odds": 1.71,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/vladimir-orlov-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/15-12-2026-al-hazm-al-qadisiyah",
+       "published_at": "2026-12-14T09:51:00+00:00",
+       "observed_at": "2026-12-14T10:01:10.685362+00:00",
+       "odds": 1.71,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/ostap-metelev",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/15-12-2026-al-hazm-al-qadisiyah",
+       "published_at": "2026-12-14T11:38:00+00:00",
+       "observed_at": "2026-12-14T11:49:05.412917+00:00",
+       "odds": 1.71,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/igor-dz",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/15-12-2026-al-hazm-al-qadisiyah",
+       "published_at": "2026-12-14T13:24:00+00:00",
+       "observed_at": "2026-12-14T13:29:57.810131+00:00",
+       "odds": 1.71,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/vtoroe-rozhdenie",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/15-12-2026-al-hazm-al-qadisiyah",
+       "published_at": "2026-12-14T16:49:00+00:00",
+       "observed_at": "2026-12-14T16:57:00.737729+00:00",
+       "odds": 1.71,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/vladimir-ensiferum",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/15-12-2026-al-hazm-al-qadisiyah",
+       "published_at": "2026-12-14T18:12:00+00:00",
+       "observed_at": "2026-12-14T18:19:42.697328+00:00",
+       "odds": 1.71,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksandr-filippov-8",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/15-12-2026-al-hazm-al-qadisiyah",
+       "published_at": "2026-12-14T18:56:00+00:00",
+       "observed_at": "2026-12-14T19:03:42.539016+00:00",
+       "odds": 1.71,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/yurasik-158",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/15-12-2026-al-hazm-al-qadisiyah",
+       "published_at": "2026-12-14T19:43:00+00:00",
+       "observed_at": "2026-12-14T19:47:42.408054+00:00",
+       "odds": 1.71,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/kaper-maksimka2",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/15-12-2026-al-hazm-al-qadisiyah",
+       "published_at": "2026-12-14T21:04:00+00:00",
+       "observed_at": "2026-12-14T21:14:35.517632+00:00",
+       "odds": 1.71,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksandr-novikov-63",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/15-12-2026-al-hazm-al-qadisiyah",
+       "published_at": "2026-12-14T21:09:00+00:00",
+       "observed_at": "2026-12-14T21:14:35.517632+00:00",
+       "odds": 1.71,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/ivan-sia",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/15-12-2026-al-hazm-al-qadisiyah",
+       "published_at": "2026-12-14T21:41:00+00:00",
+       "observed_at": "2026-12-14T21:54:36.234065+00:00",
+       "odds": 1.71,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/nikolay-anatolev",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/15-12-2026-al-hazm-al-qadisiyah",
+       "published_at": "2026-12-14T21:51:00+00:00",
+       "observed_at": "2026-12-14T21:54:36.234065+00:00",
+       "odds": 1.71,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/maks-mel-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/15-12-2026-al-hazm-al-qadisiyah",
+       "published_at": "2026-12-15T01:44:00+00:00",
+       "observed_at": "2026-12-15T02:06:35.225338+00:00",
+       "odds": 1.77,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/rodion-makin",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/15-12-2026-al-hazm-al-qadisiyah",
+       "published_at": "2026-12-15T03:08:00+00:00",
+       "observed_at": "2026-12-15T03:08:35.736841+00:00",
+       "odds": 1.77,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/evgeniya-moskvina",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/15-12-2026-al-hazm-al-qadisiyah",
+       "published_at": "2026-12-15T04:14:00+00:00",
+       "observed_at": "2026-12-15T04:33:01.466113+00:00",
+       "odds": 1.77,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/igor-nazarov-10",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/15-12-2026-al-hazm-al-qadisiyah",
+       "published_at": "2026-12-15T06:07:00+00:00",
+       "observed_at": "2026-12-15T06:20:06.977373+00:00",
+       "odds": 1.77,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/mixail-belousov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/15-12-2026-al-hazm-al-qadisiyah",
+       "published_at": "2026-12-15T06:09:00+00:00",
+       "observed_at": "2026-12-15T06:20:06.977373+00:00",
+       "odds": 1.77,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/vladislav-demin-2",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/15-12-2026-al-hazm-al-qadisiyah",
+       "published_at": "2026-12-15T06:26:00+00:00",
+       "observed_at": "2026-12-15T06:41:08.684125+00:00",
+       "odds": 1.77,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/sergei-tyurikov-5",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/15-12-2026-al-hazm-al-qadisiyah",
+       "published_at": "2026-12-15T09:16:00+00:00",
+       "observed_at": "2026-12-15T09:32:48.359980+00:00",
+       "odds": 1.73,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/vlad-kuzin",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/15-12-2026-al-hazm-al-qadisiyah",
+       "published_at": "2026-12-15T11:50:00+00:00",
+       "observed_at": "2026-12-15T11:58:25.296263+00:00",
+       "odds": 1.78,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/ilya-serbin-4",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/15-12-2026-al-hazm-al-qadisiyah",
+       "published_at": "2026-12-15T12:11:00+00:00",
+       "observed_at": "2026-12-15T12:18:25.664074+00:00",
+       "odds": 1.78,
+       "price_kind": "author_recorded"
+      }
+     ]
+    }
    }
   }
  },
