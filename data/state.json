@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/olasa-nadeyus-kordoba-nikogda-ne-pokinet-krasnodar-2486567/",
   "https://www.sport-express.ru/football/rfpl/news/istochnik-aek-interesuetsya-zaschitnikom-cska-danilovym-2486575/"
  ],
- "news_i": 3,
+ "news_i": 6,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1715,7 +1715,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-15T22:22:27.092071+03:00",
+ "news_next": "2026-12-15T22:24:27.685930+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3880,10 +3880,10 @@
    }
   },
   "source": {
-   "last_success": "2026-12-15T19:00:27.493606+00:00",
+   "last_success": "2026-12-15T19:22:27.685930+00:00",
    "parsed": 340,
-   "added": 69,
-   "discovered_matches": 17,
+   "added": 72,
+   "discovered_matches": 19,
    "pages": 16,
    "errors": [],
    "parsed_by_sport": {
@@ -3896,13 +3896,13 @@
    }
   },
   "error": null,
-  "tips": 49969,
+  "tips": 50000,
   "snapshots": 1132,
-  "unmapped_markets": 72574,
+  "unmapped_markets": 72615,
   "quote_matches": 685
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-15T22:20:27.092071+03:00",
+  "last_poll": "2026-12-15T22:22:27.685930+03:00",
   "cursor": "844",
   "posts": [
    {
@@ -4776,8 +4776,8 @@
    "401910115": "pre",
    "401910116": "pre",
    "401901992": "in",
-   "401901988": "in",
-   "401901987": "in",
+   "401901988": "post",
+   "401901987": "post",
    "401901991": "in",
    "401901989": "in",
    "401880825": "pre",
@@ -129726,13 +129726,13 @@
   "usage_day": "2026-12-15",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 141,
-    "tokens": 146195,
-    "rate_limited": 35
+    "requests": 144,
+    "tokens": 148760,
+    "rate_limited": 36
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 131,
-    "tokens": 188047,
+    "requests": 133,
+    "tokens": 191258,
     "rate_limited": 17
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -129755,49 +129755,34 @@
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1679
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 886
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1659
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
     "status": 429
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1698
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1123
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1979
+    "tokens": 1552
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/frolov-chasche-drugih-sudey-naznachaet-penalti-2486214/",
-    "at": "2026-12-14T17:15:35.878156+00:00",
-    "status": "no_valid_draft",
-    "title": "Фролов чаще других судей назначает пенальти"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/noboa-o-rossiyskom-pasporte-mozhet-byt-zaymus-etim-kogda-budu-v-strane-2486254/",
     "at": "2026-12-14T17:16:14.516606+00:00",
@@ -130361,6 +130346,14 @@
     "status": "published",
     "title": "Источник: АЕК интересуется защитником ЦСКА Даниловым",
     "message_id": 12616
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/gavrilov-o-prodlenii-kontrakta-maksimenko-so-spartakom-menya-kak-bolelschika-ego-igra-ne-ochen-ustraivaet-2486631/",
+    "at": "2026-12-15T19:23:11.788624+00:00",
+    "status": "editor_rejected",
+    "title": "Гаврилов — о продлении контракта Максименко со «Спартаком»: «Меня как болельщика его игра не очень устраивает»",
+    "review_reason": "В тексте утверждается, что контракт Александра Максименко продлен до 2030 года, однако в предоставленных фрагментах нет подтверждения этой даты. Отсутствует любой доказательный элемент, указывающий на срок продления контракта, поэтому факт не может быть проверен.",
+    "scores": null
    }
   ],
   "deferred": {
@@ -130370,7 +130363,13 @@
    "a1098fc14ca698cb29a6": "2026-12-15T22:40:27.092071+03:00",
    "97ba235391e76cfb3f99": "2026-12-15T22:40:27.092071+03:00",
    "013d14f93f708b08da19": "2026-12-15T22:40:27.092071+03:00",
-   "bd9ccda2a7e3b21f231d": "2026-12-15T22:40:27.092071+03:00"
+   "bd9ccda2a7e3b21f231d": "2026-12-15T22:40:27.092071+03:00",
+   "603fc813d5cff4eaf2f6": "2026-12-15T22:42:27.685930+03:00",
+   "53f3a6e70294ee6497ca": "2026-12-15T22:42:27.685930+03:00",
+   "f792ee0b534b2a54feac": "2026-12-15T22:42:27.685930+03:00",
+   "39846a2fd0f01ee2ec91": "2026-12-15T22:42:27.685930+03:00",
+   "9c69b6514245a9dc7b6b": "2026-12-15T22:42:27.685930+03:00",
+   "ddb9d96dd3653c1039de": "2026-12-15T22:42:27.685930+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
