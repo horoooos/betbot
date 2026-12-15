@@ -509,7 +509,7 @@
   "hltv-org-b1t-w0nderful-i-makazze-prodlili-kontrakty-s-navi",
   "glava-navi-vysmeyal-slukh-ob-okonchanii-kontrakta-w0nderful"
  ],
- "news_i": 3,
+ "news_i": 6,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1714,7 +1714,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-15T18:49:05.176897+03:00",
+ "news_next": "2026-12-15T18:51:05.481475+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3893,7 +3893,7 @@
   "quote_matches": 684
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-15T18:47:05.176897+03:00",
+  "last_poll": "2026-12-15T18:49:05.481475+03:00",
   "cursor": "838",
   "posts": [
    {
@@ -128900,23 +128900,23 @@
   "usage_day": "2026-12-15",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 107,
-    "tokens": 114048,
-    "rate_limited": 23
+    "requests": 112,
+    "tokens": 121175,
+    "rate_limited": 24
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 112,
+    "requests": 113,
     "tokens": 174014,
-    "rate_limited": 7
+    "rate_limited": 8
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 11,
+    "requests": 12,
     "tokens": 2482,
-    "rate_limited": 9
+    "rate_limited": 10
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 6,
-    "tokens": 19366,
+    "requests": 8,
+    "tokens": 25446,
     "rate_limited": 0
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
@@ -128930,36 +128930,24 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1635
+    "tokens": 1743
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 886
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1654
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1738
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 864
+    "tokens": 933
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 2075
    },
    {
     "provider": "GROQ_KEY",
@@ -128975,18 +128963,22 @@
     "provider": "OPENROUTER_KEY",
     "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 200,
-    "tokens": 3635
+    "tokens": 3157
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 200,
+    "tokens": 2923
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 2376
    }
   ],
   "checks": [
-   {
-    "id": "professionalnaya-stsena-cs2-zashla-v-tupik-final-meidzhora-yeto-naglyadno",
-    "at": "2026-12-14T14:22:46.747773+00:00",
-    "status": "editor_rejected",
-    "title": "Профессиональная сцена CS2 зашла в тупик — финал мейджора это наглядно показал",
-    "review_reason": "Ключевые факты новости не подтверждены предоставленными фрагментами. В частности, отсутствие доказательства того, что PGL Major Singapore 2026 выиграла команда FURIA, а также отсутствие подтверждения победы над Natus Vincere. Другие утверждения (например, о личных достижениях игроков, статистике Team Vitality и комментариях экспертов) также не имеют соответствующих подтверждающих фрагментов в evid",
-    "scores": null
-   },
    {
     "id": "blast-provedet-13-turnirov-po-cs2-s-2029-po-2030-god",
     "at": "2026-12-14T14:25:00.985695+00:00",
@@ -129543,6 +129535,14 @@
     "title": "ESPN: «Краснодар» готовит новое предложение по трансферу Карраскаля",
     "review_reason": "В первом абзаце утверждается, что «Краснодар» готовит новое предложение по трансферу в зимнее трансферное окно, однако ни один из предоставленных фрагментов (S1.0‑S1.8) не подтверждает наличие зимнего окна или планов клуба именно на январь. Отсутствует доказательство этой детали, поэтому новость не может быть одобрена.",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/olasa-o-serii-matchey-bez-pobed-bylo-volnuyusche-no-ya-ne-chital-chto-o-nas-pishut-my-v-gonke-za-chempionstvo-2486565/",
+    "at": "2026-12-15T15:50:14.863989+00:00",
+    "status": "unsupported_name",
+    "title": "Оласа — о серии матчей без побед: «Было волнующе, но я не читал, что о нас пишут. Мы в гонке за чемпионство»",
+    "review_reason": "",
+    "scores": null
    }
   ],
   "deferred": {
@@ -129552,7 +129552,13 @@
    "ba15523ac02b1ebe9a13": "2026-12-15T19:07:05.176897+03:00",
    "67c1b576ded2c4c93cc7": "2026-12-15T19:07:05.176897+03:00",
    "751a7f59f97477cf2e83": "2026-12-15T19:07:05.176897+03:00",
-   "85f5dfde08358c8c519f": "2026-12-15T19:07:05.176897+03:00"
+   "85f5dfde08358c8c519f": "2026-12-15T19:07:05.176897+03:00",
+   "f68ce8939dda2d41c93e": "2026-12-15T19:09:05.481475+03:00",
+   "a3312a41b7fa2832370d": "2026-12-15T19:09:05.481475+03:00",
+   "39846a2fd0f01ee2ec91": "2026-12-15T19:09:05.481475+03:00",
+   "43318ce80429292d7679": "2026-12-15T19:09:05.481475+03:00",
+   "a3011e5dec81996390d1": "2026-12-15T19:09:05.481475+03:00",
+   "89b7043fa005bfabafe2": "2026-12-15T19:09:05.481475+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
