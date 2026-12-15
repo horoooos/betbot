@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/olasa-nadeyus-kordoba-nikogda-ne-pokinet-krasnodar-2486567/",
   "https://www.sport-express.ru/football/rfpl/news/istochnik-aek-interesuetsya-zaschitnikom-cska-danilovym-2486575/"
  ],
- "news_i": 6,
+ "news_i": 4,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1715,7 +1715,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-15T22:24:27.685930+03:00",
+ "news_next": "2026-12-15T22:32:37.425675+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3902,7 +3902,7 @@
   "quote_matches": 685
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-15T22:22:27.685930+03:00",
+  "last_poll": "2026-12-15T22:26:37.425675+03:00",
   "cursor": "844",
   "posts": [
    {
@@ -4778,7 +4778,7 @@
    "401901992": "in",
    "401901988": "post",
    "401901987": "post",
-   "401901991": "in",
+   "401901991": "post",
    "401901989": "in",
    "401880825": "pre",
    "401880836": "pre",
@@ -12255,7 +12255,7 @@
   },
   "football|E2|401880825": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-15T19:16:52.172841+00:00",
+   "checked_at": "2026-12-15T19:27:02.102215+00:00",
    "kickoff": "2026-12-15T22:45:00+03:00",
    "sport": "football",
    "id": "401880825",
@@ -12270,7 +12270,7 @@
   },
   "football|E2|401880836": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-15T19:16:52.874171+00:00",
+   "checked_at": "2026-12-15T19:27:02.807155+00:00",
    "kickoff": "2026-12-15T22:45:00+03:00",
    "sport": "football",
    "id": "401880836",
@@ -12285,7 +12285,7 @@
   },
   "football|E2|401880818": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-15T19:16:53.570304+00:00",
+   "checked_at": "2026-12-15T19:27:03.507050+00:00",
    "kickoff": "2026-12-15T22:45:00+03:00",
    "sport": "football",
    "id": "401880818",
@@ -12300,7 +12300,7 @@
   },
   "football|E3|401881345": {
    "reason": "edge_below_minimum",
-   "checked_at": "2026-12-15T19:16:54.273149+00:00",
+   "checked_at": "2026-12-15T19:27:04.200475+00:00",
    "kickoff": "2026-12-15T22:45:00+03:00",
    "sport": "football",
    "id": "401881345",
@@ -12315,7 +12315,7 @@
   },
   "football|SC1|401878520": {
    "reason": "edge_below_minimum",
-   "checked_at": "2026-12-15T19:16:54.978979+00:00",
+   "checked_at": "2026-12-15T19:27:04.885723+00:00",
    "kickoff": "2026-12-15T22:45:00+03:00",
    "sport": "football",
    "id": "401878520",
@@ -12362,7 +12362,7 @@
   },
   "tennis|WTA|187595": {
    "reason": "no_real_odds",
-   "checked_at": "2026-12-15T19:14:52.037808+00:00",
+   "checked_at": "2026-12-15T19:27:08.114129+00:00",
    "kickoff": "2026-12-15T23:15:00+03:00",
    "sport": "tennis",
    "id": "187595",
@@ -129726,76 +129726,110 @@
   "usage_day": "2026-12-15",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 144,
+    "requests": 145,
     "tokens": 148760,
-    "rate_limited": 36
+    "rate_limited": 37
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 133,
+    "requests": 134,
     "tokens": 191258,
-    "rate_limited": 17
+    "rate_limited": 18
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 26,
+    "requests": 32,
     "tokens": 2482,
-    "rate_limited": 24
+    "rate_limited": 30
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 27,
+    "requests": 33,
     "tokens": 67543,
-    "rate_limited": 6
+    "rate_limited": 12
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 16,
-    "tokens": 27450,
+    "requests": 25,
+    "tokens": 44590,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1679
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 886
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1659
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
     "status": 429
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1552
+    "tokens": 2467
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1850
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2387
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2169
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1104
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2205
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/noboa-o-rossiyskom-pasporte-mozhet-byt-zaymus-etim-kogda-budu-v-strane-2486254/",
-    "at": "2026-12-14T17:16:14.516606+00:00",
-    "status": "published",
-    "title": "Нобоа — о российском паспорте: «Может быть, займусь этим, когда буду в стране»",
-    "message_id": 12479
-   },
-   {
-    "id": "overdrive-insani-zamenit-aleksib-v-navi",
-    "at": "2026-12-14T17:45:39.625659+00:00",
-    "status": "no_valid_draft",
-    "title": "OverDrive: insani заменит Aleksib в NAVI"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-amerika-nachala-peregovory-s-dinamo-po-transferu-chavesa-2486282/",
     "at": "2026-12-14T17:48:18.433208+00:00",
@@ -130354,10 +130388,23 @@
     "title": "Гаврилов — о продлении контракта Максименко со «Спартаком»: «Меня как болельщика его игра не очень устраивает»",
     "review_reason": "В тексте утверждается, что контракт Александра Максименко продлен до 2030 года, однако в предоставленных фрагментах нет подтверждения этой даты. Отсутствует любой доказательный элемент, указывающий на срок продления контракта, поэтому факт не может быть проверен.",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/tarasov-o-vozmozhnom-transfere-kislyaka-v-galatasaray-nuzhno-probovat-i-pytatsya-razvivatsya-2486682/",
+    "at": "2026-12-15T19:30:12.790397+00:00",
+    "status": "photo_unavailable",
+    "title": "Тарасов — о возможном трансфере Кисляка в «Галатасарай»: «Нужно пробовать и пытаться развиваться»"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-u-internasonala-net-sredstv-dlya-obyazatelnogo-vykupa-vilyagry-u-cska-2486680/",
+    "at": "2026-12-15T19:36:34.491480+00:00",
+    "status": "quality_threshold",
+    "title": "Источник: у «Интернасьонала» нет средств для обязательного выкупа Вильягры у ЦСКА",
+    "review_reason": "Исправь замечания: complete_sentences. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
    }
   ],
   "deferred": {
-   "80ac00b1ac5ba0e96ba6": "2026-12-15T22:24:20.852876+03:00",
    "f8c5e6c372c49e43d436": "2026-12-15T22:40:27.092071+03:00",
    "a353385fde0557f6d1db": "2026-12-15T22:40:27.092071+03:00",
    "a1098fc14ca698cb29a6": "2026-12-15T22:40:27.092071+03:00",
@@ -130369,7 +130416,11 @@
    "f792ee0b534b2a54feac": "2026-12-15T22:42:27.685930+03:00",
    "39846a2fd0f01ee2ec91": "2026-12-15T22:42:27.685930+03:00",
    "9c69b6514245a9dc7b6b": "2026-12-15T22:42:27.685930+03:00",
-   "ddb9d96dd3653c1039de": "2026-12-15T22:42:27.685930+03:00"
+   "ddb9d96dd3653c1039de": "2026-12-15T22:42:27.685930+03:00",
+   "706385e552aa6dd7d71f": "2026-12-15T22:46:37.425675+03:00",
+   "81ba88f3cd8d5cd71733": "2026-12-15T22:46:37.425675+03:00",
+   "1f41a3b50e75ddf08778": "2026-12-15T22:46:37.425675+03:00",
+   "d7e5a9876318c507c101": "2026-12-15T22:46:37.425675+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
