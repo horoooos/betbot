@@ -4651,25 +4651,25 @@
   "kickoff": "2026-12-15T03:00:00+03:00",
   "state": "pre",
   "completed": false,
-  "status": "reviewed",
+  "status": "done",
   "detail": "Mon, December 14th at 7:00 PM EST",
   "clock": "0.0",
   "period": 0,
   "home": {
+   "color": "008ca8",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
    "id": "30",
    "name": "Charlotte Hornets",
-   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
-   "color": "008ca8",
    "score": "0",
    "record": "6-17",
    "periods": [],
    "ru": "Шарлотт Хорнетс"
   },
   "away": {
+   "color": "d91244",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
    "id": "28",
    "name": "Toronto Raptors",
-   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
-   "color": "d91244",
    "score": "0",
    "record": "10-14",
    "periods": [],
@@ -4756,7 +4756,9 @@
   "btn": 4,
   "close": {
    "BB_ML_A": 0.5497
-  }
+  },
+  "main_hit": false,
+  "bold_hit": null
  },
  "NBA|401910105": {
   "id": "401910105",
@@ -5613,12 +5615,215 @@
   }
  },
  "NHL|401892930": {
-  "status": "waiting_data",
-  "kickoff": "2026-12-15T06:00:00+03:00",
-  "sport": "hockey",
+  "id": "401892930",
   "div": "NHL",
-  "reason": "no_qualified_real_market",
-  "retry_at": 1797301835.282751
+  "sport": "hockey",
+  "kickoff": "2026-12-15T06:00:00+03:00",
+  "state": "pre",
+  "completed": false,
+  "status": "reviewed",
+  "detail": "Mon, December 14th at 10:00 PM EST",
+  "clock": "0:00",
+  "period": 0,
+  "home": {
+   "id": "18",
+   "name": "San Jose Sharks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sj.png",
+   "color": "00788a",
+   "score": "0",
+   "record": "15-18-3",
+   "periods": [],
+   "ru": "Сан-Хосе"
+  },
+  "away": {
+   "id": "22",
+   "name": "Vancouver Canucks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/van.png",
+   "color": "003e7e",
+   "score": "0",
+   "record": "7-26-2",
+   "periods": [],
+   "ru": "Ванкувер"
+  },
+  "odds": {
+   "H": 1.459,
+   "A": 2.8,
+   "line": 6.5,
+   "over": 1.676,
+   "under": 2.24,
+   "spread": -1.5,
+   "sp_h": 2.14,
+   "sp_a": 1.741
+  },
+  "probs": {
+   "HK_ML_H": 0.6574284262341149,
+   "HK_ML_A": 0.3425715737658851,
+   "HK_H": 0.5839936053454692,
+   "HK_D": 0.14122080940124182,
+   "HK_A": 0.274785585253289,
+   "HK_O5.5": 0.7180172797203178,
+   "HK_U5.5": 0.2819827202796822,
+   "HK_O6.5": 0.5720117013639493,
+   "HK_U6.5": 0.4279882986360508,
+   "HK_O7.5": 0.42269402151009816,
+   "HK_U7.5": 0.5773059784899017,
+   "HK_IT1O1.5": 0.916769230579336,
+   "HK_IT1O2.5": 0.7786591694996157,
+   "HK_IT1O3.5": 0.5888246426888178,
+   "HK_IT2O1.5": 0.8059919172761074,
+   "HK_IT2O2.5": 0.5845257783647418,
+   "HK_IT2O3.5": 0.3604578189186266,
+   "HK_H-1.5": 0.43151255383862597,
+   "HK_A+1.5": 0.568487446161374,
+   "HK_A-1.5": 0.16254797364487955,
+   "HK_H+1.5": 0.8374520263551204
+  },
+  "labels": {
+   "HK_ML_H": "П1 (с ОТ и буллитами)",
+   "HK_ML_A": "П2 (с ОТ и буллитами)",
+   "HK_H": "П1 в основное время",
+   "HK_D": "Ничья в основное время",
+   "HK_A": "П2 в основное время",
+   "HK_O5.5": "ТБ 5.5",
+   "HK_U5.5": "ТМ 5.5",
+   "HK_O6.5": "ТБ 6.5",
+   "HK_U6.5": "ТМ 6.5",
+   "HK_O7.5": "ТБ 7.5",
+   "HK_U7.5": "ТМ 7.5",
+   "HK_IT1O1.5": "ИТ1 больше 1.5",
+   "HK_IT1O2.5": "ИТ1 больше 2.5",
+   "HK_IT1O3.5": "ИТ1 больше 3.5",
+   "HK_IT2O1.5": "ИТ2 больше 1.5",
+   "HK_IT2O2.5": "ИТ2 больше 2.5",
+   "HK_IT2O3.5": "ИТ2 больше 3.5",
+   "HK_H-1.5": "Ф1 (−1.5)",
+   "HK_A+1.5": "Ф2 (+1.5)",
+   "HK_A-1.5": "Ф2 (−1.5)",
+   "HK_H+1.5": "Ф1 (+1.5)"
+  },
+  "real": {
+   "HK_ML_H": 1.459,
+   "HK_ML_A": 2.8,
+   "HK_O6.5": 1.676,
+   "HK_U6.5": 2.24
+  },
+  "center": "Ожидаемые голы 4.1 : 3.0",
+  "bar": [
+   0.6574284262341149,
+   0,
+   0.3425715737658851
+  ],
+  "model": {
+   "lh": 4.123548827508394,
+   "la": 3.0352444921946833
+  },
+  "stavka_signal": {
+   "status": "baseline_better",
+   "weight": 0.0,
+   "authors": 10,
+   "group": "hockey",
+   "snapshot": "NHL|401892930",
+   "source": "https://stavka.tv"
+  },
+  "research": {
+   "articles": [
+    {
+     "id": "5b4a108efed83f0db08097a0",
+     "kind": "context",
+     "provider": "vseprosport",
+     "source": "https://www.vseprosport.ru/news/2026/12/13/san-hose-vankuver-prognoz-kf-1-95-i-stavki-na-match-nhl-15-dekabrja-2026-goda",
+     "sport": "hockey",
+     "div": "NHL",
+     "event_id": "401892930",
+     "kickoff": "2026-12-15T03:00:00+00:00",
+     "published_at": "2026-12-13T20:26:16+00:00",
+     "observed_at": "2026-12-14T09:41:49.416767+00:00",
+     "tables": []
+    },
+    {
+     "id": "e5f36813408ef485358e3c2d",
+     "kind": "context",
+     "provider": "metaratings",
+     "source": "https://metaratings.ru/prognozy/hokkey/san-khose-sharks-vankuver-kenaks-prognoz-na-match-nkhl-15-dekabrya-2026-goda/",
+     "sport": "hockey",
+     "div": "NHL",
+     "event_id": "401892930",
+     "kickoff": "2026-12-15T03:00:00+00:00",
+     "published_at": "2026-12-14T16:50:39+00:00",
+     "observed_at": "2026-12-14T17:25:27.610551+00:00",
+     "tables": []
+    }
+   ],
+   "dossier": null
+  },
+  "main": {
+   "key": "HK_ML_H",
+   "label": "П1 (с ОТ и буллитами)",
+   "p": 0.6574,
+   "odds": 1.46,
+   "est": false,
+   "stake": 0.5,
+   "strategy": "external_trial",
+   "selection_mode": "external_fallback",
+   "trial_expires_at": null,
+   "probability_origin": "baseline_model",
+   "model_edge": -0.04015,
+   "source_count": 5,
+   "source_refs": [
+    {
+     "author": "/predictors/stanislav-novikov-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/ice-hockey/15-12-2026-san-jose-sharks-vancouver-canucks",
+     "published_at": "2026-12-13T23:49:00+00:00",
+     "observed_at": "2026-12-14T01:40:27.487318+00:00",
+     "odds": 1.49,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/ilya-kurbatov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/ice-hockey/15-12-2026-san-jose-sharks-vancouver-canucks",
+     "published_at": "2026-12-14T12:10:00+00:00",
+     "observed_at": "2026-12-14T12:29:06.390951+00:00",
+     "odds": 1.45,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/key-loo",
+     "provider": null,
+     "source": "https://stavka.tv/matches/ice-hockey/15-12-2026-san-jose-sharks-vancouver-canucks",
+     "published_at": "2026-12-14T15:40:00+00:00",
+     "observed_at": "2026-12-14T15:53:00.799269+00:00",
+     "odds": 1.47,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/aleksandr-taktasev",
+     "provider": null,
+     "source": "https://stavka.tv/matches/ice-hockey/15-12-2026-san-jose-sharks-vancouver-canucks",
+     "published_at": "2026-12-14T18:59:00+00:00",
+     "observed_at": "2026-12-14T19:03:42.539016+00:00",
+     "odds": 1.45,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/sergey-kudryavtsev",
+     "provider": null,
+     "source": "https://stavka.tv/matches/ice-hockey/15-12-2026-san-jose-sharks-vancouver-canucks",
+     "published_at": "2026-12-14T23:53:00+00:00",
+     "observed_at": "2026-12-15T00:02:09.245209+00:00",
+     "odds": 1.48,
+     "price_kind": "author_recorded"
+    }
+   ]
+  },
+  "bold": {},
+  "open": {
+   "HK_ML_H": 0.6574
+  },
+  "top": false,
+  "msg_id": 12557,
+  "btn": 2
  },
  "NBA|401910114": {
   "status": "waiting_data",
@@ -5626,6 +5831,6 @@
   "sport": "basketball",
   "div": "NBA",
   "reason": "no_qualified_real_market",
-  "retry_at": 1797301835.282751
+  "retry_at": 1797302555.556917
  }
 }
