@@ -1570,7 +1570,7 @@
  "value_day": "2026-12-14",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-14",
- "site_stamp": "1875|12580|2026-12-15 10|6|a565cde0684b8ceb",
+ "site_stamp": "1875|12582|2026-12-15 10|6|f19310da619800c1",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1713,7 +1713,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-15T10:28:41.139028+03:00",
+ "news_next": "2026-12-15T10:35:43.753140+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -1749,7 +1749,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 12580,
+ "dz_last": 12582,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -2090,7 +2090,7 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 12580,
+ "vk_story_last": 12582,
  "vk_story_err": null,
  "push_weekly": "2026-49",
  "vk_story_at": 1797317043.8041961,
@@ -3871,7 +3871,7 @@
   "quote_matches": 682
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-15T10:27:43.035088+03:00",
+  "last_poll": "2026-12-15T10:29:43.753140+03:00",
   "cursor": "830",
   "posts": [
    {
@@ -4784,21 +4784,6 @@
   }
  },
  "forecast_decisions": {
-  "football|D1|401884711": {
-   "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-06T14:20:08.967434+00:00",
-   "kickoff": "2026-12-06T17:30:00+03:00",
-   "sport": "football",
-   "id": "401884711",
-   "home": "Шальке 04",
-   "away": "Боруссия Д",
-   "priced_markets": 5,
-   "market": "П2 и ТБ 1.5",
-   "probability": 0.5002,
-   "odds": 1.86,
-   "edge": -0.06963,
-   "estimated": true
-  },
   "esports|DOTA|1847919": {
    "reason": "no_real_odds",
    "checked_at": "2026-12-06T14:20:11.751330+00:00",
@@ -12327,6 +12312,22 @@
    "odds": 1.41,
    "edge": -0.06982,
    "estimated": true
+  },
+  "football|AUS|401892157": {
+   "reason": "published",
+   "checked_at": "2026-12-15T07:30:12.712133+00:00",
+   "kickoff": "2026-12-15T11:30:00+03:00",
+   "sport": "football",
+   "id": "401892157",
+   "home": "Аделаида Юнайтед",
+   "away": "Брисбен Роар",
+   "market": "X2",
+   "strategy": "external_trial",
+   "source_count": 11,
+   "probability": 0.5849,
+   "odds": 1.61,
+   "edge": -0.05831,
+   "estimated": false
   }
  },
  "source_trial": {
@@ -65249,6 +65250,130 @@
     "settled_at": "2026-12-15T05:42:07.215158+00:00",
     "hit": true,
     "profit_pct": 0.23
+   },
+   "football|AUS|401892157": {
+    "status": "open",
+    "id": "401892157",
+    "sport": "football",
+    "div": "AUS",
+    "kickoff": "2026-12-15T11:30:00+03:00",
+    "published_at": "2026-12-15T07:30:09.179587+00:00",
+    "msg_id": 12581,
+    "tip": {
+     "key": "X2",
+     "label": "X2",
+     "p": 0.5849,
+     "odds": 1.61,
+     "est": false,
+     "stake": 0.5,
+     "strategy": "external_trial",
+     "selection_mode": "external_fallback",
+     "trial_expires_at": null,
+     "probability_origin": "baseline_model",
+     "model_edge": -0.05838,
+     "source_count": 11,
+     "source_refs": [
+      {
+       "author": "/predictors/sergeisergei-sergeisergei",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/15-12-2026-adelaide-united-brisbane-roar",
+       "published_at": "2026-12-14T11:21:00+00:00",
+       "observed_at": "2026-12-14T11:29:05.022401+00:00",
+       "odds": 1.67,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksei-nesterov-7",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/15-12-2026-adelaide-united-brisbane-roar",
+       "published_at": "2026-12-14T22:08:00+00:00",
+       "observed_at": "2026-12-14T22:14:36.281676+00:00",
+       "odds": 1.67,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/its-simple",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/15-12-2026-adelaide-united-brisbane-roar",
+       "published_at": "2026-12-14T22:13:00+00:00",
+       "observed_at": "2026-12-14T22:36:36.018220+00:00",
+       "odds": 1.67,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/ayder-resutov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/15-12-2026-adelaide-united-brisbane-roar",
+       "published_at": "2026-12-14T22:38:00+00:00",
+       "observed_at": "2026-12-14T22:58:41.063673+00:00",
+       "odds": 1.67,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/bender-ostap",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/15-12-2026-adelaide-united-brisbane-roar",
+       "published_at": "2026-12-15T00:20:00+00:00",
+       "observed_at": "2026-12-15T00:22:09.810178+00:00",
+       "odds": 1.67,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/nphne-yzvrl7dr",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/15-12-2026-adelaide-united-brisbane-roar",
+       "published_at": "2026-12-15T01:56:00+00:00",
+       "observed_at": "2026-12-15T02:06:35.225338+00:00",
+       "odds": 1.67,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/samfila",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/15-12-2026-adelaide-united-brisbane-roar",
+       "published_at": "2026-12-15T02:02:00+00:00",
+       "observed_at": "2026-12-15T02:06:35.225338+00:00",
+       "odds": 1.67,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/spartakovskii-dux",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/15-12-2026-adelaide-united-brisbane-roar",
+       "published_at": "2026-12-15T03:43:00+00:00",
+       "observed_at": "2026-12-15T03:52:35.268146+00:00",
+       "odds": 1.62,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/antonio-7",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/15-12-2026-adelaide-united-brisbane-roar",
+       "published_at": "2026-12-15T05:37:00+00:00",
+       "observed_at": "2026-12-15T05:58:07.470301+00:00",
+       "odds": 1.62,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/vladimir-ovic",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/15-12-2026-adelaide-united-brisbane-roar",
+       "published_at": "2026-12-15T06:50:00+00:00",
+       "observed_at": "2026-12-15T07:03:08.283524+00:00",
+       "odds": 1.6,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/denis-oleynik",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/15-12-2026-adelaide-united-brisbane-roar",
+       "published_at": "2026-12-15T06:54:00+00:00",
+       "observed_at": "2026-12-15T07:03:08.283524+00:00",
+       "odds": 1.6,
+       "price_kind": "author_recorded"
+      }
+     ]
+    }
    }
   }
  },
