@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/aleksandr-maksimenko-prokommentiroval-prodlenie-kontrakta-so-spartakom-do-2030-goda-2486472/",
   "chopper-za-yetot-sezon-ya-by-postavil-team-spirit-uverennuyu-semerku"
  ],
- "news_i": 6,
+ "news_i": 2,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1713,7 +1713,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-15T14:47:58.364784+03:00",
+ "news_next": "2026-12-15T14:50:00.078375+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3880,7 +3880,7 @@
   "quote_matches": 683
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-15T14:45:58.364784+03:00",
+  "last_poll": "2026-12-15T14:48:00.078375+03:00",
   "cursor": "833",
   "posts": [
    {
@@ -12331,7 +12331,7 @@
   },
   "tennis|WTA|187596": {
    "reason": "no_real_odds",
-   "checked_at": "2026-12-15T11:38:15.770940+00:00",
+   "checked_at": "2026-12-15T11:48:25.495286+00:00",
    "kickoff": "2026-12-15T15:15:00+03:00",
    "sport": "tennis",
    "id": "187596",
@@ -128672,76 +128672,59 @@
   "usage_day": "2026-12-15",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 60,
+    "requests": 62,
     "tokens": 66677,
-    "rate_limited": 11
+    "rate_limited": 13
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 65,
-    "tokens": 105829,
-    "rate_limited": 2
+    "requests": 77,
+    "tokens": 122747,
+    "rate_limited": 3
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 2,
+    "requests": 3,
     "tokens": 0,
-    "rate_limited": 2
+    "rate_limited": 3
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 2,
-    "tokens": 4668,
+    "requests": 3,
+    "tokens": 7681,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
     "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 2144
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1131
+    "tokens": 1608
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 2365
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 429
+    "tokens": 954
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1998
+    "tokens": 1668
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1804
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 959
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/grishin-igdisamova-nuzhno-ubirat-on-ne-upravlyaet-komandoy-2486121/",
-    "at": "2026-12-14T10:50:08.480940+00:00",
-    "status": "photo_unavailable",
-    "title": "Гришин: «Игдисамова нужно убирать, он не управляет командой»"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/sezon-rpl-2027-28-proydet-s-18-iyulya-2027-goda-po-21-maya-2028-go-2486113/",
-    "at": "2026-12-14T10:50:29.261815+00:00",
-    "status": "photo_unavailable",
-    "title": "Сезон РПЛ-2027/28 пройдет с 18 июля 2027 года по 21 мая 2028-го"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rus_cup/news/pyat-igrokov-zenita-voshli-v-simvolicheskuyu-sbornuyu-gruppovogo-etapa-puti-rpl-fonbet-kubka-rossii-2486100/",
-    "at": "2026-12-14T11:05:40.188610+00:00",
-    "status": "topic_cooldown",
-    "title": "Пять игроков «Зенита» вошли в символическую сборную группового этапа пути РПЛ FONBET Кубка России"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/grishin-igdisamova-nuzhno-ubirat-on-ne-upravlyaet-komandoy-2486121/",
     "at": "2026-12-14T11:11:46.053722+00:00",
@@ -129279,6 +129262,28 @@
     "title": "Станислав Черчесов: «Ни одного официального или неофициального разговора с руководством «Локомотива» не было»",
     "review_reason": "В тексте содержатся неверные факты, не подтверждённые предоставленными источниками: указаны будущие даты (например, работа Черчесова в «Ахмате» с августа 2025 г. по ноябрь 2026 г., отставка Михаила Галактионова в ноябре 2026 г.) и сведения о текущем положении «Локомотива» в сезоне‑2026/27, которые не подтверждаются ни одним из фрагментов evidence. Кроме того, некоторые утверждения (например, «Черч",
     "scores": null
+   },
+   {
+    "id": "mama-molodoy-o-pobede-syna-na-meidzhore-poplakala-minut-sorok-ot-radosti-ot",
+    "at": "2026-12-15T11:48:42.500070+00:00",
+    "status": "no_valid_draft",
+    "title": "Мама molodoy о победе сына на мейджоре: «Поплакала минут сорок от радости, от счастья, ещё ничего не понимая»"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/tanashev-vpervye-vozglavil-reyting-futbolnyh-arbitrov-po-itogam-pervoy-chasti-sezona-2026-27-2486474/",
+    "at": "2026-12-15T11:49:44.957854+00:00",
+    "status": "paragraph_number_mismatch",
+    "title": "Танашев впервые возглавил рейтинг футбольных арбитров по итогам первой части сезона-2026/27",
+    "review_reason": "Неверно выбраны подтверждения чисел для абзацев: [{\"index\": 0, \"numbers\": [\"2026\", \"27\", \"6\", \"624\"]}, {\"index\": 1, \"numbers\": [\"568\", \"588\", \"6\"]}]. Проверь candidate_evidence, выбери фрагменты с этими числами и тем же событием. Сам текст и числа не меняй.",
+    "scores": null
+   },
+   {
+    "id": "vlasti-astany-podarili-molodoy-sertifikat-na-pokupku-lixiang-l9-za-pobedu-na",
+    "at": "2026-12-15T11:49:57.342900+00:00",
+    "status": "editor_rejected",
+    "title": "Власти Астаны подарили molodoy сертификат на покупку LiXiang L9 за победу на мейджоре",
+    "review_reason": "Некоторые утверждения в тексте не подтверждаются предоставленными фрагментами. Например, в абзаце 3 говорится, что «FURIA уступила Natus Vincere со счётом 3:1», тогда как в источнике S1.8 указано, что «В гранд‑финале FURIA Esports победила Natus Vincere со счётом 3:1». Противоречие делает факт непроверенным, поэтому новость не может быть одобрена.",
+    "scores": null
    }
   ],
   "deferred": {
@@ -129299,7 +129304,11 @@
    "0bb743b9e5b9161f08ca": "2026-12-15T15:05:58.364784+03:00",
    "915331b0e6a88bd2ef59": "2026-12-15T15:05:58.364784+03:00",
    "43a0e8368798291f1fe9": "2026-12-15T15:05:58.364784+03:00",
-   "3d7efaf0db4e6ff81664": "2026-12-15T15:05:58.364784+03:00"
+   "3d7efaf0db4e6ff81664": "2026-12-15T15:05:58.364784+03:00",
+   "d67d55185da5b4453357": "2026-12-15T14:58:00.078375+03:00",
+   "863fb322daaea4c68449": "2026-12-15T15:08:00.078375+03:00",
+   "5458559ef39dfcd0b13f": "2026-12-15T15:08:00.078375+03:00",
+   "41cac864283c566a6eee": "2026-12-15T15:08:00.078375+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
