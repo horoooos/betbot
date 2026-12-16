@@ -516,7 +516,7 @@
   "kibersport-smenka-snyalas-s-zhenskogo-turnira-po-fortnite-posle-obvinenii-v-tom",
   "https://www.sport-express.ru/football/rfpl/news/rubin-vykupil-urozova-u-samarkandskogo-dinamo-2486847/"
  ],
- "news_i": 6,
+ "news_i": 2,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1719,7 +1719,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-16T17:24:44.748757+03:00",
+ "news_next": "2026-12-16T17:28:44.435580+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3914,7 +3914,7 @@
   "quote_matches": 698
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-16T17:24:44.665218+03:00",
+  "last_poll": "2026-12-16T17:26:44.435580+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -131271,53 +131271,37 @@
   "usage_day": "2026-12-16",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 133,
+    "requests": 134,
     "tokens": 92528,
-    "rate_limited": 75
+    "rate_limited": 76
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 110,
+    "requests": 111,
     "tokens": 93210,
-    "rate_limited": 52
+    "rate_limited": 53
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 158,
+    "requests": 165,
     "tokens": 0,
-    "rate_limited": 158
+    "rate_limited": 165
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 163,
+    "requests": 170,
     "tokens": 70953,
-    "rate_limited": 140
+    "rate_limited": 147
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 238,
-    "tokens": 397811,
+    "requests": 251,
+    "tokens": 417880,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1519
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 429
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 952
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 429
+    "tokens": 1887
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -131333,31 +131317,54 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1686
+    "tokens": 1008
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1902
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1986
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 946
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1844
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/napadayuschiy-rodiny-onugha-vpervye-priznan-luchshim-igrokom-noyabrya-dekabrya-v-rpl-2486834/",
-    "at": "2026-12-16T08:17:56.784366+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Нападающий «Родины» Онугха признан лучшим игроком ноября-декабря в РПЛ",
-    "error": "AttributeError"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/futbolist-spartaka-poleh-otmetil-bezopasnost-v-chili-2486823/",
-    "at": "2026-12-16T08:27:34.589746+00:00",
-    "status": "editor_rejected",
-    "title": "Футболист «Спартака» Полех отметил безопасность в Чили: «Никаких краж. Но на поле чувствовалась неприязнь»",
-    "review_reason": "Параграф 1 содержит утверждения о «условиях проживания и качестве арены, соответствующих самым высоким требованиям», которые не подтверждены предоставленными фрагментами. В evidence есть лишь упоминание о том, что Полех думал, что Чили более бедная страна (S1.8), но нет конкретных подтверждений высокого уровня условий проживания и арены (например, S1.11 «арена топовая» и S1.10 о отсутствии проблем",
-    "scores": null
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/vinger-spartaka-poleh-igral-s-temperaturoy-38-9-na-turnire-v-chili-ochen-hotel-na-pole-2486817/",
-    "at": "2026-12-16T08:29:15.904209+00:00",
-    "status": "copyeditor_unavailable",
-    "title": "Вингер «Спартака» Полех играл с температурой 38,9 на турнире в Чили: «Очень хотел на поле»"
-   },
    {
     "id": "menedzher-1w-team-o-meidzhore-iz-za-porazheniya-v-matche-za-trete-mesto-mozhet",
     "at": "2026-12-16T08:35:39.281746+00:00",
@@ -131903,13 +131910,30 @@
     "status": "embeddings_unavailable",
     "title": "Соболев признан лучшим игроком «Зенита» в ноябре-декабре",
     "error": "AttributeError"
+   },
+   {
+    "id": "not-me-zamenil-aidar-v-matche-team-spirit-academy-protiv-monaspa-na-cis-battle-5",
+    "at": "2026-12-16T14:28:04.122650+00:00",
+    "status": "no_valid_draft",
+    "title": "Not me заменил Aidar в матче Team Spirit Academy против Monaspa на CIS Battle 5"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/transfermarkt-kislyak-sohranil-pervoe-mesto-v-reytinge-samyh-dorogih-igrokov-rpl-2486943/",
+    "at": "2026-12-16T14:31:53.233758+00:00",
+    "status": "quality_threshold",
+    "title": "Transfermarkt: Кисляк сохранил первое место в рейтинге самых дорогих игроков РПЛ",
+    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
+   },
+   {
+    "id": "ya-nenavizhu-malr1ne-dota-2-atf-dopolnil-opisaniye-kanala-v-telegram",
+    "at": "2026-12-16T14:35:33.626148+00:00",
+    "status": "embeddings_unavailable",
+    "title": "«Я ненавижу Malr1ne Dota 2» — ATF дополнил описание канала в Telegram",
+    "error": "AttributeError"
    }
   ],
   "deferred": {
-   "d369804b3f758177c06a": "2026-12-16T17:23:33.235110+03:00",
-   "c5a0db106134b150c230": "2026-12-16T17:23:33.235110+03:00",
-   "cd600091839f4c6ba23d": "2026-12-16T17:23:33.235110+03:00",
-   "27d3275c27a1293a6ec2": "2026-12-16T17:23:33.235110+03:00",
    "e85645cc955824cee701": "2026-12-16T17:29:47.431309+03:00",
    "22dc65cf763e0112b23e": "2026-12-16T17:29:47.431309+03:00",
    "0d266bcbd90121f43da4": "2026-12-16T17:40:44.609201+03:00",
@@ -131923,7 +131947,12 @@
    "5952ae3e2b5d3b594985": "2026-12-16T17:42:44.748757+03:00",
    "6c89a002e6ac59e7ada4": "2026-12-16T17:32:44.748757+03:00",
    "cff7c158c3ef68b30c32": "2026-12-16T17:42:44.748757+03:00",
-   "11fce4e61a41fa4e2c06": "2026-12-16T17:42:44.748757+03:00"
+   "11fce4e61a41fa4e2c06": "2026-12-16T17:42:44.748757+03:00",
+   "27d3275c27a1293a6ec2": "2026-12-16T17:46:44.435580+03:00",
+   "da1fe3d4835538e3d7fe": "2026-12-16T17:36:44.435580+03:00",
+   "4ee7da153a9a12aab7f3": "2026-12-16T17:46:44.435580+03:00",
+   "300bec3421826c752cc3": "2026-12-16T17:46:44.435580+03:00",
+   "bda45be5b141f6accb8c": "2026-12-16T17:36:44.435580+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
