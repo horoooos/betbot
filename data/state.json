@@ -1711,7 +1711,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-16T11:38:09.117872+03:00",
+ "news_next": "2026-12-16T11:48:39.448213+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3904,7 +3904,7 @@
   "quote_matches": 698
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-16T11:36:09.117872+03:00",
+  "last_poll": "2026-12-16T11:42:39.448213+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -12352,7 +12352,7 @@
   },
   "tennis|WTA|187598": {
    "reason": "insufficient_history_or_odds",
-   "checked_at": "2026-12-16T08:32:14.449596+00:00",
+   "checked_at": "2026-12-16T08:43:04.286196+00:00",
    "kickoff": "2026-12-16T12:00:00+03:00",
    "sport": "tennis",
    "id": "187598",
@@ -130611,28 +130611,28 @@
   "usage_day": "2026-12-16",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 50,
-    "tokens": 35147,
-    "rate_limited": 26
+    "requests": 58,
+    "tokens": 46727,
+    "rate_limited": 29
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 53,
-    "tokens": 71417,
-    "rate_limited": 11
+    "requests": 55,
+    "tokens": 73202,
+    "rate_limited": 12
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 34,
+    "requests": 37,
     "tokens": 0,
-    "rate_limited": 34
+    "rate_limited": 37
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 35,
-    "tokens": 22871,
+    "requests": 41,
+    "tokens": 41308,
     "rate_limited": 27
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 39,
-    "tokens": 68527,
+    "requests": 41,
+    "tokens": 70968,
     "rate_limited": 0
    }
   },
@@ -130651,19 +130651,25 @@
     "provider": "OPENROUTER_KEY",
     "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 200,
-    "tokens": 3161
+    "tokens": 2890
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 200,
+    "tokens": 3542
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1275
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 991
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1986
+    "tokens": 2662
    },
    {
     "provider": "GROQ_KEY",
@@ -130679,36 +130685,22 @@
     "provider": "OPENROUTER_KEY",
     "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 200,
-    "tokens": 2746
+    "tokens": 2822
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 200,
+    "tokens": 3338
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 941
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1598
+    "tokens": 4192
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/stanislav-cherchesov-ni-odnogo-oficialnogo-ili-neoficialnogo-razgovora-s-rukovodstvom-lokomotiva-ne-bylo-2486516/",
-    "at": "2026-12-15T11:42:18.369831+00:00",
-    "status": "editor_rejected",
-    "title": "Станислав Черчесов: «Ни одного официального или неофициального разговора с руководством «Локомотива» не было»",
-    "review_reason": "В тексте содержатся неверные факты, не подтверждённые предоставленными источниками: указаны будущие даты (например, работа Черчесова в «Ахмате» с августа 2025 г. по ноябрь 2026 г., отставка Михаила Галактионова в ноябре 2026 г.) и сведения о текущем положении «Локомотива» в сезоне‑2026/27, которые не подтверждаются ни одним из фрагментов evidence. Кроме того, некоторые утверждения (например, «Черч",
-    "scores": null
-   },
-   {
-    "id": "mama-molodoy-o-pobede-syna-na-meidzhore-poplakala-minut-sorok-ot-radosti-ot",
-    "at": "2026-12-15T11:48:42.500070+00:00",
-    "status": "no_valid_draft",
-    "title": "Мама molodoy о победе сына на мейджоре: «Поплакала минут сорок от радости, от счастья, ещё ничего не понимая»"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/tanashev-vpervye-vozglavil-reyting-futbolnyh-arbitrov-po-itogam-pervoy-chasti-sezona-2026-27-2486474/",
     "at": "2026-12-15T11:49:44.957854+00:00",
@@ -131255,11 +131247,25 @@
     "status": "embeddings_unavailable",
     "title": "Нападающий «Родины» Онугха признан лучшим игроком ноября-декабря в РПЛ",
     "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/tedeev-rasskazal-o-predlozheniyah-ot-klubov-pervoy-ligi-i-iz-za-rubezha-posle-uhoda-iz-akrona-2486840/",
+    "at": "2026-12-16T08:46:19.891866+00:00",
+    "status": "editor_rejected",
+    "title": "Тедеев рассказал о предложениях от клубов Первой лиги и из-за рубежа после ухода из «Акрона»",
+    "review_reason": "Некоторые утверждения новости не подтверждены источником. В частности, факт о том, что Заур Тедеев возглавлял «Акрон» с декабря 2023 года по май 2026 года (S1.8) относится к будущему периоду и не может быть подтверждён текущим материалом. Также утверждение о выходе команды в РПЛ и сохранении места в высшем дивизионе по итогам сезона‑2024/25 (S1.9) относится к будущему сезону и не имеет подтвержден",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/vinger-spartaka-poleh-igral-s-temperaturoy-38-9-na-turnire-v-chili-ochen-hotel-na-pole-2486817/",
+    "at": "2026-12-16T08:51:00.655769+00:00",
+    "status": "editor_rejected",
+    "title": "Вингер «Спартака» Полех играл с температурой 38,9 на турнире в Чили: «Очень хотел на поле»",
+    "review_reason": "В абзаце 2 допущена фактическая ошибка: фраза «Полиграфы постоянно просят врачей» является искажением цитаты S1.22 («Постоянно просил врачей: «Давайте, давайте, с температурой буду играть!»»). Просил врачей сам игрок, а не «полиграфы». Также в абзаце 0 утверждение «Это произошло из-за его желания» является интерпретацией, тогда как в источнике желание играть (S1.21) и болезнь (S1.3) описаны как от",
+    "scores": null
    }
   ],
   "deferred": {
-   "62d36a7692553fa92e50": "2026-12-16T11:36:52.787406+03:00",
-   "790c641aee6001a07a31": "2026-12-16T11:36:52.787406+03:00",
    "dbc00622ff65128d7b50": "2026-12-16T11:44:52.699546+03:00",
    "91c29063089a29256d99": "2026-12-16T11:44:52.699546+03:00",
    "6d859445984b5601bdba": "2026-12-16T11:44:52.699546+03:00",
@@ -131270,7 +131276,6 @@
    "972e7c3053cfc176c117": "2026-12-16T11:46:52.718762+03:00",
    "8ae960503a37d3970fd9": "2026-12-16T11:46:52.718762+03:00",
    "65e6d1b071c64b0a156f": "2026-12-16T11:46:52.718762+03:00",
-   "3af6aa595410e032cfd5": "2026-12-16T11:36:52.718762+03:00",
    "2e991bfbb310e91ca680": "2026-12-16T11:43:42.300930+03:00",
    "45393133b689c34c1a11": "2026-12-16T11:53:42.300930+03:00",
    "0f06b846ef8c9037906d": "2026-12-16T11:53:42.300930+03:00",
@@ -131282,7 +131287,11 @@
    "337e783f5f50833bdfa9": "2026-12-16T11:56:09.117872+03:00",
    "cd600091839f4c6ba23d": "2026-12-16T11:56:09.117872+03:00",
    "6e7e2e6c4d9b8b4bff01": "2026-12-16T11:56:09.117872+03:00",
-   "a607251372983449db46": "2026-12-16T11:46:09.117872+03:00"
+   "a607251372983449db46": "2026-12-16T11:46:09.117872+03:00",
+   "62d36a7692553fa92e50": "2026-12-16T12:02:39.448213+03:00",
+   "8bc2ac3fc3f2403c3532": "2026-12-16T12:02:39.448213+03:00",
+   "1051cdd2836f50e82d8b": "2026-12-16T12:02:39.448213+03:00",
+   "3af6aa595410e032cfd5": "2026-12-16T12:02:39.448213+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
