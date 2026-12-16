@@ -516,7 +516,7 @@
   "kibersport-smenka-snyalas-s-zhenskogo-turnira-po-fortnite-posle-obvinenii-v-tom",
   "https://www.sport-express.ru/football/rfpl/news/rubin-vykupil-urozova-u-samarkandskogo-dinamo-2486847/"
  ],
- "news_i": 5,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1719,7 +1719,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-16T15:56:45.747853+03:00",
+ "news_next": "2026-12-16T16:00:41.332180+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3912,7 +3912,7 @@
   "quote_matches": 698
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-16T15:54:45.747853+03:00",
+  "last_poll": "2026-12-16T15:58:41.332180+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -4720,7 +4720,7 @@
   "sent": {},
   "matches": {
    "187590": "post",
-   "187599": "in",
+   "187599": "post",
    "187598": "post",
    "187597": "post",
    "187596": "post",
@@ -4842,15 +4842,6 @@
    "odds": 1.68,
    "edge": -0.06878,
    "estimated": true
-  },
-  "football|ECU|401921359": {
-   "reason": "insufficient_history_or_odds",
-   "checked_at": "2026-12-06T18:44:36.525599+00:00",
-   "kickoff": "2026-12-06T22:00:00+03:00",
-   "sport": "football",
-   "id": "401921359",
-   "home": "Técnico Universitario",
-   "away": "Orense"
   },
   "football|I1|401874995": {
    "reason": "published",
@@ -12353,7 +12344,7 @@
   },
   "football|RSA|401901986": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-16T12:47:33.192778+00:00",
+   "checked_at": "2026-12-16T12:59:03.512667+00:00",
    "kickoff": "2026-12-16T16:30:00+03:00",
    "sport": "football",
    "id": "401901986",
@@ -12361,10 +12352,19 @@
    "away": "Орландо Пайретс",
    "priced_markets": 7,
    "market": "П2 и ТБ 1.5",
-   "probability": 0.5256,
-   "odds": 1.77,
-   "edge": -0.06969,
+   "probability": 0.5239,
+   "odds": 1.78,
+   "edge": -0.06746,
    "estimated": true
+  },
+  "tennis|WTA|187588": {
+   "reason": "insufficient_history_or_odds",
+   "checked_at": "2026-12-16T12:59:06.619772+00:00",
+   "kickoff": "2026-12-16T17:00:00+03:00",
+   "sport": "tennis",
+   "id": "187588",
+   "home": "Амандине Моннот",
+   "away": "Джессика Понше"
   }
  },
  "source_trial": {
@@ -130791,27 +130791,27 @@
   "usage_day": "2026-12-16",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 115,
+    "requests": 116,
     "tokens": 83921,
-    "rate_limited": 62
+    "rate_limited": 63
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 92,
+    "requests": 93,
     "tokens": 88124,
-    "rate_limited": 39
+    "rate_limited": 40
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 126,
+    "requests": 127,
     "tokens": 0,
-    "rate_limited": 126
+    "rate_limited": 127
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 131,
+    "requests": 132,
     "tokens": 70953,
-    "rate_limited": 108
+    "rate_limited": 109
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 189,
+    "requests": 190,
     "tokens": 314210,
     "rate_limited": 0
    }
@@ -130820,19 +130820,7 @@
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1625
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
     "status": 429
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1058
    },
    {
     "provider": "GROQ_KEY",
@@ -130852,39 +130840,11 @@
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1975
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2293
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1212
+    "status": "unavailable",
+    "error": "ReadTimeout"
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/basketball/nba/news/zaschitnik-yuty-darrin-piterson-propustit-odnu-dve-nedeli-iz-za-rastyazheniya-myshc-pahovoy-oblasti-2486718/",
-    "at": "2026-12-15T22:03:12.500291+00:00",
-    "status": "copyeditor_unavailable",
-    "title": "Питерсон пропустит одну-две недели из-за травмы"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/gavrilov-o-prodlenii-kontrakta-maksimenko-so-spartakom-menya-kak-bolelschika-ego-igra-ne-ochen-ustraivaet-2486631/",
     "at": "2026-12-15T22:07:07.963075+00:00",
@@ -131440,6 +131400,12 @@
     "title": "В «Родине» опровергли информацию об интересе к Жиго",
     "review_reason": "",
     "scores": null
+   },
+   {
+    "id": "sbornaya-kazakhstana-c-baxa-poterpela-dva-porazheniya-podryad-na-iesf-world",
+    "at": "2026-12-16T13:02:29.156766+00:00",
+    "status": "no_valid_draft",
+    "title": "Сборная Казахстана c BAXA потерпела два поражения подряд на IESF World Esports Championship 2026 по Dota 2"
    }
   ],
   "deferred": {
@@ -131449,7 +131415,6 @@
    "cd600091839f4c6ba23d": "2026-12-16T16:02:13.496359+03:00",
    "65e6d1b071c64b0a156f": "2026-12-16T16:02:13.496359+03:00",
    "e85645cc955824cee701": "2026-12-16T16:07:09.897983+03:00",
-   "da1fe3d4835538e3d7fe": "2026-12-16T15:57:09.897983+03:00",
    "0d266bcbd90121f43da4": "2026-12-16T16:07:09.897983+03:00",
    "b23a06bd224258b03f81": "2026-12-16T16:07:09.897983+03:00",
    "cb4f9feb4c8b9d0a3c35": "2026-12-16T16:07:09.897983+03:00",
@@ -131459,7 +131424,13 @@
    "59493d3043354e996ffe": "2026-12-16T16:14:45.747853+03:00",
    "79d4dfa43f55b47dd3bd": "2026-12-16T16:14:45.747853+03:00",
    "777b8bd0c18b82805320": "2026-12-16T16:14:45.747853+03:00",
-   "cff7c158c3ef68b30c32": "2026-12-16T16:14:45.747853+03:00"
+   "cff7c158c3ef68b30c32": "2026-12-16T16:14:45.747853+03:00",
+   "c5a0db106134b150c230": "2026-12-16T16:18:41.332180+03:00",
+   "22dc65cf763e0112b23e": "2026-12-16T16:08:41.332180+03:00",
+   "109c7867a415588fc2f3": "2026-12-16T16:18:41.332180+03:00",
+   "03410ee4e537eec36404": "2026-12-16T16:18:41.332180+03:00",
+   "8df069eb772302e10300": "2026-12-16T16:18:41.332180+03:00",
+   "52cae44557e461f0043a": "2026-12-16T16:18:41.332180+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
