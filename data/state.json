@@ -516,7 +516,7 @@
   "kibersport-smenka-snyalas-s-zhenskogo-turnira-po-fortnite-posle-obvinenii-v-tom",
   "https://www.sport-express.ru/football/rfpl/news/rubin-vykupil-urozova-u-samarkandskogo-dinamo-2486847/"
  ],
- "news_i": 3,
+ "news_i": 6,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1719,7 +1719,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-16T16:04:46.651450+03:00",
+ "news_next": "2026-12-16T16:07:09.680408+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3912,7 +3912,7 @@
   "quote_matches": 698
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-16T16:02:46.651450+03:00",
+  "last_poll": "2026-12-16T16:05:09.680408+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -130791,28 +130791,28 @@
   "usage_day": "2026-12-16",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 117,
+    "requests": 118,
     "tokens": 83921,
-    "rate_limited": 64
+    "rate_limited": 65
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 94,
+    "requests": 95,
     "tokens": 88124,
-    "rate_limited": 41
+    "rate_limited": 42
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 128,
+    "requests": 130,
     "tokens": 0,
-    "rate_limited": 128
+    "rate_limited": 130
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 133,
+    "requests": 135,
     "tokens": 70953,
-    "rate_limited": 110
+    "rate_limited": 112
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 191,
-    "tokens": 315988,
+    "requests": 193,
+    "tokens": 318200,
     "rate_limited": 0
    }
   },
@@ -130841,16 +130841,26 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1778
+    "tokens": 2212
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": "unavailable",
+    "error": "ReadTimeout"
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/hockey/khl/news/zhamnov-pobede-spartaka-nad-dinamo-v-takih-igrah-nuzhny-musornye-goly-chtoby-kto-to-polez-na-vorota-2486699/",
-    "at": "2026-12-15T22:10:08.185829+00:00",
-    "status": "photo_unavailable",
-    "title": "Жамнов — победе «Спартака» над «Динамо»: «В таких играх нужны мусорные голы, чтобы кто-то полез на ворота»"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/gavrilov-o-prodlenii-kontrakta-maksimenko-so-spartakom-menya-kak-bolelschika-ego-igra-ne-ochen-ustraivaet-2486631/",
     "at": "2026-12-15T22:14:54.681751+00:00",
@@ -131406,6 +131416,12 @@
     "at": "2026-12-16T13:04:50.397299+00:00",
     "status": "no_valid_draft",
     "title": "Not me заменил Aidar в матче Team Spirit Academy против Monaspa на CIS Battle 5"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/grishin-dlya-menya-glebov-luchshiy-igrok-rpl-bez-nego-trudno-seychas-predstavit-dinamo-2486865/",
+    "at": "2026-12-16T13:10:09.661753+00:00",
+    "status": "copyeditor_unavailable",
+    "title": "Гришин: «Для меня Глебов — лучший игрок РПЛ, без него трудно сейчас представить «Динамо»"
    }
   ],
   "deferred": {
@@ -131431,7 +131447,13 @@
    "253e49093ee3327ac40f": "2026-12-16T16:22:46.651450+03:00",
    "68ed60384879ee37dc00": "2026-12-16T16:22:46.651450+03:00",
    "37e96ca10a2b955c9c6b": "2026-12-16T16:22:46.651450+03:00",
-   "2ffc1cc97cc1999543bb": "2026-12-16T16:22:46.651450+03:00"
+   "2ffc1cc97cc1999543bb": "2026-12-16T16:22:46.651450+03:00",
+   "9e67a891ec5d193e0756": "2026-12-16T16:25:09.680408+03:00",
+   "5b268b19844be9216ca5": "2026-12-16T16:25:09.680408+03:00",
+   "f06f5764ca775606eeef": "2026-12-16T16:15:09.680408+03:00",
+   "11fce4e61a41fa4e2c06": "2026-12-16T16:25:09.680408+03:00",
+   "d369804b3f758177c06a": "2026-12-16T16:25:09.680408+03:00",
+   "cd600091839f4c6ba23d": "2026-12-16T16:25:09.680408+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
