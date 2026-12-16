@@ -516,7 +516,7 @@
   "kibersport-smenka-snyalas-s-zhenskogo-turnira-po-fortnite-posle-obvinenii-v-tom",
   "https://www.sport-express.ru/football/rfpl/news/rubin-vykupil-urozova-u-samarkandskogo-dinamo-2486847/"
  ],
- "news_i": 6,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1719,7 +1719,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-16T13:46:22.240517+03:00",
+ "news_next": "2026-12-16T13:56:29.246635+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3890,10 +3890,10 @@
    }
   },
   "source": {
-   "last_success": "2026-12-16T10:29:19.878150+00:00",
+   "last_success": "2026-12-16T10:50:29.246635+00:00",
    "parsed": 347,
-   "added": 53,
-   "discovered_matches": 22,
+   "added": 39,
+   "discovered_matches": 16,
    "pages": 17,
    "errors": [],
    "parsed_by_sport": {
@@ -3906,13 +3906,13 @@
    }
   },
   "error": null,
-  "tips": 50905,
+  "tips": 50923,
   "snapshots": 1146,
-  "unmapped_markets": 73980,
+  "unmapped_markets": 74001,
   "quote_matches": 698
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-16T13:44:22.240517+03:00",
+  "last_poll": "2026-12-16T13:50:29.246635+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -12358,7 +12358,7 @@
   },
   "tennis|WTA|187599": {
    "reason": "insufficient_history_or_odds",
-   "checked_at": "2026-12-16T10:40:20.866719+00:00",
+   "checked_at": "2026-12-16T10:51:00.285346+00:00",
    "kickoff": "2026-12-16T14:00:00+03:00",
    "sport": "tennis",
    "id": "187599",
@@ -130784,41 +130784,37 @@
   "usage_day": "2026-12-16",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 89,
+    "requests": 90,
     "tokens": 73694,
-    "rate_limited": 43
+    "rate_limited": 44
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 67,
+    "requests": 68,
     "tokens": 78823,
-    "rate_limited": 20
+    "rate_limited": 21
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 60,
+    "requests": 66,
     "tokens": 0,
-    "rate_limited": 60
+    "rate_limited": 66
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 65,
+    "requests": 71,
     "tokens": 70953,
-    "rate_limited": 42
+    "rate_limited": 48
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 72,
-    "tokens": 124003,
+    "requests": 83,
+    "tokens": 141614,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 429
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 429
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2221
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -130834,13 +130830,13 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1895
+    "tokens": 1388
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 966
+    "tokens": 2231
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -130856,48 +130852,16 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2014
+    "tokens": 2191
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1101
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1859
+    "status": "unavailable",
+    "error": "ReadTimeout"
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/espn-krasnodar-gotovit-novoe-predlozhenie-po-transferu-karraskalya-2486589/",
-    "at": "2026-12-15T15:45:58.821061+00:00",
-    "status": "editor_rejected",
-    "title": "ESPN: «Краснодар» готовит новое предложение по трансферу Карраскаля",
-    "review_reason": "В первом абзаце утверждается, что «Краснодар» готовит новое предложение по трансферу в зимнее трансферное окно, однако ни один из предоставленных фрагментов (S1.0‑S1.8) не подтверждает наличие зимнего окна или планов клуба именно на январь. Отсутствует доказательство этой детали, поэтому новость не может быть одобрена.",
-    "scores": null
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/olasa-o-serii-matchey-bez-pobed-bylo-volnuyusche-no-ya-ne-chital-chto-o-nas-pishut-my-v-gonke-za-chempionstvo-2486565/",
-    "at": "2026-12-15T15:50:14.863989+00:00",
-    "status": "unsupported_name",
-    "title": "Оласа — о серии матчей без побед: «Было волнующе, но я не читал, что о нас пишут. Мы в гонке за чемпионство»",
-    "review_reason": "",
-    "scores": null
-   },
    {
     "id": "mama-molodoy-o-pobede-syna-na-meidzhore-poplakala-minut-sorok-ot-radosti-ot",
     "at": "2026-12-15T15:58:14.159234+00:00",
@@ -131436,12 +131400,25 @@
     "status": "embeddings_unavailable",
     "title": "«Зенит» может выкупить защитника «Спартака» Денисова",
     "error": "AttributeError"
+   },
+   {
+    "id": "sbornaya-kazakhstana-c-baxa-poterpela-dva-porazheniya-podryad-na-iesf-world",
+    "at": "2026-12-16T10:56:42.532354+00:00",
+    "status": "editor_rejected",
+    "title": "Сборная Казахстана c BAXA потерпела два поражения подряд на IESF World Esports Championship 2026 по Dota 2",
+    "review_reason": "В тексте нет утверждения о том, что сборная Казахстана потерпела два поражения подряд. Также нет информации о том, что матч с Венесуэлями был первым.",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/tedeev-rasskazal-o-predlozheniyah-ot-klubov-pervoy-ligi-i-iz-za-rubezha-posle-uhoda-iz-akrona-2486840/",
+    "at": "2026-12-16T11:01:10.136574+00:00",
+    "status": "quality_threshold",
+    "title": "Тедеев рассказал о предложениях от клубов Первой лиги и из-за рубежа после ухода из «Акрона»",
+    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
    }
   ],
   "deferred": {
-   "7afc879e9cca506dbba1": "2026-12-16T13:45:10.794702+03:00",
-   "e9619607d5817a92c574": "2026-12-16T13:45:10.794702+03:00",
-   "6e7e2e6c4d9b8b4bff01": "2026-12-16T13:45:10.794702+03:00",
    "59493d3043354e996ffe": "2026-12-16T13:51:20.266529+03:00",
    "f06f5764ca775606eeef": "2026-12-16T13:51:20.266529+03:00",
    "5952ae3e2b5d3b594985": "2026-12-16T13:51:20.266529+03:00",
@@ -131457,7 +131434,11 @@
    "337e783f5f50833bdfa9": "2026-12-16T14:04:22.240517+03:00",
    "972e7c3053cfc176c117": "2026-12-16T14:04:22.240517+03:00",
    "c5a0db106134b150c230": "2026-12-16T14:04:22.240517+03:00",
-   "cd600091839f4c6ba23d": "2026-12-16T14:04:22.240517+03:00"
+   "cd600091839f4c6ba23d": "2026-12-16T14:04:22.240517+03:00",
+   "22dc65cf763e0112b23e": "2026-12-16T14:10:29.246635+03:00",
+   "7afc879e9cca506dbba1": "2026-12-16T14:10:29.246635+03:00",
+   "e9619607d5817a92c574": "2026-12-16T14:10:29.246635+03:00",
+   "1051cdd2836f50e82d8b": "2026-12-16T14:10:29.246635+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
