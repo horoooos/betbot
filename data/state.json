@@ -516,7 +516,7 @@
   "kibersport-smenka-snyalas-s-zhenskogo-turnira-po-fortnite-posle-obvinenii-v-tom",
   "https://www.sport-express.ru/football/rfpl/news/rubin-vykupil-urozova-u-samarkandskogo-dinamo-2486847/"
  ],
- "news_i": 1,
+ "news_i": 4,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1580,7 +1580,7 @@
  "value_day": "2026-12-16",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-16",
- "site_stamp": "1886|12691|2026-12-16 19|6|8618728d6ae32c04",
+ "site_stamp": "1887|12692|2026-12-16 19|6|229e1bd021ea516a",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1721,7 +1721,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-16T19:26:14.078861+03:00",
+ "news_next": "2026-12-16T19:33:43.829368+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -1759,7 +1759,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 12691,
+ "dz_last": 12692,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -2100,7 +2100,7 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 12691,
+ "vk_story_last": 12692,
  "vk_story_err": null,
  "push_weekly": "2026-49",
  "vk_story_at": 1797382300.6189673,
@@ -3834,15 +3834,15 @@
   "model": {
    "weight": 0.0,
    "status": "baseline_better",
-   "settled_matches": 520,
+   "settled_matches": 521,
    "required_matches": 100,
-   "trained_at": "2026-12-16T11:58:19.571963+00:00",
+   "trained_at": "2026-12-16T16:31:43.829368+00:00",
    "candidate_weight": 0.0,
    "train_matches": 410,
-   "validation_matches": 110,
+   "validation_matches": 111,
    "validation_from": "2026-12-09T00:00:00+00:00",
-   "validation_logloss": 3.030266807448843,
-   "validation_baseline_logloss": 3.030266807448843
+   "validation_logloss": 3.029400575184763,
+   "validation_baseline_logloss": 3.029400575184763
   },
   "sport_models": {
    "hockey": {
@@ -3916,7 +3916,7 @@
   "quote_matches": 701
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-16T19:24:14.078861+03:00",
+  "last_poll": "2026-12-16T19:31:43.829368+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -4798,7 +4798,7 @@
    "401901986": "post",
    "401900851": "post",
    "401900854": "post",
-   "401900853": "in",
+   "401900853": "post",
    "401900847": "in",
    "401900852": "in",
    "401901985": "in",
@@ -4852,21 +4852,6 @@
   }
  },
  "forecast_decisions": {
-  "hockey|NHL|401892871": {
-   "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-06T19:48:43.027998+00:00",
-   "kickoff": "2026-12-06T23:00:00+03:00",
-   "sport": "hockey",
-   "id": "401892871",
-   "home": "Питтсбург",
-   "away": "Сан-Хосе",
-   "priced_markets": 4,
-   "market": "ИТ2 больше 2.5",
-   "probability": 0.6566,
-   "odds": 1.42,
-   "edge": -0.06763,
-   "estimated": true
-  },
   "football|P1|401885380": {
    "reason": "edge_below_minimum",
    "checked_at": "2026-12-06T20:21:14.751734+00:00",
@@ -12375,7 +12360,7 @@
   },
   "football|G1|401896749": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-16T16:15:40.744635+00:00",
+   "checked_at": "2026-12-16T16:32:03.683927+00:00",
    "kickoff": "2026-12-16T20:00:00+03:00",
    "sport": "football",
    "id": "401896749",
@@ -12386,6 +12371,21 @@
    "probability": 0.5238,
    "odds": 1.78,
    "edge": -0.06764,
+   "estimated": true
+  },
+  "tennis|WTA|187610": {
+   "reason": "no_qualified_real_market",
+   "checked_at": "2026-12-16T16:32:09.977812+00:00",
+   "kickoff": "2026-12-16T20:30:00+03:00",
+   "sport": "tennis",
+   "id": "187610",
+   "home": "Лиса Пигато",
+   "away": "Лив Булард",
+   "priced_markets": 2,
+   "market": "Будет 2 сета",
+   "probability": 0.6302,
+   "odds": 1.48,
+   "edge": -0.0673,
    "estimated": true
   }
  },
@@ -131270,28 +131270,28 @@
   "usage_day": "2026-12-16",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 153,
+    "requests": 154,
     "tokens": 102623,
-    "rate_limited": 89
+    "rate_limited": 90
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 129,
+    "requests": 130,
     "tokens": 99379,
-    "rate_limited": 65
+    "rate_limited": 66
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 223,
+    "requests": 227,
     "tokens": 0,
-    "rate_limited": 223
+    "rate_limited": 227
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 228,
+    "requests": 232,
     "tokens": 70953,
-    "rate_limited": 205
+    "rate_limited": 209
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 341,
-    "tokens": 590475,
+    "requests": 347,
+    "tokens": 600384,
     "rate_limited": 0
    }
   },
@@ -131310,25 +131310,32 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2129
+    "tokens": 2039
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1038
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2085
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/grishin-dlya-menya-glebov-luchshiy-igrok-rpl-bez-nego-trudno-seychas-predstavit-dinamo-2486865/",
-    "at": "2026-12-16T11:18:49.099757+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Гришин: «Для меня Глебов — лучший игрок РПЛ, без него трудно сейчас представить «Динамо»",
-    "error": "AttributeError"
-   },
-   {
-    "id": "sbornaya-kazakhstana-c-baxa-poterpela-dva-porazheniya-podryad-na-iesf-world",
-    "at": "2026-12-16T11:23:36.057304+00:00",
-    "status": "editor_rejected",
-    "title": "Сборная Казахстана c BAXA потерпела два поражения подряд на IESF World Esports Championship 2026 по Dota 2",
-    "review_reason": "В абзаце 0 числа 16 не подтверждены.",
-    "scores": null
-   },
    {
     "id": "not-me-zamenil-aidar-v-matche-team-spirit-academy-protiv-monaspa-na-cis-battle-5",
     "at": "2026-12-16T11:24:34.463494+00:00",
@@ -131875,14 +131882,25 @@
     "at": "2026-12-16T16:31:12.913821+00:00",
     "status": "no_valid_draft",
     "title": "«Арсенал» продлил контракт с защитником Тимбером"
+   },
+   {
+    "id": "roblox-stala-kibersportivnoi-distsiplinoi-i-voshla-v-programmu-esports-nations",
+    "at": "2026-12-16T16:35:27.378227+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Roblox стала киберспортивной дисциплиной и вошла в программу Esports Nations Cup 2027",
+    "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/hockey/khl/news/vaysfeld-obyasnil-pochemu-sudi-zaschitali-pobednyy-gol-spartaka-v-derbi-s-dinamo-2486967/",
+    "at": "2026-12-16T16:38:05.890794+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Вайсфельд объяснил, почему судьи засчитали победный гол «Спартака» в дерби с «Динамо»",
+    "error": "AttributeError"
    }
   ],
   "deferred": {
-   "518fcc1b27bdf5c85613": "2026-12-16T19:25:36.312171+03:00",
-   "bcb225119abd13251312": "2026-12-16T19:25:36.312171+03:00",
    "27e77b8d3cf88eb40261": "2026-12-16T19:34:58.884497+03:00",
    "8d4e9912825bf506b01b": "2026-12-16T19:34:58.884497+03:00",
-   "27d3275c27a1293a6ec2": "2026-12-16T19:24:58.884497+03:00",
    "09f79fcd202e6c0bac8f": "2026-12-16T19:34:58.884497+03:00",
    "85facd959d853b3e02b0": "2026-12-16T19:34:58.884497+03:00",
    "79784c30b9e5087d5b11": "2026-12-16T19:34:58.884497+03:00",
@@ -131891,7 +131909,13 @@
    "d369804b3f758177c06a": "2026-12-16T19:44:14.078861+03:00",
    "22dc65cf763e0112b23e": "2026-12-16T19:34:14.078861+03:00",
    "ddcd20ecbde31392a149": "2026-12-16T19:44:14.078861+03:00",
-   "5952ae3e2b5d3b594985": "2026-12-16T19:34:14.078861+03:00"
+   "5952ae3e2b5d3b594985": "2026-12-16T19:34:14.078861+03:00",
+   "27d3275c27a1293a6ec2": "2026-12-16T19:51:43.829368+03:00",
+   "5795cfc6fda6351b197b": "2026-12-16T19:41:43.829368+03:00",
+   "2e9a41f0337549879bdc": "2026-12-16T19:41:43.829368+03:00",
+   "518fcc1b27bdf5c85613": "2026-12-16T19:51:43.829368+03:00",
+   "bcb225119abd13251312": "2026-12-16T19:51:43.829368+03:00",
+   "aad532dae935fa687740": "2026-12-16T19:51:43.829368+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
