@@ -516,7 +516,7 @@
   "kibersport-smenka-snyalas-s-zhenskogo-turnira-po-fortnite-posle-obvinenii-v-tom",
   "https://www.sport-express.ru/football/rfpl/news/rubin-vykupil-urozova-u-samarkandskogo-dinamo-2486847/"
  ],
- "news_i": 6,
+ "news_i": 2,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1719,7 +1719,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-16T16:07:09.680408+03:00",
+ "news_next": "2026-12-16T16:12:24.650791+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3912,7 +3912,7 @@
   "quote_matches": 698
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-16T16:05:09.680408+03:00",
+  "last_poll": "2026-12-16T16:10:24.650791+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -12344,7 +12344,7 @@
   },
   "football|RSA|401901986": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-16T12:59:03.512667+00:00",
+   "checked_at": "2026-12-16T13:10:49.097866+00:00",
    "kickoff": "2026-12-16T16:30:00+03:00",
    "sport": "football",
    "id": "401901986",
@@ -12352,14 +12352,14 @@
    "away": "Орландо Пайретс",
    "priced_markets": 7,
    "market": "П2 и ТБ 1.5",
-   "probability": 0.5239,
-   "odds": 1.78,
-   "edge": -0.06746,
+   "probability": 0.5431,
+   "odds": 1.71,
+   "edge": -0.0713,
    "estimated": true
   },
   "tennis|WTA|187588": {
    "reason": "insufficient_history_or_odds",
-   "checked_at": "2026-12-16T12:59:06.619772+00:00",
+   "checked_at": "2026-12-16T13:10:51.663319+00:00",
    "kickoff": "2026-12-16T17:00:00+03:00",
    "sport": "tennis",
    "id": "187588",
@@ -130791,41 +130791,53 @@
   "usage_day": "2026-12-16",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 118,
-    "tokens": 83921,
-    "rate_limited": 65
+    "requests": 120,
+    "tokens": 85404,
+    "rate_limited": 66
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 95,
-    "tokens": 88124,
-    "rate_limited": 42
+    "requests": 97,
+    "tokens": 89057,
+    "rate_limited": 43
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 130,
+    "requests": 135,
     "tokens": 0,
-    "rate_limited": 130
+    "rate_limited": 135
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 135,
+    "requests": 140,
     "tokens": 70953,
-    "rate_limited": 112
+    "rate_limited": 117
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 193,
-    "tokens": 318200,
+    "requests": 203,
+    "tokens": 336608,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
     "status": 429
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1902
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1049
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -130841,7 +130853,13 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2212
+    "tokens": 1910
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2150
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -130856,31 +130874,17 @@
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
-    "status": "unavailable",
-    "error": "ReadTimeout"
+    "status": 200,
+    "tokens": 1212
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2036
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/gavrilov-o-prodlenii-kontrakta-maksimenko-so-spartakom-menya-kak-bolelschika-ego-igra-ne-ochen-ustraivaet-2486631/",
-    "at": "2026-12-15T22:14:54.681751+00:00",
-    "status": "photo_unavailable",
-    "title": "Гаврилов — о продлении контракта Максименко со «Спартаком»: «Меня как болельщика его игра не очень устраивает»"
-   },
-   {
-    "id": "https://www.sport-express.ru/basketball/nba/news/zaschitnik-yuty-darrin-piterson-propustit-odnu-dve-nedeli-iz-za-rastyazheniya-myshc-pahovoy-oblasti-2486718/",
-    "at": "2026-12-15T22:19:45.126103+00:00",
-    "status": "copyeditor_unavailable",
-    "title": "Питерсон пропустит одну-две недели из-за травмы"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/england/news/napadayuschiy-nikolas-dzhekson-pervym-s-2006-goda-oformil-vyezdnoy-het-trik-za-aston-villu-v-apl-2486724/",
-    "at": "2026-12-15T22:22:44.563558+00:00",
-    "status": "editor_rejected",
-    "title": "Джексон первым с 2006 года оформил выездной хет-трик за «Астон Виллу» в АПЛ",
-    "review_reason": "",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/cybersport/esports/news/panteley-suhanov-na-world-esports-championship-2026-rezultaty-pervogo-dnya-po-efootball-2486687/",
     "at": "2026-12-15T22:26:13.315118+00:00",
@@ -131422,14 +131426,30 @@
     "at": "2026-12-16T13:10:09.661753+00:00",
     "status": "copyeditor_unavailable",
     "title": "Гришин: «Для меня Глебов — лучший игрок РПЛ, без него трудно сейчас представить «Динамо»"
+   },
+   {
+    "id": "sbornaya-kazakhstana-c-baxa-poterpela-dva-porazheniya-podryad-na-iesf-world",
+    "at": "2026-12-16T13:11:12.736338+00:00",
+    "status": "copyeditor_unavailable",
+    "title": "Сборная Казахстана c BAXA потерпела два поражения подряд на IESF World Esports Championship 2026 по Dota 2"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/agent-zhigo-soobschil-chto-ne-vedet-peregovory-o-vozmozhnom-transfere-zaschitnika-v-rodinu-2486910/",
+    "at": "2026-12-16T13:16:08.284171+00:00",
+    "status": "quality_threshold",
+    "title": "Агент Жиго сообщил, что не ведет переговоры о возможном трансфере защитника в «Родину»",
+    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
+   },
+   {
+    "id": "ya-nenavizhu-malr1ne-dota-2-atf-dopolnil-opisaniye-kanala-v-telegram",
+    "at": "2026-12-16T13:20:40.290737+00:00",
+    "status": "embeddings_unavailable",
+    "title": "«Я ненавижу Malr1ne Dota 2» — ATF дополнил описание канала в Telegram",
+    "error": "AttributeError"
    }
   ],
   "deferred": {
-   "e85645cc955824cee701": "2026-12-16T16:07:09.897983+03:00",
-   "0d266bcbd90121f43da4": "2026-12-16T16:07:09.897983+03:00",
-   "b23a06bd224258b03f81": "2026-12-16T16:07:09.897983+03:00",
-   "cb4f9feb4c8b9d0a3c35": "2026-12-16T16:07:09.897983+03:00",
-   "79784c30b9e5087d5b11": "2026-12-16T16:07:09.897983+03:00",
    "ddcd20ecbde31392a149": "2026-12-16T16:14:45.747853+03:00",
    "5952ae3e2b5d3b594985": "2026-12-16T16:14:45.747853+03:00",
    "59493d3043354e996ffe": "2026-12-16T16:14:45.747853+03:00",
@@ -131437,7 +131457,6 @@
    "777b8bd0c18b82805320": "2026-12-16T16:14:45.747853+03:00",
    "cff7c158c3ef68b30c32": "2026-12-16T16:14:45.747853+03:00",
    "c5a0db106134b150c230": "2026-12-16T16:18:41.332180+03:00",
-   "22dc65cf763e0112b23e": "2026-12-16T16:08:41.332180+03:00",
    "109c7867a415588fc2f3": "2026-12-16T16:18:41.332180+03:00",
    "03410ee4e537eec36404": "2026-12-16T16:18:41.332180+03:00",
    "8df069eb772302e10300": "2026-12-16T16:18:41.332180+03:00",
@@ -131453,7 +131472,11 @@
    "f06f5764ca775606eeef": "2026-12-16T16:15:09.680408+03:00",
    "11fce4e61a41fa4e2c06": "2026-12-16T16:25:09.680408+03:00",
    "d369804b3f758177c06a": "2026-12-16T16:25:09.680408+03:00",
-   "cd600091839f4c6ba23d": "2026-12-16T16:25:09.680408+03:00"
+   "cd600091839f4c6ba23d": "2026-12-16T16:25:09.680408+03:00",
+   "27d3275c27a1293a6ec2": "2026-12-16T16:30:24.650791+03:00",
+   "22dc65cf763e0112b23e": "2026-12-16T16:20:24.650791+03:00",
+   "e85645cc955824cee701": "2026-12-16T16:30:24.650791+03:00",
+   "bda45be5b141f6accb8c": "2026-12-16T16:20:24.650791+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
