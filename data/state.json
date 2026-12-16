@@ -509,7 +509,7 @@
   "https://www.sport-express.ru/cybersport/esports/news/panteley-suhanov-na-world-esports-championship-2026-rezultaty-pervogo-dnya-po-efootball-2486687/",
   "https://www.sport-express.ru/football/rfpl/news/napadayuschiy-rodiny-onugha-vpervye-priznan-luchshim-igrokom-noyabrya-dekabrya-v-rpl-2486834/"
  ],
- "news_i": 1,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1712,7 +1712,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-16T12:13:27.002136+03:00",
+ "news_next": "2026-12-16T12:22:24.313148+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3883,10 +3883,10 @@
    }
   },
   "source": {
-   "last_success": "2026-12-16T08:53:11.250197+00:00",
-   "parsed": 350,
-   "added": 69,
-   "discovered_matches": 25,
+   "last_success": "2026-12-16T09:20:24.313148+00:00",
+   "parsed": 349,
+   "added": 59,
+   "discovered_matches": 23,
    "pages": 17,
    "errors": [],
    "parsed_by_sport": {
@@ -3895,17 +3895,17 @@
     "basketball": 50,
     "tennis": 50,
     "csgo": 50,
-    "dota2": 50
+    "dota2": 49
    }
   },
   "error": null,
-  "tips": 50835,
+  "tips": 50846,
   "snapshots": 1146,
-  "unmapped_markets": 73843,
+  "unmapped_markets": 73891,
   "quote_matches": 698
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-16T12:07:27.002136+03:00",
+  "last_poll": "2026-12-16T12:20:24.313148+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -4714,7 +4714,7 @@
   "matches": {
    "187590": "post",
    "187599": "pre",
-   "187598": "pre",
+   "187598": "in",
    "187597": "post",
    "187596": "post",
    "187595": "post",
@@ -130782,13 +130782,13 @@
   "usage_day": "2026-12-16",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 79,
+    "requests": 80,
     "tokens": 68810,
-    "rate_limited": 36
+    "rate_limited": 37
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 58,
-    "tokens": 75104,
+    "requests": 59,
+    "tokens": 76811,
     "rate_limited": 14
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -130814,75 +130814,13 @@
     "status": 429
    },
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 200,
-    "tokens": 3454
-   },
-   {
     "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 3570
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1280
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1910
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 200,
-    "tokens": 2636
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 200,
-    "tokens": 2944
+    "tokens": 1707
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/orenburg-chempion-po-kartochkam-nikogo-v-rpl-ne-nakazyvayut-chasche-2486540/",
-    "at": "2026-12-15T12:42:59.224799+00:00",
-    "status": "published",
-    "title": "«Оренбург» — чемпион по карточкам. Никого в РПЛ не наказывают чаще",
-    "message_id": 12595
-   },
    {
     "id": "mama-molodoy-o-pobede-syna-na-meidzhore-poplakala-minut-sorok-ot-radosti-ot",
     "at": "2026-12-15T13:09:59.400162+00:00",
@@ -131435,39 +131373,30 @@
     "title": "«Зенит» может выкупить защитника «Спартака» Денисова",
     "review_reason": "В абзаце 4 утверждение о том, что наличие отступных позволяет избежать затяжных переговоров и что стороны могут дойти до согласования личных условий, является домыслом, не подтвержденным исходными данными. Исходники сообщают только о возможности воспользоваться опцией выкупа, но не содержат информации о текущем статусе переговоров или их характере.",
     "scores": null
+   },
+   {
+    "id": "menedzher-1w-team-o-meidzhore-iz-za-porazheniya-v-matche-za-trete-mesto-mozhet",
+    "at": "2026-12-16T09:21:12.458869+00:00",
+    "status": "no_valid_draft",
+    "title": "Менеджер 1w Team о мейджоре: «Из-за поражения в матче за третье место может казаться, что результат неудовлетворительный»"
    }
   ],
   "deferred": {
-   "dbc00622ff65128d7b50": "2026-12-16T12:11:11.639592+03:00",
-   "91c29063089a29256d99": "2026-12-16T12:11:11.639592+03:00",
-   "6d859445984b5601bdba": "2026-12-16T12:11:11.639592+03:00",
-   "595a3ee70f42904bd46a": "2026-12-16T12:11:11.639592+03:00",
-   "c4418676b76b9b9533fc": "2026-12-16T12:11:11.639592+03:00",
-   "c5a0db106134b150c230": "2026-12-16T12:15:11.586837+03:00",
-   "337e783f5f50833bdfa9": "2026-12-16T12:17:59.906150+03:00",
-   "972e7c3053cfc176c117": "2026-12-16T12:17:59.906150+03:00",
-   "8ae960503a37d3970fd9": "2026-12-16T12:17:59.906150+03:00",
-   "cd600091839f4c6ba23d": "2026-12-16T12:17:59.906150+03:00",
-   "65e6d1b071c64b0a156f": "2026-12-16T12:17:59.906150+03:00",
-   "75cc760be2a3d81a3367": "2026-12-16T12:07:59.906150+03:00",
-   "59493d3043354e996ffe": "2026-12-16T12:19:59.991498+03:00",
-   "a6f86215bf936144da30": "2026-12-16T12:09:59.991498+03:00",
-   "45393133b689c34c1a11": "2026-12-16T12:19:59.991498+03:00",
-   "0f06b846ef8c9037906d": "2026-12-16T12:19:59.991498+03:00",
-   "5706748ea423fa1b4027": "2026-12-16T12:19:59.991498+03:00",
-   "abec4995b5467a8ceb82": "2026-12-16T12:19:59.991498+03:00",
    "7afc879e9cca506dbba1": "2026-12-16T12:22:06.733947+03:00",
    "e9619607d5817a92c574": "2026-12-16T12:22:06.733947+03:00",
    "6e7e2e6c4d9b8b4bff01": "2026-12-16T12:22:06.733947+03:00",
-   "52080e1737237a798acd": "2026-12-16T12:12:06.733947+03:00",
-   "2e991bfbb310e91ca680": "2026-12-16T12:12:06.733947+03:00",
    "7c7307f2268f56045d8a": "2026-12-16T12:22:06.733947+03:00",
    "62d36a7692553fa92e50": "2026-12-16T12:27:27.002136+03:00",
    "0eb8c6c23c320c228565": "2026-12-16T12:27:27.002136+03:00",
    "6969ef9162b9cac38dae": "2026-12-16T12:27:27.002136+03:00",
    "8bc2ac3fc3f2403c3532": "2026-12-16T12:27:27.002136+03:00",
-   "1051cdd2836f50e82d8b": "2026-12-16T12:17:27.002136+03:00",
-   "69f04a67c2548ae448f3": "2026-12-16T12:27:27.002136+03:00"
+   "69f04a67c2548ae448f3": "2026-12-16T12:27:27.002136+03:00",
+   "2e991bfbb310e91ca680": "2026-12-16T12:30:24.313148+03:00",
+   "45393133b689c34c1a11": "2026-12-16T12:40:24.313148+03:00",
+   "dbc00622ff65128d7b50": "2026-12-16T12:40:24.313148+03:00",
+   "91c29063089a29256d99": "2026-12-16T12:40:24.313148+03:00",
+   "6d859445984b5601bdba": "2026-12-16T12:40:24.313148+03:00",
+   "595a3ee70f42904bd46a": "2026-12-16T12:40:24.313148+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
