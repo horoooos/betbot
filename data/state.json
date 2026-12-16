@@ -516,7 +516,7 @@
   "kibersport-smenka-snyalas-s-zhenskogo-turnira-po-fortnite-posle-obvinenii-v-tom",
   "https://www.sport-express.ru/football/rfpl/news/rubin-vykupil-urozova-u-samarkandskogo-dinamo-2486847/"
  ],
- "news_i": 4,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1580,7 +1580,7 @@
  "value_day": "2026-12-16",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-16",
- "site_stamp": "1887|12692|2026-12-16 19|6|229e1bd021ea516a",
+ "site_stamp": "1887|12692|2026-12-16 19|6|0cc138315ebc91d6",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1721,7 +1721,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-16T19:33:43.829368+03:00",
+ "news_next": "2026-12-16T19:40:44.440493+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3916,7 +3916,7 @@
   "quote_matches": 701
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-16T19:31:43.829368+03:00",
+  "last_poll": "2026-12-16T19:38:44.440493+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -67284,7 +67284,7 @@
     "profit_pct": -0.5
    },
    "football|KSA|401900853": {
-    "status": "open",
+    "status": "settled",
     "id": "401900853",
     "sport": "football",
     "div": "KSA",
@@ -67738,7 +67738,10 @@
        "price_kind": "author_recorded"
       }
      ]
-    }
+    },
+    "settled_at": "2026-12-16T16:38:44.440493+00:00",
+    "hit": true,
+    "profit_pct": 0.675
    }
   }
  },
@@ -131270,53 +131273,36 @@
   "usage_day": "2026-12-16",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 154,
-    "tokens": 102623,
-    "rate_limited": 90
+    "requests": 156,
+    "tokens": 104066,
+    "rate_limited": 91
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 130,
-    "tokens": 99379,
-    "rate_limited": 66
+    "requests": 132,
+    "tokens": 100241,
+    "rate_limited": 67
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 227,
+    "requests": 229,
     "tokens": 0,
-    "rate_limited": 227
+    "rate_limited": 229
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 232,
+    "requests": 234,
     "tokens": 70953,
-    "rate_limited": 209
+    "rate_limited": 211
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 347,
-    "tokens": 600384,
+    "requests": 349,
+    "tokens": 603790,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
     "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2039
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1038
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -131332,23 +131318,26 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2085
+    "tokens": 2107
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1299
    }
   ],
   "checks": [
-   {
-    "id": "not-me-zamenil-aidar-v-matche-team-spirit-academy-protiv-monaspa-na-cis-battle-5",
-    "at": "2026-12-16T11:24:34.463494+00:00",
-    "status": "no_valid_draft",
-    "title": "Not me заменил Aidar в матче Team Spirit Academy против Monaspa на CIS Battle 5"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/grishin-dlya-menya-glebov-luchshiy-igrok-rpl-bez-nego-trudno-seychas-predstavit-dinamo-2486865/",
-    "at": "2026-12-16T11:29:42.462587+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Гришин: «Для меня Глебов — лучший игрок РПЛ, без него трудно сейчас представить «Динамо»",
-    "error": "AttributeError"
-   },
    {
     "id": "ya-nenavizhu-malr1ne-dota-2-atf-dopolnil-opisaniye-kanala-v-telegram",
     "at": "2026-12-16T11:35:00.078942+00:00",
@@ -131896,26 +131885,36 @@
     "status": "embeddings_unavailable",
     "title": "Вайсфельд объяснил, почему судьи засчитали победный гол «Спартака» в дерби с «Динамо»",
     "error": "AttributeError"
+   },
+   {
+    "id": "sbornaya-kazakhstana-c-baxa-poterpela-dva-porazheniya-podryad-na-iesf-world",
+    "at": "2026-12-16T16:40:37.213496+00:00",
+    "status": "copyeditor_unavailable",
+    "title": "Сборная Казахстана c BAXA потерпела два поражения подряд на IESF World Esports Championship 2026 по Dota 2"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/agent-zhigo-soobschil-chto-ne-vedet-peregovory-o-vozmozhnom-transfere-zaschitnika-v-rodinu-2486910/",
+    "at": "2026-12-16T16:42:48.629738+00:00",
+    "status": "copyeditor_unavailable",
+    "title": "Агент Жиго сообщил, что не ведет переговоры о возможном трансфере защитника в «Родину»"
    }
   ],
   "deferred": {
-   "27e77b8d3cf88eb40261": "2026-12-16T19:34:58.884497+03:00",
-   "8d4e9912825bf506b01b": "2026-12-16T19:34:58.884497+03:00",
-   "09f79fcd202e6c0bac8f": "2026-12-16T19:34:58.884497+03:00",
-   "85facd959d853b3e02b0": "2026-12-16T19:34:58.884497+03:00",
-   "79784c30b9e5087d5b11": "2026-12-16T19:34:58.884497+03:00",
-   "e85645cc955824cee701": "2026-12-16T19:34:14.078861+03:00",
    "11fce4e61a41fa4e2c06": "2026-12-16T19:44:14.078861+03:00",
    "d369804b3f758177c06a": "2026-12-16T19:44:14.078861+03:00",
-   "22dc65cf763e0112b23e": "2026-12-16T19:34:14.078861+03:00",
    "ddcd20ecbde31392a149": "2026-12-16T19:44:14.078861+03:00",
-   "5952ae3e2b5d3b594985": "2026-12-16T19:34:14.078861+03:00",
    "27d3275c27a1293a6ec2": "2026-12-16T19:51:43.829368+03:00",
    "5795cfc6fda6351b197b": "2026-12-16T19:41:43.829368+03:00",
    "2e9a41f0337549879bdc": "2026-12-16T19:41:43.829368+03:00",
    "518fcc1b27bdf5c85613": "2026-12-16T19:51:43.829368+03:00",
    "bcb225119abd13251312": "2026-12-16T19:51:43.829368+03:00",
-   "aad532dae935fa687740": "2026-12-16T19:51:43.829368+03:00"
+   "aad532dae935fa687740": "2026-12-16T19:51:43.829368+03:00",
+   "22dc65cf763e0112b23e": "2026-12-16T19:48:44.440493+03:00",
+   "27e77b8d3cf88eb40261": "2026-12-16T19:58:44.440493+03:00",
+   "8d4e9912825bf506b01b": "2026-12-16T19:58:44.440493+03:00",
+   "e85645cc955824cee701": "2026-12-16T19:48:44.440493+03:00",
+   "8f80273f038bc65e9908": "2026-12-16T19:58:44.440493+03:00",
+   "10c94bd4dc95aecbe91c": "2026-12-16T19:58:44.440493+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
