@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/tarasov-o-vozmozhnom-transfere-kislyaka-v-galatasaray-nuzhno-probovat-i-pytatsya-razvivatsya-2486682/",
   "https://www.sport-express.ru/cybersport/esports/news/panteley-suhanov-na-world-esports-championship-2026-rezultaty-pervogo-dnya-po-efootball-2486687/"
  ],
- "news_i": 3,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1711,7 +1711,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-16T11:35:42.300930+03:00",
+ "news_next": "2026-12-16T11:38:09.117872+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3904,7 +3904,7 @@
   "quote_matches": 698
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-16T11:33:42.300930+03:00",
+  "last_poll": "2026-12-16T11:36:09.117872+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -130611,23 +130611,23 @@
   "usage_day": "2026-12-16",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 39,
-    "tokens": 25286,
-    "rate_limited": 22
+    "requests": 50,
+    "tokens": 35147,
+    "rate_limited": 26
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 52,
+    "requests": 53,
     "tokens": 71417,
-    "rate_limited": 10
+    "rate_limited": 11
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 30,
+    "requests": 34,
     "tokens": 0,
-    "rate_limited": 30
+    "rate_limited": 34
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 30,
-    "tokens": 8875,
+    "requests": 35,
+    "tokens": 22871,
     "rate_limited": 27
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
@@ -130640,17 +130640,6 @@
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1593
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 429
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
     "status": 429
    },
    {
@@ -130662,31 +130651,50 @@
     "provider": "OPENROUTER_KEY",
     "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 200,
-    "tokens": 2935
+    "tokens": 3161
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1702
+    "tokens": 991
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1986
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 200,
+    "tokens": 2746
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 941
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1598
    }
   ],
   "checks": [
-   {
-    "id": "vlasti-astany-podarili-molodoy-sertifikat-na-pokupku-lixiang-l9-za-pobedu-na",
-    "at": "2026-12-15T11:04:29.209538+00:00",
-    "status": "quantity_relation_mismatch",
-    "title": "Власти Астаны подарили molodoy сертификат на покупку LiXiang L9 за победу на мейджоре",
-    "review_reason": "",
-    "scores": null
-   },
-   {
-    "id": "chopper-za-yetot-sezon-ya-by-postavil-team-spirit-uverennuyu-semerku",
-    "at": "2026-12-15T11:08:40.396737+00:00",
-    "status": "published",
-    "title": "Chopper: «За этот сезон я бы поставил Team Spirit уверенную семёрку»",
-    "message_id": 12592
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/stanislav-cherchesov-ni-odnogo-oficialnogo-ili-neoficialnogo-razgovora-s-rukovodstvom-lokomotiva-ne-bylo-2486516/",
     "at": "2026-12-15T11:42:18.369831+00:00",
@@ -131232,14 +131240,24 @@
     "status": "embeddings_unavailable",
     "title": "Менеджер 1w Team о мейджоре: «Из-за поражения в матче за третье место может казаться, что результат неудовлетворительный»",
     "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/bushmanov-o-spartake-v-pervoy-chasti-sezona-moglo-byt-luchshe-no-komanda-v-gonke-za-chempionstvom-2486826/",
+    "at": "2026-12-16T08:39:53.647165+00:00",
+    "status": "editor_rejected",
+    "title": "Бушманов о «Спартаке» в первой части сезона: «Могло быть лучше, но команда в гонке за чемпионством»",
+    "review_reason": "В абзаце 1 утверждение «Такая серия лишила команду шансов занять более высокое место» не подтверждено источниками (это интерпретация/вывод, а не факт из текста). В абзаце 3 фраза «если сможет исправить выявленные проблемы» является домыслом, не присутствующим в цитатах или фактах источника.",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/napadayuschiy-rodiny-onugha-vpervye-priznan-luchshim-igrokom-noyabrya-dekabrya-v-rpl-2486834/",
+    "at": "2026-12-16T08:42:26.408621+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Нападающий «Родины» Онугха признан лучшим игроком ноября-декабря в РПЛ",
+    "error": "AttributeError"
    }
   ],
   "deferred": {
-   "59493d3043354e996ffe": "2026-12-16T11:34:30.889193+03:00",
-   "337e783f5f50833bdfa9": "2026-12-16T11:34:30.889193+03:00",
-   "cd600091839f4c6ba23d": "2026-12-16T11:34:30.889193+03:00",
-   "b2820c12d0e6e0224421": "2026-12-16T11:34:30.889193+03:00",
-   "9f60be214590b9f49c3d": "2026-12-16T11:34:30.889193+03:00",
    "62d36a7692553fa92e50": "2026-12-16T11:36:52.787406+03:00",
    "790c641aee6001a07a31": "2026-12-16T11:36:52.787406+03:00",
    "dbc00622ff65128d7b50": "2026-12-16T11:44:52.699546+03:00",
@@ -131258,7 +131276,13 @@
    "0f06b846ef8c9037906d": "2026-12-16T11:53:42.300930+03:00",
    "abec4995b5467a8ceb82": "2026-12-16T11:53:42.300930+03:00",
    "0eb8c6c23c320c228565": "2026-12-16T11:53:42.300930+03:00",
-   "6969ef9162b9cac38dae": "2026-12-16T11:53:42.300930+03:00"
+   "6969ef9162b9cac38dae": "2026-12-16T11:53:42.300930+03:00",
+   "59493d3043354e996ffe": "2026-12-16T11:56:09.117872+03:00",
+   "a6f86215bf936144da30": "2026-12-16T11:56:09.117872+03:00",
+   "337e783f5f50833bdfa9": "2026-12-16T11:56:09.117872+03:00",
+   "cd600091839f4c6ba23d": "2026-12-16T11:56:09.117872+03:00",
+   "6e7e2e6c4d9b8b4bff01": "2026-12-16T11:56:09.117872+03:00",
+   "a607251372983449db46": "2026-12-16T11:46:09.117872+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
