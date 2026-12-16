@@ -516,7 +516,7 @@
   "kibersport-smenka-snyalas-s-zhenskogo-turnira-po-fortnite-posle-obvinenii-v-tom",
   "https://www.sport-express.ru/football/rfpl/news/rubin-vykupil-urozova-u-samarkandskogo-dinamo-2486847/"
  ],
- "news_i": 3,
+ "news_i": 0,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1721,7 +1721,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-16T19:04:43.491368+03:00",
+ "news_next": "2026-12-16T19:07:36.312171+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3916,7 +3916,7 @@
   "quote_matches": 701
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-16T19:02:43.491368+03:00",
+  "last_poll": "2026-12-16T19:05:36.312171+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -131270,28 +131270,28 @@
   "usage_day": "2026-12-16",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 148,
-    "tokens": 99397,
-    "rate_limited": 86
+    "requests": 150,
+    "tokens": 101024,
+    "rate_limited": 87
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 124,
-    "tokens": 97341,
-    "rate_limited": 62
+    "requests": 126,
+    "tokens": 98384,
+    "rate_limited": 63
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 210,
+    "requests": 215,
     "tokens": 0,
-    "rate_limited": 210
+    "rate_limited": 215
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 215,
+    "requests": 220,
     "tokens": 70953,
-    "rate_limited": 192
+    "rate_limited": 197
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 321,
-    "tokens": 555761,
+    "requests": 329,
+    "tokens": 570360,
     "rate_limited": 0
    }
   },
@@ -131310,55 +131310,10 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1869
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 974
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1834
+    "tokens": 2302
    }
   ],
   "checks": [
-   {
-    "id": "ya-nenavizhu-malr1ne-dota-2-atf-dopolnil-opisaniye-kanala-v-telegram",
-    "at": "2026-12-16T10:44:03.721471+00:00",
-    "status": "quality_threshold",
-    "title": "«Я ненавижу Malr1ne Dota 2» — ATF дополнил описание канала в Telegram",
-    "review_reason": "Исправь замечания: complete_sentences. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
-    "scores": null
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/zenit-mozhet-vykupit-zaschitnika-spartaka-denisova-2486846/",
-    "at": "2026-12-16T10:48:26.449441+00:00",
-    "status": "embeddings_unavailable",
-    "title": "«Зенит» может выкупить защитника «Спартака» Денисова",
-    "error": "AttributeError"
-   },
-   {
-    "id": "sbornaya-kazakhstana-c-baxa-poterpela-dva-porazheniya-podryad-na-iesf-world",
-    "at": "2026-12-16T10:56:42.532354+00:00",
-    "status": "editor_rejected",
-    "title": "Сборная Казахстана c BAXA потерпела два поражения подряд на IESF World Esports Championship 2026 по Dota 2",
-    "review_reason": "В тексте нет утверждения о том, что сборная Казахстана потерпела два поражения подряд. Также нет информации о том, что матч с Венесуэлями был первым.",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/tedeev-rasskazal-o-predlozheniyah-ot-klubov-pervoy-ligi-i-iz-za-rubezha-posle-uhoda-iz-akrona-2486840/",
     "at": "2026-12-16T11:01:10.136574+00:00",
@@ -131903,15 +131858,29 @@
     "status": "embeddings_unavailable",
     "title": "«Я ненавижу Malr1ne Dota 2» — ATF дополнил описание канала в Telegram",
     "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/agent-zhigo-soobschil-chto-ne-vedet-peregovory-o-vozmozhnom-transfere-zaschitnika-v-rodinu-2486910/",
+    "at": "2026-12-16T16:07:32.542598+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Агент Жиго сообщил, что не ведет переговоры о возможном трансфере защитника в «Родину»",
+    "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/tennis/wta/news/posol-rossii-v-avstrii-nazval-nedopustimym-davlenie-na-tennisistku-potapovu-2486918/",
+    "at": "2026-12-16T16:12:24.771303+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Посол России в Австрии назвал недопустимым давление на теннисистку Потапову",
+    "error": "AttributeError"
+   },
+   {
+    "id": "sbornaya-kazakhstana-c-baxa-poterpela-dva-porazheniya-podryad-na-iesf-world",
+    "at": "2026-12-16T16:14:21.343582+00:00",
+    "status": "no_valid_draft",
+    "title": "Сборная Казахстана c BAXA потерпела два поражения подряд на IESF World Esports Championship 2026 по Dota 2"
    }
   ],
   "deferred": {
-   "518fcc1b27bdf5c85613": "2026-12-16T19:04:09.635443+03:00",
-   "ddcd20ecbde31392a149": "2026-12-16T19:04:09.635443+03:00",
-   "5952ae3e2b5d3b594985": "2026-12-16T19:04:09.635443+03:00",
-   "7a32d8b2256c8f2151d8": "2026-12-16T19:04:09.635443+03:00",
-   "7298c40d1217502b7f50": "2026-12-16T19:04:09.635443+03:00",
-   "27481e10d302c30e4fd3": "2026-12-16T19:04:09.635443+03:00",
    "11fce4e61a41fa4e2c06": "2026-12-16T19:10:04.253095+03:00",
    "27d3275c27a1293a6ec2": "2026-12-16T19:10:04.253095+03:00",
    "72758df97f326afe8345": "2026-12-16T19:10:04.253095+03:00",
@@ -131920,7 +131889,12 @@
    "0e24404f8e4b44a0b439": "2026-12-16T19:22:43.491368+03:00",
    "0d266bcbd90121f43da4": "2026-12-16T19:22:43.491368+03:00",
    "b23a06bd224258b03f81": "2026-12-16T19:22:43.491368+03:00",
-   "f0370ccb1e60835670d6": "2026-12-16T19:22:43.491368+03:00"
+   "f0370ccb1e60835670d6": "2026-12-16T19:22:43.491368+03:00",
+   "518fcc1b27bdf5c85613": "2026-12-16T19:25:36.312171+03:00",
+   "bcb225119abd13251312": "2026-12-16T19:25:36.312171+03:00",
+   "e85645cc955824cee701": "2026-12-16T19:15:36.312171+03:00",
+   "d369804b3f758177c06a": "2026-12-16T19:15:36.312171+03:00",
+   "22dc65cf763e0112b23e": "2026-12-16T19:15:36.312171+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
