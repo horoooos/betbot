@@ -511,7 +511,7 @@
   "https://www.sport-express.ru/football/rfpl/news/bushmanov-o-spartake-v-pervoy-chasti-sezona-moglo-byt-luchshe-no-komanda-v-gonke-za-chempionstvom-2486826/",
   "https://www.sport-express.ru/football/rfpl/news/matchi-spartaka-doverili-tolko-devyati-sudyam-k-nemu-osoboe-otnoshenie-2486848/"
  ],
- "news_i": 1,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1714,7 +1714,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-16T12:33:22.695624+03:00",
+ "news_next": "2026-12-16T12:39:29.819149+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3907,7 +3907,7 @@
   "quote_matches": 698
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-16T12:35:21.957693+03:00",
+  "last_poll": "2026-12-16T12:37:29.819149+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -130778,23 +130778,23 @@
   "usage_day": "2026-12-16",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 81,
+    "requests": 82,
     "tokens": 70452,
-    "rate_limited": 37
+    "rate_limited": 38
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 59,
+    "requests": 60,
     "tokens": 76811,
-    "rate_limited": 14
+    "rate_limited": 15
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 44,
+    "requests": 45,
     "tokens": 0,
-    "rate_limited": 44
+    "rate_limited": 45
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 49,
-    "tokens": 68519,
+    "requests": 50,
+    "tokens": 70953,
     "rate_limited": 27
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
@@ -130807,19 +130807,26 @@
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 200,
-    "tokens": 1642
+    "tokens": 2434
    }
   ],
   "checks": [
-   {
-    "id": "vlasti-astany-podarili-molodoy-sertifikat-na-pokupku-lixiang-l9-za-pobedu-na",
-    "at": "2026-12-15T13:17:56.374167+00:00",
-    "status": "quantity_relation_mismatch",
-    "title": "Власти Астаны подарили molodoy сертификат на покупку LiXiang L9 за победу на мейджоре",
-    "review_reason": "",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/baltika-mozhet-kupit-zaschitnika-sbornoy-gondurasa-za-100-tysyach-dollarov-2486522/",
     "at": "2026-12-15T13:18:02.232900+00:00",
@@ -131368,6 +131375,12 @@
     "at": "2026-12-16T09:36:00.600907+00:00",
     "status": "no_valid_draft",
     "title": "Менеджер 1w Team о мейджоре: «Из-за поражения в матче за третье место может казаться, что результат неудовлетворительный»"
+   },
+   {
+    "id": "kibersport-smenka-snyalas-s-zhenskogo-turnira-po-fortnite-posle-obvinenii-v-tom",
+    "at": "2026-12-16T09:38:34.958857+00:00",
+    "status": "no_valid_draft",
+    "title": "Киберспортсменка снялась с женского турнира по Fortnite после обвинений в том, что вместо неё играл мужчина"
    }
   ],
   "deferred": {
@@ -131385,7 +131398,13 @@
    "65e6d1b071c64b0a156f": "2026-12-16T12:51:22.695624+03:00",
    "2e991bfbb310e91ca680": "2026-12-16T12:45:21.957693+03:00",
    "6a772a837b5bdd5d5a6d": "2026-12-16T12:55:21.957693+03:00",
-   "03b3e699ce475e75e66f": "2026-12-16T12:55:21.957693+03:00"
+   "03b3e699ce475e75e66f": "2026-12-16T12:55:21.957693+03:00",
+   "75cc760be2a3d81a3367": "2026-12-16T12:47:29.819149+03:00",
+   "62d36a7692553fa92e50": "2026-12-16T12:57:29.819149+03:00",
+   "0f06b846ef8c9037906d": "2026-12-16T12:57:29.819149+03:00",
+   "c4418676b76b9b9533fc": "2026-12-16T12:57:29.819149+03:00",
+   "5706748ea423fa1b4027": "2026-12-16T12:57:29.819149+03:00",
+   "abec4995b5467a8ceb82": "2026-12-16T12:57:29.819149+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
