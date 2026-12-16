@@ -516,7 +516,7 @@
   "kibersport-smenka-snyalas-s-zhenskogo-turnira-po-fortnite-posle-obvinenii-v-tom",
   "https://www.sport-express.ru/football/rfpl/news/rubin-vykupil-urozova-u-samarkandskogo-dinamo-2486847/"
  ],
- "news_i": 0,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1719,7 +1719,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-16T16:43:14.322255+03:00",
+ "news_next": "2026-12-16T16:48:23.407575+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3892,11 +3892,11 @@
    }
   },
   "source": {
-   "last_success": "2026-12-16T13:23:18.608452+00:00",
-   "parsed": 346,
-   "added": 54,
-   "discovered_matches": 24,
-   "pages": 17,
+   "last_success": "2026-12-16T13:46:23.407575+00:00",
+   "parsed": 354,
+   "added": 67,
+   "discovered_matches": 26,
+   "pages": 19,
    "errors": [],
    "parsed_by_sport": {
     "soccer": 50,
@@ -3908,13 +3908,13 @@
    }
   },
   "error": null,
-  "tips": 51041,
+  "tips": 51067,
   "snapshots": 1147,
-  "unmapped_markets": 74215,
+  "unmapped_markets": 74256,
   "quote_matches": 698
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-16T16:41:14.322255+03:00",
+  "last_poll": "2026-12-16T16:46:23.407575+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -4830,21 +4830,6 @@
   }
  },
  "forecast_decisions": {
-  "esports|DOTA|1847923": {
-   "reason": "no_real_odds",
-   "checked_at": "2026-12-06T18:44:51.895004+00:00",
-   "kickoff": "2026-12-06T22:00:00+03:00",
-   "sport": "esports",
-   "id": "1847923",
-   "home": "Team Resilience",
-   "away": "Froglings",
-   "priced_markets": 0,
-   "market": "Победа: Froglings",
-   "probability": 0.5543,
-   "odds": 1.68,
-   "edge": -0.06878,
-   "estimated": true
-  },
   "football|F1|401876383": {
    "reason": "no_qualified_real_market",
    "checked_at": "2026-12-06T19:38:01.544431+00:00",
@@ -12367,6 +12352,21 @@
    "odds": 2.35,
    "edge": -0.05319,
    "estimated": false
+  },
+  "football|KSA|401900847": {
+   "reason": "no_qualified_real_market",
+   "checked_at": "2026-12-16T13:47:02.607282+00:00",
+   "kickoff": "2026-12-16T17:45:00+03:00",
+   "sport": "football",
+   "id": "401900847",
+   "home": "Аш-Шабаб",
+   "away": "Неом",
+   "priced_markets": 6,
+   "market": "Обе забьют — да",
+   "probability": 0.6056,
+   "odds": 1.54,
+   "edge": -0.06738,
+   "estimated": true
   }
  },
  "source_trial": {
@@ -131250,28 +131250,28 @@
   "usage_day": "2026-12-16",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 125,
+    "requests": 126,
     "tokens": 89590,
-    "rate_limited": 69
+    "rate_limited": 70
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 102,
+    "requests": 103,
     "tokens": 91374,
-    "rate_limited": 46
+    "rate_limited": 47
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 142,
+    "requests": 145,
     "tokens": 0,
-    "rate_limited": 142
+    "rate_limited": 145
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 147,
+    "requests": 150,
     "tokens": 70953,
-    "rate_limited": 124
+    "rate_limited": 127
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 211,
-    "tokens": 348922,
+    "requests": 215,
+    "tokens": 359837,
     "rate_limited": 0
    }
   },
@@ -131289,23 +131289,11 @@
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
-    "status": "unavailable",
-    "error": "ReadTimeout"
+    "status": 200,
+    "tokens": 3064
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/futbolist-spartaka-poleh-otmetil-bezopasnost-v-chili-2486823/",
-    "at": "2026-12-16T07:40:07.504633+00:00",
-    "status": "copyeditor_unavailable",
-    "title": "Футболист «Спартака» Полех отметил безопасность в Чили: «Никаких краж. Но на поле чувствовалась неприязнь»"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/bushmanov-o-spartake-v-pervoy-chasti-sezona-moglo-byt-luchshe-no-komanda-v-gonke-za-chempionstvom-2486826/",
-    "at": "2026-12-16T07:52:05.630752+00:00",
-    "status": "copyeditor_unavailable",
-    "title": "Бушманов о «Спартаке» в первой части сезона: «Могло быть лучше, но команда в гонке за чемпионством»"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/futbolist-spartaka-poleh-otmetil-bezopasnost-v-chili-2486823/",
     "at": "2026-12-16T07:52:20.138687+00:00",
@@ -131852,20 +131840,22 @@
     "at": "2026-12-16T13:46:00.294200+00:00",
     "status": "no_valid_draft",
     "title": "Сборная Казахстана c BAXA потерпела два поражения подряд на IESF World Esports Championship 2026 по Dota 2"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/eks-forvard-spartaka-veli-kasumov-vspomnil-dvuh-nyneshnih-trenerov-v-roli-igrokov-2486938/",
+    "at": "2026-12-16T13:50:51.848955+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Касумов вспомнил двух нынешних тренеров в роли игроков: «Черчесов — это строгость и дисциплина. Карпин — нелегкий человек. Холодный, но прямой»",
+    "error": "AttributeError"
+   },
+   {
+    "id": "not-me-zamenil-aidar-v-matche-team-spirit-academy-protiv-monaspa-na-cis-battle-5",
+    "at": "2026-12-16T13:53:57.180258+00:00",
+    "status": "no_valid_draft",
+    "title": "Not me заменил Aidar в матче Team Spirit Academy против Monaspa на CIS Battle 5"
    }
   ],
   "deferred": {
-   "0d266bcbd90121f43da4": "2026-12-16T16:43:18.608452+03:00",
-   "b23a06bd224258b03f81": "2026-12-16T16:43:18.608452+03:00",
-   "cb4f9feb4c8b9d0a3c35": "2026-12-16T16:43:18.608452+03:00",
-   "79784c30b9e5087d5b11": "2026-12-16T16:43:18.608452+03:00",
-   "443051c9a64562b5839b": "2026-12-16T16:43:18.608452+03:00",
-   "253e49093ee3327ac40f": "2026-12-16T16:43:18.608452+03:00",
-   "ddcd20ecbde31392a149": "2026-12-16T16:45:56.937693+03:00",
-   "5952ae3e2b5d3b594985": "2026-12-16T16:45:56.937693+03:00",
-   "59493d3043354e996ffe": "2026-12-16T16:45:56.937693+03:00",
-   "cff7c158c3ef68b30c32": "2026-12-16T16:45:56.937693+03:00",
-   "11fce4e61a41fa4e2c06": "2026-12-16T16:45:56.937693+03:00",
    "67b0ce90cdcbe962a314": "2026-12-16T16:48:22.463773+03:00",
    "68ed60384879ee37dc00": "2026-12-16T16:57:14.537722+03:00",
    "37e96ca10a2b955c9c6b": "2026-12-16T16:57:14.537722+03:00",
@@ -131878,7 +131868,13 @@
    "c5a0db106134b150c230": "2026-12-16T17:01:14.322255+03:00",
    "cd600091839f4c6ba23d": "2026-12-16T17:01:14.322255+03:00",
    "27d3275c27a1293a6ec2": "2026-12-16T17:01:14.322255+03:00",
-   "22dc65cf763e0112b23e": "2026-12-16T16:51:14.322255+03:00"
+   "22dc65cf763e0112b23e": "2026-12-16T16:51:14.322255+03:00",
+   "ddcd20ecbde31392a149": "2026-12-16T17:06:23.407575+03:00",
+   "5952ae3e2b5d3b594985": "2026-12-16T17:06:23.407575+03:00",
+   "59493d3043354e996ffe": "2026-12-16T17:06:23.407575+03:00",
+   "a4b36e06c584594be67a": "2026-12-16T16:56:23.407575+03:00",
+   "da1fe3d4835538e3d7fe": "2026-12-16T16:56:23.407575+03:00",
+   "0d266bcbd90121f43da4": "2026-12-16T17:06:23.407575+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
