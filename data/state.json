@@ -516,7 +516,7 @@
   "kibersport-smenka-snyalas-s-zhenskogo-turnira-po-fortnite-posle-obvinenii-v-tom",
   "https://www.sport-express.ru/football/rfpl/news/rubin-vykupil-urozova-u-samarkandskogo-dinamo-2486847/"
  ],
- "news_i": 0,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1719,7 +1719,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-16T20:18:16.789607+03:00",
+ "news_next": "2026-12-16T20:29:39.231802+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3917,7 +3917,7 @@
   "quote_matches": 701
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-16T20:16:16.789607+03:00",
+  "last_poll": "2026-12-16T20:23:39.231802+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -131470,33 +131470,39 @@
   "usage_day": "2026-12-16",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 162,
+    "requests": 163,
     "tokens": 107217,
-    "rate_limited": 95
+    "rate_limited": 96
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 138,
+    "requests": 139,
     "tokens": 103089,
-    "rate_limited": 71
+    "rate_limited": 72
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 247,
+    "requests": 253,
     "tokens": 0,
-    "rate_limited": 247
+    "rate_limited": 253
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 252,
+    "requests": 258,
     "tokens": 70953,
-    "rate_limited": 229
+    "rate_limited": 235
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 379,
-    "tokens": 661936,
+    "requests": 390,
+    "tokens": 680048,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2461
+   },
+   {
     "provider": "OPENROUTER_KEY",
     "model": "google/gemma-4-31b-it:free",
     "status": 429
@@ -131510,7 +131516,13 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 3270
+    "tokens": 1531
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2434
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -131525,33 +131537,11 @@
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1069
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 4262
+    "status": "unavailable",
+    "error": "ReadTimeout"
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/agent-zhigo-soobschil-chto-ne-vedet-peregovory-o-vozmozhnom-transfere-zaschitnika-v-rodinu-2486910/",
-    "at": "2026-12-16T12:05:26.201607+00:00",
-    "status": "quality_threshold",
-    "title": "Агент Жиго сообщил, что не ведет переговоры о возможном трансфере защитника в «Родину»",
-    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
-    "scores": null
-   },
-   {
-    "id": "ya-nenavizhu-malr1ne-dota-2-atf-dopolnil-opisaniye-kanala-v-telegram",
-    "at": "2026-12-16T12:09:25.997973+00:00",
-    "status": "editor_rejected",
-    "title": "«Я ненавижу Malr1ne Dota 2» — ATF дополнил описание канала в Telegram",
-    "review_reason": "Неверно выбраны подтверждения чисел для абзацев: [2]",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/grishin-dlya-menya-glebov-luchshiy-igrok-rpl-bez-nego-trudno-seychas-predstavit-dinamo-2486865/",
     "at": "2026-12-16T12:15:02.530155+00:00",
@@ -132094,16 +132084,25 @@
     "status": "embeddings_unavailable",
     "title": "«Не удивлюсь, если TI 2027 не будет. Valve не говорила, что он будет» — интервью с NS о Dota 2, стримерах и Twitch",
     "error": "AttributeError"
+   },
+   {
+    "id": "roblox-stala-kibersportivnoi-distsiplinoi-i-voshla-v-programmu-esports-nations",
+    "at": "2026-12-16T17:29:47.734503+00:00",
+    "status": "editor_rejected",
+    "title": "Roblox стала киберспортивной дисциплиной и вошла в программу Esports Nations Cup 2027",
+    "review_reason": "В абзаце 2 указано, что на момент публикации материалов на чемпионате заявлено 15 дисциплин, включая Dota 2, CS2, League of Legends, Valorant и другие. Это число не подтверждено в evidence.",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/hockey/nhl/news/pyat-rossiyan-voshli-v-sostav-sbornoy-mira-na-match-zvezd-po-versii-sayta-nhl-2486994/",
+    "at": "2026-12-16T17:34:05.918547+00:00",
+    "status": "repeated_paragraphs",
+    "title": "Пять россиян вошли в состав сборной мира на Матч звезд по версии сайта НХЛ",
+    "review_reason": "Материал слишком сухой: нужны минимум 3 разных содержательных абзаца и 550 знаков. Используй детали и контекст исходников без выдумок и повторов.",
+    "scores": null
    }
   ],
   "deferred": {
-   "11fce4e61a41fa4e2c06": "2026-12-16T20:23:24.913152+03:00",
-   "d369804b3f758177c06a": "2026-12-16T20:23:24.913152+03:00",
-   "27e77b8d3cf88eb40261": "2026-12-16T20:23:24.913152+03:00",
-   "8d4e9912825bf506b01b": "2026-12-16T20:23:24.913152+03:00",
-   "bcb225119abd13251312": "2026-12-16T20:23:24.913152+03:00",
-   "e85645cc955824cee701": "2026-12-16T20:23:24.913152+03:00",
-   "5795cfc6fda6351b197b": "2026-12-16T20:22:16.331753+03:00",
    "8f80273f038bc65e9908": "2026-12-16T20:32:16.331753+03:00",
    "2e9a41f0337549879bdc": "2026-12-16T20:32:16.331753+03:00",
    "10c94bd4dc95aecbe91c": "2026-12-16T20:32:16.331753+03:00",
@@ -132114,7 +132113,11 @@
    "cc4b6fe96285c96fbebb": "2026-12-16T20:36:16.789607+03:00",
    "c8be2c47b678c4e053b3": "2026-12-16T20:36:16.789607+03:00",
    "27d3275c27a1293a6ec2": "2026-12-16T20:36:16.789607+03:00",
-   "697f78e9c07dc9f4ea85": "2026-12-16T20:26:16.789607+03:00"
+   "697f78e9c07dc9f4ea85": "2026-12-16T20:26:16.789607+03:00",
+   "a0ced009586a1f316a95": "2026-12-16T20:43:39.231802+03:00",
+   "1609e3ddccaa41dfd27f": "2026-12-16T20:43:39.231802+03:00",
+   "5795cfc6fda6351b197b": "2026-12-16T20:43:39.231802+03:00",
+   "c968872454e0205825cc": "2026-12-16T20:43:39.231802+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
