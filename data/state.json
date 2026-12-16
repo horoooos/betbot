@@ -516,7 +516,7 @@
   "kibersport-smenka-snyalas-s-zhenskogo-turnira-po-fortnite-posle-obvinenii-v-tom",
   "https://www.sport-express.ru/football/rfpl/news/rubin-vykupil-urozova-u-samarkandskogo-dinamo-2486847/"
  ],
- "news_i": 6,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1719,7 +1719,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-16T14:06:43.962086+03:00",
+ "news_next": "2026-12-16T14:08:48.234940+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3912,7 +3912,7 @@
   "quote_matches": 698
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-16T14:04:43.962086+03:00",
+  "last_poll": "2026-12-16T14:06:48.234940+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -130783,47 +130783,53 @@
   "usage_day": "2026-12-16",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 92,
+    "requests": 93,
     "tokens": 75143,
-    "rate_limited": 45
+    "rate_limited": 46
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 70,
+    "requests": 71,
     "tokens": 80401,
-    "rate_limited": 22
+    "rate_limited": 23
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 67,
+    "requests": 73,
     "tokens": 0,
-    "rate_limited": 67
+    "rate_limited": 73
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 72,
+    "requests": 78,
     "tokens": 70953,
-    "rate_limited": 49
+    "rate_limited": 55
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 85,
-    "tokens": 144182,
+    "requests": 97,
+    "tokens": 163740,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
     "status": 429
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1578
+    "tokens": 1861
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 429
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 996
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -130839,31 +130845,38 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 876
+    "tokens": 1937
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1692
+    "tokens": 2045
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1048
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1875
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/espn-krasnodar-gotovit-novoe-predlozhenie-po-transferu-karraskalya-2486589/",
-    "at": "2026-12-15T16:35:27.003951+00:00",
-    "status": "published",
-    "title": "ESPN: «Краснодар» готовит новое предложение по трансферу Карраскаля",
-    "message_id": 12611
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/olasa-chempionstvo-s-krasnodarom-odin-iz-schastlivyh-momentov-v-moey-zhizni-2486574/",
-    "at": "2026-12-15T17:09:36.976732+00:00",
-    "status": "editor_rejected",
-    "title": "Оласа: «Чемпионство с «Краснодаром» — один из счастливых моментов в моей жизни»",
-    "review_reason": "В представленных источниках нет подтверждения фактов о конкретном финальном матче сезона против «Динамо», о том, что он был решающим для завоевания чемпионства, о дате, счёте или иных деталях матча. Большинство заявлений в тексте (например, о «самом эмоциональном эпизоде», о «диком желании выйти на поле и победить», о праздновании города) не имеют прямой поддержки в указанных фрагментах. Поэтому с",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/olasa-s-kazhdym-godom-uroven-futbola-v-rpl-rastet-2486570/",
     "at": "2026-12-15T17:18:16.095122+00:00",
@@ -131401,6 +131414,22 @@
     "status": "embeddings_unavailable",
     "title": "Гришин: «Для меня Глебов — лучший игрок РПЛ, без него трудно сейчас представить «Динамо»",
     "error": "AttributeError"
+   },
+   {
+    "id": "ya-nenavizhu-malr1ne-dota-2-atf-dopolnil-opisaniye-kanala-v-telegram",
+    "at": "2026-12-16T11:11:29.592749+00:00",
+    "status": "quality_threshold",
+    "title": "«Я ненавижу Malr1ne Dota 2» — ATF дополнил описание канала в Telegram",
+    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/zenit-mozhet-vykupit-zaschitnika-spartaka-denisova-2486846/",
+    "at": "2026-12-16T11:15:45.351732+00:00",
+    "status": "quality_threshold",
+    "title": "«Зенит» может выкупить защитника «Спартака» Денисова",
+    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
    }
   ],
   "deferred": {
@@ -131419,7 +131448,13 @@
    "f06f5764ca775606eeef": "2026-12-16T14:14:43.962086+03:00",
    "337e783f5f50833bdfa9": "2026-12-16T14:24:43.962086+03:00",
    "972e7c3053cfc176c117": "2026-12-16T14:24:43.962086+03:00",
-   "c5a0db106134b150c230": "2026-12-16T14:24:43.962086+03:00"
+   "c5a0db106134b150c230": "2026-12-16T14:24:43.962086+03:00",
+   "bda45be5b141f6accb8c": "2026-12-16T14:26:48.234940+03:00",
+   "6a772a837b5bdd5d5a6d": "2026-12-16T14:26:48.234940+03:00",
+   "03b3e699ce475e75e66f": "2026-12-16T14:26:48.234940+03:00",
+   "69f04a67c2548ae448f3": "2026-12-16T14:26:48.234940+03:00",
+   "09bda668eeb8be1e8bd6": "2026-12-16T14:26:48.234940+03:00",
+   "dbc00622ff65128d7b50": "2026-12-16T14:26:48.234940+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
