@@ -516,7 +516,7 @@
   "kibersport-smenka-snyalas-s-zhenskogo-turnira-po-fortnite-posle-obvinenii-v-tom",
   "https://www.sport-express.ru/football/rfpl/news/rubin-vykupil-urozova-u-samarkandskogo-dinamo-2486847/"
  ],
- "news_i": 0,
+ "news_i": 4,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1719,7 +1719,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-16T18:15:23.751947+03:00",
+ "news_next": "2026-12-16T18:23:14.812820+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3912,7 +3912,7 @@
   "quote_matches": 700
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-16T18:13:23.751947+03:00",
+  "last_poll": "2026-12-16T18:21:14.812820+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -131266,37 +131266,53 @@
   "usage_day": "2026-12-16",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 142,
-    "tokens": 95431,
-    "rate_limited": 82
+    "requests": 144,
+    "tokens": 97547,
+    "rate_limited": 83
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 118,
-    "tokens": 95024,
-    "rate_limited": 58
+    "requests": 120,
+    "tokens": 96188,
+    "rate_limited": 59
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 187,
+    "requests": 193,
     "tokens": 0,
-    "rate_limited": 187
+    "rate_limited": 193
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 192,
+    "requests": 198,
     "tokens": 70953,
-    "rate_limited": 169
+    "rate_limited": 175
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 285,
-    "tokens": 483184,
+    "requests": 293,
+    "tokens": 501233,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1803
+    "tokens": 2374
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1202
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -131312,36 +131328,10 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 999
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1758
+    "tokens": 2530
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/zenit-mozhet-vykupit-zaschitnika-spartaka-denisova-2486846/",
-    "at": "2026-12-16T09:20:10.394599+00:00",
-    "status": "editor_rejected",
-    "title": "«Зенит» может выкупить защитника «Спартака» Денисова",
-    "review_reason": "В абзаце 4 утверждение о том, что наличие отступных позволяет избежать затяжных переговоров и что стороны могут дойти до согласования личных условий, является домыслом, не подтвержденным исходными данными. Исходники сообщают только о возможности воспользоваться опцией выкупа, но не содержат информации о текущем статусе переговоров или их характере.",
-    "scores": null
-   },
-   {
-    "id": "menedzher-1w-team-o-meidzhore-iz-za-porazheniya-v-matche-za-trete-mesto-mozhet",
-    "at": "2026-12-16T09:21:12.458869+00:00",
-    "status": "no_valid_draft",
-    "title": "Менеджер 1w Team о мейджоре: «Из-за поражения в матче за третье место может казаться, что результат неудовлетворительный»"
-   },
-   {
-    "id": "menedzher-1w-team-o-meidzhore-iz-za-porazheniya-v-matche-za-trete-mesto-mozhet",
-    "at": "2026-12-16T09:36:00.600907+00:00",
-    "status": "no_valid_draft",
-    "title": "Менеджер 1w Team о мейджоре: «Из-за поражения в матче за третье место может казаться, что результат неудовлетворительный»"
-   },
    {
     "id": "kibersport-smenka-snyalas-s-zhenskogo-turnira-po-fortnite-posle-obvinenii-v-tom",
     "at": "2026-12-16T09:38:34.958857+00:00",
@@ -131886,6 +131876,27 @@
     "status": "embeddings_unavailable",
     "title": "Сборная Казахстана c BAXA потерпела два поражения подряд на IESF World Esports Championship 2026 по Dota 2",
     "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/transfermarkt-zenit-sohranil-liderstvo-v-rpl-po-stoimosti-sostava-dinamo-priblizilos-k-cska-2486947/",
+    "at": "2026-12-16T15:26:09.951467+00:00",
+    "status": "unsupported_name",
+    "title": "Transfermarkt: «Зенит» сохранил лидерство в РПЛ по стоимости состава, «Динамо» приблизилось к ЦСКА",
+    "review_reason": "",
+    "scores": null
+   },
+   {
+    "id": "not-me-zamenil-aidar-v-matche-team-spirit-academy-protiv-monaspa-na-cis-battle-5",
+    "at": "2026-12-16T15:27:13.941861+00:00",
+    "status": "no_valid_draft",
+    "title": "Not me заменил Aidar в матче Team Spirit Academy против Monaspa на CIS Battle 5"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/kislyak-i-agkacev-vozglavili-spisok-samyh-podorozhavshih-igrokov-rpl-po-versii-transfermarkt-2486935/",
+    "at": "2026-12-16T15:30:06.588647+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Кисляк и Агкацев возглавили список самых подорожавших игроков РПЛ по версии Transfermarkt",
+    "error": "AttributeError"
    }
   ],
   "deferred": {
@@ -131897,7 +131908,6 @@
    "bcb225119abd13251312": "2026-12-16T18:24:04.754174+03:00",
    "e85645cc955824cee701": "2026-12-16T18:24:04.754174+03:00",
    "d369804b3f758177c06a": "2026-12-16T18:24:04.754174+03:00",
-   "da1fe3d4835538e3d7fe": "2026-12-16T18:14:04.754174+03:00",
    "ddcd20ecbde31392a149": "2026-12-16T18:24:04.754174+03:00",
    "5952ae3e2b5d3b594985": "2026-12-16T18:24:04.754174+03:00",
    "0e24404f8e4b44a0b439": "2026-12-16T18:31:23.717859+03:00",
@@ -131911,7 +131921,13 @@
    "27481e10d302c30e4fd3": "2026-12-16T18:23:23.751947+03:00",
    "11fce4e61a41fa4e2c06": "2026-12-16T18:33:23.751947+03:00",
    "27d3275c27a1293a6ec2": "2026-12-16T18:33:23.751947+03:00",
-   "22dc65cf763e0112b23e": "2026-12-16T18:23:23.751947+03:00"
+   "22dc65cf763e0112b23e": "2026-12-16T18:23:23.751947+03:00",
+   "72758df97f326afe8345": "2026-12-16T18:41:14.812820+03:00",
+   "da1fe3d4835538e3d7fe": "2026-12-16T18:31:14.812820+03:00",
+   "2e9a41f0337549879bdc": "2026-12-16T18:41:14.812820+03:00",
+   "09f79fcd202e6c0bac8f": "2026-12-16T18:41:14.812820+03:00",
+   "253e49093ee3327ac40f": "2026-12-16T18:41:14.812820+03:00",
+   "8590679f573017996195": "2026-12-16T18:31:14.812820+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
