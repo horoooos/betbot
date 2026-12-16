@@ -516,7 +516,7 @@
   "kibersport-smenka-snyalas-s-zhenskogo-turnira-po-fortnite-posle-obvinenii-v-tom",
   "https://www.sport-express.ru/football/rfpl/news/rubin-vykupil-urozova-u-samarkandskogo-dinamo-2486847/"
  ],
- "news_i": 1,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1578,7 +1578,7 @@
  "value_day": "2026-12-16",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-16",
- "site_stamp": "1884|12683|2026-12-16 13|6|3750c493b212cb69",
+ "site_stamp": "1884|12683|2026-12-16 14|6|3750c493b212cb69",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1719,7 +1719,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-16T13:56:29.246635+03:00",
+ "news_next": "2026-12-16T14:04:28.872944+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3726,7 +3726,7 @@
   "external_sources": {
    "providers": {
     "legalbet": {
-     "at": "2026-12-16T10:29:19.878150+00:00",
+     "at": "2026-12-16T11:02:28.872944+00:00",
      "status": "ok",
      "discovered": 2,
      "pages": 2,
@@ -3737,18 +3737,18 @@
      "contexts": 2
     },
     "livesport": {
-     "at": "2026-12-16T10:29:19.878150+00:00",
+     "at": "2026-12-16T11:02:28.872944+00:00",
      "status": "ok",
      "discovered": 6,
      "pages": 6,
      "opinions": 8,
      "mapped": 4,
-     "articles_available": 36,
+     "articles_available": 38,
      "next_offset": 9,
      "contexts": 6
     },
     "metaratings": {
-     "at": "2026-12-16T10:29:19.878150+00:00",
+     "at": "2026-12-16T11:02:28.872944+00:00",
      "status": "ok",
      "discovered": 2,
      "pages": 2,
@@ -3759,7 +3759,7 @@
      "contexts": 2
     },
     "rb": {
-     "at": "2026-12-16T10:29:19.878150+00:00",
+     "at": "2026-12-16T11:02:28.872944+00:00",
      "status": "unavailable",
      "discovered": 0,
      "pages": 0,
@@ -3768,7 +3768,7 @@
      "error": "ValueError"
     },
     "vseprosport": {
-     "at": "2026-12-16T10:29:19.878150+00:00",
+     "at": "2026-12-16T11:02:28.872944+00:00",
      "status": "ok",
      "discovered": 6,
      "pages": 6,
@@ -3912,7 +3912,7 @@
   "quote_matches": 698
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-16T13:50:29.246635+03:00",
+  "last_poll": "2026-12-16T14:02:28.872944+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -4864,22 +4864,6 @@
    "id": "401921359",
    "home": "Técnico Universitario",
    "away": "Orense"
-  },
-  "football|CDB|401913106": {
-   "reason": "published",
-   "checked_at": "2026-12-06T18:34:00.438427+00:00",
-   "kickoff": "2026-12-06T22:00:00+03:00",
-   "sport": "football",
-   "id": "401913106",
-   "home": "Гремио",
-   "away": "Палмейрас",
-   "market": "П2",
-   "strategy": "external_trial",
-   "source_count": 5,
-   "probability": 0.6072,
-   "odds": 1.57,
-   "edge": -0.0467,
-   "estimated": false
   },
   "football|I1|401874995": {
    "reason": "published",
@@ -12358,12 +12342,27 @@
   },
   "tennis|WTA|187599": {
    "reason": "insufficient_history_or_odds",
-   "checked_at": "2026-12-16T10:51:00.285346+00:00",
-   "kickoff": "2026-12-16T14:00:00+03:00",
+   "checked_at": "2026-12-16T11:03:06.693373+00:00",
+   "kickoff": "2026-12-16T14:20:00+03:00",
    "sport": "tennis",
    "id": "187599",
    "home": "Чжан Шуай",
    "away": "Юлия Авдеева"
+  },
+  "tennis|WTA|187594": {
+   "reason": "no_real_odds",
+   "checked_at": "2026-12-16T11:03:10.050980+00:00",
+   "kickoff": "2026-12-16T15:00:00+03:00",
+   "sport": "tennis",
+   "id": "187594",
+   "home": "Сара Соррибес Тормо",
+   "away": "Эльза Жакмо",
+   "priced_markets": 0,
+   "market": "Будет 2 сета",
+   "probability": 0.5165,
+   "odds": 1.8,
+   "edge": -0.0703,
+   "estimated": true
   }
  },
  "source_trial": {
@@ -130784,8 +130783,8 @@
   "usage_day": "2026-12-16",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 90,
-    "tokens": 73694,
+    "requests": 91,
+    "tokens": 75143,
     "rate_limited": 44
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
@@ -130811,64 +130810,13 @@
   },
   "last_ai_events": [
    {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 2221
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1388
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2231
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2191
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": "unavailable",
-    "error": "ReadTimeout"
+    "tokens": 1449
    }
   ],
   "checks": [
-   {
-    "id": "mama-molodoy-o-pobede-syna-na-meidzhore-poplakala-minut-sorok-ot-radosti-ot",
-    "at": "2026-12-15T15:58:14.159234+00:00",
-    "status": "published",
-    "title": "Мама molodoy о победе сына на мейджоре: «Поплакала минут сорок от радости, от счастья, ещё ничего не понимая»",
-    "message_id": 12607
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/olasa-chempionstvo-s-krasnodarom-odin-iz-schastlivyh-momentov-v-moey-zhizni-2486574/",
     "at": "2026-12-15T16:30:56.749159+00:00",
@@ -131416,21 +131364,16 @@
     "title": "Тедеев рассказал о предложениях от клубов Первой лиги и из-за рубежа после ухода из «Акрона»",
     "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
     "scores": null
+   },
+   {
+    "id": "not-me-zamenil-aidar-v-matche-team-spirit-academy-protiv-monaspa-na-cis-battle-5",
+    "at": "2026-12-16T11:04:11.231179+00:00",
+    "status": "no_valid_draft",
+    "title": "Not me заменил Aidar в матче Team Spirit Academy против Monaspa на CIS Battle 5"
    }
   ],
   "deferred": {
-   "59493d3043354e996ffe": "2026-12-16T13:51:20.266529+03:00",
-   "f06f5764ca775606eeef": "2026-12-16T13:51:20.266529+03:00",
-   "5952ae3e2b5d3b594985": "2026-12-16T13:51:20.266529+03:00",
-   "03b3e699ce475e75e66f": "2026-12-16T13:51:20.266529+03:00",
-   "bda45be5b141f6accb8c": "2026-12-16T13:59:56.980458+03:00",
-   "62d36a7692553fa92e50": "2026-12-16T13:59:56.980458+03:00",
-   "0f06b846ef8c9037906d": "2026-12-16T13:59:56.980458+03:00",
-   "c4418676b76b9b9533fc": "2026-12-16T13:59:56.980458+03:00",
-   "5706748ea423fa1b4027": "2026-12-16T13:59:56.980458+03:00",
-   "abec4995b5467a8ceb82": "2026-12-16T13:59:56.980458+03:00",
    "6a772a837b5bdd5d5a6d": "2026-12-16T14:04:22.240517+03:00",
-   "69f04a67c2548ae448f3": "2026-12-16T13:54:22.240517+03:00",
    "337e783f5f50833bdfa9": "2026-12-16T14:04:22.240517+03:00",
    "972e7c3053cfc176c117": "2026-12-16T14:04:22.240517+03:00",
    "c5a0db106134b150c230": "2026-12-16T14:04:22.240517+03:00",
@@ -131438,7 +131381,13 @@
    "22dc65cf763e0112b23e": "2026-12-16T14:10:29.246635+03:00",
    "7afc879e9cca506dbba1": "2026-12-16T14:10:29.246635+03:00",
    "e9619607d5817a92c574": "2026-12-16T14:10:29.246635+03:00",
-   "1051cdd2836f50e82d8b": "2026-12-16T14:10:29.246635+03:00"
+   "1051cdd2836f50e82d8b": "2026-12-16T14:10:29.246635+03:00",
+   "da1fe3d4835538e3d7fe": "2026-12-16T14:12:28.872944+03:00",
+   "b23a06bd224258b03f81": "2026-12-16T14:22:28.872944+03:00",
+   "62d36a7692553fa92e50": "2026-12-16T14:22:28.872944+03:00",
+   "45393133b689c34c1a11": "2026-12-16T14:22:28.872944+03:00",
+   "37e96ca10a2b955c9c6b": "2026-12-16T14:22:28.872944+03:00",
+   "2ffc1cc97cc1999543bb": "2026-12-16T14:22:28.872944+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
