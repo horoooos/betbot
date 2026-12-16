@@ -3,7 +3,7 @@
   "1X2": 0.0,
   "OU25": 0.0
  },
- "learned": "2026-12-16",
+ "learned": "2026-12-17",
  "schedule_day": "2026-12-16",
  "content_slot": "2026-12-16-23",
  "news_seen": [
@@ -519,7 +519,7 @@
   "https://www.sport-express.ru/cybersport/esports/news/stali-izvestny-pobediteli-vo-vseh-nominaciyah-premii-slay-pri-podderzhke-winline-2487044/",
   "https://www.sport-express.ru/cybersport/esports/news/kirill-5opka-baranov-stal-pobeditelem-v-nominacii-luchshiy-minecraft-strimer-premii-slay-pri-podderzhke-winline-2487006/"
  ],
- "news_i": 3,
+ "news_i": 5,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1583,7 +1583,7 @@
  "value_day": "2026-12-16",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-16",
- "site_stamp": "1888|12712|2026-12-16 23|6|7f91e84cdb97b673",
+ "site_stamp": "1888|12712|2026-12-17 00|6|7f91e84cdb97b673",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1594,7 +1594,7 @@
    "NBA|401910118"
   ]
  },
- "value_check": "2026-12-16-7",
+ "value_check": "2026-12-17-0",
  "express_risk": {
   "msg": 12693,
   "legs": [
@@ -1722,7 +1722,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-16T23:57:37.755616+03:00",
+ "news_next": "2026-12-17T00:08:15.108516+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -2067,7 +2067,7 @@
   "https://upload.wikimedia.org/wikipedia/commons/9/9c/Loco_24.07.14_9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
   "https://ss.sport-express.ru/userfiles/materials/225/2253595/1180x665.jpg"
  ],
- "indexnow_day": "2026-12-16",
+ "indexnow_day": "2026-12-17",
  "vk_wall_err": null,
  "shorts_day": "2026-12-16",
  "shorts_err": {
@@ -3706,22 +3706,22 @@
   "message_id": 1343,
   "kind": "новость"
  },
- "learn_attempt_day": "2026-12-16",
+ "learn_attempt_day": "2026-12-17",
  "learn_diagnostics": {
   "objective": "shared_lambda_1X2_OU25",
   "rows": 8000,
-  "train_rows": 6126,
-  "validation_rows": 1874,
-  "validation_from": "2026-10-25",
+  "train_rows": 6221,
+  "validation_rows": 1779,
+  "validation_from": "2026-10-26",
   "history_from": "2026-03-17",
-  "history_until": "2026-12-14",
+  "history_until": "2026-12-16",
   "candidate_weight": 0.0,
   "weight": 0.0,
-  "train_logloss": 0.8388772653678359,
-  "validation_logloss": 0.8228096382529204,
-  "validation_market_logloss": 0.8228096382529204
+  "train_logloss": 0.8383029264275839,
+  "validation_logloss": 0.8245767322471979,
+  "validation_market_logloss": 0.8245767322471979
  },
- "learned_at": "2026-12-16T00:00:23.074911+03:00",
+ "learned_at": "2026-12-17T00:06:15.108516+03:00",
  "learn_version": "shared-lambda-v2",
  "learn_error": null,
  "learn_retry_at": 0,
@@ -3915,7 +3915,7 @@
   "quote_matches": 704
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-16T23:55:37.755616+03:00",
+  "last_poll": "2026-12-17T00:06:15.108516+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -4845,7 +4845,7 @@
    "401938070": "pre"
   },
   "daily": {
-   "day": "2026-12-16"
+   "day": "2026-12-17"
   }
  },
  "forecast_decisions": {
@@ -131933,72 +131933,39 @@
     ]
    }
   ],
-  "usage_day": "2026-12-16",
+  "usage_day": "2026-12-17",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 204,
-    "tokens": 125044,
-    "rate_limited": 126
+    "requests": 2,
+    "tokens": 1610,
+    "rate_limited": 1
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 180,
-    "tokens": 115627,
-    "rate_limited": 102
+    "requests": 2,
+    "tokens": 747,
+    "rate_limited": 1
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 361,
+    "requests": 2,
     "tokens": 0,
-    "rate_limited": 361
+    "rate_limited": 2
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 366,
-    "tokens": 70953,
-    "rate_limited": 343
+    "requests": 2,
+    "tokens": 0,
+    "rate_limited": 2
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 568,
-    "tokens": 995756,
+    "requests": 4,
+    "tokens": 7279,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
     "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2100
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1349
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1865
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -132014,13 +131981,13 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2158
+    "tokens": 1907
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1300
+    "tokens": 1168
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -132036,24 +132003,16 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2026
+    "tokens": 1875
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2329
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/vendel-i-dzhon-dzhon-vozglavili-spisok-samyh-podeshevevshih-igrokov-rpl-po-versii-transfermarkt-2486949/",
-    "at": "2026-12-16T15:18:48.311094+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Вендел и Джон Джон возглавили список самых подешевевших игроков РПЛ по версии Transfermarkt",
-    "error": "AttributeError"
-   },
-   {
-    "id": "sbornaya-kazakhstana-c-baxa-poterpela-dva-porazheniya-podryad-na-iesf-world",
-    "at": "2026-12-16T15:20:56.774656+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Сборная Казахстана c BAXA потерпела два поражения подряд на IESF World Esports Championship 2026 по Dota 2",
-    "error": "AttributeError"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/transfermarkt-zenit-sohranil-liderstvo-v-rpl-po-stoimosti-sostava-dinamo-priblizilos-k-cska-2486947/",
     "at": "2026-12-16T15:26:09.951467+00:00",
@@ -132614,13 +132573,23 @@
     "title": "«Ак Барс» победил «Салават Юлаев» в матче с 11 шайбами",
     "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/foreign/news/pszh-mamelodi-sandaunz-schet-i-rezultat-finala-mezhkontinentalnogo-kubka-fifa-16-dekabrya-2026-2487016/",
+    "at": "2026-12-16T21:09:38.196884+00:00",
+    "status": "copyeditor_unavailable",
+    "title": "«ПСЖ» победил «Мамелоди Сандаунз» и выиграл Межконтинентальный кубок ФИФА"
+   },
+   {
+    "id": "https://www.sport-express.ru/basketball/vtb-league/news/mba-uralmash-schet-i-rezultat-matcha-edinoy-ligi-vtb-16-dekabrya-2026-2487035/",
+    "at": "2026-12-16T21:13:34.279957+00:00",
+    "status": "quality_threshold",
+    "title": "«Уралмаш» победил МБА в матче Единой лиги ВТБ",
+    "review_reason": "Исправь замечания: complete_sentences. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
    }
   ],
   "deferred": {
-   "1cde824e013c83c0102b": "2026-12-17T00:02:55.222895+03:00",
-   "cc4b6fe96285c96fbebb": "2026-12-17T00:02:55.222895+03:00",
-   "6a7ad51e3ae5dbe9719c": "2026-12-17T00:02:55.222895+03:00",
-   "8b3b4fce3dc224a4f9d9": "2026-12-17T00:02:55.222895+03:00",
    "51c09b442f978b3273a4": "2026-12-17T00:09:43.691628+03:00",
    "9caeebb9fa73a9cfa887": "2026-12-17T00:09:43.691628+03:00",
    "bace842688b3d8845b40": "2026-12-17T00:09:43.691628+03:00",
@@ -132630,9 +132599,14 @@
    "45b7246fc79b98ab2146": "2026-12-17T00:15:37.755616+03:00",
    "a0ced009586a1f316a95": "2026-12-17T00:15:37.755616+03:00",
    "c8be2c47b678c4e053b3": "2026-12-17T00:15:37.755616+03:00",
-   "5368cde9cd4f389d9fb4": "2026-12-17T00:05:37.755616+03:00",
    "379f4a7b191d1d671b4e": "2026-12-17T00:15:37.755616+03:00",
-   "da20ef98923869d09aa2": "2026-12-17T00:15:37.755616+03:00"
+   "da20ef98923869d09aa2": "2026-12-17T00:15:37.755616+03:00",
+   "233700a4186cc289ce06": "2026-12-17T00:26:15.108516+03:00",
+   "6c55996285e1df44edec": "2026-12-17T00:26:15.108516+03:00",
+   "b120e1e8622a3475fa89": "2026-12-17T00:26:15.108516+03:00",
+   "d01d5750caa55ffab0ce": "2026-12-17T00:16:15.108516+03:00",
+   "a56ad423d9fcd3a7ceeb": "2026-12-17T00:26:15.108516+03:00",
+   "f3916d5cc4df113e6f61": "2026-12-17T00:26:15.108516+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
