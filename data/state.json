@@ -517,7 +517,7 @@
   "https://www.sport-express.ru/football/rfpl/news/rubin-vykupil-urozova-u-samarkandskogo-dinamo-2486847/",
   "strogo-stal-luchshim-strimerom-po-cs2-na-premii-slay-2026"
  ],
- "news_i": 0,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1720,7 +1720,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-16T21:40:19.817256+03:00",
+ "news_next": "2026-12-16T21:43:43.322551+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3727,7 +3727,7 @@
   "external_sources": {
    "providers": {
     "legalbet": {
-     "at": "2026-12-16T18:08:25.486252+00:00",
+     "at": "2026-12-16T18:41:43.322551+00:00",
      "status": "ok",
      "discovered": 4,
      "pages": 4,
@@ -3738,29 +3738,29 @@
      "contexts": 4
     },
     "livesport": {
-     "at": "2026-12-16T18:08:25.486252+00:00",
+     "at": "2026-12-16T18:41:43.322551+00:00",
      "status": "ok",
-     "discovered": 17,
+     "discovered": 18,
      "pages": 6,
-     "opinions": 6,
-     "mapped": 3,
+     "opinions": 2,
+     "mapped": 1,
      "articles_available": 43,
-     "next_offset": 21,
+     "next_offset": 9,
      "contexts": 6
     },
     "metaratings": {
-     "at": "2026-12-16T18:08:25.486252+00:00",
+     "at": "2026-12-16T18:41:43.322551+00:00",
      "status": "ok",
-     "discovered": 8,
+     "discovered": 9,
      "pages": 6,
      "opinions": 24,
      "mapped": 4,
      "articles_available": 36,
-     "next_offset": 13,
+     "next_offset": 10,
      "contexts": 6
     },
     "rb": {
-     "at": "2026-12-16T18:08:25.486252+00:00",
+     "at": "2026-12-16T18:41:43.322551+00:00",
      "status": "ok",
      "discovered": 1,
      "pages": 1,
@@ -3771,7 +3771,7 @@
      "contexts": 1
     },
     "vseprosport": {
-     "at": "2026-12-16T18:08:25.486252+00:00",
+     "at": "2026-12-16T18:41:43.322551+00:00",
      "status": "ok",
      "discovered": 6,
      "pages": 5,
@@ -3785,7 +3785,7 @@
    },
    "opinions": 289,
    "snapshots": 0,
-   "contexts": 920,
+   "contexts": 921,
    "model": {
     "weight": 0.0,
     "status": "collecting",
@@ -3916,7 +3916,7 @@
   "quote_matches": 701
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-16T21:38:19.817256+03:00",
+  "last_poll": "2026-12-16T21:41:43.322551+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -131935,47 +131935,53 @@
   "usage_day": "2026-12-16",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 177,
+    "requests": 178,
     "tokens": 113788,
-    "rate_limited": 106
+    "rate_limited": 107
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 153,
+    "requests": 154,
     "tokens": 108291,
-    "rate_limited": 82
+    "rate_limited": 83
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 282,
+    "requests": 288,
     "tokens": 0,
-    "rate_limited": 282
+    "rate_limited": 288
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 287,
+    "requests": 293,
     "tokens": 70953,
-    "rate_limited": 264
+    "rate_limited": 270
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 439,
-    "tokens": 767977,
+    "requests": 449,
+    "tokens": 786229,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
     "status": 429
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1894
+    "tokens": 2087
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 429
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1133
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -131991,28 +131997,54 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1173
+    "tokens": 2088
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2125
+    "tokens": 2121
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2034
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1056
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1967
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/grishin-dlya-menya-glebov-luchshiy-igrok-rpl-bez-nego-trudno-seychas-predstavit-dinamo-2486865/",
-    "at": "2026-12-16T13:10:09.661753+00:00",
-    "status": "copyeditor_unavailable",
-    "title": "Гришин: «Для меня Глебов — лучший игрок РПЛ, без него трудно сейчас представить «Динамо»"
-   },
-   {
-    "id": "sbornaya-kazakhstana-c-baxa-poterpela-dva-porazheniya-podryad-na-iesf-world",
-    "at": "2026-12-16T13:11:12.736338+00:00",
-    "status": "copyeditor_unavailable",
-    "title": "Сборная Казахстана c BAXA потерпела два поражения подряд на IESF World Esports Championship 2026 по Dota 2"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/agent-zhigo-soobschil-chto-ne-vedet-peregovory-o-vozmozhnom-transfere-zaschitnika-v-rodinu-2486910/",
     "at": "2026-12-16T13:16:08.284171+00:00",
@@ -132562,16 +132594,25 @@
     "status": "embeddings_unavailable",
     "title": "Михайлов — об Овечкине: «Знаю, что в этом сезоне он побьет рекорд Гретцки»",
     "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-berdyev-ne-vozglavit-lokomotiv-iz-za-raznoglasiy-po-usloviyam-kontrakta-2487010/",
+    "at": "2026-12-16T18:45:43.806442+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Источник: Бердыев не возглавит «Локомотив» из-за разногласий по условиям контракта",
+    "error": "AttributeError"
+   },
+   {
+    "id": "ramzes666-o-porazhenii-v-nominatsii-luchshii-dota-strimer-na-slay-2026-pobrili",
+    "at": "2026-12-16T18:50:59.281886+00:00",
+    "status": "editor_rejected",
+    "title": "RAMZES666 о поражении в номинации «лучший Dota-стример» на SLAY 2026: «Побрили, как всегда. Главный лох года, походу»",
+    "review_reason": "В абзаце 1 числа 2,5 не подтверждены фрагментами",
+    "scores": null
    }
   ],
   "deferred": {
-   "cc4b6fe96285c96fbebb": "2026-12-16T21:41:18.630013+03:00",
-   "8b3b4fce3dc224a4f9d9": "2026-12-16T21:41:18.630013+03:00",
-   "233700a4186cc289ce06": "2026-12-16T21:41:18.630013+03:00",
-   "6c55996285e1df44edec": "2026-12-16T21:41:18.630013+03:00",
    "1609e3ddccaa41dfd27f": "2026-12-16T21:50:57.397486+03:00",
-   "5795cfc6fda6351b197b": "2026-12-16T21:40:57.397486+03:00",
-   "8f80273f038bc65e9908": "2026-12-16T21:40:57.397486+03:00",
    "b120e1e8622a3475fa89": "2026-12-16T21:50:57.397486+03:00",
    "d01d5750caa55ffab0ce": "2026-12-16T21:50:57.397486+03:00",
    "6ae9dc9806f1e54428af": "2026-12-16T21:50:57.397486+03:00",
@@ -132580,7 +132621,13 @@
    "45b7246fc79b98ab2146": "2026-12-16T21:58:19.817256+03:00",
    "7ee48bba2742982dcc99": "2026-12-16T21:58:19.817256+03:00",
    "a0ced009586a1f316a95": "2026-12-16T21:58:19.817256+03:00",
-   "c8be2c47b678c4e053b3": "2026-12-16T21:58:19.817256+03:00"
+   "c8be2c47b678c4e053b3": "2026-12-16T21:58:19.817256+03:00",
+   "233700a4186cc289ce06": "2026-12-16T22:01:43.322551+03:00",
+   "6c55996285e1df44edec": "2026-12-16T22:01:43.322551+03:00",
+   "8d59a17b81429490a118": "2026-12-16T21:51:43.322551+03:00",
+   "bace842688b3d8845b40": "2026-12-16T22:01:43.322551+03:00",
+   "e384c7f6a77e545424a7": "2026-12-16T22:01:43.322551+03:00",
+   "8f80273f038bc65e9908": "2026-12-16T22:01:43.322551+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
