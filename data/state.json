@@ -516,7 +516,7 @@
   "kibersport-smenka-snyalas-s-zhenskogo-turnira-po-fortnite-posle-obvinenii-v-tom",
   "https://www.sport-express.ru/football/rfpl/news/rubin-vykupil-urozova-u-samarkandskogo-dinamo-2486847/"
  ],
- "news_i": 0,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1580,7 +1580,7 @@
  "value_day": "2026-12-16",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-16",
- "site_stamp": "1887|12695|2026-12-16 20|6|a7ccba1b42248784",
+ "site_stamp": "1887|12695|2026-12-16 20|6|c6c1b09d98545940",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1719,7 +1719,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-16T20:36:17.645940+03:00",
+ "news_next": "2026-12-16T20:39:13.104113+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3892,32 +3892,29 @@
    }
   },
   "source": {
-   "last_success": "2026-12-16T17:16:16.789607+00:00",
-   "parsed": 281,
-   "added": 81,
-   "discovered_matches": 27,
-   "pages": 17,
-   "errors": [
-    "HTTPSConnectionPool(host='stavka.tv', port=443): Read timed out. (read timeout=5)",
-    "HTTPSConnectionPool(host='stavka.tv', port=443): Max retries exceeded with url: /predictions/dota2 (Caused by ConnectTimeoutError(<HTTPSConnection(host='stavka.",
-    "HTTPSConnectionPool(host='stavka.tv', port=443): Read timed out. (read timeout=10)"
-   ],
+   "last_success": "2026-12-16T17:37:13.104113+00:00",
+   "parsed": 357,
+   "added": 82,
+   "discovered_matches": 28,
+   "pages": 19,
+   "errors": [],
    "parsed_by_sport": {
     "soccer": 50,
     "ice-hockey": 50,
     "basketball": 50,
     "tennis": 50,
-    "csgo": 50
+    "csgo": 50,
+    "dota2": 46
    }
   },
   "error": null,
-  "tips": 51286,
+  "tips": 51313,
   "snapshots": 1148,
-  "unmapped_markets": 74575,
+  "unmapped_markets": 74630,
   "quote_matches": 701
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-16T20:34:17.645940+03:00",
+  "last_poll": "2026-12-16T20:37:13.104113+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -131470,28 +131467,28 @@
   "usage_day": "2026-12-16",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 165,
+    "requests": 166,
     "tokens": 108962,
-    "rate_limited": 97
+    "rate_limited": 98
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 141,
+    "requests": 142,
     "tokens": 104242,
-    "rate_limited": 73
+    "rate_limited": 74
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 254,
+    "requests": 256,
     "tokens": 0,
-    "rate_limited": 254
+    "rate_limited": 256
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 259,
+    "requests": 261,
     "tokens": 70953,
-    "rate_limited": 236
+    "rate_limited": 238
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 391,
-    "tokens": 682194,
+    "requests": 394,
+    "tokens": 687558,
     "rate_limited": 0
    }
   },
@@ -131499,19 +131496,7 @@
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1745
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
     "status": 429
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1153
    },
    {
     "provider": "GROQ_KEY",
@@ -131532,18 +131517,32 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2146
+    "tokens": 2051
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1280
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2033
    }
   ],
   "checks": [
-   {
-    "id": "sbornaya-kazakhstana-c-baxa-poterpela-dva-porazheniya-podryad-na-iesf-world",
-    "at": "2026-12-16T12:20:55.780407+00:00",
-    "status": "quantity_relation_mismatch",
-    "title": "Сборная Казахстана c BAXA потерпела два поражения подряд на IESF World Esports Championship 2026 по Dota 2",
-    "review_reason": "",
-    "scores": null
-   },
    {
     "id": "not-me-zamenil-aidar-v-matche-team-spirit-academy-protiv-monaspa-na-cis-battle-5",
     "at": "2026-12-16T12:22:27.553571+00:00",
@@ -132094,13 +132093,16 @@
     "status": "embeddings_unavailable",
     "title": "Источник: «Палмейрас» отказал ЦСКА в трансфере Лопеса на фоне интереса «Барселоны» и «Манчестер Юнайтед»",
     "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/agent-zhigo-soobschil-chto-ne-vedet-peregovory-o-vozmozhnom-transfere-zaschitnika-v-rodinu-2486910/",
+    "at": "2026-12-16T17:41:04.448218+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Агент Жиго сообщил, что не ведет переговоры о возможном трансфере защитника в «Родину»",
+    "error": "AttributeError"
    }
   ],
   "deferred": {
-   "6ae9dc9806f1e54428af": "2026-12-16T20:36:16.789607+03:00",
-   "cc4b6fe96285c96fbebb": "2026-12-16T20:36:16.789607+03:00",
-   "c8be2c47b678c4e053b3": "2026-12-16T20:36:16.789607+03:00",
-   "27d3275c27a1293a6ec2": "2026-12-16T20:36:16.789607+03:00",
    "a0ced009586a1f316a95": "2026-12-16T20:43:39.231802+03:00",
    "1609e3ddccaa41dfd27f": "2026-12-16T20:43:39.231802+03:00",
    "5795cfc6fda6351b197b": "2026-12-16T20:43:39.231802+03:00",
@@ -132110,7 +132112,13 @@
    "11fce4e61a41fa4e2c06": "2026-12-16T20:54:17.645940+03:00",
    "d369804b3f758177c06a": "2026-12-16T20:54:17.645940+03:00",
    "45b7246fc79b98ab2146": "2026-12-16T20:54:17.645940+03:00",
-   "7ee48bba2742982dcc99": "2026-12-16T20:54:17.645940+03:00"
+   "7ee48bba2742982dcc99": "2026-12-16T20:54:17.645940+03:00",
+   "6ae9dc9806f1e54428af": "2026-12-16T20:57:13.104113+03:00",
+   "27e77b8d3cf88eb40261": "2026-12-16T20:57:13.104113+03:00",
+   "8d4e9912825bf506b01b": "2026-12-16T20:57:13.104113+03:00",
+   "518fcc1b27bdf5c85613": "2026-12-16T20:57:13.104113+03:00",
+   "bcb225119abd13251312": "2026-12-16T20:57:13.104113+03:00",
+   "e85645cc955824cee701": "2026-12-16T20:47:13.104113+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
