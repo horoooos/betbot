@@ -519,7 +519,7 @@
   "https://www.sport-express.ru/cybersport/esports/news/stali-izvestny-pobediteli-vo-vseh-nominaciyah-premii-slay-pri-podderzhke-winline-2487044/",
   "https://www.sport-express.ru/cybersport/esports/news/kirill-5opka-baranov-stal-pobeditelem-v-nominacii-luchshiy-minecraft-strimer-premii-slay-pri-podderzhke-winline-2487006/"
  ],
- "news_i": 1,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1722,7 +1722,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-16T23:51:43.691628+03:00",
+ "news_next": "2026-12-16T23:57:37.755616+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3729,7 +3729,7 @@
   "external_sources": {
    "providers": {
     "legalbet": {
-     "at": "2026-12-16T20:24:21.301883+00:00",
+     "at": "2026-12-16T20:55:37.755616+00:00",
      "status": "ok",
      "discovered": 5,
      "pages": 5,
@@ -3740,29 +3740,29 @@
      "contexts": 5
     },
     "livesport": {
-     "at": "2026-12-16T20:24:21.301883+00:00",
+     "at": "2026-12-16T20:55:37.755616+00:00",
      "status": "ok",
      "discovered": 16,
      "pages": 6,
      "opinions": 0,
      "mapped": 0,
-     "articles_available": 41,
-     "next_offset": 11,
+     "articles_available": 40,
+     "next_offset": 17,
      "contexts": 6
     },
     "metaratings": {
-     "at": "2026-12-16T20:24:21.301883+00:00",
+     "at": "2026-12-16T20:55:37.755616+00:00",
      "status": "ok",
      "discovered": 9,
      "pages": 6,
      "opinions": 24,
-     "mapped": 3,
+     "mapped": 2,
      "articles_available": 35,
-     "next_offset": 10,
+     "next_offset": 7,
      "contexts": 6
     },
     "rb": {
-     "at": "2026-12-16T20:24:21.301883+00:00",
+     "at": "2026-12-16T20:55:37.755616+00:00",
      "status": "ok",
      "discovered": 1,
      "pages": 1,
@@ -3773,16 +3773,13 @@
      "contexts": 1
     },
     "vseprosport": {
-     "at": "2026-12-16T20:24:21.301883+00:00",
-     "status": "ok",
-     "discovered": 5,
-     "pages": 3,
+     "at": "2026-12-16T20:55:37.755616+00:00",
+     "status": "markup_changed",
+     "discovered": 0,
+     "pages": 0,
      "opinions": 0,
      "mapped": 0,
-     "articles_available": 10,
-     "next_offset": 7,
-     "page_errors": 2,
-     "contexts": 2
+     "articles_available": 0
     }
    },
    "opinions": 290,
@@ -3918,7 +3915,7 @@
   "quote_matches": 704
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-16T23:49:43.691628+03:00",
+  "last_poll": "2026-12-16T23:55:37.755616+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -4798,7 +4795,6 @@
    "401877526": "post",
    "401877544": "post",
    "401901986": "post",
-   "401900851": "post",
    "401900854": "post",
    "401900853": "post",
    "401900847": "post",
@@ -131940,41 +131936,47 @@
   "usage_day": "2026-12-16",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 203,
+    "requests": 204,
     "tokens": 125044,
-    "rate_limited": 125
+    "rate_limited": 126
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 179,
+    "requests": 180,
     "tokens": 115627,
-    "rate_limited": 101
+    "rate_limited": 102
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 354,
+    "requests": 361,
     "tokens": 0,
-    "rate_limited": 354
+    "rate_limited": 361
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 359,
+    "requests": 366,
     "tokens": 70953,
-    "rate_limited": 336
+    "rate_limited": 343
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 556,
-    "tokens": 975138,
+    "requests": 568,
+    "tokens": 995756,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
     "status": 429
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2100
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -131990,13 +131992,13 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1918
+    "tokens": 1349
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1021
+    "tokens": 1865
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -132012,13 +132014,13 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2031
+    "tokens": 2158
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2175
+    "tokens": 1300
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -132034,30 +132036,10 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1227
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1958
+    "tokens": 2026
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/agent-zhigo-soobschil-chto-ne-vedet-peregovory-o-vozmozhnom-transfere-zaschitnika-v-rodinu-2486910/",
-    "at": "2026-12-16T15:09:36.344756+00:00",
-    "status": "editor_rejected",
-    "title": "Агент Жиго сообщил, что не ведет переговоры о возможном трансфере защитника в «Родину»",
-    "review_reason": "В абзаце 2 и абзаце 3 числа 2018, 2021, 2022 и 22 не подтверждены в тексте",
-    "scores": null
-   },
-   {
-    "id": "not-me-zamenil-aidar-v-matche-team-spirit-academy-protiv-monaspa-na-cis-battle-5",
-    "at": "2026-12-16T15:11:14.449809+00:00",
-    "status": "no_valid_draft",
-    "title": "Not me заменил Aidar в матче Team Spirit Academy против Monaspa на CIS Battle 5"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/vendel-i-dzhon-dzhon-vozglavili-spisok-samyh-podeshevevshih-igrokov-rpl-po-versii-transfermarkt-2486949/",
     "at": "2026-12-16T15:18:48.311094+00:00",
@@ -132617,15 +132599,24 @@
     "title": "RAMZES666 о поражении в номинации «лучший Dota-стример» на SLAY 2026: «Побрили, как всегда. Главный лох года, походу»",
     "review_reason": "Исправь замечания: complete_sentences, quotes_exact. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
     "scores": null
+   },
+   {
+    "id": "chopper-shadowkek-i-strogo-poboryut-sya-za-zvaniye-luchshego-strimera-cs2-na",
+    "at": "2026-12-16T21:00:21.277231+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Chopper, shadowkek и StRoGo поборются за звание лучшего стримера CS2 на HLTV Awards 2026",
+    "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/hockey/khl/news/ak-bars-salavat-yulaev-schet-i-rezultat-matcha-khl-16-dekabrya-2026-2487042/",
+    "at": "2026-12-16T21:05:25.993311+00:00",
+    "status": "quality_threshold",
+    "title": "«Ак Барс» победил «Салават Юлаев» в матче с 11 шайбами",
+    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
    }
   ],
   "deferred": {
-   "233700a4186cc289ce06": "2026-12-16T23:52:24.398602+03:00",
-   "6ae9dc9806f1e54428af": "2026-12-16T23:52:24.398602+03:00",
-   "773fe33ab59d810df1d7": "2026-12-16T23:52:24.398602+03:00",
-   "697f78e9c07dc9f4ea85": "2026-12-16T23:52:24.398602+03:00",
-   "da20ef98923869d09aa2": "2026-12-16T23:52:55.222895+03:00",
-   "6c55996285e1df44edec": "2026-12-16T23:52:55.222895+03:00",
    "1cde824e013c83c0102b": "2026-12-17T00:02:55.222895+03:00",
    "cc4b6fe96285c96fbebb": "2026-12-17T00:02:55.222895+03:00",
    "6a7ad51e3ae5dbe9719c": "2026-12-17T00:02:55.222895+03:00",
@@ -132635,7 +132626,13 @@
    "bace842688b3d8845b40": "2026-12-17T00:09:43.691628+03:00",
    "e384c7f6a77e545424a7": "2026-12-17T00:09:43.691628+03:00",
    "7acb4cf6333b3d85eb94": "2026-12-17T00:09:43.691628+03:00",
-   "0d507761f4e20203c7c3": "2026-12-17T00:09:43.691628+03:00"
+   "0d507761f4e20203c7c3": "2026-12-17T00:09:43.691628+03:00",
+   "45b7246fc79b98ab2146": "2026-12-17T00:15:37.755616+03:00",
+   "a0ced009586a1f316a95": "2026-12-17T00:15:37.755616+03:00",
+   "c8be2c47b678c4e053b3": "2026-12-17T00:15:37.755616+03:00",
+   "5368cde9cd4f389d9fb4": "2026-12-17T00:05:37.755616+03:00",
+   "379f4a7b191d1d671b4e": "2026-12-17T00:15:37.755616+03:00",
+   "da20ef98923869d09aa2": "2026-12-17T00:15:37.755616+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
