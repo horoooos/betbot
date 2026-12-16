@@ -519,7 +519,7 @@
   "https://www.sport-express.ru/cybersport/esports/news/stali-izvestny-pobediteli-vo-vseh-nominaciyah-premii-slay-pri-podderzhke-winline-2487044/",
   "https://www.sport-express.ru/cybersport/esports/news/kirill-5opka-baranov-stal-pobeditelem-v-nominacii-luchshiy-minecraft-strimer-premii-slay-pri-podderzhke-winline-2487006/"
  ],
- "news_i": 3,
+ "news_i": 5,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1722,7 +1722,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-17T01:46:37.541329+03:00",
+ "news_next": "2026-12-17T01:50:26.326945+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3918,7 +3918,7 @@
   "quote_matches": 709
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-17T01:44:37.541329+03:00",
+  "last_poll": "2026-12-17T01:48:26.326945+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -131945,37 +131945,32 @@
   "usage_day": "2026-12-17",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 22,
+    "requests": 23,
     "tokens": 9908,
-    "rate_limited": 16
+    "rate_limited": 17
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 22,
+    "requests": 23,
     "tokens": 5946,
-    "rate_limited": 16
+    "rate_limited": 17
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 49,
+    "requests": 53,
     "tokens": 0,
-    "rate_limited": 49
+    "rate_limited": 53
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 49,
+    "requests": 53,
     "tokens": 0,
-    "rate_limited": 49
+    "rate_limited": 53
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 75,
-    "tokens": 139375,
+    "requests": 81,
+    "tokens": 151461,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 429
-   },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
@@ -131995,13 +131990,7 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1905
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1071
+    "tokens": 2319
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -132017,23 +132006,54 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1849
+    "tokens": 1292
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2097
+    "tokens": 2343
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2479
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1284
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2369
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/hockey/khl/news/vaysfeld-obyasnil-pochemu-sudi-zaschitali-pobednyy-gol-spartaka-v-derbi-s-dinamo-2486967/",
-    "at": "2026-12-16T16:38:05.890794+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Вайсфельд объяснил, почему судьи засчитали победный гол «Спартака» в дерби с «Динамо»",
-    "error": "AttributeError"
-   },
    {
     "id": "sbornaya-kazakhstana-c-baxa-poterpela-dva-porazheniya-podryad-na-iesf-world",
     "at": "2026-12-16T16:40:37.213496+00:00",
@@ -132604,6 +132624,14 @@
     "title": "Chopper, shadowkek и StRoGo поборются за звание лучшего стримера CS2 на HLTV Awards 2026",
     "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-berdyev-ne-vozglavit-lokomotiv-iz-za-raznoglasiy-po-usloviyam-kontrakta-2487010/",
+    "at": "2026-12-16T22:54:23.629345+00:00",
+    "status": "quality_threshold",
+    "title": "Источник: Бердыев не возглавит «Локомотив» из-за разногласий по условиям контракта",
+    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
    }
   ],
   "deferred": {
@@ -132629,7 +132657,13 @@
    "c8be2c47b678c4e053b3": "2026-12-17T02:04:37.541329+03:00",
    "5368cde9cd4f389d9fb4": "2026-12-17T02:04:37.541329+03:00",
    "f1603e0ed66960d1915f": "2026-12-17T02:04:37.541329+03:00",
-   "379f4a7b191d1d671b4e": "2026-12-17T02:04:37.541329+03:00"
+   "379f4a7b191d1d671b4e": "2026-12-17T02:04:37.541329+03:00",
+   "410191a5f828ee8cae99": "2026-12-17T02:08:26.326945+03:00",
+   "6c55996285e1df44edec": "2026-12-17T02:08:26.326945+03:00",
+   "b120e1e8622a3475fa89": "2026-12-17T02:08:26.326945+03:00",
+   "d01d5750caa55ffab0ce": "2026-12-17T02:08:26.326945+03:00",
+   "8d59a17b81429490a118": "2026-12-17T02:08:26.326945+03:00",
+   "1cde824e013c83c0102b": "2026-12-17T02:08:26.326945+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
