@@ -516,7 +516,7 @@
   "kibersport-smenka-snyalas-s-zhenskogo-turnira-po-fortnite-posle-obvinenii-v-tom",
   "https://www.sport-express.ru/football/rfpl/news/rubin-vykupil-urozova-u-samarkandskogo-dinamo-2486847/"
  ],
- "news_i": 3,
+ "news_i": 4,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1721,7 +1721,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-16T18:44:09.446825+03:00",
+ "news_next": "2026-12-16T18:46:09.635443+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3916,7 +3916,7 @@
   "quote_matches": 701
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-16T18:42:09.446825+03:00",
+  "last_poll": "2026-12-16T18:44:09.635443+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -131270,32 +131270,43 @@
   "usage_day": "2026-12-16",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 145,
-    "tokens": 97547,
-    "rate_limited": 84
+    "requests": 147,
+    "tokens": 99397,
+    "rate_limited": 85
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 121,
-    "tokens": 96188,
-    "rate_limited": 60
+    "requests": 123,
+    "tokens": 97341,
+    "rate_limited": 61
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 200,
+    "requests": 204,
     "tokens": 0,
-    "rate_limited": 200
+    "rate_limited": 204
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 205,
+    "requests": 209,
     "tokens": 70953,
-    "rate_limited": 182
+    "rate_limited": 186
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 305,
-    "tokens": 520928,
+    "requests": 310,
+    "tokens": 532887,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1153
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
    {
     "provider": "OPENROUTER_KEY",
     "model": "google/gemma-4-31b-it:free",
@@ -131309,18 +131320,65 @@
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
-    "status": "unavailable",
-    "error": "ReadTimeout"
+    "status": 200,
+    "tokens": 2296
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2601
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2602
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1698
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2762
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/futbolist-spartaka-poleh-otmetil-bezopasnost-v-chili-2486823/",
-    "at": "2026-12-16T10:29:08.698538+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Футболист «Спартака» Полех отметил безопасность в Чили: «Никаких краж. Но на поле чувствовалась неприязнь»",
-    "error": "AttributeError"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/grishin-dlya-menya-glebov-luchshiy-igrok-rpl-bez-nego-trudno-seychas-predstavit-dinamo-2486865/",
     "at": "2026-12-16T10:36:28.955212+00:00",
@@ -131880,6 +131938,14 @@
     "at": "2026-12-16T15:41:53.427179+00:00",
     "status": "no_valid_draft",
     "title": "«Я ненавижу Malr1ne Dota 2» — ATF дополнил описание канала в Telegram"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/vendel-i-dzhon-dzhon-vozglavili-spisok-samyh-podeshevevshih-igrokov-rpl-po-versii-transfermarkt-2486949/",
+    "at": "2026-12-16T15:49:51.340543+00:00",
+    "status": "editor_rejected",
+    "title": "Вендел и Джон Джон возглавили список самых подешевевших игроков РПЛ по версии Transfermarkt",
+    "review_reason": "В абзаце 2 числа Игорь Дивеев и Нино не подтверждены в тексте. В абзаце 3 числа 28 и 3 не подтверждены в тексте.",
+    "scores": null
    }
   ],
   "deferred": {
@@ -131892,7 +131958,13 @@
    "0e24404f8e4b44a0b439": "2026-12-16T19:02:09.446825+03:00",
    "0d266bcbd90121f43da4": "2026-12-16T19:02:09.446825+03:00",
    "b23a06bd224258b03f81": "2026-12-16T19:02:09.446825+03:00",
-   "09f79fcd202e6c0bac8f": "2026-12-16T19:02:09.446825+03:00"
+   "09f79fcd202e6c0bac8f": "2026-12-16T19:02:09.446825+03:00",
+   "518fcc1b27bdf5c85613": "2026-12-16T19:04:09.635443+03:00",
+   "ddcd20ecbde31392a149": "2026-12-16T19:04:09.635443+03:00",
+   "5952ae3e2b5d3b594985": "2026-12-16T19:04:09.635443+03:00",
+   "7a32d8b2256c8f2151d8": "2026-12-16T19:04:09.635443+03:00",
+   "7298c40d1217502b7f50": "2026-12-16T19:04:09.635443+03:00",
+   "27481e10d302c30e4fd3": "2026-12-16T19:04:09.635443+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
