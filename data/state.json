@@ -1711,7 +1711,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-16T11:16:30.889193+03:00",
+ "news_next": "2026-12-16T11:22:52.787406+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3902,7 +3902,7 @@
   "quote_matches": 698
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-16T11:14:30.889193+03:00",
+  "last_poll": "2026-12-16T11:16:52.787406+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -130609,13 +130609,13 @@
   "usage_day": "2026-12-16",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 33,
+    "requests": 34,
     "tokens": 20286,
-    "rate_limited": 19
+    "rate_limited": 20
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 37,
-    "tokens": 50336,
+    "requests": 44,
+    "tokens": 60844,
     "rate_limited": 8
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -130637,39 +130637,24 @@
   "last_ai_events": [
    {
     "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 429
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1751
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 2034
+    "tokens": 1036
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1913
    }
   ],
   "checks": [
-   {
-    "id": "vlasti-astany-podarili-molodoy-sertifikat-na-pokupku-lixiang-l9-za-pobedu-na",
-    "at": "2026-12-15T09:42:26.687902+00:00",
-    "status": "no_valid_draft",
-    "title": "Власти Астаны подарили molodoy сертификат на покупку LiXiang L9 за победу на мейджоре"
-   },
-   {
-    "id": "vlasti-astany-podarili-molodoy-sertifikat-na-pokupku-lixiang-l9-za-pobedu-na",
-    "at": "2026-12-15T09:56:13.456236+00:00",
-    "status": "quantity_relation_mismatch",
-    "title": "Власти Астаны подарили molodoy сертификат на покупку LiXiang L9 за победу на мейджоре",
-    "review_reason": "",
-    "scores": null
-   },
-   {
-    "id": "vlasti-astany-podarili-molodoy-sertifikat-na-pokupku-lixiang-l9-za-pobedu-na",
-    "at": "2026-12-15T10:19:06.844964+00:00",
-    "status": "quantity_relation_mismatch",
-    "title": "Власти Астаны подарили molodoy сертификат на покупку LiXiang L9 за победу на мейджоре",
-    "review_reason": "",
-    "scores": null
-   },
    {
     "id": "vlasti-astany-podarili-molodoy-sertifikat-na-pokupku-lixiang-l9-za-pobedu-na",
     "at": "2026-12-15T10:38:17.729769+00:00",
@@ -131211,6 +131196,26 @@
     "at": "2026-12-16T08:15:09.539291+00:00",
     "status": "no_valid_draft",
     "title": "Вингер «Спартака» Полех играл с температурой 38,9 на турнире в Чили: «Очень хотел на поле»"
+   },
+   {
+    "id": "menedzher-1w-team-o-meidzhore-iz-za-porazheniya-v-matche-za-trete-mesto-mozhet",
+    "at": "2026-12-16T08:17:32.837527+00:00",
+    "status": "no_valid_draft",
+    "title": "Менеджер 1w Team о мейджоре: «Из-за поражения в матче за третье место может казаться, что результат неудовлетворительный»"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/bushmanov-o-spartake-v-pervoy-chasti-sezona-moglo-byt-luchshe-no-komanda-v-gonke-za-chempionstvom-2486826/",
+    "at": "2026-12-16T08:17:42.742319+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Бушманов о «Спартаке» в первой части сезона: «Могло быть лучше, но команда в гонке за чемпионством»",
+    "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/napadayuschiy-rodiny-onugha-vpervye-priznan-luchshim-igrokom-noyabrya-dekabrya-v-rpl-2486834/",
+    "at": "2026-12-16T08:17:56.784366+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Нападающий «Родины» Онугха признан лучшим игроком ноября-декабря в РПЛ",
+    "error": "AttributeError"
    }
   ],
   "deferred": {
@@ -131225,8 +131230,6 @@
    "595a3ee70f42904bd46a": "2026-12-16T11:23:28.298864+03:00",
    "c4418676b76b9b9533fc": "2026-12-16T11:23:28.298864+03:00",
    "5706748ea423fa1b4027": "2026-12-16T11:23:28.298864+03:00",
-   "a6f86215bf936144da30": "2026-12-16T11:15:28.376696+03:00",
-   "2e991bfbb310e91ca680": "2026-12-16T11:15:28.376696+03:00",
    "52080e1737237a798acd": "2026-12-16T11:25:28.376696+03:00",
    "45393133b689c34c1a11": "2026-12-16T11:28:36.785993+03:00",
    "0f06b846ef8c9037906d": "2026-12-16T11:28:36.785993+03:00",
@@ -131239,7 +131242,12 @@
    "337e783f5f50833bdfa9": "2026-12-16T11:34:30.889193+03:00",
    "cd600091839f4c6ba23d": "2026-12-16T11:34:30.889193+03:00",
    "b2820c12d0e6e0224421": "2026-12-16T11:34:30.889193+03:00",
-   "9f60be214590b9f49c3d": "2026-12-16T11:34:30.889193+03:00"
+   "9f60be214590b9f49c3d": "2026-12-16T11:34:30.889193+03:00",
+   "2e991bfbb310e91ca680": "2026-12-16T11:26:52.787406+03:00",
+   "62d36a7692553fa92e50": "2026-12-16T11:36:52.787406+03:00",
+   "790c641aee6001a07a31": "2026-12-16T11:36:52.787406+03:00",
+   "a6f86215bf936144da30": "2026-12-16T11:26:52.787406+03:00",
+   "a607251372983449db46": "2026-12-16T11:26:52.787406+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
