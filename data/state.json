@@ -516,7 +516,7 @@
   "kibersport-smenka-snyalas-s-zhenskogo-turnira-po-fortnite-posle-obvinenii-v-tom",
   "https://www.sport-express.ru/football/rfpl/news/rubin-vykupil-urozova-u-samarkandskogo-dinamo-2486847/"
  ],
- "news_i": 4,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1719,7 +1719,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-16T20:47:33.462417+03:00",
+ "news_next": "2026-12-16T20:58:11.239090+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3914,7 +3914,7 @@
   "quote_matches": 701
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-16T20:41:33.462417+03:00",
+  "last_poll": "2026-12-16T20:52:11.239090+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -12342,7 +12342,7 @@
   },
   "tennis|WTA|187610": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-16T17:34:58.963389+00:00",
+   "checked_at": "2026-12-16T17:52:31.131245+00:00",
    "kickoff": "2026-12-16T21:00:00+03:00",
    "sport": "tennis",
    "id": "187610",
@@ -12357,7 +12357,7 @@
   },
   "football|CDR|401938088": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-16T17:34:56.326373+00:00",
+   "checked_at": "2026-12-16T17:52:30.270828+00:00",
    "kickoff": "2026-12-16T21:00:00+03:00",
    "sport": "football",
    "id": "401938088",
@@ -12365,9 +12365,9 @@
    "away": "Альбасете",
    "priced_markets": 6,
    "market": "Обе забьют — да",
-   "probability": 0.6111,
-   "odds": 1.52,
-   "edge": -0.07113,
+   "probability": 0.6031,
+   "odds": 1.54,
+   "edge": -0.07123,
    "estimated": true
   },
   "football|CDR|401938085": {
@@ -131467,32 +131467,38 @@
   "usage_day": "2026-12-16",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 167,
-    "tokens": 108962,
-    "rate_limited": 99
+    "requests": 169,
+    "tokens": 110602,
+    "rate_limited": 100
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 143,
-    "tokens": 104242,
-    "rate_limited": 75
+    "requests": 145,
+    "tokens": 105226,
+    "rate_limited": 76
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 262,
+    "requests": 269,
     "tokens": 0,
-    "rate_limited": 262
+    "rate_limited": 269
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 267,
+    "requests": 274,
     "tokens": 70953,
-    "rate_limited": 244
+    "rate_limited": 251
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 406,
-    "tokens": 707808,
+    "requests": 417,
+    "tokens": 727087,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2335
+   },
    {
     "provider": "OPENROUTER_KEY",
     "model": "google/gemma-4-31b-it:free",
@@ -131507,7 +131513,55 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2313
+    "tokens": 1340
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2358
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2582
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1538
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
    },
    {
     "provider": "local_cpu",
@@ -131517,19 +131571,6 @@
    }
   ],
   "checks": [
-   {
-    "id": "not-me-zamenil-aidar-v-matche-team-spirit-academy-protiv-monaspa-na-cis-battle-5",
-    "at": "2026-12-16T12:35:21.700827+00:00",
-    "status": "no_valid_draft",
-    "title": "Not me заменил Aidar в матче Team Spirit Academy против Monaspa на CIS Battle 5"
-   },
-   {
-    "id": "https://www.sport-express.ru/hockey/nhl/news/vashington-vpervye-v-istorii-kluba-oderzhal-pyat-pobed-podryad-v-ramkah-odnogo-vyezda-v-nhl-sezon-2026-27-2486911/",
-    "at": "2026-12-16T12:37:05.569076+00:00",
-    "status": "embeddings_unavailable",
-    "title": "«Вашингтон» впервые в истории клуба одержал пять побед подряд в рамках одного выезда в НХЛ",
-    "error": "AttributeError"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/v-rodine-oprovergli-informaciyu-ob-interese-k-zhigo-2486923/",
     "at": "2026-12-16T12:41:58.594531+00:00",
@@ -132074,14 +132115,25 @@
     "at": "2026-12-16T17:52:00.062664+00:00",
     "status": "copyeditor_unavailable",
     "title": "Источник: Бердыев не возглавит «Локомотив» из-за разногласий по условиям контракта"
+   },
+   {
+    "id": "https://www.sport-express.ru/cybersport/videogames/news/pyaterka-na-winline-slay-2026-rasskazal-v-kakih-nominaciyah-dolzhen-pobedit-i-chem-zapomnilsya-god-2487007/",
+    "at": "2026-12-16T17:57:00.708580+00:00",
+    "status": "editor_rejected",
+    "title": "5opka — о том, какие номинации WINLINE SLAY должен выиграть: «Все, абсолютно все»",
+    "review_reason": "Неверно выбраны подтверждающие числа для абзаца с числом 2026",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-berdyev-ne-vozglavit-lokomotiv-iz-za-raznoglasiy-po-usloviyam-kontrakta-2487010/",
+    "at": "2026-12-16T18:02:40.078106+00:00",
+    "status": "quality_threshold",
+    "title": "Источник: Бердыев не возглавит «Локомотив» из-за разногласий по условиям контракта",
+    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
    }
   ],
   "deferred": {
-   "a0ced009586a1f316a95": "2026-12-16T20:43:39.231802+03:00",
-   "1609e3ddccaa41dfd27f": "2026-12-16T20:43:39.231802+03:00",
-   "5795cfc6fda6351b197b": "2026-12-16T20:43:39.231802+03:00",
-   "c968872454e0205825cc": "2026-12-16T20:43:39.231802+03:00",
-   "773fe33ab59d810df1d7": "2026-12-16T20:44:17.645940+03:00",
    "1cde824e013c83c0102b": "2026-12-16T20:54:17.645940+03:00",
    "11fce4e61a41fa4e2c06": "2026-12-16T20:54:17.645940+03:00",
    "d369804b3f758177c06a": "2026-12-16T20:54:17.645940+03:00",
@@ -132092,13 +132144,16 @@
    "8d4e9912825bf506b01b": "2026-12-16T20:57:13.104113+03:00",
    "518fcc1b27bdf5c85613": "2026-12-16T20:57:13.104113+03:00",
    "bcb225119abd13251312": "2026-12-16T20:57:13.104113+03:00",
-   "e85645cc955824cee701": "2026-12-16T20:47:13.104113+03:00",
    "c8be2c47b678c4e053b3": "2026-12-16T21:01:33.462417+03:00",
    "8f80273f038bc65e9908": "2026-12-16T21:01:33.462417+03:00",
    "2e9a41f0337549879bdc": "2026-12-16T21:01:33.462417+03:00",
    "10c94bd4dc95aecbe91c": "2026-12-16T21:01:33.462417+03:00",
    "0e24404f8e4b44a0b439": "2026-12-16T21:01:33.462417+03:00",
-   "8d59a17b81429490a118": "2026-12-16T20:51:33.462417+03:00"
+   "cc4b6fe96285c96fbebb": "2026-12-16T21:12:11.239090+03:00",
+   "a0ced009586a1f316a95": "2026-12-16T21:12:11.239090+03:00",
+   "27d3275c27a1293a6ec2": "2026-12-16T21:12:11.239090+03:00",
+   "50c816384f471f51beb7": "2026-12-16T21:12:11.239090+03:00",
+   "8d59a17b81429490a118": "2026-12-16T21:12:11.239090+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
