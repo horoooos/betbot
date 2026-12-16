@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/tarasov-o-vozmozhnom-transfere-kislyaka-v-galatasaray-nuzhno-probovat-i-pytatsya-razvivatsya-2486682/",
   "https://www.sport-express.ru/cybersport/esports/news/panteley-suhanov-na-world-esports-championship-2026-rezultaty-pervogo-dnya-po-efootball-2486687/"
  ],
- "news_i": 3,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1711,7 +1711,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-16T11:10:36.785993+03:00",
+ "news_next": "2026-12-16T11:16:30.889193+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3902,7 +3902,7 @@
   "quote_matches": 698
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-16T11:10:36.113810+03:00",
+  "last_poll": "2026-12-16T11:14:30.889193+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -130609,13 +130609,13 @@
   "usage_day": "2026-12-16",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 32,
+    "requests": 33,
     "tokens": 20286,
-    "rate_limited": 18
+    "rate_limited": 19
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 36,
-    "tokens": 48302,
+    "requests": 37,
+    "tokens": 50336,
     "rate_limited": 8
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -130644,64 +130644,10 @@
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1866
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 940
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 2246
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 2335
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1985
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 200,
-    "tokens": 3025
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 2302
+    "tokens": 2034
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/shvarc-kuzmin-talalaev-kirichenko-i-alba-pretenduyut-na-nagradu-luchshemu-treneru-rpl-v-noyabre-dekabre-2486444/",
-    "at": "2026-12-15T09:28:23.630113+00:00",
-    "status": "editor_rejected",
-    "title": "Шварц, Кузьмин, Талалаев, Кириченко и Альба претендуют на награду лучшему тренеру РПЛ в ноябре-декабре",
-    "review_reason": "В тексте присутствуют утверждения, не подтверждённые предоставленными фрагментами evidence, либо указаны неверные идентификаторы. Например, во втором абзаце (index 1) приводятся результаты матчей «Балтики», «Ростова» и «Родины» (S1.10, S1.7, S1.15), которые не относятся к описываемой команде «Динамо» и не подтверждают заявленные факты о её результатах. Для каждого абзаца необходимо использовать то",
-    "scores": null
-   },
    {
     "id": "vlasti-astany-podarili-molodoy-sertifikat-na-pokupku-lixiang-l9-za-pobedu-na",
     "at": "2026-12-15T09:42:26.687902+00:00",
@@ -131259,13 +131205,15 @@
     "title": "Футболист «Спартака» Полех отметил безопасность в Чили: «Никаких краж. Но на поле чувствовалась неприязнь»",
     "review_reason": "Неверно выбраны подтверждения чисел для абзацев: [{\"index\": 3, \"numbers\": [\"17\"]}]. Проверь candidate_evidence, выбери фрагменты с этими числами и тем же событием. Сам текст и числа не меняй.",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/vinger-spartaka-poleh-igral-s-temperaturoy-38-9-na-turnire-v-chili-ochen-hotel-na-pole-2486817/",
+    "at": "2026-12-16T08:15:09.539291+00:00",
+    "status": "no_valid_draft",
+    "title": "Вингер «Спартака» Полех играл с температурой 38,9 на турнире в Чили: «Очень хотел на поле»"
    }
   ],
   "deferred": {
-   "337e783f5f50833bdfa9": "2026-12-16T11:11:28.906224+03:00",
-   "62d36a7692553fa92e50": "2026-12-16T11:11:28.906224+03:00",
-   "790c641aee6001a07a31": "2026-12-16T11:11:28.906224+03:00",
-   "3af6aa595410e032cfd5": "2026-12-16T11:09:28.843486+03:00",
    "972e7c3053cfc176c117": "2026-12-16T11:19:28.843486+03:00",
    "8ae960503a37d3970fd9": "2026-12-16T11:19:28.843486+03:00",
    "65e6d1b071c64b0a156f": "2026-12-16T11:19:28.843486+03:00",
@@ -131285,7 +131233,13 @@
    "abec4995b5467a8ceb82": "2026-12-16T11:28:36.785993+03:00",
    "0eb8c6c23c320c228565": "2026-12-16T11:28:36.785993+03:00",
    "6969ef9162b9cac38dae": "2026-12-16T11:28:36.785993+03:00",
-   "8bc2ac3fc3f2403c3532": "2026-12-16T11:28:36.785993+03:00"
+   "8bc2ac3fc3f2403c3532": "2026-12-16T11:28:36.785993+03:00",
+   "59493d3043354e996ffe": "2026-12-16T11:34:30.889193+03:00",
+   "3af6aa595410e032cfd5": "2026-12-16T11:24:30.889193+03:00",
+   "337e783f5f50833bdfa9": "2026-12-16T11:34:30.889193+03:00",
+   "cd600091839f4c6ba23d": "2026-12-16T11:34:30.889193+03:00",
+   "b2820c12d0e6e0224421": "2026-12-16T11:34:30.889193+03:00",
+   "9f60be214590b9f49c3d": "2026-12-16T11:34:30.889193+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
