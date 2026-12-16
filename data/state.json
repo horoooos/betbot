@@ -516,7 +516,7 @@
   "kibersport-smenka-snyalas-s-zhenskogo-turnira-po-fortnite-posle-obvinenii-v-tom",
   "https://www.sport-express.ru/football/rfpl/news/rubin-vykupil-urozova-u-samarkandskogo-dinamo-2486847/"
  ],
- "news_i": 3,
+ "news_i": 6,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1719,7 +1719,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-16T17:22:44.609201+03:00",
+ "news_next": "2026-12-16T17:24:44.748757+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3914,7 +3914,7 @@
   "quote_matches": 698
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-16T17:20:44.609201+03:00",
+  "last_poll": "2026-12-16T17:22:44.748757+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -131271,33 +131271,55 @@
   "usage_day": "2026-12-16",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 131,
-    "tokens": 91009,
-    "rate_limited": 74
+    "requests": 133,
+    "tokens": 92528,
+    "rate_limited": 75
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 108,
-    "tokens": 92258,
-    "rate_limited": 51
+    "requests": 110,
+    "tokens": 93210,
+    "rate_limited": 52
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 157,
+    "requests": 158,
     "tokens": 0,
-    "rate_limited": 157
+    "rate_limited": 158
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 162,
+    "requests": 163,
     "tokens": 70953,
-    "rate_limited": 139
+    "rate_limited": 140
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 237,
-    "tokens": 396125,
+    "requests": 238,
+    "tokens": 397811,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1519
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 952
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
     "provider": "OPENROUTER_KEY",
     "model": "google/gemma-4-31b-it:free",
     "status": 429
@@ -131311,39 +131333,10 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1973
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1131
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": "unavailable",
-    "error": "ReadTimeout"
+    "tokens": 1686
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/bushmanov-o-spartake-v-pervoy-chasti-sezona-moglo-byt-luchshe-no-komanda-v-gonke-za-chempionstvom-2486826/",
-    "at": "2026-12-16T08:17:42.742319+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Бушманов о «Спартаке» в первой части сезона: «Могло быть лучше, но команда в гонке за чемпионством»",
-    "error": "AttributeError"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/napadayuschiy-rodiny-onugha-vpervye-priznan-luchshim-igrokom-noyabrya-dekabrya-v-rpl-2486834/",
     "at": "2026-12-16T08:17:56.784366+00:00",
@@ -131903,6 +131896,13 @@
     "title": "Сборная Казахстана c BAXA потерпела два поражения подряд на IESF World Esports Championship 2026 по Dota 2",
     "review_reason": "Материал слишком сухой: нужны минимум 3 разных содержательных абзаца и 550 знаков. Используй детали и контекст исходников без выдумок и повторов.",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/sobolev-priznan-luchshim-igrokom-zenita-v-noyabre-dekabre-2486948/",
+    "at": "2026-12-16T14:24:03.856279+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Соболев признан лучшим игроком «Зенита» в ноябре-декабре",
+    "error": "AttributeError"
    }
   ],
   "deferred": {
@@ -131917,7 +131917,13 @@
    "79784c30b9e5087d5b11": "2026-12-16T17:40:44.609201+03:00",
    "443051c9a64562b5839b": "2026-12-16T17:40:44.609201+03:00",
    "253e49093ee3327ac40f": "2026-12-16T17:40:44.609201+03:00",
-   "68ed60384879ee37dc00": "2026-12-16T17:40:44.609201+03:00"
+   "68ed60384879ee37dc00": "2026-12-16T17:40:44.609201+03:00",
+   "bcb225119abd13251312": "2026-12-16T17:42:44.748757+03:00",
+   "ddcd20ecbde31392a149": "2026-12-16T17:42:44.748757+03:00",
+   "5952ae3e2b5d3b594985": "2026-12-16T17:42:44.748757+03:00",
+   "6c89a002e6ac59e7ada4": "2026-12-16T17:32:44.748757+03:00",
+   "cff7c158c3ef68b30c32": "2026-12-16T17:42:44.748757+03:00",
+   "11fce4e61a41fa4e2c06": "2026-12-16T17:42:44.748757+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
