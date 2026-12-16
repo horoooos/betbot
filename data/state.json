@@ -516,7 +516,7 @@
   "kibersport-smenka-snyalas-s-zhenskogo-turnira-po-fortnite-posle-obvinenii-v-tom",
   "https://www.sport-express.ru/football/rfpl/news/rubin-vykupil-urozova-u-samarkandskogo-dinamo-2486847/"
  ],
- "news_i": 1,
+ "news_i": 4,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1719,7 +1719,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-16T15:27:05.262019+03:00",
+ "news_next": "2026-12-16T15:36:26.907687+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3890,10 +3890,10 @@
    }
   },
   "source": {
-   "last_success": "2026-12-16T12:09:42.117405+00:00",
+   "last_success": "2026-12-16T12:34:26.907687+00:00",
    "parsed": 347,
-   "added": 70,
-   "discovered_matches": 22,
+   "added": 45,
+   "discovered_matches": 24,
    "pages": 17,
    "errors": [],
    "parsed_by_sport": {
@@ -3906,13 +3906,13 @@
    }
   },
   "error": null,
-  "tips": 50992,
+  "tips": 51003,
   "snapshots": 1146,
-  "unmapped_markets": 74113,
+  "unmapped_markets": 74147,
   "quote_matches": 698
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-16T15:25:05.262019+03:00",
+  "last_poll": "2026-12-16T15:34:26.907687+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -4842,21 +4842,6 @@
    "odds": 1.68,
    "edge": -0.06878,
    "estimated": true
-  },
-  "football|ECU|401921358": {
-   "reason": "edge_below_minimum",
-   "checked_at": "2026-12-06T18:44:32.967580+00:00",
-   "kickoff": "2026-12-06T22:00:00+03:00",
-   "sport": "football",
-   "id": "401921358",
-   "home": "Депортиво Куэнка",
-   "away": "Пескара",
-   "priced_markets": 6,
-   "market": "ТМ 2.5",
-   "probability": 0.5335,
-   "odds": 1.74,
-   "edge": -0.07171,
-   "estimated": false
   },
   "football|ECU|401921359": {
    "reason": "insufficient_history_or_odds",
@@ -12353,7 +12338,7 @@
   },
   "tennis|WTA|187594": {
    "reason": "no_real_odds",
-   "checked_at": "2026-12-16T12:21:29.301686+00:00",
+   "checked_at": "2026-12-16T12:35:01.252790+00:00",
    "kickoff": "2026-12-16T16:00:00+03:00",
    "sport": "tennis",
    "id": "187594",
@@ -12364,6 +12349,21 @@
    "probability": 0.5165,
    "odds": 1.8,
    "edge": -0.0703,
+   "estimated": true
+  },
+  "football|RSA|401901986": {
+   "reason": "no_qualified_real_market",
+   "checked_at": "2026-12-16T12:34:57.920567+00:00",
+   "kickoff": "2026-12-16T16:30:00+03:00",
+   "sport": "football",
+   "id": "401901986",
+   "home": "Richards Bay FC",
+   "away": "Орландо Пайретс",
+   "priced_markets": 7,
+   "market": "П2 и ТБ 1.5",
+   "probability": 0.5256,
+   "odds": 1.77,
+   "edge": -0.06969,
    "estimated": true
   }
  },
@@ -130791,28 +130791,28 @@
   "usage_day": "2026-12-16",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 109,
-    "tokens": 80855,
-    "rate_limited": 58
+    "requests": 111,
+    "tokens": 82296,
+    "rate_limited": 59
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 86,
-    "tokens": 85136,
-    "rate_limited": 35
+    "requests": 88,
+    "tokens": 87066,
+    "rate_limited": 36
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 114,
+    "requests": 118,
     "tokens": 0,
-    "rate_limited": 114
+    "rate_limited": 118
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 119,
+    "requests": 123,
     "tokens": 70953,
-    "rate_limited": 96
+    "rate_limited": 100
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 169,
-    "tokens": 280308,
+    "requests": 177,
+    "tokens": 294389,
     "rate_limited": 0
    }
   },
@@ -130831,13 +130831,13 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1895
+    "tokens": 2086
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1018
+    "tokens": 1183
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -130853,13 +130853,13 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1925
+    "tokens": 2095
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2094
+    "tokens": 2177
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -130875,39 +130875,16 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1127
+    "tokens": 1110
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1939
+    "tokens": 2046
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/tarasov-o-vozmozhnom-transfere-kislyaka-v-galatasaray-nuzhno-probovat-i-pytatsya-razvivatsya-2486682/",
-    "at": "2026-12-15T20:43:22.258056+00:00",
-    "status": "published",
-    "title": "Тарасов — о возможном трансфере Кисляка в «Галатасарай»: «Нужно пробовать и пытаться развиваться»",
-    "message_id": 12634
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/gavrilov-o-prodlenii-kontrakta-maksimenko-so-spartakom-menya-kak-bolelschika-ego-igra-ne-ochen-ustraivaet-2486631/",
-    "at": "2026-12-15T21:18:46.288607+00:00",
-    "status": "editor_rejected",
-    "title": "Гаврилов — о продлении контракта Максименко со «Спартаком»: «Меня как болельщика его игра не очень устраивает»",
-    "review_reason": "В тексте утверждается, что клуб продлил контракт Александра Максименко до 2030 года, однако в предоставленных фрагментах нет ни одного, подтверждающего эту дату или срок продления. Все остальные факты (недовольство Гаврилова, количество матчей, дебют 2017 года, статистика сезона‑2026/27) имеют подтверждения, но отсутствие подтверждения ключевого условия контракта делает новость неполной и недостов",
-    "scores": null
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-u-internasonala-net-sredstv-dlya-obyazatelnogo-vykupa-vilyagry-u-cska-2486680/",
-    "at": "2026-12-15T21:29:07.397107+00:00",
-    "status": "quality_threshold",
-    "title": "Источник: у «Интернасьонала» нет средств для обязательного выкупа Вильягры у ЦСКА",
-    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/movsesyan-rasskazal-o-priglasheniyah-spartaka-na-mezhdunarodnye-turniry-2486645/",
     "at": "2026-12-15T21:32:09.861691+00:00",
@@ -131445,27 +131422,35 @@
     "title": "«Я ненавижу Malr1ne Dota 2» — ATF дополнил описание канала в Telegram",
     "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
     "scores": null
+   },
+   {
+    "id": "not-me-zamenil-aidar-v-matche-team-spirit-academy-protiv-monaspa-na-cis-battle-5",
+    "at": "2026-12-16T12:35:21.700827+00:00",
+    "status": "no_valid_draft",
+    "title": "Not me заменил Aidar в матче Team Spirit Academy против Monaspa на CIS Battle 5"
+   },
+   {
+    "id": "https://www.sport-express.ru/hockey/nhl/news/vashington-vpervye-v-istorii-kluba-oderzhal-pyat-pobed-podryad-v-ramkah-odnogo-vyezda-v-nhl-sezon-2026-27-2486911/",
+    "at": "2026-12-16T12:37:05.569076+00:00",
+    "status": "embeddings_unavailable",
+    "title": "«Вашингтон» впервые в истории клуба одержал пять побед подряд в рамках одного выезда в НХЛ",
+    "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/v-rodine-oprovergli-informaciyu-ob-interese-k-zhigo-2486923/",
+    "at": "2026-12-16T12:41:58.594531+00:00",
+    "status": "embeddings_unavailable",
+    "title": "В «Родине» опровергли информацию об интересе к Жиго",
+    "error": "AttributeError"
    }
   ],
   "deferred": {
-   "0d266bcbd90121f43da4": "2026-12-16T15:29:42.117405+03:00",
-   "b23a06bd224258b03f81": "2026-12-16T15:29:42.117405+03:00",
-   "cb4f9feb4c8b9d0a3c35": "2026-12-16T15:29:42.117405+03:00",
-   "62d36a7692553fa92e50": "2026-12-16T15:29:42.117405+03:00",
-   "297dc28f395684b9d499": "2026-12-16T15:29:42.117405+03:00",
-   "253e49093ee3327ac40f": "2026-12-16T15:29:42.117405+03:00",
-   "ddcd20ecbde31392a149": "2026-12-16T15:31:42.670938+03:00",
-   "52cae44557e461f0043a": "2026-12-16T15:31:42.670938+03:00",
-   "9e67a891ec5d193e0756": "2026-12-16T15:31:42.670938+03:00",
-   "5b268b19844be9216ca5": "2026-12-16T15:31:42.670938+03:00",
-   "337e783f5f50833bdfa9": "2026-12-16T15:31:42.670938+03:00",
    "11fce4e61a41fa4e2c06": "2026-12-16T15:37:17.749828+03:00",
    "d369804b3f758177c06a": "2026-12-16T15:37:17.749828+03:00",
    "cd600091839f4c6ba23d": "2026-12-16T15:37:17.749828+03:00",
    "65e6d1b071c64b0a156f": "2026-12-16T15:37:17.749828+03:00",
    "22dc65cf763e0112b23e": "2026-12-16T15:37:17.749828+03:00",
    "5952ae3e2b5d3b594985": "2026-12-16T15:37:17.749828+03:00",
-   "da1fe3d4835538e3d7fe": "2026-12-16T15:31:05.595905+03:00",
    "443051c9a64562b5839b": "2026-12-16T15:41:05.595905+03:00",
    "68ed60384879ee37dc00": "2026-12-16T15:41:05.595905+03:00",
    "37e96ca10a2b955c9c6b": "2026-12-16T15:41:05.595905+03:00",
@@ -131476,7 +131461,12 @@
    "fc1bbd59ba3674c0fe2d": "2026-12-16T15:45:05.262019+03:00",
    "c5a0db106134b150c230": "2026-12-16T15:45:05.262019+03:00",
    "bda45be5b141f6accb8c": "2026-12-16T15:45:05.262019+03:00",
-   "59493d3043354e996ffe": "2026-12-16T15:45:05.262019+03:00"
+   "59493d3043354e996ffe": "2026-12-16T15:45:05.262019+03:00",
+   "da1fe3d4835538e3d7fe": "2026-12-16T15:44:26.907687+03:00",
+   "0d266bcbd90121f43da4": "2026-12-16T15:44:26.907687+03:00",
+   "ddcd20ecbde31392a149": "2026-12-16T15:54:26.907687+03:00",
+   "79d4dfa43f55b47dd3bd": "2026-12-16T15:54:26.907687+03:00",
+   "777b8bd0c18b82805320": "2026-12-16T15:44:26.907687+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
