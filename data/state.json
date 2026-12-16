@@ -516,7 +516,7 @@
   "kibersport-smenka-snyalas-s-zhenskogo-turnira-po-fortnite-posle-obvinenii-v-tom",
   "https://www.sport-express.ru/football/rfpl/news/rubin-vykupil-urozova-u-samarkandskogo-dinamo-2486847/"
  ],
- "news_i": 5,
+ "news_i": 2,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1578,7 +1578,7 @@
  "value_day": "2026-12-16",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-16",
- "site_stamp": "1885|12684|2026-12-16 14|6|b83a4e6a66e53ead",
+ "site_stamp": "1886|12685|2026-12-16 14|6|3c42d5a2bba40716",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1719,7 +1719,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-16T14:55:13.400179+03:00",
+ "news_next": "2026-12-16T15:00:19.571963+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -1757,7 +1757,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 12684,
+ "dz_last": 12685,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -2098,7 +2098,7 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 12684,
+ "vk_story_last": 12685,
  "vk_story_err": null,
  "push_weekly": "2026-49",
  "vk_story_at": 1797382300.6189673,
@@ -3830,15 +3830,15 @@
   "model": {
    "weight": 0.0,
    "status": "baseline_better",
-   "settled_matches": 519,
+   "settled_matches": 520,
    "required_matches": 100,
-   "trained_at": "2026-12-16T11:53:13.400179+00:00",
+   "trained_at": "2026-12-16T11:58:19.571963+00:00",
    "candidate_weight": 0.0,
    "train_matches": 410,
-   "validation_matches": 109,
+   "validation_matches": 110,
    "validation_from": "2026-12-09T00:00:00+00:00",
-   "validation_logloss": 3.036400553671183,
-   "validation_baseline_logloss": 3.036400553671183
+   "validation_logloss": 3.030266807448843,
+   "validation_baseline_logloss": 3.030266807448843
   },
   "sport_models": {
    "hockey": {
@@ -3912,7 +3912,7 @@
   "quote_matches": 698
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-16T14:53:13.400179+03:00",
+  "last_poll": "2026-12-16T14:58:19.571963+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -4789,7 +4789,7 @@
    "401910127": "pre",
    "401910128": "pre",
    "401910129": "pre",
-   "401877526": "in",
+   "401877526": "post",
    "401877544": "post",
    "401892157": "post",
    "401901986": "pre",
@@ -12351,8 +12351,8 @@
   },
   "tennis|WTA|187594": {
    "reason": "no_real_odds",
-   "checked_at": "2026-12-16T11:30:26.372173+00:00",
-   "kickoff": "2026-12-16T15:30:00+03:00",
+   "checked_at": "2026-12-16T11:58:49.900455+00:00",
+   "kickoff": "2026-12-16T16:00:00+03:00",
    "sport": "tennis",
    "id": "187594",
    "home": "Сара Соррибес Тормо",
@@ -67148,7 +67148,7 @@
     }
    },
    "football|JPN|401877544": {
-    "status": "open",
+    "status": "settled",
     "id": "401877544",
     "sport": "football",
     "div": "JPN",
@@ -67251,7 +67251,10 @@
        "price_kind": "author_recorded"
       }
      ]
-    }
+    },
+    "settled_at": "2026-12-16T11:58:19.571963+00:00",
+    "hit": false,
+    "profit_pct": -0.5
    }
   }
  },
@@ -130783,41 +130786,53 @@
   "usage_day": "2026-12-16",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 102,
-    "tokens": 77978,
-    "rate_limited": 53
+    "requests": 104,
+    "tokens": 79410,
+    "rate_limited": 54
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 80,
+    "requests": 81,
     "tokens": 83575,
-    "rate_limited": 30
+    "rate_limited": 31
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 95,
+    "requests": 103,
     "tokens": 0,
-    "rate_limited": 95
+    "rate_limited": 103
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 100,
+    "requests": 108,
     "tokens": 70953,
-    "rate_limited": 77
+    "rate_limited": 85
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 136,
-    "tokens": 225633,
+    "requests": 148,
+    "tokens": 246960,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
     "status": 429
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1881
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 999
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -130833,13 +130848,13 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1849
+    "tokens": 1856
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 972
+    "tokens": 1913
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -130855,13 +130870,13 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1885
+    "tokens": 1968
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2140
+    "tokens": 1092
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -130872,39 +130887,9 @@
     "provider": "OPENROUTER_KEY",
     "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1117
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-u-internasonala-net-sredstv-dlya-obyazatelnogo-vykupa-vilyagry-u-cska-2486680/",
-    "at": "2026-12-15T19:36:34.491480+00:00",
-    "status": "quality_threshold",
-    "title": "Источник: у «Интернасьонала» нет средств для обязательного выкупа Вильягры у ЦСКА",
-    "review_reason": "Исправь замечания: complete_sentences. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
-    "scores": null
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/movsesyan-rasskazal-o-priglasheniyah-spartaka-na-mezhdunarodnye-turniry-2486645/",
-    "at": "2026-12-15T19:42:35.165639+00:00",
-    "status": "editor_rejected",
-    "title": "Мовсесьян рассказал о приглашениях «Спартака» на международные турниры",
-    "review_reason": "В абзаце 1 числа 0:2 и 2:0 не подтверждены фрагментами",
-    "scores": null
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/gavrilov-o-prodlenii-kontrakta-maksimenko-so-spartakom-menya-kak-bolelschika-ego-igra-ne-ochen-ustraivaet-2486631/",
-    "at": "2026-12-15T19:48:51.863831+00:00",
-    "status": "quality_threshold",
-    "title": "Гаврилов — о продлении контракта Максименко со «Спартаком»: «Меня как болельщика его игра не очень устраивает»",
-    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/tarasov-o-vozmozhnom-transfere-kislyaka-v-galatasaray-nuzhno-probovat-i-pytatsya-razvivatsya-2486682/",
     "at": "2026-12-15T19:58:33.552775+00:00",
@@ -131439,6 +131424,28 @@
     "title": "«Зенит» может выкупить защитника «Спартака» Денисова",
     "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
     "scores": null
+   },
+   {
+    "id": "not-me-zamenil-aidar-v-matche-team-spirit-academy-protiv-monaspa-na-cis-battle-5",
+    "at": "2026-12-16T11:59:47.006055+00:00",
+    "status": "no_valid_draft",
+    "title": "Not me заменил Aidar в матче Team Spirit Academy против Monaspa на CIS Battle 5"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/agent-zhigo-soobschil-chto-ne-vedet-peregovory-o-vozmozhnom-transfere-zaschitnika-v-rodinu-2486910/",
+    "at": "2026-12-16T12:05:26.201607+00:00",
+    "status": "quality_threshold",
+    "title": "Агент Жиго сообщил, что не ведет переговоры о возможном трансфере защитника в «Родину»",
+    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
+   },
+   {
+    "id": "ya-nenavizhu-malr1ne-dota-2-atf-dopolnil-opisaniye-kanala-v-telegram",
+    "at": "2026-12-16T12:09:25.997973+00:00",
+    "status": "editor_rejected",
+    "title": "«Я ненавижу Malr1ne Dota 2» — ATF дополнил описание канала в Telegram",
+    "review_reason": "Неверно выбраны подтверждения чисел для абзацев: [2]",
+    "scores": null
    }
   ],
   "deferred": {
@@ -131450,11 +131457,9 @@
    "f691804f212a8ea4155a": "2026-12-16T15:00:48.755634+03:00",
    "ddcd20ecbde31392a149": "2026-12-16T15:05:24.497455+03:00",
    "5b268b19844be9216ca5": "2026-12-16T15:05:24.497455+03:00",
-   "f06f5764ca775606eeef": "2026-12-16T14:55:24.497455+03:00",
    "fc1bbd59ba3674c0fe2d": "2026-12-16T15:05:24.497455+03:00",
    "cd600091839f4c6ba23d": "2026-12-16T15:05:24.497455+03:00",
    "65e6d1b071c64b0a156f": "2026-12-16T15:05:24.497455+03:00",
-   "da1fe3d4835538e3d7fe": "2026-12-16T14:57:41.309664+03:00",
    "7afc879e9cca506dbba1": "2026-12-16T15:07:41.309664+03:00",
    "e9619607d5817a92c574": "2026-12-16T15:07:41.309664+03:00",
    "1051cdd2836f50e82d8b": "2026-12-16T15:07:41.309664+03:00",
@@ -131465,7 +131470,11 @@
    "6a772a837b5bdd5d5a6d": "2026-12-16T15:13:13.400179+03:00",
    "03b3e699ce475e75e66f": "2026-12-16T15:13:13.400179+03:00",
    "69f04a67c2548ae448f3": "2026-12-16T15:13:13.400179+03:00",
-   "cff7c158c3ef68b30c32": "2026-12-16T15:13:13.400179+03:00"
+   "cff7c158c3ef68b30c32": "2026-12-16T15:13:13.400179+03:00",
+   "c5a0db106134b150c230": "2026-12-16T15:18:19.571963+03:00",
+   "da1fe3d4835538e3d7fe": "2026-12-16T15:08:19.571963+03:00",
+   "e85645cc955824cee701": "2026-12-16T15:18:19.571963+03:00",
+   "bda45be5b141f6accb8c": "2026-12-16T15:18:19.571963+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
