@@ -516,7 +516,7 @@
   "kibersport-smenka-snyalas-s-zhenskogo-turnira-po-fortnite-posle-obvinenii-v-tom",
   "https://www.sport-express.ru/football/rfpl/news/rubin-vykupil-urozova-u-samarkandskogo-dinamo-2486847/"
  ],
- "news_i": 3,
+ "news_i": 5,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1719,7 +1719,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-16T15:49:09.897983+03:00",
+ "news_next": "2026-12-16T15:56:45.747853+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3890,10 +3890,10 @@
    }
   },
   "source": {
-   "last_success": "2026-12-16T12:34:26.907687+00:00",
-   "parsed": 347,
-   "added": 45,
-   "discovered_matches": 24,
+   "last_success": "2026-12-16T12:54:45.747853+00:00",
+   "parsed": 346,
+   "added": 52,
+   "discovered_matches": 23,
    "pages": 17,
    "errors": [],
    "parsed_by_sport": {
@@ -3902,17 +3902,17 @@
     "basketball": 50,
     "tennis": 50,
     "csgo": 50,
-    "dota2": 47
+    "dota2": 46
    }
   },
   "error": null,
-  "tips": 51003,
+  "tips": 51022,
   "snapshots": 1146,
-  "unmapped_markets": 74147,
+  "unmapped_markets": 74180,
   "quote_matches": 698
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-16T15:47:09.897983+03:00",
+  "last_poll": "2026-12-16T15:54:45.747853+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -130791,32 +130791,54 @@
   "usage_day": "2026-12-16",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 113,
-    "tokens": 82296,
-    "rate_limited": 61
+    "requests": 115,
+    "tokens": 83921,
+    "rate_limited": 62
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 90,
-    "tokens": 87066,
-    "rate_limited": 38
+    "requests": 92,
+    "tokens": 88124,
+    "rate_limited": 39
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 124,
+    "requests": 126,
     "tokens": 0,
-    "rate_limited": 124
+    "rate_limited": 126
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 129,
+    "requests": 131,
     "tokens": 70953,
-    "rate_limited": 106
+    "rate_limited": 108
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 186,
-    "tokens": 308730,
+    "requests": 189,
+    "tokens": 314210,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1625
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1058
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
    {
     "provider": "OPENROUTER_KEY",
     "model": "google/gemma-4-31b-it:free",
@@ -130831,16 +130853,32 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1941
+    "tokens": 1975
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2293
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1212
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/movsesyan-rasskazal-o-priglasheniyah-spartaka-na-mezhdunarodnye-turniry-2486645/",
-    "at": "2026-12-15T21:55:53.772208+00:00",
-    "status": "photo_unavailable",
-    "title": "Мовсесьян рассказал о приглашениях «Спартака» на международные турниры"
-   },
    {
     "id": "https://www.sport-express.ru/basketball/nba/news/zaschitnik-yuty-darrin-piterson-propustit-odnu-dve-nedeli-iz-za-rastyazheniya-myshc-pahovoy-oblasti-2486718/",
     "at": "2026-12-15T22:03:12.500291+00:00",
@@ -131394,23 +131432,34 @@
     "at": "2026-12-16T12:54:18.922018+00:00",
     "status": "no_valid_draft",
     "title": "Not me заменил Aidar в матче Team Spirit Academy против Monaspa на CIS Battle 5"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/v-rodine-oprovergli-informaciyu-ob-interese-k-zhigo-2486923/",
+    "at": "2026-12-16T12:58:07.120661+00:00",
+    "status": "unsupported_name",
+    "title": "В «Родине» опровергли информацию об интересе к Жиго",
+    "review_reason": "",
+    "scores": null
    }
   ],
   "deferred": {
-   "ddcd20ecbde31392a149": "2026-12-16T15:54:26.907687+03:00",
-   "79d4dfa43f55b47dd3bd": "2026-12-16T15:54:26.907687+03:00",
    "337e783f5f50833bdfa9": "2026-12-16T16:02:13.496359+03:00",
    "11fce4e61a41fa4e2c06": "2026-12-16T16:02:13.496359+03:00",
    "d369804b3f758177c06a": "2026-12-16T16:02:13.496359+03:00",
    "cd600091839f4c6ba23d": "2026-12-16T16:02:13.496359+03:00",
    "65e6d1b071c64b0a156f": "2026-12-16T16:02:13.496359+03:00",
-   "22dc65cf763e0112b23e": "2026-12-16T15:52:13.496359+03:00",
    "e85645cc955824cee701": "2026-12-16T16:07:09.897983+03:00",
    "da1fe3d4835538e3d7fe": "2026-12-16T15:57:09.897983+03:00",
    "0d266bcbd90121f43da4": "2026-12-16T16:07:09.897983+03:00",
    "b23a06bd224258b03f81": "2026-12-16T16:07:09.897983+03:00",
    "cb4f9feb4c8b9d0a3c35": "2026-12-16T16:07:09.897983+03:00",
-   "79784c30b9e5087d5b11": "2026-12-16T16:07:09.897983+03:00"
+   "79784c30b9e5087d5b11": "2026-12-16T16:07:09.897983+03:00",
+   "ddcd20ecbde31392a149": "2026-12-16T16:14:45.747853+03:00",
+   "5952ae3e2b5d3b594985": "2026-12-16T16:14:45.747853+03:00",
+   "59493d3043354e996ffe": "2026-12-16T16:14:45.747853+03:00",
+   "79d4dfa43f55b47dd3bd": "2026-12-16T16:14:45.747853+03:00",
+   "777b8bd0c18b82805320": "2026-12-16T16:14:45.747853+03:00",
+   "cff7c158c3ef68b30c32": "2026-12-16T16:14:45.747853+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
