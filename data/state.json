@@ -1571,7 +1571,7 @@
  "value_day": "2026-12-16",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-16",
- "site_stamp": "1884|12680|2026-12-16 12|6|cc51d4389bbc5f9f",
+ "site_stamp": "1884|12681|2026-12-16 12|6|cc51d4389bbc5f9f",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1712,7 +1712,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-16T12:04:06.733947+03:00",
+ "news_next": "2026-12-16T12:13:27.002136+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -1749,7 +1749,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 12680,
+ "dz_last": 12681,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -2090,7 +2090,7 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 12680,
+ "vk_story_last": 12681,
  "vk_story_err": null,
  "push_weekly": "2026-49",
  "vk_story_at": 1797382300.6189673,
@@ -3905,7 +3905,7 @@
   "quote_matches": 698
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-16T12:02:06.733947+03:00",
+  "last_poll": "2026-12-16T12:07:27.002136+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -130782,28 +130782,28 @@
   "usage_day": "2026-12-16",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 72,
-    "tokens": 65925,
-    "rate_limited": 31
+    "requests": 79,
+    "tokens": 68810,
+    "rate_limited": 36
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 57,
+    "requests": 58,
     "tokens": 75104,
-    "rate_limited": 13
+    "rate_limited": 14
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 39,
+    "requests": 44,
     "tokens": 0,
-    "rate_limited": 39
+    "rate_limited": 44
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 43,
-    "tokens": 48570,
+    "requests": 49,
+    "tokens": 68519,
     "rate_limited": 27
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 41,
-    "tokens": 70968,
+    "requests": 43,
+    "tokens": 74332,
     "rate_limited": 0
    }
   },
@@ -130811,37 +130811,71 @@
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 200,
-    "tokens": 1612
+    "tokens": 3454
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 200,
+    "tokens": 3570
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1280
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 893
+    "tokens": 1910
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 200,
-    "tokens": 1733
+    "tokens": 2636
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 200,
+    "tokens": 2944
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/baltika-mozhet-kupit-zaschitnika-sbornoy-gondurasa-za-100-tysyach-dollarov-2486522/",
-    "at": "2026-12-15T12:33:37.162440+00:00",
-    "status": "photo_unavailable",
-    "title": "«Балтика» может купить защитника сборной Гондураса за 100 тысяч долларов"
-   },
-   {
-    "id": "vlasti-astany-podarili-molodoy-sertifikat-na-pokupku-lixiang-l9-za-pobedu-na",
-    "at": "2026-12-15T12:41:16.787301+00:00",
-    "status": "quantity_relation_mismatch",
-    "title": "Власти Астаны подарили molodoy сертификат на покупку LiXiang L9 за победу на мейджоре",
-    "review_reason": "",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/orenburg-chempion-po-kartochkam-nikogo-v-rpl-ne-nakazyvayut-chasche-2486540/",
     "at": "2026-12-15T12:42:59.224799+00:00",
@@ -131386,13 +131420,24 @@
     "status": "embeddings_unavailable",
     "title": "Менеджер 1w Team о мейджоре: «Из-за поражения в матче за третье место может казаться, что результат неудовлетворительный»",
     "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/tedeev-rasskazal-o-predlozheniyah-ot-klubov-pervoy-ligi-i-iz-za-rubezha-posle-uhoda-iz-akrona-2486840/",
+    "at": "2026-12-16T09:12:58.964364+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Тедеев рассказал о предложениях от клубов Первой лиги и из-за рубежа после ухода из «Акрона»",
+    "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/zenit-mozhet-vykupit-zaschitnika-spartaka-denisova-2486846/",
+    "at": "2026-12-16T09:20:10.394599+00:00",
+    "status": "editor_rejected",
+    "title": "«Зенит» может выкупить защитника «Спартака» Денисова",
+    "review_reason": "В абзаце 4 утверждение о том, что наличие отступных позволяет избежать затяжных переговоров и что стороны могут дойти до согласования личных условий, является домыслом, не подтвержденным исходными данными. Исходники сообщают только о возможности воспользоваться опцией выкупа, но не содержат информации о текущем статусе переговоров или их характере.",
+    "scores": null
    }
   ],
   "deferred": {
-   "62d36a7692553fa92e50": "2026-12-16T12:02:39.448213+03:00",
-   "8bc2ac3fc3f2403c3532": "2026-12-16T12:02:39.448213+03:00",
-   "1051cdd2836f50e82d8b": "2026-12-16T12:02:39.448213+03:00",
-   "3af6aa595410e032cfd5": "2026-12-16T12:02:39.448213+03:00",
    "dbc00622ff65128d7b50": "2026-12-16T12:11:11.639592+03:00",
    "91c29063089a29256d99": "2026-12-16T12:11:11.639592+03:00",
    "6d859445984b5601bdba": "2026-12-16T12:11:11.639592+03:00",
@@ -131416,7 +131461,13 @@
    "6e7e2e6c4d9b8b4bff01": "2026-12-16T12:22:06.733947+03:00",
    "52080e1737237a798acd": "2026-12-16T12:12:06.733947+03:00",
    "2e991bfbb310e91ca680": "2026-12-16T12:12:06.733947+03:00",
-   "7c7307f2268f56045d8a": "2026-12-16T12:22:06.733947+03:00"
+   "7c7307f2268f56045d8a": "2026-12-16T12:22:06.733947+03:00",
+   "62d36a7692553fa92e50": "2026-12-16T12:27:27.002136+03:00",
+   "0eb8c6c23c320c228565": "2026-12-16T12:27:27.002136+03:00",
+   "6969ef9162b9cac38dae": "2026-12-16T12:27:27.002136+03:00",
+   "8bc2ac3fc3f2403c3532": "2026-12-16T12:27:27.002136+03:00",
+   "1051cdd2836f50e82d8b": "2026-12-16T12:17:27.002136+03:00",
+   "69f04a67c2548ae448f3": "2026-12-16T12:27:27.002136+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
