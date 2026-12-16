@@ -1711,7 +1711,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-16T10:23:28.268615+03:00",
+ "news_next": "2026-12-16T10:29:28.658351+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3904,7 +3904,7 @@
   "quote_matches": 698
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-16T10:21:28.227810+03:00",
+  "last_poll": "2026-12-16T10:23:28.658351+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -130617,13 +130617,13 @@
   "usage_day": "2026-12-16",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 20,
+    "requests": 21,
     "tokens": 11471,
-    "rate_limited": 12
+    "rate_limited": 13
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 16,
-    "tokens": 15217,
+    "requests": 17,
+    "tokens": 17262,
     "rate_limited": 7
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -130646,29 +130646,16 @@
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1402
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 865
+    "status": 429
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1426
+    "tokens": 2045
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/italy/news/poluzaschitnik-yuventusa-makkenni-posle-porazheniya-ot-moncy-my-dolzhny-vzyat-otvetstvennost-na-sebya-2486375/",
-    "at": "2026-12-15T05:38:59.234740+00:00",
-    "status": "photo_unavailable",
-    "title": "Полузащитник «Ювентуса» Маккенни после поражения от «Монцы»: «Мы должны взять ответственность на себя»"
-   },
    {
     "id": "https://www.sport-express.ru/hockey/nhl/news/makdevid-zabrosil-200-yu-shaybu-na-vyezde-v-nhl-u-kanadca-ushlo-na-eto-na-100-matchey-bolshe-chem-u-ovechkina-2486398/",
     "at": "2026-12-15T05:39:57.217087+00:00",
@@ -131233,10 +131220,15 @@
     "status": "embeddings_unavailable",
     "title": "Суниев забросил пятую шайбу в сезоне НХЛ",
     "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/vinger-spartaka-poleh-igral-s-temperaturoy-38-9-na-turnire-v-chili-ochen-hotel-na-pole-2486817/",
+    "at": "2026-12-16T07:24:09.295624+00:00",
+    "status": "no_valid_draft",
+    "title": "Вингер «Спартака» Полех играл с температурой 38,9 на турнире в Чили: «Очень хотел на поле»"
    }
   ],
   "deferred": {
-   "0f06b846ef8c9037906d": "2026-12-16T10:17:28.521168+03:00",
    "41e3703a69f8caa8df52": "2026-12-16T10:23:28.785329+03:00",
    "b2820c12d0e6e0224421": "2026-12-16T10:23:28.785329+03:00",
    "62d36a7692553fa92e50": "2026-12-16T10:23:28.785329+03:00",
@@ -131257,7 +131249,9 @@
    "972e7c3053cfc176c117": "2026-12-16T10:37:28.268615+03:00",
    "8ae960503a37d3970fd9": "2026-12-16T10:37:28.268615+03:00",
    "65e6d1b071c64b0a156f": "2026-12-16T10:37:28.268615+03:00",
-   "45393133b689c34c1a11": "2026-12-16T10:37:28.268615+03:00"
+   "45393133b689c34c1a11": "2026-12-16T10:37:28.268615+03:00",
+   "3af6aa595410e032cfd5": "2026-12-16T10:33:28.658351+03:00",
+   "0f06b846ef8c9037906d": "2026-12-16T10:43:28.658351+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
