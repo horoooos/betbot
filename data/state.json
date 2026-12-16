@@ -519,7 +519,7 @@
   "https://www.sport-express.ru/cybersport/esports/news/stali-izvestny-pobediteli-vo-vseh-nominaciyah-premii-slay-pri-podderzhke-winline-2487044/",
   "https://www.sport-express.ru/cybersport/esports/news/kirill-5opka-baranov-stal-pobeditelem-v-nominacii-luchshiy-minecraft-strimer-premii-slay-pri-podderzhke-winline-2487006/"
  ],
- "news_i": 3,
+ "news_i": 5,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1722,7 +1722,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-17T01:34:05.461822+03:00",
+ "news_next": "2026-12-17T01:36:05.956402+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3729,7 +3729,7 @@
   "external_sources": {
    "providers": {
     "legalbet": {
-     "at": "2026-12-16T22:03:44.520299+00:00",
+     "at": "2026-12-16T22:34:05.956402+00:00",
      "status": "ok",
      "discovered": 5,
      "pages": 5,
@@ -3740,29 +3740,29 @@
      "contexts": 5
     },
     "livesport": {
-     "at": "2026-12-16T22:03:44.520299+00:00",
+     "at": "2026-12-16T22:34:05.956402+00:00",
      "status": "ok",
-     "discovered": 26,
+     "discovered": 16,
      "pages": 6,
      "opinions": 0,
      "mapped": 0,
-     "articles_available": 41,
-     "next_offset": 29,
-     "contexts": 4
+     "articles_available": 36,
+     "next_offset": 19,
+     "contexts": 6
     },
     "metaratings": {
-     "at": "2026-12-16T22:03:44.520299+00:00",
+     "at": "2026-12-16T22:34:05.956402+00:00",
      "status": "ok",
      "discovered": 9,
      "pages": 6,
      "opinions": 24,
-     "mapped": 3,
+     "mapped": 2,
      "articles_available": 31,
-     "next_offset": 10,
+     "next_offset": 7,
      "contexts": 6
     },
     "rb": {
-     "at": "2026-12-16T22:03:44.520299+00:00",
+     "at": "2026-12-16T22:34:05.956402+00:00",
      "status": "ok",
      "discovered": 1,
      "pages": 1,
@@ -3773,7 +3773,7 @@
      "contexts": 1
     },
     "vseprosport": {
-     "at": "2026-12-16T22:03:44.520299+00:00",
+     "at": "2026-12-16T22:34:05.956402+00:00",
      "status": "ok",
      "discovered": 5,
      "pages": 3,
@@ -3918,7 +3918,7 @@
   "quote_matches": 709
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-17T01:32:05.461822+03:00",
+  "last_poll": "2026-12-17T01:34:05.956402+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -131945,32 +131945,54 @@
   "usage_day": "2026-12-17",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 18,
-    "tokens": 8008,
-    "rate_limited": 13
+    "requests": 20,
+    "tokens": 9908,
+    "rate_limited": 14
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 18,
-    "tokens": 4761,
-    "rate_limited": 13
+    "requests": 20,
+    "tokens": 5946,
+    "rate_limited": 14
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 42,
+    "requests": 43,
     "tokens": 0,
-    "rate_limited": 42
+    "rate_limited": 43
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 42,
+    "requests": 43,
     "tokens": 0,
-    "rate_limited": 42
+    "rate_limited": 43
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 64,
-    "tokens": 120241,
+    "requests": 65,
+    "tokens": 122709,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1900
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1185
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
    {
     "provider": "OPENROUTER_KEY",
     "model": "google/gemma-4-31b-it:free",
@@ -131985,16 +132007,10 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 3176
+    "tokens": 2468
    }
   ],
   "checks": [
-   {
-    "id": "sbornaya-kazakhstana-c-baxa-poterpela-dva-porazheniya-podryad-na-iesf-world",
-    "at": "2026-12-16T16:29:43.508608+00:00",
-    "status": "no_valid_draft",
-    "title": "Сборная Казахстана c BAXA потерпела два поражения подряд на IESF World Esports Championship 2026 по Dota 2"
-   },
    {
     "id": "https://www.sport-express.ru/football/england/news/arsenal-prodlil-kontrakt-s-zaschitnikom-timberom-2486867/",
     "at": "2026-12-16T16:31:12.913821+00:00",
@@ -132562,6 +132578,13 @@
     "at": "2026-12-16T22:31:55.570725+00:00",
     "status": "no_valid_draft",
     "title": "«Не удивлюсь, если TI 2027 не будет. Valve не говорила, что он будет» — интервью с NS о Dota 2, стримерах и Twitch"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-berdyev-ne-vozglavit-lokomotiv-iz-za-raznoglasiy-po-usloviyam-kontrakta-2487010/",
+    "at": "2026-12-16T22:35:53.483043+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Источник: Бердыев не возглавит «Локомотив» из-за разногласий по условиям контракта",
+    "error": "AttributeError"
    }
   ],
   "deferred": {
@@ -132581,16 +132604,19 @@
    "d01d5750caa55ffab0ce": "2026-12-17T01:39:40.051787+03:00",
    "cc4b6fe96285c96fbebb": "2026-12-17T01:39:40.051787+03:00",
    "50c816384f471f51beb7": "2026-12-17T01:42:54.881761+03:00",
-   "edcfea706ef54fe221b0": "2026-12-17T01:32:54.881761+03:00",
    "6ae9dc9806f1e54428af": "2026-12-17T01:42:54.881761+03:00",
-   "773fe33ab59d810df1d7": "2026-12-17T01:32:54.881761+03:00",
-   "697f78e9c07dc9f4ea85": "2026-12-17T01:32:54.881761+03:00",
    "cfc42391738ecf24c661": "2026-12-17T01:52:05.461822+03:00",
    "da20ef98923869d09aa2": "2026-12-17T01:52:05.461822+03:00",
    "8f80273f038bc65e9908": "2026-12-17T01:52:05.461822+03:00",
    "09891248b1b2d2b6dfbe": "2026-12-17T01:52:05.461822+03:00",
    "52fab480f48e9eb28df5": "2026-12-17T01:52:05.461822+03:00",
-   "99d9fa3d41139f611b1d": "2026-12-17T01:52:05.461822+03:00"
+   "99d9fa3d41139f611b1d": "2026-12-17T01:52:05.461822+03:00",
+   "8fdd0bc601cbd515d77b": "2026-12-17T01:54:05.956402+03:00",
+   "7acb4cf6333b3d85eb94": "2026-12-17T01:54:05.956402+03:00",
+   "0d507761f4e20203c7c3": "2026-12-17T01:54:05.956402+03:00",
+   "8d59a17b81429490a118": "2026-12-17T01:44:05.956402+03:00",
+   "a56ad423d9fcd3a7ceeb": "2026-12-17T01:54:05.956402+03:00",
+   "f3916d5cc4df113e6f61": "2026-12-17T01:54:05.956402+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
