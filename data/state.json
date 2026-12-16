@@ -516,7 +516,7 @@
   "kibersport-smenka-snyalas-s-zhenskogo-turnira-po-fortnite-posle-obvinenii-v-tom",
   "https://www.sport-express.ru/football/rfpl/news/rubin-vykupil-urozova-u-samarkandskogo-dinamo-2486847/"
  ],
- "news_i": 3,
+ "news_i": 5,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1719,7 +1719,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-16T15:11:42.117405+03:00",
+ "news_next": "2026-12-16T15:13:42.670938+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3726,29 +3726,29 @@
   "external_sources": {
    "providers": {
     "legalbet": {
-     "at": "2026-12-16T11:40:48.755634+00:00",
+     "at": "2026-12-16T12:11:42.670938+00:00",
      "status": "ok",
-     "discovered": 2,
-     "pages": 2,
-     "opinions": 2,
+     "discovered": 3,
+     "pages": 3,
+     "opinions": 3,
      "mapped": 0,
      "articles_available": 11,
-     "next_offset": 2,
-     "contexts": 2
+     "next_offset": 5,
+     "contexts": 3
     },
     "livesport": {
-     "at": "2026-12-16T11:40:48.755634+00:00",
+     "at": "2026-12-16T12:11:42.670938+00:00",
      "status": "ok",
      "discovered": 6,
      "pages": 6,
      "opinions": 8,
      "mapped": 4,
-     "articles_available": 39,
+     "articles_available": 41,
      "next_offset": 9,
      "contexts": 6
     },
     "metaratings": {
-     "at": "2026-12-16T11:40:48.755634+00:00",
+     "at": "2026-12-16T12:11:42.670938+00:00",
      "status": "ok",
      "discovered": 2,
      "pages": 2,
@@ -3759,7 +3759,7 @@
      "contexts": 2
     },
     "rb": {
-     "at": "2026-12-16T11:40:48.755634+00:00",
+     "at": "2026-12-16T12:11:42.670938+00:00",
      "status": "unavailable",
      "discovered": 0,
      "pages": 0,
@@ -3768,20 +3768,20 @@
      "error": "ValueError"
     },
     "vseprosport": {
-     "at": "2026-12-16T11:40:48.755634+00:00",
+     "at": "2026-12-16T12:11:42.670938+00:00",
      "status": "ok",
-     "discovered": 6,
-     "pages": 6,
+     "discovered": 5,
+     "pages": 5,
      "opinions": 0,
      "mapped": 0,
      "articles_available": 10,
      "next_offset": 7,
-     "contexts": 5
+     "contexts": 4
     }
    },
    "opinions": 286,
    "snapshots": 0,
-   "contexts": 896,
+   "contexts": 897,
    "model": {
     "weight": 0.0,
     "status": "collecting",
@@ -3912,7 +3912,7 @@
   "quote_matches": 698
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-16T15:09:42.117405+03:00",
+  "last_poll": "2026-12-16T15:11:42.670938+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -130791,75 +130791,47 @@
   "usage_day": "2026-12-16",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 104,
+    "requests": 105,
     "tokens": 79410,
-    "rate_limited": 54
+    "rate_limited": 55
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 81,
-    "tokens": 83575,
-    "rate_limited": 31
+    "requests": 83,
+    "tokens": 85136,
+    "rate_limited": 32
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 103,
+    "requests": 105,
     "tokens": 0,
-    "rate_limited": 103
+    "rate_limited": 105
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 108,
+    "requests": 110,
     "tokens": 70953,
-    "rate_limited": 85
+    "rate_limited": 87
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 148,
-    "tokens": 246960,
+    "requests": 152,
+    "tokens": 252493,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
     "status": 429
    },
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1561
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
     "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1881
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 999
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1856
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1913
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -130875,13 +130847,13 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1968
+    "tokens": 840
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1092
+    "tokens": 1946
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -130892,17 +130864,21 @@
     "provider": "OPENROUTER_KEY",
     "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1034
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1713
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/tarasov-o-vozmozhnom-transfere-kislyaka-v-galatasaray-nuzhno-probovat-i-pytatsya-razvivatsya-2486682/",
-    "at": "2026-12-15T19:58:33.552775+00:00",
-    "status": "editor_rejected",
-    "title": "Тарасов — о возможном трансфере Кисляка в «Галатасарай»: «Нужно пробовать и пытаться развиваться»",
-    "review_reason": "В абзаце 2 числа 25 и 5 не подтверждены.",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-u-internasonala-net-sredstv-dlya-obyazatelnogo-vykupa-vilyagry-u-cska-2486680/",
     "at": "2026-12-15T20:01:53.843091+00:00",
@@ -131451,6 +131427,13 @@
     "title": "«Я ненавижу Malr1ne Dota 2» — ATF дополнил описание канала в Telegram",
     "review_reason": "Неверно выбраны подтверждения чисел для абзацев: [2]",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/grishin-dlya-menya-glebov-luchshiy-igrok-rpl-bez-nego-trudno-seychas-predstavit-dinamo-2486865/",
+    "at": "2026-12-16T12:15:02.530155+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Гришин: «Для меня Глебов — лучший игрок РПЛ, без него трудно сейчас представить «Динамо»",
+    "error": "AttributeError"
    }
   ],
   "deferred": {
@@ -131468,7 +131451,13 @@
    "cb4f9feb4c8b9d0a3c35": "2026-12-16T15:29:42.117405+03:00",
    "62d36a7692553fa92e50": "2026-12-16T15:29:42.117405+03:00",
    "297dc28f395684b9d499": "2026-12-16T15:29:42.117405+03:00",
-   "253e49093ee3327ac40f": "2026-12-16T15:29:42.117405+03:00"
+   "253e49093ee3327ac40f": "2026-12-16T15:29:42.117405+03:00",
+   "ddcd20ecbde31392a149": "2026-12-16T15:31:42.670938+03:00",
+   "52cae44557e461f0043a": "2026-12-16T15:31:42.670938+03:00",
+   "9e67a891ec5d193e0756": "2026-12-16T15:31:42.670938+03:00",
+   "5b268b19844be9216ca5": "2026-12-16T15:31:42.670938+03:00",
+   "f06f5764ca775606eeef": "2026-12-16T15:21:42.670938+03:00",
+   "337e783f5f50833bdfa9": "2026-12-16T15:31:42.670938+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
