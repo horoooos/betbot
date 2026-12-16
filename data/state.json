@@ -519,7 +519,7 @@
   "https://www.sport-express.ru/cybersport/esports/news/stali-izvestny-pobediteli-vo-vseh-nominaciyah-premii-slay-pri-podderzhke-winline-2487044/",
   "https://www.sport-express.ru/cybersport/esports/news/kirill-5opka-baranov-stal-pobeditelem-v-nominacii-luchshiy-minecraft-strimer-premii-slay-pri-podderzhke-winline-2487006/"
  ],
- "news_i": 1,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1722,7 +1722,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-17T01:38:08.451818+03:00",
+ "news_next": "2026-12-17T01:46:37.541329+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3918,7 +3918,7 @@
   "quote_matches": 709
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-17T01:36:08.451818+03:00",
+  "last_poll": "2026-12-17T01:44:37.541329+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -131945,32 +131945,37 @@
   "usage_day": "2026-12-17",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 21,
+    "requests": 22,
     "tokens": 9908,
-    "rate_limited": 15
+    "rate_limited": 16
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 21,
+    "requests": 22,
     "tokens": 5946,
-    "rate_limited": 15
+    "rate_limited": 16
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 47,
+    "requests": 49,
     "tokens": 0,
-    "rate_limited": 47
+    "rate_limited": 49
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 47,
+    "requests": 49,
     "tokens": 0,
-    "rate_limited": 47
+    "rate_limited": 49
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 71,
-    "tokens": 132453,
+    "requests": 75,
+    "tokens": 139375,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
@@ -131990,7 +131995,13 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2084
+    "tokens": 1905
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1071
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -132006,61 +132017,16 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1119
+    "tokens": 1849
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2029
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2165
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2347
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": "unavailable",
-    "error": "ReadTimeout"
+    "tokens": 2097
    }
   ],
   "checks": [
-   {
-    "id": "roblox-stala-kibersportivnoi-distsiplinoi-i-voshla-v-programmu-esports-nations",
-    "at": "2026-12-16T16:35:27.378227+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Roblox стала киберспортивной дисциплиной и вошла в программу Esports Nations Cup 2027",
-    "error": "AttributeError"
-   },
    {
     "id": "https://www.sport-express.ru/hockey/khl/news/vaysfeld-obyasnil-pochemu-sudi-zaschitali-pobednyy-gol-spartaka-v-derbi-s-dinamo-2486967/",
     "at": "2026-12-16T16:38:05.890794+00:00",
@@ -132630,21 +132596,17 @@
     "title": "RAMZES666 о поражении в номинации «лучший Dota-стример» на SLAY 2026: «Побрили, как всегда. Главный лох года, походу»",
     "review_reason": "Неверно выбраны подтверждения чисел для абзацев: [\"1\", \"2\", \"3\"]",
     "scores": null
+   },
+   {
+    "id": "chopper-shadowkek-i-strogo-poboryut-sya-za-zvaniye-luchshego-strimera-cs2-na",
+    "at": "2026-12-16T22:48:15.893101+00:00",
+    "status": "quality_threshold",
+    "title": "Chopper, shadowkek и StRoGo поборются за звание лучшего стримера CS2 на HLTV Awards 2026",
+    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
    }
   ],
   "deferred": {
-   "45b7246fc79b98ab2146": "2026-12-17T01:36:45.111821+03:00",
-   "a0ced009586a1f316a95": "2026-12-17T01:36:45.111821+03:00",
-   "c8be2c47b678c4e053b3": "2026-12-17T01:36:45.111821+03:00",
-   "f1603e0ed66960d1915f": "2026-12-17T01:36:45.111821+03:00",
-   "379f4a7b191d1d671b4e": "2026-12-17T01:36:45.111821+03:00",
-   "410191a5f828ee8cae99": "2026-12-17T01:39:40.051787+03:00",
-   "6c55996285e1df44edec": "2026-12-17T01:39:40.051787+03:00",
-   "b120e1e8622a3475fa89": "2026-12-17T01:39:40.051787+03:00",
-   "d01d5750caa55ffab0ce": "2026-12-17T01:39:40.051787+03:00",
-   "cc4b6fe96285c96fbebb": "2026-12-17T01:39:40.051787+03:00",
-   "50c816384f471f51beb7": "2026-12-17T01:42:54.881761+03:00",
-   "6ae9dc9806f1e54428af": "2026-12-17T01:42:54.881761+03:00",
    "cfc42391738ecf24c661": "2026-12-17T01:52:05.461822+03:00",
    "da20ef98923869d09aa2": "2026-12-17T01:52:05.461822+03:00",
    "8f80273f038bc65e9908": "2026-12-17T01:52:05.461822+03:00",
@@ -132654,7 +132616,6 @@
    "8fdd0bc601cbd515d77b": "2026-12-17T01:54:05.956402+03:00",
    "7acb4cf6333b3d85eb94": "2026-12-17T01:54:05.956402+03:00",
    "0d507761f4e20203c7c3": "2026-12-17T01:54:05.956402+03:00",
-   "8d59a17b81429490a118": "2026-12-17T01:44:05.956402+03:00",
    "a56ad423d9fcd3a7ceeb": "2026-12-17T01:54:05.956402+03:00",
    "f3916d5cc4df113e6f61": "2026-12-17T01:54:05.956402+03:00",
    "51c09b442f978b3273a4": "2026-12-17T01:56:08.451818+03:00",
@@ -132662,7 +132623,13 @@
    "bace842688b3d8845b40": "2026-12-17T01:56:08.451818+03:00",
    "e384c7f6a77e545424a7": "2026-12-17T01:56:08.451818+03:00",
    "bd010db37ac234fd178a": "2026-12-17T01:56:08.451818+03:00",
-   "233700a4186cc289ce06": "2026-12-17T01:56:08.451818+03:00"
+   "233700a4186cc289ce06": "2026-12-17T01:56:08.451818+03:00",
+   "45b7246fc79b98ab2146": "2026-12-17T02:04:37.541329+03:00",
+   "a0ced009586a1f316a95": "2026-12-17T02:04:37.541329+03:00",
+   "c8be2c47b678c4e053b3": "2026-12-17T02:04:37.541329+03:00",
+   "5368cde9cd4f389d9fb4": "2026-12-17T02:04:37.541329+03:00",
+   "f1603e0ed66960d1915f": "2026-12-17T02:04:37.541329+03:00",
+   "379f4a7b191d1d671b4e": "2026-12-17T02:04:37.541329+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
