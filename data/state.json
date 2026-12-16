@@ -516,7 +516,7 @@
   "kibersport-smenka-snyalas-s-zhenskogo-turnira-po-fortnite-posle-obvinenii-v-tom",
   "https://www.sport-express.ru/football/rfpl/news/rubin-vykupil-urozova-u-samarkandskogo-dinamo-2486847/"
  ],
- "news_i": 0,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1721,7 +1721,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-16T19:07:36.312171+03:00",
+ "news_next": "2026-12-16T19:16:58.884497+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3728,7 +3728,7 @@
   "external_sources": {
    "providers": {
     "legalbet": {
-     "at": "2026-12-16T15:42:09.446825+00:00",
+     "at": "2026-12-16T16:14:58.884497+00:00",
      "status": "ok",
      "discovered": 3,
      "pages": 3,
@@ -3739,29 +3739,29 @@
      "contexts": 3
     },
     "livesport": {
-     "at": "2026-12-16T15:42:09.446825+00:00",
+     "at": "2026-12-16T16:14:58.884497+00:00",
      "status": "ok",
      "discovered": 15,
      "pages": 6,
-     "opinions": 2,
-     "mapped": 1,
+     "opinions": 6,
+     "mapped": 3,
      "articles_available": 44,
-     "next_offset": 12,
+     "next_offset": 18,
      "contexts": 6
     },
     "metaratings": {
-     "at": "2026-12-16T15:42:09.446825+00:00",
+     "at": "2026-12-16T16:14:58.884497+00:00",
      "status": "ok",
      "discovered": 8,
      "pages": 6,
      "opinions": 24,
      "mapped": 4,
-     "articles_available": 37,
-     "next_offset": 13,
+     "articles_available": 36,
+     "next_offset": 11,
      "contexts": 6
     },
     "rb": {
-     "at": "2026-12-16T15:42:09.446825+00:00",
+     "at": "2026-12-16T16:14:58.884497+00:00",
      "status": "ok",
      "discovered": 1,
      "pages": 1,
@@ -3772,7 +3772,7 @@
      "contexts": 1
     },
     "vseprosport": {
-     "at": "2026-12-16T15:42:09.446825+00:00",
+     "at": "2026-12-16T16:14:58.884497+00:00",
      "status": "ok",
      "discovered": 6,
      "pages": 6,
@@ -3785,7 +3785,7 @@
    },
    "opinions": 287,
    "snapshots": 0,
-   "contexts": 913,
+   "contexts": 915,
    "model": {
     "weight": 0.0,
     "status": "collecting",
@@ -3916,7 +3916,7 @@
   "quote_matches": 701
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-16T19:05:36.312171+03:00",
+  "last_poll": "2026-12-16T19:14:58.884497+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -12375,7 +12375,7 @@
   },
   "football|G1|401896749": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-16T16:03:14.356072+00:00",
+   "checked_at": "2026-12-16T16:15:40.744635+00:00",
    "kickoff": "2026-12-16T20:00:00+03:00",
    "sport": "football",
    "id": "401896749",
@@ -131270,28 +131270,28 @@
   "usage_day": "2026-12-16",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 150,
+    "requests": 151,
     "tokens": 101024,
-    "rate_limited": 87
+    "rate_limited": 88
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 126,
+    "requests": 127,
     "tokens": 98384,
-    "rate_limited": 63
+    "rate_limited": 64
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 215,
+    "requests": 220,
     "tokens": 0,
-    "rate_limited": 215
+    "rate_limited": 220
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 220,
+    "requests": 225,
     "tokens": 70953,
-    "rate_limited": 197
+    "rate_limited": 202
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 329,
-    "tokens": 570360,
+    "requests": 338,
+    "tokens": 586411,
     "rate_limited": 0
    }
   },
@@ -131310,24 +131310,32 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2302
+    "tokens": 2148
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1292
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2159
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/tedeev-rasskazal-o-predlozheniyah-ot-klubov-pervoy-ligi-i-iz-za-rubezha-posle-uhoda-iz-akrona-2486840/",
-    "at": "2026-12-16T11:01:10.136574+00:00",
-    "status": "quality_threshold",
-    "title": "Тедеев рассказал о предложениях от клубов Первой лиги и из-за рубежа после ухода из «Акрона»",
-    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
-    "scores": null
-   },
-   {
-    "id": "not-me-zamenil-aidar-v-matche-team-spirit-academy-protiv-monaspa-na-cis-battle-5",
-    "at": "2026-12-16T11:04:11.231179+00:00",
-    "status": "no_valid_draft",
-    "title": "Not me заменил Aidar в матче Team Spirit Academy против Monaspa на CIS Battle 5"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/grishin-dlya-menya-glebov-luchshiy-igrok-rpl-bez-nego-trudno-seychas-predstavit-dinamo-2486865/",
     "at": "2026-12-16T11:06:33.753850+00:00",
@@ -131878,12 +131886,24 @@
     "at": "2026-12-16T16:14:21.343582+00:00",
     "status": "no_valid_draft",
     "title": "Сборная Казахстана c BAXA потерпела два поражения подряд на IESF World Esports Championship 2026 по Dota 2"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/club-world-cup/news/fifa-vydelit-250-millionov-dollarov-klubam-ne-uchastvovavshim-v-klubnom-chempionate-mira-2486978/",
+    "at": "2026-12-16T16:20:44.257337+00:00",
+    "status": "quality_threshold",
+    "title": "ФИФА выделит 250 миллионов долларов клубам, не участвовавшим в клубном чемпионате мира",
+    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/cybersport/esports/news/panteley-suhanov-bez-porazheniy-vyigral-gruppu-na-chempionate-mira-po-kibersportu-v-discipline-efootball-2486932/",
+    "at": "2026-12-16T16:23:45.895354+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Пантелей Суханов без поражений выиграл группу на чемпионате мира по киберспорту в дисциплине eFootball",
+    "error": "AttributeError"
    }
   ],
   "deferred": {
-   "11fce4e61a41fa4e2c06": "2026-12-16T19:10:04.253095+03:00",
-   "27d3275c27a1293a6ec2": "2026-12-16T19:10:04.253095+03:00",
-   "72758df97f326afe8345": "2026-12-16T19:10:04.253095+03:00",
    "2e9a41f0337549879bdc": "2026-12-16T19:22:43.491368+03:00",
    "10c94bd4dc95aecbe91c": "2026-12-16T19:22:43.491368+03:00",
    "0e24404f8e4b44a0b439": "2026-12-16T19:22:43.491368+03:00",
@@ -131894,7 +131914,13 @@
    "bcb225119abd13251312": "2026-12-16T19:25:36.312171+03:00",
    "e85645cc955824cee701": "2026-12-16T19:15:36.312171+03:00",
    "d369804b3f758177c06a": "2026-12-16T19:15:36.312171+03:00",
-   "22dc65cf763e0112b23e": "2026-12-16T19:15:36.312171+03:00"
+   "22dc65cf763e0112b23e": "2026-12-16T19:15:36.312171+03:00",
+   "27e77b8d3cf88eb40261": "2026-12-16T19:34:58.884497+03:00",
+   "8d4e9912825bf506b01b": "2026-12-16T19:34:58.884497+03:00",
+   "27d3275c27a1293a6ec2": "2026-12-16T19:24:58.884497+03:00",
+   "09f79fcd202e6c0bac8f": "2026-12-16T19:34:58.884497+03:00",
+   "85facd959d853b3e02b0": "2026-12-16T19:34:58.884497+03:00",
+   "79784c30b9e5087d5b11": "2026-12-16T19:34:58.884497+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
