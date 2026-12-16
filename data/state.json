@@ -516,7 +516,7 @@
   "kibersport-smenka-snyalas-s-zhenskogo-turnira-po-fortnite-posle-obvinenii-v-tom",
   "https://www.sport-express.ru/football/rfpl/news/rubin-vykupil-urozova-u-samarkandskogo-dinamo-2486847/"
  ],
- "news_i": 1,
+ "news_i": 4,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1719,7 +1719,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-16T20:39:13.104113+03:00",
+ "news_next": "2026-12-16T20:47:33.462417+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3914,7 +3914,7 @@
   "quote_matches": 701
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-16T20:37:13.104113+03:00",
+  "last_poll": "2026-12-16T20:41:33.462417+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -131467,43 +131467,33 @@
   "usage_day": "2026-12-16",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 166,
+    "requests": 167,
     "tokens": 108962,
-    "rate_limited": 98
+    "rate_limited": 99
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 142,
+    "requests": 143,
     "tokens": 104242,
-    "rate_limited": 74
+    "rate_limited": 75
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 256,
+    "requests": 262,
     "tokens": 0,
-    "rate_limited": 256
+    "rate_limited": 262
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 261,
+    "requests": 267,
     "tokens": 70953,
-    "rate_limited": 238
+    "rate_limited": 244
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 394,
-    "tokens": 687558,
+    "requests": 406,
+    "tokens": 707808,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 429
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 429
-   },
-   {
     "provider": "OPENROUTER_KEY",
     "model": "google/gemma-4-31b-it:free",
     "status": 429
@@ -131517,54 +131507,16 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2051
+    "tokens": 2313
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1280
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2033
+    "status": "unavailable",
+    "error": "ReadTimeout"
    }
   ],
   "checks": [
-   {
-    "id": "not-me-zamenil-aidar-v-matche-team-spirit-academy-protiv-monaspa-na-cis-battle-5",
-    "at": "2026-12-16T12:22:27.553571+00:00",
-    "status": "no_valid_draft",
-    "title": "Not me заменил Aidar в матче Team Spirit Academy против Monaspa на CIS Battle 5"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/agent-zhigo-soobschil-chto-ne-vedet-peregovory-o-vozmozhnom-transfere-zaschitnika-v-rodinu-2486910/",
-    "at": "2026-12-16T12:29:48.615096+00:00",
-    "status": "quality_threshold",
-    "title": "Агент Жиго сообщил, что не ведет переговоры о возможном трансфере защитника в «Родину»",
-    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
-    "scores": null
-   },
-   {
-    "id": "ya-nenavizhu-malr1ne-dota-2-atf-dopolnil-opisaniye-kanala-v-telegram",
-    "at": "2026-12-16T12:34:17.281800+00:00",
-    "status": "quality_threshold",
-    "title": "«Я ненавижу Malr1ne Dota 2» — ATF дополнил описание канала в Telegram",
-    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
-    "scores": null
-   },
    {
     "id": "not-me-zamenil-aidar-v-matche-team-spirit-academy-protiv-monaspa-na-cis-battle-5",
     "at": "2026-12-16T12:35:21.700827+00:00",
@@ -132100,6 +132052,28 @@
     "status": "embeddings_unavailable",
     "title": "Агент Жиго сообщил, что не ведет переговоры о возможном трансфере защитника в «Родину»",
     "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/cybersport/esports/news/ivan-strogo-shurpatov-stal-pobeditelem-v-nominacii-luchshiy-cs-strimer-premii-slay-pri-podderzhke-winline-2487001/",
+    "at": "2026-12-16T17:46:43.228281+00:00",
+    "status": "quality_threshold",
+    "title": "Иван «StRoGo» Шурпатов стал победителем в номинации «Лучший CS-стример» премии SLAY при поддержке WINLINE",
+    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/hockey/khl/news/napadayuschiy-moskovskogo-dinamo-nik-merkli-vyveden-iz-spiska-travmirovannyh-2486952/",
+    "at": "2026-12-16T17:50:21.036829+00:00",
+    "status": "quality_threshold",
+    "title": "Нападающий московского «Динамо» Ник Меркли выведен из списка травмированных",
+    "review_reason": "Исправь замечания: not_long_copy, complete_sentences. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-berdyev-ne-vozglavit-lokomotiv-iz-za-raznoglasiy-po-usloviyam-kontrakta-2487010/",
+    "at": "2026-12-16T17:52:00.062664+00:00",
+    "status": "copyeditor_unavailable",
+    "title": "Источник: Бердыев не возглавит «Локомотив» из-за разногласий по условиям контракта"
    }
   ],
   "deferred": {
@@ -132118,7 +132092,13 @@
    "8d4e9912825bf506b01b": "2026-12-16T20:57:13.104113+03:00",
    "518fcc1b27bdf5c85613": "2026-12-16T20:57:13.104113+03:00",
    "bcb225119abd13251312": "2026-12-16T20:57:13.104113+03:00",
-   "e85645cc955824cee701": "2026-12-16T20:47:13.104113+03:00"
+   "e85645cc955824cee701": "2026-12-16T20:47:13.104113+03:00",
+   "c8be2c47b678c4e053b3": "2026-12-16T21:01:33.462417+03:00",
+   "8f80273f038bc65e9908": "2026-12-16T21:01:33.462417+03:00",
+   "2e9a41f0337549879bdc": "2026-12-16T21:01:33.462417+03:00",
+   "10c94bd4dc95aecbe91c": "2026-12-16T21:01:33.462417+03:00",
+   "0e24404f8e4b44a0b439": "2026-12-16T21:01:33.462417+03:00",
+   "8d59a17b81429490a118": "2026-12-16T20:51:33.462417+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
