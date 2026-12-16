@@ -516,7 +516,7 @@
   "kibersport-smenka-snyalas-s-zhenskogo-turnira-po-fortnite-posle-obvinenii-v-tom",
   "https://www.sport-express.ru/football/rfpl/news/rubin-vykupil-urozova-u-samarkandskogo-dinamo-2486847/"
  ],
- "news_i": 3,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1719,7 +1719,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-16T18:03:53.923341+03:00",
+ "news_next": "2026-12-16T18:06:04.754174+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3912,7 +3912,7 @@
   "quote_matches": 700
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-16T18:01:53.923341+03:00",
+  "last_poll": "2026-12-16T18:04:04.754174+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -131266,65 +131266,50 @@
   "usage_day": "2026-12-16",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 140,
+    "requests": 141,
     "tokens": 95431,
-    "rate_limited": 80
+    "rate_limited": 81
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 116,
+    "requests": 117,
     "tokens": 95024,
-    "rate_limited": 56
+    "rate_limited": 57
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 178,
+    "requests": 182,
     "tokens": 0,
-    "rate_limited": 178
+    "rate_limited": 182
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 183,
+    "requests": 187,
     "tokens": 70953,
-    "rate_limited": 160
+    "rate_limited": 164
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 271,
-    "tokens": 456356,
+    "requests": 277,
+    "tokens": 468690,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1446
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
     "status": 429
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 919
+    "tokens": 2203
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/bushmanov-o-spartake-v-pervoy-chasti-sezona-moglo-byt-luchshe-no-komanda-v-gonke-za-chempionstvom-2486826/",
-    "at": "2026-12-16T09:01:45.053600+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Бушманов о «Спартаке» в первой части сезона: «Могло быть лучше, но команда в гонке за чемпионством»",
-    "error": "AttributeError"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/futbolist-spartaka-poleh-otmetil-bezopasnost-v-chili-2486823/",
-    "at": "2026-12-16T09:06:55.479452+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Футболист «Спартака» Полех отметил безопасность в Чили: «Никаких краж. Но на поле чувствовалась неприязнь»",
-    "error": "AttributeError"
-   },
    {
     "id": "menedzher-1w-team-o-meidzhore-iz-za-porazheniya-v-matche-za-trete-mesto-mozhet",
     "at": "2026-12-16T09:07:10.386277+00:00",
@@ -131875,12 +131860,23 @@
     "at": "2026-12-16T15:03:44.675651+00:00",
     "status": "copyeditor_unavailable",
     "title": "Сборная Казахстана c BAXA потерпела два поражения подряд на IESF World Esports Championship 2026 по Dota 2"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/agent-zhigo-soobschil-chto-ne-vedet-peregovory-o-vozmozhnom-transfere-zaschitnika-v-rodinu-2486910/",
+    "at": "2026-12-16T15:09:36.344756+00:00",
+    "status": "editor_rejected",
+    "title": "Агент Жиго сообщил, что не ведет переговоры о возможном трансфере защитника в «Родину»",
+    "review_reason": "В абзаце 2 и абзаце 3 числа 2018, 2021, 2022 и 22 не подтверждены в тексте",
+    "scores": null
+   },
+   {
+    "id": "not-me-zamenil-aidar-v-matche-team-spirit-academy-protiv-monaspa-na-cis-battle-5",
+    "at": "2026-12-16T15:11:14.449809+00:00",
+    "status": "no_valid_draft",
+    "title": "Not me заменил Aidar в матче Team Spirit Academy против Monaspa на CIS Battle 5"
    }
   ],
   "deferred": {
-   "bcb225119abd13251312": "2026-12-16T18:03:41.998629+03:00",
-   "ddcd20ecbde31392a149": "2026-12-16T18:03:41.998629+03:00",
-   "5952ae3e2b5d3b594985": "2026-12-16T18:03:41.998629+03:00",
    "0e24404f8e4b44a0b439": "2026-12-16T18:08:50.141340+03:00",
    "0d266bcbd90121f43da4": "2026-12-16T18:08:50.141340+03:00",
    "b23a06bd224258b03f81": "2026-12-16T18:08:50.141340+03:00",
@@ -131898,7 +131894,13 @@
    "68ed60384879ee37dc00": "2026-12-16T18:21:53.923341+03:00",
    "37e96ca10a2b955c9c6b": "2026-12-16T18:21:53.923341+03:00",
    "2ffc1cc97cc1999543bb": "2026-12-16T18:21:53.923341+03:00",
-   "09bda668eeb8be1e8bd6": "2026-12-16T18:21:53.923341+03:00"
+   "09bda668eeb8be1e8bd6": "2026-12-16T18:21:53.923341+03:00",
+   "bcb225119abd13251312": "2026-12-16T18:24:04.754174+03:00",
+   "e85645cc955824cee701": "2026-12-16T18:24:04.754174+03:00",
+   "d369804b3f758177c06a": "2026-12-16T18:24:04.754174+03:00",
+   "da1fe3d4835538e3d7fe": "2026-12-16T18:14:04.754174+03:00",
+   "ddcd20ecbde31392a149": "2026-12-16T18:24:04.754174+03:00",
+   "5952ae3e2b5d3b594985": "2026-12-16T18:24:04.754174+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
