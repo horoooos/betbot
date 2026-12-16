@@ -519,7 +519,7 @@
   "https://www.sport-express.ru/cybersport/esports/news/stali-izvestny-pobediteli-vo-vseh-nominaciyah-premii-slay-pri-podderzhke-winline-2487044/",
   "https://www.sport-express.ru/cybersport/esports/news/kirill-5opka-baranov-stal-pobeditelem-v-nominacii-luchshiy-minecraft-strimer-premii-slay-pri-podderzhke-winline-2487006/"
  ],
- "news_i": 2,
+ "news_i": 5,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1722,7 +1722,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-16T23:38:24.398602+03:00",
+ "news_next": "2026-12-16T23:44:55.222895+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3918,7 +3918,7 @@
   "quote_matches": 703
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-16T23:32:24.398602+03:00",
+  "last_poll": "2026-12-16T23:42:55.222895+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -131940,47 +131940,37 @@
   "usage_day": "2026-12-16",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 200,
-    "tokens": 123406,
-    "rate_limited": 123
+    "requests": 202,
+    "tokens": 125044,
+    "rate_limited": 124
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 176,
-    "tokens": 114577,
-    "rate_limited": 99
+    "requests": 178,
+    "tokens": 115627,
+    "rate_limited": 100
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 349,
+    "requests": 351,
     "tokens": 0,
-    "rate_limited": 349
+    "rate_limited": 351
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 354,
+    "requests": 356,
     "tokens": 70953,
-    "rate_limited": 331
+    "rate_limited": 333
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 547,
-    "tokens": 960702,
+    "requests": 550,
+    "tokens": 964808,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 3236
+    "tokens": 2236
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -131991,12 +131981,6 @@
     "provider": "OPENROUTER_KEY",
     "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1026
    },
    {
     "provider": "local_cpu",
@@ -132006,22 +131990,6 @@
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/vendel-i-dzhon-dzhon-vozglavili-spisok-samyh-podeshevevshih-igrokov-rpl-po-versii-transfermarkt-2486949/",
-    "at": "2026-12-16T14:57:58.883853+00:00",
-    "status": "unsupported_name",
-    "title": "Вендел и Джон Джон возглавили список самых подешевевших игроков РПЛ по версии Transfermarkt",
-    "review_reason": "",
-    "scores": null
-   },
-   {
-    "id": "ya-nenavizhu-malr1ne-dota-2-atf-dopolnil-opisaniye-kanala-v-telegram",
-    "at": "2026-12-16T15:01:43.747662+00:00",
-    "status": "quality_threshold",
-    "title": "«Я ненавижу Malr1ne Dota 2» — ATF дополнил описание канала в Telegram",
-    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
-    "scores": null
-   },
    {
     "id": "sbornaya-kazakhstana-c-baxa-poterpela-dva-porazheniya-podryad-na-iesf-world",
     "at": "2026-12-16T15:03:44.675651+00:00",
@@ -132580,31 +132548,42 @@
     "title": "«Не удивлюсь, если TI 2027 не будет. Valve не говорила, что он будет» — интервью с NS о Dota 2, стримерах и Twitch",
     "review_reason": "",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/hockey/khl/news/ak-bars-salavat-yulaev-schet-i-rezultat-matcha-khl-16-dekabrya-2026-2487042/",
+    "at": "2026-12-16T20:44:20.209709+00:00",
+    "status": "embeddings_unavailable",
+    "title": "«Ак Барс» победил «Салават Юлаев» в матче с 11 шайбами",
+    "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/spain/news/zaschitnik-reala-heysen-poluchil-travmu-kolena-i-mozhet-propustit-ostatok-goda-2487021/",
+    "at": "2026-12-16T20:49:05.243444+00:00",
+    "status": "copyeditor_unavailable",
+    "title": "Защитник «Реала» Хейсен получил травму колена и может пропустить остаток года"
    }
   ],
   "deferred": {
-   "9caeebb9fa73a9cfa887": "2026-12-16T23:33:19.646628+03:00",
-   "bace842688b3d8845b40": "2026-12-16T23:33:19.646628+03:00",
-   "e384c7f6a77e545424a7": "2026-12-16T23:33:19.646628+03:00",
-   "6c55996285e1df44edec": "2026-12-16T23:33:19.646628+03:00",
-   "b120e1e8622a3475fa89": "2026-12-16T23:33:19.646628+03:00",
    "45b7246fc79b98ab2146": "2026-12-16T23:44:21.301883+03:00",
    "a0ced009586a1f316a95": "2026-12-16T23:44:21.301883+03:00",
    "c8be2c47b678c4e053b3": "2026-12-16T23:44:21.301883+03:00",
    "50c816384f471f51beb7": "2026-12-16T23:44:21.301883+03:00",
-   "edcfea706ef54fe221b0": "2026-12-16T23:34:21.301883+03:00",
    "379f4a7b191d1d671b4e": "2026-12-16T23:44:21.301883+03:00",
    "7acb4cf6333b3d85eb94": "2026-12-16T23:46:36.570881+03:00",
    "0d507761f4e20203c7c3": "2026-12-16T23:46:36.570881+03:00",
    "d01d5750caa55ffab0ce": "2026-12-16T23:46:36.570881+03:00",
-   "8d59a17b81429490a118": "2026-12-16T23:36:36.570881+03:00",
    "a56ad423d9fcd3a7ceeb": "2026-12-16T23:46:36.570881+03:00",
    "f3916d5cc4df113e6f61": "2026-12-16T23:46:36.570881+03:00",
-   "5368cde9cd4f389d9fb4": "2026-12-16T23:42:24.398602+03:00",
    "233700a4186cc289ce06": "2026-12-16T23:52:24.398602+03:00",
    "6ae9dc9806f1e54428af": "2026-12-16T23:52:24.398602+03:00",
    "773fe33ab59d810df1d7": "2026-12-16T23:52:24.398602+03:00",
-   "697f78e9c07dc9f4ea85": "2026-12-16T23:52:24.398602+03:00"
+   "697f78e9c07dc9f4ea85": "2026-12-16T23:52:24.398602+03:00",
+   "da20ef98923869d09aa2": "2026-12-16T23:52:55.222895+03:00",
+   "6c55996285e1df44edec": "2026-12-16T23:52:55.222895+03:00",
+   "1cde824e013c83c0102b": "2026-12-17T00:02:55.222895+03:00",
+   "cc4b6fe96285c96fbebb": "2026-12-17T00:02:55.222895+03:00",
+   "6a7ad51e3ae5dbe9719c": "2026-12-17T00:02:55.222895+03:00",
+   "8b3b4fce3dc224a4f9d9": "2026-12-17T00:02:55.222895+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
