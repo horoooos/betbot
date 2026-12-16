@@ -519,7 +519,7 @@
   "https://www.sport-express.ru/cybersport/esports/news/stali-izvestny-pobediteli-vo-vseh-nominaciyah-premii-slay-pri-podderzhke-winline-2487044/",
   "https://www.sport-express.ru/cybersport/esports/news/kirill-5opka-baranov-stal-pobeditelem-v-nominacii-luchshiy-minecraft-strimer-premii-slay-pri-podderzhke-winline-2487006/"
  ],
- "news_i": 0,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1583,7 +1583,7 @@
  "value_day": "2026-12-16",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-16",
- "site_stamp": "1887|12705|2026-12-16 22|6|31b834e1eb47627f",
+ "site_stamp": "1887|12706|2026-12-16 22|6|31b834e1eb47627f",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1722,7 +1722,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-16T22:37:32.556051+03:00",
+ "news_next": "2026-12-16T22:48:01.429241+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -1760,7 +1760,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 12705,
+ "dz_last": 12706,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -2101,7 +2101,7 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 12705,
+ "vk_story_last": 12706,
  "vk_story_err": null,
  "push_weekly": "2026-49",
  "vk_story_at": 1797382300.6189673,
@@ -3918,7 +3918,7 @@
   "quote_matches": 702
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-16T22:35:32.556051+03:00",
+  "last_poll": "2026-12-16T22:42:01.429241+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -12364,7 +12364,7 @@
   },
   "football|ELC|401932187": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-16T19:30:48.352183+00:00",
+   "checked_at": "2026-12-16T19:42:20.656393+00:00",
    "kickoff": "2026-12-16T23:00:00+03:00",
    "sport": "football",
    "id": "401932187",
@@ -12372,14 +12372,14 @@
    "away": "Борнмут",
    "priced_markets": 6,
    "market": "Обе забьют — да",
-   "probability": 0.654,
-   "odds": 1.42,
-   "edge": -0.07132,
+   "probability": 0.6595,
+   "odds": 1.41,
+   "edge": -0.07011,
    "estimated": true
   },
   "football|CIT|401912251": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-16T19:30:49.687597+00:00",
+   "checked_at": "2026-12-16T19:42:21.985469+00:00",
    "kickoff": "2026-12-16T23:00:00+03:00",
    "sport": "football",
    "id": "401912251",
@@ -12387,9 +12387,9 @@
    "away": "Фиорентина",
    "priced_markets": 6,
    "market": "Обе забьют — да",
-   "probability": 0.5587,
-   "odds": 1.66,
-   "edge": -0.07256,
+   "probability": 0.5564,
+   "odds": 1.67,
+   "edge": -0.07081,
    "estimated": true
   }
  },
@@ -131937,41 +131937,47 @@
   "usage_day": "2026-12-16",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 189,
-    "tokens": 118696,
-    "rate_limited": 115
+    "requests": 191,
+    "tokens": 120142,
+    "rate_limited": 116
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 165,
-    "tokens": 111492,
-    "rate_limited": 91
+    "requests": 167,
+    "tokens": 112408,
+    "rate_limited": 92
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 313,
+    "requests": 320,
     "tokens": 0,
-    "rate_limited": 313
+    "rate_limited": 320
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 318,
+    "requests": 325,
     "tokens": 70953,
-    "rate_limited": 295
+    "rate_limited": 302
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 489,
-    "tokens": 857513,
+    "requests": 501,
+    "tokens": 877396,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
     "status": 429
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2261
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -131987,13 +131993,13 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2141
+    "tokens": 1335
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1220
+    "tokens": 2345
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -132009,60 +132015,16 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2087
+    "tokens": 2438
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2239
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1214
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1947
+    "status": "unavailable",
+    "error": "ReadTimeout"
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/agent-zhigo-soobschil-chto-ne-vedet-peregovory-o-vozmozhnom-transfere-zaschitnika-v-rodinu-2486910/",
-    "at": "2026-12-16T13:57:54.822486+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Агент Жиго сообщил, что не ведет переговоры о возможном трансфере защитника в «Родину»",
-    "error": "AttributeError"
-   },
-   {
-    "id": "sbornaya-kazakhstana-c-baxa-poterpela-dva-porazheniya-podryad-na-iesf-world",
-    "at": "2026-12-16T14:00:13.655868+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Сборная Казахстана c BAXA потерпела два поражения подряд на IESF World Esports Championship 2026 по Dota 2",
-    "error": "AttributeError"
-   },
-   {
-    "id": "not-me-zamenil-aidar-v-matche-team-spirit-academy-protiv-monaspa-na-cis-battle-5",
-    "at": "2026-12-16T14:03:17.896973+00:00",
-    "status": "quantity_relation_mismatch",
-    "title": "Not me заменил Aidar в матче Team Spirit Academy против Monaspa на CIS Battle 5",
-    "review_reason": "",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/eks-forvard-spartaka-veli-kasumov-vspomnil-dvuh-nyneshnih-trenerov-v-roli-igrokov-2486938/",
     "at": "2026-12-16T14:07:24.679064+00:00",
@@ -132609,14 +132571,31 @@
     "title": "Тони побил рекорд Роналду по скорости достижения 20 голов за один сезон в чемпионате Саудовской Аравии",
     "review_reason": "",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/spain/news/zaschitnik-reala-heysen-poluchil-travmu-kolena-i-mozhet-propustit-ostatok-goda-2487021/",
+    "at": "2026-12-16T19:43:57.519217+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Защитник «Реала» Хейсен получил травму колена и может пропустить остаток года",
+    "error": "AttributeError"
+   },
+   {
+    "id": "rostislav-999-stal-strimerom-goda-po-dota-2-na-slay-2026-chetvertyi-raz-podryad",
+    "at": "2026-12-16T19:48:10.412088+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Rostislav_999 стал стримером года по Dota 2 на SLAY 2026 четвертый раз подряд",
+    "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/hockey/nhl/news/napadayuschiy-pittsburga-chinahov-vybyl-na-neopredelennyy-srok-iz-za-travmy-2487040/",
+    "at": "2026-12-16T19:52:55.491996+00:00",
+    "status": "quality_threshold",
+    "title": "Нападающий «Питтсбурга» Чинахов выбыл на неопределенный срок из-за травмы",
+    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
    }
   ],
   "deferred": {
-   "233700a4186cc289ce06": "2026-12-16T22:39:43.734977+03:00",
-   "6c55996285e1df44edec": "2026-12-16T22:39:43.734977+03:00",
-   "b120e1e8622a3475fa89": "2026-12-16T22:39:43.734977+03:00",
-   "d01d5750caa55ffab0ce": "2026-12-16T22:39:43.734977+03:00",
-   "cc4b6fe96285c96fbebb": "2026-12-16T22:39:43.734977+03:00",
    "a0ced009586a1f316a95": "2026-12-16T22:43:03.189693+03:00",
    "c8be2c47b678c4e053b3": "2026-12-16T22:43:03.189693+03:00",
    "50c816384f471f51beb7": "2026-12-16T22:43:03.189693+03:00",
@@ -132633,7 +132612,11 @@
    "1cde824e013c83c0102b": "2026-12-16T22:55:32.556051+03:00",
    "8b3b4fce3dc224a4f9d9": "2026-12-16T22:55:32.556051+03:00",
    "9caeebb9fa73a9cfa887": "2026-12-16T22:55:32.556051+03:00",
-   "45b7246fc79b98ab2146": "2026-12-16T22:55:32.556051+03:00"
+   "45b7246fc79b98ab2146": "2026-12-16T22:55:32.556051+03:00",
+   "233700a4186cc289ce06": "2026-12-16T23:02:01.429241+03:00",
+   "6c55996285e1df44edec": "2026-12-16T22:52:01.429241+03:00",
+   "edcfea706ef54fe221b0": "2026-12-16T22:52:01.429241+03:00",
+   "379f4a7b191d1d671b4e": "2026-12-16T23:02:01.429241+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
