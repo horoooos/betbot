@@ -519,7 +519,7 @@
   "https://www.sport-express.ru/cybersport/esports/news/stali-izvestny-pobediteli-vo-vseh-nominaciyah-premii-slay-pri-podderzhke-winline-2487044/",
   "https://www.sport-express.ru/cybersport/esports/news/kirill-5opka-baranov-stal-pobeditelem-v-nominacii-luchshiy-minecraft-strimer-premii-slay-pri-podderzhke-winline-2487006/"
  ],
- "news_i": 1,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1722,7 +1722,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-16T22:25:03.189693+03:00",
+ "news_next": "2026-12-16T22:32:28.831574+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3918,7 +3918,7 @@
   "quote_matches": 702
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-16T22:23:03.189693+03:00",
+  "last_poll": "2026-12-16T22:30:28.831574+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -12364,7 +12364,7 @@
   },
   "football|ELC|401932187": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-16T19:20:02.700292+00:00",
+   "checked_at": "2026-12-16T19:30:48.352183+00:00",
    "kickoff": "2026-12-16T23:00:00+03:00",
    "sport": "football",
    "id": "401932187",
@@ -12372,14 +12372,14 @@
    "away": "Борнмут",
    "priced_markets": 6,
    "market": "Обе забьют — да",
-   "probability": 0.656,
+   "probability": 0.654,
    "odds": 1.42,
-   "edge": -0.06848,
+   "edge": -0.07132,
    "estimated": true
   },
   "football|CIT|401912251": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-16T19:20:04.038365+00:00",
+   "checked_at": "2026-12-16T19:30:49.687597+00:00",
    "kickoff": "2026-12-16T23:00:00+03:00",
    "sport": "football",
    "id": "401912251",
@@ -131937,75 +131937,41 @@
   "usage_day": "2026-12-16",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 187,
+    "requests": 188,
     "tokens": 118696,
-    "rate_limited": 113
+    "rate_limited": 114
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 163,
+    "requests": 164,
     "tokens": 111492,
-    "rate_limited": 89
+    "rate_limited": 90
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 307,
+    "requests": 310,
     "tokens": 0,
-    "rate_limited": 307
+    "rate_limited": 310
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 312,
+    "requests": 315,
     "tokens": 70953,
-    "rate_limited": 289
+    "rate_limited": 292
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 477,
-    "tokens": 836723,
+    "requests": 483,
+    "tokens": 846665,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
     "status": 429
    },
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
     "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2066
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1166
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2119
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2277
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -132021,23 +131987,60 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1299
+    "tokens": 1904
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2171
+    "tokens": 1000
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1916
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2104
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1049
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1969
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/eks-forvard-spartaka-veli-kasumov-vspomnil-dvuh-nyneshnih-trenerov-v-roli-igrokov-2486938/",
-    "at": "2026-12-16T13:50:51.848955+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Касумов вспомнил двух нынешних тренеров в роли игроков: «Черчесов — это строгость и дисциплина. Карпин — нелегкий человек. Холодный, но прямой»",
-    "error": "AttributeError"
-   },
    {
     "id": "not-me-zamenil-aidar-v-matche-team-spirit-academy-protiv-monaspa-na-cis-battle-5",
     "at": "2026-12-16T13:53:57.180258+00:00",
@@ -132596,14 +132599,17 @@
     "title": "Источник: «Палмейрас» отказал ЦСКА в трансфере Лопеса на фоне интереса «Барселоны» и «Манчестер Юнайтед»",
     "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
     "scores": null
+   },
+   {
+    "id": "ramzes666-o-porazhenii-v-nominatsii-luchshii-dota-strimer-na-slay-2026-pobrili",
+    "at": "2026-12-16T19:35:10.609394+00:00",
+    "status": "quality_threshold",
+    "title": "RAMZES666 о поражении в номинации «лучший Dota-стример» на SLAY 2026: «Побрили, как всегда. Главный лох года, походу»",
+    "review_reason": "Исправь замечания: quotes_exact. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
    }
   ],
   "deferred": {
-   "f3916d5cc4df113e6f61": "2026-12-16T22:27:03.013191+03:00",
-   "1cde824e013c83c0102b": "2026-12-16T22:27:03.013191+03:00",
-   "bace842688b3d8845b40": "2026-12-16T22:27:03.013191+03:00",
-   "e384c7f6a77e545424a7": "2026-12-16T22:27:03.013191+03:00",
-   "0d507761f4e20203c7c3": "2026-12-16T22:27:03.013191+03:00",
    "9caeebb9fa73a9cfa887": "2026-12-16T22:35:30.372933+03:00",
    "45b7246fc79b98ab2146": "2026-12-16T22:35:30.372933+03:00",
    "379f4a7b191d1d671b4e": "2026-12-16T22:35:30.372933+03:00",
@@ -132613,14 +132619,19 @@
    "6c55996285e1df44edec": "2026-12-16T22:39:43.734977+03:00",
    "b120e1e8622a3475fa89": "2026-12-16T22:39:43.734977+03:00",
    "d01d5750caa55ffab0ce": "2026-12-16T22:39:43.734977+03:00",
-   "8d59a17b81429490a118": "2026-12-16T22:29:43.734977+03:00",
    "cc4b6fe96285c96fbebb": "2026-12-16T22:39:43.734977+03:00",
    "a0ced009586a1f316a95": "2026-12-16T22:43:03.189693+03:00",
    "c8be2c47b678c4e053b3": "2026-12-16T22:43:03.189693+03:00",
    "50c816384f471f51beb7": "2026-12-16T22:43:03.189693+03:00",
    "edcfea706ef54fe221b0": "2026-12-16T22:33:03.189693+03:00",
    "6ae9dc9806f1e54428af": "2026-12-16T22:43:03.189693+03:00",
-   "773fe33ab59d810df1d7": "2026-12-16T22:43:03.189693+03:00"
+   "773fe33ab59d810df1d7": "2026-12-16T22:43:03.189693+03:00",
+   "bace842688b3d8845b40": "2026-12-16T22:50:28.831574+03:00",
+   "e384c7f6a77e545424a7": "2026-12-16T22:50:28.831574+03:00",
+   "da20ef98923869d09aa2": "2026-12-16T22:50:28.831574+03:00",
+   "2e9a41f0337549879bdc": "2026-12-16T22:50:28.831574+03:00",
+   "10c94bd4dc95aecbe91c": "2026-12-16T22:50:28.831574+03:00",
+   "52fab480f48e9eb28df5": "2026-12-16T22:50:28.831574+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
