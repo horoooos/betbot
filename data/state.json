@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/tarasov-o-vozmozhnom-transfere-kislyaka-v-galatasaray-nuzhno-probovat-i-pytatsya-razvivatsya-2486682/",
   "https://www.sport-express.ru/cybersport/esports/news/panteley-suhanov-na-world-esports-championship-2026-rezultaty-pervogo-dnya-po-efootball-2486687/"
  ],
- "news_i": 3,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1711,7 +1711,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-16T11:05:28.298864+03:00",
+ "news_next": "2026-12-16T11:07:28.376696+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3902,7 +3902,7 @@
   "quote_matches": 698
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-16T11:03:28.298864+03:00",
+  "last_poll": "2026-12-16T11:05:28.376696+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -130609,23 +130609,23 @@
   "usage_day": "2026-12-16",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 28,
-    "tokens": 16246,
-    "rate_limited": 17
+    "requests": 32,
+    "tokens": 20286,
+    "rate_limited": 18
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 28,
-    "tokens": 34777,
-    "rate_limited": 7
+    "requests": 36,
+    "tokens": 48302,
+    "rate_limited": 8
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 27,
+    "requests": 28,
     "tokens": 0,
-    "rate_limited": 27
+    "rate_limited": 28
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 27,
-    "tokens": 0,
+    "requests": 28,
+    "tokens": 3025,
     "rate_limited": 27
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
@@ -130638,43 +130638,62 @@
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1938
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
     "status": 429
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1033
+    "tokens": 1866
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 940
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 2246
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 2335
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1985
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 200,
+    "tokens": 3025
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 2302
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/basketball/nba/news/orlando-filadelfiya-sharlott-toronto-schet-i-rezultaty-matchey-nba-15-dekabrya-2026-2486377/",
-    "at": "2026-12-15T07:45:10.107643+00:00",
-    "status": "published",
-    "title": "«Орландо» победил «Филадельфию», «Шарлотт» нанес поражение «Торонто»",
-    "message_id": 12583
-   },
-   {
-    "id": "zywoo-pro-vitality-na-meidzhore-rezultat-poluchilsya-ne-tot-na-kotoryi-my",
-    "at": "2026-12-15T08:19:06.238267+00:00",
-    "status": "published",
-    "title": "ZywOo про Vitality на мейджоре: «Результат получился не тот, на который мы рассчитывали»",
-    "message_id": 12585
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/prokopov-samyy-strogiy-sudya-rpl-karasev-pokazyvaet-vdvoe-menshe-kartochek-2486440/",
-    "at": "2026-12-15T08:52:49.255743+00:00",
-    "status": "published",
-    "title": "Прокопов — самый строгий судья РПЛ. Карасев показывает вдвое меньше карточек",
-    "message_id": 12586
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/shvarc-kuzmin-talalaev-kirichenko-i-alba-pretenduyut-na-nagradu-luchshemu-treneru-rpl-v-noyabre-dekabre-2486444/",
     "at": "2026-12-15T09:28:23.630113+00:00",
@@ -131219,15 +131238,30 @@
     "at": "2026-12-16T08:00:11.436815+00:00",
     "status": "copyeditor_unavailable",
     "title": "Вингер «Спартака» Полех играл с температурой 38,9 на турнире в Чили: «Очень хотел на поле»"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/bushmanov-o-spartake-v-pervoy-chasti-sezona-moglo-byt-luchshe-no-komanda-v-gonke-za-chempionstvom-2486826/",
+    "at": "2026-12-16T08:06:07.468727+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Бушманов о «Спартаке» в первой части сезона: «Могло быть лучше, но команда в гонке за чемпионством»",
+    "error": "AttributeError"
+   },
+   {
+    "id": "menedzher-1w-team-o-meidzhore-iz-za-porazheniya-v-matche-za-trete-mesto-mozhet",
+    "at": "2026-12-16T08:06:20.533796+00:00",
+    "status": "no_valid_draft",
+    "title": "Менеджер 1w Team о мейджоре: «Из-за поражения в матче за третье место может казаться, что результат неудовлетворительный»"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/futbolist-spartaka-poleh-otmetil-bezopasnost-v-chili-2486823/",
+    "at": "2026-12-16T08:08:23.471720+00:00",
+    "status": "paragraph_number_mismatch",
+    "title": "Футболист «Спартака» Полех отметил безопасность в Чили: «Никаких краж. Но на поле чувствовалась неприязнь»",
+    "review_reason": "Неверно выбраны подтверждения чисел для абзацев: [{\"index\": 3, \"numbers\": [\"17\"]}]. Проверь candidate_evidence, выбери фрагменты с этими числами и тем же событием. Сам текст и числа не меняй.",
+    "scores": null
    }
   ],
   "deferred": {
-   "45393133b689c34c1a11": "2026-12-16T11:03:28.745322+03:00",
-   "0f06b846ef8c9037906d": "2026-12-16T11:03:28.745322+03:00",
-   "abec4995b5467a8ceb82": "2026-12-16T11:03:28.745322+03:00",
-   "0eb8c6c23c320c228565": "2026-12-16T11:03:28.745322+03:00",
-   "6969ef9162b9cac38dae": "2026-12-16T11:03:28.745322+03:00",
-   "8bc2ac3fc3f2403c3532": "2026-12-16T11:03:28.745322+03:00",
    "337e783f5f50833bdfa9": "2026-12-16T11:11:28.906224+03:00",
    "62d36a7692553fa92e50": "2026-12-16T11:11:28.906224+03:00",
    "790c641aee6001a07a31": "2026-12-16T11:11:28.906224+03:00",
@@ -131242,7 +131276,10 @@
    "6d859445984b5601bdba": "2026-12-16T11:23:28.298864+03:00",
    "595a3ee70f42904bd46a": "2026-12-16T11:23:28.298864+03:00",
    "c4418676b76b9b9533fc": "2026-12-16T11:23:28.298864+03:00",
-   "5706748ea423fa1b4027": "2026-12-16T11:23:28.298864+03:00"
+   "5706748ea423fa1b4027": "2026-12-16T11:23:28.298864+03:00",
+   "a6f86215bf936144da30": "2026-12-16T11:15:28.376696+03:00",
+   "2e991bfbb310e91ca680": "2026-12-16T11:15:28.376696+03:00",
+   "52080e1737237a798acd": "2026-12-16T11:25:28.376696+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
