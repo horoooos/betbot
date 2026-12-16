@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/tarasov-o-vozmozhnom-transfere-kislyaka-v-galatasaray-nuzhno-probovat-i-pytatsya-razvivatsya-2486682/",
   "https://www.sport-express.ru/cybersport/esports/news/panteley-suhanov-na-world-esports-championship-2026-rezultaty-pervogo-dnya-po-efootball-2486687/"
  ],
- "news_i": 3,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1711,7 +1711,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-16T10:57:28.906224+03:00",
+ "news_next": "2026-12-16T11:01:28.843486+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3902,7 +3902,7 @@
   "quote_matches": 698
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-16T10:57:28.155705+03:00",
+  "last_poll": "2026-12-16T10:59:28.843486+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -4827,21 +4827,6 @@
    "probability": 0.5543,
    "odds": 1.68,
    "edge": -0.06878,
-   "estimated": true
-  },
-  "esports|DOTA|1847922": {
-   "reason": "no_real_odds",
-   "checked_at": "2026-12-06T17:55:19.835101+00:00",
-   "kickoff": "2026-12-06T21:00:00+03:00",
-   "sport": "esports",
-   "id": "1847922",
-   "home": "GamerLegion",
-   "away": "Inner Circle x Insanity",
-   "priced_markets": 0,
-   "market": "Inner Circle x Insanity возьмёт хотя бы карту",
-   "probability": 0.6587,
-   "odds": 1.41,
-   "edge": -0.07123,
    "estimated": true
   },
   "esports|DOTA|1847921": {
@@ -12362,6 +12347,15 @@
    "odds": 2.2,
    "edge": -0.0815,
    "estimated": false
+  },
+  "tennis|WTA|187598": {
+   "reason": "insufficient_history_or_odds",
+   "checked_at": "2026-12-16T07:59:55.634151+00:00",
+   "kickoff": "2026-12-16T12:00:00+03:00",
+   "sport": "tennis",
+   "id": "187598",
+   "home": "Тина Надине Смит",
+   "away": "Вендула Валдманнова"
   }
  },
  "source_trial": {
@@ -130615,13 +130609,13 @@
   "usage_day": "2026-12-16",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 26,
-    "tokens": 14308,
-    "rate_limited": 16
+    "requests": 28,
+    "tokens": 16246,
+    "rate_limited": 17
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 27,
-    "tokens": 33744,
+    "requests": 28,
+    "tokens": 34777,
     "rate_limited": 7
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -130643,26 +130637,23 @@
   "last_ai_events": [
    {
     "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1867
+    "tokens": 1938
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 947
+    "tokens": 1033
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/hockey/nhl/news/zaschitnik-yuty-simashev-priznan-pervoy-zvezdoy-dnya-v-nhl-on-sdelal-dubl-v-matche-s-kolorado-2486410/",
-    "at": "2026-12-15T07:39:32.012486+00:00",
-    "status": "editor_rejected",
-    "title": "Защитник «Юты» Симашев признан первой звездой дня в НХЛ — он сделал дубль в матче с «Колорадо»",
-    "review_reason": "В абзаце 3 содержится утверждение «Это его первая подобная награда за день в этом сезоне», которое не подтверждается ни одним из предоставленных фрагментов evidence.",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/basketball/nba/news/orlando-filadelfiya-sharlott-toronto-schet-i-rezultaty-matchey-nba-15-dekabrya-2026-2486377/",
     "at": "2026-12-15T07:45:10.107643+00:00",
@@ -131222,20 +131213,15 @@
     "at": "2026-12-16T07:52:20.138687+00:00",
     "status": "copyeditor_unavailable",
     "title": "Футболист «Спартака» Полех отметил безопасность в Чили: «Никаких краж. Но на поле чувствовалась неприязнь»"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/vinger-spartaka-poleh-igral-s-temperaturoy-38-9-na-turnire-v-chili-ochen-hotel-na-pole-2486817/",
+    "at": "2026-12-16T08:00:11.436815+00:00",
+    "status": "copyeditor_unavailable",
+    "title": "Вингер «Спартака» Полех играл с температурой 38,9 на турнире в Чили: «Очень хотел на поле»"
    }
   ],
   "deferred": {
-   "3af6aa595410e032cfd5": "2026-12-16T10:55:28.634587+03:00",
-   "91c29063089a29256d99": "2026-12-16T10:55:28.634587+03:00",
-   "6d859445984b5601bdba": "2026-12-16T10:55:28.634587+03:00",
-   "595a3ee70f42904bd46a": "2026-12-16T10:55:28.634587+03:00",
-   "c4418676b76b9b9533fc": "2026-12-16T10:55:28.634587+03:00",
-   "5706748ea423fa1b4027": "2026-12-16T10:55:28.634587+03:00",
-   "972e7c3053cfc176c117": "2026-12-16T10:59:28.551934+03:00",
-   "8ae960503a37d3970fd9": "2026-12-16T10:59:28.551934+03:00",
-   "65e6d1b071c64b0a156f": "2026-12-16T10:59:28.551934+03:00",
-   "7c7307f2268f56045d8a": "2026-12-16T10:59:28.551934+03:00",
-   "9f60be214590b9f49c3d": "2026-12-16T10:59:28.551934+03:00",
    "45393133b689c34c1a11": "2026-12-16T11:03:28.745322+03:00",
    "0f06b846ef8c9037906d": "2026-12-16T11:03:28.745322+03:00",
    "abec4995b5467a8ceb82": "2026-12-16T11:03:28.745322+03:00",
@@ -131246,7 +131232,13 @@
    "337e783f5f50833bdfa9": "2026-12-16T11:11:28.906224+03:00",
    "52080e1737237a798acd": "2026-12-16T11:01:28.906224+03:00",
    "62d36a7692553fa92e50": "2026-12-16T11:11:28.906224+03:00",
-   "790c641aee6001a07a31": "2026-12-16T11:11:28.906224+03:00"
+   "790c641aee6001a07a31": "2026-12-16T11:11:28.906224+03:00",
+   "3af6aa595410e032cfd5": "2026-12-16T11:09:28.843486+03:00",
+   "972e7c3053cfc176c117": "2026-12-16T11:19:28.843486+03:00",
+   "8ae960503a37d3970fd9": "2026-12-16T11:19:28.843486+03:00",
+   "65e6d1b071c64b0a156f": "2026-12-16T11:19:28.843486+03:00",
+   "7c7307f2268f56045d8a": "2026-12-16T11:19:28.843486+03:00",
+   "41e3703a69f8caa8df52": "2026-12-16T11:19:28.843486+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
