@@ -519,7 +519,7 @@
   "https://www.sport-express.ru/cybersport/esports/news/stali-izvestny-pobediteli-vo-vseh-nominaciyah-premii-slay-pri-podderzhke-winline-2487044/",
   "https://www.sport-express.ru/cybersport/esports/news/kirill-5opka-baranov-stal-pobeditelem-v-nominacii-luchshiy-minecraft-strimer-premii-slay-pri-podderzhke-winline-2487006/"
  ],
- "news_i": 5,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1722,7 +1722,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-16T22:21:43.734977+03:00",
+ "news_next": "2026-12-16T22:25:03.189693+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3918,7 +3918,7 @@
   "quote_matches": 702
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-16T22:19:43.734977+03:00",
+  "last_poll": "2026-12-16T22:23:03.189693+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -131937,41 +131937,53 @@
   "usage_day": "2026-12-16",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 185,
-    "tokens": 117105,
-    "rate_limited": 112
+    "requests": 187,
+    "tokens": 118696,
+    "rate_limited": 113
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 161,
-    "tokens": 110446,
-    "rate_limited": 88
+    "requests": 163,
+    "tokens": 111492,
+    "rate_limited": 89
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 303,
+    "requests": 307,
     "tokens": 0,
-    "rate_limited": 303
+    "rate_limited": 307
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 308,
+    "requests": 312,
     "tokens": 70953,
-    "rate_limited": 285
+    "rate_limited": 289
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 470,
-    "tokens": 823639,
+    "requests": 477,
+    "tokens": 836723,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
     "status": 429
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2066
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1166
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -131987,13 +131999,13 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2314
+    "tokens": 2119
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1213
+    "tokens": 2277
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -132009,23 +132021,16 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2125
+    "tokens": 1299
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2171
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/agent-zhigo-soobschil-chto-ne-vedet-peregovory-o-vozmozhnom-transfere-zaschitnika-v-rodinu-2486910/",
-    "at": "2026-12-16T13:42:47.522543+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Агент Жиго сообщил, что не ведет переговоры о возможном трансфере защитника в «Родину»",
-    "error": "AttributeError"
-   },
-   {
-    "id": "sbornaya-kazakhstana-c-baxa-poterpela-dva-porazheniya-podryad-na-iesf-world",
-    "at": "2026-12-16T13:46:00.294200+00:00",
-    "status": "no_valid_draft",
-    "title": "Сборная Казахстана c BAXA потерпела два поражения подряд на IESF World Esports Championship 2026 по Dota 2"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/eks-forvard-spartaka-veli-kasumov-vspomnil-dvuh-nyneshnih-trenerov-v-roli-igrokov-2486938/",
     "at": "2026-12-16T13:50:51.848955+00:00",
@@ -132576,6 +132581,21 @@
     "status": "embeddings_unavailable",
     "title": "Источник: Бердыев не возглавит «Локомотив» из-за разногласий по условиям контракта",
     "error": "AttributeError"
+   },
+   {
+    "id": "rostislav-999-stal-strimerom-goda-po-dota-2-na-slay-2026-chetvertyi-raz-podryad",
+    "at": "2026-12-16T19:25:05.124653+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Rostislav_999 стал стримером года по Dota 2 на SLAY 2026 четвертый раз подряд",
+    "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-palmeyras-otkazal-cska-v-transfere-lopesa-na-fone-interesa-barselony-i-manchester-yunayted-2486986/",
+    "at": "2026-12-16T19:30:05.826204+00:00",
+    "status": "quality_threshold",
+    "title": "Источник: «Палмейрас» отказал ЦСКА в трансфере Лопеса на фоне интереса «Барселоны» и «Манчестер Юнайтед»",
+    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
    }
   ],
   "deferred": {
@@ -132594,7 +132614,13 @@
    "b120e1e8622a3475fa89": "2026-12-16T22:39:43.734977+03:00",
    "d01d5750caa55ffab0ce": "2026-12-16T22:39:43.734977+03:00",
    "8d59a17b81429490a118": "2026-12-16T22:29:43.734977+03:00",
-   "cc4b6fe96285c96fbebb": "2026-12-16T22:39:43.734977+03:00"
+   "cc4b6fe96285c96fbebb": "2026-12-16T22:39:43.734977+03:00",
+   "a0ced009586a1f316a95": "2026-12-16T22:43:03.189693+03:00",
+   "c8be2c47b678c4e053b3": "2026-12-16T22:43:03.189693+03:00",
+   "50c816384f471f51beb7": "2026-12-16T22:43:03.189693+03:00",
+   "edcfea706ef54fe221b0": "2026-12-16T22:33:03.189693+03:00",
+   "6ae9dc9806f1e54428af": "2026-12-16T22:43:03.189693+03:00",
+   "773fe33ab59d810df1d7": "2026-12-16T22:43:03.189693+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
