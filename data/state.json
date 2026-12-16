@@ -519,7 +519,7 @@
   "https://www.sport-express.ru/cybersport/esports/news/stali-izvestny-pobediteli-vo-vseh-nominaciyah-premii-slay-pri-podderzhke-winline-2487044/",
   "https://www.sport-express.ru/cybersport/esports/news/kirill-5opka-baranov-stal-pobeditelem-v-nominacii-luchshiy-minecraft-strimer-premii-slay-pri-podderzhke-winline-2487006/"
  ],
- "news_i": 5,
+ "news_i": 2,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1722,7 +1722,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-17T01:21:40.051787+03:00",
+ "news_next": "2026-12-17T01:24:54.881761+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3918,7 +3918,7 @@
   "quote_matches": 708
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-17T01:19:40.051787+03:00",
+  "last_poll": "2026-12-17T01:22:54.881761+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -131945,43 +131945,33 @@
   "usage_day": "2026-12-17",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 17,
+    "requests": 18,
     "tokens": 8008,
-    "rate_limited": 12
+    "rate_limited": 13
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 17,
+    "requests": 18,
     "tokens": 4761,
-    "rate_limited": 12
+    "rate_limited": 13
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 36,
+    "requests": 42,
     "tokens": 0,
-    "rate_limited": 36
+    "rate_limited": 42
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 36,
+    "requests": 42,
     "tokens": 0,
-    "rate_limited": 36
+    "rate_limited": 42
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 54,
-    "tokens": 101643,
+    "requests": 64,
+    "tokens": 120241,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 429
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 429
-   },
-   {
     "provider": "OPENROUTER_KEY",
     "model": "google/gemma-4-31b-it:free",
     "status": 429
@@ -131995,54 +131985,10 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2320
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1232
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2171
+    "tokens": 3176
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/club-world-cup/news/fifa-vydelit-250-millionov-dollarov-klubam-ne-uchastvovavshim-v-klubnom-chempionate-mira-2486978/",
-    "at": "2026-12-16T16:20:44.257337+00:00",
-    "status": "quality_threshold",
-    "title": "ФИФА выделит 250 миллионов долларов клубам, не участвовавшим в клубном чемпионате мира",
-    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
-    "scores": null
-   },
-   {
-    "id": "https://www.sport-express.ru/cybersport/esports/news/panteley-suhanov-bez-porazheniy-vyigral-gruppu-na-chempionate-mira-po-kibersportu-v-discipline-efootball-2486932/",
-    "at": "2026-12-16T16:23:45.895354+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Пантелей Суханов без поражений выиграл группу на чемпионате мира по киберспорту в дисциплине eFootball",
-    "error": "AttributeError"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/agent-zhigo-soobschil-chto-ne-vedet-peregovory-o-vozmozhnom-transfere-zaschitnika-v-rodinu-2486910/",
-    "at": "2026-12-16T16:25:49.290770+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Агент Жиго сообщил, что не ведет переговоры о возможном трансфере защитника в «Родину»",
-    "error": "AttributeError"
-   },
    {
     "id": "sbornaya-kazakhstana-c-baxa-poterpela-dva-porazheniya-podryad-na-iesf-world",
     "at": "2026-12-16T16:29:43.508608+00:00",
@@ -132596,6 +132542,26 @@
     "status": "embeddings_unavailable",
     "title": "Источник: Бердыев не возглавит «Локомотив» из-за разногласий по условиям контракта",
     "error": "AttributeError"
+   },
+   {
+    "id": "rostislav-999-stal-strimerom-goda-po-dota-2-na-slay-2026-chetvertyi-raz-podryad",
+    "at": "2026-12-16T22:28:13.663782+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Rostislav_999 стал стримером года по Dota 2 на SLAY 2026 четвертый раз подряд",
+    "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-palmeyras-otkazal-cska-v-transfere-lopesa-na-fone-interesa-barselony-i-manchester-yunayted-2486986/",
+    "at": "2026-12-16T22:30:37.193421+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Источник: «Палмейрас» отказал ЦСКА в трансфере Лопеса на фоне интереса «Барселоны» и «Манчестер Юнайтед»",
+    "error": "AttributeError"
+   },
+   {
+    "id": "ne-udivlyus-yesli-ti-2027-ne-budet-valve-ne-govorila-chto-on-budet-intervyu-s-ns",
+    "at": "2026-12-16T22:31:55.570725+00:00",
+    "status": "no_valid_draft",
+    "title": "«Не удивлюсь, если TI 2027 не будет. Valve не говорила, что он будет» — интервью с NS о Dota 2, стримерах и Twitch"
    }
   ],
   "deferred": {
@@ -132627,7 +132593,12 @@
    "b120e1e8622a3475fa89": "2026-12-17T01:39:40.051787+03:00",
    "d01d5750caa55ffab0ce": "2026-12-17T01:39:40.051787+03:00",
    "8d59a17b81429490a118": "2026-12-17T01:29:40.051787+03:00",
-   "cc4b6fe96285c96fbebb": "2026-12-17T01:39:40.051787+03:00"
+   "cc4b6fe96285c96fbebb": "2026-12-17T01:39:40.051787+03:00",
+   "50c816384f471f51beb7": "2026-12-17T01:42:54.881761+03:00",
+   "edcfea706ef54fe221b0": "2026-12-17T01:32:54.881761+03:00",
+   "6ae9dc9806f1e54428af": "2026-12-17T01:42:54.881761+03:00",
+   "773fe33ab59d810df1d7": "2026-12-17T01:32:54.881761+03:00",
+   "697f78e9c07dc9f4ea85": "2026-12-17T01:32:54.881761+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
