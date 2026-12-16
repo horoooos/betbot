@@ -519,7 +519,7 @@
   "https://www.sport-express.ru/cybersport/esports/news/stali-izvestny-pobediteli-vo-vseh-nominaciyah-premii-slay-pri-podderzhke-winline-2487044/",
   "https://www.sport-express.ru/cybersport/esports/news/kirill-5opka-baranov-stal-pobeditelem-v-nominacii-luchshiy-minecraft-strimer-premii-slay-pri-podderzhke-winline-2487006/"
  ],
- "news_i": 1,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1722,7 +1722,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-17T01:16:44.714843+03:00",
+ "news_next": "2026-12-17T01:18:45.111821+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3918,7 +3918,7 @@
   "quote_matches": 708
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-17T01:14:44.714843+03:00",
+  "last_poll": "2026-12-17T01:16:45.111821+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -4808,7 +4808,7 @@
    "401938085": "post",
    "401932163": "post",
    "401932187": "post",
-   "401912251": "in",
+   "401912251": "post",
    "401940757": "pre",
    "401892946": "pre",
    "401892947": "pre",
@@ -131945,28 +131945,28 @@
   "usage_day": "2026-12-17",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 15,
+    "requests": 16,
     "tokens": 8008,
-    "rate_limited": 10
+    "rate_limited": 11
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 15,
+    "requests": 16,
     "tokens": 4761,
-    "rate_limited": 10
+    "rate_limited": 11
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 32,
+    "requests": 34,
     "tokens": 0,
-    "rate_limited": 32
+    "rate_limited": 34
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 32,
+    "requests": 34,
     "tokens": 0,
-    "rate_limited": 32
+    "rate_limited": 34
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 48,
-    "tokens": 91127,
+    "requests": 51,
+    "tokens": 95920,
     "rate_limited": 0
    }
   },
@@ -131974,19 +131974,7 @@
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1607
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
     "status": 429
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 999
    },
    {
     "provider": "GROQ_KEY",
@@ -132007,17 +131995,32 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1923
+    "tokens": 1885
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1031
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1877
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/tennis/wta/news/posol-rossii-v-avstrii-nazval-nedopustimym-davlenie-na-tennisistku-potapovu-2486918/",
-    "at": "2026-12-16T16:12:24.771303+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Посол России в Австрии назвал недопустимым давление на теннисистку Потапову",
-    "error": "AttributeError"
-   },
    {
     "id": "sbornaya-kazakhstana-c-baxa-poterpela-dva-porazheniya-podryad-na-iesf-world",
     "at": "2026-12-16T16:14:21.343582+00:00",
@@ -132585,12 +132588,16 @@
     "status": "embeddings_unavailable",
     "title": "RAMZES666 о поражении в номинации «лучший Dota-стример» на SLAY 2026: «Побрили, как всегда. Главный лох года, походу»",
     "error": "AttributeError"
+   },
+   {
+    "id": "chopper-shadowkek-i-strogo-poboryut-sya-za-zvaniye-luchshego-strimera-cs2-na",
+    "at": "2026-12-16T22:19:30.301305+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Chopper, shadowkek и StRoGo поборются за звание лучшего стримера CS2 на HLTV Awards 2026",
+    "error": "AttributeError"
    }
   ],
   "deferred": {
-   "410191a5f828ee8cae99": "2026-12-17T01:16:18.688485+03:00",
-   "6ae9dc9806f1e54428af": "2026-12-17T01:16:18.688485+03:00",
-   "50c816384f471f51beb7": "2026-12-17T01:16:18.688485+03:00",
    "cfc42391738ecf24c661": "2026-12-17T01:23:44.520299+03:00",
    "da20ef98923869d09aa2": "2026-12-17T01:23:44.520299+03:00",
    "8f80273f038bc65e9908": "2026-12-17T01:23:44.520299+03:00",
@@ -132599,7 +132606,6 @@
    "99d9fa3d41139f611b1d": "2026-12-17T01:23:44.520299+03:00",
    "7acb4cf6333b3d85eb94": "2026-12-17T01:25:46.824133+03:00",
    "0d507761f4e20203c7c3": "2026-12-17T01:25:46.824133+03:00",
-   "8d59a17b81429490a118": "2026-12-17T01:15:46.824133+03:00",
    "a56ad423d9fcd3a7ceeb": "2026-12-17T01:25:46.824133+03:00",
    "f3916d5cc4df113e6f61": "2026-12-17T01:25:46.824133+03:00",
    "1cde824e013c83c0102b": "2026-12-17T01:25:46.824133+03:00",
@@ -132608,7 +132614,13 @@
    "bace842688b3d8845b40": "2026-12-17T01:34:44.714843+03:00",
    "e384c7f6a77e545424a7": "2026-12-17T01:24:44.714843+03:00",
    "bd010db37ac234fd178a": "2026-12-17T01:34:44.714843+03:00",
-   "233700a4186cc289ce06": "2026-12-17T01:34:44.714843+03:00"
+   "233700a4186cc289ce06": "2026-12-17T01:34:44.714843+03:00",
+   "45b7246fc79b98ab2146": "2026-12-17T01:36:45.111821+03:00",
+   "a0ced009586a1f316a95": "2026-12-17T01:36:45.111821+03:00",
+   "c8be2c47b678c4e053b3": "2026-12-17T01:36:45.111821+03:00",
+   "5368cde9cd4f389d9fb4": "2026-12-17T01:26:45.111821+03:00",
+   "f1603e0ed66960d1915f": "2026-12-17T01:36:45.111821+03:00",
+   "379f4a7b191d1d671b4e": "2026-12-17T01:36:45.111821+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
