@@ -516,7 +516,7 @@
   "kibersport-smenka-snyalas-s-zhenskogo-turnira-po-fortnite-posle-obvinenii-v-tom",
   "https://www.sport-express.ru/football/rfpl/news/rubin-vykupil-urozova-u-samarkandskogo-dinamo-2486847/"
  ],
- "news_i": 1,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1578,7 +1578,7 @@
  "value_day": "2026-12-16",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-16",
- "site_stamp": "1884|12683|2026-12-16 13|6|cc51d4389bbc5f9f",
+ "site_stamp": "1884|12683|2026-12-16 13|6|3750c493b212cb69",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1719,7 +1719,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-16T13:37:20.266529+03:00",
+ "news_next": "2026-12-16T13:41:56.980458+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3912,7 +3912,7 @@
   "quote_matches": 698
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-16T13:29:19.878150+03:00",
+  "last_poll": "2026-12-16T13:39:56.980458+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -12358,7 +12358,7 @@
   },
   "tennis|WTA|187599": {
    "reason": "insufficient_history_or_odds",
-   "checked_at": "2026-12-16T10:30:10.996334+00:00",
+   "checked_at": "2026-12-16T10:40:20.866719+00:00",
    "kickoff": "2026-12-16T14:00:00+03:00",
    "sport": "tennis",
    "id": "187599",
@@ -130784,37 +130784,53 @@
   "usage_day": "2026-12-16",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 86,
-    "tokens": 72119,
-    "rate_limited": 41
+    "requests": 88,
+    "tokens": 73694,
+    "rate_limited": 42
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 64,
-    "tokens": 77806,
-    "rate_limited": 18
+    "requests": 66,
+    "tokens": 78823,
+    "rate_limited": 19
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 55,
+    "requests": 57,
     "tokens": 0,
-    "rate_limited": 55
+    "rate_limited": 57
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 60,
+    "requests": 62,
     "tokens": 70953,
-    "rate_limited": 37
+    "rate_limited": 39
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 63,
-    "tokens": 109264,
+    "requests": 67,
+    "tokens": 116168,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 2343
+    "tokens": 1575
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1017
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -130830,24 +130846,38 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1015
+    "tokens": 1904
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2633
+    "tokens": 2039
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1051
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1910
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/olasa-o-serii-matchey-bez-pobed-bylo-volnuyusche-no-ya-ne-chital-chto-o-nas-pishut-my-v-gonke-za-chempionstvo-2486565/",
-    "at": "2026-12-15T15:13:42.554989+00:00",
-    "status": "unsupported_name",
-    "title": "Оласа — о серии матчей без побед: «Было волнующе, но я не читал, что о нас пишут. Мы в гонке за чемпионство»",
-    "review_reason": "",
-    "scores": null
-   },
    {
     "id": "hltv-org-b1t-w0nderful-i-makazze-prodlili-kontrakty-s-navi",
     "at": "2026-12-15T15:18:34.697915+00:00",
@@ -131394,21 +131424,17 @@
     "status": "embeddings_unavailable",
     "title": "Вингер «Спартака» Полех играл с температурой 38,9 на турнире в Чили: «Очень хотел на поле»",
     "error": "AttributeError"
+   },
+   {
+    "id": "ya-nenavizhu-malr1ne-dota-2-atf-dopolnil-opisaniye-kanala-v-telegram",
+    "at": "2026-12-16T10:44:03.721471+00:00",
+    "status": "quality_threshold",
+    "title": "«Я ненавижу Malr1ne Dota 2» — ATF дополнил описание канала в Telegram",
+    "review_reason": "Исправь замечания: complete_sentences. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
    }
   ],
   "deferred": {
-   "62d36a7692553fa92e50": "2026-12-16T13:33:31.988026+03:00",
-   "0f06b846ef8c9037906d": "2026-12-16T13:33:31.988026+03:00",
-   "c4418676b76b9b9533fc": "2026-12-16T13:33:31.988026+03:00",
-   "5706748ea423fa1b4027": "2026-12-16T13:33:31.988026+03:00",
-   "abec4995b5467a8ceb82": "2026-12-16T13:33:31.988026+03:00",
-   "69f04a67c2548ae448f3": "2026-12-16T13:33:31.988026+03:00",
-   "337e783f5f50833bdfa9": "2026-12-16T13:39:10.318871+03:00",
-   "972e7c3053cfc176c117": "2026-12-16T13:39:10.318871+03:00",
-   "c5a0db106134b150c230": "2026-12-16T13:39:10.318871+03:00",
-   "cd600091839f4c6ba23d": "2026-12-16T13:39:10.318871+03:00",
-   "65e6d1b071c64b0a156f": "2026-12-16T13:39:10.318871+03:00",
-   "6a772a837b5bdd5d5a6d": "2026-12-16T13:39:10.318871+03:00",
    "45393133b689c34c1a11": "2026-12-16T13:41:10.358166+03:00",
    "09bda668eeb8be1e8bd6": "2026-12-16T13:41:10.358166+03:00",
    "dbc00622ff65128d7b50": "2026-12-16T13:41:10.358166+03:00",
@@ -131417,15 +131443,19 @@
    "595a3ee70f42904bd46a": "2026-12-16T13:41:10.358166+03:00",
    "7afc879e9cca506dbba1": "2026-12-16T13:45:10.794702+03:00",
    "e9619607d5817a92c574": "2026-12-16T13:45:10.794702+03:00",
-   "1051cdd2836f50e82d8b": "2026-12-16T13:35:10.794702+03:00",
    "6e7e2e6c4d9b8b4bff01": "2026-12-16T13:45:10.794702+03:00",
-   "52080e1737237a798acd": "2026-12-16T13:35:10.794702+03:00",
    "59493d3043354e996ffe": "2026-12-16T13:51:20.266529+03:00",
    "f06f5764ca775606eeef": "2026-12-16T13:51:20.266529+03:00",
    "da1fe3d4835538e3d7fe": "2026-12-16T13:41:20.266529+03:00",
    "5952ae3e2b5d3b594985": "2026-12-16T13:51:20.266529+03:00",
    "03b3e699ce475e75e66f": "2026-12-16T13:51:20.266529+03:00",
-   "3af6aa595410e032cfd5": "2026-12-16T13:41:20.266529+03:00"
+   "3af6aa595410e032cfd5": "2026-12-16T13:41:20.266529+03:00",
+   "bda45be5b141f6accb8c": "2026-12-16T13:59:56.980458+03:00",
+   "62d36a7692553fa92e50": "2026-12-16T13:59:56.980458+03:00",
+   "0f06b846ef8c9037906d": "2026-12-16T13:59:56.980458+03:00",
+   "c4418676b76b9b9533fc": "2026-12-16T13:59:56.980458+03:00",
+   "5706748ea423fa1b4027": "2026-12-16T13:59:56.980458+03:00",
+   "abec4995b5467a8ceb82": "2026-12-16T13:59:56.980458+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
