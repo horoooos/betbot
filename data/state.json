@@ -516,7 +516,7 @@
   "kibersport-smenka-snyalas-s-zhenskogo-turnira-po-fortnite-posle-obvinenii-v-tom",
   "https://www.sport-express.ru/football/rfpl/news/rubin-vykupil-urozova-u-samarkandskogo-dinamo-2486847/"
  ],
- "news_i": 3,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1719,7 +1719,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-16T13:23:10.358166+03:00",
+ "news_next": "2026-12-16T13:31:10.794702+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3913,7 +3913,7 @@
   "quote_matches": 698
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-16T13:23:09.949716+03:00",
+  "last_poll": "2026-12-16T13:25:10.794702+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -130785,41 +130785,37 @@
   "usage_day": "2026-12-16",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 83,
-    "tokens": 70452,
-    "rate_limited": 39
+    "requests": 85,
+    "tokens": 72119,
+    "rate_limited": 40
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 61,
-    "tokens": 76811,
-    "rate_limited": 16
+    "requests": 63,
+    "tokens": 77806,
+    "rate_limited": 17
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 48,
+    "requests": 50,
     "tokens": 0,
-    "rate_limited": 48
+    "rate_limited": 50
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 53,
+    "requests": 55,
     "tokens": 70953,
-    "rate_limited": 30
+    "rate_limited": 32
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 49,
-    "tokens": 84141,
+    "requests": 53,
+    "tokens": 91840,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 429
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 429
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2149
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -130835,75 +130831,16 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1855
+    "tokens": 1049
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 984
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1902
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2052
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1062
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1954
+    "tokens": 2490
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/stanislav-cherchesov-ni-odnogo-oficialnogo-ili-neoficialnogo-razgovora-s-rukovodstvom-lokomotiva-ne-bylo-2486516/",
-    "at": "2026-12-15T13:19:50.675261+00:00",
-    "status": "editor_rejected",
-    "title": "Станислав Черчесов: «Ни одного официального или неофициального разговора с руководством «Локомотива» не было»",
-    "review_reason": "Некоторые утверждения в тексте не подтверждены источниками: дата начала работы Черчесова в «Ахмате» (с августа 2025 года) и его отставка в начале ноября 2026 года (S1.10) находятся в будущем и не могут быть подтверждены текущими данными. Кроме того, в источнике нет информации о том, что Черчесов возглавлял сборные Казахстана и России одновременно, а также о его работе в «Легии», «Ференцварош», «Ку",
-    "scores": null
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/rodnina-raskritikovala-rossiyskiy-futbol-ne-vidno-ni-samootdachi-ni-zhelaniya-2486556/",
-    "at": "2026-12-15T13:29:35.384001+00:00",
-    "status": "published",
-    "title": "Роднина раскритиковала российский футбол: «Не видно ни самоотдачи, ни желания»",
-    "message_id": 12599
-   },
    {
     "id": "mama-molodoy-o-pobede-syna-na-meidzhore-poplakala-minut-sorok-ot-radosti-ot",
     "at": "2026-12-15T14:04:20.596655+00:00",
@@ -131445,6 +131382,20 @@
     "title": "«Зенит» может выкупить защитника «Спартака» Денисова",
     "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/tedeev-rasskazal-o-predlozheniyah-ot-klubov-pervoy-ligi-i-iz-za-rubezha-posle-uhoda-iz-akrona-2486840/",
+    "at": "2026-12-16T10:26:33.589874+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Тедеев рассказал о предложениях от клубов Первой лиги и из-за рубежа после ухода из «Акрона»",
+    "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/futbolist-spartaka-poleh-otmetil-bezopasnost-v-chili-2486823/",
+    "at": "2026-12-16T10:29:08.698538+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Футболист «Спартака» Полех отметил безопасность в Чили: «Никаких краж. Но на поле чувствовалась неприязнь»",
+    "error": "AttributeError"
    }
   ],
   "deferred": {
@@ -131467,7 +131418,12 @@
    "dbc00622ff65128d7b50": "2026-12-16T13:41:10.358166+03:00",
    "91c29063089a29256d99": "2026-12-16T13:41:10.358166+03:00",
    "6d859445984b5601bdba": "2026-12-16T13:41:10.358166+03:00",
-   "595a3ee70f42904bd46a": "2026-12-16T13:41:10.358166+03:00"
+   "595a3ee70f42904bd46a": "2026-12-16T13:41:10.358166+03:00",
+   "7afc879e9cca506dbba1": "2026-12-16T13:45:10.794702+03:00",
+   "e9619607d5817a92c574": "2026-12-16T13:45:10.794702+03:00",
+   "1051cdd2836f50e82d8b": "2026-12-16T13:35:10.794702+03:00",
+   "6e7e2e6c4d9b8b4bff01": "2026-12-16T13:45:10.794702+03:00",
+   "52080e1737237a798acd": "2026-12-16T13:35:10.794702+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
