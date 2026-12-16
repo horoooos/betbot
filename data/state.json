@@ -516,7 +516,7 @@
   "kibersport-smenka-snyalas-s-zhenskogo-turnira-po-fortnite-posle-obvinenii-v-tom",
   "https://www.sport-express.ru/football/rfpl/news/rubin-vykupil-urozova-u-samarkandskogo-dinamo-2486847/"
  ],
- "news_i": 3,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1719,7 +1719,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-16T17:50:50.141340+03:00",
+ "news_next": "2026-12-16T17:54:49.974062+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3914,7 +3914,7 @@
   "quote_matches": 699
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-16T17:50:49.912886+03:00",
+  "last_poll": "2026-12-16T17:52:49.974062+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -131270,28 +131270,28 @@
   "usage_day": "2026-12-16",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 137,
+    "requests": 138,
     "tokens": 93985,
-    "rate_limited": 78
+    "rate_limited": 79
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 114,
+    "requests": 115,
     "tokens": 94105,
-    "rate_limited": 55
+    "rate_limited": 56
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 172,
+    "requests": 178,
     "tokens": 0,
-    "rate_limited": 172
+    "rate_limited": 178
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 177,
+    "requests": 183,
     "tokens": 70953,
-    "rate_limited": 154
+    "rate_limited": 160
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 259,
-    "tokens": 435509,
+    "requests": 271,
+    "tokens": 456356,
     "rate_limited": 0
    }
   },
@@ -131310,24 +131310,60 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2175
+    "tokens": 1881
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1008
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1906
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1978
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 921
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1827
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/vinger-spartaka-poleh-igral-s-temperaturoy-38-9-na-turnire-v-chili-ochen-hotel-na-pole-2486817/",
-    "at": "2026-12-16T08:51:00.655769+00:00",
-    "status": "editor_rejected",
-    "title": "Вингер «Спартака» Полех играл с температурой 38,9 на турнире в Чили: «Очень хотел на поле»",
-    "review_reason": "В абзаце 2 допущена фактическая ошибка: фраза «Полиграфы постоянно просят врачей» является искажением цитаты S1.22 («Постоянно просил врачей: «Давайте, давайте, с температурой буду играть!»»). Просил врачей сам игрок, а не «полиграфы». Также в абзаце 0 утверждение «Это произошло из-за его желания» является интерпретацией, тогда как в источнике желание играть (S1.21) и болезнь (S1.3) описаны как от",
-    "scores": null
-   },
-   {
-    "id": "menedzher-1w-team-o-meidzhore-iz-za-porazheniya-v-matche-za-trete-mesto-mozhet",
-    "at": "2026-12-16T08:52:07.625723+00:00",
-    "status": "no_valid_draft",
-    "title": "Менеджер 1w Team о мейджоре: «Из-за поражения в матче за третье место может казаться, что результат неудовлетворительный»"
-   },
    {
     "id": "kibersport-smenka-snyalas-s-zhenskogo-turnira-po-fortnite-posle-obvinenii-v-tom",
     "at": "2026-12-16T08:58:58.741253+00:00",
@@ -131876,6 +131912,22 @@
     "at": "2026-12-16T14:48:26.676983+00:00",
     "status": "no_valid_draft",
     "title": "Not me заменил Aidar в матче Team Spirit Academy против Monaspa на CIS Battle 5"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/vendel-i-dzhon-dzhon-vozglavili-spisok-samyh-podeshevevshih-igrokov-rpl-po-versii-transfermarkt-2486949/",
+    "at": "2026-12-16T14:57:58.883853+00:00",
+    "status": "unsupported_name",
+    "title": "Вендел и Джон Джон возглавили список самых подешевевших игроков РПЛ по версии Transfermarkt",
+    "review_reason": "",
+    "scores": null
+   },
+   {
+    "id": "ya-nenavizhu-malr1ne-dota-2-atf-dopolnil-opisaniye-kanala-v-telegram",
+    "at": "2026-12-16T15:01:43.747662+00:00",
+    "status": "quality_threshold",
+    "title": "«Я ненавижу Malr1ne Dota 2» — ATF дополнил описание канала в Telegram",
+    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
    }
   ],
   "deferred": {
@@ -131896,7 +131948,13 @@
    "b23a06bd224258b03f81": "2026-12-16T18:08:50.141340+03:00",
    "79784c30b9e5087d5b11": "2026-12-16T18:08:50.141340+03:00",
    "443051c9a64562b5839b": "2026-12-16T18:08:50.141340+03:00",
-   "253e49093ee3327ac40f": "2026-12-16T18:08:50.141340+03:00"
+   "253e49093ee3327ac40f": "2026-12-16T18:08:50.141340+03:00",
+   "518fcc1b27bdf5c85613": "2026-12-16T18:12:49.974062+03:00",
+   "27481e10d302c30e4fd3": "2026-12-16T18:12:49.974062+03:00",
+   "11fce4e61a41fa4e2c06": "2026-12-16T18:12:49.974062+03:00",
+   "27d3275c27a1293a6ec2": "2026-12-16T18:12:49.974062+03:00",
+   "bda45be5b141f6accb8c": "2026-12-16T18:12:49.974062+03:00",
+   "7298c40d1217502b7f50": "2026-12-16T18:12:49.974062+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
