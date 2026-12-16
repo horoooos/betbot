@@ -519,7 +519,7 @@
   "https://www.sport-express.ru/cybersport/esports/news/stali-izvestny-pobediteli-vo-vseh-nominaciyah-premii-slay-pri-podderzhke-winline-2487044/",
   "https://www.sport-express.ru/cybersport/esports/news/kirill-5opka-baranov-stal-pobeditelem-v-nominacii-luchshiy-minecraft-strimer-premii-slay-pri-podderzhke-winline-2487006/"
  ],
- "news_i": 5,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1722,7 +1722,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-17T00:39:24.076054+03:00",
+ "news_next": "2026-12-17T00:43:23.747828+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3915,7 +3915,7 @@
   "quote_matches": 707
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-17T00:39:23.498565+03:00",
+  "last_poll": "2026-12-17T00:41:23.747828+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -131942,37 +131942,53 @@
   "usage_day": "2026-12-17",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 6,
-    "tokens": 3141,
-    "rate_limited": 4
+    "requests": 8,
+    "tokens": 4777,
+    "rate_limited": 5
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 6,
-    "tokens": 1654,
-    "rate_limited": 4
+    "requests": 8,
+    "tokens": 2717,
+    "rate_limited": 5
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 13,
+    "requests": 14,
     "tokens": 0,
-    "rate_limited": 13
+    "rate_limited": 14
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 13,
+    "requests": 14,
     "tokens": 0,
-    "rate_limited": 13
+    "rate_limited": 14
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 21,
-    "tokens": 38672,
+    "requests": 22,
+    "tokens": 40677,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 2422
+    "tokens": 1636
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1063
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -131988,78 +132004,10 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1474
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2453
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2492
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2360
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1279
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2429
+    "tokens": 2005
    }
   ],
   "checks": [
-   {
-    "id": "sbornaya-kazakhstana-c-baxa-poterpela-dva-porazheniya-podryad-na-iesf-world",
-    "at": "2026-12-16T15:36:28.113544+00:00",
-    "status": "editor_rejected",
-    "title": "Сборная Казахстана c BAXA потерпела два поражения подряд на IESF World Esports Championship 2026 по Dota 2",
-    "review_reason": "В абзаце 2 указано, что призовой фонд составляет $100 тыс., но в evidence нет подтверждения именно этой суммы. Также в абзаце 2 указано, что первое место дает $45 тыс., но в evidence нет подтверждения этой суммы.",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/agent-zhigo-soobschil-chto-ne-vedet-peregovory-o-vozmozhnom-transfere-zaschitnika-v-rodinu-2486910/",
     "at": "2026-12-16T15:41:29.743299+00:00",
@@ -132627,6 +132575,13 @@
     "title": "Источник: Бердыев не возглавит «Локомотив» из-за разногласий по условиям контракта",
     "review_reason": "Неверно выбраны подтверждающие числа для абзацев: [3]",
     "scores": null
+   },
+   {
+    "id": "ramzes666-o-porazhenii-v-nominatsii-luchshii-dota-strimer-na-slay-2026-pobrili",
+    "at": "2026-12-16T21:42:53.393511+00:00",
+    "status": "embeddings_unavailable",
+    "title": "RAMZES666 о поражении в номинации «лучший Dota-стример» на SLAY 2026: «Побрили, как всегда. Главный лох года, походу»",
+    "error": "AttributeError"
    }
   ],
   "deferred": {
@@ -132646,7 +132601,13 @@
    "1cde824e013c83c0102b": "2026-12-17T00:57:24.076054+03:00",
    "cc4b6fe96285c96fbebb": "2026-12-17T00:57:24.076054+03:00",
    "6a7ad51e3ae5dbe9719c": "2026-12-17T00:57:24.076054+03:00",
-   "8b3b4fce3dc224a4f9d9": "2026-12-17T00:57:24.076054+03:00"
+   "8b3b4fce3dc224a4f9d9": "2026-12-17T00:57:24.076054+03:00",
+   "51c09b442f978b3273a4": "2026-12-17T01:01:23.747828+03:00",
+   "9caeebb9fa73a9cfa887": "2026-12-17T01:01:23.747828+03:00",
+   "bace842688b3d8845b40": "2026-12-17T01:01:23.747828+03:00",
+   "e384c7f6a77e545424a7": "2026-12-17T00:51:23.747828+03:00",
+   "7acb4cf6333b3d85eb94": "2026-12-17T01:01:23.747828+03:00",
+   "0d507761f4e20203c7c3": "2026-12-17T01:01:23.747828+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
