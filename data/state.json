@@ -519,7 +519,7 @@
   "https://www.sport-express.ru/cybersport/esports/news/stali-izvestny-pobediteli-vo-vseh-nominaciyah-premii-slay-pri-podderzhke-winline-2487044/",
   "https://www.sport-express.ru/cybersport/esports/news/kirill-5opka-baranov-stal-pobeditelem-v-nominacii-luchshiy-minecraft-strimer-premii-slay-pri-podderzhke-winline-2487006/"
  ],
- "news_i": 4,
+ "news_i": 2,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1722,7 +1722,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-17T00:52:14.096359+03:00",
+ "news_next": "2026-12-17T00:58:18.688485+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3833,15 +3833,15 @@
   "model": {
    "weight": 0.0,
    "status": "baseline_better",
-   "settled_matches": 523,
+   "settled_matches": 524,
    "required_matches": 100,
-   "trained_at": "2026-12-16T21:28:23.722502+00:00",
+   "trained_at": "2026-12-16T21:56:18.688485+00:00",
    "candidate_weight": 0.0,
    "train_matches": 410,
-   "validation_matches": 113,
+   "validation_matches": 114,
    "validation_from": "2026-12-09T00:00:00+00:00",
-   "validation_logloss": 3.0271131246208483,
-   "validation_baseline_logloss": 3.0271131246208483
+   "validation_logloss": 3.0226369659175116,
+   "validation_baseline_logloss": 3.0226369659175116
   },
   "sport_models": {
    "hockey": {
@@ -3915,7 +3915,7 @@
   "quote_matches": 707
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-17T00:50:14.096359+03:00",
+  "last_poll": "2026-12-17T00:56:18.688485+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -4804,7 +4804,7 @@
    "401938088": "post",
    "401938085": "post",
    "401932163": "post",
-   "401932187": "in",
+   "401932187": "post",
    "401912251": "in",
    "401940757": "pre",
    "401892946": "pre",
@@ -131942,36 +131942,53 @@
   "usage_day": "2026-12-17",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 10,
-    "tokens": 4777,
-    "rate_limited": 7
+    "requests": 12,
+    "tokens": 6401,
+    "rate_limited": 8
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 10,
-    "tokens": 2717,
-    "rate_limited": 7
+    "requests": 12,
+    "tokens": 3762,
+    "rate_limited": 8
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 21,
+    "requests": 25,
     "tokens": 0,
-    "rate_limited": 21
+    "rate_limited": 25
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 21,
+    "requests": 25,
     "tokens": 0,
-    "rate_limited": 21
+    "rate_limited": 25
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 34,
-    "tokens": 62448,
+    "requests": 41,
+    "tokens": 74629,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
     "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1903
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1080
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -131987,92 +132004,10 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2320
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1284
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2355
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2442
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1222
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2313
+    "tokens": 1877
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/vendel-i-dzhon-dzhon-vozglavili-spisok-samyh-podeshevevshih-igrokov-rpl-po-versii-transfermarkt-2486949/",
-    "at": "2026-12-16T15:49:51.340543+00:00",
-    "status": "editor_rejected",
-    "title": "Вендел и Джон Джон возглавили список самых подешевевших игроков РПЛ по версии Transfermarkt",
-    "review_reason": "В абзаце 2 числа Игорь Дивеев и Нино не подтверждены в тексте. В абзаце 3 числа 28 и 3 не подтверждены в тексте.",
-    "scores": null
-   },
-   {
-    "id": "not-me-zamenil-aidar-v-matche-team-spirit-academy-protiv-monaspa-na-cis-battle-5",
-    "at": "2026-12-16T15:51:27.604225+00:00",
-    "status": "no_valid_draft",
-    "title": "Not me заменил Aidar в матче Team Spirit Academy против Monaspa на CIS Battle 5"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/transfermarkt-zenit-sohranil-liderstvo-v-rpl-po-stoimosti-sostava-dinamo-priblizilos-k-cska-2486947/",
-    "at": "2026-12-16T15:57:58.373641+00:00",
-    "status": "editor_rejected",
-    "title": "Transfermarkt: «Зенит» сохранил лидерство в РПЛ по стоимости состава, «Динамо» приблизилось к ЦСКА",
-    "review_reason": "В абзаце 1 числа 2 и 3 не подтверждены.",
-    "scores": null
-   },
    {
     "id": "ya-nenavizhu-malr1ne-dota-2-atf-dopolnil-opisaniye-kanala-v-telegram",
     "at": "2026-12-16T15:59:49.317644+00:00",
@@ -132626,6 +132561,27 @@
     "status": "embeddings_unavailable",
     "title": "Источник: Бердыев не возглавит «Локомотив» из-за разногласий по условиям контракта",
     "error": "AttributeError"
+   },
+   {
+    "id": "ramzes666-o-porazhenii-v-nominatsii-luchshii-dota-strimer-na-slay-2026-pobrili",
+    "at": "2026-12-16T21:57:53.867226+00:00",
+    "status": "embeddings_unavailable",
+    "title": "RAMZES666 о поражении в номинации «лучший Dota-стример» на SLAY 2026: «Побрили, как всегда. Главный лох года, походу»",
+    "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-palmeyras-otkazal-cska-v-transfere-lopesa-na-fone-interesa-barselony-i-manchester-yunayted-2486986/",
+    "at": "2026-12-16T22:00:48.375771+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Источник: «Палмейрас» отказал ЦСКА в трансфере Лопеса на фоне интереса «Барселоны» и «Манчестер Юнайтед»",
+    "error": "AttributeError"
+   },
+   {
+    "id": "rostislav-999-stal-strimerom-goda-po-dota-2-na-slay-2026-chetvertyi-raz-podryad",
+    "at": "2026-12-16T22:03:29.437937+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Rostislav_999 стал стримером года по Dota 2 на SLAY 2026 четвертый раз подряд",
+    "error": "AttributeError"
    }
   ],
   "deferred": {
@@ -132638,7 +132594,6 @@
    "51c09b442f978b3273a4": "2026-12-17T01:01:23.747828+03:00",
    "9caeebb9fa73a9cfa887": "2026-12-17T01:01:23.747828+03:00",
    "bace842688b3d8845b40": "2026-12-17T01:01:23.747828+03:00",
-   "e384c7f6a77e545424a7": "2026-12-17T00:51:23.747828+03:00",
    "7acb4cf6333b3d85eb94": "2026-12-17T01:01:23.747828+03:00",
    "0d507761f4e20203c7c3": "2026-12-17T01:01:23.747828+03:00",
    "45b7246fc79b98ab2146": "2026-12-17T01:05:23.357030+03:00",
@@ -132652,7 +132607,13 @@
    "6c55996285e1df44edec": "2026-12-17T01:10:14.096359+03:00",
    "b120e1e8622a3475fa89": "2026-12-17T01:10:14.096359+03:00",
    "d01d5750caa55ffab0ce": "2026-12-17T01:10:14.096359+03:00",
-   "8d59a17b81429490a118": "2026-12-17T01:00:14.096359+03:00"
+   "8d59a17b81429490a118": "2026-12-17T01:00:14.096359+03:00",
+   "e384c7f6a77e545424a7": "2026-12-17T01:06:18.688485+03:00",
+   "410191a5f828ee8cae99": "2026-12-17T01:16:18.688485+03:00",
+   "6ae9dc9806f1e54428af": "2026-12-17T01:16:18.688485+03:00",
+   "773fe33ab59d810df1d7": "2026-12-17T01:06:18.688485+03:00",
+   "50c816384f471f51beb7": "2026-12-17T01:16:18.688485+03:00",
+   "edcfea706ef54fe221b0": "2026-12-17T01:06:18.688485+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
