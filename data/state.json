@@ -516,7 +516,7 @@
   "kibersport-smenka-snyalas-s-zhenskogo-turnira-po-fortnite-posle-obvinenii-v-tom",
   "https://www.sport-express.ru/football/rfpl/news/rubin-vykupil-urozova-u-samarkandskogo-dinamo-2486847/"
  ],
- "news_i": 1,
+ "news_i": 4,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1719,7 +1719,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-16T12:58:19.943753+03:00",
+ "news_next": "2026-12-16T13:15:31.988026+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3913,7 +3913,7 @@
   "quote_matches": 698
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-16T13:07:10.449791+03:00",
+  "last_poll": "2026-12-16T13:13:31.988026+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -130785,28 +130785,28 @@
   "usage_day": "2026-12-16",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 82,
+    "requests": 83,
     "tokens": 70452,
-    "rate_limited": 38
+    "rate_limited": 39
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 60,
+    "requests": 61,
     "tokens": 76811,
-    "rate_limited": 15
+    "rate_limited": 16
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 45,
+    "requests": 48,
     "tokens": 0,
-    "rate_limited": 45
+    "rate_limited": 48
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 50,
+    "requests": 53,
     "tokens": 70953,
-    "rate_limited": 27
+    "rate_limited": 30
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 43,
-    "tokens": 74332,
+    "requests": 49,
+    "tokens": 84141,
     "rate_limited": 0
    }
   },
@@ -130829,17 +130829,66 @@
    {
     "provider": "OPENROUTER_KEY",
     "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2434
+    "tokens": 1855
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 984
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1902
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2052
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1062
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1954
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/baltika-mozhet-kupit-zaschitnika-sbornoy-gondurasa-za-100-tysyach-dollarov-2486522/",
-    "at": "2026-12-15T13:18:02.232900+00:00",
-    "status": "no_valid_draft",
-    "title": "«Балтика» может купить защитника сборной Гондураса за 100 тысяч долларов"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/stanislav-cherchesov-ni-odnogo-oficialnogo-ili-neoficialnogo-razgovora-s-rukovodstvom-lokomotiva-ne-bylo-2486516/",
     "at": "2026-12-15T13:19:50.675261+00:00",
@@ -131388,6 +131437,14 @@
     "at": "2026-12-16T09:38:34.958857+00:00",
     "status": "no_valid_draft",
     "title": "Киберспортсменка снялась с женского турнира по Fortnite после обвинений в том, что вместо неё играл мужчина"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/zenit-mozhet-vykupit-zaschitnika-spartaka-denisova-2486846/",
+    "at": "2026-12-16T10:18:53.396300+00:00",
+    "status": "quality_threshold",
+    "title": "«Зенит» может выкупить защитника «Спартака» Денисова",
+    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
    }
   ],
   "deferred": {
@@ -131403,7 +131460,13 @@
    "cd600091839f4c6ba23d": "2026-12-16T13:18:20.292814+03:00",
    "65e6d1b071c64b0a156f": "2026-12-16T13:18:20.292814+03:00",
    "59493d3043354e996ffe": "2026-12-16T13:27:10.449791+03:00",
-   "03b3e699ce475e75e66f": "2026-12-16T13:27:10.449791+03:00"
+   "03b3e699ce475e75e66f": "2026-12-16T13:27:10.449791+03:00",
+   "62d36a7692553fa92e50": "2026-12-16T13:33:31.988026+03:00",
+   "0f06b846ef8c9037906d": "2026-12-16T13:33:31.988026+03:00",
+   "c4418676b76b9b9533fc": "2026-12-16T13:33:31.988026+03:00",
+   "5706748ea423fa1b4027": "2026-12-16T13:33:31.988026+03:00",
+   "abec4995b5467a8ceb82": "2026-12-16T13:33:31.988026+03:00",
+   "69f04a67c2548ae448f3": "2026-12-16T13:33:31.988026+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
