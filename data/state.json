@@ -519,7 +519,7 @@
   "https://www.sport-express.ru/cybersport/esports/news/stali-izvestny-pobediteli-vo-vseh-nominaciyah-premii-slay-pri-podderzhke-winline-2487044/",
   "https://www.sport-express.ru/cybersport/esports/news/kirill-5opka-baranov-stal-pobeditelem-v-nominacii-luchshiy-minecraft-strimer-premii-slay-pri-podderzhke-winline-2487006/"
  ],
- "news_i": 5,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1722,7 +1722,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-16T23:44:55.222895+03:00",
+ "news_next": "2026-12-16T23:51:43.691628+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3896,10 +3896,10 @@
    }
   },
   "source": {
-   "last_success": "2026-12-16T20:24:21.301883+00:00",
+   "last_success": "2026-12-16T20:49:43.691628+00:00",
    "parsed": 341,
-   "added": 86,
-   "discovered_matches": 24,
+   "added": 91,
+   "discovered_matches": 26,
    "pages": 18,
    "errors": [],
    "parsed_by_sport": {
@@ -3912,13 +3912,13 @@
    }
   },
   "error": null,
-  "tips": 51486,
+  "tips": 51516,
   "snapshots": 1151,
-  "unmapped_markets": 74992,
-  "quote_matches": 703
+  "unmapped_markets": 75053,
+  "quote_matches": 704
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-16T23:42:55.222895+03:00",
+  "last_poll": "2026-12-16T23:49:43.691628+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -131940,37 +131940,41 @@
   "usage_day": "2026-12-16",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 202,
+    "requests": 203,
     "tokens": 125044,
-    "rate_limited": 124
+    "rate_limited": 125
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 178,
+    "requests": 179,
     "tokens": 115627,
-    "rate_limited": 100
+    "rate_limited": 101
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 351,
+    "requests": 354,
     "tokens": 0,
-    "rate_limited": 351
+    "rate_limited": 354
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 356,
+    "requests": 359,
     "tokens": 70953,
-    "rate_limited": 333
+    "rate_limited": 336
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 550,
-    "tokens": 964808,
+    "requests": 556,
+    "tokens": 975138,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2236
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -131985,17 +131989,61 @@
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
-    "status": "unavailable",
-    "error": "ReadTimeout"
+    "status": 200,
+    "tokens": 1918
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1021
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2031
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2175
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1227
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1958
    }
   ],
   "checks": [
-   {
-    "id": "sbornaya-kazakhstana-c-baxa-poterpela-dva-porazheniya-podryad-na-iesf-world",
-    "at": "2026-12-16T15:03:44.675651+00:00",
-    "status": "copyeditor_unavailable",
-    "title": "Сборная Казахстана c BAXA потерпела два поражения подряд на IESF World Esports Championship 2026 по Dota 2"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/agent-zhigo-soobschil-chto-ne-vedet-peregovory-o-vozmozhnom-transfere-zaschitnika-v-rodinu-2486910/",
     "at": "2026-12-16T15:09:36.344756+00:00",
@@ -132561,19 +132609,17 @@
     "at": "2026-12-16T20:49:05.243444+00:00",
     "status": "copyeditor_unavailable",
     "title": "Защитник «Реала» Хейсен получил травму колена и может пропустить остаток года"
+   },
+   {
+    "id": "ramzes666-o-porazhenii-v-nominatsii-luchshii-dota-strimer-na-slay-2026-pobrili",
+    "at": "2026-12-16T20:55:04.281369+00:00",
+    "status": "quality_threshold",
+    "title": "RAMZES666 о поражении в номинации «лучший Dota-стример» на SLAY 2026: «Побрили, как всегда. Главный лох года, походу»",
+    "review_reason": "Исправь замечания: complete_sentences, quotes_exact. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
    }
   ],
   "deferred": {
-   "45b7246fc79b98ab2146": "2026-12-16T23:44:21.301883+03:00",
-   "a0ced009586a1f316a95": "2026-12-16T23:44:21.301883+03:00",
-   "c8be2c47b678c4e053b3": "2026-12-16T23:44:21.301883+03:00",
-   "50c816384f471f51beb7": "2026-12-16T23:44:21.301883+03:00",
-   "379f4a7b191d1d671b4e": "2026-12-16T23:44:21.301883+03:00",
-   "7acb4cf6333b3d85eb94": "2026-12-16T23:46:36.570881+03:00",
-   "0d507761f4e20203c7c3": "2026-12-16T23:46:36.570881+03:00",
-   "d01d5750caa55ffab0ce": "2026-12-16T23:46:36.570881+03:00",
-   "a56ad423d9fcd3a7ceeb": "2026-12-16T23:46:36.570881+03:00",
-   "f3916d5cc4df113e6f61": "2026-12-16T23:46:36.570881+03:00",
    "233700a4186cc289ce06": "2026-12-16T23:52:24.398602+03:00",
    "6ae9dc9806f1e54428af": "2026-12-16T23:52:24.398602+03:00",
    "773fe33ab59d810df1d7": "2026-12-16T23:52:24.398602+03:00",
@@ -132583,7 +132629,13 @@
    "1cde824e013c83c0102b": "2026-12-17T00:02:55.222895+03:00",
    "cc4b6fe96285c96fbebb": "2026-12-17T00:02:55.222895+03:00",
    "6a7ad51e3ae5dbe9719c": "2026-12-17T00:02:55.222895+03:00",
-   "8b3b4fce3dc224a4f9d9": "2026-12-17T00:02:55.222895+03:00"
+   "8b3b4fce3dc224a4f9d9": "2026-12-17T00:02:55.222895+03:00",
+   "51c09b442f978b3273a4": "2026-12-17T00:09:43.691628+03:00",
+   "9caeebb9fa73a9cfa887": "2026-12-17T00:09:43.691628+03:00",
+   "bace842688b3d8845b40": "2026-12-17T00:09:43.691628+03:00",
+   "e384c7f6a77e545424a7": "2026-12-17T00:09:43.691628+03:00",
+   "7acb4cf6333b3d85eb94": "2026-12-17T00:09:43.691628+03:00",
+   "0d507761f4e20203c7c3": "2026-12-17T00:09:43.691628+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
