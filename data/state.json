@@ -519,7 +519,7 @@
   "https://www.sport-express.ru/cybersport/esports/news/stali-izvestny-pobediteli-vo-vseh-nominaciyah-premii-slay-pri-podderzhke-winline-2487044/",
   "https://www.sport-express.ru/cybersport/esports/news/kirill-5opka-baranov-stal-pobeditelem-v-nominacii-luchshiy-minecraft-strimer-premii-slay-pri-podderzhke-winline-2487006/"
  ],
- "news_i": 1,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1722,7 +1722,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-17T00:43:23.747828+03:00",
+ "news_next": "2026-12-17T00:47:23.357030+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3915,7 +3915,7 @@
   "quote_matches": 707
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-17T00:43:23.435165+03:00",
+  "last_poll": "2026-12-17T00:45:23.357030+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -131942,28 +131942,28 @@
   "usage_day": "2026-12-17",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 8,
+    "requests": 9,
     "tokens": 4777,
-    "rate_limited": 5
+    "rate_limited": 6
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 8,
+    "requests": 9,
     "tokens": 2717,
-    "rate_limited": 5
+    "rate_limited": 6
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 14,
+    "requests": 17,
     "tokens": 0,
-    "rate_limited": 14
+    "rate_limited": 17
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 14,
+    "requests": 17,
     "tokens": 0,
-    "rate_limited": 14
+    "rate_limited": 17
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 22,
-    "tokens": 40677,
+    "requests": 28,
+    "tokens": 50512,
     "rate_limited": 0
    }
   },
@@ -131971,19 +131971,7 @@
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1636
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
     "status": 429
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1063
    },
    {
     "provider": "GROQ_KEY",
@@ -132004,18 +131992,60 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2005
+    "tokens": 1905
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1071
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1849
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2041
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1072
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1897
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/agent-zhigo-soobschil-chto-ne-vedet-peregovory-o-vozmozhnom-transfere-zaschitnika-v-rodinu-2486910/",
-    "at": "2026-12-16T15:41:29.743299+00:00",
-    "status": "quality_threshold",
-    "title": "Агент Жиго сообщил, что не ведет переговоры о возможном трансфере защитника в «Родину»",
-    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
-    "scores": null
-   },
    {
     "id": "ya-nenavizhu-malr1ne-dota-2-atf-dopolnil-opisaniye-kanala-v-telegram",
     "at": "2026-12-16T15:41:53.427179+00:00",
@@ -132582,14 +132612,17 @@
     "status": "embeddings_unavailable",
     "title": "RAMZES666 о поражении в номинации «лучший Dota-стример» на SLAY 2026: «Побрили, как всегда. Главный лох года, походу»",
     "error": "AttributeError"
+   },
+   {
+    "id": "chopper-shadowkek-i-strogo-poboryut-sya-za-zvaniye-luchshego-strimera-cs2-na",
+    "at": "2026-12-16T21:50:04.256630+00:00",
+    "status": "quality_threshold",
+    "title": "Chopper, shadowkek и StRoGo поборются за звание лучшего стримера CS2 на HLTV Awards 2026",
+    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
    }
   ],
   "deferred": {
-   "45b7246fc79b98ab2146": "2026-12-17T00:44:27.362077+03:00",
-   "a0ced009586a1f316a95": "2026-12-17T00:44:27.362077+03:00",
-   "c8be2c47b678c4e053b3": "2026-12-17T00:44:27.362077+03:00",
-   "f1603e0ed66960d1915f": "2026-12-17T00:44:27.362077+03:00",
-   "379f4a7b191d1d671b4e": "2026-12-17T00:44:27.362077+03:00",
    "bd010db37ac234fd178a": "2026-12-17T00:48:23.722502+03:00",
    "233700a4186cc289ce06": "2026-12-17T00:48:23.722502+03:00",
    "6c55996285e1df44edec": "2026-12-17T00:48:23.722502+03:00",
@@ -132607,7 +132640,13 @@
    "bace842688b3d8845b40": "2026-12-17T01:01:23.747828+03:00",
    "e384c7f6a77e545424a7": "2026-12-17T00:51:23.747828+03:00",
    "7acb4cf6333b3d85eb94": "2026-12-17T01:01:23.747828+03:00",
-   "0d507761f4e20203c7c3": "2026-12-17T01:01:23.747828+03:00"
+   "0d507761f4e20203c7c3": "2026-12-17T01:01:23.747828+03:00",
+   "45b7246fc79b98ab2146": "2026-12-17T01:05:23.357030+03:00",
+   "a0ced009586a1f316a95": "2026-12-17T01:05:23.357030+03:00",
+   "c8be2c47b678c4e053b3": "2026-12-17T01:05:23.357030+03:00",
+   "5368cde9cd4f389d9fb4": "2026-12-17T01:05:23.357030+03:00",
+   "f1603e0ed66960d1915f": "2026-12-17T01:05:23.357030+03:00",
+   "379f4a7b191d1d671b4e": "2026-12-17T01:05:23.357030+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
