@@ -517,7 +517,7 @@
   "https://www.sport-express.ru/football/rfpl/news/rubin-vykupil-urozova-u-samarkandskogo-dinamo-2486847/",
   "strogo-stal-luchshim-strimerom-po-cs2-na-premii-slay-2026"
  ],
- "news_i": 3,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1720,7 +1720,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-16T21:20:05.530018+03:00",
+ "news_next": "2026-12-16T21:23:18.630013+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3916,7 +3916,7 @@
   "quote_matches": 701
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-16T21:18:05.530018+03:00",
+  "last_poll": "2026-12-16T21:21:18.630013+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -131513,41 +131513,47 @@
   "usage_day": "2026-12-16",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 174,
+    "requests": 175,
     "tokens": 112353,
-    "rate_limited": 104
+    "rate_limited": 105
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 150,
+    "requests": 151,
     "tokens": 106397,
-    "rate_limited": 80
+    "rate_limited": 81
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 276,
+    "requests": 281,
     "tokens": 0,
-    "rate_limited": 276
+    "rate_limited": 281
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 281,
+    "requests": 286,
     "tokens": 70953,
-    "rate_limited": 258
+    "rate_limited": 263
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 428,
-    "tokens": 744005,
+    "requests": 437,
+    "tokens": 764679,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
     "status": 429
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 3253
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -131563,46 +131569,16 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1829
+    "tokens": 1037
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 985
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1726
+    "tokens": 4181
    }
   ],
   "checks": [
-   {
-    "id": "not-me-zamenil-aidar-v-matche-team-spirit-academy-protiv-monaspa-na-cis-battle-5",
-    "at": "2026-12-16T12:54:18.922018+00:00",
-    "status": "no_valid_draft",
-    "title": "Not me заменил Aidar в матче Team Spirit Academy против Monaspa на CIS Battle 5"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/v-rodine-oprovergli-informaciyu-ob-interese-k-zhigo-2486923/",
-    "at": "2026-12-16T12:58:07.120661+00:00",
-    "status": "unsupported_name",
-    "title": "В «Родине» опровергли информацию об интересе к Жиго",
-    "review_reason": "",
-    "scores": null
-   },
    {
     "id": "sbornaya-kazakhstana-c-baxa-poterpela-dva-porazheniya-podryad-na-iesf-world",
     "at": "2026-12-16T13:02:29.156766+00:00",
@@ -132149,6 +132125,20 @@
     "title": "Rostislav_999 стал стримером года по Dota 2 на SLAY 2026 четвертый раз подряд",
     "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-berdyev-ne-vozglavit-lokomotiv-iz-za-raznoglasiy-po-usloviyam-kontrakta-2487010/",
+    "at": "2026-12-16T18:27:09.366902+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Источник: Бердыев не возглавит «Локомотив» из-за разногласий по условиям контракта",
+    "error": "AttributeError"
+   },
+   {
+    "id": "ne-udivlyus-yesli-ti-2027-ne-budet-valve-ne-govorila-chto-on-budet-intervyu-s-ns",
+    "at": "2026-12-16T18:30:28.607506+00:00",
+    "status": "embeddings_unavailable",
+    "title": "«Не удивлюсь, если TI 2027 не будет. Valve не говорила, что он будет» — интервью с NS о Dota 2, стримерах и Twitch",
+    "error": "AttributeError"
    }
   ],
   "deferred": {
@@ -132160,7 +132150,6 @@
    "b120e1e8622a3475fa89": "2026-12-16T21:28:25.486252+03:00",
    "d01d5750caa55ffab0ce": "2026-12-16T21:28:25.486252+03:00",
    "6ae9dc9806f1e54428af": "2026-12-16T21:28:25.486252+03:00",
-   "773fe33ab59d810df1d7": "2026-12-16T21:18:25.486252+03:00",
    "1cde824e013c83c0102b": "2026-12-16T21:28:25.486252+03:00",
    "11fce4e61a41fa4e2c06": "2026-12-16T21:28:25.486252+03:00",
    "7ee48bba2742982dcc99": "2026-12-16T21:31:34.392629+03:00",
@@ -132173,7 +132162,13 @@
    "a0ced009586a1f316a95": "2026-12-16T21:38:05.530018+03:00",
    "27d3275c27a1293a6ec2": "2026-12-16T21:38:05.530018+03:00",
    "50c816384f471f51beb7": "2026-12-16T21:38:05.530018+03:00",
-   "c968872454e0205825cc": "2026-12-16T21:38:05.530018+03:00"
+   "c968872454e0205825cc": "2026-12-16T21:38:05.530018+03:00",
+   "8d59a17b81429490a118": "2026-12-16T21:31:18.630013+03:00",
+   "cc4b6fe96285c96fbebb": "2026-12-16T21:41:18.630013+03:00",
+   "8b3b4fce3dc224a4f9d9": "2026-12-16T21:41:18.630013+03:00",
+   "697f78e9c07dc9f4ea85": "2026-12-16T21:31:18.630013+03:00",
+   "233700a4186cc289ce06": "2026-12-16T21:41:18.630013+03:00",
+   "6c55996285e1df44edec": "2026-12-16T21:41:18.630013+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
