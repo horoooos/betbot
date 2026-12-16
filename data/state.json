@@ -519,7 +519,7 @@
   "https://www.sport-express.ru/cybersport/esports/news/stali-izvestny-pobediteli-vo-vseh-nominaciyah-premii-slay-pri-podderzhke-winline-2487044/",
   "https://www.sport-express.ru/cybersport/esports/news/kirill-5opka-baranov-stal-pobeditelem-v-nominacii-luchshiy-minecraft-strimer-premii-slay-pri-podderzhke-winline-2487006/"
  ],
- "news_i": 5,
+ "news_i": 2,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1722,7 +1722,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-16T23:28:36.570881+03:00",
+ "news_next": "2026-12-16T23:38:24.398602+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3918,7 +3918,7 @@
   "quote_matches": 703
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-16T23:26:36.570881+03:00",
+  "last_poll": "2026-12-16T23:32:24.398602+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -131940,36 +131940,47 @@
   "usage_day": "2026-12-16",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 199,
+    "requests": 200,
     "tokens": 123406,
-    "rate_limited": 122
+    "rate_limited": 123
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 175,
+    "requests": 176,
     "tokens": 114577,
-    "rate_limited": 98
+    "rate_limited": 99
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 342,
+    "requests": 349,
     "tokens": 0,
-    "rate_limited": 342
+    "rate_limited": 349
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 347,
+    "requests": 354,
     "tokens": 70953,
-    "rate_limited": 324
+    "rate_limited": 331
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 535,
-    "tokens": 940953,
+    "requests": 547,
+    "tokens": 960702,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
     "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 3236
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -131985,88 +131996,16 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2445
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
+    "tokens": 1026
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1509
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2339
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2427
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1158
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2143
+    "status": "unavailable",
+    "error": "ReadTimeout"
    }
   ],
   "checks": [
-   {
-    "id": "sbornaya-kazakhstana-c-baxa-poterpela-dva-porazheniya-podryad-na-iesf-world",
-    "at": "2026-12-16T14:44:24.620221+00:00",
-    "status": "copyeditor_unavailable",
-    "title": "Сборная Казахстана c BAXA потерпела два поражения подряд на IESF World Esports Championship 2026 по Dota 2"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/kislyak-i-agkacev-vozglavili-spisok-samyh-podorozhavshih-igrokov-rpl-po-versii-transfermarkt-2486935/",
-    "at": "2026-12-16T14:46:54.622127+00:00",
-    "status": "copyeditor_unavailable",
-    "title": "Кисляк и Агкацев возглавили список самых подорожавших игроков РПЛ по версии Transfermarkt"
-   },
-   {
-    "id": "not-me-zamenil-aidar-v-matche-team-spirit-academy-protiv-monaspa-na-cis-battle-5",
-    "at": "2026-12-16T14:48:26.676983+00:00",
-    "status": "no_valid_draft",
-    "title": "Not me заменил Aidar в матче Team Spirit Academy против Monaspa на CIS Battle 5"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/vendel-i-dzhon-dzhon-vozglavili-spisok-samyh-podeshevevshih-igrokov-rpl-po-versii-transfermarkt-2486949/",
     "at": "2026-12-16T14:57:58.883853+00:00",
@@ -132618,15 +132557,32 @@
     "status": "embeddings_unavailable",
     "title": "Источник: Бердыев не возглавит «Локомотив» из-за разногласий по условиям контракта",
     "error": "AttributeError"
+   },
+   {
+    "id": "chopper-shadowkek-i-strogo-poboryut-sya-za-zvaniye-luchshego-strimera-cs2-na",
+    "at": "2026-12-16T20:35:30.000470+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Chopper, shadowkek и StRoGo поборются за звание лучшего стримера CS2 на HLTV Awards 2026",
+    "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-palmeyras-otkazal-cska-v-transfere-lopesa-na-fone-interesa-barselony-i-manchester-yunayted-2486986/",
+    "at": "2026-12-16T20:39:59.196393+00:00",
+    "status": "quality_threshold",
+    "title": "Источник: «Палмейрас» отказал ЦСКА в трансфере Лопеса на фоне интереса «Барселоны» и «Манчестер Юнайтед»",
+    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
+   },
+   {
+    "id": "ne-udivlyus-yesli-ti-2027-ne-budet-valve-ne-govorila-chto-on-budet-intervyu-s-ns",
+    "at": "2026-12-16T20:42:49.308290+00:00",
+    "status": "editor_rejected",
+    "title": "«Не удивлюсь, если TI 2027 не будет. Valve не говорила, что он будет» — интервью с NS о Dota 2, стримерах и Twitch",
+    "review_reason": "",
+    "scores": null
    }
   ],
   "deferred": {
-   "233700a4186cc289ce06": "2026-12-16T23:26:37.889050+03:00",
-   "27e77b8d3cf88eb40261": "2026-12-16T23:26:37.889050+03:00",
-   "8d4e9912825bf506b01b": "2026-12-16T23:26:37.889050+03:00",
-   "518fcc1b27bdf5c85613": "2026-12-16T23:26:37.889050+03:00",
-   "7e9831e62b4c9a0ea28d": "2026-12-16T23:26:37.889050+03:00",
-   "3842c8dc159364a9a587": "2026-12-16T23:26:37.889050+03:00",
    "9caeebb9fa73a9cfa887": "2026-12-16T23:33:19.646628+03:00",
    "bace842688b3d8845b40": "2026-12-16T23:33:19.646628+03:00",
    "e384c7f6a77e545424a7": "2026-12-16T23:33:19.646628+03:00",
@@ -132643,7 +132599,12 @@
    "d01d5750caa55ffab0ce": "2026-12-16T23:46:36.570881+03:00",
    "8d59a17b81429490a118": "2026-12-16T23:36:36.570881+03:00",
    "a56ad423d9fcd3a7ceeb": "2026-12-16T23:46:36.570881+03:00",
-   "f3916d5cc4df113e6f61": "2026-12-16T23:46:36.570881+03:00"
+   "f3916d5cc4df113e6f61": "2026-12-16T23:46:36.570881+03:00",
+   "5368cde9cd4f389d9fb4": "2026-12-16T23:42:24.398602+03:00",
+   "233700a4186cc289ce06": "2026-12-16T23:52:24.398602+03:00",
+   "6ae9dc9806f1e54428af": "2026-12-16T23:52:24.398602+03:00",
+   "773fe33ab59d810df1d7": "2026-12-16T23:52:24.398602+03:00",
+   "697f78e9c07dc9f4ea85": "2026-12-16T23:52:24.398602+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
