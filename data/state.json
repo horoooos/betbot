@@ -516,7 +516,7 @@
   "kibersport-smenka-snyalas-s-zhenskogo-turnira-po-fortnite-posle-obvinenii-v-tom",
   "https://www.sport-express.ru/football/rfpl/news/rubin-vykupil-urozova-u-samarkandskogo-dinamo-2486847/"
  ],
- "news_i": 3,
+ "news_i": 6,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1719,7 +1719,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-16T14:04:28.872944+03:00",
+ "news_next": "2026-12-16T14:06:43.962086+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3912,7 +3912,7 @@
   "quote_matches": 698
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-16T14:02:28.872944+03:00",
+  "last_poll": "2026-12-16T14:04:43.962086+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -130783,28 +130783,28 @@
   "usage_day": "2026-12-16",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 91,
+    "requests": 92,
     "tokens": 75143,
-    "rate_limited": 44
+    "rate_limited": 45
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 68,
-    "tokens": 78823,
-    "rate_limited": 21
+    "requests": 70,
+    "tokens": 80401,
+    "rate_limited": 22
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 66,
+    "requests": 67,
     "tokens": 0,
-    "rate_limited": 66
+    "rate_limited": 67
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 71,
+    "requests": 72,
     "tokens": 70953,
-    "rate_limited": 48
+    "rate_limited": 49
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 83,
-    "tokens": 141614,
+    "requests": 85,
+    "tokens": 144182,
     "rate_limited": 0
    }
   },
@@ -130812,19 +130812,43 @@
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1449
+    "tokens": 1578
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 876
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1692
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/olasa-chempionstvo-s-krasnodarom-odin-iz-schastlivyh-momentov-v-moey-zhizni-2486574/",
-    "at": "2026-12-15T16:30:56.749159+00:00",
-    "status": "editor_rejected",
-    "title": "Оласа: «Чемпионство с «Краснодаром» — один из счастливых моментов в моей жизни»",
-    "review_reason": "В тексте присутствуют утверждения, не подтверждённые предоставленными фрагментами. Например, в первом абзаце говорится о «завоевании золотых медалей», чего нет в доказательствах (S1.0‑S1.14). Также упоминаются детали финального матча против «Динамо», но в доказательствах указано лишь «Матч с «Динамо», когда на своём поле мы стали чемпионами» без уточнения, что это финальный матч сезона. Поскольку ",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/espn-krasnodar-gotovit-novoe-predlozhenie-po-transferu-karraskalya-2486589/",
     "at": "2026-12-15T16:35:27.003951+00:00",
@@ -131370,14 +131394,16 @@
     "at": "2026-12-16T11:04:11.231179+00:00",
     "status": "no_valid_draft",
     "title": "Not me заменил Aidar в матче Team Spirit Academy против Monaspa на CIS Battle 5"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/grishin-dlya-menya-glebov-luchshiy-igrok-rpl-bez-nego-trudno-seychas-predstavit-dinamo-2486865/",
+    "at": "2026-12-16T11:06:33.753850+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Гришин: «Для меня Глебов — лучший игрок РПЛ, без него трудно сейчас представить «Динамо»",
+    "error": "AttributeError"
    }
   ],
   "deferred": {
-   "6a772a837b5bdd5d5a6d": "2026-12-16T14:04:22.240517+03:00",
-   "337e783f5f50833bdfa9": "2026-12-16T14:04:22.240517+03:00",
-   "972e7c3053cfc176c117": "2026-12-16T14:04:22.240517+03:00",
-   "c5a0db106134b150c230": "2026-12-16T14:04:22.240517+03:00",
-   "cd600091839f4c6ba23d": "2026-12-16T14:04:22.240517+03:00",
    "22dc65cf763e0112b23e": "2026-12-16T14:10:29.246635+03:00",
    "7afc879e9cca506dbba1": "2026-12-16T14:10:29.246635+03:00",
    "e9619607d5817a92c574": "2026-12-16T14:10:29.246635+03:00",
@@ -131387,7 +131413,13 @@
    "62d36a7692553fa92e50": "2026-12-16T14:22:28.872944+03:00",
    "45393133b689c34c1a11": "2026-12-16T14:22:28.872944+03:00",
    "37e96ca10a2b955c9c6b": "2026-12-16T14:22:28.872944+03:00",
-   "2ffc1cc97cc1999543bb": "2026-12-16T14:22:28.872944+03:00"
+   "2ffc1cc97cc1999543bb": "2026-12-16T14:22:28.872944+03:00",
+   "5952ae3e2b5d3b594985": "2026-12-16T14:24:43.962086+03:00",
+   "59493d3043354e996ffe": "2026-12-16T14:24:43.962086+03:00",
+   "f06f5764ca775606eeef": "2026-12-16T14:14:43.962086+03:00",
+   "337e783f5f50833bdfa9": "2026-12-16T14:24:43.962086+03:00",
+   "972e7c3053cfc176c117": "2026-12-16T14:24:43.962086+03:00",
+   "c5a0db106134b150c230": "2026-12-16T14:24:43.962086+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
