@@ -518,7 +518,7 @@
   "strogo-stal-luchshim-strimerom-po-cs2-na-premii-slay-2026",
   "https://www.sport-express.ru/cybersport/esports/news/stali-izvestny-pobediteli-vo-vseh-nominaciyah-premii-slay-pri-podderzhke-winline-2487044/"
  ],
- "news_i": 0,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1721,7 +1721,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-16T21:53:43.333841+03:00",
+ "news_next": "2026-12-16T21:59:56.227135+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3917,7 +3917,7 @@
   "quote_matches": 702
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-16T21:51:43.333841+03:00",
+  "last_poll": "2026-12-16T21:57:56.227135+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -4803,7 +4803,7 @@
    "401900847": "post",
    "401900852": "post",
    "401901985": "post",
-   "401896749": "in",
+   "401896749": "post",
    "401938088": "in",
    "401938085": "in",
    "401932163": "pre",
@@ -131936,28 +131936,28 @@
   "usage_day": "2026-12-16",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 180,
+    "requests": 181,
     "tokens": 115700,
-    "rate_limited": 108
+    "rate_limited": 109
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 156,
+    "requests": 157,
     "tokens": 109456,
-    "rate_limited": 84
+    "rate_limited": 85
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 291,
+    "requests": 294,
     "tokens": 0,
-    "rate_limited": 291
+    "rate_limited": 294
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 296,
+    "requests": 299,
     "tokens": 70953,
-    "rate_limited": 273
+    "rate_limited": 276
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 453,
-    "tokens": 794345,
+    "requests": 456,
+    "tokens": 799771,
     "rate_limited": 0
    }
   },
@@ -131976,46 +131976,10 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2173
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1263
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2239
+    "tokens": 2969
    }
   ],
   "checks": [
-   {
-    "id": "ya-nenavizhu-malr1ne-dota-2-atf-dopolnil-opisaniye-kanala-v-telegram",
-    "at": "2026-12-16T13:20:40.290737+00:00",
-    "status": "embeddings_unavailable",
-    "title": "«Я ненавижу Malr1ne Dota 2» — ATF дополнил описание канала в Telegram",
-    "error": "AttributeError"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/veli-kasumov-rasskazal-kak-pereshel-iz-spartaka-v-dinamo-romancev-hotel-chtoby-ya-ostalsya-no-mne-hotelos-igrat-2486934/",
-    "at": "2026-12-16T13:27:52.630625+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Вели Касумов рассказал, как перешел из «Спартака» в «Динамо»: «Романцев хотел, чтобы я остался. Но мне хотелось играть»",
-    "error": "AttributeError"
-   },
    {
     "id": "sbornaya-kazakhstana-c-baxa-poterpela-dva-porazheniya-podryad-na-iesf-world",
     "at": "2026-12-16T13:33:11.094138+00:00",
@@ -132565,6 +132529,18 @@
     "status": "embeddings_unavailable",
     "title": "Источник: Бердыев не возглавит «Локомотив» из-за разногласий по условиям контракта",
     "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-palmeyras-otkazal-cska-v-transfere-lopesa-na-fone-interesa-barselony-i-manchester-yunayted-2486986/",
+    "at": "2026-12-16T19:03:20.695463+00:00",
+    "status": "copyeditor_unavailable",
+    "title": "Источник: «Палмейрас» отказал ЦСКА в трансфере Лопеса на фоне интереса «Барселоны» и «Манчестер Юнайтед»"
+   },
+   {
+    "id": "https://www.sport-express.ru/cybersport/esports/news/aleksey-dangerlyoha-shpak-stal-pobeditelem-v-nominacii-slay-king-strimer-goda-premii-slay-pri-podderzhke-winline-2487041/",
+    "at": "2026-12-16T19:06:34.726636+00:00",
+    "status": "no_valid_draft",
+    "title": "Алексей «Dangerlyoha» Шпак стал победителем в номинации SLAY King («Стример года») премии SLAY при поддержке WINLINE"
    }
   ],
   "deferred": {
@@ -132583,7 +132559,13 @@
    "d01d5750caa55ffab0ce": "2026-12-16T22:11:43.333841+03:00",
    "8d59a17b81429490a118": "2026-12-16T22:01:43.333841+03:00",
    "cc4b6fe96285c96fbebb": "2026-12-16T22:11:43.333841+03:00",
-   "8b3b4fce3dc224a4f9d9": "2026-12-16T22:11:43.333841+03:00"
+   "8b3b4fce3dc224a4f9d9": "2026-12-16T22:11:43.333841+03:00",
+   "6ae9dc9806f1e54428af": "2026-12-16T22:17:56.227135+03:00",
+   "773fe33ab59d810df1d7": "2026-12-16T22:07:56.227135+03:00",
+   "9caeebb9fa73a9cfa887": "2026-12-16T22:07:56.227135+03:00",
+   "da20ef98923869d09aa2": "2026-12-16T22:17:56.227135+03:00",
+   "2e9a41f0337549879bdc": "2026-12-16T22:17:56.227135+03:00",
+   "10c94bd4dc95aecbe91c": "2026-12-16T22:17:56.227135+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
@@ -132841,14 +132823,5 @@
    "c888060606060e17"
   ]
  },
- "runtime_recovery": "disk-recovery-20261212",
- "mod_poll": {
-  "key": "G1|401896749",
-  "id": "401896749",
-  "poll": 12687,
-  "post": 12686,
-  "home": "Atromitos",
-  "away": "АЕК",
-  "kickoff": "2026-12-16T20:00:00+03:00"
- }
+ "runtime_recovery": "disk-recovery-20261212"
 }
