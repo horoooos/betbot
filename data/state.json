@@ -519,7 +519,7 @@
   "https://www.sport-express.ru/cybersport/esports/news/stali-izvestny-pobediteli-vo-vseh-nominaciyah-premii-slay-pri-podderzhke-winline-2487044/",
   "https://www.sport-express.ru/cybersport/esports/news/kirill-5opka-baranov-stal-pobeditelem-v-nominacii-luchshiy-minecraft-strimer-premii-slay-pri-podderzhke-winline-2487006/"
  ],
- "news_i": 1,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1722,7 +1722,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-17T00:19:03.070698+03:00",
+ "news_next": "2026-12-17T00:26:27.362077+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3915,7 +3915,7 @@
   "quote_matches": 706
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-17T00:17:03.070698+03:00",
+  "last_poll": "2026-12-17T00:24:27.362077+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -131936,32 +131936,49 @@
   "usage_day": "2026-12-17",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 3,
-    "tokens": 1610,
-    "rate_limited": 2
+    "requests": 5,
+    "tokens": 3141,
+    "rate_limited": 3
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 3,
-    "tokens": 747,
-    "rate_limited": 2
+    "requests": 5,
+    "tokens": 1654,
+    "rate_limited": 3
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 6,
+    "requests": 8,
     "tokens": 0,
-    "rate_limited": 6
+    "rate_limited": 8
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 6,
+    "requests": 8,
     "tokens": 0,
-    "rate_limited": 6
+    "rate_limited": 8
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 10,
-    "tokens": 17170,
+    "requests": 14,
+    "tokens": 23763,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1531
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 907
+   },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
@@ -131981,7 +131998,13 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1932
+    "tokens": 1893
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2020
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -131997,60 +132020,16 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1048
+    "tokens": 968
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1900
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2167
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1013
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1831
+    "tokens": 1712
    }
   ],
   "checks": [
-   {
-    "id": "not-me-zamenil-aidar-v-matche-team-spirit-academy-protiv-monaspa-na-cis-battle-5",
-    "at": "2026-12-16T15:27:13.941861+00:00",
-    "status": "no_valid_draft",
-    "title": "Not me заменил Aidar в матче Team Spirit Academy против Monaspa на CIS Battle 5"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/kislyak-i-agkacev-vozglavili-spisok-samyh-podorozhavshih-igrokov-rpl-po-versii-transfermarkt-2486935/",
     "at": "2026-12-16T15:30:06.588647+00:00",
@@ -132618,6 +132597,13 @@
     "status": "embeddings_unavailable",
     "title": "RAMZES666 о поражении в номинации «лучший Dota-стример» на SLAY 2026: «Побрили, как всегда. Главный лох года, походу»",
     "error": "AttributeError"
+   },
+   {
+    "id": "chopper-shadowkek-i-strogo-poboryut-sya-za-zvaniye-luchshego-strimera-cs2-na",
+    "at": "2026-12-16T21:27:59.831120+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Chopper, shadowkek и StRoGo поборются за звание лучшего стримера CS2 на HLTV Awards 2026",
+    "error": "AttributeError"
    }
   ],
   "deferred": {
@@ -132631,7 +132617,13 @@
    "bace842688b3d8845b40": "2026-12-17T00:37:03.070698+03:00",
    "e384c7f6a77e545424a7": "2026-12-17T00:27:03.070698+03:00",
    "7acb4cf6333b3d85eb94": "2026-12-17T00:37:03.070698+03:00",
-   "0d507761f4e20203c7c3": "2026-12-17T00:37:03.070698+03:00"
+   "0d507761f4e20203c7c3": "2026-12-17T00:37:03.070698+03:00",
+   "45b7246fc79b98ab2146": "2026-12-17T00:44:27.362077+03:00",
+   "a0ced009586a1f316a95": "2026-12-17T00:44:27.362077+03:00",
+   "c8be2c47b678c4e053b3": "2026-12-17T00:44:27.362077+03:00",
+   "5368cde9cd4f389d9fb4": "2026-12-17T00:34:27.362077+03:00",
+   "f1603e0ed66960d1915f": "2026-12-17T00:44:27.362077+03:00",
+   "379f4a7b191d1d671b4e": "2026-12-17T00:44:27.362077+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
