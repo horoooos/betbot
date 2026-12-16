@@ -1717,7 +1717,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-16T08:26:57.855111+03:00",
+ "news_next": "2026-12-16T08:34:57.092861+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3910,7 +3910,7 @@
   "quote_matches": 698
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-16T08:26:57.672593+03:00",
+  "last_poll": "2026-12-16T08:28:57.092861+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -130620,13 +130620,13 @@
   "usage_day": "2026-12-16",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 18,
-    "tokens": 9204,
+    "requests": 20,
+    "tokens": 11471,
     "rate_limited": 12
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 15,
-    "tokens": 13791,
+    "requests": 16,
+    "tokens": 15217,
     "rate_limited": 7
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -130649,86 +130649,23 @@
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2439
+    "tokens": 1402
    },
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1969
+    "tokens": 865
    },
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 2335
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2252
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1116
+    "tokens": 1426
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/basketball/nba/news/orlando-filadelfiya-sharlott-toronto-schet-i-rezultaty-matchey-nba-15-dekabrya-2026-2486377/",
-    "at": "2026-12-15T05:37:57.369614+00:00",
-    "status": "copyeditor_unavailable",
-    "title": "«Орландо» победил «Филадельфию», «Шарлотт» нанес поражение «Торонто»"
-   },
    {
     "id": "https://www.sport-express.ru/football/italy/news/poluzaschitnik-yuventusa-makkenni-posle-porazheniya-ot-moncy-my-dolzhny-vzyat-otvetstvennost-na-sebya-2486375/",
     "at": "2026-12-15T05:38:59.234740+00:00",
@@ -131292,6 +131229,13 @@
     "title": "Гасперини дисквалифицирован на два матча за удаление в матче с «Лацио»",
     "review_reason": "Исправь замечания: not_long_copy, complete_sentences. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/hockey/nhl/news/suniev-zabrosil-pyatuyu-shaybu-v-sezone-nhl-2486768/",
+    "at": "2026-12-16T05:30:07.464221+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Суниев забросил пятую шайбу в сезоне НХЛ",
+    "error": "AttributeError"
    }
   ],
   "deferred": {
@@ -131306,7 +131250,9 @@
    "e6fc40e7925073f3c117": "2026-12-16T08:44:57.855111+03:00",
    "5706748ea423fa1b4027": "2026-12-16T08:44:57.855111+03:00",
    "abec4995b5467a8ceb82": "2026-12-16T08:44:57.855111+03:00",
-   "0eb8c6c23c320c228565": "2026-12-16T08:44:57.855111+03:00"
+   "0eb8c6c23c320c228565": "2026-12-16T08:44:57.855111+03:00",
+   "6969ef9162b9cac38dae": "2026-12-16T08:48:57.092861+03:00",
+   "8bc2ac3fc3f2403c3532": "2026-12-16T08:38:57.092861+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
