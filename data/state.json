@@ -516,7 +516,7 @@
   "kibersport-smenka-snyalas-s-zhenskogo-turnira-po-fortnite-posle-obvinenii-v-tom",
   "https://www.sport-express.ru/football/rfpl/news/rubin-vykupil-urozova-u-samarkandskogo-dinamo-2486847/"
  ],
- "news_i": 3,
+ "news_i": 6,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1719,7 +1719,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-16T14:42:48.755634+03:00",
+ "news_next": "2026-12-16T14:47:24.497455+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3912,7 +3912,7 @@
   "quote_matches": 698
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-16T14:40:48.755634+03:00",
+  "last_poll": "2026-12-16T14:45:24.497455+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -130783,28 +130783,28 @@
   "usage_day": "2026-12-16",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 99,
+    "requests": 100,
     "tokens": 77978,
-    "rate_limited": 50
+    "rate_limited": 51
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 76,
-    "tokens": 81979,
-    "rate_limited": 27
+    "requests": 78,
+    "tokens": 83575,
+    "rate_limited": 28
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 88,
+    "requests": 89,
     "tokens": 0,
-    "rate_limited": 88
+    "rate_limited": 89
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 93,
+    "requests": 94,
     "tokens": 70953,
-    "rate_limited": 70
+    "rate_limited": 71
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 125,
-    "tokens": 207054,
+    "requests": 127,
+    "tokens": 209694,
     "rate_limited": 0
    }
   },
@@ -130812,13 +130812,13 @@
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1411
+    "status": 429
    },
    {
     "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 429
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1596
    },
    {
     "provider": "GROQ_KEY",
@@ -130839,44 +130839,16 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 900
+    "tokens": 919
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1538
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2032
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1098
+    "tokens": 1721
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/movsesyan-rasskazal-o-priglasheniyah-spartaka-na-mezhdunarodnye-turniry-2486645/",
-    "at": "2026-12-15T18:45:09.513841+00:00",
-    "status": "photo_unavailable",
-    "title": "Мовсесьян рассказал о приглашениях «Спартака» на международные турниры"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-aek-interesuetsya-zaschitnikom-cska-danilovym-2486575/",
     "at": "2026-12-15T18:48:15.632166+00:00",
@@ -131427,14 +131399,16 @@
     "title": "Сборная Казахстана c BAXA потерпела два поражения подряд на IESF World Esports Championship 2026 по Dota 2",
     "review_reason": "",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/grishin-dlya-menya-glebov-luchshiy-igrok-rpl-bez-nego-trudno-seychas-predstavit-dinamo-2486865/",
+    "at": "2026-12-16T11:47:08.612714+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Гришин: «Для меня Глебов — лучший игрок РПЛ, без него трудно сейчас представить «Динамо»",
+    "error": "AttributeError"
    }
   ],
   "deferred": {
-   "b23a06bd224258b03f81": "2026-12-16T14:43:53.783339+03:00",
-   "62d36a7692553fa92e50": "2026-12-16T14:43:53.783339+03:00",
-   "45393133b689c34c1a11": "2026-12-16T14:43:53.783339+03:00",
-   "37e96ca10a2b955c9c6b": "2026-12-16T14:43:53.783339+03:00",
-   "2ffc1cc97cc1999543bb": "2026-12-16T14:43:53.783339+03:00",
    "5952ae3e2b5d3b594985": "2026-12-16T14:47:53.834308+03:00",
    "59493d3043354e996ffe": "2026-12-16T14:47:53.834308+03:00",
    "337e783f5f50833bdfa9": "2026-12-16T14:47:53.834308+03:00",
@@ -131449,7 +131423,13 @@
    "297dc28f395684b9d499": "2026-12-16T15:00:48.755634+03:00",
    "09bda668eeb8be1e8bd6": "2026-12-16T15:00:48.755634+03:00",
    "dbc00622ff65128d7b50": "2026-12-16T15:00:48.755634+03:00",
-   "f691804f212a8ea4155a": "2026-12-16T15:00:48.755634+03:00"
+   "f691804f212a8ea4155a": "2026-12-16T15:00:48.755634+03:00",
+   "ddcd20ecbde31392a149": "2026-12-16T15:05:24.497455+03:00",
+   "5b268b19844be9216ca5": "2026-12-16T15:05:24.497455+03:00",
+   "f06f5764ca775606eeef": "2026-12-16T14:55:24.497455+03:00",
+   "fc1bbd59ba3674c0fe2d": "2026-12-16T15:05:24.497455+03:00",
+   "cd600091839f4c6ba23d": "2026-12-16T15:05:24.497455+03:00",
+   "65e6d1b071c64b0a156f": "2026-12-16T15:05:24.497455+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
