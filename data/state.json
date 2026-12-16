@@ -516,7 +516,7 @@
   "kibersport-smenka-snyalas-s-zhenskogo-turnira-po-fortnite-posle-obvinenii-v-tom",
   "https://www.sport-express.ru/football/rfpl/news/rubin-vykupil-urozova-u-samarkandskogo-dinamo-2486847/"
  ],
- "news_i": 0,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1719,7 +1719,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-16T15:44:13.496359+03:00",
+ "news_next": "2026-12-16T15:49:09.897983+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3912,7 +3912,7 @@
   "quote_matches": 698
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-16T15:42:13.496359+03:00",
+  "last_poll": "2026-12-16T15:47:09.897983+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -12338,7 +12338,7 @@
   },
   "tennis|WTA|187594": {
    "reason": "no_real_odds",
-   "checked_at": "2026-12-16T12:35:01.252790+00:00",
+   "checked_at": "2026-12-16T12:47:36.682809+00:00",
    "kickoff": "2026-12-16T16:00:00+03:00",
    "sport": "tennis",
    "id": "187594",
@@ -12353,7 +12353,7 @@
   },
   "football|RSA|401901986": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-16T12:34:57.920567+00:00",
+   "checked_at": "2026-12-16T12:47:33.192778+00:00",
    "kickoff": "2026-12-16T16:30:00+03:00",
    "sport": "football",
    "id": "401901986",
@@ -130791,42 +130791,32 @@
   "usage_day": "2026-12-16",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 112,
+    "requests": 113,
     "tokens": 82296,
-    "rate_limited": 60
+    "rate_limited": 61
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 89,
+    "requests": 90,
     "tokens": 87066,
-    "rate_limited": 37
+    "rate_limited": 38
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 119,
+    "requests": 124,
     "tokens": 0,
-    "rate_limited": 119
+    "rate_limited": 124
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 124,
+    "requests": 129,
     "tokens": 70953,
-    "rate_limited": 101
+    "rate_limited": 106
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 178,
-    "tokens": 294389,
+    "requests": 186,
+    "tokens": 308730,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 429
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 429
-   },
    {
     "provider": "OPENROUTER_KEY",
     "model": "google/gemma-4-31b-it:free",
@@ -130840,23 +130830,11 @@
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
-    "status": "unavailable",
-    "error": "ReadTimeout"
+    "status": 200,
+    "tokens": 1941
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/gavrilov-o-prodlenii-kontrakta-maksimenko-so-spartakom-menya-kak-bolelschika-ego-igra-ne-ochen-ustraivaet-2486631/",
-    "at": "2026-12-15T21:42:13.534527+00:00",
-    "status": "photo_unavailable",
-    "title": "Гаврилов — о продлении контракта Максименко со «Спартаком»: «Меня как болельщика его игра не очень устраивает»"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-u-internasonala-net-sredstv-dlya-obyazatelnogo-vykupa-vilyagry-u-cska-2486680/",
-    "at": "2026-12-15T21:51:25.304844+00:00",
-    "status": "photo_unavailable",
-    "title": "Источник: у «Интернасьонала» нет средств для обязательного выкупа Вильягры у ЦСКА"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/movsesyan-rasskazal-o-priglasheniyah-spartaka-na-mezhdunarodnye-turniry-2486645/",
     "at": "2026-12-15T21:55:53.772208+00:00",
@@ -131402,26 +131380,37 @@
     "at": "2026-12-16T12:46:52.087749+00:00",
     "status": "no_valid_draft",
     "title": "Сборная Казахстана c BAXA потерпела два поражения подряд на IESF World Esports Championship 2026 по Dota 2"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/agent-zhigo-soobschil-chto-ne-vedet-peregovory-o-vozmozhnom-transfere-zaschitnika-v-rodinu-2486910/",
+    "at": "2026-12-16T12:53:12.122841+00:00",
+    "status": "editor_rejected",
+    "title": "Агент Жиго сообщил, что не ведет переговоры о возможном трансфере защитника в «Родину»",
+    "review_reason": "В абзаце 2 указаны неверные годы для клубов и сезонов: 2018, 2021, 2022, 22.",
+    "scores": null
+   },
+   {
+    "id": "not-me-zamenil-aidar-v-matche-team-spirit-academy-protiv-monaspa-na-cis-battle-5",
+    "at": "2026-12-16T12:54:18.922018+00:00",
+    "status": "no_valid_draft",
+    "title": "Not me заменил Aidar в матче Team Spirit Academy против Monaspa на CIS Battle 5"
    }
   ],
   "deferred": {
-   "e85645cc955824cee701": "2026-12-16T15:45:05.262019+03:00",
-   "cff7c158c3ef68b30c32": "2026-12-16T15:45:05.262019+03:00",
-   "fc1bbd59ba3674c0fe2d": "2026-12-16T15:45:05.262019+03:00",
-   "c5a0db106134b150c230": "2026-12-16T15:45:05.262019+03:00",
-   "bda45be5b141f6accb8c": "2026-12-16T15:45:05.262019+03:00",
-   "59493d3043354e996ffe": "2026-12-16T15:45:05.262019+03:00",
-   "da1fe3d4835538e3d7fe": "2026-12-16T15:44:26.907687+03:00",
-   "0d266bcbd90121f43da4": "2026-12-16T15:44:26.907687+03:00",
    "ddcd20ecbde31392a149": "2026-12-16T15:54:26.907687+03:00",
    "79d4dfa43f55b47dd3bd": "2026-12-16T15:54:26.907687+03:00",
-   "777b8bd0c18b82805320": "2026-12-16T15:44:26.907687+03:00",
    "337e783f5f50833bdfa9": "2026-12-16T16:02:13.496359+03:00",
    "11fce4e61a41fa4e2c06": "2026-12-16T16:02:13.496359+03:00",
    "d369804b3f758177c06a": "2026-12-16T16:02:13.496359+03:00",
    "cd600091839f4c6ba23d": "2026-12-16T16:02:13.496359+03:00",
    "65e6d1b071c64b0a156f": "2026-12-16T16:02:13.496359+03:00",
-   "22dc65cf763e0112b23e": "2026-12-16T15:52:13.496359+03:00"
+   "22dc65cf763e0112b23e": "2026-12-16T15:52:13.496359+03:00",
+   "e85645cc955824cee701": "2026-12-16T16:07:09.897983+03:00",
+   "da1fe3d4835538e3d7fe": "2026-12-16T15:57:09.897983+03:00",
+   "0d266bcbd90121f43da4": "2026-12-16T16:07:09.897983+03:00",
+   "b23a06bd224258b03f81": "2026-12-16T16:07:09.897983+03:00",
+   "cb4f9feb4c8b9d0a3c35": "2026-12-16T16:07:09.897983+03:00",
+   "79784c30b9e5087d5b11": "2026-12-16T16:07:09.897983+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
