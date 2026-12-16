@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/tarasov-o-vozmozhnom-transfere-kislyaka-v-galatasaray-nuzhno-probovat-i-pytatsya-razvivatsya-2486682/",
   "https://www.sport-express.ru/cybersport/esports/news/panteley-suhanov-na-world-esports-championship-2026-rezultaty-pervogo-dnya-po-efootball-2486687/"
  ],
- "news_i": 1,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1711,7 +1711,7 @@
  "streak_day": {
   "2026-12-13": 1
  },
- "news_next": "2026-12-16T11:32:52.718762+03:00",
+ "news_next": "2026-12-16T11:35:42.300930+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3904,7 +3904,7 @@
   "quote_matches": 698
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-16T11:31:42.375015+03:00",
+  "last_poll": "2026-12-16T11:33:42.300930+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -130611,23 +130611,23 @@
   "usage_day": "2026-12-16",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 36,
-    "tokens": 21991,
-    "rate_limited": 21
+    "requests": 39,
+    "tokens": 25286,
+    "rate_limited": 22
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 51,
+    "requests": 52,
     "tokens": 71417,
-    "rate_limited": 9
+    "rate_limited": 10
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 29,
+    "requests": 30,
     "tokens": 0,
-    "rate_limited": 29
+    "rate_limited": 30
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 29,
-    "tokens": 5940,
+    "requests": 30,
+    "tokens": 8875,
     "rate_limited": 27
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
@@ -130639,9 +130639,14 @@
   "last_ai_events": [
    {
     "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 2028
+    "tokens": 1593
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
    },
    {
     "provider": "GROQ_KEY",
@@ -130657,16 +130662,16 @@
     "provider": "OPENROUTER_KEY",
     "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 200,
-    "tokens": 2915
+    "tokens": 2935
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1702
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/kislyak-mozhet-pereyti-v-galatasaray-letom-2027-goda-2486456/",
-    "at": "2026-12-15T10:47:30.657234+00:00",
-    "status": "photo_unavailable",
-    "title": "Источник: «Галатасарай» планирует приобрести Матвея Кисляка летом"
-   },
    {
     "id": "vlasti-astany-podarili-molodoy-sertifikat-na-pokupku-lixiang-l9-za-pobedu-na",
     "at": "2026-12-15T11:04:29.209538+00:00",
@@ -131220,25 +131225,23 @@
     "at": "2026-12-16T08:29:15.904209+00:00",
     "status": "copyeditor_unavailable",
     "title": "Вингер «Спартака» Полех играл с температурой 38,9 на турнире в Чили: «Очень хотел на поле»"
+   },
+   {
+    "id": "menedzher-1w-team-o-meidzhore-iz-za-porazheniya-v-matche-za-trete-mesto-mozhet",
+    "at": "2026-12-16T08:35:39.281746+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Менеджер 1w Team о мейджоре: «Из-за поражения в матче за третье место может казаться, что результат неудовлетворительный»",
+    "error": "AttributeError"
    }
   ],
   "deferred": {
-   "45393133b689c34c1a11": "2026-12-16T11:28:36.785993+03:00",
-   "0f06b846ef8c9037906d": "2026-12-16T11:28:36.785993+03:00",
-   "abec4995b5467a8ceb82": "2026-12-16T11:28:36.785993+03:00",
-   "0eb8c6c23c320c228565": "2026-12-16T11:28:36.785993+03:00",
-   "6969ef9162b9cac38dae": "2026-12-16T11:28:36.785993+03:00",
-   "8bc2ac3fc3f2403c3532": "2026-12-16T11:28:36.785993+03:00",
    "59493d3043354e996ffe": "2026-12-16T11:34:30.889193+03:00",
    "337e783f5f50833bdfa9": "2026-12-16T11:34:30.889193+03:00",
    "cd600091839f4c6ba23d": "2026-12-16T11:34:30.889193+03:00",
    "b2820c12d0e6e0224421": "2026-12-16T11:34:30.889193+03:00",
    "9f60be214590b9f49c3d": "2026-12-16T11:34:30.889193+03:00",
-   "2e991bfbb310e91ca680": "2026-12-16T11:26:52.787406+03:00",
    "62d36a7692553fa92e50": "2026-12-16T11:36:52.787406+03:00",
    "790c641aee6001a07a31": "2026-12-16T11:36:52.787406+03:00",
-   "a6f86215bf936144da30": "2026-12-16T11:26:52.787406+03:00",
-   "a607251372983449db46": "2026-12-16T11:26:52.787406+03:00",
    "dbc00622ff65128d7b50": "2026-12-16T11:44:52.699546+03:00",
    "91c29063089a29256d99": "2026-12-16T11:44:52.699546+03:00",
    "6d859445984b5601bdba": "2026-12-16T11:44:52.699546+03:00",
@@ -131249,7 +131252,13 @@
    "972e7c3053cfc176c117": "2026-12-16T11:46:52.718762+03:00",
    "8ae960503a37d3970fd9": "2026-12-16T11:46:52.718762+03:00",
    "65e6d1b071c64b0a156f": "2026-12-16T11:46:52.718762+03:00",
-   "3af6aa595410e032cfd5": "2026-12-16T11:36:52.718762+03:00"
+   "3af6aa595410e032cfd5": "2026-12-16T11:36:52.718762+03:00",
+   "2e991bfbb310e91ca680": "2026-12-16T11:43:42.300930+03:00",
+   "45393133b689c34c1a11": "2026-12-16T11:53:42.300930+03:00",
+   "0f06b846ef8c9037906d": "2026-12-16T11:53:42.300930+03:00",
+   "abec4995b5467a8ceb82": "2026-12-16T11:53:42.300930+03:00",
+   "0eb8c6c23c320c228565": "2026-12-16T11:53:42.300930+03:00",
+   "6969ef9162b9cac38dae": "2026-12-16T11:53:42.300930+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
