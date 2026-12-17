@@ -521,7 +521,7 @@
   "ne-udivlyus-yesli-ti-2027-ne-budet-valve-ne-govorila-chto-on-budet-intervyu-s-ns",
   "sbornaya-indonezii-s-mikoto-i-whitemon-ustupila-sbornoi-severnoi-makedonii-na"
  ],
- "news_i": 0,
+ "news_i": 2,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1733,7 +1733,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-17T12:55:39.762725+03:00",
+ "news_next": "2026-12-17T13:19:03.349209+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3925,12 +3925,12 @@
   },
   "error": null,
   "tips": 52306,
-  "snapshots": 1168,
+  "snapshots": 1169,
   "unmapped_markets": 76079,
   "quote_matches": 719
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-17T13:03:13.647056+03:00",
+  "last_poll": "2026-12-17T13:13:03.349209+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -132799,67 +132799,57 @@
   "usage_day": "2026-12-17",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 58,
+    "requests": 59,
     "tokens": 51167,
-    "rate_limited": 21
+    "rate_limited": 22
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 42,
+    "requests": 43,
     "tokens": 35673,
-    "rate_limited": 19
+    "rate_limited": 20
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 63,
+    "requests": 69,
     "tokens": 0,
-    "rate_limited": 63
+    "rate_limited": 69
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 65,
-    "tokens": 21907,
+    "requests": 74,
+    "tokens": 51308,
     "rate_limited": 58
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 89,
-    "tokens": 165733,
+    "requests": 91,
+    "tokens": 167899,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 200,
-    "tokens": 1605
+    "tokens": 2483
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
     "status": 429
    },
    {
     "provider": "OPENROUTER_KEY",
     "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 200,
-    "tokens": 1021
+    "tokens": 3580
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": "unavailable",
+    "error": "ReadTimeout"
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/cybersport/videogames/news/pyaterka-na-winline-slay-2026-rasskazal-v-kakih-nominaciyah-dolzhen-pobedit-i-chem-zapomnilsya-god-2487007/",
-    "at": "2026-12-16T17:57:00.708580+00:00",
-    "status": "editor_rejected",
-    "title": "5opka — о том, какие номинации WINLINE SLAY должен выиграть: «Все, абсолютно все»",
-    "review_reason": "Неверно выбраны подтверждающие числа для абзаца с числом 2026",
-    "scores": null
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-berdyev-ne-vozglavit-lokomotiv-iz-za-raznoglasiy-po-usloviyam-kontrakta-2487010/",
-    "at": "2026-12-16T18:02:40.078106+00:00",
-    "status": "quality_threshold",
-    "title": "Источник: Бердыев не возглавит «Локомотив» из-за разногласий по условиям контракта",
-    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/cybersport/esports/news/aleksey-dangerlyoha-shpak-stal-pobeditelem-v-nominacii-luchshiy-multigaming-strimer-premii-slay-pri-podderzhke-winline-2487009/",
     "at": "2026-12-16T18:07:35.696678+00:00",
@@ -133419,11 +133409,30 @@
     "at": "2026-12-17T10:05:45.340912+00:00",
     "status": "copyeditor_unavailable",
     "title": "ESPN: Гордон перейдет из «Денвера» в «Клипперс» в обмен на Хатимуру, Данна и Джонса"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/levnikov-i-tanashev-osnovnye-sudi-dlya-matchey-liderov-rpl-2487212/",
+    "at": "2026-12-17T10:21:04.538506+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Левников и Танашев — основные судьи для матчей лидеров РПЛ",
+    "error": "AttributeError"
+   },
+   {
+    "id": "voodoosh-o-patche-i-novom-geroye-v-dota-2-na-moi-vzglyad-yeto-proryv",
+    "at": "2026-12-17T10:23:29.629720+00:00",
+    "status": "copyeditor_unavailable",
+    "title": "VooDooSh о патче и новом герое в Dota 2: «На мой взгляд, это прорыв»"
    }
   ],
   "deferred": {
    "eee3c235da03027f3658": "2026-12-17T13:23:13.647056+03:00",
-   "f55e4cfd8c5b3049cb6c": "2026-12-17T13:13:13.647056+03:00"
+   "f55e4cfd8c5b3049cb6c": "2026-12-17T13:13:13.647056+03:00",
+   "90acf74899973e4353a4": "2026-12-17T13:33:03.349209+03:00",
+   "ccf206cd94c7ed668375": "2026-12-17T13:33:03.349209+03:00",
+   "4c4d88e55c641337a72a": "2026-12-17T13:33:03.349209+03:00",
+   "d5dccd1271d21d7490f9": "2026-12-17T13:23:03.349209+03:00",
+   "8608b8f6ffc46ff96bba": "2026-12-17T13:33:03.349209+03:00",
+   "e3f49cbb062a9ea980e1": "2026-12-17T13:23:03.349209+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
