@@ -524,7 +524,7 @@
   "https://www.sport-express.ru/football/rfpl/news/shvarc-priznan-luchshim-trenerom-rpl-po-itogam-noyabrya-i-dekabrya-2487197/",
   "voodoosh-o-patche-i-novom-geroye-v-dota-2-na-moi-vzglyad-yeto-proryv"
  ],
- "news_i": 3,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1736,7 +1736,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-17T12:51:39.196655+03:00",
+ "news_next": "2026-12-17T12:55:39.762725+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3932,7 +3932,7 @@
   "quote_matches": 719
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-17T12:51:39.148424+03:00",
+  "last_poll": "2026-12-17T12:53:39.762725+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -132801,47 +132801,48 @@
   "usage_day": "2026-12-17",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 66,
+    "requests": 67,
     "tokens": 56081,
-    "rate_limited": 25
+    "rate_limited": 26
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 61,
+    "requests": 62,
     "tokens": 62752,
-    "rate_limited": 20
+    "rate_limited": 21
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 59,
+    "requests": 63,
     "tokens": 0,
-    "rate_limited": 59
+    "rate_limited": 63
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 59,
-    "tokens": 3055,
+    "requests": 65,
+    "tokens": 21907,
     "rate_limited": 58
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 88,
-    "tokens": 164476,
+    "requests": 89,
+    "tokens": 165733,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
     "status": 429
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 200,
-    "tokens": 1581
+    "tokens": 1955
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 429
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 200,
+    "tokens": 2631
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -132852,23 +132853,10 @@
     "provider": "OPENROUTER_KEY",
     "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 200,
-    "tokens": 3055
+    "tokens": 3521
    }
   ],
   "checks": [
-   {
-    "id": "roblox-stala-kibersportivnoi-distsiplinoi-i-voshla-v-programmu-esports-nations",
-    "at": "2026-12-16T18:32:39.757093+00:00",
-    "status": "no_valid_draft",
-    "title": "Roblox стала киберспортивной дисциплиной и вошла в программу Esports Nations Cup 2027"
-   },
-   {
-    "id": "https://www.sport-express.ru/hockey/nhl/news/mihaylov-ob-ovechkine-znayu-chto-v-etom-sezone-on-pobet-rekord-gretcki-2486985/",
-    "at": "2026-12-16T18:34:39.799439+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Михайлов — об Овечкине: «Знаю, что в этом сезоне он побьет рекорд Гретцки»",
-    "error": "AttributeError"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-berdyev-ne-vozglavit-lokomotiv-iz-za-raznoglasiy-po-usloviyam-kontrakta-2487010/",
     "at": "2026-12-16T18:45:43.806442+00:00",
@@ -133428,17 +133416,24 @@
     "at": "2026-12-17T09:44:31.629545+00:00",
     "status": "copyeditor_unavailable",
     "title": "Сборная Индонезии с Mikoto и Whitemon уступила сборной Северной Македонии на IESF World Esports Championship 2026 по Dota 2"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/levnikov-i-tanashev-osnovnye-sudi-dlya-matchey-liderov-rpl-2487212/",
+    "at": "2026-12-17T09:58:24.195965+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Левников и Танашев — основные судьи для матчей лидеров РПЛ",
+    "error": "AttributeError"
+   },
+   {
+    "id": "sbornaya-indonezii-s-mikoto-i-whitemon-ustupila-sbornoi-severnoi-makedonii-na",
+    "at": "2026-12-17T10:00:58.451187+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Сборная Индонезии с Mikoto и Whitemon уступила сборной Северной Македонии на IESF World Esports Championship 2026 по Dota 2",
+    "error": "AttributeError"
    }
   ],
   "deferred": {
-   "7ab9e305a51dffd915cd": "2026-12-17T12:52:15.900994+03:00",
-   "1d5d070b1f4c9dc2f25a": "2026-12-17T12:52:15.900994+03:00",
-   "40e0c64da2d502f89d17": "2026-12-17T12:52:15.900994+03:00",
-   "290e38f28ccbb52a8bd4": "2026-12-17T12:52:15.900994+03:00",
-   "60c8e28f41b7a64feb34": "2026-12-17T12:52:15.900994+03:00",
-   "2431dbdc5374da433bb1": "2026-12-17T12:52:15.900994+03:00",
    "9fa83355df5287f9be1b": "2026-12-17T13:00:15.462162+03:00",
-   "a05a4d656bbfe939c05e": "2026-12-17T12:52:45.398263+03:00",
    "90acf74899973e4353a4": "2026-12-17T13:02:45.398263+03:00",
    "716ad9b71cd82793bd10": "2026-12-17T13:02:45.398263+03:00",
    "c9c1b7cefba961fd3bb8": "2026-12-17T13:02:45.398263+03:00",
@@ -133447,7 +133442,13 @@
    "a2a5d521c3d1fd86bba1": "2026-12-17T13:09:39.196655+03:00",
    "f36cf1ce8b438cc1e5ab": "2026-12-17T13:09:39.196655+03:00",
    "a9be799174b691e2c1fb": "2026-12-17T13:09:39.196655+03:00",
-   "51eab220ad927f386526": "2026-12-17T13:09:39.196655+03:00"
+   "51eab220ad927f386526": "2026-12-17T13:09:39.196655+03:00",
+   "ccf206cd94c7ed668375": "2026-12-17T13:13:39.762725+03:00",
+   "d5dccd1271d21d7490f9": "2026-12-17T13:03:39.762725+03:00",
+   "eee3c235da03027f3658": "2026-12-17T13:13:39.762725+03:00",
+   "f55e4cfd8c5b3049cb6c": "2026-12-17T13:13:39.762725+03:00",
+   "a05a4d656bbfe939c05e": "2026-12-17T13:03:39.762725+03:00",
+   "c372d376296bbdc61d63": "2026-12-17T13:13:39.762725+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
