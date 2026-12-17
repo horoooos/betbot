@@ -1739,7 +1739,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-17T17:53:46.299047+03:00",
+ "news_next": "2026-12-17T17:55:46.826882+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3936,7 +3936,7 @@
   "quote_matches": 720
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-17T17:51:46.299047+03:00",
+  "last_poll": "2026-12-17T17:53:46.826882+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -12400,7 +12400,7 @@
   },
   "tennis|WTA|187613": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-17T14:43:19.695125+00:00",
+   "checked_at": "2026-12-17T14:54:05.826334+00:00",
    "kickoff": "2026-12-17T18:30:00+03:00",
    "sport": "tennis",
    "id": "187613",
@@ -132870,28 +132870,28 @@
   "usage_day": "2026-12-17",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 91,
+    "requests": 92,
     "tokens": 73135,
-    "rate_limited": 39
+    "rate_limited": 40
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 75,
+    "requests": 76,
     "tokens": 56545,
-    "rate_limited": 37
+    "rate_limited": 38
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 117,
+    "requests": 121,
     "tokens": 0,
-    "rate_limited": 117
+    "rate_limited": 121
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 126,
+    "requests": 130,
     "tokens": 85283,
-    "rate_limited": 100
+    "rate_limited": 104
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 165,
-    "tokens": 292146,
+    "requests": 172,
+    "tokens": 307202,
     "rate_limited": 0
    }
   },
@@ -132900,25 +132900,48 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2078
+    "tokens": 2721
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1501
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 3200
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 3126
    }
   ],
   "checks": [
-   {
-    "id": "ne-udivlyus-yesli-ti-2027-ne-budet-valve-ne-govorila-chto-on-budet-intervyu-s-ns",
-    "at": "2026-12-16T20:42:49.308290+00:00",
-    "status": "editor_rejected",
-    "title": "«Не удивлюсь, если TI 2027 не будет. Valve не говорила, что он будет» — интервью с NS о Dota 2, стримерах и Twitch",
-    "review_reason": "",
-    "scores": null
-   },
-   {
-    "id": "https://www.sport-express.ru/hockey/khl/news/ak-bars-salavat-yulaev-schet-i-rezultat-matcha-khl-16-dekabrya-2026-2487042/",
-    "at": "2026-12-16T20:44:20.209709+00:00",
-    "status": "embeddings_unavailable",
-    "title": "«Ак Барс» победил «Салават Юлаев» в матче с 11 шайбами",
-    "error": "AttributeError"
-   },
    {
     "id": "https://www.sport-express.ru/football/spain/news/zaschitnik-reala-heysen-poluchil-travmu-kolena-i-mozhet-propustit-ostatok-goda-2487021/",
     "at": "2026-12-16T20:49:05.243444+00:00",
@@ -133470,14 +133493,24 @@
     "at": "2026-12-17T14:51:29.856745+00:00",
     "status": "no_valid_draft",
     "title": "Бодылевский покинул пост директора по коммуникациям «Локомотива»"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/glava-tatarstana-minnihanov-vstretilsya-s-novym-glavnym-trenerom-rubina-kuzminym-2487314/",
+    "at": "2026-12-17T14:56:11.599585+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Глава Татарстана Минниханов встретился с новым главным тренером «Рубина» Кузьминым",
+    "error": "AttributeError"
+   },
+   {
+    "id": "hally-obyasnil-chto-privelo-k-vyletu-team-spirit-iz-pgl-major-singapore-2026",
+    "at": "2026-12-17T15:02:02.222304+00:00",
+    "status": "quality_threshold",
+    "title": "Hally объяснил, что привело к вылету Team Spirit из PGL Major Singapore 2026",
+    "review_reason": "Исправь замечания: not_long_copy, complete_sentences. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
    }
   ],
   "deferred": {
-   "0a1d5d7faeceb3c019e3": "2026-12-17T17:52:50.808299+03:00",
-   "4e99ad71adf58b9e105c": "2026-12-17T17:52:50.808299+03:00",
-   "a92eeac180b65269fc7e": "2026-12-17T17:52:50.808299+03:00",
-   "39e36de8c9e3597b7e01": "2026-12-17T17:52:50.808299+03:00",
-   "53fe8648a8d15903a666": "2026-12-17T17:52:50.808299+03:00",
    "e685c1a368395ad12e0d": "2026-12-17T17:57:52.620231+03:00",
    "48b088e9312c2375a79d": "2026-12-17T17:57:52.620231+03:00",
    "1232fda2f06f1f4cec82": "2026-12-17T17:57:52.620231+03:00",
@@ -133506,7 +133539,13 @@
    "afcc79dc0e6cd8c8bab9": "2026-12-17T18:11:46.299047+03:00",
    "e047ee2567e74799b599": "2026-12-17T18:11:46.299047+03:00",
    "4d80d423f1927665ed59": "2026-12-17T18:11:46.299047+03:00",
-   "ce055c9a1de1e04d9d55": "2026-12-17T18:11:46.299047+03:00"
+   "ce055c9a1de1e04d9d55": "2026-12-17T18:11:46.299047+03:00",
+   "0a1d5d7faeceb3c019e3": "2026-12-17T18:13:46.826882+03:00",
+   "4e99ad71adf58b9e105c": "2026-12-17T18:13:46.826882+03:00",
+   "53fe8648a8d15903a666": "2026-12-17T18:03:46.826882+03:00",
+   "e9922a72a8460fdaaa20": "2026-12-17T18:13:46.826882+03:00",
+   "6eb71d42ef4f2c47bb70": "2026-12-17T18:13:46.826882+03:00",
+   "4c4d88e55c641337a72a": "2026-12-17T18:13:46.826882+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
