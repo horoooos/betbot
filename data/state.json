@@ -529,7 +529,7 @@
   "https://www.sport-express.ru/obshchestvo/news/finskiy-politik-mema-obvinil-es-v-politizacii-sporta-iz-za-sankciy-protiv-rossiyan-2487284/",
   "v-dota-2-ispravili-bagi-s-bex-bogg-i-ringmaster"
  ],
- "news_i": 1,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1591,7 +1591,7 @@
  "value_day": "2026-12-17",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-17",
- "site_stamp": "1899|12783|2026-12-17 20|6|2cf10c740a7e8c38",
+ "site_stamp": "1900|12784|2026-12-17 20|6|09d7a7c9725b9a18",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1731,7 +1731,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-17T20:53:25.697077+03:00",
+ "news_next": "2026-12-17T21:01:24.662258+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -1770,7 +1770,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 12783,
+ "dz_last": 12784,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -2111,7 +2111,7 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 12783,
+ "vk_story_last": 12784,
  "vk_story_err": null,
  "push_weekly": "2026-49",
  "vk_story_at": 1797382300.6189673,
@@ -3928,7 +3928,7 @@
   "quote_matches": 721
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-17T20:47:25.697077+03:00",
+  "last_poll": "2026-12-17T20:59:24.662258+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -4804,7 +4804,7 @@
    "401910131": "pre",
    "401910132": "pre",
    "401900848": "post",
-   "401900850": "in",
+   "401900850": "post",
    "401938068": "pre",
    "401938073": "pre",
    "401881214": "pre",
@@ -133083,37 +133083,41 @@
   "usage_day": "2026-12-17",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 132,
+    "requests": 133,
     "tokens": 88710,
-    "rate_limited": 70
+    "rate_limited": 71
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 116,
+    "requests": 117,
     "tokens": 67266,
-    "rate_limited": 68
+    "rate_limited": 69
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 221,
+    "requests": 223,
     "tokens": 0,
-    "rate_limited": 221
+    "rate_limited": 223
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 230,
+    "requests": 232,
     "tokens": 85283,
-    "rate_limited": 204
+    "rate_limited": 206
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 391,
-    "tokens": 692365,
+    "requests": 394,
+    "tokens": 698368,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2665
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -133128,19 +133132,33 @@
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
-    "status": "unavailable",
-    "error": "ReadTimeout"
+    "status": 200,
+    "tokens": 2363
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1446
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2194
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/glava-tatarstana-minnihanov-vstretilsya-s-novym-glavnym-trenerom-rubina-kuzminym-2487314/",
-    "at": "2026-12-17T14:18:55.525013+00:00",
-    "status": "quality_threshold",
-    "title": "Глава Татарстана Минниханов встретился с новым главным тренером «Рубина» Кузьминым",
-    "review_reason": "Исправь замечания: not_long_copy, quotes_exact. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/england/news/ngumoa-iz-liverpulya-stal-samym-podorozhavshim-futbolistom-apl-po-versii-transfermarkt-2487313/",
     "at": "2026-12-17T14:30:30.029244+00:00",
@@ -133697,19 +133715,26 @@
     "at": "2026-12-17T17:58:07.625384+00:00",
     "status": "copyeditor_unavailable",
     "title": "Кисляк — о самой яркой мотивации от тренера: «Нужно снять свои костюмы и не постесняться запачкать руки»"
+   },
+   {
+    "id": "vyigrysh-boleye-15-mln-i-makazze-v-tope-populyarnosti-betboom-podvela-itogi-pgl",
+    "at": "2026-12-17T18:04:03.203378+00:00",
+    "status": "repeated_paragraphs",
+    "title": "Выигрыш более ₽15 млн и makazze в топе популярности — BETBOOM подвела итоги PGL Major Singapore 2026",
+    "review_reason": "Материал слишком сухой: нужны минимум 3 разных содержательных абзаца и 550 знаков. Используй детали и контекст исходников без выдумок и повторов.",
+    "scores": null
    }
   ],
   "deferred": {
-   "ee18a3fa7586c262bab3": "2026-12-17T20:57:30.939232+03:00",
-   "9da534051ccbb4e8c3b6": "2026-12-17T20:57:30.939232+03:00",
-   "48b088e9312c2375a79d": "2026-12-17T20:47:30.939232+03:00",
-   "c2e4ca48b12a91a6144e": "2026-12-17T20:57:30.939232+03:00",
-   "b154c17ddf276bef9c3d": "2026-12-17T20:57:30.939232+03:00",
-   "2c789a749d7f2eddd848": "2026-12-17T20:57:30.939232+03:00",
    "756534dcd9a1b4debcf6": "2026-12-17T21:07:25.697077+03:00",
    "30ee72cb01df0e117088": "2026-12-17T21:07:25.697077+03:00",
    "4ca440b47ab981b207d4": "2026-12-17T21:07:25.697077+03:00",
-   "4ebe63a242bba4979d64": "2026-12-17T20:57:25.697077+03:00"
+   "d7e17e662490b3c4b282": "2026-12-17T21:19:24.662258+03:00",
+   "96380ac385cf32bd00da": "2026-12-17T21:19:24.662258+03:00",
+   "2c789a749d7f2eddd848": "2026-12-17T21:19:24.662258+03:00",
+   "a24dc0599878dfdf9c82": "2026-12-17T21:19:24.662258+03:00",
+   "36e5241666edc580e992": "2026-12-17T21:19:24.662258+03:00",
+   "08d13612a3c5b58d7590": "2026-12-17T21:19:24.662258+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
