@@ -527,7 +527,7 @@
   "voodoosh-o-patche-i-novom-geroye-v-dota-2-na-moi-vzglyad-yeto-proryv",
   "https://www.sport-express.ru/football/rfpl/news/shvarc-priznan-luchshim-trenerom-rpl-po-itogam-noyabrya-i-dekabrya-2487197/"
  ],
- "news_i": 1,
+ "news_i": 4,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1739,7 +1739,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-17T16:16:58.511996+03:00",
+ "news_next": "2026-12-17T16:20:58.440065+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3936,7 +3936,7 @@
   "quote_matches": 720
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-17T16:16:58.461141+03:00",
+  "last_poll": "2026-12-17T16:18:58.440065+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -132862,47 +132862,37 @@
   "usage_day": "2026-12-17",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 73,
-    "tokens": 64054,
-    "rate_limited": 27
+    "requests": 75,
+    "tokens": 65562,
+    "rate_limited": 28
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 56,
-    "tokens": 48849,
-    "rate_limited": 25
+    "requests": 59,
+    "tokens": 51632,
+    "rate_limited": 26
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 82,
+    "requests": 85,
     "tokens": 0,
-    "rate_limited": 82
+    "rate_limited": 85
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 91,
+    "requests": 94,
     "tokens": 85283,
-    "rate_limited": 65
+    "rate_limited": 68
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 103,
-    "tokens": 190911,
+    "requests": 108,
+    "tokens": 197683,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1511
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 429
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 429
+    "tokens": 2136
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -132917,73 +132907,11 @@
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1056
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1805
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1899
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1971
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1109
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1829
+    "status": "unavailable",
+    "error": "ValueError"
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-palmeyras-otkazal-cska-v-transfere-lopesa-na-fone-interesa-barselony-i-manchester-yunayted-2486986/",
-    "at": "2026-12-16T19:03:20.695463+00:00",
-    "status": "copyeditor_unavailable",
-    "title": "Источник: «Палмейрас» отказал ЦСКА в трансфере Лопеса на фоне интереса «Барселоны» и «Манчестер Юнайтед»"
-   },
-   {
-    "id": "https://www.sport-express.ru/cybersport/esports/news/aleksey-dangerlyoha-shpak-stal-pobeditelem-v-nominacii-slay-king-strimer-goda-premii-slay-pri-podderzhke-winline-2487041/",
-    "at": "2026-12-16T19:06:34.726636+00:00",
-    "status": "no_valid_draft",
-    "title": "Алексей «Dangerlyoha» Шпак стал победителем в номинации SLAY King («Стример года») премии SLAY при поддержке WINLINE"
-   },
    {
     "id": "https://www.sport-express.ru/football/foreign/news/havbek-pszh-vitinya-priznan-luchshim-igrokom-finala-mezhkontinentalnogo-kubka-fifa-2487031/",
     "at": "2026-12-16T19:09:15.722110+00:00",
@@ -133546,21 +133474,23 @@
     "title": "HeavyGod и makazze попали в символическую сборную PGL Major Singapore 2026",
     "review_reason": "В абзаце 3 указаны числа, которые не подтверждены в исходных данных: '1,25 млн'.",
     "scores": null
+   },
+   {
+    "id": "heavygod-i-makazze-popali-v-simvolicheskuyu-sbornuyu-pgl-major-singapore-2026",
+    "at": "2026-12-17T13:21:14.865520+00:00",
+    "status": "quantity_relation_mismatch",
+    "title": "HeavyGod и makazze попали в символическую сборную PGL Major Singapore 2026",
+    "review_reason": "",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/bodylevskiy-pokinul-post-direktora-po-kommunikaciyam-lokomotiva-2487309/",
+    "at": "2026-12-17T13:25:29.024689+00:00",
+    "status": "copyeditor_unavailable",
+    "title": "Бодылевский покинул пост директора по коммуникациям «Локомотива»"
    }
   ],
   "deferred": {
-   "b7698b484e6fb230f2ef": "2026-12-17T16:13:33.330478+03:00",
-   "48b088e9312c2375a79d": "2026-12-17T16:13:33.330478+03:00",
-   "f8dfd85f2701f46d3a60": "2026-12-17T16:13:33.330478+03:00",
-   "21a9e15d717c9511c75f": "2026-12-17T16:13:33.330478+03:00",
-   "74a5262276c20abec534": "2026-12-17T16:13:33.330478+03:00",
-   "11e92c06da46b8fab0e9": "2026-12-17T16:13:33.330478+03:00",
-   "1232fda2f06f1f4cec82": "2026-12-17T16:18:58.416987+03:00",
-   "7759473aca30ecd39f46": "2026-12-17T16:18:58.416987+03:00",
-   "d92ff4a89701ed41fd27": "2026-12-17T16:18:58.416987+03:00",
-   "8608b8f6ffc46ff96bba": "2026-12-17T16:18:58.416987+03:00",
-   "0a1d5d7faeceb3c019e3": "2026-12-17T16:18:58.416987+03:00",
-   "4e99ad71adf58b9e105c": "2026-12-17T16:18:58.416987+03:00",
    "72608380d908d355514d": "2026-12-17T16:20:58.963097+03:00",
    "1d263ab515021aadb3a3": "2026-12-17T16:20:58.963097+03:00",
    "afcc79dc0e6cd8c8bab9": "2026-12-17T16:20:58.963097+03:00",
@@ -133582,7 +133512,13 @@
    "c9c1b7cefba961fd3bb8": "2026-12-17T16:30:58.511996+03:00",
    "c372d376296bbdc61d63": "2026-12-17T16:30:58.511996+03:00",
    "ff8ef9e82162206659f2": "2026-12-17T16:30:58.511996+03:00",
-   "6d8d41735c660e69eab0": "2026-12-17T16:30:58.511996+03:00"
+   "6d8d41735c660e69eab0": "2026-12-17T16:30:58.511996+03:00",
+   "48b088e9312c2375a79d": "2026-12-17T16:38:58.440065+03:00",
+   "0a1d5d7faeceb3c019e3": "2026-12-17T16:38:58.440065+03:00",
+   "4e99ad71adf58b9e105c": "2026-12-17T16:38:58.440065+03:00",
+   "950b2aa6e8954ab8ab70": "2026-12-17T16:38:58.440065+03:00",
+   "6ab3e48c43ca704abc42": "2026-12-17T16:38:58.440065+03:00",
+   "2d34385ed584e4d00f32": "2026-12-17T16:28:58.440065+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
