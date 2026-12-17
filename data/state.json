@@ -528,7 +528,7 @@
   "https://www.sport-express.ru/football/rfpl/news/shvarc-priznan-luchshim-trenerom-rpl-po-itogam-noyabrya-i-dekabrya-2487197/",
   "https://www.sport-express.ru/obshchestvo/news/finskiy-politik-mema-obvinil-es-v-politizacii-sporta-iz-za-sankciy-protiv-rossiyan-2487284/"
  ],
- "news_i": 1,
+ "news_i": 0,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1740,7 +1740,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-17T18:48:26.977251+03:00",
+ "news_next": "2026-12-17T18:54:25.442154+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3937,7 +3937,7 @@
   "quote_matches": 720
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-17T18:46:26.977251+03:00",
+  "last_poll": "2026-12-17T18:52:25.442154+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -132945,37 +132945,53 @@
   "usage_day": "2026-12-17",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 105,
+    "requests": 106,
     "tokens": 77631,
-    "rate_limited": 50
+    "rate_limited": 51
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 89,
+    "requests": 90,
     "tokens": 59484,
-    "rate_limited": 48
+    "rate_limited": 49
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 146,
+    "requests": 152,
     "tokens": 0,
-    "rate_limited": 146
+    "rate_limited": 152
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 155,
+    "requests": 161,
     "tokens": 85283,
-    "rate_limited": 129
+    "rate_limited": 135
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 226,
-    "tokens": 399153,
+    "requests": 235,
+    "tokens": 419800,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2175
+    "tokens": 2634
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1301
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -132990,31 +133006,11 @@
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
-    "status": "unavailable",
-    "error": "ValueError"
+    "status": 200,
+    "tokens": 2978
    }
   ],
   "checks": [
-   {
-    "id": "rostislav-999-stal-strimerom-goda-po-dota-2-na-slay-2026-chetvertyi-raz-podryad",
-    "at": "2026-12-16T22:28:13.663782+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Rostislav_999 стал стримером года по Dota 2 на SLAY 2026 четвертый раз подряд",
-    "error": "AttributeError"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-palmeyras-otkazal-cska-v-transfere-lopesa-na-fone-interesa-barselony-i-manchester-yunayted-2486986/",
-    "at": "2026-12-16T22:30:37.193421+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Источник: «Палмейрас» отказал ЦСКА в трансфере Лопеса на фоне интереса «Барселоны» и «Манчестер Юнайтед»",
-    "error": "AttributeError"
-   },
-   {
-    "id": "ne-udivlyus-yesli-ti-2027-ne-budet-valve-ne-govorila-chto-on-budet-intervyu-s-ns",
-    "at": "2026-12-16T22:31:55.570725+00:00",
-    "status": "no_valid_draft",
-    "title": "«Не удивлюсь, если TI 2027 не будет. Valve не говорила, что он будет» — интервью с NS о Dota 2, стримерах и Twitch"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-berdyev-ne-vozglavit-lokomotiv-iz-za-raznoglasiy-po-usloviyam-kontrakta-2487010/",
     "at": "2026-12-16T22:35:53.483043+00:00",
@@ -133555,41 +133551,50 @@
     "at": "2026-12-17T15:52:00.223579+00:00",
     "status": "copyeditor_unavailable",
     "title": "Бодылевский покинул пост директора по коммуникациям «Локомотива»"
+   },
+   {
+    "id": "vyigrysh-boleye-15-mln-i-makazze-v-tope-populyarnosti-betboom-podvela-itogi-pgl",
+    "at": "2026-12-17T15:57:08.792430+00:00",
+    "status": "quality_threshold",
+    "title": "Выигрыш более ₽15 млн и makazze в топе популярности — BETBOOM подвела итоги PGL Major Singapore 2026",
+    "review_reason": "Исправь замечания: complete_sentences. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/zaschitnik-minskogo-dinamo-kalinin-blizok-k-perehodu-v-krylya-sovetov-2487336/",
+    "at": "2026-12-17T15:58:24.406791+00:00",
+    "status": "no_valid_draft",
+    "title": "Защитник минского «Динамо» Калинин близок к переходу в «Крылья Советов»"
+   },
+   {
+    "id": "hally-obyasnil-chto-privelo-k-vyletu-team-spirit-iz-pgl-major-singapore-2026",
+    "at": "2026-12-17T16:00:25.165007+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Hally объяснил, что привело к вылету Team Spirit из PGL Major Singapore 2026",
+    "error": "AttributeError"
    }
   ],
   "deferred": {
-   "72608380d908d355514d": "2026-12-17T18:49:39.334281+03:00",
-   "f8dfd85f2701f46d3a60": "2026-12-17T18:49:39.334281+03:00",
-   "1a2f13e88a6c46d9a39c": "2026-12-17T18:49:39.334281+03:00",
-   "21a9e15d717c9511c75f": "2026-12-17T18:49:39.334281+03:00",
-   "74a5262276c20abec534": "2026-12-17T18:49:39.334281+03:00",
-   "1d263ab515021aadb3a3": "2026-12-17T18:49:39.334281+03:00",
-   "18adbbbc447f2f20065d": "2026-12-17T18:51:39.774802+03:00",
-   "11e92c06da46b8fab0e9": "2026-12-17T18:51:39.774802+03:00",
-   "afcc79dc0e6cd8c8bab9": "2026-12-17T18:51:39.774802+03:00",
-   "e047ee2567e74799b599": "2026-12-17T18:51:39.774802+03:00",
-   "4d80d423f1927665ed59": "2026-12-17T18:51:39.774802+03:00",
    "b3cfd89021d311b0ac32": "2026-12-17T18:53:50.841708+03:00",
    "ce055c9a1de1e04d9d55": "2026-12-17T18:53:50.841708+03:00",
    "6eb71d42ef4f2c47bb70": "2026-12-17T18:53:50.841708+03:00",
    "4c4d88e55c641337a72a": "2026-12-17T18:53:50.841708+03:00",
    "ff8ef9e82162206659f2": "2026-12-17T18:53:50.841708+03:00",
-   "e9922a72a8460fdaaa20": "2026-12-17T18:47:49.928718+03:00",
    "0a1d5d7faeceb3c019e3": "2026-12-17T18:57:49.928718+03:00",
    "36e5241666edc580e992": "2026-12-17T18:57:49.928718+03:00",
    "08d13612a3c5b58d7590": "2026-12-17T18:57:49.928718+03:00",
    "4e99ad71adf58b9e105c": "2026-12-17T18:57:49.928718+03:00",
-   "1fe1cf44ae5cc105c239": "2026-12-17T18:47:49.928718+03:00",
    "9da534051ccbb4e8c3b6": "2026-12-17T19:01:44.086866+03:00",
-   "d7e17e662490b3c4b282": "2026-12-17T18:51:44.086866+03:00",
-   "53fe8648a8d15903a666": "2026-12-17T18:51:44.086866+03:00",
    "48b088e9312c2375a79d": "2026-12-17T19:01:44.086866+03:00",
    "c41b0bf57a2a3fb543b7": "2026-12-17T19:06:26.977251+03:00",
    "756534dcd9a1b4debcf6": "2026-12-17T18:56:26.977251+03:00",
    "e685c1a368395ad12e0d": "2026-12-17T19:06:26.977251+03:00",
    "9fe0b5fec25028f37e88": "2026-12-17T18:56:26.977251+03:00",
    "610ab7fda170dbe8d0bc": "2026-12-17T19:06:26.977251+03:00",
-   "2d34385ed584e4d00f32": "2026-12-17T18:56:26.977251+03:00"
+   "2d34385ed584e4d00f32": "2026-12-17T18:56:26.977251+03:00",
+   "d7e17e662490b3c4b282": "2026-12-17T19:12:25.442154+03:00",
+   "1fe1cf44ae5cc105c239": "2026-12-17T19:02:25.442154+03:00",
+   "e9922a72a8460fdaaa20": "2026-12-17T19:02:25.442154+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
