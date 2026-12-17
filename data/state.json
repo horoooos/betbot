@@ -529,7 +529,7 @@
   "https://www.sport-express.ru/obshchestvo/news/finskiy-politik-mema-obvinil-es-v-politizacii-sporta-iz-za-sankciy-protiv-rossiyan-2487284/",
   "v-dota-2-ispravili-bagi-s-bex-bogg-i-ringmaster"
  ],
- "news_i": 2,
+ "news_i": 5,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1731,7 +1731,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-17T20:07:34.793634+03:00",
+ "news_next": "2026-12-17T20:15:14.057988+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3928,7 +3928,7 @@
   "quote_matches": 721
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-17T20:05:34.793634+03:00",
+  "last_poll": "2026-12-17T20:13:14.057988+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -133083,37 +133083,53 @@
   "usage_day": "2026-12-17",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 122,
-    "tokens": 84355,
-    "rate_limited": 63
+    "requests": 124,
+    "tokens": 85943,
+    "rate_limited": 64
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 106,
-    "tokens": 63506,
-    "rate_limited": 61
+    "requests": 108,
+    "tokens": 64535,
+    "rate_limited": 62
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 197,
+    "requests": 198,
     "tokens": 0,
-    "rate_limited": 197
+    "rate_limited": 198
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 206,
+    "requests": 207,
     "tokens": 85283,
-    "rate_limited": 180
+    "rate_limited": 181
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 339,
-    "tokens": 604290,
+    "requests": 340,
+    "tokens": 606327,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 2646
+    "tokens": 1588
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1029
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -133129,39 +133145,10 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1345
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 3023
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 3025
+    "tokens": 2037
    }
   ],
   "checks": [
-   {
-    "id": "heavygod-i-makazze-popali-v-simvolicheskuyu-sbornuyu-pgl-major-singapore-2026",
-    "at": "2026-12-17T12:37:36.653305+00:00",
-    "status": "embeddings_unavailable",
-    "title": "HeavyGod и makazze попали в символическую сборную PGL Major Singapore 2026",
-    "error": "AttributeError"
-   },
    {
     "id": "https://www.sport-express.ru/hockey/nhl/news/prezident-fhr-vladislav-tretyak-aleksandr-ovechkin-molodec-nadeyus-ves-svoy-plan-on-ispolnit-2487201/",
     "at": "2026-12-17T12:48:46.776972+00:00",
@@ -133723,25 +133710,29 @@
     "title": "Hally объяснил, что привело к вылету Team Spirit из PGL Major Singapore 2026",
     "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/kanchelskis-zenit-stanet-chempionom-v-etom-sezone-ostalnym-budet-trudno-borotsya-s-komandoy-semaka-2487338/",
+    "at": "2026-12-17T17:14:27.618630+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Канчельскис: «Зенит» станет чемпионом в этом сезоне, остальным будет трудно бороться с командой Семака»",
+    "error": "AttributeError"
    }
   ],
   "deferred": {
-   "4ca440b47ab981b207d4": "2026-12-17T20:06:46.077287+03:00",
-   "a24dc0599878dfdf9c82": "2026-12-17T20:06:46.077287+03:00",
-   "36e5241666edc580e992": "2026-12-17T20:06:46.077287+03:00",
-   "08d13612a3c5b58d7590": "2026-12-17T20:06:46.077287+03:00",
-   "4e99ad71adf58b9e105c": "2026-12-17T20:06:46.077287+03:00",
-   "9da534051ccbb4e8c3b6": "2026-12-17T20:10:07.742765+03:00",
-   "b3cfd89021d311b0ac32": "2026-12-17T20:10:07.742765+03:00",
    "e685c1a368395ad12e0d": "2026-12-17T20:15:15.942617+03:00",
-   "756534dcd9a1b4debcf6": "2026-12-17T20:09:11.948649+03:00",
    "1232fda2f06f1f4cec82": "2026-12-17T20:19:11.948649+03:00",
    "7759473aca30ecd39f46": "2026-12-17T20:19:11.948649+03:00",
    "c2e4ca48b12a91a6144e": "2026-12-17T20:19:11.948649+03:00",
-   "b154c17ddf276bef9c3d": "2026-12-17T20:09:11.948649+03:00",
    "d7e17e662490b3c4b282": "2026-12-17T20:25:34.793634+03:00",
    "9533d1fdc83000fdb886": "2026-12-17T20:15:34.793634+03:00",
-   "e9922a72a8460fdaaa20": "2026-12-17T20:25:34.793634+03:00"
+   "e9922a72a8460fdaaa20": "2026-12-17T20:25:34.793634+03:00",
+   "a24dc0599878dfdf9c82": "2026-12-17T20:33:14.057988+03:00",
+   "36e5241666edc580e992": "2026-12-17T20:33:14.057988+03:00",
+   "08d13612a3c5b58d7590": "2026-12-17T20:33:14.057988+03:00",
+   "4e99ad71adf58b9e105c": "2026-12-17T20:33:14.057988+03:00",
+   "756534dcd9a1b4debcf6": "2026-12-17T20:23:14.057988+03:00",
+   "9da534051ccbb4e8c3b6": "2026-12-17T20:33:14.057988+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
