@@ -527,7 +527,7 @@
   "voodoosh-o-patche-i-novom-geroye-v-dota-2-na-moi-vzglyad-yeto-proryv",
   "https://www.sport-express.ru/football/rfpl/news/shvarc-priznan-luchshim-trenerom-rpl-po-itogam-noyabrya-i-dekabrya-2487197/"
  ],
- "news_i": 0,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1739,7 +1739,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-17T16:27:40.491763+03:00",
+ "news_next": "2026-12-17T16:31:40.586754+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3936,7 +3936,7 @@
   "quote_matches": 720
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-17T16:27:40.354433+03:00",
+  "last_poll": "2026-12-17T16:29:40.586754+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -132862,37 +132862,41 @@
   "usage_day": "2026-12-17",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 75,
+    "requests": 76,
     "tokens": 65562,
-    "rate_limited": 28
+    "rate_limited": 29
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 59,
+    "requests": 60,
     "tokens": 51632,
-    "rate_limited": 26
+    "rate_limited": 27
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 85,
+    "requests": 86,
     "tokens": 0,
-    "rate_limited": 85
+    "rate_limited": 86
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 94,
+    "requests": 95,
     "tokens": 85283,
-    "rate_limited": 68
+    "rate_limited": 69
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 108,
-    "tokens": 197683,
+    "requests": 109,
+    "tokens": 199607,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2136
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -132907,18 +132911,11 @@
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
-    "status": "unavailable",
-    "error": "ValueError"
+    "status": 200,
+    "tokens": 1924
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/foreign/news/havbek-pszh-vitinya-priznan-luchshim-igrokom-finala-mezhkontinentalnogo-kubka-fifa-2487031/",
-    "at": "2026-12-16T19:09:15.722110+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Витинья признан лучшим игроком финала Межконтинентального кубка ФИФА",
-    "error": "AttributeError"
-   },
    {
     "id": "ramzes666-o-porazhenii-v-nominatsii-luchshii-dota-strimer-na-slay-2026-pobrili",
     "at": "2026-12-16T19:14:48.590255+00:00",
@@ -133488,15 +133485,15 @@
     "at": "2026-12-17T13:25:29.024689+00:00",
     "status": "copyeditor_unavailable",
     "title": "Бодылевский покинул пост директора по коммуникациям «Локомотива»"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/bodylevskiy-pokinul-post-direktora-po-kommunikaciyam-lokomotiva-2487309/",
+    "at": "2026-12-17T13:30:54.486867+00:00",
+    "status": "no_valid_draft",
+    "title": "Бодылевский покинул пост директора по коммуникациям «Локомотива»"
    }
   ],
   "deferred": {
-   "e93745f704c23e57a0b6": "2026-12-17T16:26:58.859743+03:00",
-   "a92eeac180b65269fc7e": "2026-12-17T16:26:58.859743+03:00",
-   "39e36de8c9e3597b7e01": "2026-12-17T16:26:58.859743+03:00",
-   "a2a5d521c3d1fd86bba1": "2026-12-17T16:26:58.859743+03:00",
-   "9fa83355df5287f9be1b": "2026-12-17T16:26:58.859743+03:00",
-   "716ad9b71cd82793bd10": "2026-12-17T16:26:58.859743+03:00",
    "c9c1b7cefba961fd3bb8": "2026-12-17T16:30:58.511996+03:00",
    "c372d376296bbdc61d63": "2026-12-17T16:30:58.511996+03:00",
    "ff8ef9e82162206659f2": "2026-12-17T16:30:58.511996+03:00",
@@ -133506,13 +133503,18 @@
    "4e99ad71adf58b9e105c": "2026-12-17T16:38:58.440065+03:00",
    "950b2aa6e8954ab8ab70": "2026-12-17T16:38:58.440065+03:00",
    "6ab3e48c43ca704abc42": "2026-12-17T16:38:58.440065+03:00",
-   "2d34385ed584e4d00f32": "2026-12-17T16:28:58.440065+03:00",
    "e685c1a368395ad12e0d": "2026-12-17T16:45:40.491763+03:00",
    "878820cfb9a738bcc998": "2026-12-17T16:45:40.491763+03:00",
    "b7698b484e6fb230f2ef": "2026-12-17T16:45:40.491763+03:00",
    "1232fda2f06f1f4cec82": "2026-12-17T16:45:40.491763+03:00",
    "7759473aca30ecd39f46": "2026-12-17T16:45:40.491763+03:00",
-   "d92ff4a89701ed41fd27": "2026-12-17T16:45:40.491763+03:00"
+   "d92ff4a89701ed41fd27": "2026-12-17T16:45:40.491763+03:00",
+   "b3cfd89021d311b0ac32": "2026-12-17T16:49:40.586754+03:00",
+   "2d34385ed584e4d00f32": "2026-12-17T16:39:40.586754+03:00",
+   "8608b8f6ffc46ff96bba": "2026-12-17T16:49:40.586754+03:00",
+   "e93745f704c23e57a0b6": "2026-12-17T16:49:40.586754+03:00",
+   "c41b0bf57a2a3fb543b7": "2026-12-17T16:49:40.586754+03:00",
+   "feea08f8b77c8b9fc8f4": "2026-12-17T16:49:40.586754+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
