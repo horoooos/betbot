@@ -529,7 +529,7 @@
   "https://www.sport-express.ru/obshchestvo/news/finskiy-politik-mema-obvinil-es-v-politizacii-sporta-iz-za-sankciy-protiv-rossiyan-2487284/",
   "v-dota-2-ispravili-bagi-s-bex-bogg-i-ringmaster"
  ],
- "news_i": 0,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1731,7 +1731,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-18T00:19:05.028194+03:00",
+ "news_next": "2026-12-18T00:25:55.384479+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3928,7 +3928,7 @@
   "quote_matches": 727
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-18T00:17:05.028194+03:00",
+  "last_poll": "2026-12-18T00:23:55.384479+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -133189,28 +133189,28 @@
   "usage_day": "2026-12-18",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 3,
+    "requests": 4,
     "tokens": 1631,
-    "rate_limited": 2
+    "rate_limited": 3
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 3,
+    "requests": 4,
     "tokens": 1008,
-    "rate_limited": 2
+    "rate_limited": 3
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 6,
+    "requests": 10,
     "tokens": 0,
-    "rate_limited": 6
+    "rate_limited": 10
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 6,
+    "requests": 10,
     "tokens": 0,
-    "rate_limited": 6
+    "rate_limited": 10
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 9,
-    "tokens": 16870,
+    "requests": 15,
+    "tokens": 30594,
     "rate_limited": 0
    }
   },
@@ -133229,7 +133229,7 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2108
+    "tokens": 2702
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -133245,24 +133245,38 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1273
+    "tokens": 1402
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2651
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1298
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2890
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/matvey-kislyak-nado-menyat-podhod-esli-v-21-god-ty-igraesh-v-kfk-2487363/",
-    "at": "2026-12-17T16:39:51.770596+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Матвей Кисляк: «Надо менять подход, если в 21 год ты играешь в КФК»",
-    "error": "AttributeError"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/glava-tatarstana-minnihanov-vstretilsya-s-novym-glavnym-trenerom-rubina-kuzminym-2487314/",
-    "at": "2026-12-17T16:41:36.338652+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Глава Татарстана Минниханов встретился с новым главным тренером «Рубина» Кузьминым",
-    "error": "AttributeError"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/bodylevskiy-pokinul-post-direktora-po-kommunikaciyam-lokomotiva-2487309/",
     "at": "2026-12-17T16:44:35.362940+00:00",
@@ -133825,15 +133839,23 @@
     "at": "2026-12-17T21:23:28.919600+00:00",
     "status": "copyeditor_unavailable",
     "title": "Выигрыш более ₽15 млн и makazze в топе популярности — BETBOOM подвела итоги PGL Major Singapore 2026"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/kanchelskis-zenit-stanet-chempionom-v-etom-sezone-ostalnym-budet-trudno-borotsya-s-komandoy-semaka-2487338/",
+    "at": "2026-12-17T21:26:54.689129+00:00",
+    "status": "no_valid_draft",
+    "title": "Канчельскис: «Зенит» станет чемпионом в этом сезоне, остальным будет трудно бороться с командой Семака»"
+   },
+   {
+    "id": "soosnovatel-paragon-odno-iz-moikh-lyubimykh-reshenii-vvedeniye-dopolnitelnoi",
+    "at": "2026-12-17T21:32:21.596685+00:00",
+    "status": "repeated_paragraphs",
+    "title": "Сооснователь Paragon: «Одно из моих любимых решений — введение дополнительной задержки для комьюнити-кастеров Dota 2»",
+    "review_reason": "Материал слишком сухой: нужны минимум 3 разных содержательных абзаца и 550 знаков. Используй детали и контекст исходников без выдумок и повторов.",
+    "scores": null
    }
   ],
   "deferred": {
-   "756534dcd9a1b4debcf6": "2026-12-18T00:18:56.102014+03:00",
-   "6e99868015da611b2c14": "2026-12-18T00:18:56.102014+03:00",
-   "30ee72cb01df0e117088": "2026-12-18T00:18:56.102014+03:00",
-   "4ca440b47ab981b207d4": "2026-12-18T00:18:56.102014+03:00",
-   "9e881b5eb75f8da5d205": "2026-12-18T00:18:56.102014+03:00",
-   "76c94657dd6eebb0a1ed": "2026-12-18T00:19:31.293300+03:00",
    "d7732ed2ecbc095d8ce1": "2026-12-18T00:29:31.293300+03:00",
    "84821e1ae011f51be224": "2026-12-18T00:29:31.293300+03:00",
    "f5867d2eeb25b44d3e7e": "2026-12-18T00:29:31.293300+03:00",
@@ -133841,7 +133863,13 @@
    "e191b9424e71f5027405": "2026-12-18T00:29:31.293300+03:00",
    "02210196d5eb0313f178": "2026-12-18T00:27:05.028194+03:00",
    "06504eeb9731872b3c99": "2026-12-18T00:27:05.028194+03:00",
-   "d7e17e662490b3c4b282": "2026-12-18T00:27:05.028194+03:00"
+   "d7e17e662490b3c4b282": "2026-12-18T00:27:05.028194+03:00",
+   "756534dcd9a1b4debcf6": "2026-12-18T00:33:55.384479+03:00",
+   "76c94657dd6eebb0a1ed": "2026-12-18T00:43:55.384479+03:00",
+   "cbc64a889f75d6235bc3": "2026-12-18T00:43:55.384479+03:00",
+   "96380ac385cf32bd00da": "2026-12-18T00:43:55.384479+03:00",
+   "6d3466ca042cef0bf109": "2026-12-18T00:43:55.384479+03:00",
+   "2f31529a3d7af529ea03": "2026-12-18T00:43:55.384479+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
