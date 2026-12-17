@@ -527,7 +527,7 @@
   "voodoosh-o-patche-i-novom-geroye-v-dota-2-na-moi-vzglyad-yeto-proryv",
   "https://www.sport-express.ru/football/rfpl/news/shvarc-priznan-luchshim-trenerom-rpl-po-itogam-noyabrya-i-dekabrya-2487197/"
  ],
- "news_i": 1,
+ "news_i": 4,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1589,7 +1589,7 @@
  "value_day": "2026-12-17",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-17",
- "site_stamp": "1898|12774|2026-12-17 16|6|8dbd195f14187195",
+ "site_stamp": "1898|12774|2026-12-17 17|6|8dbd195f14187195",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1739,7 +1739,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-17T17:00:22.202559+03:00",
+ "news_next": "2026-12-17T17:04:46.011393+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3936,7 +3936,7 @@
   "quote_matches": 720
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-17T16:58:22.202559+03:00",
+  "last_poll": "2026-12-17T17:02:46.011393+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -4874,7 +4874,8 @@
    "401880057": "pre",
    "401874996": "pre",
    "401878914": "pre",
-   "401937571": "pre"
+   "401937571": "pre",
+   "401880078": "pre"
   },
   "daily": {
    "day": "2026-12-17"
@@ -12399,7 +12400,7 @@
   },
   "football|KSA|401900848": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-17T13:50:22.889857+00:00",
+   "checked_at": "2026-12-17T14:03:10.012984+00:00",
    "kickoff": "2026-12-17T17:45:00+03:00",
    "sport": "football",
    "id": "401900848",
@@ -132869,37 +132870,41 @@
   "usage_day": "2026-12-17",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 82,
+    "requests": 83,
     "tokens": 68576,
-    "rate_limited": 33
+    "rate_limited": 34
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 66,
+    "requests": 67,
     "tokens": 53535,
-    "rate_limited": 31
+    "rate_limited": 32
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 100,
+    "requests": 101,
     "tokens": 0,
-    "rate_limited": 100
+    "rate_limited": 101
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 109,
+    "requests": 110,
     "tokens": 85283,
-    "rate_limited": 83
+    "rate_limited": 84
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 135,
-    "tokens": 241088,
+    "requests": 136,
+    "tokens": 242870,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1800
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -132915,24 +132920,10 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 968
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1731
+    "tokens": 1782
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/hockey/nhl/news/napadayuschiy-pittsburga-chinahov-vybyl-na-neopredelennyy-srok-iz-za-travmy-2487040/",
-    "at": "2026-12-16T19:52:55.491996+00:00",
-    "status": "quality_threshold",
-    "title": "Нападающий «Питтсбурга» Чинахов выбыл на неопределенный срок из-за травмы",
-    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-berdyev-ne-vozglavit-lokomotiv-iz-za-raznoglasiy-po-usloviyam-kontrakta-2487010/",
     "at": "2026-12-16T20:00:14.526134+00:00",
@@ -133498,15 +133489,18 @@
     "status": "embeddings_unavailable",
     "title": "HeavyGod и makazze попали в символическую сборную PGL Major Singapore 2026",
     "error": "AttributeError"
+   },
+   {
+    "id": "v-dota-2-ispravili-bagi-s-bex-bogg-i-ringmaster",
+    "at": "2026-12-17T14:04:39.862782+00:00",
+    "status": "no_valid_draft",
+    "title": "В Dota 2 исправили баги с Bex & Bogg и Ringmaster"
    }
   ],
   "deferred": {
-   "0a1d5d7faeceb3c019e3": "2026-12-17T16:59:40.218785+03:00",
-   "4e99ad71adf58b9e105c": "2026-12-17T16:59:40.218785+03:00",
    "e685c1a368395ad12e0d": "2026-12-17T17:09:36.438537+03:00",
    "878820cfb9a738bcc998": "2026-12-17T17:09:36.438537+03:00",
    "b7698b484e6fb230f2ef": "2026-12-17T17:09:36.438537+03:00",
-   "9fe0b5fec25028f37e88": "2026-12-17T16:59:36.438537+03:00",
    "2d34385ed584e4d00f32": "2026-12-17T17:09:36.438537+03:00",
    "1232fda2f06f1f4cec82": "2026-12-17T17:09:36.438537+03:00",
    "e93745f704c23e57a0b6": "2026-12-17T17:14:22.813370+03:00",
@@ -133520,7 +133514,13 @@
    "48b088e9312c2375a79d": "2026-12-17T17:08:22.202559+03:00",
    "610ab7fda170dbe8d0bc": "2026-12-17T17:18:22.202559+03:00",
    "72608380d908d355514d": "2026-12-17T17:18:22.202559+03:00",
-   "f8dfd85f2701f46d3a60": "2026-12-17T17:18:22.202559+03:00"
+   "f8dfd85f2701f46d3a60": "2026-12-17T17:18:22.202559+03:00",
+   "9fe0b5fec25028f37e88": "2026-12-17T17:12:46.011393+03:00",
+   "0a1d5d7faeceb3c019e3": "2026-12-17T17:22:46.011393+03:00",
+   "4e99ad71adf58b9e105c": "2026-12-17T17:22:46.011393+03:00",
+   "39e36de8c9e3597b7e01": "2026-12-17T17:22:46.011393+03:00",
+   "1a2f13e88a6c46d9a39c": "2026-12-17T17:22:46.011393+03:00",
+   "21a9e15d717c9511c75f": "2026-12-17T17:22:46.011393+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
