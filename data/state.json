@@ -527,7 +527,7 @@
   "voodoosh-o-patche-i-novom-geroye-v-dota-2-na-moi-vzglyad-yeto-proryv",
   "https://www.sport-express.ru/football/rfpl/news/shvarc-priznan-luchshim-trenerom-rpl-po-itogam-noyabrya-i-dekabrya-2487197/"
  ],
- "news_i": 4,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1739,7 +1739,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-17T16:33:41.108589+03:00",
+ "news_next": "2026-12-17T16:37:40.630958+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3914,10 +3914,10 @@
    }
   },
   "source": {
-   "last_success": "2026-12-17T13:14:58.316645+00:00",
-   "parsed": 342,
+   "last_success": "2026-12-17T13:35:40.630958+00:00",
+   "parsed": 341,
    "added": 50,
-   "discovered_matches": 28,
+   "discovered_matches": 27,
    "pages": 17,
    "errors": [],
    "parsed_by_sport": {
@@ -3926,17 +3926,17 @@
     "basketball": 50,
     "tennis": 50,
     "csgo": 50,
-    "dota2": 42
+    "dota2": 41
    }
   },
   "error": null,
-  "tips": 52478,
+  "tips": 52502,
   "snapshots": 1170,
-  "unmapped_markets": 76277,
+  "unmapped_markets": 76303,
   "quote_matches": 720
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-17T16:33:40.392992+03:00",
+  "last_poll": "2026-12-17T16:35:40.630958+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -132865,28 +132865,28 @@
   "usage_day": "2026-12-17",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 76,
-    "tokens": 65562,
-    "rate_limited": 29
+    "requests": 78,
+    "tokens": 67074,
+    "rate_limited": 30
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 60,
-    "tokens": 51632,
-    "rate_limited": 27
+    "requests": 62,
+    "tokens": 52584,
+    "rate_limited": 28
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 86,
+    "requests": 87,
     "tokens": 0,
-    "rate_limited": 86
+    "rate_limited": 87
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 95,
+    "requests": 96,
     "tokens": 85283,
-    "rate_limited": 69
+    "rate_limited": 70
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 109,
-    "tokens": 199607,
+    "requests": 110,
+    "tokens": 201435,
     "rate_limited": 0
    }
   },
@@ -132894,7 +132894,19 @@
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1512
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
     "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 952
    },
    {
     "provider": "GROQ_KEY",
@@ -132915,18 +132927,10 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1924
+    "tokens": 1828
    }
   ],
   "checks": [
-   {
-    "id": "ramzes666-o-porazhenii-v-nominatsii-luchshii-dota-strimer-na-slay-2026-pobrili",
-    "at": "2026-12-16T19:14:48.590255+00:00",
-    "status": "editor_rejected",
-    "title": "RAMZES666 о поражении в номинации «лучший Dota-стример» на SLAY 2026: «Побрили, как всегда. Главный лох года, походу»",
-    "review_reason": "Неверно выбраны подтверждающие числа для абзаца с числом 2,5.",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-berdyev-ne-vozglavit-lokomotiv-iz-za-raznoglasiy-po-usloviyam-kontrakta-2487010/",
     "at": "2026-12-16T19:22:41.471714+00:00",
@@ -133494,6 +133498,13 @@
     "at": "2026-12-17T13:30:54.486867+00:00",
     "status": "no_valid_draft",
     "title": "Бодылевский покинул пост директора по коммуникациям «Локомотива»"
+   },
+   {
+    "id": "v-dota-2-ispravili-bagi-s-bex-bogg-i-ringmaster",
+    "at": "2026-12-17T13:37:21.370845+00:00",
+    "status": "embeddings_unavailable",
+    "title": "В Dota 2 исправили баги с Bex & Bogg и Ringmaster",
+    "error": "AttributeError"
    }
   ],
   "deferred": {
@@ -133519,7 +133530,13 @@
    "f8dfd85f2701f46d3a60": "2026-12-17T16:51:41.108589+03:00",
    "1a2f13e88a6c46d9a39c": "2026-12-17T16:51:41.108589+03:00",
    "21a9e15d717c9511c75f": "2026-12-17T16:51:41.108589+03:00",
-   "74a5262276c20abec534": "2026-12-17T16:51:41.108589+03:00"
+   "74a5262276c20abec534": "2026-12-17T16:51:41.108589+03:00",
+   "9fe0b5fec25028f37e88": "2026-12-17T16:45:40.630958+03:00",
+   "1d263ab515021aadb3a3": "2026-12-17T16:55:40.630958+03:00",
+   "11e92c06da46b8fab0e9": "2026-12-17T16:55:40.630958+03:00",
+   "afcc79dc0e6cd8c8bab9": "2026-12-17T16:55:40.630958+03:00",
+   "e047ee2567e74799b599": "2026-12-17T16:55:40.630958+03:00",
+   "4d80d423f1927665ed59": "2026-12-17T16:55:40.630958+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
