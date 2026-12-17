@@ -529,7 +529,7 @@
   "https://www.sport-express.ru/obshchestvo/news/finskiy-politik-mema-obvinil-es-v-politizacii-sporta-iz-za-sankciy-protiv-rossiyan-2487284/",
   "v-dota-2-ispravili-bagi-s-bex-bogg-i-ringmaster"
  ],
- "news_i": 3,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1591,7 +1591,7 @@
  "value_day": "2026-12-17",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-17",
- "site_stamp": "1900|12794|2026-12-17 22|6|f5fbf1f76aad6d65",
+ "site_stamp": "1900|12795|2026-12-17 22|6|f5fbf1f76aad6d65",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1731,7 +1731,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-17T22:43:05.555272+03:00",
+ "news_next": "2026-12-17T22:50:13.446020+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -1770,7 +1770,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 12794,
+ "dz_last": 12795,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -2111,7 +2111,7 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 12794,
+ "vk_story_last": 12795,
  "vk_story_err": null,
  "push_weekly": "2026-49",
  "vk_story_at": 1797382300.6189673,
@@ -3928,7 +3928,7 @@
   "quote_matches": 721
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-17T22:41:05.555272+03:00",
+  "last_poll": "2026-12-17T22:48:13.446020+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -133184,36 +133184,53 @@
   "usage_day": "2026-12-17",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 148,
-    "tokens": 97645,
-    "rate_limited": 81
+    "requests": 150,
+    "tokens": 99349,
+    "rate_limited": 82
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 132,
-    "tokens": 72494,
-    "rate_limited": 79
+    "requests": 134,
+    "tokens": 73626,
+    "rate_limited": 80
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 281,
+    "requests": 287,
     "tokens": 0,
-    "rate_limited": 281
+    "rate_limited": 287
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 290,
+    "requests": 296,
     "tokens": 85283,
-    "rate_limited": 264
+    "rate_limited": 270
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 478,
-    "tokens": 860707,
+    "requests": 489,
+    "tokens": 879054,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
     "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2028
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1126
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -133229,90 +133246,16 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2644
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
+    "tokens": 1975
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1342
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2738
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2679
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1239
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2909
+    "tokens": 2151
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/zaschitnik-minskogo-dinamo-kalinin-blizok-k-perehodu-v-krylya-sovetov-2487336/",
-    "at": "2026-12-17T15:41:34.407607+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Защитник минского «Динамо» Калинин близок к переходу в «Крылья Советов»",
-    "error": "AttributeError"
-   },
-   {
-    "id": "vyigrysh-boleye-15-mln-i-makazze-v-tope-populyarnosti-betboom-podvela-itogi-pgl",
-    "at": "2026-12-17T15:42:33.841950+00:00",
-    "status": "copyeditor_unavailable",
-    "title": "Выигрыш более ₽15 млн и makazze в топе популярности — BETBOOM подвела итоги PGL Major Singapore 2026"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/glava-tatarstana-minnihanov-vstretilsya-s-novym-glavnym-trenerom-rubina-kuzminym-2487314/",
-    "at": "2026-12-17T15:43:50.699969+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Глава Татарстана Минниханов встретился с новым главным тренером «Рубина» Кузьминым",
-    "error": "AttributeError"
-   },
    {
     "id": "heavygod-i-makazze-popali-v-simvolicheskuyu-sbornuyu-pgl-major-singapore-2026",
     "at": "2026-12-17T15:46:15.211064+00:00",
@@ -133868,6 +133811,29 @@
     "title": "Сооснователь Paragon: «Одно из моих любимых решений — введение дополнительной задержки для комьюнити-кастеров Dota 2»",
     "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/derevyanko-tyukavin-uedet-i-poprobuet-svoi-sily-v-evrope-emu-po-silam-igrat-v-topovom-chempionate-2487402/",
+    "at": "2026-12-17T19:50:17.794499+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Деревянко: «Тюкавин уедет и попробует свои силы в Европе. Ему по силам играть в топовом чемпионате»",
+    "error": "AttributeError"
+   },
+   {
+    "id": "slukh-betboom-team-mozhet-provesti-zameny-v-sostave-po-cs2",
+    "at": "2026-12-17T19:54:02.034585+00:00",
+    "status": "quality_threshold",
+    "title": "Слух: BETBOOM TEAM может провести замены в составе по CS2",
+    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/guberniev-ironichno-otreagiroval-na-predlozhenie-ikardi-pereyti-v-lokomotiv-ya-by-priglasil-rodri-2487439/",
+    "at": "2026-12-17T19:57:26.978474+00:00",
+    "status": "quality_threshold",
+    "title": "Губерниев иронично отреагировал на предложение Икарди перейти в «Локомотив»: «Я бы пригласил Родри»",
+    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
    }
   ],
   "deferred": {
@@ -133881,7 +133847,11 @@
    "15b093f782a371319e5d": "2026-12-17T23:01:05.555272+03:00",
    "a8564c9ca21c2a72cccc": "2026-12-17T23:01:05.555272+03:00",
    "cb4c903a93dfcb3e66ca": "2026-12-17T23:01:05.555272+03:00",
-   "2c789a749d7f2eddd848": "2026-12-17T23:01:05.555272+03:00"
+   "2c789a749d7f2eddd848": "2026-12-17T23:01:05.555272+03:00",
+   "02210196d5eb0313f178": "2026-12-17T22:58:13.446020+03:00",
+   "4ca440b47ab981b207d4": "2026-12-17T23:08:13.446020+03:00",
+   "da0d3d0764b86911e910": "2026-12-17T23:08:13.446020+03:00",
+   "5bd81eeb741f2972d135": "2026-12-17T23:08:13.446020+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
