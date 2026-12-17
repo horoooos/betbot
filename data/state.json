@@ -527,7 +527,7 @@
   "voodoosh-o-patche-i-novom-geroye-v-dota-2-na-moi-vzglyad-yeto-proryv",
   "https://www.sport-express.ru/football/rfpl/news/shvarc-priznan-luchshim-trenerom-rpl-po-itogam-noyabrya-i-dekabrya-2487197/"
  ],
- "news_i": 4,
+ "news_i": 2,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1739,7 +1739,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-17T16:41:40.218785+03:00",
+ "news_next": "2026-12-17T16:51:36.438537+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3747,7 +3747,7 @@
   "external_sources": {
    "providers": {
     "legalbet": {
-     "at": "2026-12-17T13:10:58.511996+00:00",
+     "at": "2026-12-17T13:49:36.438537+00:00",
      "status": "ok",
      "discovered": 2,
      "pages": 2,
@@ -3758,29 +3758,29 @@
      "contexts": 2
     },
     "livesport": {
-     "at": "2026-12-17T13:10:58.511996+00:00",
+     "at": "2026-12-17T13:49:36.438537+00:00",
      "status": "ok",
-     "discovered": 16,
+     "discovered": 18,
      "pages": 6,
-     "opinions": 4,
-     "mapped": 2,
+     "opinions": 2,
+     "mapped": 1,
      "articles_available": 42,
-     "next_offset": 18,
+     "next_offset": 6,
      "contexts": 6
     },
     "metaratings": {
-     "at": "2026-12-17T13:10:58.511996+00:00",
+     "at": "2026-12-17T13:49:36.438537+00:00",
      "status": "ok",
-     "discovered": 5,
-     "pages": 5,
-     "opinions": 20,
+     "discovered": 6,
+     "pages": 6,
+     "opinions": 24,
      "mapped": 3,
      "articles_available": 31,
      "next_offset": 9,
-     "contexts": 5
+     "contexts": 6
     },
     "rb": {
-     "at": "2026-12-17T13:10:58.511996+00:00",
+     "at": "2026-12-17T13:49:36.438537+00:00",
      "status": "ok",
      "discovered": 1,
      "pages": 1,
@@ -3791,7 +3791,7 @@
      "contexts": 1
     },
     "vseprosport": {
-     "at": "2026-12-17T13:10:58.511996+00:00",
+     "at": "2026-12-17T13:49:36.438537+00:00",
      "status": "ok",
      "discovered": 5,
      "pages": 3,
@@ -3805,7 +3805,7 @@
    },
    "opinions": 292,
    "snapshots": 0,
-   "contexts": 932,
+   "contexts": 933,
    "model": {
     "weight": 0.0,
     "status": "collecting",
@@ -3936,7 +3936,7 @@
   "quote_matches": 720
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-17T16:39:40.218785+03:00",
+  "last_poll": "2026-12-17T16:49:36.438537+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -4759,7 +4759,7 @@
    "187601": "post",
    "187602": "post",
    "187603": "post",
-   "187606": "in",
+   "187606": "post",
    "187607": "pre",
    "187608": "post",
    "187609": "post",
@@ -4870,28 +4870,17 @@
    "401875503": "pre",
    "401899484": "pre",
    "401884700": "pre",
-   "401878503": "pre"
+   "401878503": "pre",
+   "401880057": "pre",
+   "401874996": "pre",
+   "401878914": "pre",
+   "401937571": "pre"
   },
   "daily": {
    "day": "2026-12-17"
   }
  },
  "forecast_decisions": {
-  "esports|DOTA|1847929": {
-   "reason": "no_real_odds",
-   "checked_at": "2026-12-07T14:23:27.261073+00:00",
-   "kickoff": "2026-12-07T17:30:00+03:00",
-   "sport": "esports",
-   "id": "1847929",
-   "home": "Aurora",
-   "away": "Yellow Submarine",
-   "priced_markets": 0,
-   "market": "Yellow Submarine возьмёт хотя бы карту",
-   "probability": 0.5643,
-   "odds": 1.65,
-   "edge": -0.0689,
-   "estimated": true
-  },
   "esports|DOTA|1847928": {
    "reason": "no_real_odds",
    "checked_at": "2026-12-07T14:23:30.929081+00:00",
@@ -12407,6 +12396,21 @@
    "odds": 2.2,
    "edge": -0.06698,
    "estimated": false
+  },
+  "football|KSA|401900848": {
+   "reason": "no_qualified_real_market",
+   "checked_at": "2026-12-17T13:50:22.889857+00:00",
+   "kickoff": "2026-12-17T17:45:00+03:00",
+   "sport": "football",
+   "id": "401900848",
+   "home": "Эр-Рияд",
+   "away": "Аль-Иттихад",
+   "priced_markets": 7,
+   "market": "П2 и ТБ 1.5",
+   "probability": 0.5334,
+   "odds": 1.74,
+   "edge": -0.07188,
+   "estimated": true
   }
  },
  "source_trial": {
@@ -132865,53 +132869,37 @@
   "usage_day": "2026-12-17",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 79,
-    "tokens": 67074,
-    "rate_limited": 31
+    "requests": 81,
+    "tokens": 68576,
+    "rate_limited": 32
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 63,
-    "tokens": 52584,
-    "rate_limited": 29
+    "requests": 65,
+    "tokens": 53535,
+    "rate_limited": 30
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 94,
+    "requests": 97,
     "tokens": 0,
-    "rate_limited": 94
+    "rate_limited": 97
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 103,
+    "requests": 106,
     "tokens": 85283,
-    "rate_limited": 77
+    "rate_limited": 80
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 124,
-    "tokens": 223766,
+    "requests": 129,
+    "tokens": 232114,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1791
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 989
+    "tokens": 1887
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -132927,13 +132915,13 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1637
+    "tokens": 1278
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1963
+    "tokens": 1781
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -132949,32 +132937,10 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1030
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1675
+    "tokens": 1580
    }
   ],
   "checks": [
-   {
-    "id": "ramzes666-o-porazhenii-v-nominatsii-luchshii-dota-strimer-na-slay-2026-pobrili",
-    "at": "2026-12-16T19:35:10.609394+00:00",
-    "status": "quality_threshold",
-    "title": "RAMZES666 о поражении в номинации «лучший Dota-стример» на SLAY 2026: «Побрили, как всегда. Главный лох года, походу»",
-    "review_reason": "Исправь замечания: quotes_exact. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
-    "scores": null
-   },
-   {
-    "id": "https://www.sport-express.ru/football/saudovskaya-araviya/news/toni-pobil-rekord-ronaldu-po-skorosti-dostizheniya-20-golov-za-odin-sezon-v-chempionate-saudovskoy-aravii-2487033/",
-    "at": "2026-12-16T19:40:59.829842+00:00",
-    "status": "unsupported_name",
-    "title": "Тони побил рекорд Роналду по скорости достижения 20 голов за один сезон в чемпионате Саудовской Аравии",
-    "review_reason": "",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/spain/news/zaschitnik-reala-heysen-poluchil-travmu-kolena-i-mozhet-propustit-ostatok-goda-2487021/",
     "at": "2026-12-16T19:43:57.519217+00:00",
@@ -133533,17 +133499,25 @@
     "status": "embeddings_unavailable",
     "title": "Глава Татарстана Минниханов встретился с новым главным тренером «Рубина» Кузьминым",
     "error": "AttributeError"
+   },
+   {
+    "id": "v-dota-2-ispravili-bagi-s-bex-bogg-i-ringmaster",
+    "at": "2026-12-17T13:51:32.518937+00:00",
+    "status": "embeddings_unavailable",
+    "title": "В Dota 2 исправили баги с Bex & Bogg и Ringmaster",
+    "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/bodylevskiy-pokinul-post-direktora-po-kommunikaciyam-lokomotiva-2487309/",
+    "at": "2026-12-17T13:54:06.345904+00:00",
+    "status": "quality_threshold",
+    "title": "Бодылевский покинул пост директора по коммуникациям «Локомотива»",
+    "review_reason": "Исправь замечания: not_long_copy, balanced_quotes. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
    }
   ],
   "deferred": {
-   "e685c1a368395ad12e0d": "2026-12-17T16:45:40.491763+03:00",
-   "878820cfb9a738bcc998": "2026-12-17T16:45:40.491763+03:00",
-   "b7698b484e6fb230f2ef": "2026-12-17T16:45:40.491763+03:00",
-   "1232fda2f06f1f4cec82": "2026-12-17T16:45:40.491763+03:00",
-   "7759473aca30ecd39f46": "2026-12-17T16:45:40.491763+03:00",
-   "d92ff4a89701ed41fd27": "2026-12-17T16:45:40.491763+03:00",
    "b3cfd89021d311b0ac32": "2026-12-17T16:49:40.586754+03:00",
-   "2d34385ed584e4d00f32": "2026-12-17T16:39:40.586754+03:00",
    "8608b8f6ffc46ff96bba": "2026-12-17T16:49:40.586754+03:00",
    "e93745f704c23e57a0b6": "2026-12-17T16:49:40.586754+03:00",
    "c41b0bf57a2a3fb543b7": "2026-12-17T16:49:40.586754+03:00",
@@ -133554,7 +133528,6 @@
    "1a2f13e88a6c46d9a39c": "2026-12-17T16:51:41.108589+03:00",
    "21a9e15d717c9511c75f": "2026-12-17T16:51:41.108589+03:00",
    "74a5262276c20abec534": "2026-12-17T16:51:41.108589+03:00",
-   "9fe0b5fec25028f37e88": "2026-12-17T16:45:40.630958+03:00",
    "1d263ab515021aadb3a3": "2026-12-17T16:55:40.630958+03:00",
    "11e92c06da46b8fab0e9": "2026-12-17T16:55:40.630958+03:00",
    "afcc79dc0e6cd8c8bab9": "2026-12-17T16:55:40.630958+03:00",
@@ -133563,7 +133536,13 @@
    "48b088e9312c2375a79d": "2026-12-17T16:49:40.218785+03:00",
    "0a1d5d7faeceb3c019e3": "2026-12-17T16:59:40.218785+03:00",
    "4e99ad71adf58b9e105c": "2026-12-17T16:59:40.218785+03:00",
-   "53fe8648a8d15903a666": "2026-12-17T16:49:40.218785+03:00"
+   "53fe8648a8d15903a666": "2026-12-17T16:49:40.218785+03:00",
+   "e685c1a368395ad12e0d": "2026-12-17T17:09:36.438537+03:00",
+   "878820cfb9a738bcc998": "2026-12-17T17:09:36.438537+03:00",
+   "b7698b484e6fb230f2ef": "2026-12-17T17:09:36.438537+03:00",
+   "9fe0b5fec25028f37e88": "2026-12-17T16:59:36.438537+03:00",
+   "2d34385ed584e4d00f32": "2026-12-17T17:09:36.438537+03:00",
+   "1232fda2f06f1f4cec82": "2026-12-17T17:09:36.438537+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
