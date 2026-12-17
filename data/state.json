@@ -526,7 +526,7 @@
   "https://www.sport-express.ru/football/rfpl/news/kanchelskis-nazval-semaka-luchshim-rossiyskim-trenerom-uzhe-ne-pervyy-god-daet-rezultat-nesmotrya-na-trudnosti-2487188/",
   "voodoosh-o-patche-i-novom-geroye-v-dota-2-na-moi-vzglyad-yeto-proryv"
  ],
- "news_i": 4,
+ "news_i": 2,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1738,7 +1738,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-17T13:59:46.036794+03:00",
+ "news_next": "2026-12-17T14:01:46.138241+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3935,7 +3935,7 @@
   "quote_matches": 719
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-17T13:57:46.036794+03:00",
+  "last_poll": "2026-12-17T13:59:46.138241+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -132804,23 +132804,23 @@
   "usage_day": "2026-12-17",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 62,
-    "tokens": 52892,
-    "rate_limited": 24
+    "requests": 64,
+    "tokens": 54542,
+    "rate_limited": 25
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 46,
-    "tokens": 36712,
-    "rate_limited": 22
+    "requests": 48,
+    "tokens": 37781,
+    "rate_limited": 23
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 73,
+    "requests": 74,
     "tokens": 0,
-    "rate_limited": 73
+    "rate_limited": 74
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 81,
-    "tokens": 75381,
+    "requests": 82,
+    "tokens": 78591,
     "rate_limited": 58
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
@@ -132831,10 +132831,26 @@
   },
   "last_ai_events": [
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 3382
+    "tokens": 1650
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1069
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -132845,23 +132861,10 @@
     "provider": "OPENROUTER_KEY",
     "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 200,
-    "tokens": 2610
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 200,
-    "tokens": 3578
+    "tokens": 3210
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-berdyev-ne-vozglavit-lokomotiv-iz-za-raznoglasiy-po-usloviyam-kontrakta-2487010/",
-    "at": "2026-12-16T18:27:09.366902+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Источник: Бердыев не возглавит «Локомотив» из-за разногласий по условиям контракта",
-    "error": "AttributeError"
-   },
    {
     "id": "ne-udivlyus-yesli-ti-2027-ne-budet-valve-ne-govorila-chto-on-budet-intervyu-s-ns",
     "at": "2026-12-16T18:30:28.607506+00:00",
@@ -133427,6 +133430,13 @@
     "status": "embeddings_unavailable",
     "title": "Шварц признан лучшим тренером РПЛ по итогам ноября и декабря",
     "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/shvarc-priznan-luchshim-trenerom-rpl-po-itogam-noyabrya-i-dekabrya-2487197/",
+    "at": "2026-12-17T11:01:43.750600+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Шварц признан лучшим тренером РПЛ по итогам ноября и декабря",
+    "error": "AttributeError"
    }
   ],
   "deferred": {
@@ -133454,7 +133464,13 @@
    "90acf74899973e4353a4": "2026-12-17T14:17:46.036794+03:00",
    "ccf206cd94c7ed668375": "2026-12-17T14:17:46.036794+03:00",
    "e047ee2567e74799b599": "2026-12-17T14:17:46.036794+03:00",
-   "4d80d423f1927665ed59": "2026-12-17T14:17:46.036794+03:00"
+   "4d80d423f1927665ed59": "2026-12-17T14:17:46.036794+03:00",
+   "11e92c06da46b8fab0e9": "2026-12-17T14:19:46.138241+03:00",
+   "4c4d88e55c641337a72a": "2026-12-17T14:19:46.138241+03:00",
+   "716ad9b71cd82793bd10": "2026-12-17T14:19:46.138241+03:00",
+   "c9c1b7cefba961fd3bb8": "2026-12-17T14:19:46.138241+03:00",
+   "539a2aa0b8416de8009e": "2026-12-17T14:09:46.138241+03:00",
+   "7759473aca30ecd39f46": "2026-12-17T14:19:46.138241+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
