@@ -527,7 +527,7 @@
   "voodoosh-o-patche-i-novom-geroye-v-dota-2-na-moi-vzglyad-yeto-proryv",
   "https://www.sport-express.ru/football/rfpl/news/shvarc-priznan-luchshim-trenerom-rpl-po-itogam-noyabrya-i-dekabrya-2487197/"
  ],
- "news_i": 3,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1739,7 +1739,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-17T16:56:22.813370+03:00",
+ "news_next": "2026-12-17T17:00:22.202559+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3936,7 +3936,7 @@
   "quote_matches": 720
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-17T16:56:22.599953+03:00",
+  "last_poll": "2026-12-17T16:58:22.202559+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -132869,28 +132869,28 @@
   "usage_day": "2026-12-17",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 81,
+    "requests": 82,
     "tokens": 68576,
-    "rate_limited": 32
+    "rate_limited": 33
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 65,
+    "requests": 66,
     "tokens": 53535,
-    "rate_limited": 30
+    "rate_limited": 31
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 97,
+    "requests": 100,
     "tokens": 0,
-    "rate_limited": 97
+    "rate_limited": 100
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 106,
+    "requests": 109,
     "tokens": 85283,
-    "rate_limited": 80
+    "rate_limited": 83
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 129,
-    "tokens": 232114,
+    "requests": 135,
+    "tokens": 241088,
     "rate_limited": 0
    }
   },
@@ -132899,7 +132899,7 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1887
+    "tokens": 1800
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -132915,46 +132915,16 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1278
+    "tokens": 968
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1781
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1580
+    "tokens": 1731
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/spain/news/zaschitnik-reala-heysen-poluchil-travmu-kolena-i-mozhet-propustit-ostatok-goda-2487021/",
-    "at": "2026-12-16T19:43:57.519217+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Защитник «Реала» Хейсен получил травму колена и может пропустить остаток года",
-    "error": "AttributeError"
-   },
-   {
-    "id": "rostislav-999-stal-strimerom-goda-po-dota-2-na-slay-2026-chetvertyi-raz-podryad",
-    "at": "2026-12-16T19:48:10.412088+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Rostislav_999 стал стримером года по Dota 2 на SLAY 2026 четвертый раз подряд",
-    "error": "AttributeError"
-   },
    {
     "id": "https://www.sport-express.ru/hockey/nhl/news/napadayuschiy-pittsburga-chinahov-vybyl-na-neopredelennyy-srok-iz-za-travmy-2487040/",
     "at": "2026-12-16T19:52:55.491996+00:00",
@@ -133514,14 +133484,23 @@
     "title": "Бодылевский покинул пост директора по коммуникациям «Локомотива»",
     "review_reason": "Исправь замечания: not_long_copy, balanced_quotes. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/glava-tatarstana-minnihanov-vstretilsya-s-novym-glavnym-trenerom-rubina-kuzminym-2487314/",
+    "at": "2026-12-17T14:00:40.774174+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Глава Татарстана Минниханов встретился с новым главным тренером «Рубина» Кузьминым",
+    "error": "AttributeError"
+   },
+   {
+    "id": "heavygod-i-makazze-popali-v-simvolicheskuyu-sbornuyu-pgl-major-singapore-2026",
+    "at": "2026-12-17T14:02:35.360883+00:00",
+    "status": "embeddings_unavailable",
+    "title": "HeavyGod и makazze попали в символическую сборную PGL Major Singapore 2026",
+    "error": "AttributeError"
    }
   ],
   "deferred": {
-   "1d263ab515021aadb3a3": "2026-12-17T16:55:40.630958+03:00",
-   "11e92c06da46b8fab0e9": "2026-12-17T16:55:40.630958+03:00",
-   "afcc79dc0e6cd8c8bab9": "2026-12-17T16:55:40.630958+03:00",
-   "e047ee2567e74799b599": "2026-12-17T16:55:40.630958+03:00",
-   "4d80d423f1927665ed59": "2026-12-17T16:55:40.630958+03:00",
    "0a1d5d7faeceb3c019e3": "2026-12-17T16:59:40.218785+03:00",
    "4e99ad71adf58b9e105c": "2026-12-17T16:59:40.218785+03:00",
    "e685c1a368395ad12e0d": "2026-12-17T17:09:36.438537+03:00",
@@ -133535,7 +133514,13 @@
    "feea08f8b77c8b9fc8f4": "2026-12-17T17:14:22.813370+03:00",
    "950b2aa6e8954ab8ab70": "2026-12-17T17:14:22.813370+03:00",
    "6ab3e48c43ca704abc42": "2026-12-17T17:14:22.813370+03:00",
-   "a92eeac180b65269fc7e": "2026-12-17T17:14:22.813370+03:00"
+   "a92eeac180b65269fc7e": "2026-12-17T17:14:22.813370+03:00",
+   "b3cfd89021d311b0ac32": "2026-12-17T17:18:22.202559+03:00",
+   "53fe8648a8d15903a666": "2026-12-17T17:08:22.202559+03:00",
+   "48b088e9312c2375a79d": "2026-12-17T17:08:22.202559+03:00",
+   "610ab7fda170dbe8d0bc": "2026-12-17T17:18:22.202559+03:00",
+   "72608380d908d355514d": "2026-12-17T17:18:22.202559+03:00",
+   "f8dfd85f2701f46d3a60": "2026-12-17T17:18:22.202559+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
