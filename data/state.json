@@ -529,7 +529,7 @@
   "https://www.sport-express.ru/obshchestvo/news/finskiy-politik-mema-obvinil-es-v-politizacii-sporta-iz-za-sankciy-protiv-rossiyan-2487284/",
   "v-dota-2-ispravili-bagi-s-bex-bogg-i-ringmaster"
  ],
- "news_i": 5,
+ "news_i": 2,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1731,7 +1731,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-17T20:15:14.057988+03:00",
+ "news_next": "2026-12-17T20:17:14.130001+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3928,7 +3928,7 @@
   "quote_matches": 721
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-17T20:13:14.057988+03:00",
+  "last_poll": "2026-12-17T20:15:14.130001+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -133083,53 +133083,43 @@
   "usage_day": "2026-12-17",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 124,
+    "requests": 125,
     "tokens": 85943,
-    "rate_limited": 64
+    "rate_limited": 65
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 108,
+    "requests": 109,
     "tokens": 64535,
-    "rate_limited": 62
+    "rate_limited": 63
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 198,
+    "requests": 202,
     "tokens": 0,
-    "rate_limited": 198
+    "rate_limited": 202
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 207,
+    "requests": 211,
     "tokens": 85283,
-    "rate_limited": 181
+    "rate_limited": 185
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 340,
-    "tokens": 606327,
+    "requests": 349,
+    "tokens": 621382,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1588
+    "tokens": 1866
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 429
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1029
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 429
+    "tokens": 1102
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -133145,33 +133135,38 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2037
+    "tokens": 1849
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2024
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1018
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1847
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/hockey/nhl/news/prezident-fhr-vladislav-tretyak-aleksandr-ovechkin-molodec-nadeyus-ves-svoy-plan-on-ispolnit-2487201/",
-    "at": "2026-12-17T12:48:46.776972+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Третьяк: «Овечкин — молодец. Надеюсь, весь свой план он исполнит»",
-    "error": "AttributeError"
-   },
-   {
-    "id": "https://www.sport-express.ru/stavki-na-sport/prognozy/news/real-avila-real-prognoz-na-match-kubka-ispanii-17-dekabrya-2026-goda-2487256/",
-    "at": "2026-12-17T12:53:25.723860+00:00",
-    "status": "editor_rejected",
-    "title": "«Реал» забил девять мячей за два матча. Мадридцы разгромят клуб из четвертого дивизиона",
-    "review_reason": "В абзаце 0 числа 23:00 не подтверждены.",
-    "scores": null
-   },
-   {
-    "id": "heavygod-i-makazze-popali-v-simvolicheskuyu-sbornuyu-pgl-major-singapore-2026",
-    "at": "2026-12-17T12:58:41.118079+00:00",
-    "status": "editor_rejected",
-    "title": "HeavyGod и makazze попали в символическую сборную PGL Major Singapore 2026",
-    "review_reason": "В абзаце 3 указаны числа, которые не подтверждены в исходных данных: '1,25 млн'.",
-    "scores": null
-   },
    {
     "id": "heavygod-i-makazze-popali-v-simvolicheskuyu-sbornuyu-pgl-major-singapore-2026",
     "at": "2026-12-17T13:21:14.865520+00:00",
@@ -133717,6 +133712,25 @@
     "status": "embeddings_unavailable",
     "title": "Канчельскис: «Зенит» станет чемпионом в этом сезоне, остальным будет трудно бороться с командой Семака»",
     "error": "AttributeError"
+   },
+   {
+    "id": "slukh-betboom-team-mozhet-provesti-zameny-v-sostave-po-cs2",
+    "at": "2026-12-17T17:16:48.217557+00:00",
+    "status": "no_valid_draft",
+    "title": "Слух: BETBOOM TEAM может провести замены в составе по CS2"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/matvey-kislyak-nado-menyat-podhod-esli-v-21-god-ty-igraesh-v-kfk-2487363/",
+    "at": "2026-12-17T17:17:43.931102+00:00",
+    "status": "copyeditor_unavailable",
+    "title": "Матвей Кисляк: «Надо менять подход, если в 21 год ты играешь в КФК»"
+   },
+   {
+    "id": "heavygod-i-makazze-popali-v-simvolicheskuyu-sbornuyu-pgl-major-singapore-2026",
+    "at": "2026-12-17T17:20:20.097228+00:00",
+    "status": "embeddings_unavailable",
+    "title": "HeavyGod и makazze попали в символическую сборную PGL Major Singapore 2026",
+    "error": "AttributeError"
    }
   ],
   "deferred": {
@@ -133732,7 +133746,10 @@
    "08d13612a3c5b58d7590": "2026-12-17T20:33:14.057988+03:00",
    "4e99ad71adf58b9e105c": "2026-12-17T20:33:14.057988+03:00",
    "756534dcd9a1b4debcf6": "2026-12-17T20:23:14.057988+03:00",
-   "9da534051ccbb4e8c3b6": "2026-12-17T20:33:14.057988+03:00"
+   "9da534051ccbb4e8c3b6": "2026-12-17T20:33:14.057988+03:00",
+   "4ca440b47ab981b207d4": "2026-12-17T20:25:14.130001+03:00",
+   "b475ee39c509f980bf35": "2026-12-17T20:25:14.130001+03:00",
+   "48b088e9312c2375a79d": "2026-12-17T20:25:14.130001+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
