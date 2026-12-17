@@ -528,7 +528,7 @@
   "https://www.sport-express.ru/football/rfpl/news/shvarc-priznan-luchshim-trenerom-rpl-po-itogam-noyabrya-i-dekabrya-2487197/",
   "https://www.sport-express.ru/obshchestvo/news/finskiy-politik-mema-obvinil-es-v-politizacii-sporta-iz-za-sankciy-protiv-rossiyan-2487284/"
  ],
- "news_i": 4,
+ "news_i": 2,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1740,7 +1740,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-17T18:39:49.928718+03:00",
+ "news_next": "2026-12-17T18:43:44.086866+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3937,7 +3937,7 @@
   "quote_matches": 720
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-17T18:37:49.928718+03:00",
+  "last_poll": "2026-12-17T18:41:44.086866+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -132945,37 +132945,59 @@
   "usage_day": "2026-12-17",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 102,
-    "tokens": 75951,
-    "rate_limited": 48
+    "requests": 104,
+    "tokens": 77631,
+    "rate_limited": 49
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 86,
-    "tokens": 58400,
-    "rate_limited": 46
+    "requests": 88,
+    "tokens": 59484,
+    "rate_limited": 47
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 140,
+    "requests": 143,
     "tokens": 0,
-    "rate_limited": 140
+    "rate_limited": 143
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 149,
+    "requests": 152,
     "tokens": 85283,
-    "rate_limited": 123
+    "rate_limited": 126
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 211,
-    "tokens": 376392,
+    "requests": 220,
+    "tokens": 390268,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1838
+    "tokens": 1778
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 924
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1743
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -132991,37 +133013,22 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1006
+    "tokens": 1817
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1703
+    "tokens": 1940
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1113
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-palmeyras-otkazal-cska-v-transfere-lopesa-na-fone-interesa-barselony-i-manchester-yunayted-2486986/",
-    "at": "2026-12-16T22:00:48.375771+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Источник: «Палмейрас» отказал ЦСКА в трансфере Лопеса на фоне интереса «Барселоны» и «Манчестер Юнайтед»",
-    "error": "AttributeError"
-   },
-   {
-    "id": "rostislav-999-stal-strimerom-goda-po-dota-2-na-slay-2026-chetvertyi-raz-podryad",
-    "at": "2026-12-16T22:03:29.437937+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Rostislav_999 стал стримером года по Dota 2 на SLAY 2026 четвертый раз подряд",
-    "error": "AttributeError"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-berdyev-ne-vozglavit-lokomotiv-iz-za-raznoglasiy-po-usloviyam-kontrakta-2487010/",
-    "at": "2026-12-16T22:14:21.410384+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Источник: Бердыев не возглавит «Локомотив» из-за разногласий по условиям контракта",
-    "error": "AttributeError"
-   },
    {
     "id": "ramzes666-o-porazhenii-v-nominatsii-luchshii-dota-strimer-na-slay-2026-pobrili",
     "at": "2026-12-16T22:16:12.060057+00:00",
@@ -133563,6 +133570,27 @@
     "status": "embeddings_unavailable",
     "title": "Защитник минского «Динамо» Калинин близок к переходу в «Крылья Советов»",
     "error": "AttributeError"
+   },
+   {
+    "id": "vyigrysh-boleye-15-mln-i-makazze-v-tope-populyarnosti-betboom-podvela-itogi-pgl",
+    "at": "2026-12-17T15:42:33.841950+00:00",
+    "status": "copyeditor_unavailable",
+    "title": "Выигрыш более ₽15 млн и makazze в топе популярности — BETBOOM подвела итоги PGL Major Singapore 2026"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/glava-tatarstana-minnihanov-vstretilsya-s-novym-glavnym-trenerom-rubina-kuzminym-2487314/",
+    "at": "2026-12-17T15:43:50.699969+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Глава Татарстана Минниханов встретился с новым главным тренером «Рубина» Кузьминым",
+    "error": "AttributeError"
+   },
+   {
+    "id": "heavygod-i-makazze-popali-v-simvolicheskuyu-sbornuyu-pgl-major-singapore-2026",
+    "at": "2026-12-17T15:46:15.211064+00:00",
+    "status": "editor_rejected",
+    "title": "HeavyGod и makazze попали в символическую сборную PGL Major Singapore 2026",
+    "review_reason": "25 плюс 5 бонусов не равно 25 включая 5; до 25 не равно точная сумма",
+    "scores": null
    }
   ],
   "deferred": {
@@ -133576,7 +133604,6 @@
    "21a9e15d717c9511c75f": "2026-12-17T18:49:39.334281+03:00",
    "74a5262276c20abec534": "2026-12-17T18:49:39.334281+03:00",
    "1d263ab515021aadb3a3": "2026-12-17T18:49:39.334281+03:00",
-   "d7e17e662490b3c4b282": "2026-12-17T18:41:39.774802+03:00",
    "18adbbbc447f2f20065d": "2026-12-17T18:51:39.774802+03:00",
    "11e92c06da46b8fab0e9": "2026-12-17T18:51:39.774802+03:00",
    "afcc79dc0e6cd8c8bab9": "2026-12-17T18:51:39.774802+03:00",
@@ -133593,7 +133620,11 @@
    "36e5241666edc580e992": "2026-12-17T18:57:49.928718+03:00",
    "08d13612a3c5b58d7590": "2026-12-17T18:57:49.928718+03:00",
    "4e99ad71adf58b9e105c": "2026-12-17T18:57:49.928718+03:00",
-   "1fe1cf44ae5cc105c239": "2026-12-17T18:47:49.928718+03:00"
+   "1fe1cf44ae5cc105c239": "2026-12-17T18:47:49.928718+03:00",
+   "9da534051ccbb4e8c3b6": "2026-12-17T19:01:44.086866+03:00",
+   "d7e17e662490b3c4b282": "2026-12-17T18:51:44.086866+03:00",
+   "53fe8648a8d15903a666": "2026-12-17T18:51:44.086866+03:00",
+   "48b088e9312c2375a79d": "2026-12-17T19:01:44.086866+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
