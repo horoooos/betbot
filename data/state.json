@@ -529,7 +529,7 @@
   "https://www.sport-express.ru/obshchestvo/news/finskiy-politik-mema-obvinil-es-v-politizacii-sporta-iz-za-sankciy-protiv-rossiyan-2487284/",
   "v-dota-2-ispravili-bagi-s-bex-bogg-i-ringmaster"
  ],
- "news_i": 6,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1741,7 +1741,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-18T01:55:47.517641+03:00",
+ "news_next": "2026-12-18T01:59:08.347486+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3938,7 +3938,7 @@
   "quote_matches": 729
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-18T01:53:47.517641+03:00",
+  "last_poll": "2026-12-18T01:57:08.347486+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -133203,54 +133203,32 @@
   "usage_day": "2026-12-18",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 20,
+    "requests": 21,
     "tokens": 9400,
-    "rate_limited": 14
+    "rate_limited": 15
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 20,
+    "requests": 21,
     "tokens": 5936,
-    "rate_limited": 14
+    "rate_limited": 15
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 57,
+    "requests": 61,
     "tokens": 0,
-    "rate_limited": 57
+    "rate_limited": 61
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 57,
+    "requests": 61,
     "tokens": 0,
-    "rate_limited": 57
+    "rate_limited": 61
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 87,
-    "tokens": 164449,
+    "requests": 92,
+    "tokens": 173305,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1569
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 429
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1006
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 429
-   },
    {
     "provider": "OPENROUTER_KEY",
     "model": "google/gemma-4-31b-it:free",
@@ -133265,23 +133243,26 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1831
+    "tokens": 2434
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": "unavailable",
+    "error": "ValueError"
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/kislyak-o-situacii-v-manchester-yunayted-etomu-klubu-uzhe-nikakoy-trener-ne-pomozhet-2487368/",
-    "at": "2026-12-17T17:26:02.596930+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Кисляк — о ситуации в «Манчестер Юнайтед»: «Этому клубу уже никакой тренер не поможет»",
-    "error": "AttributeError"
-   },
-   {
-    "id": "slukh-betboom-team-mozhet-provesti-zameny-v-sostave-po-cs2",
-    "at": "2026-12-17T17:28:48.960374+00:00",
-    "status": "no_valid_draft",
-    "title": "Слух: BETBOOM TEAM может провести замены в составе по CS2"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/kanchelskis-zenit-stanet-chempionom-v-etom-sezone-ostalnym-budet-trudno-borotsya-s-komandoy-semaka-2487338/",
     "at": "2026-12-17T17:29:48.767751+00:00",
@@ -133849,6 +133830,19 @@
     "status": "embeddings_unavailable",
     "title": "Источник: ЦСКА начал переговоры по форварду «Фламенго» Педро после срыва трансфера Вивероса",
     "error": "AttributeError"
+   },
+   {
+    "id": "soosnovatel-paragon-odno-iz-moikh-lyubimykh-reshenii-vvedeniye-dopolnitelnoi",
+    "at": "2026-12-17T23:01:00.682930+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Сооснователь Paragon: «Одно из моих любимых решений — введение дополнительной задержки для комьюнити-кастеров Dota 2»",
+    "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/derevyanko-tyukavin-uedet-i-poprobuet-svoi-sily-v-evrope-emu-po-silam-igrat-v-topovom-chempionate-2487402/",
+    "at": "2026-12-17T23:05:00.655352+00:00",
+    "status": "copyeditor_unavailable",
+    "title": "Деревянко: «Тюкавин уедет и попробует свои силы в Европе. Ему по силам играть в топовом чемпионате»"
    }
   ],
   "deferred": {
@@ -133867,7 +133861,13 @@
    "06504eeb9731872b3c99": "2026-12-18T02:13:47.517641+03:00",
    "6e99868015da611b2c14": "2026-12-18T02:13:47.517641+03:00",
    "30ee72cb01df0e117088": "2026-12-18T02:13:47.517641+03:00",
-   "720bdb16c87a8a3399c1": "2026-12-18T02:13:47.517641+03:00"
+   "720bdb16c87a8a3399c1": "2026-12-18T02:13:47.517641+03:00",
+   "76c94657dd6eebb0a1ed": "2026-12-18T02:07:08.347486+03:00",
+   "02210196d5eb0313f178": "2026-12-18T02:07:08.347486+03:00",
+   "d7732ed2ecbc095d8ce1": "2026-12-18T02:17:08.347486+03:00",
+   "84821e1ae011f51be224": "2026-12-18T02:17:08.347486+03:00",
+   "7d9226f1765604e6e403": "2026-12-18T02:17:08.347486+03:00",
+   "f5867d2eeb25b44d3e7e": "2026-12-18T02:17:08.347486+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
