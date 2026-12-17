@@ -529,7 +529,7 @@
   "https://www.sport-express.ru/obshchestvo/news/finskiy-politik-mema-obvinil-es-v-politizacii-sporta-iz-za-sankciy-protiv-rossiyan-2487284/",
   "v-dota-2-ispravili-bagi-s-bex-bogg-i-ringmaster"
  ],
- "news_i": 0,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1731,7 +1731,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-17T21:50:03.869303+03:00",
+ "news_next": "2026-12-17T21:57:35.057801+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3739,7 +3739,7 @@
   "external_sources": {
    "providers": {
     "legalbet": {
-     "at": "2026-12-17T18:15:07.454142+00:00",
+     "at": "2026-12-17T18:55:35.057801+00:00",
      "status": "ok",
      "discovered": 2,
      "pages": 2,
@@ -3750,29 +3750,29 @@
      "contexts": 2
     },
     "livesport": {
-     "at": "2026-12-17T18:15:07.454142+00:00",
+     "at": "2026-12-17T18:55:35.057801+00:00",
      "status": "ok",
-     "discovered": 18,
+     "discovered": 19,
      "pages": 6,
-     "opinions": 8,
-     "mapped": 3,
-     "articles_available": 38,
-     "next_offset": 18,
+     "opinions": 4,
+     "mapped": 1,
+     "articles_available": 39,
+     "next_offset": 24,
      "contexts": 6
     },
     "metaratings": {
-     "at": "2026-12-17T18:15:07.454142+00:00",
+     "at": "2026-12-17T18:55:35.057801+00:00",
      "status": "ok",
-     "discovered": 12,
+     "discovered": 14,
      "pages": 6,
      "opinions": 24,
-     "mapped": 3,
-     "articles_available": 37,
-     "next_offset": 7,
+     "mapped": 0,
+     "articles_available": 35,
+     "next_offset": 13,
      "contexts": 6
     },
     "rb": {
-     "at": "2026-12-17T18:15:07.454142+00:00",
+     "at": "2026-12-17T18:55:35.057801+00:00",
      "status": "ok",
      "discovered": 0,
      "pages": 0,
@@ -3783,7 +3783,7 @@
      "contexts": 0
     },
     "vseprosport": {
-     "at": "2026-12-17T18:15:07.454142+00:00",
+     "at": "2026-12-17T18:55:35.057801+00:00",
      "status": "ok",
      "discovered": 6,
      "pages": 4,
@@ -3797,7 +3797,7 @@
    },
    "opinions": 293,
    "snapshots": 0,
-   "contexts": 943,
+   "contexts": 944,
    "model": {
     "weight": 0.0,
     "status": "collecting",
@@ -3928,7 +3928,7 @@
   "quote_matches": 721
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-17T21:44:03.869303+03:00",
+  "last_poll": "2026-12-17T21:55:35.057801+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -133086,28 +133086,28 @@
   "usage_day": "2026-12-17",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 141,
+    "requests": 142,
     "tokens": 94438,
-    "rate_limited": 76
+    "rate_limited": 77
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 125,
+    "requests": 126,
     "tokens": 70396,
-    "rate_limited": 74
+    "rate_limited": 75
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 251,
+    "requests": 258,
     "tokens": 0,
-    "rate_limited": 251
+    "rate_limited": 258
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 260,
+    "requests": 267,
     "tokens": 85283,
-    "rate_limited": 234
+    "rate_limited": 241
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 435,
-    "tokens": 776170,
+    "requests": 445,
+    "tokens": 795050,
     "rate_limited": 0
    }
   },
@@ -133126,13 +133126,13 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1715
+    "tokens": 1735
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 944
+    "tokens": 922
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -133148,25 +133148,32 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1640
+    "tokens": 1618
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1973
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1092
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/glava-tatarstana-minnihanov-vstretilsya-s-novym-glavnym-trenerom-rubina-kuzminym-2487314/",
-    "at": "2026-12-17T15:13:15.154347+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Глава Татарстана Минниханов встретился с новым главным тренером «Рубина» Кузьминым",
-    "error": "AttributeError"
-   },
-   {
-    "id": "hally-obyasnil-chto-privelo-k-vyletu-team-spirit-iz-pgl-major-singapore-2026",
-    "at": "2026-12-17T15:21:19.130209+00:00",
-    "status": "editor_rejected",
-    "title": "Hally объяснил, что привело к вылету Team Spirit из PGL Major Singapore 2026",
-    "review_reason": "Неверно выбраны подтверждения чисел для абзацев: [\"3\"]",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/bodylevskiy-pokinul-post-direktora-po-kommunikaciyam-lokomotiva-2487309/",
     "at": "2026-12-17T15:24:01.905531+00:00",
@@ -133719,24 +133726,35 @@
     "status": "embeddings_unavailable",
     "title": "Слух: BETBOOM TEAM может провести замены в составе по CS2",
     "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/derevyanko-tyukavin-uedet-i-poprobuet-svoi-sily-v-evrope-emu-po-silam-igrat-v-topovom-chempionate-2487402/",
+    "at": "2026-12-17T19:03:01.582324+00:00",
+    "status": "editor_rejected",
+    "title": "Деревянко: «Тюкавин уедет и попробует свои силы в Европе. Ему по силам играть в топовом чемпионате»",
+    "review_reason": "В абзаце 3 утверждение о дате контракта неверно подтверждено. Дата контракта с «Динамо» не указана в источниках.",
+    "scores": null
+   },
+   {
+    "id": "slukh-betboom-team-mozhet-provesti-zameny-v-sostave-po-cs2",
+    "at": "2026-12-17T19:06:16.212895+00:00",
+    "status": "quality_threshold",
+    "title": "Слух: BETBOOM TEAM может провести замены в составе по CS2",
+    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
    }
   ],
   "deferred": {
-   "02210196d5eb0313f178": "2026-12-17T21:45:56.082250+03:00",
-   "96380ac385cf32bd00da": "2026-12-17T21:45:56.082250+03:00",
-   "2c789a749d7f2eddd848": "2026-12-17T21:45:56.082250+03:00",
-   "a24dc0599878dfdf9c82": "2026-12-17T21:45:56.082250+03:00",
-   "36e5241666edc580e992": "2026-12-17T21:45:56.082250+03:00",
-   "ee18a3fa7586c262bab3": "2026-12-17T21:53:08.109463+03:00",
-   "9da534051ccbb4e8c3b6": "2026-12-17T21:53:08.109463+03:00",
-   "338f1f365798550c2bc6": "2026-12-17T21:53:08.109463+03:00",
-   "a6ade4e8ee26eaabb124": "2026-12-17T21:53:08.109463+03:00",
    "76c94657dd6eebb0a1ed": "2026-12-17T22:04:03.869303+03:00",
    "08d13612a3c5b58d7590": "2026-12-17T22:04:03.869303+03:00",
-   "756534dcd9a1b4debcf6": "2026-12-17T21:54:03.869303+03:00",
    "6e99868015da611b2c14": "2026-12-17T22:04:03.869303+03:00",
    "30ee72cb01df0e117088": "2026-12-17T22:04:03.869303+03:00",
-   "4ca440b47ab981b207d4": "2026-12-17T21:54:03.869303+03:00"
+   "02210196d5eb0313f178": "2026-12-17T22:15:35.057801+03:00",
+   "4ca440b47ab981b207d4": "2026-12-17T22:15:35.057801+03:00",
+   "96380ac385cf32bd00da": "2026-12-17T22:15:35.057801+03:00",
+   "a8564c9ca21c2a72cccc": "2026-12-17T22:15:35.057801+03:00",
+   "cb4c903a93dfcb3e66ca": "2026-12-17T22:15:35.057801+03:00",
+   "2c789a749d7f2eddd848": "2026-12-17T22:15:35.057801+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
