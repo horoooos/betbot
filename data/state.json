@@ -520,9 +520,10 @@
   "https://www.sport-express.ru/cybersport/esports/news/kirill-5opka-baranov-stal-pobeditelem-v-nominacii-luchshiy-minecraft-strimer-premii-slay-pri-podderzhke-winline-2487006/",
   "ne-udivlyus-yesli-ti-2027-ne-budet-valve-ne-govorila-chto-on-budet-intervyu-s-ns",
   "sbornaya-indonezii-s-mikoto-i-whitemon-ustupila-sbornoi-severnoi-makedonii-na",
-  "https://www.sport-express.ru/football/rfpl/news/levnikov-i-tanashev-osnovnye-sudi-dlya-matchey-liderov-rpl-2487212/"
+  "https://www.sport-express.ru/football/rfpl/news/levnikov-i-tanashev-osnovnye-sudi-dlya-matchey-liderov-rpl-2487212/",
+  "https://www.sport-express.ru/football/rfpl/news/predstavitel-ikardi-dopustil-prodolzhenie-karery-eks-napadayuschego-intera-i-pszh-v-rossii-2487204/"
  ],
- "news_i": 4,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -3931,7 +3932,7 @@
   "quote_matches": 719
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-17T13:25:35.926847+03:00",
+  "last_poll": "2026-12-17T13:27:35.481817+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -132800,23 +132801,23 @@
   "usage_day": "2026-12-17",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 59,
+    "requests": 60,
     "tokens": 51167,
-    "rate_limited": 22
+    "rate_limited": 23
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 43,
+    "requests": 44,
     "tokens": 35673,
-    "rate_limited": 20
+    "rate_limited": 21
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 69,
+    "requests": 71,
     "tokens": 0,
-    "rate_limited": 69
+    "rate_limited": 71
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 74,
-    "tokens": 51308,
+    "requests": 77,
+    "tokens": 62774,
     "rate_limited": 58
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
@@ -132827,10 +132828,14 @@
   },
   "last_ai_events": [
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 200,
-    "tokens": 2483
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -132841,22 +132846,27 @@
     "provider": "OPENROUTER_KEY",
     "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 200,
-    "tokens": 3580
+    "tokens": 4020
    },
    {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": "unavailable",
-    "error": "ReadTimeout"
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 200,
+    "tokens": 3025
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 200,
+    "tokens": 4421
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/cybersport/esports/news/aleksey-dangerlyoha-shpak-stal-pobeditelem-v-nominacii-luchshiy-multigaming-strimer-premii-slay-pri-podderzhke-winline-2487009/",
-    "at": "2026-12-16T18:07:35.696678+00:00",
-    "status": "no_valid_draft",
-    "title": "Алексей «Dangerlyoha» Шпак стал победителем в номинации «Лучший multigaming-стример» премии SLAY при поддержке WINLINE"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-palmeyras-otkazal-cska-v-transfere-lopesa-na-fone-interesa-barselony-i-manchester-yunayted-2486986/",
     "at": "2026-12-16T18:10:47.925399+00:00",
@@ -133423,6 +133433,13 @@
     "at": "2026-12-17T10:23:29.629720+00:00",
     "status": "copyeditor_unavailable",
     "title": "VooDooSh о патче и новом герое в Dota 2: «На мой взгляд, это прорыв»"
+   },
+   {
+    "id": "voodoosh-o-patche-i-novom-geroye-v-dota-2-na-moi-vzglyad-yeto-proryv",
+    "at": "2026-12-17T10:31:40.688717+00:00",
+    "status": "embeddings_unavailable",
+    "title": "VooDooSh о патче и новом герое в Dota 2: «На мой взгляд, это прорыв»",
+    "error": "AttributeError"
    }
   ],
   "deferred": {
@@ -133437,7 +133454,11 @@
    "290e38f28ccbb52a8bd4": "2026-12-17T13:43:35.678010+03:00",
    "a9be799174b691e2c1fb": "2026-12-17T13:43:35.678010+03:00",
    "ce055c9a1de1e04d9d55": "2026-12-17T13:45:35.926847+03:00",
-   "860769d4214c5bbc48b3": "2026-12-17T13:45:35.926847+03:00"
+   "860769d4214c5bbc48b3": "2026-12-17T13:45:35.926847+03:00",
+   "eee3c235da03027f3658": "2026-12-17T13:47:35.481817+03:00",
+   "f55e4cfd8c5b3049cb6c": "2026-12-17T13:47:35.481817+03:00",
+   "e3f49cbb062a9ea980e1": "2026-12-17T13:37:35.481817+03:00",
+   "9fa83355df5287f9be1b": "2026-12-17T13:47:35.481817+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
