@@ -528,7 +528,7 @@
   "https://www.sport-express.ru/football/rfpl/news/shvarc-priznan-luchshim-trenerom-rpl-po-itogam-noyabrya-i-dekabrya-2487197/",
   "https://www.sport-express.ru/obshchestvo/news/finskiy-politik-mema-obvinil-es-v-politizacii-sporta-iz-za-sankciy-protiv-rossiyan-2487284/"
  ],
- "news_i": 4,
+ "news_i": 2,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1740,7 +1740,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-17T18:16:37.984102+03:00",
+ "news_next": "2026-12-17T18:19:13.459617+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3937,7 +3937,7 @@
   "quote_matches": 720
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-17T18:14:37.984102+03:00",
+  "last_poll": "2026-12-17T18:17:13.459617+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -132942,41 +132942,37 @@
   "usage_day": "2026-12-17",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 96,
+    "requests": 97,
     "tokens": 74530,
-    "rate_limited": 43
+    "rate_limited": 44
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 80,
+    "requests": 81,
     "tokens": 57473,
-    "rate_limited": 41
+    "rate_limited": 42
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 127,
+    "requests": 133,
     "tokens": 0,
-    "rate_limited": 127
+    "rate_limited": 133
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 136,
+    "requests": 142,
     "tokens": 85283,
-    "rate_limited": 110
+    "rate_limited": 116
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 184,
-    "tokens": 327033,
+    "requests": 198,
+    "tokens": 353606,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 429
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 429
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1759
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -132992,43 +132988,16 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1987
+    "tokens": 892
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 955
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1980
+    "tokens": 1752
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/foreign/news/pszh-mamelodi-sandaunz-schet-i-rezultat-finala-mezhkontinentalnogo-kubka-fifa-16-dekabrya-2026-2487016/",
-    "at": "2026-12-16T21:09:38.196884+00:00",
-    "status": "copyeditor_unavailable",
-    "title": "«ПСЖ» победил «Мамелоди Сандаунз» и выиграл Межконтинентальный кубок ФИФА"
-   },
-   {
-    "id": "https://www.sport-express.ru/basketball/vtb-league/news/mba-uralmash-schet-i-rezultat-matcha-edinoy-ligi-vtb-16-dekabrya-2026-2487035/",
-    "at": "2026-12-16T21:13:34.279957+00:00",
-    "status": "quality_threshold",
-    "title": "«Уралмаш» победил МБА в матче Единой лиги ВТБ",
-    "review_reason": "Исправь замечания: complete_sentences. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
-    "scores": null
-   },
-   {
-    "id": "ramzes666-o-porazhenii-v-nominatsii-luchshii-dota-strimer-na-slay-2026-pobrili",
-    "at": "2026-12-16T21:23:02.108896+00:00",
-    "status": "embeddings_unavailable",
-    "title": "RAMZES666 о поражении в номинации «лучший Dota-стример» на SLAY 2026: «Побрили, как всегда. Главный лох года, походу»",
-    "error": "AttributeError"
-   },
    {
     "id": "chopper-shadowkek-i-strogo-poboryut-sya-za-zvaniye-luchshego-strimera-cs2-na",
     "at": "2026-12-16T21:27:59.831120+00:00",
@@ -133572,6 +133541,29 @@
     "status": "embeddings_unavailable",
     "title": "Глава Татарстана Минниханов встретился с новым главным тренером «Рубина» Кузьминым",
     "error": "AttributeError"
+   },
+   {
+    "id": "hally-obyasnil-chto-privelo-k-vyletu-team-spirit-iz-pgl-major-singapore-2026",
+    "at": "2026-12-17T15:21:19.130209+00:00",
+    "status": "editor_rejected",
+    "title": "Hally объяснил, что привело к вылету Team Spirit из PGL Major Singapore 2026",
+    "review_reason": "Неверно выбраны подтверждения чисел для абзацев: [\"3\"]",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/bodylevskiy-pokinul-post-direktora-po-kommunikaciyam-lokomotiva-2487309/",
+    "at": "2026-12-17T15:24:01.905531+00:00",
+    "status": "quality_threshold",
+    "title": "Бодылевский покинул пост директора по коммуникациям «Локомотива»",
+    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
+   },
+   {
+    "id": "v-dota-2-ispravili-bagi-s-bex-bogg-i-ringmaster",
+    "at": "2026-12-17T15:25:21.942279+00:00",
+    "status": "embeddings_unavailable",
+    "title": "В Dota 2 исправили баги с Bex & Bogg и Ringmaster",
+    "error": "AttributeError"
    }
   ],
   "deferred": {
@@ -133587,7 +133579,11 @@
    "36e5241666edc580e992": "2026-12-17T18:34:37.984102+03:00",
    "08d13612a3c5b58d7590": "2026-12-17T18:34:37.984102+03:00",
    "4e99ad71adf58b9e105c": "2026-12-17T18:34:37.984102+03:00",
-   "610ab7fda170dbe8d0bc": "2026-12-17T18:34:37.984102+03:00"
+   "610ab7fda170dbe8d0bc": "2026-12-17T18:34:37.984102+03:00",
+   "9da534051ccbb4e8c3b6": "2026-12-17T18:37:13.459617+03:00",
+   "e9922a72a8460fdaaa20": "2026-12-17T18:37:13.459617+03:00",
+   "2d34385ed584e4d00f32": "2026-12-17T18:37:13.459617+03:00",
+   "9fe0b5fec25028f37e88": "2026-12-17T18:27:13.459617+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
