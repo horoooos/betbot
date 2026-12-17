@@ -4,7 +4,7 @@
   "OU25": 0.0
  },
  "learned": "2026-12-17",
- "schedule_day": "2026-12-16",
+ "schedule_day": "2026-12-17",
  "content_slot": "2026-12-16-23",
  "news_seen": [
   "kane-o-formate-meidzhorov-imeyem-iskusstvenno-rastyanutyi-turnir-pervyye-dve",
@@ -519,7 +519,7 @@
   "https://www.sport-express.ru/cybersport/esports/news/stali-izvestny-pobediteli-vo-vseh-nominaciyah-premii-slay-pri-podderzhke-winline-2487044/",
   "https://www.sport-express.ru/cybersport/esports/news/kirill-5opka-baranov-stal-pobeditelem-v-nominacii-luchshiy-minecraft-strimer-premii-slay-pri-podderzhke-winline-2487006/"
  ],
- "news_i": 3,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1583,15 +1583,16 @@
  "value_day": "2026-12-16",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-16",
- "site_stamp": "1895|12747|2026-12-17 07|6|2a0efb3365260b6b",
+ "site_stamp": "1895|12753|2026-12-17 08|6|2a0efb3365260b6b",
  "battle": {
   "bot": 1,
   "crowd": 1
  },
  "top_picks": {
-  "day": "2026-12-16",
+  "day": "2026-12-17",
   "keys": [
-   "NBA|401910118"
+   "NBA|401910132",
+   "NBA|401910130"
   ]
  },
  "value_check": "2026-12-17-2",
@@ -1730,7 +1731,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-17T01:58:38.384969+03:00",
+ "news_next": "2026-12-17T08:03:09.663062+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -1768,7 +1769,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 12747,
+ "dz_last": 12753,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -2109,7 +2110,7 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 12747,
+ "vk_story_last": 12753,
  "vk_story_err": null,
  "push_weekly": "2026-49",
  "vk_story_at": 1797382300.6189673,
@@ -3926,7 +3927,7 @@
   "quote_matches": 717
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-17T07:59:09.386109+03:00",
+  "last_poll": "2026-12-17T08:01:09.663062+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -132746,13 +132747,13 @@
   "usage_day": "2026-12-17",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 26,
-    "tokens": 11479,
+    "requests": 28,
+    "tokens": 14027,
     "rate_limited": 19
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 26,
-    "tokens": 6979,
+    "requests": 27,
+    "tokens": 8854,
     "rate_limited": 19
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -132774,95 +132775,24 @@
   "last_ai_events": [
    {
     "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1624
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 924
+   },
+   {
+    "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2075
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1107
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2046
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2100
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2448
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1344
+    "tokens": 1875
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/vendel-i-dzhon-dzhon-vozglavili-spisok-samyh-podeshevevshih-igrokov-rpl-po-versii-transfermarkt-2486949/",
-    "at": "2026-12-16T16:50:06.184696+00:00",
-    "status": "editor_rejected",
-    "title": "Вендел и Джон Джон возглавили список самых подешевевших игроков РПЛ по версии Transfermarkt",
-    "review_reason": "В абзаце 2 числа 10 не подтверждены",
-    "scores": null
-   },
    {
     "id": "roblox-stala-kibersportivnoi-distsiplinoi-i-voshla-v-programmu-esports-nations",
     "at": "2026-12-16T16:53:59.003202+00:00",
@@ -133436,33 +133366,22 @@
     "title": "RAMZES666 о поражении в номинации «лучший Dota-стример» на SLAY 2026: «Побрили, как всегда. Главный лох года, походу»",
     "review_reason": "Неверно выбраны подтверждения чисел для абзацев: [\"1\", \"2\"]",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/france/news/luis-enrike-igrat-v-finale-kogda-ty-yavnyy-favorit-neprosto-2487127/",
+    "at": "2026-12-17T05:02:58.641401+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Луис Энрике: «Играть в финале, когда ты явный фаворит, непросто»",
+    "error": "AttributeError"
    }
   ],
   "deferred": {
-   "45b7246fc79b98ab2146": "2026-12-17T02:04:37.541329+03:00",
-   "a0ced009586a1f316a95": "2026-12-17T02:04:37.541329+03:00",
-   "c8be2c47b678c4e053b3": "2026-12-17T02:04:37.541329+03:00",
-   "5368cde9cd4f389d9fb4": "2026-12-17T02:04:37.541329+03:00",
-   "f1603e0ed66960d1915f": "2026-12-17T02:04:37.541329+03:00",
-   "379f4a7b191d1d671b4e": "2026-12-17T02:04:37.541329+03:00",
-   "410191a5f828ee8cae99": "2026-12-17T02:08:26.326945+03:00",
-   "6c55996285e1df44edec": "2026-12-17T02:08:26.326945+03:00",
-   "b120e1e8622a3475fa89": "2026-12-17T02:08:26.326945+03:00",
-   "d01d5750caa55ffab0ce": "2026-12-17T02:08:26.326945+03:00",
-   "8d59a17b81429490a118": "2026-12-17T02:08:26.326945+03:00",
-   "1cde824e013c83c0102b": "2026-12-17T02:08:26.326945+03:00",
-   "50c816384f471f51beb7": "2026-12-17T02:14:38.216907+03:00",
-   "edcfea706ef54fe221b0": "2026-12-17T02:04:38.216907+03:00",
-   "8fdd0bc601cbd515d77b": "2026-12-17T02:14:38.216907+03:00",
-   "7acb4cf6333b3d85eb94": "2026-12-17T02:14:38.216907+03:00",
-   "0d507761f4e20203c7c3": "2026-12-17T02:14:38.216907+03:00",
-   "7e9831e62b4c9a0ea28d": "2026-12-17T02:14:38.216907+03:00",
-   "9caeebb9fa73a9cfa887": "2026-12-17T02:16:38.384969+03:00",
-   "bace842688b3d8845b40": "2026-12-17T02:16:38.384969+03:00",
-   "e384c7f6a77e545424a7": "2026-12-17T02:16:38.384969+03:00",
-   "cfc42391738ecf24c661": "2026-12-17T02:16:38.384969+03:00",
-   "da20ef98923869d09aa2": "2026-12-17T02:16:38.384969+03:00",
-   "09891248b1b2d2b6dfbe": "2026-12-17T02:16:38.384969+03:00"
+   "e8b8a336c839eac25c71": "2026-12-17T08:21:09.663062+03:00",
+   "46b14aad15bfaca0da1c": "2026-12-17T08:11:09.663062+03:00",
+   "f55e4cfd8c5b3049cb6c": "2026-12-17T08:21:09.663062+03:00",
+   "b9f45617eda71da440c9": "2026-12-17T08:21:09.663062+03:00",
+   "fceb03b164ca6ef1fa41": "2026-12-17T08:21:09.663062+03:00",
+   "3e5b9f9e42dd535a0399": "2026-12-17T08:21:09.663062+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
