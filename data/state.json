@@ -529,7 +529,7 @@
   "https://www.sport-express.ru/obshchestvo/news/finskiy-politik-mema-obvinil-es-v-politizacii-sporta-iz-za-sankciy-protiv-rossiyan-2487284/",
   "v-dota-2-ispravili-bagi-s-bex-bogg-i-ringmaster"
  ],
- "news_i": 3,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1591,7 +1591,7 @@
  "value_day": "2026-12-17",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-17",
- "site_stamp": "1900|12784|2026-12-17 20|6|09d7a7c9725b9a18",
+ "site_stamp": "1900|12785|2026-12-17 21|6|09d7a7c9725b9a18",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1603,7 +1603,7 @@
    "NBA|401910130"
   ]
  },
- "value_check": "2026-12-17-6",
+ "value_check": "2026-12-17-7",
  "express_risk": {
   "msg": 12783,
   "legs": [
@@ -1731,7 +1731,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-17T21:01:24.662258+03:00",
+ "news_next": "2026-12-17T21:06:33.587292+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -1770,7 +1770,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 12784,
+ "dz_last": 12785,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -2111,7 +2111,7 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 12784,
+ "vk_story_last": 12785,
  "vk_story_err": null,
  "push_weekly": "2026-49",
  "vk_story_at": 1797382300.6189673,
@@ -3928,7 +3928,7 @@
   "quote_matches": 721
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-17T20:59:24.662258+03:00",
+  "last_poll": "2026-12-17T21:04:33.587292+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -4805,7 +4805,7 @@
    "401910132": "pre",
    "401900848": "post",
    "401900850": "post",
-   "401938068": "pre",
+   "401938068": "in",
    "401938073": "pre",
    "401881214": "pre",
    "401915731": "pre",
@@ -69335,7 +69335,7 @@
     "profit_pct": -0.5
    },
    "football|KSA|401900850": {
-    "status": "open",
+    "status": "settled",
     "id": "401900850",
     "sport": "football",
     "div": "KSA",
@@ -69402,7 +69402,10 @@
        "price_kind": "author_recorded"
       }
      ]
-    }
+    },
+    "settled_at": "2026-12-17T18:04:33.587292+00:00",
+    "hit": true,
+    "profit_pct": 0.6
    },
    "football|CDR|401938068": {
     "status": "open",
@@ -133083,41 +133086,53 @@
   "usage_day": "2026-12-17",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 133,
-    "tokens": 88710,
-    "rate_limited": 71
+    "requests": 135,
+    "tokens": 90758,
+    "rate_limited": 72
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 117,
-    "tokens": 67266,
-    "rate_limited": 69
+    "requests": 119,
+    "tokens": 68283,
+    "rate_limited": 70
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 223,
+    "requests": 230,
     "tokens": 0,
-    "rate_limited": 223
+    "rate_limited": 230
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 232,
+    "requests": 239,
     "tokens": 85283,
-    "rate_limited": 206
+    "rate_limited": 213
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 394,
-    "tokens": 698368,
+    "requests": 402,
+    "tokens": 717087,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
     "status": 429
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2207
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1008
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -133133,52 +133148,10 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2363
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1446
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2194
+    "tokens": 2458
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/england/news/ngumoa-iz-liverpulya-stal-samym-podorozhavshim-futbolistom-apl-po-versii-transfermarkt-2487313/",
-    "at": "2026-12-17T14:30:30.029244+00:00",
-    "status": "editor_rejected",
-    "title": "Нгумоа из «Ливерпуля» стал самым подорожавшим футболистом АПЛ по версии Transfermarkt",
-    "review_reason": "В абзаце 2 числа 25, 21, 20 не подтверждены.",
-    "scores": null
-   },
-   {
-    "id": "v-dota-2-ispravili-bagi-s-bex-bogg-i-ringmaster",
-    "at": "2026-12-17T14:31:17.302881+00:00",
-    "status": "no_valid_draft",
-    "title": "В Dota 2 исправили баги с Bex & Bogg и Ringmaster"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/bodylevskiy-pokinul-post-direktora-po-kommunikaciyam-lokomotiva-2487309/",
-    "at": "2026-12-17T14:32:25.207341+00:00",
-    "status": "no_valid_draft",
-    "title": "Бодылевский покинул пост директора по коммуникациям «Локомотива»"
-   },
    {
     "id": "v-dota-2-ispravili-bagi-s-bex-bogg-i-ringmaster",
     "at": "2026-12-17T14:34:14.540072+00:00",
@@ -133723,6 +133696,28 @@
     "title": "Выигрыш более ₽15 млн и makazze в топе популярности — BETBOOM подвела итоги PGL Major Singapore 2026",
     "review_reason": "Материал слишком сухой: нужны минимум 3 разных содержательных абзаца и 550 знаков. Используй детали и контекст исходников без выдумок и повторов.",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/kislyak-o-samoy-yarkoy-motivacii-ot-trenera-nuzhno-snyat-svoi-kostyumy-i-ne-postesnyatsya-zapachkat-ruki-2487372/",
+    "at": "2026-12-17T18:07:02.384385+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Кисляк — о самой яркой мотивации от тренера: «Нужно снять свои костюмы и не постесняться запачкать руки»",
+    "error": "AttributeError"
+   },
+   {
+    "id": "hally-obyasnil-chto-privelo-k-vyletu-team-spirit-iz-pgl-major-singapore-2026",
+    "at": "2026-12-17T18:12:09.312809+00:00",
+    "status": "quality_threshold",
+    "title": "Hally объяснил, что привело к вылету Team Spirit из PGL Major Singapore 2026",
+    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/kislyak-o-batrakove-prosto-gordost-za-nego-kak-i-u-vsey-strany-2487369/",
+    "at": "2026-12-17T18:14:48.319707+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Кисляк — о Батракове: «Просто гордость за него, как и у всей страны»",
+    "error": "AttributeError"
    }
   ],
   "deferred": {
@@ -133734,7 +133729,12 @@
    "2c789a749d7f2eddd848": "2026-12-17T21:19:24.662258+03:00",
    "a24dc0599878dfdf9c82": "2026-12-17T21:19:24.662258+03:00",
    "36e5241666edc580e992": "2026-12-17T21:19:24.662258+03:00",
-   "08d13612a3c5b58d7590": "2026-12-17T21:19:24.662258+03:00"
+   "08d13612a3c5b58d7590": "2026-12-17T21:19:24.662258+03:00",
+   "4ebe63a242bba4979d64": "2026-12-17T21:14:33.587292+03:00",
+   "ee18a3fa7586c262bab3": "2026-12-17T21:24:33.587292+03:00",
+   "9da534051ccbb4e8c3b6": "2026-12-17T21:24:33.587292+03:00",
+   "e9922a72a8460fdaaa20": "2026-12-17T21:24:33.587292+03:00",
+   "5cc51fc217a5b6ccf43a": "2026-12-17T21:14:33.587292+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
