@@ -520,7 +520,7 @@
   "https://www.sport-express.ru/cybersport/esports/news/kirill-5opka-baranov-stal-pobeditelem-v-nominacii-luchshiy-minecraft-strimer-premii-slay-pri-podderzhke-winline-2487006/",
   "ne-udivlyus-yesli-ti-2027-ne-budet-valve-ne-govorila-chto-on-budet-intervyu-s-ns"
  ],
- "news_i": 3,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1732,7 +1732,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-17T11:53:34.366016+03:00",
+ "news_next": "2026-12-17T11:57:34.475166+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3739,29 +3739,29 @@
   "external_sources": {
    "providers": {
     "legalbet": {
-     "at": "2026-12-17T08:25:10.078398+00:00",
+     "at": "2026-12-17T08:55:34.475166+00:00",
      "status": "ok",
      "discovered": 2,
      "pages": 2,
      "opinions": 2,
      "mapped": 0,
-     "articles_available": 9,
+     "articles_available": 8,
      "next_offset": 2,
      "contexts": 2
     },
     "livesport": {
-     "at": "2026-12-17T08:25:10.078398+00:00",
+     "at": "2026-12-17T08:55:34.475166+00:00",
      "status": "ok",
      "discovered": 14,
      "pages": 6,
-     "opinions": 0,
-     "mapped": 0,
+     "opinions": 2,
+     "mapped": 1,
      "articles_available": 36,
-     "next_offset": 18,
+     "next_offset": 10,
      "contexts": 6
     },
     "metaratings": {
-     "at": "2026-12-17T08:25:10.078398+00:00",
+     "at": "2026-12-17T08:55:34.475166+00:00",
      "status": "ok",
      "discovered": 5,
      "pages": 5,
@@ -3772,18 +3772,18 @@
      "contexts": 5
     },
     "rb": {
-     "at": "2026-12-17T08:25:10.078398+00:00",
+     "at": "2026-12-17T08:55:34.475166+00:00",
      "status": "ok",
      "discovered": 1,
      "pages": 1,
      "opinions": 0,
      "mapped": 0,
-     "articles_available": 4,
+     "articles_available": 3,
      "next_offset": 1,
      "contexts": 1
     },
     "vseprosport": {
-     "at": "2026-12-17T08:25:10.078398+00:00",
+     "at": "2026-12-17T08:55:34.475166+00:00",
      "status": "ok",
      "discovered": 5,
      "pages": 3,
@@ -3928,7 +3928,7 @@
   "quote_matches": 719
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-17T11:53:34.261689+03:00",
+  "last_poll": "2026-12-17T11:55:34.475166+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -132753,13 +132753,13 @@
   "usage_day": "2026-12-17",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 52,
-    "tokens": 44264,
+    "requests": 54,
+    "tokens": 47021,
     "rate_limited": 20
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 39,
-    "tokens": 30479,
+    "requests": 40,
+    "tokens": 32592,
     "rate_limited": 19
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -132783,30 +132783,22 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1650
+    "tokens": 1703
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 901
+    "tokens": 1054
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1756
+    "tokens": 2113
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/cybersport/esports/news/ivan-strogo-shurpatov-stal-pobeditelem-v-nominacii-luchshiy-cs-strimer-premii-slay-pri-podderzhke-winline-2487001/",
-    "at": "2026-12-16T17:46:43.228281+00:00",
-    "status": "quality_threshold",
-    "title": "Иван «StRoGo» Шурпатов стал победителем в номинации «Лучший CS-стример» премии SLAY при поддержке WINLINE",
-    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/hockey/khl/news/napadayuschiy-moskovskogo-dinamo-nik-merkli-vyveden-iz-spiska-travmirovannyh-2486952/",
     "at": "2026-12-16T17:50:21.036829+00:00",
@@ -133376,6 +133368,13 @@
     "status": "embeddings_unavailable",
     "title": "Бушманов: «Максименко — отличный вратарь, своих воспитанников нужно сохранять в команде»",
     "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/shvarc-priznan-luchshim-trenerom-rpl-po-itogam-noyabrya-i-dekabrya-2487197/",
+    "at": "2026-12-17T08:56:39.484452+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Шварц признан лучшим тренером РПЛ по итогам ноября и декабря",
+    "error": "AttributeError"
    }
   ],
   "deferred": {
@@ -133394,7 +133393,13 @@
    "a92eeac180b65269fc7e": "2026-12-17T12:11:34.366016+03:00",
    "a2a5d521c3d1fd86bba1": "2026-12-17T12:11:34.366016+03:00",
    "a9be799174b691e2c1fb": "2026-12-17T12:11:34.366016+03:00",
-   "51eab220ad927f386526": "2026-12-17T12:11:34.366016+03:00"
+   "51eab220ad927f386526": "2026-12-17T12:11:34.366016+03:00",
+   "539a2aa0b8416de8009e": "2026-12-17T12:05:34.475166+03:00",
+   "b9f45617eda71da440c9": "2026-12-17T12:15:34.475166+03:00",
+   "c372d376296bbdc61d63": "2026-12-17T12:15:34.475166+03:00",
+   "6d8d41735c660e69eab0": "2026-12-17T12:15:34.475166+03:00",
+   "14e35474df5bdecd0dc4": "2026-12-17T12:15:34.475166+03:00",
+   "20e9bfe494d473ba5065": "2026-12-17T12:15:34.475166+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
