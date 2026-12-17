@@ -529,7 +529,7 @@
   "https://www.sport-express.ru/obshchestvo/news/finskiy-politik-mema-obvinil-es-v-politizacii-sporta-iz-za-sankciy-protiv-rossiyan-2487284/",
   "v-dota-2-ispravili-bagi-s-bex-bogg-i-ringmaster"
  ],
- "news_i": 3,
+ "news_i": 6,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1741,7 +1741,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-18T01:51:48.129205+03:00",
+ "news_next": "2026-12-18T01:55:47.517641+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3938,7 +3938,7 @@
   "quote_matches": 729
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-18T01:49:48.129205+03:00",
+  "last_poll": "2026-12-18T01:53:47.517641+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -133203,33 +133203,55 @@
   "usage_day": "2026-12-18",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 18,
-    "tokens": 7831,
-    "rate_limited": 13
+    "requests": 20,
+    "tokens": 9400,
+    "rate_limited": 14
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 18,
-    "tokens": 4930,
-    "rate_limited": 13
+    "requests": 20,
+    "tokens": 5936,
+    "rate_limited": 14
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 56,
+    "requests": 57,
     "tokens": 0,
-    "rate_limited": 56
+    "rate_limited": 57
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 56,
+    "requests": 57,
     "tokens": 0,
-    "rate_limited": 56
+    "rate_limited": 57
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 86,
-    "tokens": 162618,
+    "requests": 87,
+    "tokens": 164449,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1569
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1006
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
     "provider": "OPENROUTER_KEY",
     "model": "google/gemma-4-31b-it:free",
     "status": 429
@@ -133243,40 +133265,10 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2534
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1210
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2686
+    "tokens": 1831
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/kislyak-o-batrakove-prosto-gordost-za-nego-kak-i-u-vsey-strany-2487369/",
-    "at": "2026-12-17T17:24:32.990360+00:00",
-    "status": "quality_threshold",
-    "title": "Кисляк — о Батракове: «Просто гордость за него, как и у всей страны»",
-    "review_reason": "Исправь замечания: quotes_exact. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/kislyak-o-situacii-v-manchester-yunayted-etomu-klubu-uzhe-nikakoy-trener-ne-pomozhet-2487368/",
     "at": "2026-12-17T17:26:02.596930+00:00",
@@ -133850,21 +133842,16 @@
     "status": "embeddings_unavailable",
     "title": "Сооснователь Paragon: «Одно из моих любимых решений — введение дополнительной задержки для комьюнити-кастеров Dota 2»",
     "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-cska-nachal-peregovory-po-forvardu-flamengo-pedro-posle-sryva-transfera-viverosa-2487477/",
+    "at": "2026-12-17T22:55:34.242486+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Источник: ЦСКА начал переговоры по форварду «Фламенго» Педро после срыва трансфера Вивероса",
+    "error": "AttributeError"
    }
   ],
   "deferred": {
-   "f12dbb50fd2f4f67cbcc": "2026-12-18T01:50:31.327318+03:00",
-   "06504eeb9731872b3c99": "2026-12-18T01:50:31.327318+03:00",
-   "6e99868015da611b2c14": "2026-12-18T01:50:31.327318+03:00",
-   "30ee72cb01df0e117088": "2026-12-18T01:50:31.327318+03:00",
-   "720bdb16c87a8a3399c1": "2026-12-18T01:50:31.327318+03:00",
-   "4ca440b47ab981b207d4": "2026-12-18T01:52:31.589932+03:00",
-   "d7732ed2ecbc095d8ce1": "2026-12-18T01:52:31.589932+03:00",
-   "84821e1ae011f51be224": "2026-12-18T01:52:31.589932+03:00",
-   "7d9226f1765604e6e403": "2026-12-18T01:52:31.589932+03:00",
-   "f5867d2eeb25b44d3e7e": "2026-12-18T01:52:31.589932+03:00",
-   "f8e854fa9d1abb8db2bb": "2026-12-18T01:51:16.146209+03:00",
-   "76c94657dd6eebb0a1ed": "2026-12-18T01:51:16.146209+03:00",
    "50af6cd2a1fa0324a149": "2026-12-18T02:01:16.146209+03:00",
    "e830a2f58f390bb35264": "2026-12-18T02:01:16.146209+03:00",
    "516e1ed01c89e53590f2": "2026-12-18T02:01:16.146209+03:00",
@@ -133874,7 +133861,13 @@
    "6d3466ca042cef0bf109": "2026-12-18T02:09:48.129205+03:00",
    "2f31529a3d7af529ea03": "2026-12-18T02:09:48.129205+03:00",
    "c7235728f06a3650cdbc": "2026-12-18T02:09:48.129205+03:00",
-   "272ced5695773e94aeb4": "2026-12-18T02:09:48.129205+03:00"
+   "272ced5695773e94aeb4": "2026-12-18T02:09:48.129205+03:00",
+   "f12dbb50fd2f4f67cbcc": "2026-12-18T02:13:47.517641+03:00",
+   "f8e854fa9d1abb8db2bb": "2026-12-18T02:03:47.517641+03:00",
+   "06504eeb9731872b3c99": "2026-12-18T02:13:47.517641+03:00",
+   "6e99868015da611b2c14": "2026-12-18T02:13:47.517641+03:00",
+   "30ee72cb01df0e117088": "2026-12-18T02:13:47.517641+03:00",
+   "720bdb16c87a8a3399c1": "2026-12-18T02:13:47.517641+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
