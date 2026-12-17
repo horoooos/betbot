@@ -1583,7 +1583,7 @@
  "value_day": "2026-12-16",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-16",
- "site_stamp": "1891|12734|2026-12-17 05|6|760a33f319f115ab",
+ "site_stamp": "1891|12736|2026-12-17 05|6|8c69d72c06600d11",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1762,7 +1762,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 12734,
+ "dz_last": 12736,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -2103,7 +2103,7 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 12734,
+ "vk_story_last": 12736,
  "vk_story_err": null,
  "push_weekly": "2026-49",
  "vk_story_at": 1797382300.6189673,
@@ -3920,7 +3920,7 @@
   "quote_matches": 714
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-17T05:18:37.398821+03:00",
+  "last_poll": "2026-12-17T05:23:12.857734+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -12368,19 +12368,20 @@
    "estimated": false
   },
   "hockey|NHL|401892945": {
-   "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-17T02:11:14.649358+00:00",
+   "reason": "published",
+   "checked_at": "2026-12-17T02:24:02.602933+00:00",
    "kickoff": "2026-12-17T06:00:00+03:00",
    "sport": "hockey",
    "id": "401892945",
    "home": "Вегас",
    "away": "Сан-Хосе",
-   "priced_markets": 4,
-   "market": "ТМ 7.5",
-   "probability": 0.5982,
-   "odds": 1.55,
-   "edge": -0.07279,
-   "estimated": true
+   "market": "П1 (с ОТ и буллитами)",
+   "strategy": "external_trial",
+   "source_count": 7,
+   "probability": 0.6854,
+   "odds": 1.4,
+   "edge": -0.04044,
+   "estimated": false
   }
  },
  "source_trial": {
@@ -69109,6 +69110,94 @@
        "published_at": "2026-12-16T22:25:00+00:00",
        "observed_at": "2026-12-16T22:32:05.461822+00:00",
        "odds": 1.44,
+       "price_kind": "author_recorded"
+      }
+     ]
+    }
+   },
+   "hockey|NHL|401892945": {
+    "status": "open",
+    "id": "401892945",
+    "sport": "hockey",
+    "div": "NHL",
+    "kickoff": "2026-12-17T06:00:00+03:00",
+    "published_at": "2026-12-17T02:23:58.868311+00:00",
+    "msg_id": 12735,
+    "tip": {
+     "key": "HK_ML_H",
+     "label": "П1 (с ОТ и буллитами)",
+     "p": 0.6854,
+     "odds": 1.4,
+     "est": false,
+     "stake": 0.5,
+     "strategy": "external_trial",
+     "selection_mode": "external_fallback",
+     "trial_expires_at": null,
+     "probability_origin": "baseline_model",
+     "model_edge": -0.04045,
+     "source_count": 7,
+     "source_refs": [
+      {
+       "author": "/predictors/artem-278",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/17-12-2026-vegas-golden-knights-san-jose-sharks-1",
+       "published_at": "2026-12-16T05:01:00+00:00",
+       "observed_at": "2026-12-16T05:02:57.125301+00:00",
+       "odds": 1.44,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/valentin-boldyrev-2",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/17-12-2026-vegas-golden-knights-san-jose-sharks-1",
+       "published_at": "2026-12-16T07:40:00+00:00",
+       "observed_at": "2026-12-16T07:49:28.687563+00:00",
+       "odds": 1.44,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/vijyvse",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/17-12-2026-vegas-golden-knights-san-jose-sharks-1",
+       "published_at": "2026-12-16T15:38:00+00:00",
+       "observed_at": "2026-12-16T16:02:43.491368+00:00",
+       "odds": 1.42,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/ivan-brovkin-2",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/17-12-2026-vegas-golden-knights-san-jose-sharks-1",
+       "published_at": "2026-12-16T19:32:00+00:00",
+       "observed_at": "2026-12-16T20:49:43.691628+00:00",
+       "odds": 1.42,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/donald-duck-2",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/17-12-2026-vegas-golden-knights-san-jose-sharks-1",
+       "published_at": "2026-12-16T21:10:00+00:00",
+       "observed_at": "2026-12-16T21:17:03.070698+00:00",
+       "odds": 1.43,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/alex-bet-9",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/17-12-2026-vegas-golden-knights-san-jose-sharks-1",
+       "published_at": "2026-12-16T21:12:00+00:00",
+       "observed_at": "2026-12-16T21:17:03.070698+00:00",
+       "odds": 1.43,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksandr-borodach-2",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/17-12-2026-vegas-golden-knights-san-jose-sharks-1",
+       "published_at": "2026-12-17T00:00:00+00:00",
+       "observed_at": "2026-12-17T00:18:38.249311+00:00",
+       "odds": 1.42,
        "price_kind": "author_recorded"
       }
      ]
