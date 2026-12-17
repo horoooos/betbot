@@ -528,7 +528,7 @@
   "https://www.sport-express.ru/football/rfpl/news/shvarc-priznan-luchshim-trenerom-rpl-po-itogam-noyabrya-i-dekabrya-2487197/",
   "https://www.sport-express.ru/obshchestvo/news/finskiy-politik-mema-obvinil-es-v-politizacii-sporta-iz-za-sankciy-protiv-rossiyan-2487284/"
  ],
- "news_i": 3,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1740,7 +1740,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-17T19:02:33.850021+03:00",
+ "news_next": "2026-12-17T19:07:23.632333+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3937,7 +3937,7 @@
   "quote_matches": 720
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-17T19:00:33.850021+03:00",
+  "last_poll": "2026-12-17T19:05:23.632333+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -4813,7 +4813,7 @@
    "401910131": "pre",
    "401910132": "pre",
    "401900848": "in",
-   "401900850": "pre",
+   "401900850": "in",
    "401938068": "pre",
    "401938073": "pre",
    "401881214": "pre",
@@ -132942,28 +132942,28 @@
   "usage_day": "2026-12-17",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 108,
+    "requests": 109,
     "tokens": 79241,
-    "rate_limited": 52
+    "rate_limited": 53
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 92,
+    "requests": 93,
     "tokens": 60554,
-    "rate_limited": 50
+    "rate_limited": 51
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 154,
+    "requests": 160,
     "tokens": 0,
-    "rate_limited": 154
+    "rate_limited": 160
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 163,
+    "requests": 169,
     "tokens": 85283,
-    "rate_limited": 137
+    "rate_limited": 143
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 238,
-    "tokens": 426137,
+    "requests": 252,
+    "tokens": 453459,
     "rate_limited": 0
    }
   },
@@ -132982,33 +132982,38 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1771
+    "tokens": 2066
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1418
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1988
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2422
    }
   ],
   "checks": [
-   {
-    "id": "chopper-shadowkek-i-strogo-poboryut-sya-za-zvaniye-luchshego-strimera-cs2-na",
-    "at": "2026-12-16T22:48:15.893101+00:00",
-    "status": "quality_threshold",
-    "title": "Chopper, shadowkek и StRoGo поборются за звание лучшего стримера CS2 на HLTV Awards 2026",
-    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
-    "scores": null
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-berdyev-ne-vozglavit-lokomotiv-iz-za-raznoglasiy-po-usloviyam-kontrakta-2487010/",
-    "at": "2026-12-16T22:54:23.629345+00:00",
-    "status": "quality_threshold",
-    "title": "Источник: Бердыев не возглавит «Локомотив» из-за разногласий по условиям контракта",
-    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
-    "scores": null
-   },
-   {
-    "id": "rostislav-999-stal-strimerom-goda-po-dota-2-na-slay-2026-chetvertyi-raz-podryad",
-    "at": "2026-12-16T22:56:08.830535+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Rostislav_999 стал стримером года по Dota 2 на SLAY 2026 четвертый раз подряд",
-    "error": "AttributeError"
-   },
    {
     "id": "ramzes666-o-porazhenii-v-nominatsii-luchshii-dota-strimer-na-slay-2026-pobrili",
     "at": "2026-12-16T23:02:35.133054+00:00",
@@ -133546,23 +133551,47 @@
     "at": "2026-12-17T16:04:50.974867+00:00",
     "status": "no_valid_draft",
     "title": "В Dota 2 исправили баги с Bex & Bogg и Ringmaster"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/eschenko-kislyak-uzhe-davno-sozrel-dlya-perehoda-v-evropeyskiy-klub-2487358/",
+    "at": "2026-12-17T16:08:32.714571+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Ещенко: «Кисляк уже давно созрел для перехода в европейский клуб»",
+    "error": "AttributeError"
+   },
+   {
+    "id": "hally-obyasnil-chto-privelo-k-vyletu-team-spirit-iz-pgl-major-singapore-2026",
+    "at": "2026-12-17T16:11:21.127194+00:00",
+    "status": "quality_threshold",
+    "title": "Hally объяснил, что привело к вылету Team Spirit из PGL Major Singapore 2026",
+    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/zaschitnik-minskogo-dinamo-kalinin-blizok-k-perehodu-v-krylya-sovetov-2487336/",
+    "at": "2026-12-17T16:13:57.342516+00:00",
+    "status": "quality_threshold",
+    "title": "Защитник минского «Динамо» Калинин близок к переходу в «Крылья Советов»",
+    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
    }
   ],
   "deferred": {
-   "9da534051ccbb4e8c3b6": "2026-12-17T19:01:44.086866+03:00",
-   "48b088e9312c2375a79d": "2026-12-17T19:01:44.086866+03:00",
    "c41b0bf57a2a3fb543b7": "2026-12-17T19:06:26.977251+03:00",
    "e685c1a368395ad12e0d": "2026-12-17T19:06:26.977251+03:00",
    "610ab7fda170dbe8d0bc": "2026-12-17T19:06:26.977251+03:00",
    "d7e17e662490b3c4b282": "2026-12-17T19:12:25.442154+03:00",
-   "1fe1cf44ae5cc105c239": "2026-12-17T19:02:25.442154+03:00",
-   "e9922a72a8460fdaaa20": "2026-12-17T19:02:25.442154+03:00",
    "756534dcd9a1b4debcf6": "2026-12-17T19:20:33.850021+03:00",
    "9fe0b5fec25028f37e88": "2026-12-17T19:10:33.850021+03:00",
    "0a1d5d7faeceb3c019e3": "2026-12-17T19:20:33.850021+03:00",
    "36e5241666edc580e992": "2026-12-17T19:20:33.850021+03:00",
    "08d13612a3c5b58d7590": "2026-12-17T19:20:33.850021+03:00",
-   "4e99ad71adf58b9e105c": "2026-12-17T19:20:33.850021+03:00"
+   "4e99ad71adf58b9e105c": "2026-12-17T19:20:33.850021+03:00",
+   "b3cfd89021d311b0ac32": "2026-12-17T19:25:23.632333+03:00",
+   "b154c17ddf276bef9c3d": "2026-12-17T19:15:23.632333+03:00",
+   "9da534051ccbb4e8c3b6": "2026-12-17T19:25:23.632333+03:00",
+   "e9922a72a8460fdaaa20": "2026-12-17T19:25:23.632333+03:00",
+   "1fe1cf44ae5cc105c239": "2026-12-17T19:25:23.632333+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
