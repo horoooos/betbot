@@ -527,7 +527,7 @@
   "voodoosh-o-patche-i-novom-geroye-v-dota-2-na-moi-vzglyad-yeto-proryv",
   "https://www.sport-express.ru/football/rfpl/news/shvarc-priznan-luchshim-trenerom-rpl-po-itogam-noyabrya-i-dekabrya-2487197/"
  ],
- "news_i": 3,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1739,7 +1739,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-17T17:21:09.295815+03:00",
+ "news_next": "2026-12-17T17:27:09.411285+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3747,7 +3747,7 @@
   "external_sources": {
    "providers": {
     "legalbet": {
-     "at": "2026-12-17T13:49:36.438537+00:00",
+     "at": "2026-12-17T14:21:09.411285+00:00",
      "status": "ok",
      "discovered": 2,
      "pages": 2,
@@ -3758,18 +3758,18 @@
      "contexts": 2
     },
     "livesport": {
-     "at": "2026-12-17T13:49:36.438537+00:00",
+     "at": "2026-12-17T14:21:09.411285+00:00",
      "status": "ok",
      "discovered": 18,
      "pages": 6,
-     "opinions": 2,
-     "mapped": 1,
+     "opinions": 0,
+     "mapped": 0,
      "articles_available": 42,
-     "next_offset": 6,
+     "next_offset": 12,
      "contexts": 6
     },
     "metaratings": {
-     "at": "2026-12-17T13:49:36.438537+00:00",
+     "at": "2026-12-17T14:21:09.411285+00:00",
      "status": "ok",
      "discovered": 6,
      "pages": 6,
@@ -3780,7 +3780,7 @@
      "contexts": 6
     },
     "rb": {
-     "at": "2026-12-17T13:49:36.438537+00:00",
+     "at": "2026-12-17T14:21:09.411285+00:00",
      "status": "ok",
      "discovered": 1,
      "pages": 1,
@@ -3791,7 +3791,7 @@
      "contexts": 1
     },
     "vseprosport": {
-     "at": "2026-12-17T13:49:36.438537+00:00",
+     "at": "2026-12-17T14:21:09.411285+00:00",
      "status": "ok",
      "discovered": 5,
      "pages": 3,
@@ -3936,7 +3936,7 @@
   "quote_matches": 720
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-17T17:19:09.295815+03:00",
+  "last_poll": "2026-12-17T17:21:09.411285+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -132870,100 +132870,40 @@
   "usage_day": "2026-12-17",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 85,
+    "requests": 86,
     "tokens": 70129,
-    "rate_limited": 35
+    "rate_limited": 36
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 69,
+    "requests": 70,
     "tokens": 54635,
-    "rate_limited": 33
+    "rate_limited": 34
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 105,
+    "requests": 110,
     "tokens": 0,
-    "rate_limited": 105
+    "rate_limited": 110
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 114,
+    "requests": 119,
     "tokens": 85283,
-    "rate_limited": 88
+    "rate_limited": 93
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 144,
-    "tokens": 257155,
+    "requests": 152,
+    "tokens": 269410,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1811
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1031
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1658
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 3098
+    "status": "unavailable",
+    "error": "ReadTimeout"
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/cybersport/esports/news/aleksey-dangerlyoha-shpak-stal-pobeditelem-v-nominacii-slay-king-strimer-goda-premii-slay-pri-podderzhke-winline-2487041/",
-    "at": "2026-12-16T20:06:05.154399+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Алексей «Dangerlyoha» Шпак стал победителем в номинации SLAY King («Стример года») премии SLAY при поддержке WINLINE",
-    "error": "AttributeError"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-lokomotiv-soglasilsya-na-usloviya-berdyeva-trener-mozhet-prinyat-reshenie-posle-20-dekabrya-2487051/",
-    "at": "2026-12-16T20:12:56.245543+00:00",
-    "status": "quality_threshold",
-    "title": "Источник: «Локомотив» согласился на условия Бердыева, тренер может принять решение после 20 декабря",
-    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
-    "scores": null
-   },
-   {
-    "id": "https://www.sport-express.ru/basketball/russia/news/chempion-evropy-po-basketbolu-aleksandr-kulkov-umer-v-vozraste-83-let-2487070/",
-    "at": "2026-12-16T20:16:55.633672+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Чемпион Европы по баскетболу Александр Кульков умер в возрасте 83 лет",
-    "error": "AttributeError"
-   },
    {
     "id": "ramzes666-o-porazhenii-v-nominatsii-luchshii-dota-strimer-na-slay-2026-pobrili",
     "at": "2026-12-16T20:21:04.039773+00:00",
@@ -133513,6 +133453,26 @@
     "title": "Глава Татарстана Минниханов встретился с новым главным тренером «Рубина» Кузьминым",
     "review_reason": "Исправь замечания: not_long_copy, quotes_exact. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/england/news/ngumoa-iz-liverpulya-stal-samym-podorozhavshim-futbolistom-apl-po-versii-transfermarkt-2487313/",
+    "at": "2026-12-17T14:30:30.029244+00:00",
+    "status": "editor_rejected",
+    "title": "Нгумоа из «Ливерпуля» стал самым подорожавшим футболистом АПЛ по версии Transfermarkt",
+    "review_reason": "В абзаце 2 числа 25, 21, 20 не подтверждены.",
+    "scores": null
+   },
+   {
+    "id": "v-dota-2-ispravili-bagi-s-bex-bogg-i-ringmaster",
+    "at": "2026-12-17T14:31:17.302881+00:00",
+    "status": "no_valid_draft",
+    "title": "В Dota 2 исправили баги с Bex & Bogg и Ringmaster"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/bodylevskiy-pokinul-post-direktora-po-kommunikaciyam-lokomotiva-2487309/",
+    "at": "2026-12-17T14:32:25.207341+00:00",
+    "status": "no_valid_draft",
+    "title": "Бодылевский покинул пост директора по коммуникациям «Локомотива»"
    }
   ],
   "deferred": {
@@ -133536,7 +133496,6 @@
    "e685c1a368395ad12e0d": "2026-12-17T17:31:00.316826+03:00",
    "878820cfb9a738bcc998": "2026-12-17T17:31:00.316826+03:00",
    "b7698b484e6fb230f2ef": "2026-12-17T17:31:00.316826+03:00",
-   "48b088e9312c2375a79d": "2026-12-17T17:21:00.316826+03:00",
    "53fe8648a8d15903a666": "2026-12-17T17:31:00.316826+03:00",
    "1232fda2f06f1f4cec82": "2026-12-17T17:31:00.316826+03:00",
    "08d13612a3c5b58d7590": "2026-12-17T17:39:09.295815+03:00",
@@ -133544,7 +133503,12 @@
    "c41b0bf57a2a3fb543b7": "2026-12-17T17:39:09.295815+03:00",
    "feea08f8b77c8b9fc8f4": "2026-12-17T17:39:09.295815+03:00",
    "950b2aa6e8954ab8ab70": "2026-12-17T17:39:09.295815+03:00",
-   "6ab3e48c43ca704abc42": "2026-12-17T17:39:09.295815+03:00"
+   "6ab3e48c43ca704abc42": "2026-12-17T17:39:09.295815+03:00",
+   "b3cfd89021d311b0ac32": "2026-12-17T17:41:09.411285+03:00",
+   "610ab7fda170dbe8d0bc": "2026-12-17T17:41:09.411285+03:00",
+   "9da534051ccbb4e8c3b6": "2026-12-17T17:41:09.411285+03:00",
+   "9fe0b5fec25028f37e88": "2026-12-17T17:31:09.411285+03:00",
+   "2d34385ed584e4d00f32": "2026-12-17T17:31:09.411285+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
