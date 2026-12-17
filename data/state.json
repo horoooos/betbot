@@ -527,7 +527,7 @@
   "voodoosh-o-patche-i-novom-geroye-v-dota-2-na-moi-vzglyad-yeto-proryv",
   "https://www.sport-express.ru/football/rfpl/news/shvarc-priznan-luchshim-trenerom-rpl-po-itogam-noyabrya-i-dekabrya-2487197/"
  ],
- "news_i": 1,
+ "news_i": 4,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1739,7 +1739,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-17T16:37:40.630958+03:00",
+ "news_next": "2026-12-17T16:41:40.218785+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3936,7 +3936,7 @@
   "quote_matches": 720
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-17T16:37:40.388506+03:00",
+  "last_poll": "2026-12-17T16:39:40.218785+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -132865,53 +132865,53 @@
   "usage_day": "2026-12-17",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 78,
+    "requests": 79,
     "tokens": 67074,
-    "rate_limited": 30
+    "rate_limited": 31
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 62,
+    "requests": 63,
     "tokens": 52584,
-    "rate_limited": 28
+    "rate_limited": 29
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 87,
+    "requests": 94,
     "tokens": 0,
-    "rate_limited": 87
+    "rate_limited": 94
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 96,
+    "requests": 103,
     "tokens": 85283,
-    "rate_limited": 70
+    "rate_limited": 77
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 110,
-    "tokens": 201435,
+    "requests": 124,
+    "tokens": 223766,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1512
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
     "status": 429
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 952
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 429
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1791
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 989
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -132927,32 +132927,38 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1828
+    "tokens": 1637
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1963
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1030
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1675
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-berdyev-ne-vozglavit-lokomotiv-iz-za-raznoglasiy-po-usloviyam-kontrakta-2487010/",
-    "at": "2026-12-16T19:22:41.471714+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Источник: Бердыев не возглавит «Локомотив» из-за разногласий по условиям контракта",
-    "error": "AttributeError"
-   },
-   {
-    "id": "rostislav-999-stal-strimerom-goda-po-dota-2-na-slay-2026-chetvertyi-raz-podryad",
-    "at": "2026-12-16T19:25:05.124653+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Rostislav_999 стал стримером года по Dota 2 на SLAY 2026 четвертый раз подряд",
-    "error": "AttributeError"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-palmeyras-otkazal-cska-v-transfere-lopesa-na-fone-interesa-barselony-i-manchester-yunayted-2486986/",
-    "at": "2026-12-16T19:30:05.826204+00:00",
-    "status": "quality_threshold",
-    "title": "Источник: «Палмейрас» отказал ЦСКА в трансфере Лопеса на фоне интереса «Барселоны» и «Манчестер Юнайтед»",
-    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
-    "scores": null
-   },
    {
     "id": "ramzes666-o-porazhenii-v-nominatsii-luchshii-dota-strimer-na-slay-2026-pobrili",
     "at": "2026-12-16T19:35:10.609394+00:00",
@@ -133505,14 +133511,31 @@
     "status": "embeddings_unavailable",
     "title": "В Dota 2 исправили баги с Bex & Bogg и Ringmaster",
     "error": "AttributeError"
+   },
+   {
+    "id": "heavygod-i-makazze-popali-v-simvolicheskuyu-sbornuyu-pgl-major-singapore-2026",
+    "at": "2026-12-17T13:41:53.688831+00:00",
+    "status": "embeddings_unavailable",
+    "title": "HeavyGod и makazze попали в символическую сборную PGL Major Singapore 2026",
+    "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/hockey/khl/news/lukashenko-raskritikoval-rashody-minskogo-dinamo-na-legionerov-poluchayut-do-milliona-dollarov-2487290/",
+    "at": "2026-12-17T13:45:45.055080+00:00",
+    "status": "quantity_relation_mismatch",
+    "title": "Лукашенко раскритиковал расходы минского «Динамо» на легионеров: «Получают до миллиона долларов»",
+    "review_reason": "",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/glava-tatarstana-minnihanov-vstretilsya-s-novym-glavnym-trenerom-rubina-kuzminym-2487314/",
+    "at": "2026-12-17T13:49:17.983473+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Глава Татарстана Минниханов встретился с новым главным тренером «Рубина» Кузьминым",
+    "error": "AttributeError"
    }
   ],
   "deferred": {
-   "48b088e9312c2375a79d": "2026-12-17T16:38:58.440065+03:00",
-   "0a1d5d7faeceb3c019e3": "2026-12-17T16:38:58.440065+03:00",
-   "4e99ad71adf58b9e105c": "2026-12-17T16:38:58.440065+03:00",
-   "950b2aa6e8954ab8ab70": "2026-12-17T16:38:58.440065+03:00",
-   "6ab3e48c43ca704abc42": "2026-12-17T16:38:58.440065+03:00",
    "e685c1a368395ad12e0d": "2026-12-17T16:45:40.491763+03:00",
    "878820cfb9a738bcc998": "2026-12-17T16:45:40.491763+03:00",
    "b7698b484e6fb230f2ef": "2026-12-17T16:45:40.491763+03:00",
@@ -133536,7 +133559,11 @@
    "11e92c06da46b8fab0e9": "2026-12-17T16:55:40.630958+03:00",
    "afcc79dc0e6cd8c8bab9": "2026-12-17T16:55:40.630958+03:00",
    "e047ee2567e74799b599": "2026-12-17T16:55:40.630958+03:00",
-   "4d80d423f1927665ed59": "2026-12-17T16:55:40.630958+03:00"
+   "4d80d423f1927665ed59": "2026-12-17T16:55:40.630958+03:00",
+   "48b088e9312c2375a79d": "2026-12-17T16:49:40.218785+03:00",
+   "0a1d5d7faeceb3c019e3": "2026-12-17T16:59:40.218785+03:00",
+   "4e99ad71adf58b9e105c": "2026-12-17T16:59:40.218785+03:00",
+   "53fe8648a8d15903a666": "2026-12-17T16:49:40.218785+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
