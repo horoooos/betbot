@@ -529,7 +529,7 @@
   "https://www.sport-express.ru/obshchestvo/news/finskiy-politik-mema-obvinil-es-v-politizacii-sporta-iz-za-sankciy-protiv-rossiyan-2487284/",
   "v-dota-2-ispravili-bagi-s-bex-bogg-i-ringmaster"
  ],
- "news_i": 0,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1731,7 +1731,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-17T23:25:49.245225+03:00",
+ "news_next": "2026-12-17T23:34:30.547237+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3928,7 +3928,7 @@
   "quote_matches": 723
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-17T23:19:49.245225+03:00",
+  "last_poll": "2026-12-17T23:32:30.547237+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -4780,7 +4780,6 @@
    "401910127": "post",
    "401910128": "post",
    "401910129": "post",
-   "401900853": "post",
    "401900847": "post",
    "401900852": "post",
    "401901985": "post",
@@ -133185,28 +133184,28 @@
   "usage_day": "2026-12-17",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 155,
+    "requests": 156,
     "tokens": 102962,
-    "rate_limited": 85
+    "rate_limited": 86
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 139,
+    "requests": 140,
     "tokens": 75759,
-    "rate_limited": 83
+    "rate_limited": 84
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 302,
+    "requests": 305,
     "tokens": 0,
-    "rate_limited": 302
+    "rate_limited": 305
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 311,
+    "requests": 314,
     "tokens": 85283,
-    "rate_limited": 285
+    "rate_limited": 288
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 512,
-    "tokens": 922926,
+    "requests": 515,
+    "tokens": 927304,
     "rate_limited": 0
    }
   },
@@ -133225,78 +133224,10 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2572
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1296
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2801
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2968
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": "unavailable",
-    "error": "ReadTimeout"
+    "tokens": 1750
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/kanchelskis-zenit-stanet-chempionom-v-etom-sezone-ostalnym-budet-trudno-borotsya-s-komandoy-semaka-2487338/",
-    "at": "2026-12-17T16:04:20.021713+00:00",
-    "status": "unsupported_name",
-    "title": "Канчельскис: «Зенит» станет чемпионом в этом сезоне, остальным будет трудно бороться с командой Семака»",
-    "review_reason": "",
-    "scores": null
-   },
-   {
-    "id": "v-dota-2-ispravili-bagi-s-bex-bogg-i-ringmaster",
-    "at": "2026-12-17T16:04:50.974867+00:00",
-    "status": "no_valid_draft",
-    "title": "В Dota 2 исправили баги с Bex & Bogg и Ringmaster"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/eschenko-kislyak-uzhe-davno-sozrel-dlya-perehoda-v-evropeyskiy-klub-2487358/",
     "at": "2026-12-17T16:08:32.714571+00:00",
@@ -133863,10 +133794,21 @@
     "title": "Сооснователь Paragon: «Одно из моих любимых решений — введение дополнительной задержки для комьюнити-кастеров Dota 2»",
     "review_reason": "Исправь замечания: not_long_copy, complete_sentences. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/derevyanko-tyukavin-uedet-i-poprobuet-svoi-sily-v-evrope-emu-po-silam-igrat-v-topovom-chempionate-2487402/",
+    "at": "2026-12-17T20:38:04.188955+00:00",
+    "status": "copyeditor_unavailable",
+    "title": "Деревянко: «Тюкавин уедет и попробует свои силы в Европе. Ему по силам играть в топовом чемпионате»"
+   },
+   {
+    "id": "slukh-betboom-team-mozhet-provesti-zameny-v-sostave-po-cs2",
+    "at": "2026-12-17T20:38:56.950658+00:00",
+    "status": "no_valid_draft",
+    "title": "Слух: BETBOOM TEAM может провести замены в составе по CS2"
    }
   ],
   "deferred": {
-   "02210196d5eb0313f178": "2026-12-17T23:23:13.522265+03:00",
    "96380ac385cf32bd00da": "2026-12-17T23:33:57.675747+03:00",
    "c7235728f06a3650cdbc": "2026-12-17T23:33:57.675747+03:00",
    "15b093f782a371319e5d": "2026-12-17T23:33:57.675747+03:00",
@@ -133876,7 +133818,13 @@
    "756534dcd9a1b4debcf6": "2026-12-17T23:39:49.245225+03:00",
    "6e99868015da611b2c14": "2026-12-17T23:39:49.245225+03:00",
    "30ee72cb01df0e117088": "2026-12-17T23:39:49.245225+03:00",
-   "76c94657dd6eebb0a1ed": "2026-12-17T23:39:49.245225+03:00"
+   "76c94657dd6eebb0a1ed": "2026-12-17T23:39:49.245225+03:00",
+   "02210196d5eb0313f178": "2026-12-17T23:42:30.547237+03:00",
+   "4ca440b47ab981b207d4": "2026-12-17T23:42:30.547237+03:00",
+   "7d9226f1765604e6e403": "2026-12-17T23:52:30.547237+03:00",
+   "272ced5695773e94aeb4": "2026-12-17T23:52:30.547237+03:00",
+   "a24dc0599878dfdf9c82": "2026-12-17T23:52:30.547237+03:00",
+   "36e5241666edc580e992": "2026-12-17T23:52:30.547237+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
