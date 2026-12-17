@@ -527,7 +527,7 @@
   "voodoosh-o-patche-i-novom-geroye-v-dota-2-na-moi-vzglyad-yeto-proryv",
   "https://www.sport-express.ru/football/rfpl/news/shvarc-priznan-luchshim-trenerom-rpl-po-itogam-noyabrya-i-dekabrya-2487197/"
  ],
- "news_i": 1,
+ "news_i": 4,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1739,7 +1739,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-17T17:27:09.411285+03:00",
+ "news_next": "2026-12-17T17:34:50.808299+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3936,7 +3936,7 @@
   "quote_matches": 720
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-17T17:21:09.411285+03:00",
+  "last_poll": "2026-12-17T17:32:50.808299+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -4882,21 +4882,6 @@
   }
  },
  "forecast_decisions": {
-  "esports|DOTA|1847928": {
-   "reason": "no_real_odds",
-   "checked_at": "2026-12-07T14:23:30.929081+00:00",
-   "kickoff": "2026-12-07T17:30:00+03:00",
-   "sport": "esports",
-   "id": "1847928",
-   "home": "GamerLegion",
-   "away": "Team Nemesis",
-   "priced_markets": 0,
-   "market": "Победа: Team Nemesis",
-   "probability": 0.5338,
-   "odds": 1.74,
-   "edge": -0.07119,
-   "estimated": true
-  },
   "football|SP2|401882293": {
    "reason": "edge_below_minimum",
    "checked_at": "2026-12-07T15:09:20.066737+00:00",
@@ -12400,7 +12385,7 @@
   },
   "football|KSA|401900848": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-17T14:19:37.551655+00:00",
+   "checked_at": "2026-12-17T14:33:11.532592+00:00",
    "kickoff": "2026-12-17T17:45:00+03:00",
    "sport": "football",
    "id": "401900848",
@@ -12411,6 +12396,21 @@
    "probability": 0.5319,
    "odds": 1.75,
    "edge": -0.06917,
+   "estimated": true
+  },
+  "tennis|WTA|187613": {
+   "reason": "no_qualified_real_market",
+   "checked_at": "2026-12-17T14:33:13.086203+00:00",
+   "kickoff": "2026-12-17T18:30:00+03:00",
+   "sport": "tennis",
+   "id": "187613",
+   "home": "Екатерина Александрова",
+   "away": "Миа Ристич",
+   "priced_markets": 2,
+   "market": "Будет 2 сета",
+   "probability": 0.654,
+   "odds": 1.42,
+   "edge": -0.07132,
    "estimated": true
   }
  },
@@ -132870,28 +132870,28 @@
   "usage_day": "2026-12-17",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 86,
-    "tokens": 70129,
-    "rate_limited": 36
+    "requests": 88,
+    "tokens": 71633,
+    "rate_limited": 37
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 70,
-    "tokens": 54635,
-    "rate_limited": 34
+    "requests": 72,
+    "tokens": 55572,
+    "rate_limited": 35
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 110,
+    "requests": 113,
     "tokens": 0,
-    "rate_limited": 110
+    "rate_limited": 113
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 119,
+    "requests": 122,
     "tokens": 85283,
-    "rate_limited": 93
+    "rate_limited": 96
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 152,
-    "tokens": 269410,
+    "requests": 157,
+    "tokens": 277971,
     "rate_limited": 0
    }
   },
@@ -132899,27 +132899,49 @@
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
-    "status": "unavailable",
-    "error": "ReadTimeout"
+    "status": 200,
+    "tokens": 1803
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1010
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1618
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2314
    }
   ],
   "checks": [
-   {
-    "id": "ramzes666-o-porazhenii-v-nominatsii-luchshii-dota-strimer-na-slay-2026-pobrili",
-    "at": "2026-12-16T20:21:04.039773+00:00",
-    "status": "unsupported_name",
-    "title": "RAMZES666 о поражении в номинации «лучший Dota-стример» на SLAY 2026: «Побрили, как всегда. Главный лох года, походу»",
-    "review_reason": "",
-    "scores": null
-   },
-   {
-    "id": "https://www.sport-express.ru/football/saudovskaya-araviya/news/al-feyha-al-nasr-schet-i-rezultat-matcha-16-tura-chempionata-saudovskoy-aravii-16-dekabrya-2026-2487017/",
-    "at": "2026-12-16T20:24:13.799929+00:00",
-    "status": "quality_threshold",
-    "title": "«Аль-Наср» победил «Аль-Фейху», Роналду оформил дубль",
-    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
-    "scores": null
-   },
    {
     "id": "rostislav-999-stal-strimerom-goda-po-dota-2-na-slay-2026-chetvertyi-raz-podryad",
     "at": "2026-12-16T20:26:10.809400+00:00",
@@ -133473,31 +133495,24 @@
     "at": "2026-12-17T14:32:25.207341+00:00",
     "status": "no_valid_draft",
     "title": "Бодылевский покинул пост директора по коммуникациям «Локомотива»"
+   },
+   {
+    "id": "v-dota-2-ispravili-bagi-s-bex-bogg-i-ringmaster",
+    "at": "2026-12-17T14:34:14.540072+00:00",
+    "status": "embeddings_unavailable",
+    "title": "В Dota 2 исправили баги с Bex & Bogg и Ringmaster",
+    "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/glava-tatarstana-minnihanov-vstretilsya-s-novym-glavnym-trenerom-rubina-kuzminym-2487314/",
+    "at": "2026-12-17T14:37:36.219825+00:00",
+    "status": "editor_rejected",
+    "title": "Глава Татарстана Минниханов встретился с новым главным тренером «Рубина» Кузьминым",
+    "review_reason": "В тексте нет утверждения о том, что 25 плюс 5 бонусов не равно 25 включая 5.",
+    "scores": null
    }
   ],
   "deferred": {
-   "0a1d5d7faeceb3c019e3": "2026-12-17T17:22:46.011393+03:00",
-   "4e99ad71adf58b9e105c": "2026-12-17T17:22:46.011393+03:00",
-   "39e36de8c9e3597b7e01": "2026-12-17T17:22:46.011393+03:00",
-   "1a2f13e88a6c46d9a39c": "2026-12-17T17:22:46.011393+03:00",
-   "21a9e15d717c9511c75f": "2026-12-17T17:22:46.011393+03:00",
-   "7759473aca30ecd39f46": "2026-12-17T17:24:59.416201+03:00",
-   "d92ff4a89701ed41fd27": "2026-12-17T17:24:59.416201+03:00",
-   "8608b8f6ffc46ff96bba": "2026-12-17T17:24:59.416201+03:00",
-   "74a5262276c20abec534": "2026-12-17T17:24:59.416201+03:00",
-   "1d263ab515021aadb3a3": "2026-12-17T17:24:59.416201+03:00",
-   "11e92c06da46b8fab0e9": "2026-12-17T17:24:59.416201+03:00",
-   "afcc79dc0e6cd8c8bab9": "2026-12-17T17:27:00.091217+03:00",
-   "e047ee2567e74799b599": "2026-12-17T17:27:00.091217+03:00",
-   "4d80d423f1927665ed59": "2026-12-17T17:27:00.091217+03:00",
-   "ce055c9a1de1e04d9d55": "2026-12-17T17:27:00.091217+03:00",
-   "6eb71d42ef4f2c47bb70": "2026-12-17T17:27:00.091217+03:00",
-   "4c4d88e55c641337a72a": "2026-12-17T17:27:00.091217+03:00",
-   "e685c1a368395ad12e0d": "2026-12-17T17:31:00.316826+03:00",
-   "878820cfb9a738bcc998": "2026-12-17T17:31:00.316826+03:00",
-   "b7698b484e6fb230f2ef": "2026-12-17T17:31:00.316826+03:00",
-   "53fe8648a8d15903a666": "2026-12-17T17:31:00.316826+03:00",
-   "1232fda2f06f1f4cec82": "2026-12-17T17:31:00.316826+03:00",
    "08d13612a3c5b58d7590": "2026-12-17T17:39:09.295815+03:00",
    "e93745f704c23e57a0b6": "2026-12-17T17:39:09.295815+03:00",
    "c41b0bf57a2a3fb543b7": "2026-12-17T17:39:09.295815+03:00",
@@ -133507,8 +133522,12 @@
    "b3cfd89021d311b0ac32": "2026-12-17T17:41:09.411285+03:00",
    "610ab7fda170dbe8d0bc": "2026-12-17T17:41:09.411285+03:00",
    "9da534051ccbb4e8c3b6": "2026-12-17T17:41:09.411285+03:00",
-   "9fe0b5fec25028f37e88": "2026-12-17T17:31:09.411285+03:00",
-   "2d34385ed584e4d00f32": "2026-12-17T17:31:09.411285+03:00"
+   "9fe0b5fec25028f37e88": "2026-12-17T17:42:50.808299+03:00",
+   "0a1d5d7faeceb3c019e3": "2026-12-17T17:52:50.808299+03:00",
+   "4e99ad71adf58b9e105c": "2026-12-17T17:52:50.808299+03:00",
+   "a92eeac180b65269fc7e": "2026-12-17T17:52:50.808299+03:00",
+   "39e36de8c9e3597b7e01": "2026-12-17T17:52:50.808299+03:00",
+   "53fe8648a8d15903a666": "2026-12-17T17:52:50.808299+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
