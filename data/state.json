@@ -529,7 +529,7 @@
   "https://www.sport-express.ru/obshchestvo/news/finskiy-politik-mema-obvinil-es-v-politizacii-sporta-iz-za-sankciy-protiv-rossiyan-2487284/",
   "v-dota-2-ispravili-bagi-s-bex-bogg-i-ringmaster"
  ],
- "news_i": 0,
+ "news_i": 4,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1731,7 +1731,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-17T20:30:12.061238+03:00",
+ "news_next": "2026-12-17T20:35:05.968217+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3928,7 +3928,7 @@
   "quote_matches": 721
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-17T20:28:12.061238+03:00",
+  "last_poll": "2026-12-17T20:33:05.968217+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -133083,38 +133083,32 @@
   "usage_day": "2026-12-17",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 128,
+    "requests": 129,
     "tokens": 87085,
-    "rate_limited": 67
+    "rate_limited": 68
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 112,
+    "requests": 113,
     "tokens": 66190,
-    "rate_limited": 65
+    "rate_limited": 66
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 208,
+    "requests": 211,
     "tokens": 0,
-    "rate_limited": 208
+    "rate_limited": 211
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 217,
+    "requests": 220,
     "tokens": 85283,
-    "rate_limited": 191
+    "rate_limited": 194
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 362,
-    "tokens": 643284,
+    "requests": 370,
+    "tokens": 658212,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2488
-   },
    {
     "provider": "OPENROUTER_KEY",
     "model": "google/gemma-4-31b-it:free",
@@ -133128,33 +133122,23 @@
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
-    "status": "unavailable",
-    "error": "ValueError"
+    "status": 200,
+    "tokens": 2124
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1049
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2332
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/hockey/khl/news/lukashenko-raskritikoval-rashody-minskogo-dinamo-na-legionerov-poluchayut-do-milliona-dollarov-2487290/",
-    "at": "2026-12-17T13:45:45.055080+00:00",
-    "status": "quantity_relation_mismatch",
-    "title": "Лукашенко раскритиковал расходы минского «Динамо» на легионеров: «Получают до миллиона долларов»",
-    "review_reason": "",
-    "scores": null
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/glava-tatarstana-minnihanov-vstretilsya-s-novym-glavnym-trenerom-rubina-kuzminym-2487314/",
-    "at": "2026-12-17T13:49:17.983473+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Глава Татарстана Минниханов встретился с новым главным тренером «Рубина» Кузьминым",
-    "error": "AttributeError"
-   },
-   {
-    "id": "v-dota-2-ispravili-bagi-s-bex-bogg-i-ringmaster",
-    "at": "2026-12-17T13:51:32.518937+00:00",
-    "status": "embeddings_unavailable",
-    "title": "В Dota 2 исправили баги с Bex & Bogg и Ringmaster",
-    "error": "AttributeError"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/bodylevskiy-pokinul-post-direktora-po-kommunikaciyam-lokomotiva-2487309/",
     "at": "2026-12-17T13:54:06.345904+00:00",
@@ -133697,6 +133681,26 @@
     "at": "2026-12-17T17:32:57.042466+00:00",
     "status": "copyeditor_unavailable",
     "title": "Выигрыш более ₽15 млн и makazze в топе популярности — BETBOOM подвела итоги PGL Major Singapore 2026"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/kislyak-o-situacii-v-manchester-yunayted-etomu-klubu-uzhe-nikakoy-trener-ne-pomozhet-2487368/",
+    "at": "2026-12-17T17:34:22.891480+00:00",
+    "status": "copyeditor_unavailable",
+    "title": "Кисляк — о ситуации в «Манчестер Юнайтед»: «Этому клубу уже никакой тренер не поможет»"
+   },
+   {
+    "id": "hally-obyasnil-chto-privelo-k-vyletu-team-spirit-iz-pgl-major-singapore-2026",
+    "at": "2026-12-17T17:35:53.064576+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Hally объяснил, что привело к вылету Team Spirit из PGL Major Singapore 2026",
+    "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/matvey-kislyak-nado-menyat-podhod-esli-v-21-god-ty-igraesh-v-kfk-2487363/",
+    "at": "2026-12-17T17:37:13.362006+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Матвей Кисляк: «Надо менять подход, если в 21 год ты играешь в КФК»",
+    "error": "AttributeError"
    }
   ],
   "deferred": {
@@ -133708,10 +133712,12 @@
    "5cc51fc217a5b6ccf43a": "2026-12-17T20:40:37.711244+03:00",
    "30ee72cb01df0e117088": "2026-12-17T20:40:37.711244+03:00",
    "1232fda2f06f1f4cec82": "2026-12-17T20:40:37.711244+03:00",
-   "9533d1fdc83000fdb886": "2026-12-17T20:30:37.711244+03:00",
    "4ca440b47ab981b207d4": "2026-12-17T20:38:12.061238+03:00",
    "756534dcd9a1b4debcf6": "2026-12-17T20:38:12.061238+03:00",
-   "d7e17e662490b3c4b282": "2026-12-17T20:38:12.061238+03:00"
+   "d7e17e662490b3c4b282": "2026-12-17T20:38:12.061238+03:00",
+   "9533d1fdc83000fdb886": "2026-12-17T20:43:05.968217+03:00",
+   "e9922a72a8460fdaaa20": "2026-12-17T20:43:05.968217+03:00",
+   "b475ee39c509f980bf35": "2026-12-17T20:43:05.968217+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
