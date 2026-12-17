@@ -529,7 +529,7 @@
   "https://www.sport-express.ru/obshchestvo/news/finskiy-politik-mema-obvinil-es-v-politizacii-sporta-iz-za-sankciy-protiv-rossiyan-2487284/",
   "v-dota-2-ispravili-bagi-s-bex-bogg-i-ringmaster"
  ],
- "news_i": 0,
+ "news_i": 2,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1731,7 +1731,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-17T23:41:29.652074+03:00",
+ "news_next": "2026-12-17T23:52:05.791674+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3906,10 +3906,10 @@
    }
   },
   "source": {
-   "last_success": "2026-12-17T20:19:49.245225+00:00",
-   "parsed": 327,
-   "added": 61,
-   "discovered_matches": 18,
+   "last_success": "2026-12-17T20:46:05.791674+00:00",
+   "parsed": 319,
+   "added": 75,
+   "discovered_matches": 22,
    "pages": 16,
    "errors": [],
    "parsed_by_sport": {
@@ -3922,13 +3922,13 @@
    }
   },
   "error": null,
-  "tips": 52853,
+  "tips": 52889,
   "snapshots": 1182,
-  "unmapped_markets": 76847,
-  "quote_matches": 723
+  "unmapped_markets": 76886,
+  "quote_matches": 724
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-17T23:39:29.652074+03:00",
+  "last_poll": "2026-12-17T23:46:05.791674+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -4780,7 +4780,6 @@
    "401910127": "post",
    "401910128": "post",
    "401910129": "post",
-   "401900847": "post",
    "401900852": "post",
    "401901985": "post",
    "401896749": "post",
@@ -69400,7 +69399,7 @@
     "profit_pct": 0.6
    },
    "football|CDR|401938068": {
-    "status": "open",
+    "status": "settled",
     "id": "401938068",
     "sport": "football",
     "div": "CDR",
@@ -69494,7 +69493,10 @@
        "price_kind": "author_recorded"
       }
      ]
-    }
+    },
+    "settled_at": "2026-12-17T20:46:05.791674+00:00",
+    "hit": false,
+    "profit_pct": -0.5
    },
    "football|CDR|401938073": {
     "status": "open",
@@ -133184,28 +133186,28 @@
   "usage_day": "2026-12-17",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 158,
+    "requests": 159,
     "tokens": 104639,
-    "rate_limited": 87
+    "rate_limited": 88
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 142,
+    "requests": 143,
     "tokens": 76799,
-    "rate_limited": 85
+    "rate_limited": 86
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 309,
+    "requests": 316,
     "tokens": 0,
-    "rate_limited": 309
+    "rate_limited": 316
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 318,
+    "requests": 325,
     "tokens": 85283,
-    "rate_limited": 292
+    "rate_limited": 299
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 519,
-    "tokens": 934848,
+    "requests": 529,
+    "tokens": 953433,
     "rate_limited": 0
    }
   },
@@ -133224,7 +133226,7 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2099
+    "tokens": 2511
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -133240,24 +133242,16 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1255
+    "tokens": 1161
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": "unavailable",
+    "error": "ReadTimeout"
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/zaschitnik-minskogo-dinamo-kalinin-blizok-k-perehodu-v-krylya-sovetov-2487336/",
-    "at": "2026-12-17T16:13:57.342516+00:00",
-    "status": "quality_threshold",
-    "title": "Защитник минского «Динамо» Калинин близок к переходу в «Крылья Советов»",
-    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
-    "scores": null
-   },
-   {
-    "id": "vyigrysh-boleye-15-mln-i-makazze-v-tope-populyarnosti-betboom-podvela-itogi-pgl",
-    "at": "2026-12-17T16:16:08.122696+00:00",
-    "status": "copyeditor_unavailable",
-    "title": "Выигрыш более ₽15 млн и makazze в топе популярности — BETBOOM подвела итоги PGL Major Singapore 2026"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/glava-tatarstana-minnihanov-vstretilsya-s-novym-glavnym-trenerom-rubina-kuzminym-2487314/",
     "at": "2026-12-17T16:17:37.262963+00:00",
@@ -133821,15 +133815,25 @@
     "at": "2026-12-17T20:45:48.411440+00:00",
     "status": "copyeditor_unavailable",
     "title": "Выигрыш более ₽15 млн и makazze в топе популярности — BETBOOM подвела итоги PGL Major Singapore 2026"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/derevyanko-tyukavin-uedet-i-poprobuet-svoi-sily-v-evrope-emu-po-silam-igrat-v-topovom-chempionate-2487402/",
+    "at": "2026-12-17T20:54:27.150236+00:00",
+    "status": "editor_rejected",
+    "title": "Деревянко: «Тюкавин уедет и попробует свои силы в Европе. Ему по силам играть в топовом чемпионате»",
+    "review_reason": "В абзаце 0 числа 2030 и 1 не подтверждены подтверждающими фрагментами. В абзаце 3 числа 1 не подтверждены подтверждающими фрагментами.",
+    "scores": null
+   },
+   {
+    "id": "soosnovatel-paragon-odno-iz-moikh-lyubimykh-reshenii-vvedeniye-dopolnitelnoi",
+    "at": "2026-12-17T20:56:41.790156+00:00",
+    "status": "editor_rejected",
+    "title": "Сооснователь Paragon: «Одно из моих любимых решений — введение дополнительной задержки для комьюнити-кастеров Dota 2»",
+    "review_reason": "",
+    "scores": null
    }
   ],
   "deferred": {
-   "756534dcd9a1b4debcf6": "2026-12-17T23:39:49.245225+03:00",
-   "6e99868015da611b2c14": "2026-12-17T23:39:49.245225+03:00",
-   "30ee72cb01df0e117088": "2026-12-17T23:39:49.245225+03:00",
-   "76c94657dd6eebb0a1ed": "2026-12-17T23:39:49.245225+03:00",
-   "02210196d5eb0313f178": "2026-12-17T23:42:30.547237+03:00",
-   "4ca440b47ab981b207d4": "2026-12-17T23:42:30.547237+03:00",
    "7d9226f1765604e6e403": "2026-12-17T23:52:30.547237+03:00",
    "272ced5695773e94aeb4": "2026-12-17T23:52:30.547237+03:00",
    "a24dc0599878dfdf9c82": "2026-12-17T23:52:30.547237+03:00",
@@ -133839,7 +133843,9 @@
    "ace40dd37f22e16f8fe8": "2026-12-17T23:59:29.652074+03:00",
    "5bd81eeb741f2972d135": "2026-12-17T23:59:29.652074+03:00",
    "06504eeb9731872b3c99": "2026-12-17T23:59:29.652074+03:00",
-   "d7e17e662490b3c4b282": "2026-12-17T23:49:29.652074+03:00"
+   "d7e17e662490b3c4b282": "2026-12-17T23:49:29.652074+03:00",
+   "02210196d5eb0313f178": "2026-12-18T00:06:05.791674+03:00",
+   "76c94657dd6eebb0a1ed": "2026-12-18T00:06:05.791674+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
