@@ -529,7 +529,7 @@
   "https://www.sport-express.ru/obshchestvo/news/finskiy-politik-mema-obvinil-es-v-politizacii-sporta-iz-za-sankciy-protiv-rossiyan-2487284/",
   "v-dota-2-ispravili-bagi-s-bex-bogg-i-ringmaster"
  ],
- "news_i": 3,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1731,7 +1731,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-17T23:58:56.090841+03:00",
+ "news_next": "2026-12-18T00:04:56.102014+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3928,7 +3928,7 @@
   "quote_matches": 724
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-17T23:56:56.090841+03:00",
+  "last_poll": "2026-12-17T23:58:56.102014+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -69499,7 +69499,7 @@
     "profit_pct": -0.5
    },
    "football|CDR|401938073": {
-    "status": "open",
+    "status": "settled",
     "id": "401938073",
     "sport": "football",
     "div": "CDR",
@@ -69548,7 +69548,10 @@
        "price_kind": "author_recorded"
       }
      ]
-    }
+    },
+    "settled_at": "2026-12-17T20:58:56.102014+00:00",
+    "hit": true,
+    "profit_pct": 1.325
    },
    "football|E3|401881214": {
     "status": "open",
@@ -133186,28 +133189,28 @@
   "usage_day": "2026-12-17",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 159,
-    "tokens": 104639,
-    "rate_limited": 88
+    "requests": 161,
+    "tokens": 106231,
+    "rate_limited": 89
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 143,
-    "tokens": 76799,
-    "rate_limited": 86
+    "requests": 145,
+    "tokens": 77767,
+    "rate_limited": 87
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 316,
+    "requests": 323,
     "tokens": 0,
-    "rate_limited": 316
+    "rate_limited": 323
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 325,
+    "requests": 332,
     "tokens": 85283,
-    "rate_limited": 299
+    "rate_limited": 306
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 529,
-    "tokens": 953433,
+    "requests": 540,
+    "tokens": 970903,
     "rate_limited": 0
    }
   },
@@ -133226,7 +133229,7 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2511
+    "tokens": 2392
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -133242,7 +133245,17 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1161
+    "tokens": 1768
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
    },
    {
     "provider": "local_cpu",
@@ -133252,29 +133265,6 @@
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/glava-tatarstana-minnihanov-vstretilsya-s-novym-glavnym-trenerom-rubina-kuzminym-2487314/",
-    "at": "2026-12-17T16:17:37.262963+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Глава Татарстана Минниханов встретился с новым главным тренером «Рубина» Кузьминым",
-    "error": "AttributeError"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/kanchelskis-zenit-stanet-chempionom-v-etom-sezone-ostalnym-budet-trudno-borotsya-s-komandoy-semaka-2487338/",
-    "at": "2026-12-17T16:23:03.394887+00:00",
-    "status": "unsupported_name",
-    "title": "Канчельскис: «Зенит» станет чемпионом в этом сезоне, остальным будет трудно бороться с командой Семака»",
-    "review_reason": "",
-    "scores": null
-   },
-   {
-    "id": "heavygod-i-makazze-popali-v-simvolicheskuyu-sbornuyu-pgl-major-singapore-2026",
-    "at": "2026-12-17T16:25:27.645127+00:00",
-    "status": "quality_threshold",
-    "title": "HeavyGod и makazze попали в символическую сборную PGL Major Singapore 2026",
-    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/eschenko-kislyak-uzhe-davno-sozrel-dlya-perehoda-v-evropeyskiy-klub-2487358/",
     "at": "2026-12-17T16:28:47.300135+00:00",
@@ -133831,6 +133821,30 @@
     "title": "Сооснователь Paragon: «Одно из моих любимых решений — введение дополнительной задержки для комьюнити-кастеров Dota 2»",
     "review_reason": "",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/kanchelskis-zenit-stanet-chempionom-v-etom-sezone-ostalnym-budet-trudno-borotsya-s-komandoy-semaka-2487338/",
+    "at": "2026-12-17T21:02:58.699552+00:00",
+    "status": "unsupported_name",
+    "title": "Канчельскис: «Зенит» станет чемпионом в этом сезоне, остальным будет трудно бороться с командой Семака»",
+    "review_reason": "",
+    "scores": null
+   },
+   {
+    "id": "slukh-betboom-team-mozhet-provesti-zameny-v-sostave-po-cs2",
+    "at": "2026-12-17T21:05:35.376219+00:00",
+    "status": "quality_threshold",
+    "title": "Слух: BETBOOM TEAM может провести замены в составе по CS2",
+    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/safonov-o-priznanii-luchshim-igrokom-goda-v-rossii-vratari-takie-prizy-poluchayut-nechasto-poetomu-dlya-menya-eto-osobenno-cenno-2487458/",
+    "at": "2026-12-17T21:09:23.955471+00:00",
+    "status": "editor_rejected",
+    "title": "Сафонов о признании лучшим игроком года в России: «Вратари такие призы получают нечасто, поэтому для меня это особенно ценно»",
+    "review_reason": "",
+    "scores": null
    }
   ],
   "deferred": {
@@ -133846,7 +133860,12 @@
    "7d9226f1765604e6e403": "2026-12-18T00:16:56.090841+03:00",
    "272ced5695773e94aeb4": "2026-12-18T00:16:56.090841+03:00",
    "15b093f782a371319e5d": "2026-12-18T00:16:56.090841+03:00",
-   "a8564c9ca21c2a72cccc": "2026-12-18T00:16:56.090841+03:00"
+   "a8564c9ca21c2a72cccc": "2026-12-18T00:16:56.090841+03:00",
+   "756534dcd9a1b4debcf6": "2026-12-18T00:18:56.102014+03:00",
+   "6e99868015da611b2c14": "2026-12-18T00:18:56.102014+03:00",
+   "30ee72cb01df0e117088": "2026-12-18T00:18:56.102014+03:00",
+   "4ca440b47ab981b207d4": "2026-12-18T00:18:56.102014+03:00",
+   "9e881b5eb75f8da5d205": "2026-12-18T00:18:56.102014+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
