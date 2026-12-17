@@ -1741,7 +1741,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-17T19:36:35.368138+03:00",
+ "news_next": "2026-12-17T19:46:21.330345+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3938,7 +3938,7 @@
   "quote_matches": 720
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-17T19:34:35.368138+03:00",
+  "last_poll": "2026-12-17T19:40:21.330345+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -12400,7 +12400,7 @@
   },
   "tennis|WTA|187615": {
    "reason": "no_real_odds",
-   "checked_at": "2026-12-17T16:26:09.731654+00:00",
+   "checked_at": "2026-12-17T16:40:42.965874+00:00",
    "kickoff": "2026-12-17T20:00:00+03:00",
    "sport": "tennis",
    "id": "187615",
@@ -132943,53 +132943,37 @@
   "usage_day": "2026-12-17",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 114,
-    "tokens": 80838,
-    "rate_limited": 57
+    "requests": 116,
+    "tokens": 82233,
+    "rate_limited": 58
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 98,
-    "tokens": 61599,
-    "rate_limited": 55
+    "requests": 100,
+    "tokens": 62450,
+    "rate_limited": 56
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 178,
+    "requests": 181,
     "tokens": 0,
-    "rate_limited": 178
+    "rate_limited": 181
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 187,
+    "requests": 190,
     "tokens": 85283,
-    "rate_limited": 161
+    "rate_limited": 164
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 294,
-    "tokens": 527386,
+    "requests": 301,
+    "tokens": 538627,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2291
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1204
+    "tokens": 1832
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -133005,36 +132989,44 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2201
+    "tokens": 1168
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1052
+    "tokens": 1726
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2333
+    "tokens": 1970
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1169
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1756
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/kanchelskis-nazval-semaka-luchshim-rossiyskim-trenerom-uzhe-ne-pervyy-god-daet-rezultat-nesmotrya-na-trudnosti-2487188/",
-    "at": "2026-12-17T08:26:29.344898+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Канчельскис назвал Семака лучшим российским тренером: «Уже не первый год дает результат, несмотря на трудности»",
-    "error": "AttributeError"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/evgeniy-bushmanov-aleksandr-maksimenko-otlichnyy-vratar-svoih-vospitannikov-nuzhno-sohranyat-v-komande-2487196/",
-    "at": "2026-12-17T08:39:44.570303+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Бушманов: «Максименко — отличный вратарь, своих воспитанников нужно сохранять в команде»",
-    "error": "AttributeError"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/shvarc-priznan-luchshim-trenerom-rpl-po-itogam-noyabrya-i-dekabrya-2487197/",
     "at": "2026-12-17T08:40:07.069886+00:00",
@@ -133584,6 +133576,21 @@
     "status": "embeddings_unavailable",
     "title": "Матвей Кисляк: «Надо менять подход, если в 21 год ты играешь в КФК»",
     "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/glava-tatarstana-minnihanov-vstretilsya-s-novym-glavnym-trenerom-rubina-kuzminym-2487314/",
+    "at": "2026-12-17T16:41:36.338652+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Глава Татарстана Минниханов встретился с новым главным тренером «Рубина» Кузьминым",
+    "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/bodylevskiy-pokinul-post-direktora-po-kommunikaciyam-lokomotiva-2487309/",
+    "at": "2026-12-17T16:44:35.362940+00:00",
+    "status": "quality_threshold",
+    "title": "Бодылевский покинул пост директора по коммуникациям «Локомотива»",
+    "review_reason": "Исправь замечания: not_long_copy, balanced_quotes. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
    }
   ],
   "deferred": {
@@ -133603,7 +133610,11 @@
    "e685c1a368395ad12e0d": "2026-12-17T19:54:35.368138+03:00",
    "1232fda2f06f1f4cec82": "2026-12-17T19:54:35.368138+03:00",
    "7759473aca30ecd39f46": "2026-12-17T19:54:35.368138+03:00",
-   "c2e4ca48b12a91a6144e": "2026-12-17T19:54:35.368138+03:00"
+   "c2e4ca48b12a91a6144e": "2026-12-17T19:54:35.368138+03:00",
+   "18adbbbc447f2f20065d": "2026-12-17T20:00:21.330345+03:00",
+   "53fe8648a8d15903a666": "2026-12-17T19:50:21.330345+03:00",
+   "610ab7fda170dbe8d0bc": "2026-12-17T20:00:21.330345+03:00",
+   "2d34385ed584e4d00f32": "2026-12-17T20:00:21.330345+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
