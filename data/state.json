@@ -1741,7 +1741,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-17T19:27:48.300164+03:00",
+ "news_next": "2026-12-17T19:36:35.368138+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3749,7 +3749,7 @@
   "external_sources": {
    "providers": {
     "legalbet": {
-     "at": "2026-12-17T16:00:33.850021+00:00",
+     "at": "2026-12-17T16:34:35.368138+00:00",
      "status": "ok",
      "discovered": 2,
      "pages": 2,
@@ -3760,40 +3760,40 @@
      "contexts": 2
     },
     "livesport": {
-     "at": "2026-12-17T16:00:33.850021+00:00",
+     "at": "2026-12-17T16:34:35.368138+00:00",
      "status": "ok",
      "discovered": 18,
      "pages": 6,
-     "opinions": 0,
-     "mapped": 0,
+     "opinions": 8,
+     "mapped": 3,
      "articles_available": 41,
-     "next_offset": 12,
+     "next_offset": 18,
      "contexts": 6
     },
     "metaratings": {
-     "at": "2026-12-17T16:00:33.850021+00:00",
+     "at": "2026-12-17T16:34:35.368138+00:00",
      "status": "ok",
-     "discovered": 6,
+     "discovered": 7,
      "pages": 6,
      "opinions": 24,
      "mapped": 3,
      "articles_available": 31,
-     "next_offset": 9,
+     "next_offset": 8,
      "contexts": 6
     },
     "rb": {
-     "at": "2026-12-17T16:00:33.850021+00:00",
+     "at": "2026-12-17T16:34:35.368138+00:00",
      "status": "ok",
-     "discovered": 1,
-     "pages": 1,
+     "discovered": 0,
+     "pages": 0,
      "opinions": 0,
      "mapped": 0,
-     "articles_available": 2,
-     "next_offset": 1,
-     "contexts": 1
+     "articles_available": 1,
+     "next_offset": 0,
+     "contexts": 0
     },
     "vseprosport": {
-     "at": "2026-12-17T16:00:33.850021+00:00",
+     "at": "2026-12-17T16:34:35.368138+00:00",
      "status": "ok",
      "discovered": 6,
      "pages": 4,
@@ -3802,12 +3802,12 @@
      "articles_available": 10,
      "next_offset": 6,
      "page_errors": 2,
-     "contexts": 3
+     "contexts": 4
     }
    },
    "opinions": 293,
    "snapshots": 0,
-   "contexts": 935,
+   "contexts": 937,
    "model": {
     "weight": 0.0,
     "status": "collecting",
@@ -3938,7 +3938,7 @@
   "quote_matches": 720
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-17T19:25:48.300164+03:00",
+  "last_poll": "2026-12-17T19:34:35.368138+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -132943,37 +132943,53 @@
   "usage_day": "2026-12-17",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 113,
+    "requests": 114,
     "tokens": 80838,
-    "rate_limited": 56
+    "rate_limited": 57
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 97,
+    "requests": 98,
     "tokens": 61599,
-    "rate_limited": 54
+    "rate_limited": 55
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 175,
+    "requests": 178,
     "tokens": 0,
-    "rate_limited": 175
+    "rate_limited": 178
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 184,
+    "requests": 187,
     "tokens": 85283,
-    "rate_limited": 158
+    "rate_limited": 161
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 286,
-    "tokens": 511942,
+    "requests": 294,
+    "tokens": 527386,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2006
+    "tokens": 2291
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1204
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -132989,52 +133005,22 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1195
+    "tokens": 2201
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1929
+    "tokens": 1052
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1024
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1676
+    "tokens": 2333
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/evgeniy-bushmanov-aleksandr-maksimenko-otlichnyy-vratar-svoih-vospitannikov-nuzhno-sohranyat-v-komande-2487196/",
-    "at": "2026-12-17T08:23:50.552410+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Бушманов: «Максименко — отличный вратарь, своих воспитанников нужно сохранять в команде»",
-    "error": "AttributeError"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/shvarc-priznan-luchshim-trenerom-rpl-po-itogam-noyabrya-i-dekabrya-2487197/",
-    "at": "2026-12-17T08:26:10.577399+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Шварц признан лучшим тренером РПЛ по итогам ноября и декабря",
-    "error": "AttributeError"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/kanchelskis-nazval-semaka-luchshim-rossiyskim-trenerom-uzhe-ne-pervyy-god-daet-rezultat-nesmotrya-na-trudnosti-2487188/",
     "at": "2026-12-17T08:26:29.344898+00:00",
@@ -133584,11 +133570,23 @@
     "title": "Защитник минского «Динамо» Калинин близок к переходу в «Крылья Советов»",
     "review_reason": "Материал слишком сухой: нужны минимум 3 разных содержательных абзаца и 550 знаков. Используй детали и контекст исходников без выдумок и повторов.",
     "scores": null
+   },
+   {
+    "id": "hally-obyasnil-chto-privelo-k-vyletu-team-spirit-iz-pgl-major-singapore-2026",
+    "at": "2026-12-17T16:37:05.138872+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Hally объяснил, что привело к вылету Team Spirit из PGL Major Singapore 2026",
+    "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/matvey-kislyak-nado-menyat-podhod-esli-v-21-god-ty-igraesh-v-kfk-2487363/",
+    "at": "2026-12-17T16:39:51.770596+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Матвей Кисляк: «Надо менять подход, если в 21 год ты играешь в КФК»",
+    "error": "AttributeError"
    }
   ],
   "deferred": {
-   "18adbbbc447f2f20065d": "2026-12-17T19:34:18.705904+03:00",
-   "e685c1a368395ad12e0d": "2026-12-17T19:34:18.705904+03:00",
    "756534dcd9a1b4debcf6": "2026-12-17T19:40:53.041458+03:00",
    "48b088e9312c2375a79d": "2026-12-17T19:40:53.041458+03:00",
    "a24dc0599878dfdf9c82": "2026-12-17T19:40:53.041458+03:00",
@@ -133599,7 +133597,13 @@
    "b154c17ddf276bef9c3d": "2026-12-17T19:45:48.300164+03:00",
    "9da534051ccbb4e8c3b6": "2026-12-17T19:45:48.300164+03:00",
    "d7e17e662490b3c4b282": "2026-12-17T19:45:48.300164+03:00",
-   "1fe1cf44ae5cc105c239": "2026-12-17T19:45:48.300164+03:00"
+   "1fe1cf44ae5cc105c239": "2026-12-17T19:45:48.300164+03:00",
+   "e9922a72a8460fdaaa20": "2026-12-17T19:44:35.368138+03:00",
+   "b475ee39c509f980bf35": "2026-12-17T19:44:35.368138+03:00",
+   "e685c1a368395ad12e0d": "2026-12-17T19:54:35.368138+03:00",
+   "1232fda2f06f1f4cec82": "2026-12-17T19:54:35.368138+03:00",
+   "7759473aca30ecd39f46": "2026-12-17T19:54:35.368138+03:00",
+   "c2e4ca48b12a91a6144e": "2026-12-17T19:54:35.368138+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
