@@ -529,7 +529,7 @@
   "https://www.sport-express.ru/obshchestvo/news/finskiy-politik-mema-obvinil-es-v-politizacii-sporta-iz-za-sankciy-protiv-rossiyan-2487284/",
   "v-dota-2-ispravili-bagi-s-bex-bogg-i-ringmaster"
  ],
- "news_i": 3,
+ "news_i": 0,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1591,7 +1591,7 @@
  "value_day": "2026-12-17",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-17",
- "site_stamp": "1900|12800|2026-12-17 23|6|078d79cd04f45eee",
+ "site_stamp": "1900|12800|2026-12-17 23|6|cc3478a86e41e78e",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1731,7 +1731,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-17T23:15:57.675747+03:00",
+ "news_next": "2026-12-17T23:25:49.245225+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3906,10 +3906,10 @@
    }
   },
   "source": {
-   "last_success": "2026-12-17T19:58:02.259747+00:00",
-   "parsed": 326,
-   "added": 43,
-   "discovered_matches": 15,
+   "last_success": "2026-12-17T20:19:49.245225+00:00",
+   "parsed": 327,
+   "added": 61,
+   "discovered_matches": 18,
    "pages": 16,
    "errors": [],
    "parsed_by_sport": {
@@ -3922,13 +3922,13 @@
    }
   },
   "error": null,
-  "tips": 52832,
+  "tips": 52853,
   "snapshots": 1182,
-  "unmapped_markets": 76807,
-  "quote_matches": 722
+  "unmapped_markets": 76847,
+  "quote_matches": 723
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-17T23:15:57.261814+03:00",
+  "last_poll": "2026-12-17T23:19:49.245225+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -133185,37 +133185,47 @@
   "usage_day": "2026-12-17",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 153,
-    "tokens": 101358,
-    "rate_limited": 84
+    "requests": 155,
+    "tokens": 102962,
+    "rate_limited": 85
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 137,
-    "tokens": 74705,
-    "rate_limited": 82
+    "requests": 139,
+    "tokens": 75759,
+    "rate_limited": 83
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 295,
+    "requests": 302,
     "tokens": 0,
-    "rate_limited": 295
+    "rate_limited": 302
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 304,
+    "requests": 311,
     "tokens": 85283,
-    "rate_limited": 278
+    "rate_limited": 285
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 503,
-    "tokens": 906274,
+    "requests": 512,
+    "tokens": 922926,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2547
+    "tokens": 2572
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -133231,29 +133241,48 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1143
+    "tokens": 1296
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2906
+    "tokens": 2801
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2968
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": "unavailable",
+    "error": "ReadTimeout"
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/zaschitnik-minskogo-dinamo-kalinin-blizok-k-perehodu-v-krylya-sovetov-2487336/",
-    "at": "2026-12-17T15:58:24.406791+00:00",
-    "status": "no_valid_draft",
-    "title": "Защитник минского «Динамо» Калинин близок к переходу в «Крылья Советов»"
-   },
-   {
-    "id": "hally-obyasnil-chto-privelo-k-vyletu-team-spirit-iz-pgl-major-singapore-2026",
-    "at": "2026-12-17T16:00:25.165007+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Hally объяснил, что привело к вылету Team Spirit из PGL Major Singapore 2026",
-    "error": "AttributeError"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/kanchelskis-zenit-stanet-chempionom-v-etom-sezone-ostalnym-budet-trudno-borotsya-s-komandoy-semaka-2487338/",
     "at": "2026-12-17T16:04:20.021713+00:00",
@@ -133818,20 +133847,36 @@
     "status": "embeddings_unavailable",
     "title": "Hally объяснил, что привело к вылету Team Spirit из PGL Major Singapore 2026",
     "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/kanchelskis-zenit-stanet-chempionom-v-etom-sezone-ostalnym-budet-trudno-borotsya-s-komandoy-semaka-2487338/",
+    "at": "2026-12-17T20:25:07.106540+00:00",
+    "status": "unsupported_name",
+    "title": "Канчельскис: «Зенит» станет чемпионом в этом сезоне, остальным будет трудно бороться с командой Семака»",
+    "review_reason": "",
+    "scores": null
+   },
+   {
+    "id": "soosnovatel-paragon-odno-iz-moikh-lyubimykh-reshenii-vvedeniye-dopolnitelnoi",
+    "at": "2026-12-17T20:31:06.720720+00:00",
+    "status": "quality_threshold",
+    "title": "Сооснователь Paragon: «Одно из моих любимых решений — введение дополнительной задержки для комьюнити-кастеров Dota 2»",
+    "review_reason": "Исправь замечания: not_long_copy, complete_sentences. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
    }
   ],
   "deferred": {
-   "a24dc0599878dfdf9c82": "2026-12-17T23:18:02.259747+03:00",
-   "36e5241666edc580e992": "2026-12-17T23:18:02.259747+03:00",
-   "08d13612a3c5b58d7590": "2026-12-17T23:18:02.259747+03:00",
-   "6e99868015da611b2c14": "2026-12-17T23:18:02.259747+03:00",
    "02210196d5eb0313f178": "2026-12-17T23:23:13.522265+03:00",
    "96380ac385cf32bd00da": "2026-12-17T23:33:57.675747+03:00",
    "c7235728f06a3650cdbc": "2026-12-17T23:33:57.675747+03:00",
    "15b093f782a371319e5d": "2026-12-17T23:33:57.675747+03:00",
    "a8564c9ca21c2a72cccc": "2026-12-17T23:33:57.675747+03:00",
    "cb4c903a93dfcb3e66ca": "2026-12-17T23:33:57.675747+03:00",
-   "2c789a749d7f2eddd848": "2026-12-17T23:33:57.675747+03:00"
+   "2c789a749d7f2eddd848": "2026-12-17T23:33:57.675747+03:00",
+   "756534dcd9a1b4debcf6": "2026-12-17T23:39:49.245225+03:00",
+   "6e99868015da611b2c14": "2026-12-17T23:39:49.245225+03:00",
+   "30ee72cb01df0e117088": "2026-12-17T23:39:49.245225+03:00",
+   "76c94657dd6eebb0a1ed": "2026-12-17T23:39:49.245225+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
