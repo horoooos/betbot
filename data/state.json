@@ -1731,7 +1731,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-17T10:45:09.601476+03:00",
+ "news_next": "2026-12-17T10:53:09.628244+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3927,7 +3927,7 @@
   "quote_matches": 719
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-17T10:45:09.516279+03:00",
+  "last_poll": "2026-12-17T10:47:09.628244+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -132751,13 +132751,13 @@
   "usage_day": "2026-12-17",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 32,
-    "tokens": 19164,
-    "rate_limited": 19
+    "requests": 36,
+    "tokens": 23670,
+    "rate_limited": 20
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 29,
-    "tokens": 12379,
+    "requests": 31,
+    "tokens": 15555,
     "rate_limited": 19
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -132781,37 +132781,21 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1715
+    "tokens": 1742
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 929
+    "status": 429
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1941
+    "tokens": 1061
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/hockey/khl/news/vaysfeld-obyasnil-pochemu-sudi-zaschitali-pobednyy-gol-spartaka-v-derbi-s-dinamo-2486967/",
-    "at": "2026-12-16T17:02:42.516826+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Вайсфельд объяснил, почему судьи засчитали победный гол «Спартака» в дерби с «Динамо»",
-    "error": "AttributeError"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/agent-zhigo-soobschil-chto-ne-vedet-peregovory-o-vozmozhnom-transfere-zaschitnika-v-rodinu-2486910/",
-    "at": "2026-12-16T17:11:27.919492+00:00",
-    "status": "quality_threshold",
-    "title": "Агент Жиго сообщил, что не ведет переговоры о возможном трансфере защитника в «Родину»",
-    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
-    "scores": null
-   },
    {
     "id": "roblox-stala-kibersportivnoi-distsiplinoi-i-voshla-v-programmu-esports-nations",
     "at": "2026-12-16T17:13:03.767524+00:00",
@@ -133376,15 +133360,22 @@
     "status": "embeddings_unavailable",
     "title": "«Бруклин» проиграл «Далласу», Дёмин набрал 16 очков",
     "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/england/news/the-telegraph-arsenal-poka-ne-nachal-peregovory-o-prodlenii-kontraktov-s-havercem-i-edegorom-2487150/",
+    "at": "2026-12-17T07:47:55.547080+00:00",
+    "status": "embeddings_unavailable",
+    "title": "The Telegraph: «Арсенал» пока не начал переговоры о продлении контрактов с Хаверцем и Эдегором",
+    "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/italy/news/trener-fiorentiny-vanoli-posle-pobedy-nad-napoli-v-kubke-italii-ya-ni-na-minutu-ne-somnevalsya-v-rebyatah-2487136/",
+    "at": "2026-12-17T07:48:10.214072+00:00",
+    "status": "copyeditor_unavailable",
+    "title": "Тренер «Фиорентины» Ваноли после победы над «Наполи» в Кубке Италии: «Я ни на минуту не сомневался в ребятах»"
    }
   ],
   "deferred": {
-   "ccf206cd94c7ed668375": "2026-12-17T10:39:20.701242+03:00",
-   "e8b8a336c839eac25c71": "2026-12-17T10:39:20.701242+03:00",
-   "fceb03b164ca6ef1fa41": "2026-12-17T10:39:20.701242+03:00",
-   "3e5b9f9e42dd535a0399": "2026-12-17T10:39:20.701242+03:00",
-   "b9f45617eda71da440c9": "2026-12-17T10:39:20.701242+03:00",
-   "a9be799174b691e2c1fb": "2026-12-17T10:39:20.701242+03:00",
    "90acf74899973e4353a4": "2026-12-17T10:49:10.448582+03:00",
    "46b14aad15bfaca0da1c": "2026-12-17T10:49:10.448582+03:00",
    "6d8d41735c660e69eab0": "2026-12-17T10:49:10.448582+03:00",
@@ -133403,7 +133394,12 @@
    "51eab220ad927f386526": "2026-12-17T10:57:09.444002+03:00",
    "2431dbdc5374da433bb1": "2026-12-17T10:57:09.444002+03:00",
    "8bb22d4fad98fb63bb3b": "2026-12-17T10:57:09.444002+03:00",
-   "bbe1c0d56d0ba5f4638a": "2026-12-17T10:59:09.601476+03:00"
+   "bbe1c0d56d0ba5f4638a": "2026-12-17T10:59:09.601476+03:00",
+   "b9f45617eda71da440c9": "2026-12-17T11:07:09.628244+03:00",
+   "ccf206cd94c7ed668375": "2026-12-17T10:57:09.628244+03:00",
+   "a2a5d521c3d1fd86bba1": "2026-12-17T11:07:09.628244+03:00",
+   "a9be799174b691e2c1fb": "2026-12-17T11:07:09.628244+03:00",
+   "e8b8a336c839eac25c71": "2026-12-17T10:57:09.628244+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
