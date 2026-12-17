@@ -527,7 +527,7 @@
   "voodoosh-o-patche-i-novom-geroye-v-dota-2-na-moi-vzglyad-yeto-proryv",
   "https://www.sport-express.ru/football/rfpl/news/shvarc-priznan-luchshim-trenerom-rpl-po-itogam-noyabrya-i-dekabrya-2487197/"
  ],
- "news_i": 2,
+ "news_i": 5,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1739,7 +1739,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-17T15:42:54.261058+03:00",
+ "news_next": "2026-12-17T15:45:04.143713+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3937,7 +3937,7 @@
   "quote_matches": 720
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-17T15:41:04.042695+03:00",
+  "last_poll": "2026-12-17T15:43:04.143713+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -132809,67 +132809,88 @@
   "usage_day": "2026-12-17",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 70,
+    "requests": 71,
     "tokens": 62543,
-    "rate_limited": 25
+    "rate_limited": 26
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 51,
-    "tokens": 43945,
-    "rate_limited": 23
+    "requests": 55,
+    "tokens": 48849,
+    "rate_limited": 24
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 74,
+    "requests": 79,
     "tokens": 0,
-    "rate_limited": 74
+    "rate_limited": 79
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 82,
-    "tokens": 78591,
-    "rate_limited": 58
+    "requests": 88,
+    "tokens": 85283,
+    "rate_limited": 62
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 91,
-    "tokens": 167899,
+    "requests": 97,
+    "tokens": 181242,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1550
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 938
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1769
+    "tokens": 2797
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1050
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 3149
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 3260
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-berdyev-ne-vozglavit-lokomotiv-iz-za-raznoglasiy-po-usloviyam-kontrakta-2487010/",
-    "at": "2026-12-16T18:45:43.806442+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Источник: Бердыев не возглавит «Локомотив» из-за разногласий по условиям контракта",
-    "error": "AttributeError"
-   },
-   {
-    "id": "ramzes666-o-porazhenii-v-nominatsii-luchshii-dota-strimer-na-slay-2026-pobrili",
-    "at": "2026-12-16T18:50:59.281886+00:00",
-    "status": "editor_rejected",
-    "title": "RAMZES666 о поражении в номинации «лучший Dota-стример» на SLAY 2026: «Побрили, как всегда. Главный лох года, походу»",
-    "review_reason": "В абзаце 1 числа 2,5 не подтверждены фрагментами",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-berdyev-ne-vozglavit-lokomotiv-iz-za-raznoglasiy-po-usloviyam-kontrakta-2487010/",
     "at": "2026-12-16T18:54:04.744237+00:00",
@@ -133428,26 +133449,24 @@
     "status": "embeddings_unavailable",
     "title": "HeavyGod и makazze попали в символическую сборную PGL Major Singapore 2026",
     "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/hockey/nhl/news/prezident-fhr-vladislav-tretyak-aleksandr-ovechkin-molodec-nadeyus-ves-svoy-plan-on-ispolnit-2487201/",
+    "at": "2026-12-17T12:48:46.776972+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Третьяк: «Овечкин — молодец. Надеюсь, весь свой план он исполнит»",
+    "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/stavki-na-sport/prognozy/news/real-avila-real-prognoz-na-match-kubka-ispanii-17-dekabrya-2026-goda-2487256/",
+    "at": "2026-12-17T12:53:25.723860+00:00",
+    "status": "editor_rejected",
+    "title": "«Реал» забил девять мячей за два матча. Мадридцы разгромят клуб из четвертого дивизиона",
+    "review_reason": "В абзаце 0 числа 23:00 не подтверждены.",
+    "scores": null
    }
   ],
   "deferred": {
-   "11e92c06da46b8fab0e9": "2026-12-17T15:38:19.291854+03:00",
-   "afcc79dc0e6cd8c8bab9": "2026-12-17T15:38:19.291854+03:00",
-   "e047ee2567e74799b599": "2026-12-17T15:38:19.291854+03:00",
-   "4d80d423f1927665ed59": "2026-12-17T15:38:19.291854+03:00",
-   "4c4d88e55c641337a72a": "2026-12-17T15:38:19.291854+03:00",
-   "716ad9b71cd82793bd10": "2026-12-17T15:40:19.773774+03:00",
-   "a92eeac180b65269fc7e": "2026-12-17T15:40:19.773774+03:00",
-   "39e36de8c9e3597b7e01": "2026-12-17T15:40:19.773774+03:00",
-   "a2a5d521c3d1fd86bba1": "2026-12-17T15:40:19.773774+03:00",
-   "f36cf1ce8b438cc1e5ab": "2026-12-17T15:40:19.773774+03:00",
-   "290e38f28ccbb52a8bd4": "2026-12-17T15:40:19.773774+03:00",
-   "b3cfd89021d311b0ac32": "2026-12-17T15:42:19.790490+03:00",
-   "1a2f13e88a6c46d9a39c": "2026-12-17T15:42:19.790490+03:00",
-   "74a5262276c20abec534": "2026-12-17T15:42:19.790490+03:00",
-   "ce055c9a1de1e04d9d55": "2026-12-17T15:42:19.790490+03:00",
-   "6eb71d42ef4f2c47bb70": "2026-12-17T15:42:19.790490+03:00",
-   "9fa83355df5287f9be1b": "2026-12-17T15:42:19.790490+03:00",
    "e685c1a368395ad12e0d": "2026-12-17T15:46:19.352994+03:00",
    "1232fda2f06f1f4cec82": "2026-12-17T15:46:19.352994+03:00",
    "8608b8f6ffc46ff96bba": "2026-12-17T15:46:19.352994+03:00",
@@ -133462,7 +133481,13 @@
    "6d8d41735c660e69eab0": "2026-12-17T15:56:54.261058+03:00",
    "14e35474df5bdecd0dc4": "2026-12-17T15:56:54.261058+03:00",
    "7759473aca30ecd39f46": "2026-12-17T15:56:54.261058+03:00",
-   "d92ff4a89701ed41fd27": "2026-12-17T15:56:54.261058+03:00"
+   "d92ff4a89701ed41fd27": "2026-12-17T15:56:54.261058+03:00",
+   "e93745f704c23e57a0b6": "2026-12-17T16:03:04.143713+03:00",
+   "a92eeac180b65269fc7e": "2026-12-17T16:03:04.143713+03:00",
+   "39e36de8c9e3597b7e01": "2026-12-17T15:53:04.143713+03:00",
+   "b3cfd89021d311b0ac32": "2026-12-17T16:03:04.143713+03:00",
+   "1a2f13e88a6c46d9a39c": "2026-12-17T16:03:04.143713+03:00",
+   "318f00dccecf0451ed37": "2026-12-17T16:03:04.143713+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
