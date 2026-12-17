@@ -529,7 +529,7 @@
   "https://www.sport-express.ru/obshchestvo/news/finskiy-politik-mema-obvinil-es-v-politizacii-sporta-iz-za-sankciy-protiv-rossiyan-2487284/",
   "v-dota-2-ispravili-bagi-s-bex-bogg-i-ringmaster"
  ],
- "news_i": 3,
+ "news_i": 6,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1558,7 +1558,9 @@
      "000000",
      "DA0308"
     ],
-    "label": "Победа: Фрайбург"
+    "label": "Победа: Фрайбург",
+    "win": true,
+    "score": "0:3"
    },
    {
     "sport": "football",
@@ -1589,13 +1591,13 @@
   "odds": 1.7677814700000003,
   "day": "2026-12-17",
   "stake_pct": 0.5,
-  "done": false
+  "done": true
  },
  "streak_posted": 0,
  "value_day": "2026-12-17",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-17",
- "site_stamp": "1903|12807|2026-12-18 00|6|5454f749034e074d",
+ "site_stamp": "1903|12808|2026-12-18 01|6|5454f749034e074d",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1739,7 +1741,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-18T01:00:18.698509+03:00",
+ "news_next": "2026-12-18T01:08:30.580743+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -1778,7 +1780,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 12807,
+ "dz_last": 12808,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -2119,7 +2121,7 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 12807,
+ "vk_story_last": 12808,
  "vk_story_err": null,
  "push_weekly": "2026-49",
  "vk_story_at": 1797382300.6189673,
@@ -3936,7 +3938,7 @@
   "quote_matches": 728
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-18T00:58:18.698509+03:00",
+  "last_poll": "2026-12-18T01:06:30.580743+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -4788,8 +4790,6 @@
    "401910127": "post",
    "401910128": "post",
    "401910129": "post",
-   "401900852": "post",
-   "401901985": "post",
    "401896749": "post",
    "401938088": "post",
    "401938085": "post",
@@ -4826,7 +4826,7 @@
    "401915619": "post",
    "401915621": "post",
    "401915618": "post",
-   "401915620": "in",
+   "401915620": "post",
    "401915617": "post",
    "401915616": "post",
    "401915622": "post",
@@ -4871,7 +4871,10 @@
    "401878914": "pre",
    "401937571": "pre",
    "401880078": "pre",
-   "401938809": "pre"
+   "401938809": "pre",
+   "401877501": "pre",
+   "401877498": "pre",
+   "401892121": "pre"
   },
   "daily": {
    "day": "2026-12-18"
@@ -69562,7 +69565,7 @@
     "profit_pct": 1.325
    },
    "football|E3|401881214": {
-    "status": "open",
+    "status": "settled",
     "id": "401881214",
     "sport": "football",
     "div": "E3",
@@ -69665,7 +69668,10 @@
        "price_kind": "author_recorded"
       }
      ]
-    }
+    },
+    "settled_at": "2026-12-17T22:06:30.580743+00:00",
+    "hit": true,
+    "profit_pct": 1.285
    }
   }
  },
@@ -133197,42 +133203,53 @@
   "usage_day": "2026-12-18",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 10,
-    "tokens": 4750,
-    "rate_limited": 7
+    "requests": 12,
+    "tokens": 6290,
+    "rate_limited": 8
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 10,
-    "tokens": 2989,
-    "rate_limited": 7
+    "requests": 12,
+    "tokens": 3953,
+    "rate_limited": 8
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 32,
+    "requests": 33,
     "tokens": 0,
-    "rate_limited": 32
+    "rate_limited": 33
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 32,
+    "requests": 33,
     "tokens": 0,
-    "rate_limited": 32
+    "rate_limited": 33
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 48,
-    "tokens": 90785,
+    "requests": 49,
+    "tokens": 92560,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1540
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
     "status": 429
    },
    {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 2947
+    "tokens": 964
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -133248,71 +133265,10 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1608
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 3132
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2793
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1349
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2655
+    "tokens": 1775
    }
   ],
   "checks": [
-   {
-    "id": "heavygod-i-makazze-popali-v-simvolicheskuyu-sbornuyu-pgl-major-singapore-2026",
-    "at": "2026-12-17T16:59:01.241747+00:00",
-    "status": "embeddings_unavailable",
-    "title": "HeavyGod и makazze попали в символическую сборную PGL Major Singapore 2026",
-    "error": "AttributeError"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/kanchelskis-zenit-stanet-chempionom-v-etom-sezone-ostalnym-budet-trudno-borotsya-s-komandoy-semaka-2487338/",
     "at": "2026-12-17T17:02:01.641154+00:00",
@@ -133883,6 +133839,13 @@
     "status": "embeddings_unavailable",
     "title": "Сооснователь Paragon: «Одно из моих любимых решений — введение дополнительной задержки для комьюнити-кастеров Dota 2»",
     "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-cska-nachal-peregovory-po-forvardu-flamengo-pedro-posle-sryva-transfera-viverosa-2487477/",
+    "at": "2026-12-17T22:08:25.565841+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Источник: ЦСКА начал переговоры по форварду «Фламенго» Педро после срыва трансфера Вивероса",
+    "error": "AttributeError"
    }
   ],
   "deferred": {
@@ -133892,7 +133855,13 @@
    "96380ac385cf32bd00da": "2026-12-18T01:18:18.698509+03:00",
    "6d3466ca042cef0bf109": "2026-12-18T01:18:18.698509+03:00",
    "2f31529a3d7af529ea03": "2026-12-18T01:18:18.698509+03:00",
-   "d7732ed2ecbc095d8ce1": "2026-12-18T01:18:18.698509+03:00"
+   "d7732ed2ecbc095d8ce1": "2026-12-18T01:18:18.698509+03:00",
+   "f12dbb50fd2f4f67cbcc": "2026-12-18T01:26:30.580743+03:00",
+   "f8e854fa9d1abb8db2bb": "2026-12-18T01:16:30.580743+03:00",
+   "06504eeb9731872b3c99": "2026-12-18T01:26:30.580743+03:00",
+   "6e99868015da611b2c14": "2026-12-18T01:26:30.580743+03:00",
+   "30ee72cb01df0e117088": "2026-12-18T01:26:30.580743+03:00",
+   "720bdb16c87a8a3399c1": "2026-12-18T01:26:30.580743+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
