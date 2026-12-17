@@ -521,7 +521,7 @@
   "ne-udivlyus-yesli-ti-2027-ne-budet-valve-ne-govorila-chto-on-budet-intervyu-s-ns",
   "https://www.sport-express.ru/football/rfpl/news/evgeniy-bushmanov-aleksandr-maksimenko-otlichnyy-vratar-svoih-vospitannikov-nuzhno-sohranyat-v-komande-2487196/"
  ],
- "news_i": 4,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1733,7 +1733,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-17T12:22:15.827178+03:00",
+ "news_next": "2026-12-17T12:26:15.865106+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3929,7 +3929,7 @@
   "quote_matches": 719
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-17T12:22:15.266475+03:00",
+  "last_poll": "2026-12-17T12:24:15.865106+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -132754,13 +132754,13 @@
   "usage_day": "2026-12-17",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 63,
+    "requests": 64,
     "tokens": 56081,
-    "rate_limited": 22
+    "rate_limited": 23
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 51,
-    "tokens": 49495,
+    "requests": 54,
+    "tokens": 54273,
     "rate_limited": 19
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -132782,31 +132782,29 @@
   "last_ai_events": [
    {
     "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1708
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 903
+    "tokens": 1827
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1739
+    "tokens": 909
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 2042
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-palmeyras-otkazal-cska-v-transfere-lopesa-na-fone-interesa-barselony-i-manchester-yunayted-2486986/",
-    "at": "2026-12-16T18:10:47.925399+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Источник: «Палмейрас» отказал ЦСКА в трансфере Лопеса на фоне интереса «Барселоны» и «Манчестер Юнайтед»",
-    "error": "AttributeError"
-   },
    {
     "id": "rostislav-999-stal-strimerom-goda-po-dota-2-na-slay-2026-chetvertyi-raz-podryad",
     "at": "2026-12-16T18:17:41.193579+00:00",
@@ -133375,11 +133373,16 @@
     "status": "embeddings_unavailable",
     "title": "Шварц признан лучшим тренером РПЛ по итогам ноября и декабря",
     "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/kanchelskis-nazval-semaka-luchshim-rossiyskim-trenerom-uzhe-ne-pervyy-god-daet-rezultat-nesmotrya-na-trudnosti-2487188/",
+    "at": "2026-12-17T09:25:02.085617+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Канчельскис назвал Семака лучшим российским тренером: «Уже не первый год дает результат, несмотря на трудности»",
+    "error": "AttributeError"
    }
   ],
   "deferred": {
-   "eee3c235da03027f3658": "2026-12-17T12:23:34.981385+03:00",
-   "f55e4cfd8c5b3049cb6c": "2026-12-17T12:23:34.981385+03:00",
    "ccf206cd94c7ed668375": "2026-12-17T12:26:15.148594+03:00",
    "e8b8a336c839eac25c71": "2026-12-17T12:26:15.148594+03:00",
    "39e36de8c9e3597b7e01": "2026-12-17T12:26:15.148594+03:00",
@@ -133401,7 +133404,13 @@
    "c372d376296bbdc61d63": "2026-12-17T12:40:15.827178+03:00",
    "6d8d41735c660e69eab0": "2026-12-17T12:40:15.827178+03:00",
    "14e35474df5bdecd0dc4": "2026-12-17T12:40:15.827178+03:00",
-   "20e9bfe494d473ba5065": "2026-12-17T12:40:15.827178+03:00"
+   "20e9bfe494d473ba5065": "2026-12-17T12:40:15.827178+03:00",
+   "eee3c235da03027f3658": "2026-12-17T12:44:15.865106+03:00",
+   "f55e4cfd8c5b3049cb6c": "2026-12-17T12:44:15.865106+03:00",
+   "50a1a088ae8e769295c7": "2026-12-17T12:44:15.865106+03:00",
+   "7cc805e8f9c05f18fd40": "2026-12-17T12:34:15.865106+03:00",
+   "a9be799174b691e2c1fb": "2026-12-17T12:44:15.865106+03:00",
+   "51eab220ad927f386526": "2026-12-17T12:44:15.865106+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
