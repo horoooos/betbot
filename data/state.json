@@ -527,7 +527,7 @@
   "voodoosh-o-patche-i-novom-geroye-v-dota-2-na-moi-vzglyad-yeto-proryv",
   "https://www.sport-express.ru/football/rfpl/news/shvarc-priznan-luchshim-trenerom-rpl-po-itogam-noyabrya-i-dekabrya-2487197/"
  ],
- "news_i": 4,
+ "news_i": 2,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1739,7 +1739,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-17T17:34:50.808299+03:00",
+ "news_next": "2026-12-17T17:39:52.620231+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3936,7 +3936,7 @@
   "quote_matches": 720
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-17T17:32:50.808299+03:00",
+  "last_poll": "2026-12-17T17:37:52.620231+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -132870,28 +132870,28 @@
   "usage_day": "2026-12-17",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 88,
+    "requests": 89,
     "tokens": 71633,
-    "rate_limited": 37
+    "rate_limited": 38
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 72,
+    "requests": 73,
     "tokens": 55572,
-    "rate_limited": 35
+    "rate_limited": 36
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 113,
+    "requests": 116,
     "tokens": 0,
-    "rate_limited": 113
+    "rate_limited": 116
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 122,
+    "requests": 125,
     "tokens": 85283,
-    "rate_limited": 96
+    "rate_limited": 99
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 157,
-    "tokens": 277971,
+    "requests": 163,
+    "tokens": 288260,
     "rate_limited": 0
    }
   },
@@ -132900,62 +132900,10 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1803
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1010
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1618
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2314
+    "tokens": 2019
    }
   ],
   "checks": [
-   {
-    "id": "rostislav-999-stal-strimerom-goda-po-dota-2-na-slay-2026-chetvertyi-raz-podryad",
-    "at": "2026-12-16T20:26:10.809400+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Rostislav_999 стал стримером года по Dota 2 на SLAY 2026 четвертый раз подряд",
-    "error": "AttributeError"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-berdyev-ne-vozglavit-lokomotiv-iz-za-raznoglasiy-po-usloviyam-kontrakta-2487010/",
-    "at": "2026-12-16T20:32:02.640599+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Источник: Бердыев не возглавит «Локомотив» из-за разногласий по условиям контракта",
-    "error": "AttributeError"
-   },
    {
     "id": "chopper-shadowkek-i-strogo-poboryut-sya-za-zvaniye-luchshego-strimera-cs2-na",
     "at": "2026-12-16T20:35:30.000470+00:00",
@@ -133510,6 +133458,20 @@
     "title": "Глава Татарстана Минниханов встретился с новым главным тренером «Рубина» Кузьминым",
     "review_reason": "В тексте нет утверждения о том, что 25 плюс 5 бонусов не равно 25 включая 5.",
     "scores": null
+   },
+   {
+    "id": "heavygod-i-makazze-popali-v-simvolicheskuyu-sbornuyu-pgl-major-singapore-2026",
+    "at": "2026-12-17T14:41:38.719993+00:00",
+    "status": "editor_rejected",
+    "title": "HeavyGod и makazze попали в символическую сборную PGL Major Singapore 2026",
+    "review_reason": "25 плюс 5 бонусов не равно 25 включая 5; до 25 не равно точная сумма",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/bodylevskiy-pokinul-post-direktora-po-kommunikaciyam-lokomotiva-2487309/",
+    "at": "2026-12-17T14:42:36.427559+00:00",
+    "status": "no_valid_draft",
+    "title": "Бодылевский покинул пост директора по коммуникациям «Локомотива»"
    }
   ],
   "deferred": {
@@ -133527,7 +133489,13 @@
    "4e99ad71adf58b9e105c": "2026-12-17T17:52:50.808299+03:00",
    "a92eeac180b65269fc7e": "2026-12-17T17:52:50.808299+03:00",
    "39e36de8c9e3597b7e01": "2026-12-17T17:52:50.808299+03:00",
-   "53fe8648a8d15903a666": "2026-12-17T17:52:50.808299+03:00"
+   "53fe8648a8d15903a666": "2026-12-17T17:52:50.808299+03:00",
+   "e685c1a368395ad12e0d": "2026-12-17T17:57:52.620231+03:00",
+   "48b088e9312c2375a79d": "2026-12-17T17:57:52.620231+03:00",
+   "2d34385ed584e4d00f32": "2026-12-17T17:47:52.620231+03:00",
+   "1232fda2f06f1f4cec82": "2026-12-17T17:57:52.620231+03:00",
+   "7759473aca30ecd39f46": "2026-12-17T17:57:52.620231+03:00",
+   "d92ff4a89701ed41fd27": "2026-12-17T17:57:52.620231+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
