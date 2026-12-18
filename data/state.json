@@ -538,7 +538,7 @@
   "https://www.sport-express.ru/hockey/khl/news/solovev-o-perestanovkah-v-shanhay-dregons-chto-to-nuzhno-bylo-menyat-i-poka-eto-rabotaet-2487572/",
   "vladragovsky-sdelal-kosplei-na-vzryvchatku-iz-cs2"
  ],
- "news_i": 0,
+ "news_i": 4,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1606,7 +1606,7 @@
  "value_day": "2026-12-18",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-18",
- "site_stamp": "1910|12881|2026-12-18 22|6|65e51b698da262bc",
+ "site_stamp": "1911|12883|2026-12-18 22|6|fa0291c0ee5059c1",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1747,7 +1747,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-18T22:22:10.495086+03:00",
+ "news_next": "2026-12-18T22:30:11.264188+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -1787,7 +1787,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 12881,
+ "dz_last": 12883,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -2128,7 +2128,7 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 12881,
+ "vk_story_last": 12883,
  "vk_story_err": null,
  "push_weekly": "2026-51",
  "vk_story_at": 1797382300.6189673,
@@ -3863,15 +3863,15 @@
   "model": {
    "weight": 0.0,
    "status": "baseline_better",
-   "settled_matches": 536,
+   "settled_matches": 537,
    "required_matches": 100,
-   "trained_at": "2026-12-18T17:02:16.683071+00:00",
+   "trained_at": "2026-12-18T19:24:11.264188+00:00",
    "candidate_weight": 0.0,
    "train_matches": 427,
-   "validation_matches": 109,
+   "validation_matches": 110,
    "validation_from": "2026-12-10T00:00:00+00:00",
-   "validation_logloss": 3.036016183802582,
-   "validation_baseline_logloss": 3.036016183802582
+   "validation_logloss": 3.0317929859132455,
+   "validation_baseline_logloss": 3.0317929859132455
   },
   "sport_models": {
    "hockey": {
@@ -3945,7 +3945,7 @@
   "quote_matches": 752
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-18T22:22:10.383586+03:00",
+  "last_poll": "2026-12-18T22:24:11.264188+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -4842,7 +4842,7 @@
    "401888363": "post",
    "401888219": "post",
    "401937565": "post",
-   "401875016": "in",
+   "401875016": "post",
    "401885015": "in",
    "401885012": "in",
    "401875503": "in",
@@ -135084,28 +135084,28 @@
   "usage_day": "2026-12-18",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 157,
+    "requests": 158,
     "tokens": 94735,
-    "rate_limited": 91
+    "rate_limited": 92
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 151,
+    "requests": 152,
     "tokens": 87610,
-    "rate_limited": 84
+    "rate_limited": 85
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 307,
+    "requests": 311,
     "tokens": 0,
-    "rate_limited": 307
+    "rate_limited": 311
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 316,
+    "requests": 320,
     "tokens": 106279,
-    "rate_limited": 284
+    "rate_limited": 288
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 493,
-    "tokens": 890456,
+    "requests": 500,
+    "tokens": 901553,
     "rate_limited": 0
    }
   },
@@ -135114,7 +135114,7 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1946
+    "tokens": 2531
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -135129,37 +135129,11 @@
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1120
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1957
+    "status": "unavailable",
+    "error": "ReadTimeout"
    }
   ],
   "checks": [
-   {
-    "id": "spunj-na-99-uveren-chto-k-meidzhoru-v-buyenos-airese-v-sorevnovatelnyi-mappul",
-    "at": "2026-12-18T13:28:56.590848+00:00",
-    "status": "embeddings_unavailable",
-    "title": "SPUNJ: «На 99% уверен, что к мейджору в Буэнос-Айресе в соревновательный маппул вернут Cobblestone»",
-    "error": "AttributeError"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/timoschuk-posovetoval-glushenkovu-stavit-interesy-zenita-vyshe-lichnyh-2487665/",
-    "at": "2026-12-18T13:30:30.359761+00:00",
-    "status": "copyeditor_unavailable",
-    "title": "Тимощук посоветовал Глушенкову ставить интересы «Зенита» выше личных"
-   },
-   {
-    "id": "alohadance-lyudi-v-turbo-poteyut-nerealno-dlya-nikh-yeto-i-yest-vsya-dota-2",
-    "at": "2026-12-18T13:31:43.029765+00:00",
-    "status": "embeddings_unavailable",
-    "title": "ALOHADANCE: «Люди в Turbo потеют нереально. Для них это и есть вся Dota 2»",
-    "error": "AttributeError"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/zenit-krasnodar-lokomotiv-dinamo-spartak-i-cska-primut-uchastie-v-zimnem-kubke-rpl-2487676/",
     "at": "2026-12-18T13:33:25.929277+00:00",
@@ -135703,13 +135677,31 @@
     "status": "embeddings_unavailable",
     "title": "Ринат Билялетдинов о возможном назначении Бердыева в «Локомотив»: «Команде нужен человек с опытом»",
     "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/dmitriy-kuznecov-o-vozmozhnom-perehode-golovina-v-spartak-seychas-nevazhno-kakaya-krov-v-tebe-techet-2487819/",
+    "at": "2026-12-18T19:27:02.956399+00:00",
+    "status": "copyeditor_unavailable",
+    "title": "Дмитрий Кузнецов о возможном переходе Головина в «Спартак»: «Сейчас неважно, какая кровь в тебе течет?»"
+   },
+   {
+    "id": "jerry-cs2-smotryat-milliony-a-professionalizma-tam-kak-besplatnykh-skinov-v",
+    "at": "2026-12-18T19:29:33.362078+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Jerry: «CS2 смотрят миллионы, а профессионализма там как бесплатных скинов в кейсе»",
+    "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/mostovoy-vozvraschenie-v-rpl-potencialno-budet-samym-bezrassudnym-postupkom-golovina-2487783/",
+    "at": "2026-12-18T19:34:24.089134+00:00",
+    "status": "copyeditor_unavailable",
+    "title": "Мостовой: «Возвращение в РПЛ потенциально будет самым безрассудным поступком Головина»"
    }
   ],
   "deferred": {
    "1296422c09a6f008a03a": "2026-12-18T22:31:59.767423+03:00",
    "15771c34a31f7fe2a071": "2026-12-18T22:31:59.767423+03:00",
    "b8f679f9151da38f6d99": "2026-12-18T22:31:59.767423+03:00",
-   "4b97f3d2e4f038e93909": "2026-12-18T22:21:59.767423+03:00",
    "7865bdfa5fea65ae339f": "2026-12-18T22:31:59.767423+03:00",
    "d7482824f0f4bf807d11": "2026-12-18T22:31:59.767423+03:00",
    "7333fed962167d185a03": "2026-12-18T22:25:16.388887+03:00",
@@ -135723,7 +135715,12 @@
    "22e2dd067b284df857e5": "2026-12-18T22:40:10.495086+03:00",
    "2c334e7bc4ccd3226f8a": "2026-12-18T22:40:10.495086+03:00",
    "2ea9457761d780bd6328": "2026-12-18T22:40:10.495086+03:00",
-   "469d1ccdaec10e9ae7f2": "2026-12-18T22:40:10.495086+03:00"
+   "469d1ccdaec10e9ae7f2": "2026-12-18T22:40:10.495086+03:00",
+   "c2f7e694493601fec27d": "2026-12-18T22:44:11.264188+03:00",
+   "4b97f3d2e4f038e93909": "2026-12-18T22:34:11.264188+03:00",
+   "5193b8820394fe862263": "2026-12-18T22:34:11.264188+03:00",
+   "a691dfeec059b0985667": "2026-12-18T22:44:11.264188+03:00",
+   "8426a2ea0304277a958a": "2026-12-18T22:34:11.264188+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
@@ -135981,14 +135978,5 @@
    "c888060606060e17"
   ]
  },
- "runtime_recovery": "disk-recovery-20261212",
- "mod_poll": {
-  "key": "I1|401875016",
-  "id": "401875016",
-  "poll": 12850,
-  "post": 12849,
-  "home": "Фрозиноне",
-  "away": "Лацио",
-  "kickoff": "2026-12-18T20:30:00+03:00"
- }
+ "runtime_recovery": "disk-recovery-20261212"
 }
