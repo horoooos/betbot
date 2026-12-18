@@ -538,7 +538,7 @@
   "https://www.sport-express.ru/hockey/khl/news/solovev-o-perestanovkah-v-shanhay-dregons-chto-to-nuzhno-bylo-menyat-i-poka-eto-rabotaet-2487572/",
   "vladragovsky-sdelal-kosplei-na-vzryvchatku-iz-cs2"
  ],
- "news_i": 4,
+ "news_i": 0,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1755,7 +1755,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-18T19:12:56.776494+03:00",
+ "news_next": "2026-12-18T19:18:25.743848+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3951,7 +3951,7 @@
   "quote_matches": 751
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-18T19:10:56.776494+03:00",
+  "last_poll": "2026-12-18T19:16:25.743848+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -134248,53 +134248,36 @@
   "usage_day": "2026-12-18",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 135,
+    "requests": 136,
     "tokens": 83854,
-    "rate_limited": 75
+    "rate_limited": 76
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 129,
+    "requests": 130,
     "tokens": 80589,
-    "rate_limited": 68
+    "rate_limited": 69
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 255,
+    "requests": 259,
     "tokens": 0,
-    "rate_limited": 255
+    "rate_limited": 259
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 264,
+    "requests": 268,
     "tokens": 106279,
-    "rate_limited": 232
+    "rate_limited": 236
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 424,
-    "tokens": 761791,
+    "requests": 430,
+    "tokens": 772744,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
     "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2035
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1038
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -134310,18 +134293,70 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1999
+    "tokens": 2064
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1204
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2099
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2237
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1228
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2121
    }
   ],
   "checks": [
-   {
-    "id": "dochernyaya-kompaniya-og-otvechayushchaya-za-sostav-po-cs2-podala-na-bankrot",
-    "at": "2026-12-18T11:58:33.704165+00:00",
-    "status": "quality_threshold",
-    "title": "Дочерняя компания OG, отвечающая за состав по CS2, подала на банкротство",
-    "review_reason": "Исправь замечания: complete_sentences. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/karasev-udoben-hozyaevam-levnikov-gostyam-kogo-chasche-nakazyvayut-sudi-rpl-2487652/",
     "at": "2026-12-18T12:01:30.135448+00:00",
@@ -134886,13 +134921,17 @@
     "status": "embeddings_unavailable",
     "title": "Губерниев о сравнении Сафонова с Акинфеевым: «По результатам Матвей — лучший вратарь России в новейшей ее истории»",
     "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/basketball/euroleague/news/unikaha-podpisala-kontrakt-s-centrovym-sbornoy-slovenii-maykom-tobi-do-konca-sezona-2026-27-2487733/",
+    "at": "2026-12-18T16:22:14.835658+00:00",
+    "status": "quality_threshold",
+    "title": "«Уникаха» подписала контракт с центровым сборной Словении Тоби",
+    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
    }
   ],
   "deferred": {
-   "8bd2eb3d0edb34bb5e2a": "2026-12-18T19:14:45.752945+03:00",
-   "ef4d4ef23a6fc6910716": "2026-12-18T19:14:45.752945+03:00",
-   "b168d469adb73e426bac": "2026-12-18T19:14:45.752945+03:00",
-   "aecf6a0a020b24d74970": "2026-12-18T19:14:45.752945+03:00",
    "1296422c09a6f008a03a": "2026-12-18T19:17:04.500588+03:00",
    "15771c34a31f7fe2a071": "2026-12-18T19:17:04.500588+03:00",
    "b8f679f9151da38f6d99": "2026-12-18T19:17:04.500588+03:00",
@@ -134906,7 +134945,13 @@
    "f37b11c6db64239c9755": "2026-12-18T19:30:56.776494+03:00",
    "1501610325498db99b82": "2026-12-18T19:30:56.776494+03:00",
    "d31fdf3643b7cbf6f454": "2026-12-18T19:30:56.776494+03:00",
-   "d63520e05c10fccb9ce4": "2026-12-18T19:20:56.776494+03:00"
+   "d63520e05c10fccb9ce4": "2026-12-18T19:20:56.776494+03:00",
+   "4875a68a02199fc46d44": "2026-12-18T19:36:25.743848+03:00",
+   "b90a10f2711d7e24c820": "2026-12-18T19:36:25.743848+03:00",
+   "d7482824f0f4bf807d11": "2026-12-18T19:36:25.743848+03:00",
+   "9775dbd4f79bc687e69e": "2026-12-18T19:36:25.743848+03:00",
+   "351af9c40ee1c758b8e9": "2026-12-18T19:36:25.743848+03:00",
+   "05d1e7dfce9177b64fbe": "2026-12-18T19:36:25.743848+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
