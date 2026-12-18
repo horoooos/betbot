@@ -538,7 +538,7 @@
   "https://www.sport-express.ru/hockey/khl/news/solovev-o-perestanovkah-v-shanhay-dregons-chto-to-nuzhno-bylo-menyat-i-poka-eto-rabotaet-2487572/",
   "vladragovsky-sdelal-kosplei-na-vzryvchatku-iz-cs2"
  ],
- "news_i": 1,
+ "news_i": 4,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1755,7 +1755,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-18T18:32:41.354916+03:00",
+ "news_next": "2026-12-18T18:46:04.063377+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3953,7 +3953,7 @@
   "quote_matches": 751
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-18T18:30:41.354916+03:00",
+  "last_poll": "2026-12-18T18:40:04.063377+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -4787,7 +4787,7 @@
    "187605": "post",
    "187604": "post",
    "187611": "post",
-   "187612": "pre",
+   "187612": "in",
    "401892946": "post",
    "401892947": "post",
    "401892949": "post",
@@ -134143,38 +134143,32 @@
   "usage_day": "2026-12-18",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 128,
+    "requests": 129,
     "tokens": 79902,
-    "rate_limited": 71
+    "rate_limited": 72
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 122,
+    "requests": 123,
     "tokens": 76154,
-    "rate_limited": 64
+    "rate_limited": 65
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 237,
+    "requests": 244,
     "tokens": 0,
-    "rate_limited": 237
+    "rate_limited": 244
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 246,
+    "requests": 253,
     "tokens": 106279,
-    "rate_limited": 214
+    "rate_limited": 221
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 394,
-    "tokens": 713340,
+    "requests": 406,
+    "tokens": 733035,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2490
-   },
    {
     "provider": "OPENROUTER_KEY",
     "model": "google/gemma-4-31b-it:free",
@@ -134189,32 +134183,32 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1588
+    "tokens": 2028
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1024
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": "unavailable",
+    "error": "ReadTimeout"
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-napadayuschego-dinamo-tyukavina-predlozhili-galatasarayu-2487636/",
-    "at": "2026-12-18T11:12:52.984051+00:00",
-    "status": "repeated_paragraphs",
-    "title": "Источник: нападающего «Динамо» Тюкавина предложили «Галатасараю»",
-    "review_reason": "Материал слишком сухой: нужны минимум 3 разных содержательных абзаца и 550 знаков. Используй детали и контекст исходников без выдумок и повторов.",
-    "scores": null
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-galatasaray-zainteresovan-v-arende-napadayuschego-zenita-felipe-augusto-2487648/",
-    "at": "2026-12-18T11:17:55.542604+00:00",
-    "status": "editor_rejected",
-    "title": "Источник: «Галатасарай» заинтересован в аренде нападающего «Зенита» Фелипе Аугусто",
-    "review_reason": "В абзаце 0 числа 22 и 15 не подтверждены. В абзаце 3 числа 22 и 15 не подтверждены.",
-    "scores": null
-   },
-   {
-    "id": "dochernyaya-kompaniya-og-otvechayushchaya-za-sostav-po-cs2-podala-na-bankrot",
-    "at": "2026-12-18T11:20:33.377218+00:00",
-    "status": "no_valid_draft",
-    "title": "Дочерняя компания OG, отвечающая за состав по CS2, подала на банкротство"
-   },
    {
     "id": "spunj-na-99-uveren-chto-k-meidzhoru-v-buyenos-airese-v-sorevnovatelnyi-mappul",
     "at": "2026-12-18T11:30:30.549770+00:00",
@@ -134764,23 +134758,38 @@
     "at": "2026-12-18T15:39:47.457538+00:00",
     "status": "copyeditor_unavailable",
     "title": "Чуковский — о Маслаченко: «В последние годы он очень плохо слышал. Но работал так, что никто об этом не догадывался»"
+   },
+   {
+    "id": "alohadance-lyudi-v-turbo-poteyut-nerealno-dlya-nikh-yeto-i-yest-vsya-dota-2",
+    "at": "2026-12-18T15:42:24.779828+00:00",
+    "status": "embeddings_unavailable",
+    "title": "ALOHADANCE: «Люди в Turbo потеют нереально. Для них это и есть вся Dota 2»",
+    "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/hockey/nhl/news/istochnik-filadelfiya-proyavlyaet-interes-k-napadayuschemu-cska-sorkinu-2487681/",
+    "at": "2026-12-18T15:48:44.732739+00:00",
+    "status": "quality_threshold",
+    "title": "Источник: «Филадельфия» проявляет интерес к нападающему ЦСКА Соркину",
+    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/guberniev-o-sravnenii-safonova-s-akinfeevym-po-rezultatam-matvey-luchshiy-vratar-rossii-v-noveyshey-ee-istorii-2487769/",
+    "at": "2026-12-18T15:50:33.255511+00:00",
+    "status": "editor_rejected",
+    "title": "Губерниев о сравнении Сафонова с Акинфеевым: «По результатам Матвей — лучший вратарь России в новейшей ее истории»",
+    "review_reason": "",
+    "scores": null
    }
   ],
   "deferred": {
-   "ef4d4ef23a6fc6910716": "2026-12-18T18:33:48.245559+03:00",
-   "66abdaafa6f4282bb079": "2026-12-18T18:33:48.245559+03:00",
-   "4204499450d732b86934": "2026-12-18T18:33:48.245559+03:00",
-   "85f657454ea1a2d6898c": "2026-12-18T18:33:48.245559+03:00",
-   "783c36f30421f435d624": "2026-12-18T18:33:48.245559+03:00",
-   "7760ff000a0fa1053bd9": "2026-12-18T18:32:01.676057+03:00",
    "4875a68a02199fc46d44": "2026-12-18T18:42:01.676057+03:00",
    "b90a10f2711d7e24c820": "2026-12-18T18:42:01.676057+03:00",
    "9775dbd4f79bc687e69e": "2026-12-18T18:42:01.676057+03:00",
    "351af9c40ee1c758b8e9": "2026-12-18T18:42:01.676057+03:00",
    "05d1e7dfce9177b64fbe": "2026-12-18T18:42:01.676057+03:00",
-   "d63520e05c10fccb9ce4": "2026-12-18T18:35:38.451775+03:00",
    "b168d469adb73e426bac": "2026-12-18T18:45:38.451775+03:00",
-   "44a7f50d8544d72fe242": "2026-12-18T18:35:38.451775+03:00",
    "1296422c09a6f008a03a": "2026-12-18T18:45:38.451775+03:00",
    "15771c34a31f7fe2a071": "2026-12-18T18:45:38.451775+03:00",
    "b8f679f9151da38f6d99": "2026-12-18T18:45:38.451775+03:00",
@@ -134788,7 +134797,10 @@
    "bf12ea6c03207170aa36": "2026-12-18T18:50:41.354916+03:00",
    "aecf6a0a020b24d74970": "2026-12-18T18:50:41.354916+03:00",
    "1d35192385f953402945": "2026-12-18T18:40:41.354916+03:00",
-   "ccd6b68eb4d4a33b034b": "2026-12-18T18:40:41.354916+03:00"
+   "ccd6b68eb4d4a33b034b": "2026-12-18T18:40:41.354916+03:00",
+   "44a7f50d8544d72fe242": "2026-12-18T18:50:04.063377+03:00",
+   "3765f63d52a21d78458c": "2026-12-18T19:00:04.063377+03:00",
+   "d63520e05c10fccb9ce4": "2026-12-18T19:00:04.063377+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
