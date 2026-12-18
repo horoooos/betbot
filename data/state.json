@@ -538,7 +538,7 @@
   "https://www.sport-express.ru/hockey/khl/news/solovev-o-perestanovkah-v-shanhay-dregons-chto-to-nuzhno-bylo-menyat-i-poka-eto-rabotaet-2487572/",
   "vladragovsky-sdelal-kosplei-na-vzryvchatku-iz-cs2"
  ],
- "news_i": 6,
+ "news_i": 2,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1753,7 +1753,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-19T01:19:49.942862+03:00",
+ "news_next": "2026-12-19T01:28:49.074694+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3950,7 +3950,7 @@
   "quote_matches": 758
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-19T01:17:49.942862+03:00",
+  "last_poll": "2026-12-19T01:26:49.074694+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -135415,41 +135415,37 @@
   "usage_day": "2026-12-19",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 15,
+    "requests": 16,
     "tokens": 6724,
-    "rate_limited": 11
+    "rate_limited": 12
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 14,
+    "requests": 15,
     "tokens": 4653,
-    "rate_limited": 10
+    "rate_limited": 11
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 37,
+    "requests": 42,
     "tokens": 0,
-    "rate_limited": 37
+    "rate_limited": 42
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 37,
+    "requests": 42,
     "tokens": 0,
-    "rate_limited": 37
+    "rate_limited": 42
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 65,
-    "tokens": 119248,
+    "requests": 74,
+    "tokens": 133962,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 429
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 429
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2118
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -135465,13 +135461,13 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1950
+    "tokens": 1131
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 942
+    "tokens": 2101
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -135487,13 +135483,13 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1896
+    "tokens": 2096
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2132
+    "tokens": 996
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -135509,31 +135505,10 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 974
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1947
+    "tokens": 1982
    }
   ],
   "checks": [
-   {
-    "id": "alohadance-lyudi-v-turbo-poteyut-nerealno-dlya-nikh-yeto-i-yest-vsya-dota-2",
-    "at": "2026-12-18T15:56:55.803663+00:00",
-    "status": "embeddings_unavailable",
-    "title": "ALOHADANCE: «Люди в Turbo потеют нереально. Для них это и есть вся Dota 2»",
-    "error": "AttributeError"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/mostovoy-vozvraschenie-v-rpl-potencialno-budet-samym-bezrassudnym-postupkom-golovina-2487783/",
-    "at": "2026-12-18T17:13:56.593420+00:00",
-    "status": "quality_threshold",
-    "title": "Мостовой: «Возвращение в РПЛ потенциально будет самым безрассудным поступком Головина»",
-    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
-    "scores": null
-   },
    {
     "id": "jerry-cs2-smotryat-milliony-a-professionalizma-tam-kak-besplatnykh-skinov-v",
     "at": "2026-12-18T17:19:08.292932+00:00",
@@ -136080,12 +136055,23 @@
     "title": "Кузнецов о срыве трансфера Вивероса: «ЦСКА обязательно подпишет форварда высокого уровня, клуб готов тратить»",
     "review_reason": "Исправь замечания: not_long_copy, balanced_quotes. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
     "scores": null
+   },
+   {
+    "id": "hltv-org-navi-vedet-peregovory-o-transfere-twistzz",
+    "at": "2026-12-18T22:29:18.777679+00:00",
+    "status": "embeddings_unavailable",
+    "title": "HLTV.org: NAVI ведёт переговоры о трансфере Twistzz",
+    "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/globo-dinamo-gotovo-zaplatit-okolo-25-millionov-evro-za-brazilca-danilo-sam-igrok-ne-hochet-v-rossiyu-2487838/",
+    "at": "2026-12-18T22:34:20.232919+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Globo: «Динамо» готово заплатить около 25 миллионов евро за бразильца Данило, сам игрок не хочет в Россию",
+    "error": "AttributeError"
    }
   ],
   "deferred": {
-   "d9e851a5bf2188b22ca1": "2026-12-19T01:19:57.545803+03:00",
-   "4aa62e36cba18853fcb1": "2026-12-19T01:19:57.545803+03:00",
-   "585273b8b3147c668b02": "2026-12-19T01:23:42.257038+03:00",
    "6a1cb330f8d8ddf50915": "2026-12-19T01:33:42.257038+03:00",
    "13b248eedd677cc0a5d1": "2026-12-19T01:33:42.257038+03:00",
    "6165caafb98dd494a8aa": "2026-12-19T01:33:42.257038+03:00",
@@ -136096,7 +136082,13 @@
    "1685c3ab26f2e200af33": "2026-12-19T01:37:49.942862+03:00",
    "22e2dd067b284df857e5": "2026-12-19T01:37:49.942862+03:00",
    "2c334e7bc4ccd3226f8a": "2026-12-19T01:37:49.942862+03:00",
-   "7865bdfa5fea65ae339f": "2026-12-19T01:37:49.942862+03:00"
+   "7865bdfa5fea65ae339f": "2026-12-19T01:37:49.942862+03:00",
+   "585273b8b3147c668b02": "2026-12-19T01:36:49.074694+03:00",
+   "c2f7e694493601fec27d": "2026-12-19T01:46:49.074694+03:00",
+   "65cb412f0c1145ff670f": "2026-12-19T01:46:49.074694+03:00",
+   "6646dc472edef5045f65": "2026-12-19T01:46:49.074694+03:00",
+   "89aa960954db704286d6": "2026-12-19T01:36:49.074694+03:00",
+   "2ea9457761d780bd6328": "2026-12-19T01:46:49.074694+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
