@@ -538,7 +538,7 @@
   "https://www.sport-express.ru/hockey/khl/news/solovev-o-perestanovkah-v-shanhay-dregons-chto-to-nuzhno-bylo-menyat-i-poka-eto-rabotaet-2487572/",
   "vladragovsky-sdelal-kosplei-na-vzryvchatku-iz-cs2"
  ],
- "news_i": 1,
+ "news_i": 0,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1747,7 +1747,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-18T21:38:28.135500+03:00",
+ "news_next": "2026-12-18T21:43:31.250618+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3940,12 +3940,12 @@
   },
   "error": null,
   "tips": 54442,
-  "snapshots": 1199,
+  "snapshots": 1202,
   "unmapped_markets": 78812,
   "quote_matches": 752
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-18T21:36:28.135500+03:00",
+  "last_poll": "2026-12-18T21:41:31.250618+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -12449,7 +12449,7 @@
   },
   "football|N1|401875503": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-18T18:28:08.017607+00:00",
+   "checked_at": "2026-12-18T18:41:52.583435+00:00",
    "kickoff": "2026-12-18T22:00:00+03:00",
    "sport": "football",
    "id": "401875503",
@@ -135087,36 +135087,47 @@
   "usage_day": "2026-12-18",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 149,
+    "requests": 150,
     "tokens": 91414,
-    "rate_limited": 85
+    "rate_limited": 86
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 143,
+    "requests": 144,
     "tokens": 85463,
-    "rate_limited": 78
+    "rate_limited": 79
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 287,
+    "requests": 290,
     "tokens": 0,
-    "rate_limited": 287
+    "rate_limited": 290
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 296,
+    "requests": 299,
     "tokens": 106279,
-    "rate_limited": 264
+    "rate_limited": 267
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 465,
-    "tokens": 839847,
+    "requests": 468,
+    "tokens": 844165,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
     "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2354
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -135131,48 +135142,11 @@
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2052
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1072
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2081
+    "status": "unavailable",
+    "error": "ReadTimeout"
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/agent-tyukavina-zayavil-chto-ne-predlagal-galatasarayu-kupit-napadayuschego-2487670/",
-    "at": "2026-12-18T12:53:48.584447+00:00",
-    "status": "editor_rejected",
-    "title": "Агент Тюкавина заявил, что не предлагал «Галатасараю» купить нападающего",
-    "review_reason": "В абзаце 2 указаны числа, которые не подтверждены в исходных данных: 18 миллионов евро.",
-    "scores": null
-   },
-   {
-    "id": "dochernyaya-kompaniya-og-otvechayushchaya-za-sostav-po-cs2-podala-na-bankrot",
-    "at": "2026-12-18T12:55:12.338792+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Дочерняя компания OG, отвечающая за состав по CS2, подала на банкротство",
-    "error": "AttributeError"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/timoschuk-posovetoval-glushenkovu-stavit-interesy-zenita-vyshe-lichnyh-2487665/",
     "at": "2026-12-18T12:56:25.239140+00:00",
@@ -135724,10 +135698,21 @@
     "status": "embeddings_unavailable",
     "title": "Губерниев о сравнении Сафонова с Акинфеевым: «По результатам Матвей — лучший вратарь России в новейшей ее истории»",
     "error": "AttributeError"
+   },
+   {
+    "id": "vilga-stala-trenerom-muzhskogo-akademicheskogo-sostava-team-nemesis-po-cs2",
+    "at": "2026-12-18T18:43:08.012726+00:00",
+    "status": "no_valid_draft",
+    "title": "Vilga стала тренером мужского академического состава Team Nemesis по CS2"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/mostovoy-ob-interese-zenita-k-denisovu-zhal-chto-v-spartake-emu-ne-nahoditsya-mesta-2487781/",
+    "at": "2026-12-18T18:47:48.241039+00:00",
+    "status": "copyeditor_unavailable",
+    "title": "Мостовой об интересе «Зенита» к Денисову: «Жаль, что в «Спартаке» ему не находится места»"
    }
   ],
   "deferred": {
-   "e6d9e2dbae45ab232953": "2026-12-18T21:37:26.627125+03:00",
    "1296422c09a6f008a03a": "2026-12-18T21:45:46.368386+03:00",
    "15771c34a31f7fe2a071": "2026-12-18T21:45:46.368386+03:00",
    "b8f679f9151da38f6d99": "2026-12-18T21:45:46.368386+03:00",
@@ -135745,7 +135730,13 @@
    "5193b8820394fe862263": "2026-12-18T21:46:28.135500+03:00",
    "c2f7e694493601fec27d": "2026-12-18T21:56:28.135500+03:00",
    "a691dfeec059b0985667": "2026-12-18T21:56:28.135500+03:00",
-   "d63520e05c10fccb9ce4": "2026-12-18T21:46:28.135500+03:00"
+   "d63520e05c10fccb9ce4": "2026-12-18T21:46:28.135500+03:00",
+   "7333fed962167d185a03": "2026-12-18T21:51:31.250618+03:00",
+   "e6d9e2dbae45ab232953": "2026-12-18T21:51:31.250618+03:00",
+   "7865bdfa5fea65ae339f": "2026-12-18T22:01:31.250618+03:00",
+   "d7482824f0f4bf807d11": "2026-12-18T22:01:31.250618+03:00",
+   "05d1e7dfce9177b64fbe": "2026-12-18T22:01:31.250618+03:00",
+   "b168d469adb73e426bac": "2026-12-18T22:01:31.250618+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
