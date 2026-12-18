@@ -538,7 +538,7 @@
   "https://www.sport-express.ru/hockey/khl/news/solovev-o-perestanovkah-v-shanhay-dregons-chto-to-nuzhno-bylo-menyat-i-poka-eto-rabotaet-2487572/",
   "vladragovsky-sdelal-kosplei-na-vzryvchatku-iz-cs2"
  ],
- "news_i": 5,
+ "news_i": 0,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1606,7 +1606,7 @@
  "value_day": "2026-12-18",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-18",
- "site_stamp": "1909|12853|2026-12-18 17|6|95a318b57ebdd279",
+ "site_stamp": "1909|12853|2026-12-18 17|6|e7db005eec1c62fb",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1755,7 +1755,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-18T17:55:47.052185+03:00",
+ "news_next": "2026-12-18T18:01:18.730007+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3953,7 +3953,7 @@
   "quote_matches": 751
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-18T17:53:47.052185+03:00",
+  "last_poll": "2026-12-18T17:59:18.730007+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -4845,7 +4845,7 @@
    "401910143": "pre",
    "401910144": "pre",
    "401892122": "post",
-   "401900849": "in",
+   "401900849": "post",
    "401900846": "in",
    "401888363": "pre",
    "401888219": "pre",
@@ -12500,7 +12500,7 @@
   },
   "tennis|WTA|187612": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-18T14:48:24.950704+00:00",
+   "checked_at": "2026-12-18T14:59:38.864201+00:00",
    "kickoff": "2026-12-18T18:30:00+03:00",
    "sport": "tennis",
    "id": "187612",
@@ -134142,28 +134142,28 @@
   "usage_day": "2026-12-18",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 119,
+    "requests": 120,
     "tokens": 76781,
-    "rate_limited": 64
+    "rate_limited": 65
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 113,
+    "requests": 114,
     "tokens": 74043,
-    "rate_limited": 57
+    "rate_limited": 58
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 214,
+    "requests": 216,
     "tokens": 0,
-    "rate_limited": 214
+    "rate_limited": 216
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 223,
+    "requests": 225,
     "tokens": 106279,
-    "rate_limited": 191
+    "rate_limited": 193
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 355,
-    "tokens": 647525,
+    "requests": 358,
+    "tokens": 652262,
     "rate_limited": 0
    }
   },
@@ -134171,23 +134171,11 @@
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1651
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
     "status": 429
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1023
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
     "status": 429
    },
    {
@@ -134204,13 +134192,13 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1907
+    "tokens": 1853
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2323
+    "tokens": 922
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -134226,33 +134214,10 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1680
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2316
+    "tokens": 1962
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/gol-poluzaschitnika-dinamo-bitello-priznan-luchshim-v-rpl-po-itogam-noyabrya-i-dekabrya-2487627/",
-    "at": "2026-12-18T09:09:24.713343+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Гол полузащитника «Динамо» Бителло признан лучшим в РПЛ по итогам ноября и декабря",
-    "error": "AttributeError"
-   },
    {
     "id": "v-dota-2-obnaruzhili-bag-kotoryi-krashit-server-iz-za-kosmeticheskikh-predmetov",
     "at": "2026-12-18T09:20:21.969149+00:00",
@@ -134819,27 +134784,32 @@
     "title": "Благоевич опроверг информацию о конфликтах с игроками «Акрона»",
     "review_reason": "Исправь замечания: complete_sentences. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
     "scores": null
+   },
+   {
+    "id": "alohadance-lyudi-v-turbo-poteyut-nerealno-dlya-nikh-yeto-i-yest-vsya-dota-2",
+    "at": "2026-12-18T15:02:52.436266+00:00",
+    "status": "embeddings_unavailable",
+    "title": "ALOHADANCE: «Люди в Turbo потеют нереально. Для них это и есть вся Dota 2»",
+    "error": "AttributeError"
    }
   ],
   "deferred": {
-   "1296422c09a6f008a03a": "2026-12-18T17:55:24.968140+03:00",
-   "15771c34a31f7fe2a071": "2026-12-18T17:55:24.968140+03:00",
-   "b8f679f9151da38f6d99": "2026-12-18T17:55:24.968140+03:00",
-   "3765f63d52a21d78458c": "2026-12-18T17:55:24.968140+03:00",
-   "85f657454ea1a2d6898c": "2026-12-18T17:55:24.968140+03:00",
-   "783c36f30421f435d624": "2026-12-18T17:55:24.968140+03:00",
    "8bd2eb3d0edb34bb5e2a": "2026-12-18T18:07:54.542730+03:00",
    "4537a42dc4c4d9698333": "2026-12-18T18:07:54.542730+03:00",
-   "7760ff000a0fa1053bd9": "2026-12-18T17:57:54.542730+03:00",
    "aecf6a0a020b24d74970": "2026-12-18T18:07:54.542730+03:00",
    "4204499450d732b86934": "2026-12-18T18:07:54.542730+03:00",
-   "1d35192385f953402945": "2026-12-18T17:57:54.542730+03:00",
    "775b3db6a244292cbf98": "2026-12-18T18:13:47.052185+03:00",
    "f37b11c6db64239c9755": "2026-12-18T18:13:47.052185+03:00",
    "1501610325498db99b82": "2026-12-18T18:13:47.052185+03:00",
    "d31fdf3643b7cbf6f454": "2026-12-18T18:13:47.052185+03:00",
    "66abdaafa6f4282bb079": "2026-12-18T18:13:47.052185+03:00",
-   "4875a68a02199fc46d44": "2026-12-18T18:13:47.052185+03:00"
+   "4875a68a02199fc46d44": "2026-12-18T18:13:47.052185+03:00",
+   "b90a10f2711d7e24c820": "2026-12-18T18:19:18.730007+03:00",
+   "9775dbd4f79bc687e69e": "2026-12-18T18:19:18.730007+03:00",
+   "351af9c40ee1c758b8e9": "2026-12-18T18:19:18.730007+03:00",
+   "05d1e7dfce9177b64fbe": "2026-12-18T18:19:18.730007+03:00",
+   "b168d469adb73e426bac": "2026-12-18T18:19:18.730007+03:00",
+   "44a7f50d8544d72fe242": "2026-12-18T18:09:18.730007+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
