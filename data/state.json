@@ -1608,7 +1608,7 @@
  "value_day": "2026-12-18",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-18",
- "site_stamp": "1913|12897|2026-12-19 00|6|cdad8c5b97c4b11a",
+ "site_stamp": "1914|12898|2026-12-19 00|6|6057d9c9060ca881",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1753,7 +1753,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-19T00:31:10.403401+03:00",
+ "news_next": "2026-12-19T00:43:50.397936+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -1793,7 +1793,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 12897,
+ "dz_last": 12898,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -2134,7 +2134,7 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 12897,
+ "vk_story_last": 12898,
  "vk_story_err": null,
  "push_weekly": "2026-51",
  "vk_story_at": 1797382300.6189673,
@@ -3869,15 +3869,15 @@
   "model": {
    "weight": 0.0,
    "status": "baseline_better",
-   "settled_matches": 539,
+   "settled_matches": 542,
    "required_matches": 100,
-   "trained_at": "2026-12-18T21:29:10.403401+00:00",
+   "trained_at": "2026-12-18T21:37:50.397936+00:00",
    "candidate_weight": 0.0,
    "train_matches": 427,
-   "validation_matches": 112,
+   "validation_matches": 115,
    "validation_from": "2026-12-10T00:00:00+00:00",
-   "validation_logloss": 3.0581627312958504,
-   "validation_baseline_logloss": 3.0581627312958504
+   "validation_logloss": 3.044769921287803,
+   "validation_baseline_logloss": 3.044769921287803
   },
   "sport_models": {
    "hockey": {
@@ -3951,7 +3951,7 @@
   "quote_matches": 757
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-19T00:29:10.403401+03:00",
+  "last_poll": "2026-12-19T00:37:50.397936+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -4854,7 +4854,7 @@
    "401899484": "post",
    "401884700": "post",
    "401878503": "post",
-   "401880057": "in",
+   "401880057": "post",
    "401874996": "in",
    "401878914": "in",
    "401937571": "in",
@@ -135411,38 +135411,32 @@
   "usage_day": "2026-12-19",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 6,
+    "requests": 7,
     "tokens": 3438,
-    "rate_limited": 4
+    "rate_limited": 5
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 5,
+    "requests": 6,
     "tokens": 2659,
-    "rate_limited": 3
+    "rate_limited": 4
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 17,
+    "requests": 21,
     "tokens": 0,
-    "rate_limited": 17
+    "rate_limited": 21
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 17,
+    "requests": 21,
     "tokens": 0,
-    "rate_limited": 17
+    "rate_limited": 21
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 31,
-    "tokens": 57111,
+    "requests": 37,
+    "tokens": 67732,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1936
-   },
    {
     "provider": "OPENROUTER_KEY",
     "model": "google/gemma-4-31b-it:free",
@@ -135457,30 +135451,26 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1072
+    "tokens": 2496
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1872
+    "status": "unavailable",
+    "error": "ValueError"
    }
   ],
   "checks": [
-   {
-    "id": "dochernyaya-kompaniya-og-otvechayushchaya-za-sostav-po-cs2-podala-na-bankrot",
-    "at": "2026-12-18T15:21:50.616729+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Дочерняя компания OG, отвечающая за состав по CS2, подала на банкротство",
-    "error": "AttributeError"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/blagoevich-s-udovolstviem-rassmotrel-by-vozmozhnost-snova-porabotat-v-rossii-2487722/",
-    "at": "2026-12-18T15:25:11.686222+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Благоевич: «С удовольствием рассмотрел бы возможность снова поработать в России»",
-    "error": "AttributeError"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/guberniev-o-sravnenii-safonova-s-akinfeevym-po-rezultatam-matvey-luchshiy-vratar-rossii-v-noveyshey-ee-istorii-2487769/",
     "at": "2026-12-18T15:27:48.397374+00:00",
@@ -136030,6 +136020,20 @@
     "status": "embeddings_unavailable",
     "title": "Источник: Агаларов близок к переходу из махачкалинского «Динамо» в «Рубин»",
     "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/kuznecov-o-sryve-transfera-viverosa-cska-obyazatelno-podpishet-forvarda-vysokogo-urovnya-klub-gotov-tratit-2487827/",
+    "at": "2026-12-18T21:42:30.600802+00:00",
+    "status": "quality_threshold",
+    "title": "Кузнецов о срыве трансфера Вивероса: «ЦСКА обязательно подпишет форварда высокого уровня, клуб готов тратить»",
+    "review_reason": "Исправь замечания: not_long_copy, quotes_exact. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/dmitriy-kuznecov-o-vozmozhnom-perehode-golovina-v-spartak-seychas-nevazhno-kakaya-krov-v-tebe-techet-2487819/",
+    "at": "2026-12-18T21:46:47.030009+00:00",
+    "status": "copyeditor_unavailable",
+    "title": "Дмитрий Кузнецов о возможном переходе Головина в «Спартак»: «Сейчас неважно, какая кровь в тебе течет?»"
    }
   ],
   "deferred": {
@@ -136039,7 +136043,6 @@
    "7865bdfa5fea65ae339f": "2026-12-19T00:39:54.495113+03:00",
    "d7482824f0f4bf807d11": "2026-12-19T00:39:54.495113+03:00",
    "2ea9457761d780bd6328": "2026-12-19T00:39:54.495113+03:00",
-   "b4c00bf889e745cd3fe3": "2026-12-19T00:31:54.661296+03:00",
    "469d1ccdaec10e9ae7f2": "2026-12-19T00:41:54.661296+03:00",
    "5193b8820394fe862263": "2026-12-19T00:41:54.661296+03:00",
    "6165caafb98dd494a8aa": "2026-12-19T00:41:54.661296+03:00",
@@ -136050,7 +136053,10 @@
    "d9e851a5bf2188b22ca1": "2026-12-19T00:49:10.403401+03:00",
    "4aa62e36cba18853fcb1": "2026-12-19T00:49:10.403401+03:00",
    "7333fed962167d185a03": "2026-12-19T00:39:10.403401+03:00",
-   "e0bbd515c83bea3f79e7": "2026-12-19T00:39:10.403401+03:00"
+   "e0bbd515c83bea3f79e7": "2026-12-19T00:39:10.403401+03:00",
+   "f650408c6584ab7a9ea2": "2026-12-19T00:57:50.397936+03:00",
+   "b4c00bf889e745cd3fe3": "2026-12-19T00:57:50.397936+03:00",
+   "4b97f3d2e4f038e93909": "2026-12-19T00:47:50.397936+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
