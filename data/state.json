@@ -538,7 +538,7 @@
   "https://www.sport-express.ru/hockey/khl/news/solovev-o-perestanovkah-v-shanhay-dregons-chto-to-nuzhno-bylo-menyat-i-poka-eto-rabotaet-2487572/",
   "vladragovsky-sdelal-kosplei-na-vzryvchatku-iz-cs2"
  ],
- "news_i": 1,
+ "news_i": 4,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1755,7 +1755,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-18T17:09:56.471838+03:00",
+ "news_next": "2026-12-18T17:14:51.658830+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3953,7 +3953,7 @@
   "quote_matches": 750
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-18T17:07:56.471838+03:00",
+  "last_poll": "2026-12-18T17:12:51.658830+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -134141,37 +134141,47 @@
   "usage_day": "2026-12-18",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 111,
+    "requests": 112,
     "tokens": 71913,
-    "rate_limited": 59
+    "rate_limited": 60
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 105,
+    "requests": 106,
     "tokens": 70966,
-    "rate_limited": 52
+    "rate_limited": 53
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 191,
+    "requests": 196,
     "tokens": 0,
-    "rate_limited": 191
+    "rate_limited": 196
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 200,
+    "requests": 205,
     "tokens": 106279,
-    "rate_limited": 168
+    "rate_limited": 173
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 317,
-    "tokens": 580887,
+    "requests": 326,
+    "tokens": 599197,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1792
+    "tokens": 2816
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -134187,36 +134197,54 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1011
+    "tokens": 2131
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1557
+    "tokens": 2559
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2027
+    "tokens": 2378
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1051
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2267
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/liga-konferencij/news/romero-hetafe-vsegda-idet-vpered-vysoko-podnyav-golovu-v-lyuboy-situacii-v-kakoy-by-ni-okazalis-2487504/",
-    "at": "2026-12-18T05:31:07.515804+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Ромеро: «Хетафе» всегда идет вперед, высоко подняв голову — в любой ситуации, в какой бы ни оказались»",
-    "error": "AttributeError"
-   },
-   {
-    "id": "https://www.sport-express.ru/hockey/nhl/news/vratar-sergey-murashov-match-s-los-andzhelesom-dlya-menya-slozhilsya-neploho-no-ya-ne-udovletvoren-2487532/",
-    "at": "2026-12-18T05:31:46.642336+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Мурашов: «Матч с «Лос-Анджелесом» для меня сложился неплохо, но я не удовлетворен»",
-    "error": "AttributeError"
-   },
    {
     "id": "https://www.sport-express.ru/hockey/nhl/news/aleksey-toropchenko-posle-pobedy-nad-bostonom-nuzhno-byt-v-polnoy-boevoy-gotovnosti-srazu-idti-v-davlenie-2487538/",
     "at": "2026-12-18T05:38:54.928554+00:00",
@@ -134771,13 +134799,23 @@
     "title": "«Спартак» выйдет из отпуска 15 января и проведет три сбора в Дубае",
     "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
     "scores": null
+   },
+   {
+    "id": "spunj-na-99-uveren-chto-k-meidzhoru-v-buyenos-airese-v-sorevnovatelnyi-mappul",
+    "at": "2026-12-18T14:14:51.780932+00:00",
+    "status": "embeddings_unavailable",
+    "title": "SPUNJ: «На 99% уверен, что к мейджору в Буэнос-Айресе в соревновательный маппул вернут Cobblestone»",
+    "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/zenit-krasnodar-lokomotiv-dinamo-spartak-i-cska-primut-uchastie-v-zimnem-kubke-rpl-2487676/",
+    "at": "2026-12-18T14:19:32.368586+00:00",
+    "status": "embeddings_unavailable",
+    "title": "«Зенит», «Краснодар», «Локомотив», «Динамо», «Спартак» и ЦСКА примут участие в Зимнем кубке РПЛ",
+    "error": "AttributeError"
    }
   ],
   "deferred": {
-   "045b13d834321b8e92be": "2026-12-18T17:08:30.440637+03:00",
-   "fc252a87bada54b52df3": "2026-12-18T17:08:30.440637+03:00",
-   "b90a10f2711d7e24c820": "2026-12-18T17:08:30.440637+03:00",
-   "55a23f9aa3ba4453e81d": "2026-12-18T17:08:30.440637+03:00",
    "1296422c09a6f008a03a": "2026-12-18T17:15:04.674382+03:00",
    "ac43e04119ce3faf55f4": "2026-12-18T17:15:04.674382+03:00",
    "783c36f30421f435d624": "2026-12-18T17:15:04.674382+03:00",
@@ -134797,7 +134835,13 @@
    "40410e14e34ff2d1a7a7": "2026-12-18T17:17:56.471838+03:00",
    "9775dbd4f79bc687e69e": "2026-12-18T17:27:56.471838+03:00",
    "1d35192385f953402945": "2026-12-18T17:17:56.471838+03:00",
-   "bf12ea6c03207170aa36": "2026-12-18T17:27:56.471838+03:00"
+   "bf12ea6c03207170aa36": "2026-12-18T17:27:56.471838+03:00",
+   "0fded3b42ba9ee773b08": "2026-12-18T17:22:51.658830+03:00",
+   "15771c34a31f7fe2a071": "2026-12-18T17:32:51.658830+03:00",
+   "b8f679f9151da38f6d99": "2026-12-18T17:32:51.658830+03:00",
+   "67708b41bc3a33ea102a": "2026-12-18T17:32:51.658830+03:00",
+   "f113bcbd7ecfb4ba85ba": "2026-12-18T17:32:51.658830+03:00",
+   "28c3f01db6aad2efe088": "2026-12-18T17:22:51.658830+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
