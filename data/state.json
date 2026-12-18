@@ -4,7 +4,7 @@
   "OU25": 0.0
  },
  "learned": "2026-12-18",
- "schedule_day": "2026-12-17",
+ "schedule_day": "2026-12-18",
  "content_slot": "2026-12-17-23",
  "news_seen": [
   "kane-o-formate-meidzhorov-imeyem-iskusstvenno-rastyanutyi-turnir-pervyye-dve",
@@ -1597,16 +1597,17 @@
  "value_day": "2026-12-17",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-17",
- "site_stamp": "1906|12827|2026-12-18 07|6|f807badcb7098631",
+ "site_stamp": "1906|12833|2026-12-18 08|6|f807badcb7098631",
  "battle": {
   "bot": 1,
   "crowd": 1
  },
  "top_picks": {
-  "day": "2026-12-17",
+  "day": "2026-12-18",
   "keys": [
-   "NBA|401910132",
-   "NBA|401910130"
+   "NBA|401910133",
+   "NBA|401910140",
+   "NBA|401910142"
   ]
  },
  "value_check": "2026-12-18-2",
@@ -1745,7 +1746,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-18T01:59:08.347486+03:00",
+ "news_next": "2026-12-18T08:07:15.224075+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -1784,7 +1785,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 12827,
+ "dz_last": 12833,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -2125,7 +2126,7 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 12827,
+ "vk_story_last": 12833,
  "vk_story_err": null,
  "push_weekly": "2026-49",
  "vk_story_at": 1797382300.6189673,
@@ -3942,7 +3943,7 @@
   "quote_matches": 743
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-18T07:59:15.149208+03:00",
+  "last_poll": "2026-12-18T08:01:15.224075+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -133525,13 +133526,13 @@
   "usage_day": "2026-12-18",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 21,
-    "tokens": 9400,
-    "rate_limited": 15
+    "requests": 29,
+    "tokens": 18166,
+    "rate_limited": 16
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 21,
-    "tokens": 5936,
+    "requests": 26,
+    "tokens": 13898,
     "rate_limited": 15
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -133552,58 +133553,25 @@
   },
   "last_ai_events": [
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 2434
+    "tokens": 1441
    },
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 757
    },
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": "unavailable",
-    "error": "ValueError"
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1561
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/kanchelskis-zenit-stanet-chempionom-v-etom-sezone-ostalnym-budet-trudno-borotsya-s-komandoy-semaka-2487338/",
-    "at": "2026-12-17T17:29:48.767751+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Канчельскис: «Зенит» станет чемпионом в этом сезоне, остальным будет трудно бороться с командой Семака»",
-    "error": "AttributeError"
-   },
-   {
-    "id": "vyigrysh-boleye-15-mln-i-makazze-v-tope-populyarnosti-betboom-podvela-itogi-pgl",
-    "at": "2026-12-17T17:32:57.042466+00:00",
-    "status": "copyeditor_unavailable",
-    "title": "Выигрыш более ₽15 млн и makazze в топе популярности — BETBOOM подвела итоги PGL Major Singapore 2026"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/kislyak-o-situacii-v-manchester-yunayted-etomu-klubu-uzhe-nikakoy-trener-ne-pomozhet-2487368/",
-    "at": "2026-12-17T17:34:22.891480+00:00",
-    "status": "copyeditor_unavailable",
-    "title": "Кисляк — о ситуации в «Манчестер Юнайтед»: «Этому клубу уже никакой тренер не поможет»"
-   },
    {
     "id": "hally-obyasnil-chto-privelo-k-vyletu-team-spirit-iz-pgl-major-singapore-2026",
     "at": "2026-12-17T17:35:53.064576+00:00",
@@ -134165,31 +134133,36 @@
     "at": "2026-12-17T23:05:00.655352+00:00",
     "status": "copyeditor_unavailable",
     "title": "Деревянко: «Тюкавин уедет и попробует свои силы в Европе. Ему по силам играть в топовом чемпионате»"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/liga-konferencij/news/filipe-luis-ochen-rad-chto-monako-popal-v-pervuyu-vosmerku-2487505/",
+    "at": "2026-12-18T05:03:03.820713+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Филипе Луис: «Очень рад, что «Монако» попал в первую восьмерку»",
+    "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/liga-konferencij/news/romero-hetafe-vsegda-idet-vpered-vysoko-podnyav-golovu-v-lyuboy-situacii-v-kakoy-by-ni-okazalis-2487504/",
+    "at": "2026-12-18T05:04:22.766106+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Ромеро: «Хетафе» всегда идет вперед, высоко подняв голову — в любой ситуации, в какой бы ни оказались»",
+    "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/hockey/nhl/news/aleksey-toropchenko-posle-pobedy-nad-bostonom-nuzhno-byt-v-polnoy-boevoy-gotovnosti-srazu-idti-v-davlenie-2487538/",
+    "at": "2026-12-18T05:05:01.098403+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Торопченко после победы над «Бостоном»: «Нужно быть в полной боевой готовности, сразу идти в давление»",
+    "error": "AttributeError"
    }
   ],
   "deferred": {
-   "50af6cd2a1fa0324a149": "2026-12-18T02:01:16.146209+03:00",
-   "e830a2f58f390bb35264": "2026-12-18T02:01:16.146209+03:00",
-   "516e1ed01c89e53590f2": "2026-12-18T02:01:16.146209+03:00",
-   "fe15c74f77ff58b9f705": "2026-12-18T02:01:16.146209+03:00",
-   "cbc64a889f75d6235bc3": "2026-12-18T02:09:48.129205+03:00",
-   "96380ac385cf32bd00da": "2026-12-18T02:09:48.129205+03:00",
-   "6d3466ca042cef0bf109": "2026-12-18T02:09:48.129205+03:00",
-   "2f31529a3d7af529ea03": "2026-12-18T02:09:48.129205+03:00",
-   "c7235728f06a3650cdbc": "2026-12-18T02:09:48.129205+03:00",
-   "272ced5695773e94aeb4": "2026-12-18T02:09:48.129205+03:00",
-   "f12dbb50fd2f4f67cbcc": "2026-12-18T02:13:47.517641+03:00",
-   "f8e854fa9d1abb8db2bb": "2026-12-18T02:03:47.517641+03:00",
-   "06504eeb9731872b3c99": "2026-12-18T02:13:47.517641+03:00",
-   "6e99868015da611b2c14": "2026-12-18T02:13:47.517641+03:00",
-   "30ee72cb01df0e117088": "2026-12-18T02:13:47.517641+03:00",
-   "720bdb16c87a8a3399c1": "2026-12-18T02:13:47.517641+03:00",
-   "76c94657dd6eebb0a1ed": "2026-12-18T02:07:08.347486+03:00",
-   "02210196d5eb0313f178": "2026-12-18T02:07:08.347486+03:00",
-   "d7732ed2ecbc095d8ce1": "2026-12-18T02:17:08.347486+03:00",
-   "84821e1ae011f51be224": "2026-12-18T02:17:08.347486+03:00",
-   "7d9226f1765604e6e403": "2026-12-18T02:17:08.347486+03:00",
-   "f5867d2eeb25b44d3e7e": "2026-12-18T02:17:08.347486+03:00"
+   "f373da0f16dcc572e982": "2026-12-18T08:21:15.224075+03:00",
+   "55abae4e09f235482701": "2026-12-18T08:21:15.224075+03:00",
+   "5f25eb01e0cf94513bb5": "2026-12-18T08:11:15.224075+03:00",
+   "f66d4bd1051971ca04dd": "2026-12-18T08:21:15.224075+03:00",
+   "2b1c735d38b07ec96619": "2026-12-18T08:11:15.224075+03:00",
+   "fce05001052906748200": "2026-12-18T08:11:15.224075+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
