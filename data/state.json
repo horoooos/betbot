@@ -1600,7 +1600,7 @@
  "value_day": "2026-12-17",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-17",
- "site_stamp": "1906|12835|2026-12-18 10|6|f807badcb7098631",
+ "site_stamp": "1906|12837|2026-12-18 10|6|ef936703a8413a81",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1788,7 +1788,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 12835,
+ "dz_last": 12837,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -2129,7 +2129,7 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 12835,
+ "vk_story_last": 12837,
  "vk_story_err": null,
  "push_weekly": "2026-49",
  "vk_story_at": 1797382300.6189673,
@@ -3757,7 +3757,7 @@
   "external_sources": {
    "providers": {
     "legalbet": {
-     "at": "2026-12-18T07:08:25.881865+00:00",
+     "at": "2026-12-18T07:38:25.961964+00:00",
      "status": "ok",
      "discovered": 1,
      "pages": 1,
@@ -3768,18 +3768,18 @@
      "contexts": 1
     },
     "livesport": {
-     "at": "2026-12-18T07:08:25.881865+00:00",
+     "at": "2026-12-18T07:38:25.961964+00:00",
      "status": "ok",
      "discovered": 9,
      "pages": 6,
-     "opinions": 4,
-     "mapped": 2,
-     "articles_available": 35,
-     "next_offset": 9,
+     "opinions": 8,
+     "mapped": 3,
+     "articles_available": 37,
+     "next_offset": 6,
      "contexts": 6
     },
     "metaratings": {
-     "at": "2026-12-18T07:08:25.881865+00:00",
+     "at": "2026-12-18T07:38:25.961964+00:00",
      "status": "ok",
      "discovered": 3,
      "pages": 3,
@@ -3790,7 +3790,7 @@
      "contexts": 3
     },
     "rb": {
-     "at": "2026-12-18T07:08:25.881865+00:00",
+     "at": "2026-12-18T07:38:25.961964+00:00",
      "status": "ok",
      "discovered": 2,
      "pages": 2,
@@ -3801,14 +3801,14 @@
      "contexts": 2
     },
     "vseprosport": {
-     "at": "2026-12-18T07:08:25.881865+00:00",
+     "at": "2026-12-18T07:38:25.961964+00:00",
      "status": "ok",
      "discovered": 7,
      "pages": 4,
      "opinions": 0,
      "mapped": 0,
      "articles_available": 10,
-     "next_offset": 7,
+     "next_offset": 6,
      "page_errors": 2,
      "contexts": 4
     }
@@ -3946,7 +3946,7 @@
   "quote_matches": 747
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-18T10:36:26.104724+03:00",
+  "last_poll": "2026-12-18T10:38:25.961964+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -4906,22 +4906,6 @@
   }
  },
  "forecast_decisions": {
-  "hockey|NHL|401892882": {
-   "reason": "published",
-   "checked_at": "2026-12-08T23:00:06.967057+00:00",
-   "kickoff": "2026-12-09T03:00:00+03:00",
-   "sport": "hockey",
-   "id": "401892882",
-   "home": "Оттава",
-   "away": "Анахайм",
-   "market": "П1 (с ОТ и буллитами)",
-   "strategy": "external_trial",
-   "source_count": 9,
-   "probability": 0.6309,
-   "odds": 1.52,
-   "edge": -0.04103,
-   "estimated": false
-  },
   "hockey|NHL|401892883": {
    "reason": "published",
    "checked_at": "2026-12-08T23:00:16.852557+00:00",
@@ -12430,6 +12414,22 @@
    "odds": 1.41,
    "edge": -0.06982,
    "estimated": true
+  },
+  "football|AUS|401892122": {
+   "reason": "published",
+   "checked_at": "2026-12-18T07:39:20.172049+00:00",
+   "kickoff": "2026-12-18T11:40:00+03:00",
+   "sport": "football",
+   "id": "401892122",
+   "home": "Сидней",
+   "away": "Перт Глори",
+   "market": "П1",
+   "strategy": "external_trial",
+   "source_count": 23,
+   "probability": 0.5788,
+   "odds": 1.62,
+   "edge": -0.06234,
+   "estimated": false
   }
  },
  "source_trial": {
@@ -70015,6 +70015,238 @@
     "settled_at": "2026-12-18T02:55:30.823359+00:00",
     "hit": false,
     "profit_pct": -0.5
+   },
+   "football|AUS|401892122": {
+    "status": "open",
+    "id": "401892122",
+    "sport": "football",
+    "div": "AUS",
+    "kickoff": "2026-12-18T11:40:00+03:00",
+    "published_at": "2026-12-18T07:39:16.778611+00:00",
+    "msg_id": 12836,
+    "tip": {
+     "key": "H",
+     "label": "П1",
+     "p": 0.5788,
+     "odds": 1.62,
+     "est": false,
+     "stake": 0.5,
+     "strategy": "external_trial",
+     "selection_mode": "external_fallback",
+     "trial_expires_at": null,
+     "probability_origin": "baseline_model",
+     "model_edge": -0.06234,
+     "source_count": 23,
+     "source_refs": [
+      {
+       "author": "/predictors/dmitriy-r-e-z-n-i-k-o-v",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/18-12-2026-sydney-perth-glory",
+       "published_at": "2026-12-16T22:48:00+00:00",
+       "observed_at": "2026-12-17T19:58:02.259747+00:00",
+       "odds": 1.7,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/vladislav-122",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/18-12-2026-sydney-perth-glory",
+       "published_at": "2026-12-17T03:25:00+00:00",
+       "observed_at": "2026-12-17T03:30:30.878125+00:00",
+       "odds": 1.7,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/matvei-talanin",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/18-12-2026-sydney-perth-glory",
+       "published_at": "2026-12-17T06:10:00+00:00",
+       "observed_at": "2026-12-17T06:17:20.042637+00:00",
+       "odds": 1.7,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/batyuskovskii-orakul",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/18-12-2026-sydney-perth-glory",
+       "published_at": "2026-12-17T06:14:00+00:00",
+       "observed_at": "2026-12-17T06:17:20.042637+00:00",
+       "odds": 1.7,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/roma-metelkin",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/18-12-2026-sydney-perth-glory",
+       "published_at": "2026-12-17T08:17:00+00:00",
+       "observed_at": "2026-12-17T08:21:09.403691+00:00",
+       "odds": 1.7,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/vlad-naumov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/18-12-2026-sydney-perth-glory",
+       "published_at": "2026-12-17T08:34:00+00:00",
+       "observed_at": "2026-12-17T08:41:09.742526+00:00",
+       "odds": 1.7,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/kishulya",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/18-12-2026-sydney-perth-glory",
+       "published_at": "2026-12-17T10:41:00+00:00",
+       "observed_at": "2026-12-17T10:44:24.351538+00:00",
+       "odds": 1.7,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/bender-ostap",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/18-12-2026-sydney-perth-glory",
+       "published_at": "2026-12-17T15:30:00+00:00",
+       "observed_at": "2026-12-17T15:33:50.841708+00:00",
+       "odds": 1.64,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/vladislav-zabolotnikov-2",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/18-12-2026-sydney-perth-glory",
+       "published_at": "2026-12-17T16:41:00+00:00",
+       "observed_at": "2026-12-17T16:44:46.693278+00:00",
+       "odds": 1.64,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/dmitrii-68",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/18-12-2026-sydney-perth-glory",
+       "published_at": "2026-12-17T20:19:00+00:00",
+       "observed_at": "2026-12-17T20:46:05.791674+00:00",
+       "odds": 1.64,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/ramzil-khaybullin-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/18-12-2026-sydney-perth-glory",
+       "published_at": "2026-12-17T21:41:00+00:00",
+       "observed_at": "2026-12-17T21:58:18.698509+00:00",
+       "odds": 1.64,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/xitrulka-nastya",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/18-12-2026-sydney-perth-glory",
+       "published_at": "2026-12-18T00:16:00+00:00",
+       "observed_at": "2026-12-18T00:30:02.725687+00:00",
+       "odds": 1.64,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/andrey-bukharov-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/18-12-2026-sydney-perth-glory",
+       "published_at": "2026-12-18T01:08:00+00:00",
+       "observed_at": "2026-12-18T01:10:02.999213+00:00",
+       "odds": 1.64,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/roman-yuzovickii",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/18-12-2026-sydney-perth-glory",
+       "published_at": "2026-12-18T02:49:00+00:00",
+       "observed_at": "2026-12-18T02:59:30.694295+00:00",
+       "odds": 1.64,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/moro",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/18-12-2026-sydney-perth-glory",
+       "published_at": "2026-12-18T03:08:00+00:00",
+       "observed_at": "2026-12-18T03:21:30.569299+00:00",
+       "odds": 1.64,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/den-mironov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/18-12-2026-sydney-perth-glory",
+       "published_at": "2026-12-18T03:51:00+00:00",
+       "observed_at": "2026-12-18T04:03:14.986349+00:00",
+       "odds": 1.7,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/igor-batalov-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/18-12-2026-sydney-perth-glory",
+       "published_at": "2026-12-18T03:56:00+00:00",
+       "observed_at": "2026-12-18T04:03:14.986349+00:00",
+       "odds": 1.7,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/roman-lakomov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/18-12-2026-sydney-perth-glory",
+       "published_at": "2026-12-18T04:39:00+00:00",
+       "observed_at": "2026-12-18T04:45:15.836106+00:00",
+       "odds": 1.7,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/andrei-makarov-26",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/18-12-2026-sydney-perth-glory",
+       "published_at": "2026-12-18T05:45:00+00:00",
+       "observed_at": "2026-12-18T05:48:13.286786+00:00",
+       "odds": 1.65,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/nikita-savelev-17",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/18-12-2026-sydney-perth-glory",
+       "published_at": "2026-12-18T06:05:00+00:00",
+       "observed_at": "2026-12-18T06:09:22.123729+00:00",
+       "odds": 1.65,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksandr-ignatev-19",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/18-12-2026-sydney-perth-glory",
+       "published_at": "2026-12-18T06:07:00+00:00",
+       "observed_at": "2026-12-18T06:09:22.123729+00:00",
+       "odds": 1.65,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksei-bondarenko-8",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/18-12-2026-sydney-perth-glory",
+       "published_at": "2026-12-18T06:43:00+00:00",
+       "observed_at": "2026-12-18T07:16:26.062799+00:00",
+       "odds": 1.65,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksandr-kravcenko-5",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/18-12-2026-sydney-perth-glory",
+       "published_at": "2026-12-18T07:30:00+00:00",
+       "observed_at": "2026-12-18T07:36:26.104724+00:00",
+       "odds": 1.6,
+       "price_kind": "author_recorded"
+      }
+     ]
+    }
    }
   }
  },
