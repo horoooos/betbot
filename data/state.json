@@ -538,7 +538,7 @@
   "https://www.sport-express.ru/hockey/khl/news/solovev-o-perestanovkah-v-shanhay-dregons-chto-to-nuzhno-bylo-menyat-i-poka-eto-rabotaet-2487572/",
   "vladragovsky-sdelal-kosplei-na-vzryvchatku-iz-cs2"
  ],
- "news_i": 1,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1753,7 +1753,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-19T00:43:50.397936+03:00",
+ "news_next": "2026-12-19T00:49:01.014705+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3869,15 +3869,15 @@
   "model": {
    "weight": 0.0,
    "status": "baseline_better",
-   "settled_matches": 542,
+   "settled_matches": 543,
    "required_matches": 100,
-   "trained_at": "2026-12-18T21:37:50.397936+00:00",
+   "trained_at": "2026-12-18T21:47:01.014705+00:00",
    "candidate_weight": 0.0,
    "train_matches": 427,
-   "validation_matches": 115,
+   "validation_matches": 116,
    "validation_from": "2026-12-10T00:00:00+00:00",
-   "validation_logloss": 3.044769921287803,
-   "validation_baseline_logloss": 3.044769921287803
+   "validation_logloss": 3.0373153741228247,
+   "validation_baseline_logloss": 3.0373153741228247
   },
   "sport_models": {
    "hockey": {
@@ -3951,7 +3951,7 @@
   "quote_matches": 757
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-19T00:37:50.397936+03:00",
+  "last_poll": "2026-12-19T00:47:01.014705+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -4855,9 +4855,9 @@
    "401884700": "post",
    "401878503": "post",
    "401880057": "post",
-   "401874996": "in",
-   "401878914": "in",
-   "401937571": "in",
+   "401874996": "post",
+   "401878914": "post",
+   "401937571": "post",
    "401880078": "in",
    "401938809": "pre",
    "401877501": "pre",
@@ -71571,7 +71571,7 @@
     "profit_pct": 1.4
    },
    "football|E2|401880057": {
-    "status": "open",
+    "status": "settled",
     "id": "401880057",
     "sport": "football",
     "div": "E2",
@@ -71638,7 +71638,10 @@
        "price_kind": "author_recorded"
       }
      ]
-    }
+    },
+    "settled_at": "2026-12-18T21:47:01.014705+00:00",
+    "hit": false,
+    "profit_pct": -0.5
    },
    "football|E1|401880078": {
     "status": "open",
@@ -135411,32 +135414,54 @@
   "usage_day": "2026-12-19",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 7,
-    "tokens": 3438,
-    "rate_limited": 5
+    "requests": 9,
+    "tokens": 5271,
+    "rate_limited": 6
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 6,
-    "tokens": 2659,
-    "rate_limited": 4
+    "requests": 8,
+    "tokens": 3682,
+    "rate_limited": 5
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 21,
+    "requests": 22,
     "tokens": 0,
-    "rate_limited": 21
+    "rate_limited": 22
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 21,
+    "requests": 22,
     "tokens": 0,
-    "rate_limited": 21
+    "rate_limited": 22
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 37,
-    "tokens": 67732,
+    "requests": 38,
+    "tokens": 70141,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1833
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1023
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
    {
     "provider": "OPENROUTER_KEY",
     "model": "google/gemma-4-31b-it:free",
@@ -135451,33 +135476,10 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2496
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": "unavailable",
-    "error": "ValueError"
+    "tokens": 2409
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/guberniev-o-sravnenii-safonova-s-akinfeevym-po-rezultatam-matvey-luchshiy-vratar-rossii-v-noveyshey-ee-istorii-2487769/",
-    "at": "2026-12-18T15:27:48.397374+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Губерниев о сравнении Сафонова с Акинфеевым: «По результатам Матвей — лучший вратарь России в новейшей ее истории»",
-    "error": "AttributeError"
-   },
    {
     "id": "alohadance-lyudi-v-turbo-poteyut-nerealno-dlya-nikh-yeto-i-yest-vsya-dota-2",
     "at": "2026-12-18T15:30:21.523357+00:00",
@@ -136034,29 +136036,29 @@
     "at": "2026-12-18T21:46:47.030009+00:00",
     "status": "copyeditor_unavailable",
     "title": "Дмитрий Кузнецов о возможном переходе Головина в «Спартак»: «Сейчас неважно, какая кровь в тебе течет?»"
+   },
+   {
+    "id": "jerry-cs2-smotryat-milliony-a-professionalizma-tam-kak-besplatnykh-skinov-v",
+    "at": "2026-12-18T21:48:27.357198+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Jerry: «CS2 смотрят миллионы, а профессионализма там как бесплатных скинов в кейсе»",
+    "error": "AttributeError"
    }
   ],
   "deferred": {
-   "1685c3ab26f2e200af33": "2026-12-19T00:39:54.495113+03:00",
-   "22e2dd067b284df857e5": "2026-12-19T00:39:54.495113+03:00",
-   "2c334e7bc4ccd3226f8a": "2026-12-19T00:39:54.495113+03:00",
-   "7865bdfa5fea65ae339f": "2026-12-19T00:39:54.495113+03:00",
-   "d7482824f0f4bf807d11": "2026-12-19T00:39:54.495113+03:00",
-   "2ea9457761d780bd6328": "2026-12-19T00:39:54.495113+03:00",
-   "469d1ccdaec10e9ae7f2": "2026-12-19T00:41:54.661296+03:00",
-   "5193b8820394fe862263": "2026-12-19T00:41:54.661296+03:00",
-   "6165caafb98dd494a8aa": "2026-12-19T00:41:54.661296+03:00",
-   "1e3bd806d299c6563770": "2026-12-19T00:41:54.661296+03:00",
-   "b33d2a103dc0442d941b": "2026-12-19T00:41:54.661296+03:00",
    "c2f7e694493601fec27d": "2026-12-19T00:49:10.403401+03:00",
    "89aa960954db704286d6": "2026-12-19T00:49:10.403401+03:00",
    "d9e851a5bf2188b22ca1": "2026-12-19T00:49:10.403401+03:00",
    "4aa62e36cba18853fcb1": "2026-12-19T00:49:10.403401+03:00",
-   "7333fed962167d185a03": "2026-12-19T00:39:10.403401+03:00",
-   "e0bbd515c83bea3f79e7": "2026-12-19T00:39:10.403401+03:00",
    "f650408c6584ab7a9ea2": "2026-12-19T00:57:50.397936+03:00",
    "b4c00bf889e745cd3fe3": "2026-12-19T00:57:50.397936+03:00",
-   "4b97f3d2e4f038e93909": "2026-12-19T00:47:50.397936+03:00"
+   "4b97f3d2e4f038e93909": "2026-12-19T00:47:50.397936+03:00",
+   "2ea9457761d780bd6328": "2026-12-19T01:07:01.014705+03:00",
+   "469d1ccdaec10e9ae7f2": "2026-12-19T01:07:01.014705+03:00",
+   "5193b8820394fe862263": "2026-12-19T00:57:01.014705+03:00",
+   "6a1cb330f8d8ddf50915": "2026-12-19T01:07:01.014705+03:00",
+   "13b248eedd677cc0a5d1": "2026-12-19T01:07:01.014705+03:00",
+   "6165caafb98dd494a8aa": "2026-12-19T01:07:01.014705+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
