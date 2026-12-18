@@ -535,7 +535,7 @@
   "https://www.sport-express.ru/football/rfpl/news/uefa-vklyuchil-shest-novyh-rossiyskih-arbitrov-v-spisok-sudey-na-vtoruyu-chast-sezona-2026-27-2487599/",
   "https://www.sport-express.ru/football/rfpl/news/gol-poluzaschitnika-dinamo-bitello-priznan-luchshim-v-rpl-po-itogam-noyabrya-i-dekabrya-2487627/"
  ],
- "news_i": 4,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1752,7 +1752,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-18T12:41:54.476389+03:00",
+ "news_next": "2026-12-18T12:50:33.917911+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3949,7 +3949,7 @@
   "quote_matches": 749
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-18T12:43:54.099054+03:00",
+  "last_poll": "2026-12-18T12:48:33.917911+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -133901,23 +133901,23 @@
   "usage_day": "2026-12-18",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 67,
-    "tokens": 51272,
-    "rate_limited": 28
+    "requests": 69,
+    "tokens": 52793,
+    "rate_limited": 29
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 61,
-    "tokens": 57831,
-    "rate_limited": 21
+    "requests": 63,
+    "tokens": 58865,
+    "rate_limited": 22
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 76,
+    "requests": 78,
     "tokens": 0,
-    "rate_limited": 76
+    "rate_limited": 78
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 79,
-    "tokens": 59482,
+    "requests": 82,
+    "tokens": 69356,
     "rate_limited": 61
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
@@ -133928,10 +133928,26 @@
   },
   "last_ai_events": [
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 2447
+    "tokens": 1521
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1034
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -133942,7 +133958,13 @@
     "provider": "OPENROUTER_KEY",
     "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 200,
-    "tokens": 2950
+    "tokens": 4150
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 200,
+    "tokens": 2452
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -133953,24 +133975,10 @@
     "provider": "OPENROUTER_KEY",
     "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 200,
-    "tokens": 4208
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1788
+    "tokens": 3272
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/derevyanko-tyukavin-uedet-i-poprobuet-svoi-sily-v-evrope-emu-po-silam-igrat-v-topovom-chempionate-2487402/",
-    "at": "2026-12-17T19:03:01.582324+00:00",
-    "status": "editor_rejected",
-    "title": "Деревянко: «Тюкавин уедет и попробует свои силы в Европе. Ему по силам играть в топовом чемпионате»",
-    "review_reason": "В абзаце 3 утверждение о дате контракта неверно подтверждено. Дата контракта с «Динамо» не указана в источниках.",
-    "scores": null
-   },
    {
     "id": "slukh-betboom-team-mozhet-provesti-zameny-v-sostave-po-cs2",
     "at": "2026-12-17T19:06:16.212895+00:00",
@@ -134538,12 +134546,17 @@
     "status": "embeddings_unavailable",
     "title": "В Dota 2 обнаружили баг, который крашит сервер из-за косметических предметов",
     "error": "AttributeError"
+   },
+   {
+    "id": "v-dota-2-obnaruzhili-bag-kotoryi-krashit-server-iz-za-kosmeticheskikh-predmetov",
+    "at": "2026-12-18T09:51:53.266668+00:00",
+    "status": "editor_rejected",
+    "title": "В Dota 2 обнаружили баг, который крашит сервер из-за косметических предметов",
+    "review_reason": "Paragraphs 2 and 3 contain claims not supported by the provided evidence. Paragraph 2 asserts developers have not commented and players must rely on community observations, but no evidence confirms developer silence or player behavior. Paragraph 3 claims players are waiting for a fix to avoid disconnects in crucial matches, which is speculative and not in evidence. Headline states cosmetics and Be",
+    "scores": null
    }
   ],
   "deferred": {
-   "d12f32fe4a227d91773b": "2026-12-18T12:44:17.807910+03:00",
-   "d4728b0794c1af9603fa": "2026-12-18T12:44:17.807910+03:00",
-   "244f113d5d861ebb452f": "2026-12-18T12:44:17.807910+03:00",
    "fce05001052906748200": "2026-12-18T12:50:56.110986+03:00",
    "67708b41bc3a33ea102a": "2026-12-18T12:50:56.110986+03:00",
    "f113bcbd7ecfb4ba85ba": "2026-12-18T12:50:56.110986+03:00",
@@ -134569,7 +134582,13 @@
    "4537a42dc4c4d9698333": "2026-12-18T13:03:54.099054+03:00",
    "bd1a5c7eb0d97fb2fe45": "2026-12-18T13:03:54.099054+03:00",
    "9913642333851c6e493f": "2026-12-18T13:03:54.099054+03:00",
-   "0336c705c923f4e1e291": "2026-12-18T13:03:54.099054+03:00"
+   "0336c705c923f4e1e291": "2026-12-18T13:03:54.099054+03:00",
+   "181da2dd4e1da17af883": "2026-12-18T13:08:33.917911+03:00",
+   "54a36314bf4a80b6e851": "2026-12-18T13:08:33.917911+03:00",
+   "3e73fe1d6d09c4bd08e3": "2026-12-18T13:08:33.917911+03:00",
+   "d12f32fe4a227d91773b": "2026-12-18T13:08:33.917911+03:00",
+   "d4728b0794c1af9603fa": "2026-12-18T13:08:33.917911+03:00",
+   "244f113d5d861ebb452f": "2026-12-18T13:08:33.917911+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
