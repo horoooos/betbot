@@ -538,7 +538,7 @@
   "https://www.sport-express.ru/hockey/khl/news/solovev-o-perestanovkah-v-shanhay-dregons-chto-to-nuzhno-bylo-menyat-i-poka-eto-rabotaet-2487572/",
   "vladragovsky-sdelal-kosplei-na-vzryvchatku-iz-cs2"
  ],
- "news_i": 6,
+ "news_i": 2,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1606,7 +1606,7 @@
  "value_day": "2026-12-18",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-18",
- "site_stamp": "1910|12866|2026-12-18 20|6|71cecd670277a97b",
+ "site_stamp": "1910|12868|2026-12-18 20|6|65e51b698da262bc",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1747,7 +1747,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-18T20:04:16.683071+03:00",
+ "news_next": "2026-12-18T20:17:46.579380+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -1787,7 +1787,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 12866,
+ "dz_last": 12868,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -2128,7 +2128,7 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 12866,
+ "vk_story_last": 12868,
  "vk_story_err": null,
  "push_weekly": "2026-51",
  "vk_story_at": 1797382300.6189673,
@@ -3785,7 +3785,7 @@
      "opinions": 24,
      "mapped": 0,
      "articles_available": 30,
-     "next_offset": 9,
+     "next_offset": 10,
      "contexts": 6
     },
     "rb": {
@@ -3940,12 +3940,12 @@
   },
   "error": null,
   "tips": 54343,
-  "snapshots": 1196,
+  "snapshots": 1199,
   "unmapped_markets": 78683,
   "quote_matches": 751
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-18T20:02:16.683071+03:00",
+  "last_poll": "2026-12-18T20:15:46.579380+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -4840,7 +4840,7 @@
    "401900849": "post",
    "401900846": "post",
    "401888363": "in",
-   "401888219": "pre",
+   "401888219": "in",
    "401937565": "in",
    "401875016": "pre",
    "401885015": "pre",
@@ -12464,7 +12464,7 @@
   },
   "football|D2|401885015": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-18T17:03:29.261276+00:00",
+   "checked_at": "2026-12-18T17:16:07.304705+00:00",
    "kickoff": "2026-12-18T20:30:00+03:00",
    "sport": "football",
    "id": "401885015",
@@ -12494,19 +12494,20 @@
    "estimated": false
   },
   "hockey|NHL|401891810": {
-   "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-18T17:03:48.639959+00:00",
+   "reason": "published",
+   "checked_at": "2026-12-18T17:16:18.278478+00:00",
    "kickoff": "2026-12-18T21:00:00+03:00",
    "sport": "hockey",
    "id": "401891810",
    "home": "Оттава",
    "away": "Чикаго",
-   "priced_markets": 4,
-   "market": "ИТ2 больше 1.5",
-   "probability": 0.6196,
-   "odds": 1.5,
-   "edge": -0.0706,
-   "estimated": true
+   "market": "П2 (с ОТ и буллитами)",
+   "strategy": "external_trial",
+   "source_count": 5,
+   "probability": 0.2523,
+   "odds": 3.8,
+   "edge": -0.04126,
+   "estimated": false
   }
  },
  "source_trial": {
@@ -70547,7 +70548,7 @@
     "profit_pct": -0.5
    },
    "football|KSA|401900846": {
-    "status": "open",
+    "status": "settled",
     "id": "401900846",
     "sport": "football",
     "div": "KSA",
@@ -70605,7 +70606,10 @@
        "price_kind": "author_recorded"
       }
      ]
-    }
+    },
+    "settled_at": "2026-12-18T17:15:46.579380+00:00",
+    "hit": true,
+    "profit_pct": 0.575
    },
    "football|I1|401875016": {
     "status": "open",
@@ -71480,6 +71484,76 @@
        "published_at": "2026-12-18T16:31:00+00:00",
        "observed_at": "2026-12-18T17:02:16.683071+00:00",
        "odds": 1.75,
+       "price_kind": "author_recorded"
+      }
+     ]
+    }
+   },
+   "hockey|NHL|401891810": {
+    "status": "open",
+    "id": "401891810",
+    "sport": "hockey",
+    "div": "NHL",
+    "kickoff": "2026-12-18T21:00:00+03:00",
+    "published_at": "2026-12-18T17:16:14.693023+00:00",
+    "msg_id": 12867,
+    "tip": {
+     "key": "HK_ML_A",
+     "label": "П2 (с ОТ и буллитами)",
+     "p": 0.2523,
+     "odds": 3.8,
+     "est": false,
+     "stake": 0.5,
+     "strategy": "external_trial",
+     "selection_mode": "external_fallback",
+     "trial_expires_at": null,
+     "probability_origin": "baseline_model",
+     "model_edge": -0.04139,
+     "source_count": 5,
+     "source_refs": [
+      {
+       "author": "/predictors/uglovoi-multik",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/18-12-2026-ottawa-senators-chicago-blackhawks",
+       "published_at": "2026-12-17T17:19:00+00:00",
+       "observed_at": "2026-12-17T17:26:12.484614+00:00",
+       "odds": 3.4,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/sergei-bystrov-5",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/18-12-2026-ottawa-senators-chicago-blackhawks",
+       "published_at": "2026-12-17T18:08:00+00:00",
+       "observed_at": "2026-12-17T18:15:07.454142+00:00",
+       "odds": 3.7,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/yunost-85",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/18-12-2026-ottawa-senators-chicago-blackhawks",
+       "published_at": "2026-12-17T19:37:00+00:00",
+       "observed_at": "2026-12-17T20:46:05.791674+00:00",
+       "odds": 3.5,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/denis-rezervnyi",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/18-12-2026-ottawa-senators-chicago-blackhawks",
+       "published_at": "2026-12-17T23:23:00+00:00",
+       "observed_at": "2026-12-17T23:26:03.044110+00:00",
+       "odds": 3.7,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/3-borovok",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/18-12-2026-ottawa-senators-chicago-blackhawks",
+       "published_at": "2026-12-18T11:28:00+00:00",
+       "observed_at": "2026-12-18T11:35:15.137552+00:00",
+       "odds": 3.45,
        "price_kind": "author_recorded"
       }
      ]
@@ -135015,135 +135089,40 @@
   "usage_day": "2026-12-18",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 133,
-    "tokens": 82371,
-    "rate_limited": 74
+    "requests": 135,
+    "tokens": 84221,
+    "rate_limited": 75
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 127,
-    "tokens": 79635,
-    "rate_limited": 67
+    "requests": 129,
+    "tokens": 80626,
+    "rate_limited": 68
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 250,
+    "requests": 256,
     "tokens": 0,
-    "rate_limited": 250
+    "rate_limited": 256
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 259,
+    "requests": 265,
     "tokens": 106279,
-    "rate_limited": 227
+    "rate_limited": 233
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 413,
-    "tokens": 744307,
+    "requests": 421,
+    "tokens": 760200,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2115
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1254
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2123
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2853
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": "unavailable",
-    "error": "ReadTimeout"
+    "tokens": 1897
    }
   ],
   "checks": [
-   {
-    "id": "dochernyaya-kompaniya-og-otvechayushchaya-za-sostav-po-cs2-podala-na-bankrot",
-    "at": "2026-12-18T11:41:51.377462+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Дочерняя компания OG, отвечающая за состав по CS2, подала на банкротство",
-    "error": "AttributeError"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/timoschuk-posovetoval-glushenkovu-stavit-interesy-zenita-vyshe-lichnyh-2487665/",
-    "at": "2026-12-18T11:44:20.113311+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Тимощук посоветовал Глушенкову ставить интересы «Зенита» выше личных",
-    "error": "AttributeError"
-   },
-   {
-    "id": "spunj-na-99-uveren-chto-k-meidzhoru-v-buyenos-airese-v-sorevnovatelnyi-mappul",
-    "at": "2026-12-18T11:46:57.557913+00:00",
-    "status": "embeddings_unavailable",
-    "title": "SPUNJ: «На 99% уверен, что к мейджору в Буэнос-Айресе в соревновательный маппул вернут Cobblestone»",
-    "error": "AttributeError"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/timoschuk-posovetoval-glushenkovu-stavit-interesy-zenita-vyshe-lichnyh-2487665/",
     "at": "2026-12-18T11:54:59.107833+00:00",
@@ -135695,6 +135674,27 @@
     "title": "Мостовой: «Возвращение в РПЛ потенциально будет самым безрассудным поступком Головина»",
     "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
     "scores": null
+   },
+   {
+    "id": "jerry-cs2-smotryat-milliony-a-professionalizma-tam-kak-besplatnykh-skinov-v",
+    "at": "2026-12-18T17:19:08.292932+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Jerry: «CS2 смотрят миллионы, а профессионализма там как бесплатных скинов в кейсе»",
+    "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/mostovoy-ob-interese-zenita-k-denisovu-zhal-chto-v-spartake-emu-ne-nahoditsya-mesta-2487781/",
+    "at": "2026-12-18T17:25:42.072871+00:00",
+    "status": "quality_threshold",
+    "title": "Мостовой об интересе «Зенита» к Денисову: «Жаль, что в «Спартаке» ему не находится места»",
+    "review_reason": "Исправь замечания: not_long_copy, complete_sentences. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
+   },
+   {
+    "id": "vilga-stala-trenerom-muzhskogo-akademicheskogo-sostava-team-nemesis-po-cs2",
+    "at": "2026-12-18T17:26:40.110988+00:00",
+    "status": "no_valid_draft",
+    "title": "Vilga стала тренером мужского академического состава Team Nemesis по CS2"
    }
   ],
   "deferred": {
@@ -135703,7 +135703,12 @@
    "4875a68a02199fc46d44": "2026-12-18T20:22:16.683071+03:00",
    "b90a10f2711d7e24c820": "2026-12-18T20:22:16.683071+03:00",
    "2c334e7bc4ccd3226f8a": "2026-12-18T20:22:16.683071+03:00",
-   "7865bdfa5fea65ae339f": "2026-12-18T20:22:16.683071+03:00"
+   "7865bdfa5fea65ae339f": "2026-12-18T20:22:16.683071+03:00",
+   "2ea9457761d780bd6328": "2026-12-18T20:35:46.579380+03:00",
+   "469d1ccdaec10e9ae7f2": "2026-12-18T20:35:46.579380+03:00",
+   "5193b8820394fe862263": "2026-12-18T20:25:46.579380+03:00",
+   "e6d9e2dbae45ab232953": "2026-12-18T20:35:46.579380+03:00",
+   "7333fed962167d185a03": "2026-12-18T20:25:46.579380+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
