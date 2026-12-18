@@ -1754,7 +1754,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-18T15:52:44.896947+03:00",
+ "news_next": "2026-12-18T15:59:58.955386+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3952,7 +3952,7 @@
   "quote_matches": 750
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-18T15:46:44.896947+03:00",
+  "last_poll": "2026-12-18T15:53:58.955386+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -12490,7 +12490,7 @@
   },
   "football|KSA|401900849": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-18T12:43:06.042561+00:00",
+   "checked_at": "2026-12-18T12:54:20.134770+00:00",
    "kickoff": "2026-12-18T16:00:00+03:00",
    "sport": "football",
    "id": "401900849",
@@ -134068,37 +134068,53 @@
   "usage_day": "2026-12-18",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 94,
-    "tokens": 64075,
-    "rate_limited": 47
+    "requests": 96,
+    "tokens": 65438,
+    "rate_limited": 48
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 88,
-    "tokens": 66159,
-    "rate_limited": 40
+    "requests": 90,
+    "tokens": 67033,
+    "rate_limited": 41
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 146,
+    "requests": 150,
     "tokens": 0,
-    "rate_limited": 146
+    "rate_limited": 150
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 155,
+    "requests": 159,
     "tokens": 106279,
-    "rate_limited": 123
+    "rate_limited": 127
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 217,
-    "tokens": 399258,
+    "requests": 225,
+    "tokens": 416882,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2145
+    "tokens": 2391
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1175
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -134114,19 +134130,13 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1225
+    "tokens": 2515
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2133
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2170
+    "tokens": 2756
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -134142,44 +134152,16 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2038
+    "tokens": 1692
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1167
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2032
+    "tokens": 2848
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/derevyanko-tyukavin-uedet-i-poprobuet-svoi-sily-v-evrope-emu-po-silam-igrat-v-topovom-chempionate-2487402/",
-    "at": "2026-12-17T21:42:10.653410+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Деревянко: «Тюкавин уедет и попробует свои силы в Европе. Ему по силам играть в топовом чемпионате»",
-    "error": "AttributeError"
-   },
-   {
-    "id": "https://www.sport-express.ru/hockey/khl/news/vladimir-tkachev-rasskazal-chto-pomoglo-torpedo-obygrat-cska-2487456/",
-    "at": "2026-12-17T21:47:15.209797+00:00",
-    "status": "quality_threshold",
-    "title": "Ткачев: «Торпедо» удалось держать необходимый темп весь матч с ЦСКА»",
-    "review_reason": "Исправь замечания: not_long_copy, complete_sentences. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
-    "scores": null
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-cska-nachal-peregovory-po-forvardu-flamengo-pedro-posle-sryva-transfera-viverosa-2487477/",
-    "at": "2026-12-17T21:48:59.753180+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Источник: ЦСКА начал переговоры по форварду «Фламенго» Педро после срыва трансфера Вивероса",
-    "error": "AttributeError"
-   },
    {
     "id": "soosnovatel-paragon-odno-iz-moikh-lyubimykh-reshenii-vvedeniye-dopolnitelnoi",
     "at": "2026-12-17T21:51:22.005420+00:00",
@@ -134726,14 +134708,32 @@
     "title": "Агент Тюкавина заявил, что не предлагал «Галатасараю» купить нападающего",
     "review_reason": "В абзаце 2 указаны числа, которые не подтверждены в исходных данных: 18 миллионов евро.",
     "scores": null
+   },
+   {
+    "id": "dochernyaya-kompaniya-og-otvechayushchaya-za-sostav-po-cs2-podala-na-bankrot",
+    "at": "2026-12-18T12:55:12.338792+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Дочерняя компания OG, отвечающая за состав по CS2, подала на банкротство",
+    "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/timoschuk-posovetoval-glushenkovu-stavit-interesy-zenita-vyshe-lichnyh-2487665/",
+    "at": "2026-12-18T12:56:25.239140+00:00",
+    "status": "no_valid_draft",
+    "title": "Тимощук посоветовал Глушенкову ставить интересы «Зенита» выше личных"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/karasev-udoben-hozyaevam-levnikov-gostyam-kogo-chasche-nakazyvayut-sudi-rpl-2487652/",
+    "at": "2026-12-18T13:00:28.780592+00:00",
+    "status": "quality_threshold",
+    "title": "Карасев удобен хозяевам, Левников — гостям. Кого чаще наказывают судьи РПЛ?",
+    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
    }
   ],
   "deferred": {
-   "f113bcbd7ecfb4ba85ba": "2026-12-18T15:49:13.608130+03:00",
-   "b87935e744628c0c6191": "2026-12-18T15:49:13.608130+03:00",
    "181da2dd4e1da17af883": "2026-12-18T15:55:39.492646+03:00",
    "351af9c40ee1c758b8e9": "2026-12-18T15:55:39.492646+03:00",
-   "1d35192385f953402945": "2026-12-18T15:52:36.365617+03:00",
    "783c36f30421f435d624": "2026-12-18T16:02:36.365617+03:00",
    "f37b11c6db64239c9755": "2026-12-18T16:02:36.365617+03:00",
    "67708b41bc3a33ea102a": "2026-12-18T16:02:36.365617+03:00",
@@ -134743,7 +134743,13 @@
    "4537a42dc4c4d9698333": "2026-12-18T16:06:44.896947+03:00",
    "bd1a5c7eb0d97fb2fe45": "2026-12-18T16:06:44.896947+03:00",
    "28c3f01db6aad2efe088": "2026-12-18T15:56:44.896947+03:00",
-   "c8bdf35854e0458bfa21": "2026-12-18T16:06:44.896947+03:00"
+   "c8bdf35854e0458bfa21": "2026-12-18T16:06:44.896947+03:00",
+   "1d35192385f953402945": "2026-12-18T16:03:58.955386+03:00",
+   "fcddf33a3c746587f169": "2026-12-18T16:03:58.955386+03:00",
+   "d31fdf3643b7cbf6f454": "2026-12-18T16:13:58.955386+03:00",
+   "f113bcbd7ecfb4ba85ba": "2026-12-18T16:13:58.955386+03:00",
+   "b87935e744628c0c6191": "2026-12-18T16:13:58.955386+03:00",
+   "a6f87e76d843211dd48d": "2026-12-18T16:13:58.955386+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
