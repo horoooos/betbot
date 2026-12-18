@@ -538,7 +538,7 @@
   "https://www.sport-express.ru/hockey/khl/news/solovev-o-perestanovkah-v-shanhay-dregons-chto-to-nuzhno-bylo-menyat-i-poka-eto-rabotaet-2487572/",
   "vladragovsky-sdelal-kosplei-na-vzryvchatku-iz-cs2"
  ],
- "news_i": 0,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1606,7 +1606,7 @@
  "value_day": "2026-12-18",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-18",
- "site_stamp": "1909|12853|2026-12-18 16|6|95a318b57ebdd279",
+ "site_stamp": "1909|12853|2026-12-18 17|6|95a318b57ebdd279",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1755,7 +1755,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-18T16:59:44.150252+03:00",
+ "news_next": "2026-12-18T17:05:38.207035+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3953,7 +3953,7 @@
   "quote_matches": 750
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-18T16:57:44.150252+03:00",
+  "last_poll": "2026-12-18T17:03:38.207035+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -4976,7 +4976,10 @@
    "401885014": "pre",
    "401874813": "pre",
    "401878911": "pre",
-   "401878912": "pre"
+   "401878912": "pre",
+   "401882762": "pre",
+   "401883086": "pre",
+   "401875510": "pre"
   },
   "daily": {
    "day": "2026-12-18"
@@ -134138,38 +134141,32 @@
   "usage_day": "2026-12-18",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 108,
+    "requests": 109,
     "tokens": 70145,
-    "rate_limited": 57
+    "rate_limited": 58
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 102,
+    "requests": 103,
     "tokens": 70014,
-    "rate_limited": 50
+    "rate_limited": 51
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 186,
+    "requests": 188,
     "tokens": 0,
-    "rate_limited": 186
+    "rate_limited": 188
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 195,
+    "requests": 197,
     "tokens": 106279,
-    "rate_limited": 163
+    "rate_limited": 165
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 303,
-    "tokens": 557631,
+    "requests": 309,
+    "tokens": 567849,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1843
-   },
    {
     "provider": "OPENROUTER_KEY",
     "model": "google/gemma-4-31b-it:free",
@@ -134184,31 +134181,22 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1191
+    "tokens": 1828
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2039
+    "tokens": 863
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1817
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/liga-konferencij/news/filipe-luis-ochen-rad-chto-monako-popal-v-pervuyu-vosmerku-2487505/",
-    "at": "2026-12-18T05:16:39.077212+00:00",
-    "status": "editor_rejected",
-    "title": "Филипе Луис: «Очень рад, что «Монако» попал в первую восьмерку»",
-    "review_reason": "В абзаце 0 утверждается, что победа 6:0 гарантировала «Монако» место в первой восьмёрке общего этапа, однако в предоставленных фрагментах нет подтверждения именно гарантии места в топ‑8; есть лишь упоминание победы (S1.1) и текущего положения в таблице (S1.12), но отсутствие прямого подтверждения гарантии. Следовательно, новость не полностью подтверждена.",
-    "scores": null
-   },
-   {
-    "id": "https://www.sport-express.ru/football/liga-konferencij/news/romero-hetafe-vsegda-idet-vpered-vysoko-podnyav-golovu-v-lyuboy-situacii-v-kakoy-by-ni-okazalis-2487504/",
-    "at": "2026-12-18T05:17:49.934879+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Ромеро: «Хетафе» всегда идет вперед, высоко подняв голову — в любой ситуации, в какой бы ни оказались»",
-    "error": "AttributeError"
-   },
    {
     "id": "https://www.sport-express.ru/hockey/nhl/news/vratar-sergey-murashov-match-s-los-andzhelesom-dlya-menya-slozhilsya-neploho-no-ya-ne-udovletvoren-2487532/",
     "at": "2026-12-18T05:18:28.644892+00:00",
@@ -134762,6 +134750,20 @@
     "status": "embeddings_unavailable",
     "title": "Дочерняя компания OG, отвечающая за состав по CS2, подала на банкротство",
     "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/chukovskiy-o-maslachenko-v-poslednie-gody-on-ochen-ploho-slyshal-no-rabotal-tak-chto-nikto-ob-etom-ne-dogadyvalsya-2487718/",
+    "at": "2026-12-18T14:06:31.858347+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Чуковский — о Маслаченко: «В последние годы он очень плохо слышал. Но работал так, что никто об этом не догадывался»",
+    "error": "AttributeError"
+   },
+   {
+    "id": "alohadance-lyudi-v-turbo-poteyut-nerealno-dlya-nikh-yeto-i-yest-vsya-dota-2",
+    "at": "2026-12-18T14:07:44.187159+00:00",
+    "status": "embeddings_unavailable",
+    "title": "ALOHADANCE: «Люди в Turbo потеют нереально. Для них это и есть вся Dota 2»",
+    "error": "AttributeError"
    }
   ],
   "deferred": {
@@ -134769,8 +134771,6 @@
    "fc252a87bada54b52df3": "2026-12-18T17:08:30.440637+03:00",
    "b90a10f2711d7e24c820": "2026-12-18T17:08:30.440637+03:00",
    "55a23f9aa3ba4453e81d": "2026-12-18T17:08:30.440637+03:00",
-   "44a7f50d8544d72fe242": "2026-12-18T16:58:30.440637+03:00",
-   "28c3f01db6aad2efe088": "2026-12-18T16:58:30.440637+03:00",
    "1296422c09a6f008a03a": "2026-12-18T17:15:04.674382+03:00",
    "ac43e04119ce3faf55f4": "2026-12-18T17:15:04.674382+03:00",
    "783c36f30421f435d624": "2026-12-18T17:15:04.674382+03:00",
@@ -134781,7 +134781,13 @@
    "47feaf47b6ada717be6f": "2026-12-18T17:17:44.150252+03:00",
    "c8bdf35854e0458bfa21": "2026-12-18T17:17:44.150252+03:00",
    "351af9c40ee1c758b8e9": "2026-12-18T17:17:44.150252+03:00",
-   "1d35192385f953402945": "2026-12-18T17:07:44.150252+03:00"
+   "1d35192385f953402945": "2026-12-18T17:07:44.150252+03:00",
+   "ccd6b68eb4d4a33b034b": "2026-12-18T17:13:38.207035+03:00",
+   "44a7f50d8544d72fe242": "2026-12-18T17:13:38.207035+03:00",
+   "3765f63d52a21d78458c": "2026-12-18T17:23:38.207035+03:00",
+   "85f657454ea1a2d6898c": "2026-12-18T17:23:38.207035+03:00",
+   "1501610325498db99b82": "2026-12-18T17:23:38.207035+03:00",
+   "d31fdf3643b7cbf6f454": "2026-12-18T17:23:38.207035+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
