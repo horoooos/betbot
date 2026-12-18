@@ -538,7 +538,7 @@
   "https://www.sport-express.ru/hockey/khl/news/solovev-o-perestanovkah-v-shanhay-dregons-chto-to-nuzhno-bylo-menyat-i-poka-eto-rabotaet-2487572/",
   "vladragovsky-sdelal-kosplei-na-vzryvchatku-iz-cs2"
  ],
- "news_i": 3,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1755,7 +1755,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-18T18:27:38.451775+03:00",
+ "news_next": "2026-12-18T18:32:41.354916+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3931,11 +3931,11 @@
    }
   },
   "source": {
-   "last_success": "2026-12-18T15:09:30.984278+00:00",
-   "parsed": 324,
-   "added": 69,
-   "discovered_matches": 37,
-   "pages": 16,
+   "last_success": "2026-12-18T15:30:41.354916+00:00",
+   "parsed": 314,
+   "added": 50,
+   "discovered_matches": 32,
+   "pages": 15,
    "errors": [],
    "parsed_by_sport": {
     "soccer": 50,
@@ -3947,13 +3947,13 @@
    }
   },
   "error": null,
-  "tips": 54250,
+  "tips": 54267,
   "snapshots": 1196,
-  "unmapped_markets": 78563,
+  "unmapped_markets": 78596,
   "quote_matches": 751
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-18T18:25:38.451775+03:00",
+  "last_poll": "2026-12-18T18:30:41.354916+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -134143,53 +134143,37 @@
   "usage_day": "2026-12-18",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 127,
+    "requests": 128,
     "tokens": 79902,
-    "rate_limited": 70
+    "rate_limited": 71
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 121,
+    "requests": 122,
     "tokens": 76154,
-    "rate_limited": 63
+    "rate_limited": 64
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 231,
+    "requests": 237,
     "tokens": 0,
-    "rate_limited": 231
+    "rate_limited": 237
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 240,
+    "requests": 246,
     "tokens": 106279,
-    "rate_limited": 208
+    "rate_limited": 214
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 384,
-    "tokens": 696706,
+    "requests": 394,
+    "tokens": 713340,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2007
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1175
+    "tokens": 2490
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -134205,32 +134189,10 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2039
+    "tokens": 1588
    }
   ],
   "checks": [
-   {
-    "id": "spunj-na-99-uveren-chto-k-meidzhoru-v-buyenos-airese-v-sorevnovatelnyi-mappul",
-    "at": "2026-12-18T10:57:33.813321+00:00",
-    "status": "embeddings_unavailable",
-    "title": "SPUNJ: «На 99% уверен, что к мейджору в Буэнос-Айресе в соревновательный маппул вернут Cobblestone»",
-    "error": "AttributeError"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-galatasaray-zainteresovan-v-arende-napadayuschego-zenita-felipe-augusto-2487648/",
-    "at": "2026-12-18T11:01:56.286167+00:00",
-    "status": "quality_threshold",
-    "title": "Источник: «Галатасарай» заинтересован в аренде нападающего «Зенита» Фелипе Аугусто",
-    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
-    "scores": null
-   },
-   {
-    "id": "spunj-na-99-uveren-chto-k-meidzhoru-v-buyenos-airese-v-sorevnovatelnyi-mappul",
-    "at": "2026-12-18T11:08:52.730142+00:00",
-    "status": "embeddings_unavailable",
-    "title": "SPUNJ: «На 99% уверен, что к мейджору в Буэнос-Айресе в соревновательный маппул вернут Cobblestone»",
-    "error": "AttributeError"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-napadayuschego-dinamo-tyukavina-predlozhili-galatasarayu-2487636/",
     "at": "2026-12-18T11:12:52.984051+00:00",
@@ -134781,13 +134743,30 @@
     "status": "embeddings_unavailable",
     "title": "ALOHADANCE: «Люди в Turbo потеют нереально. Для них это и есть вся Dota 2»",
     "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/spartak-vyydet-iz-otpuska-15-yanvarya-i-provedet-tri-sbora-v-dubae-2487727/",
+    "at": "2026-12-18T15:35:01.804911+00:00",
+    "status": "editor_rejected",
+    "title": "«Спартак» выйдет из отпуска 15 января и проведет три сбора в Дубае",
+    "review_reason": "В абзаце 0 числа 2027 не подтверждены фрагментами. В абзаце 1 числа 2027 не подтверждены фрагментами.",
+    "scores": null
+   },
+   {
+    "id": "dochernyaya-kompaniya-og-otvechayushchaya-za-sostav-po-cs2-podala-na-bankrot",
+    "at": "2026-12-18T15:37:09.739209+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Дочерняя компания OG, отвечающая за состав по CS2, подала на банкротство",
+    "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/chukovskiy-o-maslachenko-v-poslednie-gody-on-ochen-ploho-slyshal-no-rabotal-tak-chto-nikto-ob-etom-ne-dogadyvalsya-2487718/",
+    "at": "2026-12-18T15:39:47.457538+00:00",
+    "status": "copyeditor_unavailable",
+    "title": "Чуковский — о Маслаченко: «В последние годы он очень плохо слышал. Но работал так, что никто об этом не догадывался»"
    }
   ],
   "deferred": {
-   "8bd2eb3d0edb34bb5e2a": "2026-12-18T18:29:30.984278+03:00",
-   "4537a42dc4c4d9698333": "2026-12-18T18:29:30.984278+03:00",
-   "045b13d834321b8e92be": "2026-12-18T18:29:30.984278+03:00",
-   "aecf6a0a020b24d74970": "2026-12-18T18:29:30.984278+03:00",
    "ef4d4ef23a6fc6910716": "2026-12-18T18:33:48.245559+03:00",
    "66abdaafa6f4282bb079": "2026-12-18T18:33:48.245559+03:00",
    "4204499450d732b86934": "2026-12-18T18:33:48.245559+03:00",
@@ -134804,7 +134783,12 @@
    "44a7f50d8544d72fe242": "2026-12-18T18:35:38.451775+03:00",
    "1296422c09a6f008a03a": "2026-12-18T18:45:38.451775+03:00",
    "15771c34a31f7fe2a071": "2026-12-18T18:45:38.451775+03:00",
-   "b8f679f9151da38f6d99": "2026-12-18T18:45:38.451775+03:00"
+   "b8f679f9151da38f6d99": "2026-12-18T18:45:38.451775+03:00",
+   "8bd2eb3d0edb34bb5e2a": "2026-12-18T18:50:41.354916+03:00",
+   "bf12ea6c03207170aa36": "2026-12-18T18:50:41.354916+03:00",
+   "aecf6a0a020b24d74970": "2026-12-18T18:50:41.354916+03:00",
+   "1d35192385f953402945": "2026-12-18T18:40:41.354916+03:00",
+   "ccd6b68eb4d4a33b034b": "2026-12-18T18:40:41.354916+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
