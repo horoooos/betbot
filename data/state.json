@@ -1746,7 +1746,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-18T08:15:08.881949+03:00",
+ "news_next": "2026-12-18T08:21:45.155919+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3943,7 +3943,7 @@
   "quote_matches": 744
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-18T08:13:45.614438+03:00",
+  "last_poll": "2026-12-18T08:15:45.155919+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -133526,13 +133526,13 @@
   "usage_day": "2026-12-18",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 33,
-    "tokens": 22539,
-    "rate_limited": 16
+    "requests": 38,
+    "tokens": 26461,
+    "rate_limited": 18
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 27,
-    "tokens": 15472,
+    "requests": 34,
+    "tokens": 25351,
     "rate_limited": 15
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -133555,57 +133555,22 @@
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1362
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 743
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1472
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 796
+    "status": 429
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1574
+    "tokens": 1565
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 886
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/matvey-kislyak-nado-menyat-podhod-esli-v-21-god-ty-igraesh-v-kfk-2487363/",
-    "at": "2026-12-17T17:37:13.362006+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Матвей Кисляк: «Надо менять подход, если в 21 год ты играешь в КФК»",
-    "error": "AttributeError"
-   },
-   {
-    "id": "heavygod-i-makazze-popali-v-simvolicheskuyu-sbornuyu-pgl-major-singapore-2026",
-    "at": "2026-12-17T17:40:13.547744+00:00",
-    "status": "embeddings_unavailable",
-    "title": "HeavyGod и makazze попали в символическую сборную PGL Major Singapore 2026",
-    "error": "AttributeError"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/eschenko-kislyak-uzhe-davno-sozrel-dlya-perehoda-v-evropeyskiy-klub-2487358/",
-    "at": "2026-12-17T17:43:23.458884+00:00",
-    "status": "editor_rejected",
-    "title": "Ещенко: «Кисляк уже давно созрел для перехода в европейский клуб»",
-    "review_reason": "Неверно выбраны подтверждающие числа для абзацев: [\"3\"]",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/kanchelskis-zenit-stanet-chempionom-v-etom-sezone-ostalnym-budet-trudno-borotsya-s-komandoy-semaka-2487338/",
     "at": "2026-12-17T17:52:26.184142+00:00",
@@ -134166,21 +134131,43 @@
     "status": "embeddings_unavailable",
     "title": "Марченко прервал 11-матчевую безголевую серию",
     "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/liga-konferencij/news/filipe-luis-ochen-rad-chto-monako-popal-v-pervuyu-vosmerku-2487505/",
+    "at": "2026-12-18T05:16:39.077212+00:00",
+    "status": "editor_rejected",
+    "title": "Филипе Луис: «Очень рад, что «Монако» попал в первую восьмерку»",
+    "review_reason": "В абзаце 0 утверждается, что победа 6:0 гарантировала «Монако» место в первой восьмёрке общего этапа, однако в предоставленных фрагментах нет подтверждения именно гарантии места в топ‑8; есть лишь упоминание победы (S1.1) и текущего положения в таблице (S1.12), но отсутствие прямого подтверждения гарантии. Следовательно, новость не полностью подтверждена.",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/liga-konferencij/news/romero-hetafe-vsegda-idet-vpered-vysoko-podnyav-golovu-v-lyuboy-situacii-v-kakoy-by-ni-okazalis-2487504/",
+    "at": "2026-12-18T05:17:49.934879+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Ромеро: «Хетафе» всегда идет вперед, высоко подняв голову — в любой ситуации, в какой бы ни оказались»",
+    "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/hockey/nhl/news/vratar-sergey-murashov-match-s-los-andzhelesom-dlya-menya-slozhilsya-neploho-no-ya-ne-udovletvoren-2487532/",
+    "at": "2026-12-18T05:18:28.644892+00:00",
+    "status": "copyeditor_unavailable",
+    "title": "Мурашов: «Матч с «Лос-Анджелесом» для меня сложился неплохо, но я не удовлетворен»"
    }
   ],
   "deferred": {
    "f373da0f16dcc572e982": "2026-12-18T08:21:15.224075+03:00",
    "55abae4e09f235482701": "2026-12-18T08:21:15.224075+03:00",
-   "5f25eb01e0cf94513bb5": "2026-12-18T08:11:15.224075+03:00",
    "f66d4bd1051971ca04dd": "2026-12-18T08:21:15.224075+03:00",
-   "2b1c735d38b07ec96619": "2026-12-18T08:11:15.224075+03:00",
-   "fce05001052906748200": "2026-12-18T08:11:15.224075+03:00",
    "df7bedffbc6af14df09a": "2026-12-18T08:29:08.881949+03:00",
    "1d9096e3622cb236f00e": "2026-12-18T08:29:08.881949+03:00",
    "cd0ea31d7c63fff4555d": "2026-12-18T08:29:08.881949+03:00",
    "3f89bf5289c8d45ea4f2": "2026-12-18T08:29:08.881949+03:00",
    "e27a7229f54f141dd75a": "2026-12-18T08:29:08.881949+03:00",
-   "3ac246c70f28116602b1": "2026-12-18T08:19:08.881949+03:00"
+   "3ac246c70f28116602b1": "2026-12-18T08:19:08.881949+03:00",
+   "5f25eb01e0cf94513bb5": "2026-12-18T08:35:45.155919+03:00",
+   "2b1c735d38b07ec96619": "2026-12-18T08:25:45.155919+03:00",
+   "fce05001052906748200": "2026-12-18T08:35:45.155919+03:00",
+   "4bbacddb79e8124e89e5": "2026-12-18T08:25:45.155919+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
