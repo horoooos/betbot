@@ -535,7 +535,7 @@
   "https://www.sport-express.ru/football/rfpl/news/uefa-vklyuchil-shest-novyh-rossiyskih-arbitrov-v-spisok-sudey-na-vtoruyu-chast-sezona-2026-27-2487599/",
   "https://www.sport-express.ru/football/rfpl/news/gol-poluzaschitnika-dinamo-bitello-priznan-luchshim-v-rpl-po-itogam-noyabrya-i-dekabrya-2487627/"
  ],
- "news_i": 4,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1752,7 +1752,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-18T13:09:12.853991+03:00",
+ "news_next": "2026-12-18T13:17:12.210720+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3950,7 +3950,7 @@
   "quote_matches": 749
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-18T13:09:12.373715+03:00",
+  "last_poll": "2026-12-18T13:11:12.210720+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -133904,53 +133904,48 @@
   "usage_day": "2026-12-18",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 69,
-    "tokens": 52793,
-    "rate_limited": 29
+    "requests": 71,
+    "tokens": 54296,
+    "rate_limited": 30
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 63,
-    "tokens": 58865,
-    "rate_limited": 22
+    "requests": 65,
+    "tokens": 59855,
+    "rate_limited": 23
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 78,
+    "requests": 82,
     "tokens": 0,
-    "rate_limited": 78
+    "rate_limited": 82
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 82,
-    "tokens": 69356,
+    "requests": 90,
+    "tokens": 96338,
     "rate_limited": 61
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 94,
-    "tokens": 176313,
+    "requests": 95,
+    "tokens": 178251,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1521
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
     "status": 429
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 200,
-    "tokens": 1034
+    "tokens": 2617
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 429
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 200,
+    "tokens": 3266
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -133961,13 +133956,13 @@
     "provider": "OPENROUTER_KEY",
     "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 200,
-    "tokens": 4150
+    "tokens": 3933
    },
    {
     "provider": "OPENROUTER_KEY",
     "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 200,
-    "tokens": 2452
+    "tokens": 3037
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -133978,26 +133973,16 @@
     "provider": "OPENROUTER_KEY",
     "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 200,
-    "tokens": 3272
+    "tokens": 2600
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 200,
+    "tokens": 4199
    }
   ],
   "checks": [
-   {
-    "id": "slukh-betboom-team-mozhet-provesti-zameny-v-sostave-po-cs2",
-    "at": "2026-12-17T19:06:16.212895+00:00",
-    "status": "quality_threshold",
-    "title": "Слух: BETBOOM TEAM может провести замены в составе по CS2",
-    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
-    "scores": null
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/kanchelskis-zenit-stanet-chempionom-v-etom-sezone-ostalnym-budet-trudno-borotsya-s-komandoy-semaka-2487338/",
-    "at": "2026-12-17T19:13:29.067556+00:00",
-    "status": "editor_rejected",
-    "title": "Канчельскис: «Зенит» станет чемпионом в этом сезоне, остальным будет трудно бороться с командой Семака»",
-    "review_reason": "В абзаце 1 числа 35 и 31 не подтверждены.",
-    "scores": null
-   },
    {
     "id": "soosnovatel-paragon-odno-iz-moikh-lyubimykh-reshenii-vvedeniye-dopolnitelnoi",
     "at": "2026-12-17T19:18:43.449206+00:00",
@@ -134557,15 +134542,25 @@
     "title": "В Dota 2 обнаружили баг, который крашит сервер из-за косметических предметов",
     "review_reason": "Paragraphs 2 and 3 contain claims not supported by the provided evidence. Paragraph 2 asserts developers have not commented and players must rely on community observations, but no evidence confirms developer silence or player behavior. Paragraph 3 claims players are waiting for a fix to avoid disconnects in crucial matches, which is speculative and not in evidence. Headline states cosmetics and Be",
     "scores": null
+   },
+   {
+    "id": "v-dota-2-obnaruzhili-bag-kotoryi-krashit-server-iz-za-kosmeticheskikh-predmetov",
+    "at": "2026-12-18T10:16:00.887131+00:00",
+    "status": "editor_rejected",
+    "title": "В Dota 2 обнаружили баг, который крашит сервер из-за косметических предметов",
+    "review_reason": "Paragraph 3 contains an unconfirmed claim that players must wait for an official patch to fix the bug; the source only mentions a previous fix for a similar vulnerability (S1.9) but does not state that a new patch is forthcoming or that players must wait.",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-napadayuschego-dinamo-tyukavina-predlozhili-galatasarayu-2487636/",
+    "at": "2026-12-18T10:22:22.342350+00:00",
+    "status": "editor_rejected",
+    "title": "Источник: нападающего «Динамо» Тюкавина предложили «Галатасараю»",
+    "review_reason": "Заголовок содержит эпитет «турцкие чемпионы», который не подтверждается приведёнными фрагментами (в evidence нет упоминания статуса чемпиона). Абзац 2 делает вывод «поэтому текущее предложение остается на стадии предварительного обсуждения», которого нет в источнике — там только план на лето 2027 года и отсутствие шагов сейчас.",
+    "scores": null
    }
   ],
   "deferred": {
-   "181da2dd4e1da17af883": "2026-12-18T13:08:33.917911+03:00",
-   "54a36314bf4a80b6e851": "2026-12-18T13:08:33.917911+03:00",
-   "3e73fe1d6d09c4bd08e3": "2026-12-18T13:08:33.917911+03:00",
-   "d12f32fe4a227d91773b": "2026-12-18T13:08:33.917911+03:00",
-   "d4728b0794c1af9603fa": "2026-12-18T13:08:33.917911+03:00",
-   "244f113d5d861ebb452f": "2026-12-18T13:08:33.917911+03:00",
    "fce05001052906748200": "2026-12-18T13:13:12.655671+03:00",
    "67708b41bc3a33ea102a": "2026-12-18T13:13:12.655671+03:00",
    "f113bcbd7ecfb4ba85ba": "2026-12-18T13:13:12.655671+03:00",
@@ -134587,7 +134582,11 @@
    "9913642333851c6e493f": "2026-12-18T13:27:12.853991+03:00",
    "0336c705c923f4e1e291": "2026-12-18T13:27:12.853991+03:00",
    "e4a59f4c765263cb5270": "2026-12-18T13:27:12.853991+03:00",
-   "621a4a89c664ff5571a4": "2026-12-18T13:27:12.853991+03:00"
+   "621a4a89c664ff5571a4": "2026-12-18T13:27:12.853991+03:00",
+   "181da2dd4e1da17af883": "2026-12-18T13:31:12.210720+03:00",
+   "54a36314bf4a80b6e851": "2026-12-18T13:31:12.210720+03:00",
+   "3e73fe1d6d09c4bd08e3": "2026-12-18T13:31:12.210720+03:00",
+   "4a94ab51c916fd82c2bb": "2026-12-18T13:31:12.210720+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
