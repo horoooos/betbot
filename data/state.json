@@ -538,7 +538,7 @@
   "https://www.sport-express.ru/hockey/khl/news/solovev-o-perestanovkah-v-shanhay-dregons-chto-to-nuzhno-bylo-menyat-i-poka-eto-rabotaet-2487572/",
   "vladragovsky-sdelal-kosplei-na-vzryvchatku-iz-cs2"
  ],
- "news_i": 0,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1755,7 +1755,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-18T19:30:42.866602+03:00",
+ "news_next": "2026-12-18T19:38:56.928570+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3929,10 +3929,10 @@
    }
   },
   "source": {
-   "last_success": "2026-12-18T16:10:56.776494+00:00",
+   "last_success": "2026-12-18T16:36:56.928570+00:00",
    "parsed": 314,
-   "added": 59,
-   "discovered_matches": 37,
+   "added": 82,
+   "discovered_matches": 38,
    "pages": 15,
    "errors": [],
    "parsed_by_sport": {
@@ -3945,13 +3945,13 @@
    }
   },
   "error": null,
-  "tips": 54319,
-  "snapshots": 1197,
-  "unmapped_markets": 78685,
+  "tips": 54336,
+  "snapshots": 1199,
+  "unmapped_markets": 78750,
   "quote_matches": 751
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-18T19:28:42.866602+03:00",
+  "last_poll": "2026-12-18T19:36:56.928570+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -12423,7 +12423,7 @@
   },
   "football|T1|401888363": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-18T16:23:02.014678+00:00",
+   "checked_at": "2026-12-18T16:37:29.697076+00:00",
    "kickoff": "2026-12-18T20:00:00+03:00",
    "sport": "football",
    "id": "401888363",
@@ -12438,7 +12438,7 @@
   },
   "football|T1|401888219": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-18T16:23:03.013607+00:00",
+   "checked_at": "2026-12-18T16:37:30.712882+00:00",
    "kickoff": "2026-12-18T20:00:00+03:00",
    "sport": "football",
    "id": "401888219",
@@ -134759,87 +134759,40 @@
   "usage_day": "2026-12-18",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 139,
+    "requests": 140,
     "tokens": 85477,
-    "rate_limited": 78
+    "rate_limited": 79
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 133,
+    "requests": 134,
     "tokens": 81574,
-    "rate_limited": 71
+    "rate_limited": 72
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 268,
+    "requests": 271,
     "tokens": 0,
-    "rate_limited": 268
+    "rate_limited": 271
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 277,
+    "requests": 280,
     "tokens": 106279,
-    "rate_limited": 245
+    "rate_limited": 248
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 444,
-    "tokens": 797493,
+    "requests": 450,
+    "tokens": 807758,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1872
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 960
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1969
+    "tokens": 1821
    }
   ],
   "checks": [
-   {
-    "id": "dochernyaya-kompaniya-og-otvechayushchaya-za-sostav-po-cs2-podala-na-bankrot",
-    "at": "2026-12-18T12:17:25.286972+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Дочерняя компания OG, отвечающая за состав по CS2, подала на банкротство",
-    "error": "AttributeError"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/karasev-udoben-hozyaevam-levnikov-gostyam-kogo-chasche-nakazyvayut-sudi-rpl-2487652/",
-    "at": "2026-12-18T12:21:22.247715+00:00",
-    "status": "quality_threshold",
-    "title": "Карасев удобен хозяевам, Левников — гостям. Кого чаще наказывают судьи РПЛ?",
-    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/agent-tyukavina-zayavil-chto-ne-predlagal-galatasarayu-kupit-napadayuschego-2487670/",
     "at": "2026-12-18T12:25:41.861458+00:00",
@@ -135395,22 +135348,24 @@
     "status": "embeddings_unavailable",
     "title": "ALOHADANCE: «Люди в Turbo потеют нереально. Для них это и есть вся Dota 2»",
     "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/guberniev-o-sravnenii-safonova-s-akinfeevym-po-rezultatam-matvey-luchshiy-vratar-rossii-v-noveyshey-ee-istorii-2487769/",
+    "at": "2026-12-18T16:41:16.818226+00:00",
+    "status": "quality_threshold",
+    "title": "Губерниев о сравнении Сафонова с Акинфеевым: «По результатам Матвей — лучший вратарь России в новейшей ее истории»",
+    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
+   },
+   {
+    "id": "vilga-stala-trenerom-muzhskogo-akademicheskogo-sostava-team-nemesis-po-cs2",
+    "at": "2026-12-18T16:42:06.761347+00:00",
+    "status": "no_valid_draft",
+    "title": "Vilga стала тренером мужского академического состава Team Nemesis по CS2"
    }
   ],
   "deferred": {
-   "3765f63d52a21d78458c": "2026-12-18T19:30:56.776494+03:00",
-   "f37b11c6db64239c9755": "2026-12-18T19:30:56.776494+03:00",
-   "1501610325498db99b82": "2026-12-18T19:30:56.776494+03:00",
-   "d31fdf3643b7cbf6f454": "2026-12-18T19:30:56.776494+03:00",
-   "4875a68a02199fc46d44": "2026-12-18T19:36:25.743848+03:00",
-   "b90a10f2711d7e24c820": "2026-12-18T19:36:25.743848+03:00",
-   "d7482824f0f4bf807d11": "2026-12-18T19:36:25.743848+03:00",
-   "9775dbd4f79bc687e69e": "2026-12-18T19:36:25.743848+03:00",
-   "351af9c40ee1c758b8e9": "2026-12-18T19:36:25.743848+03:00",
-   "05d1e7dfce9177b64fbe": "2026-12-18T19:36:25.743848+03:00",
    "8bd2eb3d0edb34bb5e2a": "2026-12-18T19:42:39.939950+03:00",
-   "d63520e05c10fccb9ce4": "2026-12-18T19:32:39.939950+03:00",
-   "7333fed962167d185a03": "2026-12-18T19:32:39.939950+03:00",
    "1296422c09a6f008a03a": "2026-12-18T19:42:39.939950+03:00",
    "15771c34a31f7fe2a071": "2026-12-18T19:42:39.939950+03:00",
    "b8f679f9151da38f6d99": "2026-12-18T19:42:39.939950+03:00",
@@ -135419,7 +135374,13 @@
    "7865bdfa5fea65ae339f": "2026-12-18T19:48:42.866602+03:00",
    "b168d469adb73e426bac": "2026-12-18T19:48:42.866602+03:00",
    "aecf6a0a020b24d74970": "2026-12-18T19:48:42.866602+03:00",
-   "44a7f50d8544d72fe242": "2026-12-18T19:38:42.866602+03:00"
+   "44a7f50d8544d72fe242": "2026-12-18T19:38:42.866602+03:00",
+   "d63520e05c10fccb9ce4": "2026-12-18T19:56:56.928570+03:00",
+   "2ea9457761d780bd6328": "2026-12-18T19:56:56.928570+03:00",
+   "7333fed962167d185a03": "2026-12-18T19:46:56.928570+03:00",
+   "3765f63d52a21d78458c": "2026-12-18T19:56:56.928570+03:00",
+   "85f657454ea1a2d6898c": "2026-12-18T19:56:56.928570+03:00",
+   "783c36f30421f435d624": "2026-12-18T19:56:56.928570+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
