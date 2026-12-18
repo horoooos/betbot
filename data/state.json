@@ -538,7 +538,7 @@
   "https://www.sport-express.ru/hockey/khl/news/solovev-o-perestanovkah-v-shanhay-dregons-chto-to-nuzhno-bylo-menyat-i-poka-eto-rabotaet-2487572/",
   "vladragovsky-sdelal-kosplei-na-vzryvchatku-iz-cs2"
  ],
- "news_i": 0,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1755,7 +1755,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-18T19:18:25.743848+03:00",
+ "news_next": "2026-12-18T19:24:39.939950+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3951,7 +3951,7 @@
   "quote_matches": 751
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-18T19:16:25.743848+03:00",
+  "last_poll": "2026-12-18T19:22:39.939950+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -12469,7 +12469,7 @@
   },
   "football|T1|401888363": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-18T16:11:34.838811+00:00",
+   "checked_at": "2026-12-18T16:23:02.014678+00:00",
    "kickoff": "2026-12-18T20:00:00+03:00",
    "sport": "football",
    "id": "401888363",
@@ -12484,7 +12484,7 @@
   },
   "football|T1|401888219": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-18T16:11:35.837516+00:00",
+   "checked_at": "2026-12-18T16:23:03.013607+00:00",
    "kickoff": "2026-12-18T20:00:00+03:00",
    "sport": "football",
    "id": "401888219",
@@ -134248,38 +134248,33 @@
   "usage_day": "2026-12-18",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 136,
+    "requests": 137,
     "tokens": 83854,
-    "rate_limited": 76
+    "rate_limited": 77
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 130,
+    "requests": 131,
     "tokens": 80589,
-    "rate_limited": 69
+    "rate_limited": 70
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 259,
+    "requests": 263,
     "tokens": 0,
-    "rate_limited": 259
+    "rate_limited": 263
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 268,
+    "requests": 272,
     "tokens": 106279,
-    "rate_limited": 236
+    "rate_limited": 240
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 430,
-    "tokens": 772744,
+    "requests": 437,
+    "tokens": 785519,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 429
-   },
-   {
     "provider": "OPENROUTER_KEY",
     "model": "google/gemma-4-31b-it:free",
     "status": 429
@@ -134293,86 +134288,10 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2064
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1204
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2099
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2237
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1228
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2121
+    "tokens": 1838
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/karasev-udoben-hozyaevam-levnikov-gostyam-kogo-chasche-nakazyvayut-sudi-rpl-2487652/",
-    "at": "2026-12-18T12:01:30.135448+00:00",
-    "status": "quality_threshold",
-    "title": "Карасев удобен хозяевам, Левников — гостям. Кого чаще наказывают судьи РПЛ?",
-    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
-    "scores": null
-   },
-   {
-    "id": "spunj-na-99-uveren-chto-k-meidzhoru-v-buyenos-airese-v-sorevnovatelnyi-mappul",
-    "at": "2026-12-18T12:06:43.026908+00:00",
-    "status": "quality_threshold",
-    "title": "SPUNJ: «На 99% уверен, что к мейджору в Буэнос-Айресе в соревновательный маппул вернут Cobblestone»",
-    "review_reason": "Исправь замечания: balanced_quotes. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/agent-tyukavina-zayavil-chto-ne-predlagal-galatasarayu-kupit-napadayuschego-2487670/",
     "at": "2026-12-18T12:11:07.677180+00:00",
@@ -134929,29 +134848,38 @@
     "title": "«Уникаха» подписала контракт с центровым сборной Словении Тоби",
     "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/guberniev-o-sravnenii-safonova-s-akinfeevym-po-rezultatam-matvey-luchshiy-vratar-rossii-v-noveyshey-ee-istorii-2487769/",
+    "at": "2026-12-18T16:27:40.938626+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Губерниев о сравнении Сафонова с Акинфеевым: «По результатам Матвей — лучший вратарь России в новейшей ее истории»",
+    "error": "AttributeError"
+   },
+   {
+    "id": "vilga-stala-trenerom-muzhskogo-akademicheskogo-sostava-team-nemesis-po-cs2",
+    "at": "2026-12-18T16:28:31.631548+00:00",
+    "status": "no_valid_draft",
+    "title": "Vilga стала тренером мужского академического состава Team Nemesis по CS2"
    }
   ],
   "deferred": {
-   "1296422c09a6f008a03a": "2026-12-18T19:17:04.500588+03:00",
-   "15771c34a31f7fe2a071": "2026-12-18T19:17:04.500588+03:00",
-   "b8f679f9151da38f6d99": "2026-12-18T19:17:04.500588+03:00",
-   "85f657454ea1a2d6898c": "2026-12-18T19:17:04.500588+03:00",
-   "783c36f30421f435d624": "2026-12-18T19:17:04.500588+03:00",
-   "775b3db6a244292cbf98": "2026-12-18T19:17:04.500588+03:00",
-   "4204499450d732b86934": "2026-12-18T19:19:05.158635+03:00",
-   "bf12ea6c03207170aa36": "2026-12-18T19:19:05.158635+03:00",
-   "7333fed962167d185a03": "2026-12-18T19:20:56.776494+03:00",
    "3765f63d52a21d78458c": "2026-12-18T19:30:56.776494+03:00",
    "f37b11c6db64239c9755": "2026-12-18T19:30:56.776494+03:00",
    "1501610325498db99b82": "2026-12-18T19:30:56.776494+03:00",
    "d31fdf3643b7cbf6f454": "2026-12-18T19:30:56.776494+03:00",
-   "d63520e05c10fccb9ce4": "2026-12-18T19:20:56.776494+03:00",
    "4875a68a02199fc46d44": "2026-12-18T19:36:25.743848+03:00",
    "b90a10f2711d7e24c820": "2026-12-18T19:36:25.743848+03:00",
    "d7482824f0f4bf807d11": "2026-12-18T19:36:25.743848+03:00",
    "9775dbd4f79bc687e69e": "2026-12-18T19:36:25.743848+03:00",
    "351af9c40ee1c758b8e9": "2026-12-18T19:36:25.743848+03:00",
-   "05d1e7dfce9177b64fbe": "2026-12-18T19:36:25.743848+03:00"
+   "05d1e7dfce9177b64fbe": "2026-12-18T19:36:25.743848+03:00",
+   "8bd2eb3d0edb34bb5e2a": "2026-12-18T19:42:39.939950+03:00",
+   "d63520e05c10fccb9ce4": "2026-12-18T19:32:39.939950+03:00",
+   "7333fed962167d185a03": "2026-12-18T19:32:39.939950+03:00",
+   "1296422c09a6f008a03a": "2026-12-18T19:42:39.939950+03:00",
+   "15771c34a31f7fe2a071": "2026-12-18T19:42:39.939950+03:00",
+   "b8f679f9151da38f6d99": "2026-12-18T19:42:39.939950+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
