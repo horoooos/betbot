@@ -538,7 +538,7 @@
   "https://www.sport-express.ru/hockey/khl/news/solovev-o-perestanovkah-v-shanhay-dregons-chto-to-nuzhno-bylo-menyat-i-poka-eto-rabotaet-2487572/",
   "vladragovsky-sdelal-kosplei-na-vzryvchatku-iz-cs2"
  ],
- "news_i": 6,
+ "news_i": 2,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1755,7 +1755,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-18T17:23:20.561185+03:00",
+ "news_next": "2026-12-18T17:30:23.715012+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3953,7 +3953,7 @@
   "quote_matches": 750
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-18T17:21:20.561185+03:00",
+  "last_poll": "2026-12-18T17:24:23.715012+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -134141,28 +134141,28 @@
   "usage_day": "2026-12-18",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 112,
-    "tokens": 71913,
-    "rate_limited": 60
+    "requests": 114,
+    "tokens": 73478,
+    "rate_limited": 61
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 106,
-    "tokens": 70966,
-    "rate_limited": 53
+    "requests": 108,
+    "tokens": 71999,
+    "rate_limited": 54
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 196,
+    "requests": 202,
     "tokens": 0,
-    "rate_limited": 196
+    "rate_limited": 202
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 205,
+    "requests": 211,
     "tokens": 106279,
-    "rate_limited": 173
+    "rate_limited": 179
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 326,
-    "tokens": 599197,
+    "requests": 335,
+    "tokens": 613244,
     "rate_limited": 0
    }
   },
@@ -134181,7 +134181,13 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2816
+    "tokens": 1793
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 995
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -134197,13 +134203,13 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2131
+    "tokens": 1521
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2559
+    "tokens": 2362
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -134218,53 +134224,11 @@
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2378
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1051
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2267
+    "status": "unavailable",
+    "error": "ReadTimeout"
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/hockey/nhl/news/aleksey-toropchenko-posle-pobedy-nad-bostonom-nuzhno-byt-v-polnoy-boevoy-gotovnosti-srazu-idti-v-davlenie-2487538/",
-    "at": "2026-12-18T05:38:54.928554+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Торопченко после победы над «Бостоном»: «Нужно быть в полной боевой готовности, сразу идти в давление»",
-    "error": "AttributeError"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/syn-semaka-sravnil-gazprom-i-lukoyl-s-domami-iz-igry-prestolov-2487543/",
-    "at": "2026-12-18T05:43:55.731782+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Сын Семака сравнил «Газпром» и «Лукойл» с домами из «Игры престолов»",
-    "error": "AttributeError"
-   },
-   {
-    "id": "https://www.sport-express.ru/basketball/nba/news/denver-atlanta-115-122-rezultat-matcha-regulyarnogo-chempionata-nba-18-dekabrya-2026-goda-2487540/",
-    "at": "2026-12-18T05:44:16.483098+00:00",
-    "status": "copyeditor_unavailable",
-    "title": "«Денвер» проиграл «Атланте», Мюррэй и Йокич оформили дабл-даблы"
-   },
    {
     "id": "https://www.sport-express.ru/hockey/nhl/news/vratarya-sergeya-murashova-priznali-pervoy-zvezdoy-matcha-pittsburg-los-andzheles-2487529/",
     "at": "2026-12-18T06:12:56.491529+00:00",
@@ -134813,27 +134777,48 @@
     "status": "embeddings_unavailable",
     "title": "«Зенит», «Краснодар», «Локомотив», «Динамо», «Спартак» и ЦСКА примут участие в Зимнем кубке РПЛ",
     "error": "AttributeError"
+   },
+   {
+    "id": "alohadance-lyudi-v-turbo-poteyut-nerealno-dlya-nikh-yeto-i-yest-vsya-dota-2",
+    "at": "2026-12-18T14:26:32.259759+00:00",
+    "status": "embeddings_unavailable",
+    "title": "ALOHADANCE: «Люди в Turbo потеют нереально. Для них это и есть вся Dota 2»",
+    "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/blagoevich-s-udovolstviem-rassmotrel-by-vozmozhnost-snova-porabotat-v-rossii-2487722/",
+    "at": "2026-12-18T14:30:22.730652+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Благоевич: «С удовольствием рассмотрел бы возможность снова поработать в России»",
+    "error": "AttributeError"
+   },
+   {
+    "id": "dochernyaya-kompaniya-og-otvechayushchaya-za-sostav-po-cs2-podala-na-bankrot",
+    "at": "2026-12-18T14:34:52.945516+00:00",
+    "status": "quality_threshold",
+    "title": "Дочерняя компания OG, отвечающая за состав по CS2, подала на банкротство",
+    "review_reason": "Исправь замечания: complete_sentences. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
    }
   ],
   "deferred": {
-   "3765f63d52a21d78458c": "2026-12-18T17:23:38.207035+03:00",
-   "85f657454ea1a2d6898c": "2026-12-18T17:23:38.207035+03:00",
-   "1501610325498db99b82": "2026-12-18T17:23:38.207035+03:00",
-   "d31fdf3643b7cbf6f454": "2026-12-18T17:23:38.207035+03:00",
    "9775dbd4f79bc687e69e": "2026-12-18T17:27:56.471838+03:00",
    "bf12ea6c03207170aa36": "2026-12-18T17:27:56.471838+03:00",
-   "0fded3b42ba9ee773b08": "2026-12-18T17:22:51.658830+03:00",
    "15771c34a31f7fe2a071": "2026-12-18T17:32:51.658830+03:00",
    "b8f679f9151da38f6d99": "2026-12-18T17:32:51.658830+03:00",
    "67708b41bc3a33ea102a": "2026-12-18T17:32:51.658830+03:00",
    "f113bcbd7ecfb4ba85ba": "2026-12-18T17:32:51.658830+03:00",
-   "28c3f01db6aad2efe088": "2026-12-18T17:22:51.658830+03:00",
    "4875a68a02199fc46d44": "2026-12-18T17:41:20.561185+03:00",
    "045b13d834321b8e92be": "2026-12-18T17:41:20.561185+03:00",
    "fc252a87bada54b52df3": "2026-12-18T17:41:20.561185+03:00",
    "b90a10f2711d7e24c820": "2026-12-18T17:41:20.561185+03:00",
    "351af9c40ee1c758b8e9": "2026-12-18T17:41:20.561185+03:00",
-   "55a23f9aa3ba4453e81d": "2026-12-18T17:41:20.561185+03:00"
+   "55a23f9aa3ba4453e81d": "2026-12-18T17:41:20.561185+03:00",
+   "44a7f50d8544d72fe242": "2026-12-18T17:34:23.715012+03:00",
+   "8bd2eb3d0edb34bb5e2a": "2026-12-18T17:44:23.715012+03:00",
+   "4537a42dc4c4d9698333": "2026-12-18T17:44:23.715012+03:00",
+   "7760ff000a0fa1053bd9": "2026-12-18T17:34:23.715012+03:00",
+   "1d35192385f953402945": "2026-12-18T17:44:23.715012+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
