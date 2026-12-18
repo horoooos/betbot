@@ -537,7 +537,7 @@
   "v-dota-2-obnaruzhili-bag-kotoryi-krashit-server-iz-za-kosmeticheskikh-predmetov",
   "https://www.sport-express.ru/hockey/khl/news/solovev-o-perestanovkah-v-shanhay-dregons-chto-to-nuzhno-bylo-menyat-i-poka-eto-rabotaet-2487572/"
  ],
- "news_i": 4,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1754,7 +1754,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-18T16:32:36.103024+03:00",
+ "news_next": "2026-12-18T16:35:42.641421+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3928,10 +3928,10 @@
    }
   },
   "source": {
-   "last_success": "2026-12-18T13:11:03.282654+00:00",
-   "parsed": 329,
-   "added": 59,
-   "discovered_matches": 39,
+   "last_success": "2026-12-18T13:33:42.641421+00:00",
+   "parsed": 334,
+   "added": 63,
+   "discovered_matches": 40,
    "pages": 17,
    "errors": [],
    "parsed_by_sport": {
@@ -3940,17 +3940,17 @@
     "basketball": 50,
     "tennis": 50,
     "csgo": 50,
-    "dota2": 35
+    "dota2": 34
    }
   },
   "error": null,
-  "tips": 54101,
+  "tips": 54134,
   "snapshots": 1195,
-  "unmapped_markets": 78387,
+  "unmapped_markets": 78417,
   "quote_matches": 750
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-18T16:30:36.103024+03:00",
+  "last_poll": "2026-12-18T16:33:42.641421+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -134067,38 +134067,32 @@
   "usage_day": "2026-12-18",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 102,
+    "requests": 103,
     "tokens": 68595,
-    "rate_limited": 52
+    "rate_limited": 53
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 96,
+    "requests": 97,
     "tokens": 69020,
-    "rate_limited": 45
+    "rate_limited": 46
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 169,
+    "requests": 171,
     "tokens": 0,
-    "rate_limited": 169
+    "rate_limited": 171
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 178,
+    "requests": 180,
     "tokens": 106279,
-    "rate_limited": 146
+    "rate_limited": 148
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 264,
-    "tokens": 486598,
+    "requests": 270,
+    "tokens": 496163,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2187
-   },
    {
     "provider": "OPENROUTER_KEY",
     "model": "google/gemma-4-31b-it:free",
@@ -134113,29 +134107,22 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1191
+    "tokens": 2111
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2163
+    "tokens": 969
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2122
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-cska-nachal-peregovory-po-forvardu-flamengo-pedro-posle-sryva-transfera-viverosa-2487477/",
-    "at": "2026-12-17T22:46:31.624960+00:00",
-    "status": "copyeditor_unavailable",
-    "title": "Источник: ЦСКА начал переговоры по форварду «Фламенго» Педро после срыва трансфера Вивероса"
-   },
-   {
-    "id": "soosnovatel-paragon-odno-iz-moikh-lyubimykh-reshenii-vvedeniye-dopolnitelnoi",
-    "at": "2026-12-17T22:49:31.331212+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Сооснователь Paragon: «Одно из моих любимых решений — введение дополнительной задержки для комьюнити-кастеров Dota 2»",
-    "error": "AttributeError"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-cska-nachal-peregovory-po-forvardu-flamengo-pedro-posle-sryva-transfera-viverosa-2487477/",
     "at": "2026-12-17T22:55:34.242486+00:00",
@@ -134685,12 +134672,23 @@
     "status": "embeddings_unavailable",
     "title": "«Зенит», «Краснодар», «Локомотив», «Динамо», «Спартак» и ЦСКА примут участие в Зимнем кубке РПЛ",
     "error": "AttributeError"
+   },
+   {
+    "id": "dochernyaya-kompaniya-og-otvechayushchaya-za-sostav-po-cs2-podala-na-bankrot",
+    "at": "2026-12-18T13:35:43.961088+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Дочерняя компания OG, отвечающая за состав по CS2, подала на банкротство",
+    "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/timoschuk-posovetoval-glushenkovu-stavit-interesy-zenita-vyshe-lichnyh-2487665/",
+    "at": "2026-12-18T13:37:01.123826+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Тимощук посоветовал Глушенкову ставить интересы «Зенита» выше личных",
+    "error": "AttributeError"
    }
   ],
   "deferred": {
-   "8bd2eb3d0edb34bb5e2a": "2026-12-18T16:31:03.282654+03:00",
-   "4537a42dc4c4d9698333": "2026-12-18T16:31:03.282654+03:00",
-   "bd1a5c7eb0d97fb2fe45": "2026-12-18T16:31:03.282654+03:00",
    "3765f63d52a21d78458c": "2026-12-18T16:36:01.533230+03:00",
    "783c36f30421f435d624": "2026-12-18T16:36:01.533230+03:00",
    "f37b11c6db64239c9755": "2026-12-18T16:36:01.533230+03:00",
@@ -134704,7 +134702,13 @@
    "1fc6229cbeeaddd97465": "2026-12-18T16:50:36.103024+03:00",
    "ba4e1e9ee4ba82b81da1": "2026-12-18T16:50:36.103024+03:00",
    "b87935e744628c0c6191": "2026-12-18T16:50:36.103024+03:00",
-   "28c3f01db6aad2efe088": "2026-12-18T16:40:36.103024+03:00"
+   "28c3f01db6aad2efe088": "2026-12-18T16:40:36.103024+03:00",
+   "351af9c40ee1c758b8e9": "2026-12-18T16:53:42.641421+03:00",
+   "1d35192385f953402945": "2026-12-18T16:43:42.641421+03:00",
+   "8bd2eb3d0edb34bb5e2a": "2026-12-18T16:53:42.641421+03:00",
+   "4537a42dc4c4d9698333": "2026-12-18T16:53:42.641421+03:00",
+   "47feaf47b6ada717be6f": "2026-12-18T16:53:42.641421+03:00",
+   "fcddf33a3c746587f169": "2026-12-18T16:43:42.641421+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
