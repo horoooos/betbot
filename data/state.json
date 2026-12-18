@@ -538,7 +538,7 @@
   "https://www.sport-express.ru/hockey/khl/news/solovev-o-perestanovkah-v-shanhay-dregons-chto-to-nuzhno-bylo-menyat-i-poka-eto-rabotaet-2487572/",
   "vladragovsky-sdelal-kosplei-na-vzryvchatku-iz-cs2"
  ],
- "news_i": 3,
+ "news_i": 6,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1747,7 +1747,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-18T20:28:51.067372+03:00",
+ "news_next": "2026-12-18T20:32:51.214819+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3945,7 +3945,7 @@
   "quote_matches": 751
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-18T20:28:50.969983+03:00",
+  "last_poll": "2026-12-18T20:30:51.214819+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -4843,7 +4843,7 @@
    "401888219": "in",
    "401937565": "in",
    "401875016": "pre",
-   "401885015": "pre",
+   "401885015": "in",
    "401885012": "pre",
    "401875503": "pre",
    "401899484": "pre",
@@ -135089,47 +135089,60 @@
   "usage_day": "2026-12-18",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 135,
+    "requests": 136,
     "tokens": 84221,
-    "rate_limited": 75
+    "rate_limited": 76
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 129,
+    "requests": 130,
     "tokens": 80626,
-    "rate_limited": 68
+    "rate_limited": 69
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 256,
+    "requests": 257,
     "tokens": 0,
-    "rate_limited": 256
+    "rate_limited": 257
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 265,
+    "requests": 266,
     "tokens": 106279,
-    "rate_limited": 233
+    "rate_limited": 234
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 421,
-    "tokens": 760200,
+    "requests": 422,
+    "tokens": 762322,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1897
+    "tokens": 2122
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/timoschuk-posovetoval-glushenkovu-stavit-interesy-zenita-vyshe-lichnyh-2487665/",
-    "at": "2026-12-18T11:54:59.107833+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Тимощук посоветовал Глушенкову ставить интересы «Зенита» выше личных",
-    "error": "AttributeError"
-   },
    {
     "id": "dochernyaya-kompaniya-og-otvechayushchaya-za-sostav-po-cs2-podala-na-bankrot",
     "at": "2026-12-18T11:58:33.704165+00:00",
@@ -135695,6 +135708,12 @@
     "at": "2026-12-18T17:26:40.110988+00:00",
     "status": "no_valid_draft",
     "title": "Vilga стала тренером мужского академического состава Team Nemesis по CS2"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/mostovoy-vozvraschenie-v-rpl-potencialno-budet-samym-bezrassudnym-postupkom-golovina-2487783/",
+    "at": "2026-12-18T17:32:32.790056+00:00",
+    "status": "no_valid_draft",
+    "title": "Мостовой: «Возвращение в РПЛ потенциально будет самым безрассудным поступком Головина»"
    }
   ],
   "deferred": {
@@ -135706,7 +135725,13 @@
    "b8f679f9151da38f6d99": "2026-12-18T20:46:51.067372+03:00",
    "3765f63d52a21d78458c": "2026-12-18T20:46:51.067372+03:00",
    "85f657454ea1a2d6898c": "2026-12-18T20:46:51.067372+03:00",
-   "783c36f30421f435d624": "2026-12-18T20:46:51.067372+03:00"
+   "783c36f30421f435d624": "2026-12-18T20:46:51.067372+03:00",
+   "c2f7e694493601fec27d": "2026-12-18T20:50:51.214819+03:00",
+   "8426a2ea0304277a958a": "2026-12-18T20:40:51.214819+03:00",
+   "4875a68a02199fc46d44": "2026-12-18T20:50:51.214819+03:00",
+   "b90a10f2711d7e24c820": "2026-12-18T20:50:51.214819+03:00",
+   "22e2dd067b284df857e5": "2026-12-18T20:50:51.214819+03:00",
+   "2c334e7bc4ccd3226f8a": "2026-12-18T20:50:51.214819+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
