@@ -538,7 +538,7 @@
   "https://www.sport-express.ru/hockey/khl/news/solovev-o-perestanovkah-v-shanhay-dregons-chto-to-nuzhno-bylo-menyat-i-poka-eto-rabotaet-2487572/",
   "vladragovsky-sdelal-kosplei-na-vzryvchatku-iz-cs2"
  ],
- "news_i": 0,
+ "news_i": 4,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1747,7 +1747,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-18T23:49:08.516646+03:00",
+ "news_next": "2026-12-18T23:51:08.951671+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3945,7 +3945,7 @@
   "quote_matches": 754
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-18T23:47:08.516646+03:00",
+  "last_poll": "2026-12-18T23:49:08.951671+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -135402,28 +135402,28 @@
   "usage_day": "2026-12-18",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 170,
-    "tokens": 101217,
-    "rate_limited": 100
+    "requests": 172,
+    "tokens": 102824,
+    "rate_limited": 101
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 164,
-    "tokens": 91735,
-    "rate_limited": 93
+    "requests": 166,
+    "tokens": 92680,
+    "rate_limited": 94
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 350,
+    "requests": 354,
     "tokens": 0,
-    "rate_limited": 350
+    "rate_limited": 354
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 359,
+    "requests": 363,
     "tokens": 106279,
-    "rate_limited": 327
+    "rate_limited": 331
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 569,
-    "tokens": 1024677,
+    "requests": 576,
+    "tokens": 1038507,
     "rate_limited": 0
    }
   },
@@ -135442,13 +135442,13 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2052
+    "tokens": 2333
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1287
+    "tokens": 1250
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -135464,13 +135464,13 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1984
+    "tokens": 2632
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2091
+    "tokens": 2371
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -135486,31 +135486,10 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1052
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1862
+    "tokens": 928
    }
   ],
   "checks": [
-   {
-    "id": "dochernyaya-kompaniya-og-otvechayushchaya-za-sostav-po-cs2-podala-na-bankrot",
-    "at": "2026-12-18T14:34:52.945516+00:00",
-    "status": "quality_threshold",
-    "title": "Дочерняя компания OG, отвечающая за состав по CS2, подала на банкротство",
-    "review_reason": "Исправь замечания: complete_sentences. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
-    "scores": null
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/blagoevich-oproverg-informaciyu-o-konfliktah-s-igrokami-akrona-2487742/",
-    "at": "2026-12-18T14:41:07.930251+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Благоевич опроверг информацию о конфликтах с игроками «Акрона»",
-    "error": "AttributeError"
-   },
    {
     "id": "https://www.sport-express.ru/tennis/wta/news/zhenskaya-tennisnaya-associaciya-wta-podtverdila-sokraschenie-shtata-sotrudnikov-2487724/",
     "at": "2026-12-18T14:45:41.385030+00:00",
@@ -136058,6 +136037,22 @@
     "status": "embeddings_unavailable",
     "title": "Источник: Агаларов близок к переходу из махачкалинского «Динамо» в «Рубин»",
     "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/kuznecov-o-sryve-transfera-viverosa-cska-obyazatelno-podpishet-forvarda-vysokogo-urovnya-klub-gotov-tratit-2487827/",
+    "at": "2026-12-18T20:51:26.657972+00:00",
+    "status": "unsupported_name",
+    "title": "Кузнецов о срыве трансфера Вивероса: «ЦСКА обязательно подпишет форварда высокого уровня, клуб готов тратить»",
+    "review_reason": "",
+    "scores": null
+   },
+   {
+    "id": "jerry-cs2-smotryat-milliony-a-professionalizma-tam-kak-besplatnykh-skinov-v",
+    "at": "2026-12-18T20:54:45.957930+00:00",
+    "status": "quality_threshold",
+    "title": "Jerry: «CS2 смотрят миллионы, а профессионализма там как бесплатных скинов в кейсе»",
+    "review_reason": "Исправь замечания: not_long_copy, complete_sentences. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
    }
   ],
   "deferred": {
@@ -136066,13 +136061,18 @@
    "6165caafb98dd494a8aa": "2026-12-18T23:51:17.301231+03:00",
    "89aa960954db704286d6": "2026-12-18T23:58:31.711178+03:00",
    "f650408c6584ab7a9ea2": "2026-12-18T23:58:31.711178+03:00",
-   "e0bbd515c83bea3f79e7": "2026-12-18T23:48:31.711178+03:00",
    "1685c3ab26f2e200af33": "2026-12-19T00:07:08.516646+03:00",
    "22e2dd067b284df857e5": "2026-12-19T00:07:08.516646+03:00",
    "2c334e7bc4ccd3226f8a": "2026-12-19T00:07:08.516646+03:00",
    "7865bdfa5fea65ae339f": "2026-12-19T00:07:08.516646+03:00",
    "d7482824f0f4bf807d11": "2026-12-19T00:07:08.516646+03:00",
-   "2ea9457761d780bd6328": "2026-12-19T00:07:08.516646+03:00"
+   "2ea9457761d780bd6328": "2026-12-19T00:07:08.516646+03:00",
+   "b4c00bf889e745cd3fe3": "2026-12-19T00:09:08.951671+03:00",
+   "469d1ccdaec10e9ae7f2": "2026-12-19T00:09:08.951671+03:00",
+   "5193b8820394fe862263": "2026-12-19T00:09:08.951671+03:00",
+   "1e3bd806d299c6563770": "2026-12-19T00:09:08.951671+03:00",
+   "b33d2a103dc0442d941b": "2026-12-19T00:09:08.951671+03:00",
+   "c2f7e694493601fec27d": "2026-12-19T00:09:08.951671+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
