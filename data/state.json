@@ -538,7 +538,7 @@
   "https://www.sport-express.ru/hockey/khl/news/solovev-o-perestanovkah-v-shanhay-dregons-chto-to-nuzhno-bylo-menyat-i-poka-eto-rabotaet-2487572/",
   "vladragovsky-sdelal-kosplei-na-vzryvchatku-iz-cs2"
  ],
- "news_i": 0,
+ "news_i": 2,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1755,7 +1755,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-18T17:41:25.241622+03:00",
+ "news_next": "2026-12-18T17:49:54.542730+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3931,10 +3931,10 @@
    }
   },
   "source": {
-   "last_success": "2026-12-18T14:21:20.561185+00:00",
+   "last_success": "2026-12-18T14:47:54.542730+00:00",
    "parsed": 324,
-   "added": 44,
-   "discovered_matches": 31,
+   "added": 79,
+   "discovered_matches": 44,
    "pages": 16,
    "errors": [],
    "parsed_by_sport": {
@@ -3947,13 +3947,13 @@
    }
   },
   "error": null,
-  "tips": 54191,
+  "tips": 54222,
   "snapshots": 1196,
-  "unmapped_markets": 78474,
-  "quote_matches": 750
+  "unmapped_markets": 78522,
+  "quote_matches": 751
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-18T17:39:25.241622+03:00",
+  "last_poll": "2026-12-18T17:47:54.542730+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -4846,7 +4846,7 @@
    "401910144": "pre",
    "401892122": "post",
    "401900849": "in",
-   "401900846": "pre",
+   "401900846": "in",
    "401888363": "pre",
    "401888219": "pre",
    "401937565": "pre",
@@ -12500,7 +12500,7 @@
   },
   "tennis|WTA|187612": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-18T14:35:45.945201+00:00",
+   "checked_at": "2026-12-18T14:48:24.950704+00:00",
    "kickoff": "2026-12-18T18:30:00+03:00",
    "sport": "tennis",
    "id": "187612",
@@ -12508,9 +12508,9 @@
    "away": "Алис Тюбелло",
    "priced_markets": 2,
    "market": "Будет 2 сета",
-   "probability": 0.5783,
-   "odds": 1.61,
-   "edge": -0.06894,
+   "probability": 0.5804,
+   "odds": 1.6,
+   "edge": -0.07136,
    "estimated": true
   }
  },
@@ -134142,53 +134142,37 @@
   "usage_day": "2026-12-18",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 116,
+    "requests": 117,
     "tokens": 75130,
-    "rate_limited": 62
+    "rate_limited": 63
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 110,
+    "requests": 111,
     "tokens": 73020,
-    "rate_limited": 55
+    "rate_limited": 56
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 208,
+    "requests": 211,
     "tokens": 0,
-    "rate_limited": 208
+    "rate_limited": 211
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 217,
+    "requests": 220,
     "tokens": 106279,
-    "rate_limited": 185
+    "rate_limited": 188
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 345,
-    "tokens": 629327,
+    "requests": 351,
+    "tokens": 639299,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1847
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 909
+    "tokens": 1773
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -134204,23 +134188,16 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1987
+    "tokens": 1006
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1657
    }
   ],
   "checks": [
-   {
-    "id": "v-dota-2-obnaruzhili-bag-kotoryi-krashit-server-iz-za-kosmeticheskikh-predmetov",
-    "at": "2026-12-18T08:41:12.537980+00:00",
-    "status": "no_valid_draft",
-    "title": "В Dota 2 обнаружили баг, который крашит сервер из-за косметических предметов"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/uefa-vklyuchil-shest-novyh-rossiyskih-arbitrov-v-spisok-sudey-na-vtoruyu-chast-sezona-2026-27-2487599/",
-    "at": "2026-12-18T08:53:09.013524+00:00",
-    "status": "embeddings_unavailable",
-    "title": "УЕФА включил шесть новых российских арбитров в список судей на вторую часть сезона-2026/27",
-    "error": "AttributeError"
-   },
    {
     "id": "v-dota-2-obnaruzhili-bag-kotoryi-krashit-server-iz-za-kosmeticheskikh-predmetov",
     "at": "2026-12-18T08:56:14.300621+00:00",
@@ -134779,18 +134756,23 @@
     "status": "embeddings_unavailable",
     "title": "ALOHADANCE: «Люди в Turbo потеют нереально. Для них это и есть вся Dota 2»",
     "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/blagoevich-s-udovolstviem-rassmotrel-by-vozmozhnost-snova-porabotat-v-rossii-2487722/",
+    "at": "2026-12-18T14:51:02.617026+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Благоевич: «С удовольствием рассмотрел бы возможность снова поработать в России»",
+    "error": "AttributeError"
+   },
+   {
+    "id": "dochernyaya-kompaniya-og-otvechayushchaya-za-sostav-po-cs2-podala-na-bankrot",
+    "at": "2026-12-18T14:53:30.480244+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Дочерняя компания OG, отвечающая за состав по CS2, подала на банкротство",
+    "error": "AttributeError"
    }
   ],
   "deferred": {
-   "4875a68a02199fc46d44": "2026-12-18T17:41:20.561185+03:00",
-   "045b13d834321b8e92be": "2026-12-18T17:41:20.561185+03:00",
-   "fc252a87bada54b52df3": "2026-12-18T17:41:20.561185+03:00",
-   "b90a10f2711d7e24c820": "2026-12-18T17:41:20.561185+03:00",
-   "351af9c40ee1c758b8e9": "2026-12-18T17:41:20.561185+03:00",
-   "55a23f9aa3ba4453e81d": "2026-12-18T17:41:20.561185+03:00",
-   "8bd2eb3d0edb34bb5e2a": "2026-12-18T17:44:23.715012+03:00",
-   "4537a42dc4c4d9698333": "2026-12-18T17:44:23.715012+03:00",
-   "1d35192385f953402945": "2026-12-18T17:44:23.715012+03:00",
    "1296422c09a6f008a03a": "2026-12-18T17:55:24.968140+03:00",
    "15771c34a31f7fe2a071": "2026-12-18T17:55:24.968140+03:00",
    "b8f679f9151da38f6d99": "2026-12-18T17:55:24.968140+03:00",
@@ -134799,7 +134781,13 @@
    "783c36f30421f435d624": "2026-12-18T17:55:24.968140+03:00",
    "66abdaafa6f4282bb079": "2026-12-18T17:49:25.241622+03:00",
    "9775dbd4f79bc687e69e": "2026-12-18T17:49:25.241622+03:00",
-   "44a7f50d8544d72fe242": "2026-12-18T17:49:25.241622+03:00"
+   "44a7f50d8544d72fe242": "2026-12-18T17:49:25.241622+03:00",
+   "8bd2eb3d0edb34bb5e2a": "2026-12-18T18:07:54.542730+03:00",
+   "4537a42dc4c4d9698333": "2026-12-18T18:07:54.542730+03:00",
+   "7760ff000a0fa1053bd9": "2026-12-18T17:57:54.542730+03:00",
+   "aecf6a0a020b24d74970": "2026-12-18T18:07:54.542730+03:00",
+   "4204499450d732b86934": "2026-12-18T18:07:54.542730+03:00",
+   "1d35192385f953402945": "2026-12-18T17:57:54.542730+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
