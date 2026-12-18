@@ -536,7 +536,7 @@
   "https://www.sport-express.ru/football/rfpl/news/gol-poluzaschitnika-dinamo-bitello-priznan-luchshim-v-rpl-po-itogam-noyabrya-i-dekabrya-2487627/",
   "v-dota-2-obnaruzhili-bag-kotoryi-krashit-server-iz-za-kosmeticheskikh-predmetov"
  ],
- "news_i": 0,
+ "news_i": 4,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1604,7 +1604,7 @@
  "value_day": "2026-12-18",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-18",
- "site_stamp": "1906|12842|2026-12-18 13|6|0036c225b8fb045b",
+ "site_stamp": "1907|12844|2026-12-18 13|6|998c23d7f60c04b8",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1753,7 +1753,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-18T13:32:29.506239+03:00",
+ "news_next": "2026-12-18T13:46:59.551698+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -1793,7 +1793,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 12842,
+ "dz_last": 12844,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -2134,7 +2134,7 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 12842,
+ "vk_story_last": 12844,
  "vk_story_err": null,
  "push_weekly": "2026-49",
  "vk_story_at": 1797382300.6189673,
@@ -3869,15 +3869,15 @@
   "model": {
    "weight": 0.0,
    "status": "baseline_better",
-   "settled_matches": 525,
+   "settled_matches": 535,
    "required_matches": 100,
-   "trained_at": "2026-12-17T21:58:18.698509+00:00",
+   "trained_at": "2026-12-18T10:40:59.551698+00:00",
    "candidate_weight": 0.0,
-   "train_matches": 410,
-   "validation_matches": 115,
-   "validation_from": "2026-12-09T00:00:00+00:00",
-   "validation_logloss": 3.0311790148112077,
-   "validation_baseline_logloss": 3.0311790148112077
+   "train_matches": 427,
+   "validation_matches": 108,
+   "validation_from": "2026-12-10T00:00:00+00:00",
+   "validation_logloss": 3.042737402263032,
+   "validation_baseline_logloss": 3.042737402263032
   },
   "sport_models": {
    "hockey": {
@@ -3951,7 +3951,7 @@
   "quote_matches": 749
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-18T13:34:29.094835+03:00",
+  "last_poll": "2026-12-18T13:40:59.551698+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -4783,7 +4783,7 @@
    "187614": "post",
    "187615": "post",
    "187605": "pre",
-   "187604": "pre",
+   "187604": "in",
    "187611": "pre",
    "187612": "pre",
    "401892946": "post",
@@ -4842,7 +4842,7 @@
    "401910142": "pre",
    "401910143": "pre",
    "401910144": "pre",
-   "401892122": "in",
+   "401892122": "post",
    "401900849": "pre",
    "401900846": "pre",
    "401888363": "pre",
@@ -133906,28 +133906,28 @@
   "usage_day": "2026-12-18",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 71,
+    "requests": 72,
     "tokens": 54296,
-    "rate_limited": 30
+    "rate_limited": 31
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 65,
+    "requests": 66,
     "tokens": 59855,
-    "rate_limited": 23
+    "rate_limited": 24
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 82,
+    "requests": 85,
     "tokens": 0,
-    "rate_limited": 82
+    "rate_limited": 85
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 90,
-    "tokens": 96338,
-    "rate_limited": 61
+    "requests": 94,
+    "tokens": 106279,
+    "rate_limited": 62
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 95,
-    "tokens": 178251,
+    "requests": 96,
+    "tokens": 180114,
     "rate_limited": 0
    }
   },
@@ -133940,67 +133940,16 @@
    {
     "provider": "OPENROUTER_KEY",
     "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 200,
-    "tokens": 2617
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 200,
-    "tokens": 3266
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
     "status": 429
    },
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 3933
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 200,
-    "tokens": 3037
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 200,
-    "tokens": 2600
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 200,
-    "tokens": 4199
+    "tokens": 1863
    }
   ],
   "checks": [
-   {
-    "id": "soosnovatel-paragon-odno-iz-moikh-lyubimykh-reshenii-vvedeniye-dopolnitelnoi",
-    "at": "2026-12-17T19:18:43.449206+00:00",
-    "status": "quality_threshold",
-    "title": "Сооснователь Paragon: «Одно из моих любимых решений — введение дополнительной задержки для комьюнити-кастеров Dota 2»",
-    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
-    "scores": null
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/derevyanko-tyukavin-uedet-i-poprobuet-svoi-sily-v-evrope-emu-po-silam-igrat-v-topovom-chempionate-2487402/",
-    "at": "2026-12-17T19:26:53.914784+00:00",
-    "status": "editor_rejected",
-    "title": "Деревянко: «Тюкавин уедет и попробует свои силы в Европе. Ему по силам играть в топовом чемпионате»",
-    "review_reason": "Неверно выбраны подтверждения чисел для абзацев: [\"17\"]",
-    "scores": null
-   },
    {
     "id": "slukh-betboom-team-mozhet-provesti-zameny-v-sostave-po-cs2",
     "at": "2026-12-17T19:30:35.248435+00:00",
@@ -134560,6 +134509,19 @@
     "title": "Источник: нападающего «Динамо» Тюкавина предложили «Галатасараю»",
     "review_reason": "Заголовок содержит эпитет «турцкие чемпионы», который не подтверждается приведёнными фрагментами (в evidence нет упоминания статуса чемпиона). Абзац 2 делает вывод «поэтому текущее предложение остается на стадии предварительного обсуждения», которого нет в источнике — там только план на лето 2027 года и отсутствие шагов сейчас.",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-galatasaray-zainteresovan-v-arende-napadayuschego-zenita-felipe-augusto-2487648/",
+    "at": "2026-12-18T10:45:52.757985+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Источник: «Галатасарай» заинтересован в аренде нападающего «Зенита» Фелипе Аугусто",
+    "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-napadayuschego-dinamo-tyukavina-predlozhili-galatasarayu-2487636/",
+    "at": "2026-12-18T10:46:43.886040+00:00",
+    "status": "no_valid_draft",
+    "title": "Источник: нападающего «Динамо» Тюкавина предложили «Галатасараю»"
    }
   ],
   "deferred": {
@@ -134587,7 +134549,10 @@
    "c5af21763872ca430b86": "2026-12-18T13:50:29.506239+03:00",
    "621a4a89c664ff5571a4": "2026-12-18T13:50:29.506239+03:00",
    "9c2e9e7b825262289f13": "2026-12-18T13:50:29.506239+03:00",
-   "181da2dd4e1da17af883": "2026-12-18T13:54:29.094835+03:00"
+   "181da2dd4e1da17af883": "2026-12-18T13:54:29.094835+03:00",
+   "6d30f7610a8fac1a39fc": "2026-12-18T13:50:59.551698+03:00",
+   "3e73fe1d6d09c4bd08e3": "2026-12-18T14:00:59.551698+03:00",
+   "4a94ab51c916fd82c2bb": "2026-12-18T13:50:59.551698+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
