@@ -538,7 +538,7 @@
   "https://www.sport-express.ru/hockey/khl/news/solovev-o-perestanovkah-v-shanhay-dregons-chto-to-nuzhno-bylo-menyat-i-poka-eto-rabotaet-2487572/",
   "vladragovsky-sdelal-kosplei-na-vzryvchatku-iz-cs2"
  ],
- "news_i": 0,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1751,7 +1751,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-19T00:21:54.495113+03:00",
+ "news_next": "2026-12-19T00:23:54.661296+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3949,7 +3949,7 @@
   "quote_matches": 756
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-19T00:19:54.495113+03:00",
+  "last_poll": "2026-12-19T00:21:54.661296+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -135409,28 +135409,28 @@
   "usage_day": "2026-12-19",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 2,
+    "requests": 3,
     "tokens": 1469,
-    "rate_limited": 1
+    "rate_limited": 2
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 2,
+    "requests": 3,
     "tokens": 935,
-    "rate_limited": 1
+    "rate_limited": 2
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 7,
+    "requests": 12,
     "tokens": 0,
-    "rate_limited": 7
+    "rate_limited": 12
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 7,
+    "requests": 12,
     "tokens": 0,
-    "rate_limited": 7
+    "rate_limited": 12
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 12,
-    "tokens": 22074,
+    "requests": 22,
+    "tokens": 41354,
     "rate_limited": 0
    }
   },
@@ -135439,7 +135439,7 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2036
+    "tokens": 2292
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -135455,13 +135455,13 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1276
+    "tokens": 1203
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1967
+    "tokens": 2341
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -135477,13 +135477,13 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2017
+    "tokens": 2445
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2256
+    "tokens": 2318
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -135499,24 +135499,16 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1362
+    "tokens": 1177
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2506
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/blagoevich-s-udovolstviem-rassmotrel-by-vozmozhnost-snova-porabotat-v-rossii-2487722/",
-    "at": "2026-12-18T15:07:00.028174+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Благоевич: «С удовольствием рассмотрел бы возможность снова поработать в России»",
-    "error": "AttributeError"
-   },
-   {
-    "id": "dochernyaya-kompaniya-og-otvechayushchaya-za-sostav-po-cs2-podala-na-bankrot",
-    "at": "2026-12-18T15:08:57.707256+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Дочерняя компания OG, отвечающая за состав по CS2, подала на банкротство",
-    "error": "AttributeError"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/spartak-vyydet-iz-otpuska-15-yanvarya-i-provedet-tri-sbora-v-dubae-2487727/",
     "at": "2026-12-18T15:11:07.327071+00:00",
@@ -136066,6 +136058,21 @@
     "title": "Источник: Агаларов близок к переходу из махачкалинского «Динамо» в «Рубин»",
     "review_reason": "Неверно выбраны подтверждающие числа для абзацев: [\"2024\"]",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/kuznecov-o-sryve-transfera-viverosa-cska-obyazatelno-podpishet-forvarda-vysokogo-urovnya-klub-gotov-tratit-2487827/",
+    "at": "2026-12-18T21:24:15.211311+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Кузнецов о срыве трансфера Вивероса: «ЦСКА обязательно подпишет форварда высокого уровня, клуб готов тратить»",
+    "error": "AttributeError"
+   },
+   {
+    "id": "jerry-cs2-smotryat-milliony-a-professionalizma-tam-kak-besplatnykh-skinov-v",
+    "at": "2026-12-18T21:28:54.489422+00:00",
+    "status": "editor_rejected",
+    "title": "Jerry: «CS2 смотрят миллионы, а профессионализма там как бесплатных скинов в кейсе»",
+    "review_reason": "Неверно выбраны подтверждения чисел для абзацев: [\"30\"]",
+    "scores": null
    }
   ],
   "deferred": {
@@ -136077,7 +136084,13 @@
    "2c334e7bc4ccd3226f8a": "2026-12-19T00:39:54.495113+03:00",
    "7865bdfa5fea65ae339f": "2026-12-19T00:39:54.495113+03:00",
    "d7482824f0f4bf807d11": "2026-12-19T00:39:54.495113+03:00",
-   "2ea9457761d780bd6328": "2026-12-19T00:39:54.495113+03:00"
+   "2ea9457761d780bd6328": "2026-12-19T00:39:54.495113+03:00",
+   "b4c00bf889e745cd3fe3": "2026-12-19T00:31:54.661296+03:00",
+   "469d1ccdaec10e9ae7f2": "2026-12-19T00:41:54.661296+03:00",
+   "5193b8820394fe862263": "2026-12-19T00:41:54.661296+03:00",
+   "6165caafb98dd494a8aa": "2026-12-19T00:41:54.661296+03:00",
+   "1e3bd806d299c6563770": "2026-12-19T00:41:54.661296+03:00",
+   "b33d2a103dc0442d941b": "2026-12-19T00:41:54.661296+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
