@@ -535,9 +535,10 @@
   "https://www.sport-express.ru/football/rfpl/news/uefa-vklyuchil-shest-novyh-rossiyskih-arbitrov-v-spisok-sudey-na-vtoruyu-chast-sezona-2026-27-2487599/",
   "https://www.sport-express.ru/football/rfpl/news/gol-poluzaschitnika-dinamo-bitello-priznan-luchshim-v-rpl-po-itogam-noyabrya-i-dekabrya-2487627/",
   "v-dota-2-obnaruzhili-bag-kotoryi-krashit-server-iz-za-kosmeticheskikh-predmetov",
-  "https://www.sport-express.ru/hockey/khl/news/solovev-o-perestanovkah-v-shanhay-dregons-chto-to-nuzhno-bylo-menyat-i-poka-eto-rabotaet-2487572/"
+  "https://www.sport-express.ru/hockey/khl/news/solovev-o-perestanovkah-v-shanhay-dregons-chto-to-nuzhno-bylo-menyat-i-poka-eto-rabotaet-2487572/",
+  "vladragovsky-sdelal-kosplei-na-vzryvchatku-iz-cs2"
  ],
- "news_i": 1,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1754,7 +1755,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-18T16:50:30.440637+03:00",
+ "news_next": "2026-12-18T16:57:04.674382+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3930,11 +3931,11 @@
    }
   },
   "source": {
-   "last_success": "2026-12-18T13:33:42.641421+00:00",
-   "parsed": 334,
-   "added": 63,
-   "discovered_matches": 40,
-   "pages": 17,
+   "last_success": "2026-12-18T13:55:04.674382+00:00",
+   "parsed": 324,
+   "added": 70,
+   "discovered_matches": 37,
+   "pages": 16,
    "errors": [],
    "parsed_by_sport": {
     "soccer": 50,
@@ -3946,13 +3947,13 @@
    }
   },
   "error": null,
-  "tips": 54134,
-  "snapshots": 1195,
-  "unmapped_markets": 78417,
+  "tips": 54174,
+  "snapshots": 1196,
+  "unmapped_markets": 78447,
   "quote_matches": 750
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-18T16:48:30.440637+03:00",
+  "last_poll": "2026-12-18T16:55:04.674382+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -4785,7 +4786,7 @@
    "187615": "post",
    "187605": "post",
    "187604": "post",
-   "187611": "pre",
+   "187611": "in",
    "187612": "pre",
    "401892946": "post",
    "401892947": "post",
@@ -134137,37 +134138,41 @@
   "usage_day": "2026-12-18",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 106,
+    "requests": 107,
     "tokens": 70145,
-    "rate_limited": 55
+    "rate_limited": 56
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 100,
+    "requests": 101,
     "tokens": 70014,
-    "rate_limited": 48
+    "rate_limited": 49
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 181,
+    "requests": 182,
     "tokens": 0,
-    "rate_limited": 181
+    "rate_limited": 182
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 190,
+    "requests": 191,
     "tokens": 106279,
-    "rate_limited": 158
+    "rate_limited": 159
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 293,
-    "tokens": 539033,
+    "requests": 296,
+    "tokens": 543472,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2270
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -134183,41 +134188,19 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1367
+    "tokens": 1745
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2143
+    "tokens": 984
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2438
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1366
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2160
+    "tokens": 1710
    }
   ],
   "checks": [
@@ -134791,14 +134774,6 @@
    }
   ],
   "deferred": {
-   "ac43e04119ce3faf55f4": "2026-12-18T16:50:36.103024+03:00",
-   "1fc6229cbeeaddd97465": "2026-12-18T16:50:36.103024+03:00",
-   "ba4e1e9ee4ba82b81da1": "2026-12-18T16:50:36.103024+03:00",
-   "b87935e744628c0c6191": "2026-12-18T16:50:36.103024+03:00",
-   "351af9c40ee1c758b8e9": "2026-12-18T16:53:42.641421+03:00",
-   "8bd2eb3d0edb34bb5e2a": "2026-12-18T16:53:42.641421+03:00",
-   "4537a42dc4c4d9698333": "2026-12-18T16:53:42.641421+03:00",
-   "47feaf47b6ada717be6f": "2026-12-18T16:53:42.641421+03:00",
    "0fded3b42ba9ee773b08": "2026-12-18T16:57:17.366614+03:00",
    "3765f63d52a21d78458c": "2026-12-18T16:57:17.366614+03:00",
    "a6f87e76d843211dd48d": "2026-12-18T16:57:17.366614+03:00",
@@ -134807,7 +134782,12 @@
    "b90a10f2711d7e24c820": "2026-12-18T17:08:30.440637+03:00",
    "55a23f9aa3ba4453e81d": "2026-12-18T17:08:30.440637+03:00",
    "44a7f50d8544d72fe242": "2026-12-18T16:58:30.440637+03:00",
-   "28c3f01db6aad2efe088": "2026-12-18T16:58:30.440637+03:00"
+   "28c3f01db6aad2efe088": "2026-12-18T16:58:30.440637+03:00",
+   "1296422c09a6f008a03a": "2026-12-18T17:15:04.674382+03:00",
+   "ac43e04119ce3faf55f4": "2026-12-18T17:15:04.674382+03:00",
+   "783c36f30421f435d624": "2026-12-18T17:15:04.674382+03:00",
+   "775b3db6a244292cbf98": "2026-12-18T17:15:04.674382+03:00",
+   "f37b11c6db64239c9755": "2026-12-18T17:15:04.674382+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
