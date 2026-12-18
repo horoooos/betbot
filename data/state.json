@@ -538,7 +538,7 @@
   "https://www.sport-express.ru/hockey/khl/news/solovev-o-perestanovkah-v-shanhay-dregons-chto-to-nuzhno-bylo-menyat-i-poka-eto-rabotaet-2487572/",
   "vladragovsky-sdelal-kosplei-na-vzryvchatku-iz-cs2"
  ],
- "news_i": 3,
+ "news_i": 0,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1755,7 +1755,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-18T18:05:04.269495+03:00",
+ "news_next": "2026-12-18T18:11:30.984278+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3931,10 +3931,10 @@
    }
   },
   "source": {
-   "last_success": "2026-12-18T14:47:54.542730+00:00",
+   "last_success": "2026-12-18T15:09:30.984278+00:00",
    "parsed": 324,
-   "added": 79,
-   "discovered_matches": 44,
+   "added": 69,
+   "discovered_matches": 37,
    "pages": 16,
    "errors": [],
    "parsed_by_sport": {
@@ -3947,13 +3947,13 @@
    }
   },
   "error": null,
-  "tips": 54222,
+  "tips": 54250,
   "snapshots": 1196,
-  "unmapped_markets": 78522,
+  "unmapped_markets": 78563,
   "quote_matches": 751
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-18T18:03:04.269495+03:00",
+  "last_poll": "2026-12-18T18:09:30.984278+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -12500,7 +12500,7 @@
   },
   "tennis|WTA|187612": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-18T14:59:38.864201+00:00",
+   "checked_at": "2026-12-18T15:10:02.851426+00:00",
    "kickoff": "2026-12-18T18:30:00+03:00",
    "sport": "tennis",
    "id": "187612",
@@ -134142,28 +134142,28 @@
   "usage_day": "2026-12-18",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 121,
-    "tokens": 76781,
-    "rate_limited": 66
+    "requests": 123,
+    "tokens": 78182,
+    "rate_limited": 67
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 115,
-    "tokens": 74043,
-    "rate_limited": 59
+    "requests": 117,
+    "tokens": 74954,
+    "rate_limited": 60
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 219,
+    "requests": 221,
     "tokens": 0,
-    "rate_limited": 219
+    "rate_limited": 221
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 228,
+    "requests": 230,
     "tokens": 106279,
-    "rate_limited": 196
+    "rate_limited": 198
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 364,
-    "tokens": 662142,
+    "requests": 368,
+    "tokens": 668343,
     "rate_limited": 0
    }
   },
@@ -134172,7 +134172,7 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1737
+    "tokens": 1855
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -134188,30 +134188,16 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 939
+    "tokens": 927
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1708
+    "tokens": 1956
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/gol-poluzaschitnika-dinamo-bitello-priznan-luchshim-v-rpl-po-itogam-noyabrya-i-dekabrya-2487627/",
-    "at": "2026-12-18T09:34:22.642797+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Гол полузащитника «Динамо» Бителло признан лучшим в РПЛ по итогам ноября и декабря",
-    "error": "AttributeError"
-   },
-   {
-    "id": "v-dota-2-obnaruzhili-bag-kotoryi-krashit-server-iz-za-kosmeticheskikh-predmetov",
-    "at": "2026-12-18T09:37:45.454265+00:00",
-    "status": "embeddings_unavailable",
-    "title": "В Dota 2 обнаружили баг, который крашит сервер из-за косметических предметов",
-    "error": "AttributeError"
-   },
    {
     "id": "v-dota-2-obnaruzhili-bag-kotoryi-krashit-server-iz-za-kosmeticheskikh-predmetov",
     "at": "2026-12-18T09:51:53.266668+00:00",
@@ -134771,13 +134757,23 @@
     "status": "embeddings_unavailable",
     "title": "Дочерняя компания OG, отвечающая за состав по CS2, подала на банкротство",
     "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/spartak-vyydet-iz-otpuska-15-yanvarya-i-provedet-tri-sbora-v-dubae-2487727/",
+    "at": "2026-12-18T15:11:07.327071+00:00",
+    "status": "embeddings_unavailable",
+    "title": "«Спартак» выйдет из отпуска 15 января и проведет три сбора в Дубае",
+    "error": "AttributeError"
+   },
+   {
+    "id": "alohadance-lyudi-v-turbo-poteyut-nerealno-dlya-nikh-yeto-i-yest-vsya-dota-2",
+    "at": "2026-12-18T15:13:15.666938+00:00",
+    "status": "embeddings_unavailable",
+    "title": "ALOHADANCE: «Люди в Turbo потеют нереально. Для них это и есть вся Dota 2»",
+    "error": "AttributeError"
    }
   ],
   "deferred": {
-   "8bd2eb3d0edb34bb5e2a": "2026-12-18T18:07:54.542730+03:00",
-   "4537a42dc4c4d9698333": "2026-12-18T18:07:54.542730+03:00",
-   "aecf6a0a020b24d74970": "2026-12-18T18:07:54.542730+03:00",
-   "4204499450d732b86934": "2026-12-18T18:07:54.542730+03:00",
    "775b3db6a244292cbf98": "2026-12-18T18:13:47.052185+03:00",
    "f37b11c6db64239c9755": "2026-12-18T18:13:47.052185+03:00",
    "1501610325498db99b82": "2026-12-18T18:13:47.052185+03:00",
@@ -134789,13 +134785,18 @@
    "351af9c40ee1c758b8e9": "2026-12-18T18:19:18.730007+03:00",
    "05d1e7dfce9177b64fbe": "2026-12-18T18:19:18.730007+03:00",
    "b168d469adb73e426bac": "2026-12-18T18:19:18.730007+03:00",
-   "44a7f50d8544d72fe242": "2026-12-18T18:09:18.730007+03:00",
    "7760ff000a0fa1053bd9": "2026-12-18T18:13:04.269495+03:00",
    "1d35192385f953402945": "2026-12-18T18:13:04.269495+03:00",
    "1296422c09a6f008a03a": "2026-12-18T18:23:04.269495+03:00",
    "15771c34a31f7fe2a071": "2026-12-18T18:23:04.269495+03:00",
    "b8f679f9151da38f6d99": "2026-12-18T18:23:04.269495+03:00",
-   "3765f63d52a21d78458c": "2026-12-18T18:23:04.269495+03:00"
+   "3765f63d52a21d78458c": "2026-12-18T18:23:04.269495+03:00",
+   "8bd2eb3d0edb34bb5e2a": "2026-12-18T18:29:30.984278+03:00",
+   "4537a42dc4c4d9698333": "2026-12-18T18:29:30.984278+03:00",
+   "bf12ea6c03207170aa36": "2026-12-18T18:19:30.984278+03:00",
+   "045b13d834321b8e92be": "2026-12-18T18:29:30.984278+03:00",
+   "aecf6a0a020b24d74970": "2026-12-18T18:29:30.984278+03:00",
+   "44a7f50d8544d72fe242": "2026-12-18T18:19:30.984278+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
