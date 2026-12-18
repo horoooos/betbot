@@ -538,7 +538,7 @@
   "https://www.sport-express.ru/hockey/khl/news/solovev-o-perestanovkah-v-shanhay-dregons-chto-to-nuzhno-bylo-menyat-i-poka-eto-rabotaet-2487572/",
   "vladragovsky-sdelal-kosplei-na-vzryvchatku-iz-cs2"
  ],
- "news_i": 1,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1608,7 +1608,7 @@
  "value_day": "2026-12-18",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-18",
- "site_stamp": "1915|12900|2026-12-19 00|6|21d6178cb118e46e",
+ "site_stamp": "1915|12900|2026-12-19 01|6|21d6178cb118e46e",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1753,7 +1753,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-19T01:01:57.545803+03:00",
+ "news_next": "2026-12-19T01:15:42.257038+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3950,7 +3950,7 @@
   "quote_matches": 758
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-19T00:59:57.545803+03:00",
+  "last_poll": "2026-12-19T01:13:42.257038+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -4796,7 +4796,6 @@
    "401910130": "post",
    "401910131": "post",
    "401910132": "post",
-   "401900850": "post",
    "401938068": "post",
    "401938073": "post",
    "401881214": "post",
@@ -135416,33 +135415,55 @@
   "usage_day": "2026-12-19",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 12,
-    "tokens": 5271,
-    "rate_limited": 9
+    "requests": 14,
+    "tokens": 6724,
+    "rate_limited": 10
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 11,
-    "tokens": 3682,
-    "rate_limited": 8
+    "requests": 13,
+    "tokens": 4653,
+    "rate_limited": 9
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 33,
+    "requests": 34,
     "tokens": 0,
-    "rate_limited": 33
+    "rate_limited": 34
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 33,
+    "requests": 34,
     "tokens": 0,
-    "rate_limited": 33
+    "rate_limited": 34
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 58,
-    "tokens": 107704,
+    "requests": 59,
+    "tokens": 109407,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1453
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 971
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
     "provider": "OPENROUTER_KEY",
     "model": "google/gemma-4-31b-it:free",
     "status": 429
@@ -135456,40 +135477,10 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2024
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1018
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2090
+    "tokens": 1703
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/guberniev-o-sravnenii-safonova-s-akinfeevym-po-rezultatam-matvey-luchshiy-vratar-rossii-v-noveyshey-ee-istorii-2487769/",
-    "at": "2026-12-18T15:50:33.255511+00:00",
-    "status": "editor_rejected",
-    "title": "Губерниев о сравнении Сафонова с Акинфеевым: «По результатам Матвей — лучший вратарь России в новейшей ее истории»",
-    "review_reason": "",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/blagoevich-oproverg-informaciyu-o-konfliktah-s-igrokami-akrona-2487742/",
     "at": "2026-12-18T15:55:28.674004+00:00",
@@ -136043,31 +136034,28 @@
     "status": "embeddings_unavailable",
     "title": "Дмитрий Кузнецов о возможном переходе Головина в «Спартак»: «Сейчас неважно, какая кровь в тебе течет?»",
     "error": "AttributeError"
+   },
+   {
+    "id": "hltv-org-navi-vedet-peregovory-o-transfere-twistzz",
+    "at": "2026-12-18T22:16:32.453472+00:00",
+    "status": "embeddings_unavailable",
+    "title": "HLTV.org: NAVI ведёт переговоры о трансфере Twistzz",
+    "error": "AttributeError"
    }
   ],
   "deferred": {
-   "2ea9457761d780bd6328": "2026-12-19T01:07:01.014705+03:00",
-   "469d1ccdaec10e9ae7f2": "2026-12-19T01:07:01.014705+03:00",
-   "6a1cb330f8d8ddf50915": "2026-12-19T01:07:01.014705+03:00",
-   "13b248eedd677cc0a5d1": "2026-12-19T01:07:01.014705+03:00",
-   "6165caafb98dd494a8aa": "2026-12-19T01:07:01.014705+03:00",
-   "fc5bb59cdd0826a42426": "2026-12-19T01:09:01.695065+03:00",
-   "e0bbd515c83bea3f79e7": "2026-12-19T01:09:01.695065+03:00",
-   "1685c3ab26f2e200af33": "2026-12-19T01:09:01.695065+03:00",
-   "22e2dd067b284df857e5": "2026-12-19T01:09:01.695065+03:00",
-   "2c334e7bc4ccd3226f8a": "2026-12-19T01:09:01.695065+03:00",
-   "7865bdfa5fea65ae339f": "2026-12-19T01:09:01.695065+03:00",
-   "7333fed962167d185a03": "2026-12-19T01:05:31.628923+03:00",
    "c2f7e694493601fec27d": "2026-12-19T01:15:31.628923+03:00",
    "65cb412f0c1145ff670f": "2026-12-19T01:15:31.628923+03:00",
    "6646dc472edef5045f65": "2026-12-19T01:15:31.628923+03:00",
-   "89aa960954db704286d6": "2026-12-19T01:05:31.628923+03:00",
    "1e3bd806d299c6563770": "2026-12-19T01:15:31.628923+03:00",
-   "b4c00bf889e745cd3fe3": "2026-12-19T01:09:57.545803+03:00",
    "d9e851a5bf2188b22ca1": "2026-12-19T01:19:57.545803+03:00",
    "4aa62e36cba18853fcb1": "2026-12-19T01:19:57.545803+03:00",
-   "585273b8b3147c668b02": "2026-12-19T01:09:57.545803+03:00",
-   "4b97f3d2e4f038e93909": "2026-12-19T01:09:57.545803+03:00"
+   "585273b8b3147c668b02": "2026-12-19T01:23:42.257038+03:00",
+   "6a1cb330f8d8ddf50915": "2026-12-19T01:33:42.257038+03:00",
+   "13b248eedd677cc0a5d1": "2026-12-19T01:33:42.257038+03:00",
+   "6165caafb98dd494a8aa": "2026-12-19T01:33:42.257038+03:00",
+   "b33d2a103dc0442d941b": "2026-12-19T01:33:42.257038+03:00",
+   "f650408c6584ab7a9ea2": "2026-12-19T01:33:42.257038+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
