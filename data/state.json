@@ -537,7 +537,7 @@
   "v-dota-2-obnaruzhili-bag-kotoryi-krashit-server-iz-za-kosmeticheskikh-predmetov",
   "https://www.sport-express.ru/hockey/khl/news/solovev-o-perestanovkah-v-shanhay-dregons-chto-to-nuzhno-bylo-menyat-i-poka-eto-rabotaet-2487572/"
  ],
- "news_i": 3,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1754,7 +1754,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-18T15:31:13.608130+03:00",
+ "news_next": "2026-12-18T15:37:39.492646+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3763,29 +3763,29 @@
   "external_sources": {
    "providers": {
     "legalbet": {
-     "at": "2026-12-18T12:01:40.417488+00:00",
+     "at": "2026-12-18T12:35:39.492646+00:00",
      "status": "ok",
      "discovered": 2,
      "pages": 2,
      "opinions": 0,
      "mapped": 0,
-     "articles_available": 6,
+     "articles_available": 5,
      "next_offset": 3,
      "contexts": 2
     },
     "livesport": {
-     "at": "2026-12-18T12:01:40.417488+00:00",
+     "at": "2026-12-18T12:35:39.492646+00:00",
      "status": "ok",
      "discovered": 16,
      "pages": 6,
-     "opinions": 10,
-     "mapped": 4,
+     "opinions": 4,
+     "mapped": 2,
      "articles_available": 40,
-     "next_offset": 20,
+     "next_offset": 10,
      "contexts": 6
     },
     "metaratings": {
-     "at": "2026-12-18T12:01:40.417488+00:00",
+     "at": "2026-12-18T12:35:39.492646+00:00",
      "status": "ok",
      "discovered": 6,
      "pages": 6,
@@ -3796,7 +3796,7 @@
      "contexts": 6
     },
     "rb": {
-     "at": "2026-12-18T12:01:40.417488+00:00",
+     "at": "2026-12-18T12:35:39.492646+00:00",
      "status": "ok",
      "discovered": 1,
      "pages": 1,
@@ -3807,7 +3807,7 @@
      "contexts": 1
     },
     "vseprosport": {
-     "at": "2026-12-18T12:01:40.417488+00:00",
+     "at": "2026-12-18T12:35:39.492646+00:00",
      "status": "ok",
      "discovered": 6,
      "pages": 4,
@@ -3952,7 +3952,7 @@
   "quote_matches": 750
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-18T15:29:13.608130+03:00",
+  "last_poll": "2026-12-18T15:35:39.492646+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -4970,7 +4970,8 @@
    "401875508": "pre",
    "401885366": "pre",
    "401896705": "pre",
-   "187616": "pre"
+   "187616": "pre",
+   "401899489": "pre"
   },
   "daily": {
    "day": "2026-12-18"
@@ -134067,28 +134068,28 @@
   "usage_day": "2026-12-18",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 90,
-    "tokens": 62412,
-    "rate_limited": 44
+    "requests": 92,
+    "tokens": 64075,
+    "rate_limited": 45
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 84,
-    "tokens": 65008,
-    "rate_limited": 37
+    "requests": 86,
+    "tokens": 66159,
+    "rate_limited": 38
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 136,
+    "requests": 140,
     "tokens": 0,
-    "rate_limited": 136
+    "rate_limited": 140
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 145,
+    "requests": 149,
     "tokens": 106279,
-    "rate_limited": 113
+    "rate_limited": 117
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 192,
-    "tokens": 354900,
+    "requests": 202,
+    "tokens": 373798,
     "rate_limited": 0
    }
   },
@@ -134097,7 +134098,7 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2040
+    "tokens": 2479
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -134113,36 +134114,44 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 924
+    "tokens": 1542
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2250
+    "tokens": 2283
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2251
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1003
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2130
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/derevyanko-tyukavin-uedet-i-poprobuet-svoi-sily-v-evrope-emu-po-silam-igrat-v-topovom-chempionate-2487402/",
-    "at": "2026-12-17T21:18:26.340110+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Деревянко: «Тюкавин уедет и попробует свои силы в Европе. Ему по силам играть в топовом чемпионате»",
-    "error": "AttributeError"
-   },
-   {
-    "id": "https://www.sport-express.ru/basketball/vtb-league/news/kuschenko-o-pobede-loko-nad-zenitom-mozhno-skazat-chto-eto-silneyshaya-versiya-krasnodara-za-poslednie-gody-2487459/",
-    "at": "2026-12-17T21:21:21.325535+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Кущенко — о победе «Локо» над «Зенитом»: «Можно сказать, что это сильнейшая версия Краснодара за последние годы»",
-    "error": "AttributeError"
-   },
-   {
-    "id": "vyigrysh-boleye-15-mln-i-makazze-v-tope-populyarnosti-betboom-podvela-itogi-pgl",
-    "at": "2026-12-17T21:23:28.919600+00:00",
-    "status": "copyeditor_unavailable",
-    "title": "Выигрыш более ₽15 млн и makazze в топе популярности — BETBOOM подвела итоги PGL Major Singapore 2026"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/kanchelskis-zenit-stanet-chempionom-v-etom-sezone-ostalnym-budet-trudno-borotsya-s-komandoy-semaka-2487338/",
     "at": "2026-12-17T21:26:54.689129+00:00",
@@ -134691,24 +134700,43 @@
     "status": "embeddings_unavailable",
     "title": "Дочерняя компания OG, отвечающая за состав по CS2, подала на банкротство",
     "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/agent-tyukavina-zayavil-chto-ne-predlagal-galatasarayu-kupit-napadayuschego-2487670/",
+    "at": "2026-12-18T12:37:10.562211+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Агент Тюкавина заявил, что не предлагал «Галатасараю» купить нападающего",
+    "error": "AttributeError"
+   },
+   {
+    "id": "spunj-na-99-uveren-chto-k-meidzhoru-v-buyenos-airese-v-sorevnovatelnyi-mappul",
+    "at": "2026-12-18T12:38:49.831150+00:00",
+    "status": "embeddings_unavailable",
+    "title": "SPUNJ: «На 99% уверен, что к мейджору в Буэнос-Айресе в соревновательный маппул вернут Cobblestone»",
+    "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/timoschuk-posovetoval-glushenkovu-stavit-interesy-zenita-vyshe-lichnyh-2487665/",
+    "at": "2026-12-18T12:42:02.600453+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Тимощук посоветовал Глушенкову ставить интересы «Зенита» выше личных",
+    "error": "AttributeError"
    }
   ],
   "deferred": {
-   "181da2dd4e1da17af883": "2026-12-18T15:35:31.318467+03:00",
-   "a6f87e76d843211dd48d": "2026-12-18T15:35:31.318467+03:00",
-   "783c36f30421f435d624": "2026-12-18T15:35:31.318467+03:00",
-   "f37b11c6db64239c9755": "2026-12-18T15:35:31.318467+03:00",
-   "67708b41bc3a33ea102a": "2026-12-18T15:35:31.318467+03:00",
    "8bd2eb3d0edb34bb5e2a": "2026-12-18T15:41:48.270334+03:00",
    "4537a42dc4c4d9698333": "2026-12-18T15:41:48.270334+03:00",
    "bd1a5c7eb0d97fb2fe45": "2026-12-18T15:41:48.270334+03:00",
    "9913642333851c6e493f": "2026-12-18T15:41:48.270334+03:00",
-   "c8bdf35854e0458bfa21": "2026-12-18T15:31:48.270334+03:00",
-   "0fded3b42ba9ee773b08": "2026-12-18T15:31:48.270334+03:00",
    "28c3f01db6aad2efe088": "2026-12-18T15:39:13.608130+03:00",
    "1d35192385f953402945": "2026-12-18T15:39:13.608130+03:00",
    "f113bcbd7ecfb4ba85ba": "2026-12-18T15:49:13.608130+03:00",
-   "b87935e744628c0c6191": "2026-12-18T15:49:13.608130+03:00"
+   "b87935e744628c0c6191": "2026-12-18T15:49:13.608130+03:00",
+   "c8bdf35854e0458bfa21": "2026-12-18T15:45:39.492646+03:00",
+   "181da2dd4e1da17af883": "2026-12-18T15:55:39.492646+03:00",
+   "351af9c40ee1c758b8e9": "2026-12-18T15:55:39.492646+03:00",
+   "0fded3b42ba9ee773b08": "2026-12-18T15:45:39.492646+03:00",
+   "fcddf33a3c746587f169": "2026-12-18T15:45:39.492646+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
