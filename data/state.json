@@ -5,7 +5,7 @@
  },
  "learned": "2026-12-18",
  "schedule_day": "2026-12-18",
- "content_slot": "2026-12-18-16",
+ "content_slot": "2026-12-18-19",
  "news_seen": [
   "kane-o-formate-meidzhorov-imeyem-iskusstvenno-rastyanutyi-turnir-pervyye-dve",
   "https://www.sport-express.ru/football/spain/news/real-sosedad-sevilya-schet-2-4-rezultat-matcha-29-noyabrya-2026-2480575/",
@@ -538,7 +538,7 @@
   "https://www.sport-express.ru/hockey/khl/news/solovev-o-perestanovkah-v-shanhay-dregons-chto-to-nuzhno-bylo-menyat-i-poka-eto-rabotaet-2487572/",
   "vladragovsky-sdelal-kosplei-na-vzryvchatku-iz-cs2"
  ],
- "news_i": 1,
+ "news_i": 4,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1606,7 +1606,7 @@
  "value_day": "2026-12-18",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-18",
- "site_stamp": "1909|12856|2026-12-18 18|6|5c38b1639a1ee2b3",
+ "site_stamp": "1909|12857|2026-12-18 19|6|5c38b1639a1ee2b3",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1755,7 +1755,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-18T19:05:05.158635+03:00",
+ "news_next": "2026-12-18T19:12:56.776494+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -1795,7 +1795,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 12856,
+ "dz_last": 12857,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -2136,7 +2136,7 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 12856,
+ "vk_story_last": 12857,
  "vk_story_err": null,
  "push_weekly": "2026-51",
  "vk_story_at": 1797382300.6189673,
@@ -3929,10 +3929,10 @@
    }
   },
   "source": {
-   "last_success": "2026-12-18T15:50:45.966312+00:00",
+   "last_success": "2026-12-18T16:10:56.776494+00:00",
    "parsed": 314,
-   "added": 82,
-   "discovered_matches": 40,
+   "added": 59,
+   "discovered_matches": 37,
    "pages": 15,
    "errors": [],
    "parsed_by_sport": {
@@ -3945,13 +3945,13 @@
    }
   },
   "error": null,
-  "tips": 54296,
-  "snapshots": 1196,
-  "unmapped_markets": 78649,
+  "tips": 54319,
+  "snapshots": 1197,
+  "unmapped_markets": 78685,
   "quote_matches": 751
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-18T18:59:05.158635+03:00",
+  "last_poll": "2026-12-18T19:10:56.776494+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -12469,7 +12469,7 @@
   },
   "football|T1|401888363": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-18T15:59:26.363883+00:00",
+   "checked_at": "2026-12-18T16:11:34.838811+00:00",
    "kickoff": "2026-12-18T20:00:00+03:00",
    "sport": "football",
    "id": "401888363",
@@ -12484,7 +12484,7 @@
   },
   "football|T1|401888219": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-18T15:59:27.370400+00:00",
+   "checked_at": "2026-12-18T16:11:35.837516+00:00",
    "kickoff": "2026-12-18T20:00:00+03:00",
    "sport": "football",
    "id": "401888219",
@@ -134248,37 +134248,53 @@
   "usage_day": "2026-12-18",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 133,
-    "tokens": 82371,
-    "rate_limited": 74
+    "requests": 135,
+    "tokens": 83854,
+    "rate_limited": 75
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 127,
-    "tokens": 79635,
-    "rate_limited": 67
+    "requests": 129,
+    "tokens": 80589,
+    "rate_limited": 68
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 252,
+    "requests": 255,
     "tokens": 0,
-    "rate_limited": 252
+    "rate_limited": 255
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 261,
+    "requests": 264,
     "tokens": 106279,
-    "rate_limited": 229
+    "rate_limited": 232
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 420,
-    "tokens": 754927,
+    "requests": 424,
+    "tokens": 761791,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1727
+    "tokens": 2035
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1038
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -134294,30 +134310,10 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 988
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": "unavailable",
-    "error": "ReadTimeout"
+    "tokens": 1999
    }
   ],
   "checks": [
-   {
-    "id": "spunj-na-99-uveren-chto-k-meidzhoru-v-buyenos-airese-v-sorevnovatelnyi-mappul",
-    "at": "2026-12-18T11:46:57.557913+00:00",
-    "status": "embeddings_unavailable",
-    "title": "SPUNJ: «На 99% уверен, что к мейджору в Буэнос-Айресе в соревновательный маппул вернут Cobblestone»",
-    "error": "AttributeError"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/timoschuk-posovetoval-glushenkovu-stavit-interesy-zenita-vyshe-lichnyh-2487665/",
-    "at": "2026-12-18T11:54:59.107833+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Тимощук посоветовал Глушенкову ставить интересы «Зенита» выше личных",
-    "error": "AttributeError"
-   },
    {
     "id": "dochernyaya-kompaniya-og-otvechayushchaya-za-sostav-po-cs2-podala-na-bankrot",
     "at": "2026-12-18T11:58:33.704165+00:00",
@@ -134876,33 +134872,41 @@
     "title": "«Спартак» выйдет из отпуска 15 января и проведет три сбора в Дубае",
     "review_reason": "",
     "scores": null
+   },
+   {
+    "id": "vilga-stala-trenerom-muzhskogo-akademicheskogo-sostava-team-nemesis-po-cs2",
+    "at": "2026-12-18T16:13:30.965808+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Vilga стала тренером мужского академического состава Team Nemesis по CS2",
+    "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/guberniev-o-sravnenii-safonova-s-akinfeevym-po-rezultatam-matvey-luchshiy-vratar-rossii-v-noveyshey-ee-istorii-2487769/",
+    "at": "2026-12-18T16:15:43.730732+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Губерниев о сравнении Сафонова с Акинфеевым: «По результатам Матвей — лучший вратарь России в новейшей ее истории»",
+    "error": "AttributeError"
    }
   ],
   "deferred": {
-   "3765f63d52a21d78458c": "2026-12-18T19:00:04.063377+03:00",
-   "d63520e05c10fccb9ce4": "2026-12-18T19:00:04.063377+03:00",
-   "4875a68a02199fc46d44": "2026-12-18T19:10:45.966312+03:00",
-   "b90a10f2711d7e24c820": "2026-12-18T19:10:45.966312+03:00",
-   "d7482824f0f4bf807d11": "2026-12-18T19:10:45.966312+03:00",
-   "9775dbd4f79bc687e69e": "2026-12-18T19:10:45.966312+03:00",
-   "351af9c40ee1c758b8e9": "2026-12-18T19:10:45.966312+03:00",
-   "05d1e7dfce9177b64fbe": "2026-12-18T19:10:45.966312+03:00",
    "8bd2eb3d0edb34bb5e2a": "2026-12-18T19:14:45.752945+03:00",
    "ef4d4ef23a6fc6910716": "2026-12-18T19:14:45.752945+03:00",
-   "66abdaafa6f4282bb079": "2026-12-18T19:04:45.752945+03:00",
    "b168d469adb73e426bac": "2026-12-18T19:14:45.752945+03:00",
    "aecf6a0a020b24d74970": "2026-12-18T19:14:45.752945+03:00",
-   "44a7f50d8544d72fe242": "2026-12-18T19:04:45.752945+03:00",
    "1296422c09a6f008a03a": "2026-12-18T19:17:04.500588+03:00",
    "15771c34a31f7fe2a071": "2026-12-18T19:17:04.500588+03:00",
    "b8f679f9151da38f6d99": "2026-12-18T19:17:04.500588+03:00",
    "85f657454ea1a2d6898c": "2026-12-18T19:17:04.500588+03:00",
    "783c36f30421f435d624": "2026-12-18T19:17:04.500588+03:00",
    "775b3db6a244292cbf98": "2026-12-18T19:17:04.500588+03:00",
-   "7760ff000a0fa1053bd9": "2026-12-18T19:09:05.158635+03:00",
    "4204499450d732b86934": "2026-12-18T19:19:05.158635+03:00",
-   "1d35192385f953402945": "2026-12-18T19:09:05.158635+03:00",
-   "bf12ea6c03207170aa36": "2026-12-18T19:19:05.158635+03:00"
+   "bf12ea6c03207170aa36": "2026-12-18T19:19:05.158635+03:00",
+   "7333fed962167d185a03": "2026-12-18T19:20:56.776494+03:00",
+   "3765f63d52a21d78458c": "2026-12-18T19:30:56.776494+03:00",
+   "f37b11c6db64239c9755": "2026-12-18T19:30:56.776494+03:00",
+   "1501610325498db99b82": "2026-12-18T19:30:56.776494+03:00",
+   "d31fdf3643b7cbf6f454": "2026-12-18T19:30:56.776494+03:00",
+   "d63520e05c10fccb9ce4": "2026-12-18T19:20:56.776494+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
