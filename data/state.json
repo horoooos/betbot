@@ -538,7 +538,7 @@
   "https://www.sport-express.ru/hockey/khl/news/solovev-o-perestanovkah-v-shanhay-dregons-chto-to-nuzhno-bylo-menyat-i-poka-eto-rabotaet-2487572/",
   "vladragovsky-sdelal-kosplei-na-vzryvchatku-iz-cs2"
  ],
- "news_i": 3,
+ "news_i": 0,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1755,7 +1755,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-18T17:37:24.968140+03:00",
+ "news_next": "2026-12-18T17:41:25.241622+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3953,7 +3953,7 @@
   "quote_matches": 750
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-18T17:37:24.940400+03:00",
+  "last_poll": "2026-12-18T17:39:25.241622+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -134142,28 +134142,28 @@
   "usage_day": "2026-12-18",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 114,
-    "tokens": 73478,
-    "rate_limited": 61
+    "requests": 116,
+    "tokens": 75130,
+    "rate_limited": 62
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 108,
-    "tokens": 71999,
-    "rate_limited": 54
+    "requests": 110,
+    "tokens": 73020,
+    "rate_limited": 55
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 202,
+    "requests": 208,
     "tokens": 0,
-    "rate_limited": 202
+    "rate_limited": 208
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 211,
+    "requests": 217,
     "tokens": 106279,
-    "rate_limited": 179
+    "rate_limited": 185
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 335,
-    "tokens": 613244,
+    "requests": 345,
+    "tokens": 629327,
     "rate_limited": 0
    }
   },
@@ -134182,13 +134182,13 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1793
+    "tokens": 1847
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 995
+    "tokens": 909
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -134204,52 +134204,10 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1521
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2362
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": "unavailable",
-    "error": "ReadTimeout"
+    "tokens": 1987
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/hockey/nhl/news/vratarya-sergeya-murashova-priznali-pervoy-zvezdoy-matcha-pittsburg-los-andzheles-2487529/",
-    "at": "2026-12-18T06:12:56.491529+00:00",
-    "status": "copyeditor_unavailable",
-    "title": "Мурашова признали первой звездой матча «Питтсбург» — «Лос-Анджелес»"
-   },
-   {
-    "id": "https://www.sport-express.ru/hockey/khl/news/solovev-o-perestanovkah-v-shanhay-dregons-chto-to-nuzhno-bylo-menyat-i-poka-eto-rabotaet-2487572/",
-    "at": "2026-12-18T07:51:27.112929+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Соловьев — о перестановках в «Шанхай Дрэгонс»: «Что-то нужно было менять — и пока это работает»",
-    "error": "AttributeError"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/tureckiy-insayder-eren-ocenil-perspektivy-tyukavina-v-chempionate-turcii-2487581/",
-    "at": "2026-12-18T08:07:05.643355+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Турецкий инсайдер Эрен оценил перспективы Тюкавина в чемпионате Турции",
-    "error": "AttributeError"
-   },
    {
     "id": "v-dota-2-obnaruzhili-bag-kotoryi-krashit-server-iz-za-kosmeticheskikh-predmetov",
     "at": "2026-12-18T08:41:12.537980+00:00",
@@ -134800,6 +134758,27 @@
     "title": "Дочерняя компания OG, отвечающая за состав по CS2, подала на банкротство",
     "review_reason": "Исправь замечания: complete_sentences. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/blagoevich-oproverg-informaciyu-o-konfliktah-s-igrokami-akrona-2487742/",
+    "at": "2026-12-18T14:41:07.930251+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Благоевич опроверг информацию о конфликтах с игроками «Акрона»",
+    "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/tennis/wta/news/zhenskaya-tennisnaya-associaciya-wta-podtverdila-sokraschenie-shtata-sotrudnikov-2487724/",
+    "at": "2026-12-18T14:45:41.385030+00:00",
+    "status": "embeddings_unavailable",
+    "title": "WTA подтвердила сокращение штата сотрудников",
+    "error": "AttributeError"
+   },
+   {
+    "id": "alohadance-lyudi-v-turbo-poteyut-nerealno-dlya-nikh-yeto-i-yest-vsya-dota-2",
+    "at": "2026-12-18T14:47:44.768641+00:00",
+    "status": "embeddings_unavailable",
+    "title": "ALOHADANCE: «Люди в Turbo потеют нереально. Для них это и есть вся Dota 2»",
+    "error": "AttributeError"
    }
   ],
   "deferred": {
@@ -134817,7 +134796,10 @@
    "b8f679f9151da38f6d99": "2026-12-18T17:55:24.968140+03:00",
    "3765f63d52a21d78458c": "2026-12-18T17:55:24.968140+03:00",
    "85f657454ea1a2d6898c": "2026-12-18T17:55:24.968140+03:00",
-   "783c36f30421f435d624": "2026-12-18T17:55:24.968140+03:00"
+   "783c36f30421f435d624": "2026-12-18T17:55:24.968140+03:00",
+   "66abdaafa6f4282bb079": "2026-12-18T17:49:25.241622+03:00",
+   "9775dbd4f79bc687e69e": "2026-12-18T17:49:25.241622+03:00",
+   "44a7f50d8544d72fe242": "2026-12-18T17:49:25.241622+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
