@@ -537,7 +537,7 @@
   "v-dota-2-obnaruzhili-bag-kotoryi-krashit-server-iz-za-kosmeticheskikh-predmetov",
   "https://www.sport-express.ru/hockey/khl/news/solovev-o-perestanovkah-v-shanhay-dregons-chto-to-nuzhno-bylo-menyat-i-poka-eto-rabotaet-2487572/"
  ],
- "news_i": 3,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1754,7 +1754,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-18T16:18:01.533230+03:00",
+ "news_next": "2026-12-18T16:26:01.546264+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3950,7 +3950,7 @@
   "quote_matches": 750
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-18T16:18:01.358247+03:00",
+  "last_poll": "2026-12-18T16:20:01.546264+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -134066,28 +134066,28 @@
   "usage_day": "2026-12-18",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 99,
+    "requests": 100,
     "tokens": 67015,
-    "rate_limited": 50
+    "rate_limited": 51
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 93,
+    "requests": 94,
     "tokens": 68026,
-    "rate_limited": 43
+    "rate_limited": 44
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 160,
+    "requests": 167,
     "tokens": 0,
-    "rate_limited": 160
+    "rate_limited": 167
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 169,
+    "requests": 176,
     "tokens": 106279,
-    "rate_limited": 137
+    "rate_limited": 144
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 247,
-    "tokens": 457189,
+    "requests": 260,
+    "tokens": 479052,
     "rate_limited": 0
    }
   },
@@ -134096,7 +134096,7 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1809
+    "tokens": 2521
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -134111,40 +134111,11 @@
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1110
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1726
+    "status": "unavailable",
+    "error": "ReadTimeout"
    }
   ],
   "checks": [
-   {
-    "id": "soosnovatel-paragon-odno-iz-moikh-lyubimykh-reshenii-vvedeniye-dopolnitelnoi",
-    "at": "2026-12-17T22:26:49.507681+00:00",
-    "status": "editor_rejected",
-    "title": "Сооснователь Paragon: «Одно из моих любимых решений — введение дополнительной задержки для комьюнити-кастеров Dota 2»",
-    "review_reason": "Неверно выбраны подтверждения чисел для абзацев: [\"1\", \"4\"]",
-    "scores": null
-   },
-   {
-    "id": "https://www.sport-express.ru/hockey/khl/news/forvard-lokomotiva-aleksandr-polunin-stal-51-napadayuschim-v-istorii-khl-s-700-matchami-v-lige-2487472/",
-    "at": "2026-12-17T22:30:14.755028+00:00",
-    "status": "editor_rejected",
-    "title": "Полунин стал 51-м нападающим в истории КХЛ, сыгравшим 700 матчей",
-    "review_reason": "",
-    "scores": null
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-cska-nachal-peregovory-po-forvardu-flamengo-pedro-posle-sryva-transfera-viverosa-2487477/",
-    "at": "2026-12-17T22:31:47.060871+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Источник: ЦСКА начал переговоры по форварду «Фламенго» Педро после срыва трансфера Вивероса",
-    "error": "AttributeError"
-   },
    {
     "id": "slukh-betboom-team-mozhet-provesti-zameny-v-sostave-po-cs2",
     "at": "2026-12-17T22:35:16.477128+00:00",
@@ -134687,6 +134658,27 @@
     "status": "embeddings_unavailable",
     "title": "Дочерняя компания OG, отвечающая за состав по CS2, подала на банкротство",
     "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/agent-tyukavina-zayavil-chto-ne-predlagal-galatasarayu-kupit-napadayuschego-2487670/",
+    "at": "2026-12-18T13:25:36.405050+00:00",
+    "status": "quality_threshold",
+    "title": "Агент Тюкавина заявил, что не предлагал «Галатасараю» купить нападающего",
+    "review_reason": "Исправь замечания: complete_sentences. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
+   },
+   {
+    "id": "spunj-na-99-uveren-chto-k-meidzhoru-v-buyenos-airese-v-sorevnovatelnyi-mappul",
+    "at": "2026-12-18T13:28:56.590848+00:00",
+    "status": "embeddings_unavailable",
+    "title": "SPUNJ: «На 99% уверен, что к мейджору в Буэнос-Айресе в соревновательный маппул вернут Cobblestone»",
+    "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/timoschuk-posovetoval-glushenkovu-stavit-interesy-zenita-vyshe-lichnyh-2487665/",
+    "at": "2026-12-18T13:30:30.359761+00:00",
+    "status": "copyeditor_unavailable",
+    "title": "Тимощук посоветовал Глушенкову ставить интересы «Зенита» выше личных"
    }
   ],
   "deferred": {
@@ -134703,7 +134695,11 @@
    "f37b11c6db64239c9755": "2026-12-18T16:36:01.533230+03:00",
    "d31fdf3643b7cbf6f454": "2026-12-18T16:36:01.533230+03:00",
    "67708b41bc3a33ea102a": "2026-12-18T16:36:01.533230+03:00",
-   "f113bcbd7ecfb4ba85ba": "2026-12-18T16:36:01.533230+03:00"
+   "f113bcbd7ecfb4ba85ba": "2026-12-18T16:36:01.533230+03:00",
+   "c8bdf35854e0458bfa21": "2026-12-18T16:40:01.546264+03:00",
+   "b90a10f2711d7e24c820": "2026-12-18T16:40:01.546264+03:00",
+   "0fded3b42ba9ee773b08": "2026-12-18T16:30:01.546264+03:00",
+   "fcddf33a3c746587f169": "2026-12-18T16:30:01.546264+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
