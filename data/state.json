@@ -1747,7 +1747,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-18T09:08:12.791564+03:00",
+ "news_next": "2026-12-18T09:15:22.123729+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3922,10 +3922,10 @@
    }
   },
   "source": {
-   "last_success": "2026-12-18T05:48:13.286786+00:00",
+   "last_success": "2026-12-18T06:09:22.123729+00:00",
    "parsed": 363,
-   "added": 56,
-   "discovered_matches": 38,
+   "added": 62,
+   "discovered_matches": 40,
    "pages": 19,
    "errors": [],
    "parsed_by_sport": {
@@ -3938,13 +3938,13 @@
    }
   },
   "error": null,
-  "tips": 53564,
+  "tips": 53590,
   "snapshots": 1192,
-  "unmapped_markets": 77743,
-  "quote_matches": 745
+  "unmapped_markets": 77779,
+  "quote_matches": 747
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-18T09:06:12.791564+03:00",
+  "last_poll": "2026-12-18T09:09:22.123729+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -133530,23 +133530,23 @@
   "usage_day": "2026-12-18",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 52,
+    "requests": 53,
     "tokens": 40082,
-    "rate_limited": 21
+    "rate_limited": 22
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 46,
-    "tokens": 43583,
-    "rate_limited": 15
+    "requests": 48,
+    "tokens": 45125,
+    "rate_limited": 16
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 61,
+    "requests": 62,
     "tokens": 0,
-    "rate_limited": 61
+    "rate_limited": 62
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 61,
-    "tokens": 0,
+    "requests": 62,
+    "tokens": 3302,
     "rate_limited": 61
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
@@ -133565,23 +133565,26 @@
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1764
+    "tokens": 1542
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 200,
-    "tokens": 1216
+    "tokens": 3302
    }
   ],
   "checks": [
-   {
-    "id": "soosnovatel-paragon-odno-iz-moikh-lyubimykh-reshenii-vvedeniye-dopolnitelnoi",
-    "at": "2026-12-17T18:19:43.443921+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Сооснователь Paragon: «Одно из моих любимых решений — введение дополнительной задержки для комьюнити-кастеров Dota 2»",
-    "error": "AttributeError"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/kanchelskis-zenit-stanet-chempionom-v-etom-sezone-ostalnym-budet-trudno-borotsya-s-komandoy-semaka-2487338/",
     "at": "2026-12-17T18:22:09.404865+00:00",
@@ -134153,15 +134156,15 @@
     "at": "2026-12-18T05:44:16.483098+00:00",
     "status": "copyeditor_unavailable",
     "title": "«Денвер» проиграл «Атланте», Мюррэй и Йокич оформили дабл-даблы"
+   },
+   {
+    "id": "https://www.sport-express.ru/hockey/nhl/news/vratarya-sergeya-murashova-priznali-pervoy-zvezdoy-matcha-pittsburg-los-andzheles-2487529/",
+    "at": "2026-12-18T06:12:56.491529+00:00",
+    "status": "copyeditor_unavailable",
+    "title": "Мурашова признали первой звездой матча «Питтсбург» — «Лос-Анджелес»"
    }
   ],
   "deferred": {
-   "3c5d48699436c9c23623": "2026-12-18T09:08:13.286786+03:00",
-   "fce05001052906748200": "2026-12-18T09:08:13.286786+03:00",
-   "7a77bb8b5610506d1094": "2026-12-18T09:08:13.286786+03:00",
-   "2724b1da01b92c4f7286": "2026-12-18T09:08:13.286786+03:00",
-   "28dff3d807dc87dc2f61": "2026-12-18T09:08:13.286786+03:00",
-   "a19b89af3d681a8400c9": "2026-12-18T09:08:13.286786+03:00",
    "c5af21763872ca430b86": "2026-12-18T09:10:54.173509+03:00",
    "edea4e1153672fbfa0a1": "2026-12-18T09:10:54.173509+03:00",
    "f66d4bd1051971ca04dd": "2026-12-18T09:19:45.364927+03:00",
@@ -134173,7 +134176,13 @@
    "2b1c735d38b07ec96619": "2026-12-18T09:26:12.791564+03:00",
    "cd0ea31d7c63fff4555d": "2026-12-18T09:26:12.791564+03:00",
    "214e239339ac3af15a33": "2026-12-18T09:26:12.791564+03:00",
-   "3f89bf5289c8d45ea4f2": "2026-12-18T09:26:12.791564+03:00"
+   "3f89bf5289c8d45ea4f2": "2026-12-18T09:26:12.791564+03:00",
+   "3c5d48699436c9c23623": "2026-12-18T09:29:22.123729+03:00",
+   "fce05001052906748200": "2026-12-18T09:29:22.123729+03:00",
+   "e27a7229f54f141dd75a": "2026-12-18T09:29:22.123729+03:00",
+   "3ac246c70f28116602b1": "2026-12-18T09:29:22.123729+03:00",
+   "4bbacddb79e8124e89e5": "2026-12-18T09:29:22.123729+03:00",
+   "e936079021bbe7f71650": "2026-12-18T09:19:22.123729+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
