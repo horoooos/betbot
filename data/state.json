@@ -534,7 +534,7 @@
   "https://www.sport-express.ru/football/rfpl/news/tureckiy-insayder-eren-ocenil-perspektivy-tyukavina-v-chempionate-turcii-2487581/",
   "https://www.sport-express.ru/football/rfpl/news/uefa-vklyuchil-shest-novyh-rossiyskih-arbitrov-v-spisok-sudey-na-vtoruyu-chast-sezona-2026-27-2487599/"
  ],
- "news_i": 3,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1751,7 +1751,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-18T12:32:56.110986+03:00",
+ "news_next": "2026-12-18T12:34:56.687725+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3943,12 +3943,12 @@
   },
   "error": null,
   "tips": 53861,
-  "snapshots": 1193,
+  "snapshots": 1194,
   "unmapped_markets": 78068,
   "quote_matches": 749
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-18T12:30:56.110986+03:00",
+  "last_poll": "2026-12-18T12:32:56.687725+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -133900,41 +133900,37 @@
   "usage_day": "2026-12-18",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 65,
-    "tokens": 49469,
-    "rate_limited": 27
+    "requests": 67,
+    "tokens": 51272,
+    "rate_limited": 28
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 59,
-    "tokens": 56681,
-    "rate_limited": 20
+    "requests": 61,
+    "tokens": 57831,
+    "rate_limited": 21
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 73,
+    "requests": 76,
     "tokens": 0,
-    "rate_limited": 73
+    "rate_limited": 76
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 75,
-    "tokens": 46019,
+    "requests": 79,
+    "tokens": 59482,
     "rate_limited": 61
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 93,
-    "tokens": 174525,
+    "requests": 94,
+    "tokens": 176313,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 429
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 429
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 200,
+    "tokens": 2447
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -133945,23 +133941,27 @@
     "provider": "OPENROUTER_KEY",
     "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 200,
-    "tokens": 2810
+    "tokens": 2950
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 200,
+    "tokens": 4208
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1788
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/kanchelskis-zenit-stanet-chempionom-v-etom-sezone-ostalnym-budet-trudno-borotsya-s-komandoy-semaka-2487338/",
-    "at": "2026-12-17T18:53:13.383393+00:00",
-    "status": "no_valid_draft",
-    "title": "Канчельскис: «Зенит» станет чемпионом в этом сезоне, остальным будет трудно бороться с командой Семака»"
-   },
-   {
-    "id": "slukh-betboom-team-mozhet-provesti-zameny-v-sostave-po-cs2",
-    "at": "2026-12-17T18:55:21.655659+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Слух: BETBOOM TEAM может провести замены в составе по CS2",
-    "error": "AttributeError"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/derevyanko-tyukavin-uedet-i-poprobuet-svoi-sily-v-evrope-emu-po-silam-igrat-v-topovom-chempionate-2487402/",
     "at": "2026-12-17T19:03:01.582324+00:00",
@@ -134523,20 +134523,27 @@
     "at": "2026-12-18T09:23:24.172068+00:00",
     "status": "no_valid_draft",
     "title": "Гол полузащитника «Динамо» Бителло признан лучшим в РПЛ по итогам ноября и декабря"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/gol-poluzaschitnika-dinamo-bitello-priznan-luchshim-v-rpl-po-itogam-noyabrya-i-dekabrya-2487627/",
+    "at": "2026-12-18T09:34:22.642797+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Гол полузащитника «Динамо» Бителло признан лучшим в РПЛ по итогам ноября и декабря",
+    "error": "AttributeError"
+   },
+   {
+    "id": "v-dota-2-obnaruzhili-bag-kotoryi-krashit-server-iz-za-kosmeticheskikh-predmetov",
+    "at": "2026-12-18T09:37:45.454265+00:00",
+    "status": "embeddings_unavailable",
+    "title": "В Dota 2 обнаружили баг, который крашит сервер из-за косметических предметов",
+    "error": "AttributeError"
    }
   ],
   "deferred": {
-   "54a36314bf4a80b6e851": "2026-12-18T12:32:33.289775+03:00",
-   "b87935e744628c0c6191": "2026-12-18T12:32:33.289775+03:00",
-   "31cda2f93f2085a459fe": "2026-12-18T12:32:33.289775+03:00",
-   "b019ab0f29d300267789": "2026-12-18T12:32:33.289775+03:00",
-   "f49b299d932befbffb22": "2026-12-18T12:32:33.289775+03:00",
-   "96bb06da814b26e08fa4": "2026-12-18T12:32:33.289775+03:00",
    "4537a42dc4c4d9698333": "2026-12-18T12:41:50.296308+03:00",
    "bd1a5c7eb0d97fb2fe45": "2026-12-18T12:41:50.296308+03:00",
    "9913642333851c6e493f": "2026-12-18T12:41:50.296308+03:00",
    "0336c705c923f4e1e291": "2026-12-18T12:41:50.296308+03:00",
-   "9508d05eb33196acd65f": "2026-12-18T12:31:50.296308+03:00",
    "181da2dd4e1da17af883": "2026-12-18T12:41:50.296308+03:00",
    "d12f32fe4a227d91773b": "2026-12-18T12:44:17.807910+03:00",
    "d4728b0794c1af9603fa": "2026-12-18T12:44:17.807910+03:00",
@@ -134546,7 +134553,13 @@
    "f113bcbd7ecfb4ba85ba": "2026-12-18T12:50:56.110986+03:00",
    "214e239339ac3af15a33": "2026-12-18T12:50:56.110986+03:00",
    "c5af21763872ca430b86": "2026-12-18T12:50:56.110986+03:00",
-   "e27a7229f54f141dd75a": "2026-12-18T12:50:56.110986+03:00"
+   "e27a7229f54f141dd75a": "2026-12-18T12:50:56.110986+03:00",
+   "c9070de28ee1d915c163": "2026-12-18T12:52:56.687725+03:00",
+   "9508d05eb33196acd65f": "2026-12-18T12:42:56.687725+03:00",
+   "54a36314bf4a80b6e851": "2026-12-18T12:42:56.687725+03:00",
+   "a6fb18c9ef69d9d95dbb": "2026-12-18T12:52:56.687725+03:00",
+   "e57695ef2f1a0e8c1d15": "2026-12-18T12:52:56.687725+03:00",
+   "9c2e9e7b825262289f13": "2026-12-18T12:52:56.687725+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
