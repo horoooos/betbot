@@ -1748,7 +1748,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-19T11:53:26.384117+03:00",
+ "news_next": "2026-12-19T11:59:26.525663+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3924,9 +3924,9 @@
    }
   },
   "source": {
-   "last_success": "2026-12-19T08:31:56.119132+00:00",
-   "parsed": 350,
-   "added": 37,
+   "last_success": "2026-12-19T08:53:26.525663+00:00",
+   "parsed": 341,
+   "added": 53,
    "discovered_matches": 61,
    "pages": 17,
    "errors": [],
@@ -3940,13 +3940,13 @@
    }
   },
   "error": null,
-  "tips": 55377,
+  "tips": 55416,
   "snapshots": 1229,
-  "unmapped_markets": 80164,
-  "quote_matches": 770
+  "unmapped_markets": 80178,
+  "quote_matches": 771
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-19T11:51:26.384117+03:00",
+  "last_poll": "2026-12-19T11:53:26.525663+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -136213,23 +136213,23 @@
   "usage_day": "2026-12-19",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 65,
-    "tokens": 51045,
-    "rate_limited": 30
+    "requests": 67,
+    "tokens": 52649,
+    "rate_limited": 31
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 59,
-    "tokens": 58779,
-    "rate_limited": 21
+    "requests": 61,
+    "tokens": 59864,
+    "rate_limited": 22
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 71,
+    "requests": 72,
     "tokens": 0,
-    "rate_limited": 71
+    "rate_limited": 72
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 79,
-    "tokens": 69709,
+    "requests": 80,
+    "tokens": 73897,
     "rate_limited": 58
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
@@ -136240,16 +136240,26 @@
   },
   "last_ai_events": [
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 2184
+    "tokens": 1604
    },
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 2109
+    "tokens": 1085
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -136260,39 +136270,10 @@
     "provider": "OPENROUTER_KEY",
     "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 200,
-    "tokens": 4195
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1881
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 200,
-    "tokens": 3322
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 200,
-    "tokens": 3189
+    "tokens": 4188
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/dmitriy-kuznecov-o-vozmozhnom-perehode-golovina-v-spartak-seychas-nevazhno-kakaya-krov-v-tebe-techet-2487819/",
-    "at": "2026-12-18T19:27:02.956399+00:00",
-    "status": "copyeditor_unavailable",
-    "title": "Дмитрий Кузнецов о возможном переходе Головина в «Спартак»: «Сейчас неважно, какая кровь в тебе течет?»"
-   },
    {
     "id": "jerry-cs2-smotryat-milliony-a-professionalizma-tam-kak-besplatnykh-skinov-v",
     "at": "2026-12-18T19:29:33.362078+00:00",
@@ -136852,20 +136833,28 @@
     "title": "Крикунов — о МЧМ-2027: «У нас сейчас сильная молодежь, сборная России была бы одним из претендентов на победу»",
     "review_reason": "В абзаце 0 утверждение «стал бы главным фаворитом» не соответствует источнику: Крикунов сказал «одним из главных претендентов» (S1.3). В абзаце 3 вторая часть о подготовке во внутренних соревнованиях и товарищеских матчах не подтверждена никакими фрагментами доказательств.",
     "scores": null
+   },
+   {
+    "id": "thorin-otsenil-potentsialnyi-perekhod-twistzz-na-mesto-aleksib-v-navi",
+    "at": "2026-12-19T08:55:40.608662+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Thorin оценил потенциальный переход Twistzz на место Aleksib в NAVI",
+    "error": "AttributeError"
    }
   ],
   "deferred": {
    "7b6c12126409d9e3bf7b": "2026-12-19T12:01:41.402422+03:00",
    "88777b99914c4fe7eaef": "2026-12-19T12:01:41.402422+03:00",
    "e5357d05bfcf59f44484": "2026-12-19T12:01:41.402422+03:00",
-   "273e8d9d40caef3f9d33": "2026-12-19T11:51:41.402422+03:00",
    "3c517b0752b4b8486767": "2026-12-19T12:01:41.402422+03:00",
    "8056781bd5b0e73917ad": "2026-12-19T12:11:26.384117+03:00",
    "03cb0ee87c67e285d4c3": "2026-12-19T12:11:26.384117+03:00",
    "647efe6c534765031b89": "2026-12-19T12:11:26.384117+03:00",
    "ba69aaf4c2d243c63872": "2026-12-19T12:11:26.384117+03:00",
    "04fecc276320ad850be0": "2026-12-19T12:11:26.384117+03:00",
-   "edecdbe363265e677866": "2026-12-19T12:11:26.384117+03:00"
+   "edecdbe363265e677866": "2026-12-19T12:11:26.384117+03:00",
+   "273e8d9d40caef3f9d33": "2026-12-19T12:03:26.525663+03:00",
+   "84069ad1b3df3a7edefc": "2026-12-19T12:13:26.525663+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
