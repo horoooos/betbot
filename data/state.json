@@ -1751,7 +1751,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-19T15:03:52.536617+03:00",
+ "news_next": "2026-12-19T15:09:52.844784+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3950,7 +3950,7 @@
   "quote_matches": 775
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-19T15:01:52.806043+03:00",
+  "last_poll": "2026-12-19T15:03:52.844784+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -136776,47 +136776,53 @@
   "usage_day": "2026-12-19",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 87,
-    "tokens": 66014,
-    "rate_limited": 41
+    "requests": 89,
+    "tokens": 67697,
+    "rate_limited": 42
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 78,
+    "requests": 79,
     "tokens": 73832,
-    "rate_limited": 31
+    "rate_limited": 32
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 101,
+    "requests": 105,
     "tokens": 0,
-    "rate_limited": 101
+    "rate_limited": 105
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 111,
+    "requests": 115,
     "tokens": 109707,
-    "rate_limited": 79
+    "rate_limited": 83
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 140,
-    "tokens": 243298,
+    "requests": 148,
+    "tokens": 256607,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
     "status": 429
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1682
+    "tokens": 1946
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 429
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1060
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -136832,30 +136838,38 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 991
+    "tokens": 1948
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1863
+    "tokens": 2147
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1139
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1965
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/dmitriy-kuznecov-o-vozmozhnom-perehode-golovina-v-spartak-seychas-nevazhno-kakaya-krov-v-tebe-techet-2487819/",
-    "at": "2026-12-18T20:35:50.295929+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Дмитрий Кузнецов о возможном переходе Головина в «Спартак»: «Сейчас неважно, какая кровь в тебе течет?»",
-    "error": "AttributeError"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/rinat-bilyaletdinov-o-vozmozhnom-naznachenii-berdyeva-v-lokomotiv-komande-nuzhen-chelovek-s-opytom-2487817/",
-    "at": "2026-12-18T20:38:23.658474+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Ринат Билялетдинов о возможном назначении Бердыева в «Локомотив»: «Команде нужен человек с опытом»",
-    "error": "AttributeError"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/globo-dinamo-gotovo-zaplatit-okolo-25-millionov-evro-za-brazilca-danilo-sam-igrok-ne-hochet-v-rossiyu-2487838/",
     "at": "2026-12-18T20:43:05.627231+00:00",
@@ -137406,19 +137420,28 @@
     "status": "embeddings_unavailable",
     "title": "«Лень и социализация». Inmate назвал главные проблемы молодых игроков Dota 2",
     "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/kluby-iz-francii-oae-i-saudovskoy-aravii-interesuyutsya-zaschitnikom-spartaka-dzhiku-2487992/",
+    "at": "2026-12-19T12:05:55.648111+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Клубы из Франции, ОАЭ и Саудовской Аравии интересуются защитником «Спартака» Джику",
+    "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/smorodskaya-nazvala-semaka-luchshim-rossiyskim-trenerom-odin-iz-nemnogih-kto-mozhet-nauchit-futbolista-igrat-2487989/",
+    "at": "2026-12-19T12:10:29.049729+00:00",
+    "status": "quality_threshold",
+    "title": "Смородская назвала Семака лучшим российским тренером: «Один из немногих, кто может научить футболиста играть»",
+    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
    }
   ],
   "deferred": {
-   "0e0d308740b50a99dbf5": "2026-12-19T14:58:43.767072+03:00",
-   "788ab8272b913aaba238": "2026-12-19T14:58:43.767072+03:00",
-   "2a233a3bd82f3d54570d": "2026-12-19T14:58:43.767072+03:00",
-   "66e04b8ad9f4abf9bde5": "2026-12-19T14:58:43.767072+03:00",
-   "fb2102d9a06b879b4883": "2026-12-19T14:58:43.767072+03:00",
    "d40352661d1eb2b43ea0": "2026-12-19T15:08:05.691751+03:00",
    "56bead68f93d3d3f4a95": "2026-12-19T15:08:05.691751+03:00",
    "313c88bde455e7dabc00": "2026-12-19T15:08:05.691751+03:00",
    "02759079e0103b10f56e": "2026-12-19T15:08:05.691751+03:00",
-   "b38ed55dbe5dea3db19d": "2026-12-19T14:58:05.691751+03:00",
    "647efe6c534765031b89": "2026-12-19T15:08:05.691751+03:00",
    "bbe2d6017d904fc2303c": "2026-12-19T15:11:09.770937+03:00",
    "1651aba1f4678039e393": "2026-12-19T15:11:09.770937+03:00",
@@ -137432,7 +137455,13 @@
    "03cb0ee87c67e285d4c3": "2026-12-19T15:15:36.681003+03:00",
    "03a7b01a5dcee6680f0e": "2026-12-19T15:15:36.681003+03:00",
    "bf6983047e02722fec5b": "2026-12-19T15:15:36.681003+03:00",
-   "ba69aaf4c2d243c63872": "2026-12-19T15:17:52.536617+03:00"
+   "ba69aaf4c2d243c63872": "2026-12-19T15:17:52.536617+03:00",
+   "0e0d308740b50a99dbf5": "2026-12-19T15:23:52.844784+03:00",
+   "66e04b8ad9f4abf9bde5": "2026-12-19T15:23:52.844784+03:00",
+   "788ab8272b913aaba238": "2026-12-19T15:23:52.844784+03:00",
+   "2a233a3bd82f3d54570d": "2026-12-19T15:13:52.844784+03:00",
+   "b38ed55dbe5dea3db19d": "2026-12-19T15:23:52.844784+03:00",
+   "fb2102d9a06b879b4883": "2026-12-19T15:23:52.844784+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
