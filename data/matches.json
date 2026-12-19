@@ -16570,15 +16570,874 @@
   "sport": "football",
   "div": "SP1",
   "reason": "edge_below_minimum",
-  "retry_at": 1797683764.094179
+  "retry_at": 1797684454.076259
  },
  "401883082": {
-  "status": "waiting_data",
-  "kickoff": "2026-12-19T16:00:00+03:00",
-  "sport": "football",
+  "id": "401883082",
   "div": "SP2",
-  "reason": "edge_below_minimum",
-  "retry_at": 1797683764.094179
+  "slug": "esp.2",
+  "kickoff": "2026-12-19T16:00:00+03:00",
+  "state": "pre",
+  "completed": false,
+  "status": "reviewed",
+  "detail": "Scheduled",
+  "home": {
+   "id": "11487",
+   "name": "CD Sabadell",
+   "short": "CD Sabadell",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11487.png",
+   "color": "000000",
+   "alt": "C60000",
+   "form": "DDLDD",
+   "score": "0",
+   "ru": "CD Sabadell"
+  },
+  "away": {
+   "id": "98",
+   "name": "Las Palmas",
+   "short": "Las Palmas",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/98.png",
+   "color": "ffff00",
+   "alt": "3366CC",
+   "form": "DLLWW",
+   "score": "0",
+   "ru": "Лас-Пальмас"
+  },
+  "odds": {
+   "H": 1.87,
+   "D": 3.45,
+   "A": 4.3,
+   "line": 2.5,
+   "over": 2.05,
+   "under": 1.741,
+   "spread_h": [
+    -0.5,
+    1.8
+   ],
+   "spread_a": [
+    0.5,
+    1.909
+   ]
+  },
+  "venue": "Estadi Municipal de la Nova Creu Alta",
+  "clock": "0'",
+  "goals": [],
+  "open": {
+   "X2": 0.494
+  },
+  "top": false,
+  "lam": [
+   1.5258645474907844,
+   1.000034720476611
+  ],
+  "probs": {
+   "H": 0.4848605620463381,
+   "D": 0.27682306235936277,
+   "A": 0.23831637559429908,
+   "1X": 0.7616836244057005,
+   "12": 0.7231769376406367,
+   "X2": 0.5151394379536615,
+   "BTTS_Y": 0.5044508085669867,
+   "BTTS_N": 0.4955491914330129,
+   "O15": 0.7277402087905827,
+   "U15": 0.27225979120941673,
+   "O25": 0.46281268388514757,
+   "U25": 0.5371873161148525,
+   "O35": 0.2479737425214789,
+   "U35": 0.752026257478521,
+   "H_O05": 0.7825668641327503,
+   "H_O15": 0.4507933506631688,
+   "A_O05": 0.6321333278588177,
+   "A_O15": 0.26425388321145044,
+   "H-1.5": 0.2525234991720198,
+   "A+1.5": 0.7474765008279796,
+   "A-1.5": 0.08941009426866663,
+   "H+1.5": 0.9105899057313329,
+   "H-2.5": 0.10203323411588276,
+   "A-2.5": 0.024769312637153075,
+   "H+2.5": 0.9752306873628465,
+   "A+2.5": 0.8979667658841168,
+   "O45": 0.11230836134113394,
+   "U45": 0.887691638658866,
+   "H_O25": 0.19767262966332277,
+   "A_O25": 0.08030777441293967,
+   "H&O15": 0.372576356212407,
+   "A&O15": 0.1680914067942315,
+   "H&BTTS": 0.20674450648057432,
+   "A&BTTS": 0.11063385630246804,
+   "1X&U35": 0.5674444066246415,
+   "X2&U35": 0.40614933578390516,
+   "BTTS&O25": 0.3726339402123796,
+   "HT_H": 0.35432629896472784,
+   "HT_D": 0.4438379270635435,
+   "HT_A": 0.20183577397172853,
+   "HT_O05": 0.6711769117807764,
+   "HT_U05": 0.3288230882192232,
+   "HT_O15": 0.32229973313512783,
+   "HT_U15": 0.6777002668648722
+  },
+  "scores": [
+   [
+    "1:1",
+    0.1318168683546076
+   ],
+   [
+    "1:0",
+    0.1122842058339311
+   ],
+   [
+    "2:1",
+    0.09311791027016462
+   ]
+  ],
+  "main": {
+   "key": "X2",
+   "label": "X2",
+   "p": 0.5151,
+   "odds": 1.85,
+   "est": false,
+   "stake": 0.5,
+   "strategy": "external_trial",
+   "selection_mode": "external_fallback",
+   "trial_expires_at": null,
+   "probability_origin": "baseline_model",
+   "model_edge": -0.04699,
+   "source_count": 4,
+   "source_refs": [
+    {
+     "author": "/predictors/artur-gatsenbiler-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/19-12-2026-sabadell-las-palmas",
+     "published_at": "2026-12-18T20:55:00+00:00",
+     "observed_at": "2026-12-19T04:41:30.163394+00:00",
+     "odds": 1.85,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/vladislav-122",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/19-12-2026-sabadell-las-palmas",
+     "published_at": "2026-12-19T01:57:00+00:00",
+     "observed_at": "2026-12-19T04:41:30.163394+00:00",
+     "odds": 1.92,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/arsen-pichakchyan",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/19-12-2026-sabadell-las-palmas",
+     "published_at": "2026-12-19T09:05:00+00:00",
+     "observed_at": "2026-12-19T12:34:37.807229+00:00",
+     "odds": 1.92,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/ares-avetisyan",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/19-12-2026-sabadell-las-palmas",
+     "published_at": "2026-12-19T12:16:00+00:00",
+     "observed_at": "2026-12-19T12:34:37.807229+00:00",
+     "odds": 1.92,
+     "price_kind": "author_recorded"
+    }
+   ]
+  },
+  "bold": {},
+  "value": null,
+  "odds_src": "среднее по букмекерам",
+  "model_w": 0.0,
+  "learned_n": 1924,
+  "stavka_signal": {
+   "status": "insufficient_opinions",
+   "weight": 0.0
+  },
+  "research": {
+   "articles": [],
+   "dossier": {
+    "observed_at": "2026-12-19T12:28:24.633314+00:00",
+    "kickoff": "2026-12-19T13:00:00+00:00",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/summary?event=401883082",
+    "status": "available",
+    "facts": {
+     "table": {
+      "4438": {
+       "rank": "1",
+       "gp": "18",
+       "w": "13",
+       "d": "4",
+       "l": "1",
+       "gd": "+28",
+       "pts": "43",
+       "of": 22,
+       "raw": {
+        "GP": "18",
+        "L": "1",
+        "GD": "+28",
+        "P": "43",
+        "D": "4",
+        "W": "13",
+        "R": "1",
+        "Total": "13-4-1"
+       },
+       "group": "Spanish LALIGA 2 Standings"
+      },
+      "6832": {
+       "rank": "2",
+       "gp": "18",
+       "w": "12",
+       "d": "3",
+       "l": "3",
+       "gd": "+15",
+       "pts": "39",
+       "of": 22,
+       "raw": {
+        "GP": "18",
+        "L": "3",
+        "GD": "+15",
+        "P": "39",
+        "D": "3",
+        "W": "12",
+        "R": "2",
+        "Total": "12-3-3"
+       },
+       "group": "Spanish LALIGA 2 Standings"
+      },
+      "3747": {
+       "rank": "3",
+       "gp": "18",
+       "w": "9",
+       "d": "5",
+       "l": "4",
+       "gd": "+7",
+       "pts": "32",
+       "of": 22,
+       "raw": {
+        "GP": "18",
+        "L": "4",
+        "GD": "+7",
+        "P": "32",
+        "D": "5",
+        "W": "9",
+        "R": "3",
+        "Total": "9-5-4"
+       },
+       "group": "Spanish LALIGA 2 Standings"
+      },
+      "9812": {
+       "rank": "4",
+       "gp": "18",
+       "w": "9",
+       "d": "4",
+       "l": "5",
+       "gd": "+13",
+       "pts": "31",
+       "of": 22,
+       "raw": {
+        "GP": "18",
+        "L": "5",
+        "GD": "+13",
+        "P": "31",
+        "D": "4",
+        "W": "9",
+        "R": "4",
+        "Total": "9-4-5"
+       },
+       "group": "Spanish LALIGA 2 Standings"
+      },
+      "84": {
+       "rank": "5",
+       "gp": "18",
+       "w": "8",
+       "d": "7",
+       "l": "3",
+       "gd": "+9",
+       "pts": "31",
+       "of": 22,
+       "raw": {
+        "GP": "18",
+        "L": "3",
+        "GD": "+9",
+        "P": "31",
+        "D": "7",
+        "W": "8",
+        "R": "5",
+        "Total": "8-7-3"
+       },
+       "group": "Spanish LALIGA 2 Standings"
+      },
+      "12597": {
+       "rank": "6",
+       "gp": "18",
+       "w": "9",
+       "d": "3",
+       "l": "6",
+       "gd": "+1",
+       "pts": "30",
+       "of": 22,
+       "raw": {
+        "GP": "18",
+        "L": "6",
+        "GD": "+1",
+        "P": "30",
+        "D": "3",
+        "W": "9",
+        "R": "6",
+        "Total": "9-3-6"
+       },
+       "group": "Spanish LALIGA 2 Standings"
+      },
+      "3752": {
+       "rank": "7",
+       "gp": "18",
+       "w": "8",
+       "d": "5",
+       "l": "5",
+       "gd": "+7",
+       "pts": "29",
+       "of": 22,
+       "raw": {
+        "GP": "18",
+        "L": "5",
+        "GD": "+7",
+        "P": "29",
+        "D": "5",
+        "W": "8",
+        "R": "7",
+        "Total": "8-5-5"
+       },
+       "group": "Spanish LALIGA 2 Standings"
+      },
+      "8447": {
+       "rank": "8",
+       "gp": "18",
+       "w": "9",
+       "d": "2",
+       "l": "7",
+       "gd": "+5",
+       "pts": "29",
+       "of": 22,
+       "raw": {
+        "GP": "18",
+        "L": "7",
+        "GD": "+5",
+        "P": "29",
+        "D": "2",
+        "W": "9",
+        "R": "8",
+        "Total": "9-2-7"
+       },
+       "group": "Spanish LALIGA 2 Standings"
+      },
+      "98": {
+       "rank": "9",
+       "gp": "18",
+       "w": "8",
+       "d": "3",
+       "l": "7",
+       "gd": "-1",
+       "pts": "27",
+       "of": 22,
+       "raw": {
+        "GP": "18",
+        "L": "7",
+        "GD": "-1",
+        "P": "27",
+        "D": "3",
+        "W": "8",
+        "R": "9",
+        "Total": "8-3-7"
+       },
+       "group": "Spanish LALIGA 2 Standings"
+      },
+      "95": {
+       "rank": "10",
+       "gp": "18",
+       "w": "7",
+       "d": "4",
+       "l": "7",
+       "gd": "+2",
+       "pts": "25",
+       "of": 22,
+       "raw": {
+        "GP": "18",
+        "L": "7",
+        "GD": "+2",
+        "P": "25",
+        "D": "4",
+        "W": "7",
+        "R": "10",
+        "Total": "7-4-7"
+       },
+       "group": "Spanish LALIGA 2 Standings"
+      },
+      "92": {
+       "rank": "11",
+       "gp": "18",
+       "w": "7",
+       "d": "4",
+       "l": "7",
+       "gd": "-1",
+       "pts": "25",
+       "of": 22,
+       "raw": {
+        "GP": "18",
+        "L": "7",
+        "GD": "-1",
+        "P": "25",
+        "D": "4",
+        "W": "7",
+        "R": "11",
+        "Total": "7-4-7"
+       },
+       "group": "Spanish LALIGA 2 Standings"
+      },
+      "3788": {
+       "rank": "12",
+       "gp": "18",
+       "w": "7",
+       "d": "4",
+       "l": "7",
+       "gd": "-4",
+       "pts": "25",
+       "of": 22,
+       "raw": {
+        "GP": "18",
+        "L": "7",
+        "GD": "-4",
+        "P": "25",
+        "D": "4",
+        "W": "7",
+        "R": "12",
+        "Total": "7-4-7"
+       },
+       "group": "Spanish LALIGA 2 Standings"
+      },
+      "245": {
+       "rank": "13",
+       "gp": "18",
+       "w": "5",
+       "d": "8",
+       "l": "5",
+       "gd": "-3",
+       "pts": "23",
+       "of": 22,
+       "raw": {
+        "GP": "18",
+        "L": "5",
+        "GD": "-3",
+        "P": "23",
+        "D": "8",
+        "W": "5",
+        "R": "13",
+        "Total": "5-8-5"
+       },
+       "group": "Spanish LALIGA 2 Standings"
+      },
+      "11487": {
+       "rank": "14",
+       "gp": "18",
+       "w": "4",
+       "d": "10",
+       "l": "4",
+       "gd": "-1",
+       "pts": "22",
+       "of": 22,
+       "raw": {
+        "GP": "18",
+        "L": "4",
+        "GD": "-1",
+        "P": "22",
+        "D": "10",
+        "W": "4",
+        "R": "14",
+        "Total": "4-10-4"
+       },
+       "group": "Spanish LALIGA 2 Standings"
+      },
+      "7320": {
+       "rank": "15",
+       "gp": "18",
+       "w": "6",
+       "d": "3",
+       "l": "9",
+       "gd": "-6",
+       "pts": "21",
+       "of": 22,
+       "raw": {
+        "GP": "18",
+        "L": "9",
+        "GD": "-6",
+        "P": "21",
+        "D": "3",
+        "W": "6",
+        "R": "15",
+        "Total": "6-3-9"
+       },
+       "group": "Spanish LALIGA 2 Standings"
+      },
+      "20179": {
+       "rank": "16",
+       "gp": "18",
+       "w": "6",
+       "d": "2",
+       "l": "10",
+       "gd": "-8",
+       "pts": "20",
+       "of": 22,
+       "raw": {
+        "GP": "18",
+        "L": "10",
+        "GD": "-8",
+        "P": "20",
+        "D": "2",
+        "W": "6",
+        "R": "16",
+        "Total": "6-2-10"
+       },
+       "group": "Spanish LALIGA 2 Standings"
+      },
+      "17534": {
+       "rank": "17",
+       "gp": "18",
+       "w": "5",
+       "d": "5",
+       "l": "8",
+       "gd": "-10",
+       "pts": "20",
+       "of": 22,
+       "raw": {
+        "GP": "18",
+        "L": "8",
+        "GD": "-10",
+        "P": "20",
+        "D": "5",
+        "W": "5",
+        "R": "17",
+        "Total": "5-5-8"
+       },
+       "group": "Spanish LALIGA 2 Standings"
+      },
+      "2737": {
+       "rank": "18",
+       "gp": "18",
+       "w": "5",
+       "d": "3",
+       "l": "10",
+       "gd": "-7",
+       "pts": "18",
+       "of": 22,
+       "raw": {
+        "GP": "18",
+        "L": "10",
+        "GD": "-7",
+        "P": "18",
+        "D": "3",
+        "W": "5",
+        "R": "18",
+        "Total": "5-3-10"
+       },
+       "group": "Spanish LALIGA 2 Standings"
+      },
+      "131858": {
+       "rank": "19",
+       "gp": "18",
+       "w": "3",
+       "d": "7",
+       "l": "8",
+       "gd": "-8",
+       "pts": "16",
+       "of": 22,
+       "raw": {
+        "GP": "18",
+        "L": "8",
+        "GD": "-8",
+        "P": "16",
+        "D": "7",
+        "W": "3",
+        "R": "19",
+        "Total": "3-7-8"
+       },
+       "group": "Spanish LALIGA 2 Standings"
+      },
+      "20983": {
+       "rank": "20",
+       "gp": "18",
+       "w": "4",
+       "d": "4",
+       "l": "10",
+       "gd": "-11",
+       "pts": "16",
+       "of": 22,
+       "raw": {
+        "GP": "18",
+        "L": "10",
+        "GD": "-11",
+        "P": "16",
+        "D": "4",
+        "W": "4",
+        "R": "20",
+        "Total": "4-4-10"
+       },
+       "group": "Spanish LALIGA 2 Standings"
+      },
+      "3842": {
+       "rank": "21",
+       "gp": "18",
+       "w": "3",
+       "d": "6",
+       "l": "9",
+       "gd": "-2",
+       "pts": "15",
+       "of": 22,
+       "raw": {
+        "GP": "18",
+        "L": "9",
+        "GD": "-2",
+        "P": "15",
+        "D": "6",
+        "W": "3",
+        "R": "21",
+        "Total": "3-6-9"
+       },
+       "group": "Spanish LALIGA 2 Standings"
+      },
+      "5404": {
+       "rank": "22",
+       "gp": "18",
+       "w": "1",
+       "d": "4",
+       "l": "13",
+       "gd": "-25",
+       "pts": "7",
+       "of": 22,
+       "raw": {
+        "GP": "18",
+        "L": "13",
+        "GD": "-25",
+        "P": "7",
+        "D": "4",
+        "W": "1",
+        "R": "22",
+        "Total": "1-4-13"
+       },
+       "group": "Spanish LALIGA 2 Standings"
+      }
+     },
+     "last5": {
+      "11487": [
+       {
+        "res": "D",
+        "gf": 1,
+        "ga": 1,
+        "opp": "Granada",
+        "home": true,
+        "date": "2026-11-21"
+       },
+       {
+        "res": "D",
+        "gf": 0,
+        "ga": 0,
+        "opp": "Leganés",
+        "home": false,
+        "date": "2026-11-27"
+       },
+       {
+        "res": "L",
+        "gf": 0,
+        "ga": 3,
+        "opp": "Sporting Gijón",
+        "home": true,
+        "date": "2026-12-02"
+       },
+       {
+        "res": "D",
+        "gf": 0,
+        "ga": 0,
+        "opp": "Eibar",
+        "home": true,
+        "date": "2026-12-05"
+       },
+       {
+        "res": "D",
+        "gf": 2,
+        "ga": 2,
+        "opp": "Cádiz",
+        "home": false,
+        "date": "2026-12-12"
+       }
+      ],
+      "98": [
+       {
+        "res": "W",
+        "gf": 2,
+        "ga": 0,
+        "opp": "Sporting Gijón",
+        "home": false,
+        "date": "2026-11-22"
+       },
+       {
+        "res": "W",
+        "gf": 4,
+        "ga": 1,
+        "opp": "FC Andorra",
+        "home": true,
+        "date": "2026-11-28"
+       },
+       {
+        "res": "L",
+        "gf": 1,
+        "ga": 2,
+        "opp": "Albacete",
+        "home": false,
+        "date": "2026-12-01"
+       },
+       {
+        "res": "L",
+        "gf": 1,
+        "ga": 4,
+        "opp": "Córdoba",
+        "home": false,
+        "date": "2026-12-07"
+       },
+       {
+        "res": "D",
+        "gf": 1,
+        "ga": 1,
+        "opp": "RC Celta Fortuna",
+        "home": true,
+        "date": "2026-12-12"
+       }
+      ]
+     },
+     "h2h": [
+      {
+       "date": "2021-02-07",
+       "home_id": "98",
+       "hs": "0",
+       "as": "1"
+      },
+      {
+       "date": "2020-11-22",
+       "home_id": "11487",
+       "hs": "3",
+       "as": "1"
+      },
+      {
+       "date": "2015-05-02",
+       "home_id": "98",
+       "hs": "2",
+       "as": "0"
+      },
+      {
+       "date": "2014-12-10",
+       "home_id": "11487",
+       "hs": "2",
+       "as": "2"
+      },
+      {
+       "date": "2014-03-15",
+       "home_id": "98",
+       "hs": "5",
+       "as": "0"
+      }
+     ],
+     "lineups": {
+      "11487": {
+       "formation": "4-4-2",
+       "starters": [
+        "Diego Fuoli",
+        "Miquel Codina",
+        "José Luis Català Vázquez",
+        "Óscar Sanz",
+        "Edgar González",
+        "Quadri Liameed",
+        "Pere Pons",
+        "Urri",
+        "Ton Ripoll",
+        "Joel Priego",
+        "Alain Ribeiro"
+       ]
+      },
+      "98": {
+       "formation": "4-4-2",
+       "starters": [
+        "Adri Suárez",
+        "Álex Suárez",
+        "Juanma Herzog",
+        "Valentín Pezzolesi",
+        "Marvin",
+        "Iñaki González",
+        "Iván Jaime",
+        "Ale García",
+        "Kirian Rodríguez",
+        "Manu Fuster",
+        "Jefté"
+       ]
+      }
+     },
+     "leaders": {
+      "11487": [
+       [
+        "Goals",
+        "Ángel Baena",
+        "Matches: 15, Goals: 3"
+       ],
+       [
+        "Assists",
+        "Ton Ripoll",
+        "Matches: 18, Assists: 4"
+       ],
+       [
+        "Total Shots",
+        "Joel Priego",
+        "36"
+       ]
+      ],
+      "98": [
+       [
+        "Goals",
+        "Taisei Miyashiro",
+        "Matches: 16, Goals: 5"
+       ],
+       [
+        "Assists",
+        "Iván Jaime",
+        "Matches: 16, Assists: 5"
+       ],
+       [
+        "Total Shots",
+        "Iván Jaime",
+        "30"
+       ]
+      ]
+     },
+     "venue": "Estadi Municipal de la Nova Creu Alta",
+     "city": "Sabadell"
+    }
+   }
+  },
+  "extra": {
+   "corners": {
+    "home": 5.909663865546218,
+    "away": 3.1802521008403355,
+    "total": 9.089915966386553,
+    "lines": {
+     "8.5": 0.5561337916698788,
+     "9.5": 0.4244369266868865,
+     "10.5": 0.3047255831136906
+    }
+   },
+   "cards": {
+    "total": 4.947222222222223,
+    "lines": {
+     "3.5": 0.7274871286036724,
+     "4.5": 0.5501975853269975,
+     "5.5": 0.374779431673798
+    }
+   }
+  },
+  "msg_id": 12964,
+  "btn": 2
  },
  "401888218": {
   "status": "waiting_data",
@@ -16586,7 +17445,7 @@
   "sport": "football",
   "div": "T1",
   "reason": "edge_below_minimum",
-  "retry_at": 1797683764.094179
+  "retry_at": 1797684454.076259
  },
  "401901983": {
   "status": "waiting_data",
