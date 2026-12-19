@@ -1576,7 +1576,7 @@
  "value_day": "2026-12-19",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-19",
- "site_stamp": "1932|13036|2026-12-19 23|6|6d0288c12ac68bb1",
+ "site_stamp": "1932|13037|2026-12-19 23|6|6d0288c12ac68bb1",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1715,7 +1715,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-19T23:04:00.125163+03:00",
+ "news_next": "2026-12-19T23:10:00.906061+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -1756,7 +1756,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 13036,
+ "dz_last": 13037,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -2097,7 +2097,7 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 13036,
+ "vk_story_last": 13037,
  "vk_story_err": null,
  "push_weekly": "2026-51",
  "vk_story_at": 1797708257.938237,
@@ -3920,7 +3920,7 @@
   "quote_matches": 787
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-19T23:02:00.125163+03:00",
+  "last_poll": "2026-12-19T23:04:00.906061+03:00",
   "cursor": "849",
   "posts": [
    {
@@ -4907,7 +4907,7 @@
    "401878912": "in",
    "401882762": "pre",
    "401883086": "in",
-   "401875510": "pre",
+   "401875510": "in",
    "401885364": "pre",
    "187617": "post",
    "401891811": "pre",
@@ -12506,7 +12506,7 @@
   },
   "football|P1|401885364": {
    "reason": "edge_below_minimum",
-   "checked_at": "2026-12-19T19:54:31.435800+00:00",
+   "checked_at": "2026-12-19T20:04:24.329813+00:00",
    "kickoff": "2026-12-19T23:30:00+03:00",
    "sport": "football",
    "id": "401885364",
@@ -12521,7 +12521,7 @@
   },
   "hockey|NHL|401892963": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-19T19:54:33.698920+00:00",
+   "checked_at": "2026-12-19T20:04:26.624583+00:00",
    "kickoff": "2026-12-19T23:30:00+03:00",
    "sport": "hockey",
    "id": "401892963",
@@ -138065,71 +138065,116 @@
   "usage_day": "2026-12-19",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 157,
-    "tokens": 102388,
-    "rate_limited": 88
+    "requests": 161,
+    "tokens": 106864,
+    "rate_limited": 89
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 144,
-    "tokens": 100735,
-    "rate_limited": 75
+    "requests": 148,
+    "tokens": 105512,
+    "rate_limited": 76
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 266,
+    "requests": 271,
     "tokens": 0,
-    "rate_limited": 266
+    "rate_limited": 271
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 276,
+    "requests": 281,
     "tokens": 109707,
-    "rate_limited": 244
+    "rate_limited": 249
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 405,
-    "tokens": 699575,
+    "requests": 412,
+    "tokens": 711982,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1718
+    "tokens": 2115
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
     "status": 429
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1096
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2254
+    "tokens": 1391
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1885
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1987
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2046
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1019
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1964
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/cybersport/esports/news/dmitriy-inmate-filinov-nazval-dve-problemy-meshayuschie-igrokam-popast-na-tir-2-scenu-dota-2-2487990/",
-    "at": "2026-12-19T11:57:37.017733+00:00",
-    "status": "embeddings_unavailable",
-    "title": "«Лень и социализация». Inmate назвал главные проблемы молодых игроков Dota 2",
-    "error": "AttributeError"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/kluby-iz-francii-oae-i-saudovskoy-aravii-interesuyutsya-zaschitnikom-spartaka-dzhiku-2487992/",
-    "at": "2026-12-19T12:05:55.648111+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Клубы из Франции, ОАЭ и Саудовской Аравии интересуются защитником «Спартака» Джику",
-    "error": "AttributeError"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/smorodskaya-nazvala-semaka-luchshim-rossiyskim-trenerom-odin-iz-nemnogih-kto-mozhet-nauchit-futbolista-igrat-2487989/",
     "at": "2026-12-19T12:10:29.049729+00:00",
@@ -138691,6 +138736,22 @@
     "status": "published",
     "title": "Канчельскис советует Тюкавину перейти в «Галатасарай»: «Там Лига чемпионов — не думая нужно ехать»",
     "message_id": 13029
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/bulykin-o-vozmozhnom-perehode-golovina-v-spartak-sashe-ne-stoit-etogo-delat-uchityvaya-ego-armeyskoe-proshloe-2488060/",
+    "at": "2026-12-19T20:05:33.717474+00:00",
+    "status": "editor_rejected",
+    "title": "Булыкин о возможном переходе Головина в «Спартак»: «Саше не стоит этого делать, учитывая его армейское прошлое»",
+    "review_reason": "В первом абзаце утверждается, что Булыкин считает переход нежелательным «учитывая его футбольное прошлое», однако в предоставленных источниках (S1.8) говорится о «армейском прошлом» футболиста. Данное утверждение не подтверждено ни одним из указанных фрагментов.",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/kanchelskis-o-spartake-ih-maksimum-v-etom-sezone-borba-za-trete-mesto-2488044/",
+    "at": "2026-12-19T20:11:29.093240+00:00",
+    "status": "editor_rejected",
+    "title": "Канчельскис — о «Спартаке»: «Их максимум в этом сезоне — борьба за третье место»",
+    "review_reason": "Неверно выбраны подтверждающие числа для абзаца 2. Число 31 используется в абзацах 0 и 2, но абзац 2 требует подтверждения именно числа 31.",
+    "scores": null
    }
   ],
   "deferred": {
@@ -138717,7 +138778,10 @@
    "6164542b4addf94fe317": "2026-12-19T23:22:00.125163+03:00",
    "15219dafe04c61f78ecf": "2026-12-19T23:22:00.125163+03:00",
    "c0bc5ab550354ef6a788": "2026-12-19T23:22:00.125163+03:00",
-   "51101402615ab27b1964": "2026-12-19T23:22:00.125163+03:00"
+   "51101402615ab27b1964": "2026-12-19T23:22:00.125163+03:00",
+   "76d17ac8133233e0cf86": "2026-12-19T23:24:00.906061+03:00",
+   "544adbc09153471be7de": "2026-12-19T23:24:00.906061+03:00",
+   "224f6ad824e5e8291745": "2026-12-19T23:24:00.906061+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
