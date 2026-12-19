@@ -1610,7 +1610,7 @@
  "value_day": "2026-12-19",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-19",
- "site_stamp": "1927|12996|2026-12-19 19|6|2b229e275a28a85b",
+ "site_stamp": "1927|12998|2026-12-19 19|6|2b229e275a28a85b",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1753,7 +1753,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-19T19:19:03.406952+03:00",
+ "news_next": "2026-12-19T19:32:26.127432+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -1794,7 +1794,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 12996,
+ "dz_last": 12998,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -2135,7 +2135,7 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 12996,
+ "vk_story_last": 12998,
  "vk_story_err": null,
  "push_weekly": "2026-51",
  "vk_story_at": 1797382300.6189673,
@@ -3870,15 +3870,15 @@
   "model": {
    "weight": 0.0,
    "status": "baseline_better",
-   "settled_matches": 555,
+   "settled_matches": 556,
    "required_matches": 100,
-   "trained_at": "2026-12-19T16:05:29.406296+00:00",
+   "trained_at": "2026-12-19T16:26:26.127432+00:00",
    "candidate_weight": 0.0,
    "train_matches": 444,
-   "validation_matches": 111,
+   "validation_matches": 112,
    "validation_from": "2026-12-12T00:00:00+00:00",
-   "validation_logloss": 3.120308849796713,
-   "validation_baseline_logloss": 3.120308849796713
+   "validation_logloss": 3.1266233364193545,
+   "validation_baseline_logloss": 3.1266233364193545
   },
   "sport_models": {
    "hockey": {
@@ -3947,12 +3947,12 @@
   },
   "error": null,
   "tips": 55882,
-  "snapshots": 1245,
+  "snapshots": 1246,
   "unmapped_markets": 80646,
   "quote_matches": 780
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-19T19:17:03.406952+03:00",
+  "last_poll": "2026-12-19T19:26:26.127432+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -4876,9 +4876,9 @@
    "401899481": "post",
    "401899482": "post",
    "401884698": "in",
-   "401884696": "in",
-   "401884695": "in",
-   "401884692": "in",
+   "401884696": "post",
+   "401884695": "post",
+   "401884692": "post",
    "401878740": "in",
    "401879201": "in",
    "401879199": "in",
@@ -4921,7 +4921,7 @@
    "401875511": "in",
    "401888216": "in",
    "401901981": "pre",
-   "401899485": "pre",
+   "401899485": "in",
    "401875044": "pre",
    "401878913": "pre",
    "401879200": "pre",
@@ -137132,28 +137132,28 @@
   "usage_day": "2026-12-19",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 127,
-    "tokens": 87302,
-    "rate_limited": 68
+    "requests": 129,
+    "tokens": 88879,
+    "rate_limited": 69
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 117,
-    "tokens": 87196,
-    "rate_limited": 58
+    "requests": 119,
+    "tokens": 88158,
+    "rate_limited": 59
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 217,
+    "requests": 221,
     "tokens": 0,
-    "rate_limited": 217
+    "rate_limited": 221
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 227,
+    "requests": 231,
     "tokens": 109707,
-    "rate_limited": 195
+    "rate_limited": 199
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 328,
-    "tokens": 568397,
+    "requests": 335,
+    "tokens": 582086,
     "rate_limited": 0
    }
   },
@@ -137162,7 +137162,7 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2415
+    "tokens": 2206
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -137177,25 +137177,55 @@
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
-    "status": "unavailable",
-    "error": "ReadTimeout"
+    "status": 200,
+    "tokens": 1129
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2233
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2474
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1462
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2353
    }
   ],
   "checks": [
-   {
-    "id": "federatsiya-kibersporta-ukrainy-razreshila-igrat-v-odnikh-komandakh-s",
-    "at": "2026-12-19T07:33:50.307359+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Федерация киберспорта Украины разрешила играть в одних командах с россиянами — ранее за это банили s1mple, Yatoro и других",
-    "error": "AttributeError"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/guberniev-vozvraschenie-golovina-v-rpl-usilit-i-spartak-i-nashu-ligu-v-celom-2487914/",
-    "at": "2026-12-19T07:40:47.043298+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Губерниев: «Возвращение Головина в РПЛ усилит и «Спартак», и нашу лигу в целом»",
-    "error": "AttributeError"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-zenitu-predlozhili-napadayuschego-sbornoy-ekvadora-arroyo-2487902/",
     "at": "2026-12-19T07:47:36.624912+00:00",
@@ -137760,16 +137790,24 @@
     "at": "2026-12-19T16:26:04.654647+00:00",
     "status": "copyeditor_unavailable",
     "title": "Клубы из Франции, ОАЭ и Саудовской Аравии интересуются защитником «Спартака» Джику"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/kanchelskis-o-spartake-ih-maksimum-v-etom-sezone-borba-za-trete-mesto-2488044/",
+    "at": "2026-12-19T16:29:06.729683+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Канчельскис — о «Спартаке»: «Их максимум в этом сезоне — борьба за третье место»",
+    "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/koloskov-perehod-tyukavina-v-galatasaray-stanet-oshibkoy-2488017/",
+    "at": "2026-12-19T16:34:42.193858+00:00",
+    "status": "quality_threshold",
+    "title": "Колосков: «Переход Тюкавина в «Галатасарай» станет ошибкой»",
+    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
    }
   ],
   "deferred": {
-   "0e0d308740b50a99dbf5": "2026-12-19T19:25:29.406296+03:00",
-   "6417a0e44739ea25b3ab": "2026-12-19T19:25:29.406296+03:00",
-   "1651aba1f4678039e393": "2026-12-19T19:25:29.406296+03:00",
-   "56bead68f93d3d3f4a95": "2026-12-19T19:25:29.406296+03:00",
-   "66e04b8ad9f4abf9bde5": "2026-12-19T19:25:29.406296+03:00",
-   "788ab8272b913aaba238": "2026-12-19T19:25:29.406296+03:00",
-   "224f6ad824e5e8291745": "2026-12-19T19:18:10.898734+03:00",
    "c9cd29c7a2be516e4aa7": "2026-12-19T19:28:10.898734+03:00",
    "d86b06d7e8d5827088d0": "2026-12-19T19:28:10.898734+03:00",
    "386d93c92b7ec327e64e": "2026-12-19T19:28:10.898734+03:00",
@@ -137779,14 +137817,17 @@
    "bbe2d6017d904fc2303c": "2026-12-19T19:31:05.596236+03:00",
    "544adbc09153471be7de": "2026-12-19T19:31:05.596236+03:00",
    "20ee535067d8cd4cee82": "2026-12-19T19:31:05.596236+03:00",
-   "1958ea9a52cdc1186d9f": "2026-12-19T19:21:05.596236+03:00",
    "74d3f9002b3c0979f6ab": "2026-12-19T19:31:05.596236+03:00",
    "336afd07796f0576203f": "2026-12-19T19:27:03.406952+03:00",
    "b361f05e7ba895e61aa7": "2026-12-19T19:37:03.406952+03:00",
    "313c88bde455e7dabc00": "2026-12-19T19:37:03.406952+03:00",
    "2a233a3bd82f3d54570d": "2026-12-19T19:27:03.406952+03:00",
    "6c63be08a117196dc95c": "2026-12-19T19:37:03.406952+03:00",
-   "15219dafe04c61f78ecf": "2026-12-19T19:37:03.406952+03:00"
+   "15219dafe04c61f78ecf": "2026-12-19T19:37:03.406952+03:00",
+   "0e0d308740b50a99dbf5": "2026-12-19T19:46:26.127432+03:00",
+   "224f6ad824e5e8291745": "2026-12-19T19:36:26.127432+03:00",
+   "1958ea9a52cdc1186d9f": "2026-12-19T19:46:26.127432+03:00",
+   "e080d411baf805c74c10": "2026-12-19T19:46:26.127432+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
