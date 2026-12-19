@@ -538,7 +538,7 @@
   "https://www.sport-express.ru/hockey/khl/news/solovev-o-perestanovkah-v-shanhay-dregons-chto-to-nuzhno-bylo-menyat-i-poka-eto-rabotaet-2487572/",
   "vladragovsky-sdelal-kosplei-na-vzryvchatku-iz-cs2"
  ],
- "news_i": 5,
+ "news_i": 4,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1743,7 +1743,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-19T10:12:10.720028+03:00",
+ "news_next": "2026-12-19T10:20:10.537713+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3941,7 +3941,7 @@
   "quote_matches": 770
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-19T10:12:10.487742+03:00",
+  "last_poll": "2026-12-19T10:14:10.537713+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -136132,13 +136132,13 @@
   "usage_day": "2026-12-19",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 38,
+    "requests": 39,
     "tokens": 27760,
-    "rate_limited": 19
+    "rate_limited": 20
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 33,
-    "tokens": 28510,
+    "requests": 39,
+    "tokens": 37671,
     "rate_limited": 14
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -136160,61 +136160,24 @@
   "last_ai_events": [
    {
     "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1524
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 840
+    "tokens": 1685
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1610
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1611
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 429
+    "tokens": 963
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 881
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1575
+    "tokens": 1781
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/mostovoy-ob-interese-zenita-k-denisovu-zhal-chto-v-spartake-emu-ne-nahoditsya-mesta-2487781/",
-    "at": "2026-12-18T18:24:43.701802+00:00",
-    "status": "repeated_paragraphs",
-    "title": "Мостовой об интересе «Зенита» к Денисову: «Жаль, что в «Спартаке» ему не находится места»",
-    "review_reason": "Материал слишком сухой: нужны минимум 3 разных содержательных абзаца и 550 знаков. Используй детали и контекст исходников без выдумок и повторов.",
-    "scores": null
-   },
-   {
-    "id": "vilga-stala-trenerom-muzhskogo-akademicheskogo-sostava-team-nemesis-po-cs2",
-    "at": "2026-12-18T18:25:35.275633+00:00",
-    "status": "no_valid_draft",
-    "title": "Vilga стала тренером мужского академического состава Team Nemesis по CS2"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/mostovoy-vozvraschenie-v-rpl-potencialno-budet-samym-bezrassudnym-postupkom-golovina-2487783/",
     "at": "2026-12-18T18:36:09.566730+00:00",
@@ -136765,14 +136728,25 @@
     "title": "Пипер: «Сразу понимали, что выездной матч против «Баварии» — одно из самых сложных испытаний»",
     "review_reason": "Исправь замечания: complete_sentences. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/guberniev-vozvraschenie-golovina-v-rpl-usilit-i-spartak-i-nashu-ligu-v-celom-2487914/",
+    "at": "2026-12-19T07:14:56.245163+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Губерниев: «Возвращение Головина в РПЛ усилит и «Спартак», и нашу лигу в целом»",
+    "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-zenitu-predlozhili-napadayuschego-sbornoy-ekvadora-arroyo-2487902/",
+    "at": "2026-12-19T07:15:08.771813+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Источник: «Зениту» предложили нападающего сборной Эквадора Арройо",
+    "error": "AttributeError"
    }
   ],
   "deferred": {
-   "e5357d05bfcf59f44484": "2026-12-19T10:10:10.797326+03:00",
    "ba69aaf4c2d243c63872": "2026-12-19T10:18:09.888201+03:00",
-   "4da7b257a11384bd4522": "2026-12-19T10:08:09.888201+03:00",
    "88777b99914c4fe7eaef": "2026-12-19T10:18:09.888201+03:00",
-   "b1c6fd0749159611cf78": "2026-12-19T10:14:10.453325+03:00",
    "647efe6c534765031b89": "2026-12-19T10:24:10.453325+03:00",
    "04fecc276320ad850be0": "2026-12-19T10:24:10.453325+03:00",
    "edecdbe363265e677866": "2026-12-19T10:24:10.453325+03:00",
@@ -136780,7 +136754,10 @@
    "af15c59edd39793fe202": "2026-12-19T10:24:10.453325+03:00",
    "4756346615df6c66f681": "2026-12-19T10:26:10.720028+03:00",
    "2062ba51ab64f16efda3": "2026-12-19T10:26:10.720028+03:00",
-   "7b6c12126409d9e3bf7b": "2026-12-19T10:26:10.720028+03:00"
+   "7b6c12126409d9e3bf7b": "2026-12-19T10:26:10.720028+03:00",
+   "e5357d05bfcf59f44484": "2026-12-19T10:34:10.537713+03:00",
+   "4da7b257a11384bd4522": "2026-12-19T10:24:10.537713+03:00",
+   "b1c6fd0749159611cf78": "2026-12-19T10:24:10.537713+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
