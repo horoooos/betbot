@@ -4,7 +4,7 @@
   "OU25": 0.0
  },
  "learned": "2026-12-19",
- "schedule_day": "2026-12-18",
+ "schedule_day": "2026-12-19",
  "content_slot": "2026-12-18-23",
  "news_seen": [
   "kane-o-formate-meidzhorov-imeyem-iskusstvenno-rastyanutyi-turnir-pervyye-dve",
@@ -538,7 +538,7 @@
   "https://www.sport-express.ru/hockey/khl/news/solovev-o-perestanovkah-v-shanhay-dregons-chto-to-nuzhno-bylo-menyat-i-poka-eto-rabotaet-2487572/",
   "vladragovsky-sdelal-kosplei-na-vzryvchatku-iz-cs2"
  ],
- "news_i": 4,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1608,17 +1608,15 @@
  "value_day": "2026-12-18",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-18",
- "site_stamp": "1919|12928|2026-12-19 07|6|89d272b9127ef160",
+ "site_stamp": "1919|12935|2026-12-19 08|6|89d272b9127ef160",
  "battle": {
   "bot": 1,
   "crowd": 1
  },
  "top_picks": {
-  "day": "2026-12-18",
+  "day": "2026-12-19",
   "keys": [
-   "NBA|401910133",
-   "NBA|401910140",
-   "NBA|401910142"
+   "NBA|401910148"
   ]
  },
  "value_check": "2026-12-19-2",
@@ -1753,7 +1751,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-19T01:51:30.391259+03:00",
+ "news_next": "2026-12-19T08:03:31.003765+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -1793,7 +1791,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 12928,
+ "dz_last": 12935,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -2134,7 +2132,7 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 12928,
+ "vk_story_last": 12935,
  "vk_story_err": null,
  "push_weekly": "2026-51",
  "vk_story_at": 1797382300.6189673,
@@ -3929,10 +3927,10 @@
    }
   },
   "source": {
-   "last_success": "2026-12-19T04:41:30.163394+00:00",
-   "parsed": 336,
-   "added": 49,
-   "discovered_matches": 54,
+   "last_success": "2026-12-19T05:01:31.003765+00:00",
+   "parsed": 338,
+   "added": 30,
+   "discovered_matches": 55,
    "pages": 17,
    "errors": [],
    "parsed_by_sport": {
@@ -3945,13 +3943,13 @@
    }
   },
   "error": null,
-  "tips": 55110,
-  "snapshots": 1226,
-  "unmapped_markets": 79950,
+  "tips": 55131,
+  "snapshots": 1227,
+  "unmapped_markets": 79959,
   "quote_matches": 768
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-19T07:59:30.839659+03:00",
+  "last_poll": "2026-12-19T08:01:31.003765+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -136064,13 +136062,13 @@
   "usage_day": "2026-12-19",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 20,
-    "tokens": 8331,
-    "rate_limited": 15
+    "requests": 22,
+    "tokens": 10010,
+    "rate_limited": 16
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 19,
-    "tokens": 5716,
+    "requests": 21,
+    "tokens": 8841,
     "rate_limited": 14
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -136091,52 +136089,30 @@
   },
   "last_ai_events": [
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1953
+    "tokens": 1679
    },
    {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1106
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
     "status": 429
    },
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1070
    },
    {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1903
+    "tokens": 2055
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/mostovoy-ob-interese-zenita-k-denisovu-zhal-chto-v-spartake-emu-ne-nahoditsya-mesta-2487781/",
-    "at": "2026-12-18T17:54:00.077137+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Мостовой об интересе «Зенита» к Денисову: «Жаль, что в «Спартаке» ему не находится места»",
-    "error": "AttributeError"
-   },
    {
     "id": "alohadance-lyudi-v-turbo-poteyut-nerealno-dlya-nikh-yeto-i-yest-vsya-dota-2",
     "at": "2026-12-18T17:56:43.601044+00:00",
@@ -136690,29 +136666,22 @@
     "status": "embeddings_unavailable",
     "title": "Источник: Агаларов близок к переходу из махачкалинского «Динамо» в «Рубин»",
     "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/basketball/nba/news/bruklin-orlando-schet-97-101-rezultat-matcha-regulyarnogo-chempionata-nba-19-dekabrya-2026-goda-2487880/",
+    "at": "2026-12-19T05:03:47.308518+00:00",
+    "status": "embeddings_unavailable",
+    "title": "«Бруклин» без Дёмина проиграл «Орландо»",
+    "error": "AttributeError"
    }
   ],
   "deferred": {
-   "6a1cb330f8d8ddf50915": "2026-12-19T01:54:31.349114+03:00",
-   "d6da35b59331a622473d": "2026-12-19T01:54:31.349114+03:00",
-   "13b248eedd677cc0a5d1": "2026-12-19T01:54:31.349114+03:00",
-   "6165caafb98dd494a8aa": "2026-12-19T01:54:31.349114+03:00",
-   "1e3bd806d299c6563770": "2026-12-19T01:54:31.349114+03:00",
-   "b33d2a103dc0442d941b": "2026-12-19T01:54:31.349114+03:00",
-   "d9e851a5bf2188b22ca1": "2026-12-19T01:56:31.594822+03:00",
-   "4aa62e36cba18853fcb1": "2026-12-19T01:56:31.594822+03:00",
-   "469d1ccdaec10e9ae7f2": "2026-12-19T01:56:31.594822+03:00",
-   "585273b8b3147c668b02": "2026-12-19T01:53:35.256045+03:00",
-   "f650408c6584ab7a9ea2": "2026-12-19T02:03:35.256045+03:00",
-   "30a33561a2f1d0a349c7": "2026-12-19T02:03:35.256045+03:00",
-   "fc5bb59cdd0826a42426": "2026-12-19T02:03:35.256045+03:00",
-   "b4c00bf889e745cd3fe3": "2026-12-19T01:53:35.256045+03:00",
-   "1685c3ab26f2e200af33": "2026-12-19T02:03:35.256045+03:00",
-   "5193b8820394fe862263": "2026-12-19T01:59:30.391259+03:00",
-   "65cb412f0c1145ff670f": "2026-12-19T02:09:30.391259+03:00",
-   "6646dc472edef5045f65": "2026-12-19T02:09:30.391259+03:00",
-   "89aa960954db704286d6": "2026-12-19T01:59:30.391259+03:00",
-   "e0bbd515c83bea3f79e7": "2026-12-19T01:59:30.391259+03:00"
+   "7b6c12126409d9e3bf7b": "2026-12-19T08:21:31.003765+03:00",
+   "88777b99914c4fe7eaef": "2026-12-19T08:11:31.003765+03:00",
+   "fcb6bdf7ef9e3777b95b": "2026-12-19T08:21:31.003765+03:00",
+   "4756346615df6c66f681": "2026-12-19T08:21:31.003765+03:00",
+   "2062ba51ab64f16efda3": "2026-12-19T08:21:31.003765+03:00",
+   "ee1604cc09c677621bd3": "2026-12-19T08:21:31.003765+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
