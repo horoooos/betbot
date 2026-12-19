@@ -1,7 +1,7 @@
 name: Verify news hero photographs
 on:
   push:
-    branches: [codex/news-subject-photos, codex/news-editorial-photos]
+    branches: [codex/news-subject-photos, codex/news-editorial-photos, codex/news-tokenizer-repair]
   workflow_dispatch:
 permissions:
   contents: read
@@ -16,6 +16,17 @@ jobs:
           python-version: '3.12'
       - run: pip install -r requirements.txt
       - run: python -m unittest discover -s tests
+      - name: Check real semantic duplicate detection and CLIP
+        run: |
+          python - <<'PY'
+          from betbot.newsroom import semantic_check
+          from betbot.photo_clip import load
+          title = 'Матч завершился в овертайме'
+          body = 'Хоккеисты выиграли со счетом 3:2.'
+          assert semantic_check(title, body, [{'title': title, 'lead': body}])['duplicate']
+          assert len(semantic_check(title, body, [])['embedding']) > 0
+          assert load()[2].encode_batch(['hockey'])[0].ids
+          PY
       - run: python tools/news_subject_photo_proof.py
       - uses: actions/upload-artifact@v4
         if: always()
