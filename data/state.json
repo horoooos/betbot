@@ -546,7 +546,7 @@
   "smi-wildcard-vremenno-zakryla-sostav-po-cs2-posle-snizheniya-dokhoda-ot-stikerov",
   "https://www.sport-express.ru/tennis/wta/news/kafelnikov-otreagiroval-na-reshenie-itf-ob-otmene-zhenskogo-turnira-v-finlyandii-iz-za-ogranicheniy-na-vezd-rossiyan-2487908/"
  ],
- "news_i": 0,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1751,7 +1751,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-19T14:53:09.770937+03:00",
+ "news_next": "2026-12-19T14:57:36.681003+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3950,7 +3950,7 @@
   "quote_matches": 775
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-19T14:51:09.770937+03:00",
+  "last_poll": "2026-12-19T14:55:36.681003+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -136775,28 +136775,28 @@
   "usage_day": "2026-12-19",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 86,
+    "requests": 87,
     "tokens": 66014,
-    "rate_limited": 40
+    "rate_limited": 41
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 76,
-    "tokens": 72150,
-    "rate_limited": 30
+    "requests": 78,
+    "tokens": 73832,
+    "rate_limited": 31
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 100,
+    "requests": 101,
     "tokens": 0,
-    "rate_limited": 100
+    "rate_limited": 101
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 110,
+    "requests": 111,
     "tokens": 109707,
-    "rate_limited": 78
+    "rate_limited": 79
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 138,
-    "tokens": 240444,
+    "requests": 140,
+    "tokens": 243298,
     "rate_limited": 0
    }
   },
@@ -136805,6 +136805,12 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1682
    },
    {
     "provider": "GROQ_KEY",
@@ -136825,62 +136831,16 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1775
+    "tokens": 991
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1006
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1822
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1937
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 930
+    "tokens": 1863
    }
   ],
   "checks": [
-   {
-    "id": "vilga-stala-trenerom-muzhskogo-akademicheskogo-sostava-team-nemesis-po-cs2",
-    "at": "2026-12-18T20:34:03.399153+00:00",
-    "status": "editor_rejected",
-    "title": "Vilga стала тренером мужского академического состава Team Nemesis по CS2",
-    "review_reason": "В абзаце 0 числа 2 не подтверждены. В абзаце 1 числа 25 и 5 не подтверждены.",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/dmitriy-kuznecov-o-vozmozhnom-perehode-golovina-v-spartak-seychas-nevazhno-kakaya-krov-v-tebe-techet-2487819/",
     "at": "2026-12-18T20:35:50.295929+00:00",
@@ -137438,6 +137398,13 @@
     "title": "AndreyIMMERSION сыграл более 45 тыс. матчей в Dota 2",
     "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/cybersport/esports/news/dmitriy-inmate-filinov-nazval-dve-problemy-meshayuschie-igrokam-popast-na-tir-2-scenu-dota-2-2487990/",
+    "at": "2026-12-19T11:57:37.017733+00:00",
+    "status": "embeddings_unavailable",
+    "title": "«Лень и социализация». Inmate назвал главные проблемы молодых игроков Dota 2",
+    "error": "AttributeError"
    }
   ],
   "deferred": {
@@ -137457,7 +137424,13 @@
    "54107e005cdab6f0eba4": "2026-12-19T15:11:09.770937+03:00",
    "8afc6821ec72bfee4d1b": "2026-12-19T15:11:09.770937+03:00",
    "9e1f71eabc82bcfddb42": "2026-12-19T15:11:09.770937+03:00",
-   "336afd07796f0576203f": "2026-12-19T15:11:09.770937+03:00"
+   "336afd07796f0576203f": "2026-12-19T15:11:09.770937+03:00",
+   "6c63be08a117196dc95c": "2026-12-19T15:05:36.681003+03:00",
+   "3c517b0752b4b8486767": "2026-12-19T15:15:36.681003+03:00",
+   "8056781bd5b0e73917ad": "2026-12-19T15:15:36.681003+03:00",
+   "03cb0ee87c67e285d4c3": "2026-12-19T15:15:36.681003+03:00",
+   "03a7b01a5dcee6680f0e": "2026-12-19T15:15:36.681003+03:00",
+   "bf6983047e02722fec5b": "2026-12-19T15:15:36.681003+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
