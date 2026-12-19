@@ -1751,7 +1751,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-19T14:30:11.413029+03:00",
+ "news_next": "2026-12-19T14:36:27.534884+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3945,12 +3945,12 @@
   },
   "error": null,
   "tips": 55567,
-  "snapshots": 1230,
+  "snapshots": 1233,
   "unmapped_markets": 80331,
   "quote_matches": 775
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-19T14:28:11.413029+03:00",
+  "last_poll": "2026-12-19T14:30:27.534884+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -5002,7 +5002,13 @@
    "401879204": "pre",
    "401884694": "pre",
    "401896802": "pre",
-   "401875045": "pre"
+   "401875045": "pre",
+   "401882766": "pre",
+   "401882761": "pre",
+   "401883085": "pre",
+   "401883081": "pre",
+   "401878908": "pre",
+   "401896707": "pre"
   },
   "daily": {
    "day": "2026-12-19"
@@ -136769,37 +136775,53 @@
   "usage_day": "2026-12-19",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 80,
-    "tokens": 62902,
-    "rate_limited": 36
+    "requests": 82,
+    "tokens": 64465,
+    "rate_limited": 37
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 71,
+    "requests": 72,
     "tokens": 70333,
-    "rate_limited": 26
+    "rate_limited": 27
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 85,
+    "requests": 90,
     "tokens": 0,
-    "rate_limited": 85
+    "rate_limited": 90
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 95,
+    "requests": 100,
     "tokens": 109707,
-    "rate_limited": 63
+    "rate_limited": 68
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 111,
-    "tokens": 195848,
+    "requests": 119,
+    "tokens": 210685,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1750
+    "tokens": 2203
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1254
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -136815,30 +136837,48 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 961
+    "tokens": 2095
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1801
+    "tokens": 2575
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1595
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2135
    }
   ],
   "checks": [
-   {
-    "id": "jerry-cs2-smotryat-milliony-a-professionalizma-tam-kak-besplatnykh-skinov-v",
-    "at": "2026-12-18T20:11:04.708663+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Jerry: «CS2 смотрят миллионы, а профессионализма там как бесплатных скинов в кейсе»",
-    "error": "AttributeError"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/kuznecov-o-sryve-transfera-viverosa-cska-obyazatelno-podpishet-forvarda-vysokogo-urovnya-klub-gotov-tratit-2487827/",
-    "at": "2026-12-18T20:13:28.394491+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Кузнецов о срыве трансфера Вивероса: «ЦСКА обязательно подпишет форварда высокого уровня, клуб готов тратить»",
-    "error": "AttributeError"
-   },
    {
     "id": "jerry-cs2-smotryat-milliony-a-professionalizma-tam-kak-besplatnykh-skinov-v",
     "at": "2026-12-18T20:15:01.812890+00:00",
@@ -137390,6 +137430,21 @@
     "status": "embeddings_unavailable",
     "title": "AndreyIMMERSION сыграл более 45 тыс. матчей в Dota 2",
     "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/smorodskaya-nazvala-semaka-luchshim-rossiyskim-trenerom-odin-iz-nemnogih-kto-mozhet-nauchit-futbolista-igrat-2487989/",
+    "at": "2026-12-19T11:32:34.177470+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Смородская назвала Семака лучшим российским тренером: «Один из немногих, кто может научить футболиста играть»",
+    "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/hockey/nhl/news/sorokin-sdelal-seyv-bez-klyushki-i-blina-v-matche-s-vegasom-2487978/",
+    "at": "2026-12-19T11:38:33.281200+00:00",
+    "status": "quality_threshold",
+    "title": "Сорокин сделал сейв без клюшки и блина в матче с «Вегасом»",
+    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
    }
   ],
   "deferred": {
@@ -137408,7 +137463,13 @@
    "8056781bd5b0e73917ad": "2026-12-19T14:48:11.413029+03:00",
    "03cb0ee87c67e285d4c3": "2026-12-19T14:48:11.413029+03:00",
    "d289f57dc096bda72301": "2026-12-19T14:48:11.413029+03:00",
-   "03a7b01a5dcee6680f0e": "2026-12-19T14:48:11.413029+03:00"
+   "03a7b01a5dcee6680f0e": "2026-12-19T14:48:11.413029+03:00",
+   "bbe2d6017d904fc2303c": "2026-12-19T14:50:27.534884+03:00",
+   "54107e005cdab6f0eba4": "2026-12-19T14:50:27.534884+03:00",
+   "8afc6821ec72bfee4d1b": "2026-12-19T14:50:27.534884+03:00",
+   "9e1f71eabc82bcfddb42": "2026-12-19T14:50:27.534884+03:00",
+   "b38ed55dbe5dea3db19d": "2026-12-19T14:40:27.534884+03:00",
+   "bf6983047e02722fec5b": "2026-12-19T14:50:27.534884+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
