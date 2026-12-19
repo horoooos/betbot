@@ -546,7 +546,7 @@
   "smi-wildcard-vremenno-zakryla-sostav-po-cs2-posle-snizheniya-dokhoda-ot-stikerov",
   "https://www.sport-express.ru/tennis/wta/news/kafelnikov-otreagiroval-na-reshenie-itf-ob-otmene-zhenskogo-turnira-v-finlyandii-iz-za-ogranicheniy-na-vezd-rossiyan-2487908/"
  ],
- "news_i": 3,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1753,7 +1753,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-19T16:34:18.606132+03:00",
+ "news_next": "2026-12-19T16:40:54.972898+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3947,12 +3947,12 @@
   },
   "error": null,
   "tips": 55688,
-  "snapshots": 1235,
+  "snapshots": 1236,
   "unmapped_markets": 80451,
   "quote_matches": 776
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-19T16:32:18.606132+03:00",
+  "last_poll": "2026-12-19T16:34:54.972898+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -136849,69 +136849,36 @@
   "usage_day": "2026-12-19",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 101,
-    "tokens": 74060,
-    "rate_limited": 50
+    "requests": 103,
+    "tokens": 75696,
+    "rate_limited": 51
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 91,
-    "tokens": 77887,
-    "rate_limited": 40
+    "requests": 93,
+    "tokens": 79010,
+    "rate_limited": 41
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 139,
+    "requests": 141,
     "tokens": 0,
-    "rate_limited": 139
+    "rate_limited": 141
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 149,
+    "requests": 151,
     "tokens": 109707,
-    "rate_limited": 117
+    "rate_limited": 119
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 202,
-    "tokens": 351896,
+    "requests": 205,
+    "tokens": 357555,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
     "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2315
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1391
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2300
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -136927,7 +136894,7 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2595
+    "tokens": 2203
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -136942,27 +136909,17 @@
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
-    "status": "unavailable",
-    "error": "ReadTimeout"
+    "status": 200,
+    "tokens": 1234
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2222
    }
   ],
   "checks": [
-   {
-    "id": "jerry-cs2-smotryat-milliony-a-professionalizma-tam-kak-besplatnykh-skinov-v",
-    "at": "2026-12-18T21:28:54.489422+00:00",
-    "status": "editor_rejected",
-    "title": "Jerry: «CS2 смотрят миллионы, а профессионализма там как бесплатных скинов в кейсе»",
-    "review_reason": "Неверно выбраны подтверждения чисел для абзацев: [\"30\"]",
-    "scores": null
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/globo-dinamo-gotovo-zaplatit-okolo-25-millionov-evro-za-brazilca-danilo-sam-igrok-ne-hochet-v-rossiyu-2487838/",
-    "at": "2026-12-18T21:34:41.313696+00:00",
-    "status": "editor_rejected",
-    "title": "Globo: «Динамо» готово заплатить около 25 миллионов евро за бразильца Данило, сам игрок не хочет в Россию",
-    "review_reason": "В абзаце 2 (index 2) утверждается, что представители «Динамо» «признают, что желание Данило остаться в Бразилии усложняет сделку». В исходных данных (evidence) нет цитат или сообщений о том, что представители клуба комментировали сложность сделки или признавали это публично. Утверждение о том, что игрок не хочет уезжать (S1.4), есть, но интерпретация позиции клуба как «признание усложнения» являет",
-    "scores": null
-   },
    {
     "id": "vilga-stala-trenerom-muzhskogo-akademicheskogo-sostava-team-nemesis-po-cs2",
     "at": "2026-12-18T21:35:36.744156+00:00",
@@ -137517,6 +137474,20 @@
     "title": "Колосков: «Переход Тюкавина в «Галатасарай» станет ошибкой»",
     "review_reason": "Исправь замечания: not_long_copy, complete_sentences. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/foreign/news/lish-6-procentov-futbolnyh-agentov-v-mire-zhenschiny-2488003/",
+    "at": "2026-12-19T13:35:45.006089+00:00",
+    "status": "copyeditor_unavailable",
+    "title": "Лишь 6 процентов футбольных агентов в мире — женщины"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/kluby-iz-francii-oae-i-saudovskoy-aravii-interesuyutsya-zaschitnikom-spartaka-dzhiku-2487992/",
+    "at": "2026-12-19T13:39:57.096800+00:00",
+    "status": "repeated_paragraphs",
+    "title": "Клубы из Франции, ОАЭ и Саудовской Аравии интересуются защитником «Спартака» Джику",
+    "review_reason": "Материал слишком сухой: нужны минимум 3 разных содержательных абзаца и 550 знаков. Используй детали и контекст исходников без выдумок и повторов.",
+    "scores": null
    }
   ],
   "deferred": {
@@ -137535,7 +137506,12 @@
    "74faf9cf7881e98dbd20": "2026-12-19T16:52:18.606132+03:00",
    "03a7b01a5dcee6680f0e": "2026-12-19T16:52:18.606132+03:00",
    "bf6983047e02722fec5b": "2026-12-19T16:52:18.606132+03:00",
-   "fb2102d9a06b879b4883": "2026-12-19T16:52:18.606132+03:00"
+   "fb2102d9a06b879b4883": "2026-12-19T16:52:18.606132+03:00",
+   "56bead68f93d3d3f4a95": "2026-12-19T16:44:54.972898+03:00",
+   "66e04b8ad9f4abf9bde5": "2026-12-19T16:54:54.972898+03:00",
+   "788ab8272b913aaba238": "2026-12-19T16:54:54.972898+03:00",
+   "313c88bde455e7dabc00": "2026-12-19T16:54:54.972898+03:00",
+   "2a233a3bd82f3d54570d": "2026-12-19T16:54:54.972898+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
