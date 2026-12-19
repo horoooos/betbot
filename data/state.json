@@ -538,7 +538,7 @@
   "https://www.sport-express.ru/hockey/khl/news/solovev-o-perestanovkah-v-shanhay-dregons-chto-to-nuzhno-bylo-menyat-i-poka-eto-rabotaet-2487572/",
   "vladragovsky-sdelal-kosplei-na-vzryvchatku-iz-cs2"
  ],
- "news_i": 3,
+ "news_i": 6,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1751,7 +1751,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-19T09:26:09.570022+03:00",
+ "news_next": "2026-12-19T09:32:09.636104+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3927,10 +3927,10 @@
    }
   },
   "source": {
-   "last_success": "2026-12-19T06:06:09.365983+00:00",
-   "parsed": 347,
-   "added": 38,
-   "discovered_matches": 59,
+   "last_success": "2026-12-19T06:26:09.636104+00:00",
+   "parsed": 346,
+   "added": 47,
+   "discovered_matches": 58,
    "pages": 17,
    "errors": [],
    "parsed_by_sport": {
@@ -3943,13 +3943,13 @@
    }
   },
   "error": null,
-  "tips": 55198,
+  "tips": 55227,
   "snapshots": 1228,
-  "unmapped_markets": 80026,
+  "unmapped_markets": 80044,
   "quote_matches": 769
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-19T09:24:09.799120+03:00",
+  "last_poll": "2026-12-19T09:26:09.636104+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -136132,13 +136132,13 @@
   "usage_day": "2026-12-19",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 24,
-    "tokens": 11686,
+    "requests": 26,
+    "tokens": 14300,
     "rate_limited": 17
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 23,
-    "tokens": 11854,
+    "requests": 24,
+    "tokens": 13809,
     "rate_limited": 14
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -136162,33 +136162,22 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1676
+    "tokens": 1655
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
-    "status": 429
+    "status": 200,
+    "tokens": 959
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1103
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1910
+    "tokens": 1955
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/mostovoy-vozvraschenie-v-rpl-potencialno-budet-samym-bezrassudnym-postupkom-golovina-2487783/",
-    "at": "2026-12-18T18:02:50.553039+00:00",
-    "status": "copyeditor_unavailable",
-    "title": "Мостовой: «Возвращение в РПЛ потенциально будет самым безрассудным поступком Головина»"
-   },
    {
     "id": "jerry-cs2-smotryat-milliony-a-professionalizma-tam-kak-besplatnykh-skinov-v",
     "at": "2026-12-18T18:05:24.098991+00:00",
@@ -136743,10 +136732,16 @@
     "status": "embeddings_unavailable",
     "title": "Источник: «Зениту» предложили нападающего сборной Эквадора Арройо",
     "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-zenitu-predlozhili-napadayuschego-sbornoy-ekvadora-arroyo-2487902/",
+    "at": "2026-12-19T06:26:53.776893+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Источник: «Зениту» предложили нападающего сборной Эквадора Арройо",
+    "error": "AttributeError"
    }
   ],
   "deferred": {
-   "b1c6fd0749159611cf78": "2026-12-19T09:20:09.665815+03:00",
    "88777b99914c4fe7eaef": "2026-12-19T09:30:09.665815+03:00",
    "ba69aaf4c2d243c63872": "2026-12-19T09:30:09.665815+03:00",
    "fcb6bdf7ef9e3777b95b": "2026-12-19T09:36:09.853920+03:00",
@@ -136758,7 +136753,9 @@
    "647efe6c534765031b89": "2026-12-19T09:40:09.570022+03:00",
    "edecdbe363265e677866": "2026-12-19T09:40:09.570022+03:00",
    "84069ad1b3df3a7edefc": "2026-12-19T09:40:09.570022+03:00",
-   "af15c59edd39793fe202": "2026-12-19T09:40:09.570022+03:00"
+   "af15c59edd39793fe202": "2026-12-19T09:40:09.570022+03:00",
+   "b1c6fd0749159611cf78": "2026-12-19T09:36:09.636104+03:00",
+   "e5357d05bfcf59f44484": "2026-12-19T09:46:09.636104+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
