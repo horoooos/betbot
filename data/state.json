@@ -1750,7 +1750,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-19T13:52:24.868641+03:00",
+ "news_next": "2026-12-19T13:56:24.447423+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3950,7 +3950,7 @@
   "quote_matches": 775
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-19T13:52:24.764747+03:00",
+  "last_poll": "2026-12-19T13:54:24.447423+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -136368,13 +136368,13 @@
   "usage_day": "2026-12-19",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 73,
-    "tokens": 59091,
+    "requests": 75,
+    "tokens": 61445,
     "rate_limited": 32
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 64,
-    "tokens": 63548,
+    "requests": 65,
+    "tokens": 65671,
     "rate_limited": 23
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -136398,61 +136398,22 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1695
+    "tokens": 1535
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
-    "status": 429
+    "status": 200,
+    "tokens": 819
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 200,
-    "tokens": 3518
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1214
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 200,
-    "tokens": 4444
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2075
+    "tokens": 2123
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/kuznecov-o-sryve-transfera-viverosa-cska-obyazatelno-podpishet-forvarda-vysokogo-urovnya-klub-gotov-tratit-2487827/",
-    "at": "2026-12-18T19:45:46.327243+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Кузнецов о срыве трансфера Вивероса: «ЦСКА обязательно подпишет форварда высокого уровня, клуб готов тратить»",
-    "error": "AttributeError"
-   },
    {
     "id": "vilga-stala-trenerom-muzhskogo-akademicheskogo-sostava-team-nemesis-po-cs2",
     "at": "2026-12-18T19:46:33.111234+00:00",
@@ -137012,15 +136973,16 @@
     "status": "embeddings_unavailable",
     "title": "Моуринью заявил, что не намерен отпускать Эндрика из «Реала»",
     "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/smorodskaya-nazvala-semaka-luchshim-rossiyskim-trenerom-odin-iz-nemnogih-kto-mozhet-nauchit-futbolista-igrat-2487989/",
+    "at": "2026-12-19T10:55:01.075986+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Смородская назвала Семака лучшим российским тренером: «Один из немногих, кто может научить футболиста играть»",
+    "error": "AttributeError"
    }
   ],
   "deferred": {
-   "8afc6821ec72bfee4d1b": "2026-12-19T13:50:24.508264+03:00",
-   "db65b4bcbe3e7c8747f7": "2026-12-19T13:50:24.508264+03:00",
-   "8056781bd5b0e73917ad": "2026-12-19T13:50:24.508264+03:00",
-   "03cb0ee87c67e285d4c3": "2026-12-19T13:50:24.508264+03:00",
-   "647efe6c534765031b89": "2026-12-19T13:50:24.508264+03:00",
-   "ba69aaf4c2d243c63872": "2026-12-19T13:50:24.508264+03:00",
    "02759079e0103b10f56e": "2026-12-19T13:54:24.682480+03:00",
    "d289f57dc096bda72301": "2026-12-19T13:54:24.682480+03:00",
    "04fecc276320ad850be0": "2026-12-19T13:54:24.682480+03:00",
@@ -137033,7 +136995,13 @@
    "bbe2d6017d904fc2303c": "2026-12-19T14:06:24.868641+03:00",
    "54107e005cdab6f0eba4": "2026-12-19T14:06:24.868641+03:00",
    "3c517b0752b4b8486767": "2026-12-19T14:06:24.868641+03:00",
-   "bf6983047e02722fec5b": "2026-12-19T14:06:24.868641+03:00"
+   "bf6983047e02722fec5b": "2026-12-19T14:06:24.868641+03:00",
+   "8afc6821ec72bfee4d1b": "2026-12-19T14:14:24.447423+03:00",
+   "b38ed55dbe5dea3db19d": "2026-12-19T14:04:24.447423+03:00",
+   "6c63be08a117196dc95c": "2026-12-19T14:14:24.447423+03:00",
+   "db65b4bcbe3e7c8747f7": "2026-12-19T14:14:24.447423+03:00",
+   "8056781bd5b0e73917ad": "2026-12-19T14:14:24.447423+03:00",
+   "03cb0ee87c67e285d4c3": "2026-12-19T14:14:24.447423+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
