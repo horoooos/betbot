@@ -1552,7 +1552,9 @@
      "aa0031",
      "000000"
     ],
-    "label": "Победа: Галатасарай"
+    "label": "Победа: Галатасарай",
+    "win": false,
+    "score": "1:1"
    },
    {
     "sport": "football",
@@ -1608,13 +1610,13 @@
   "odds": 1.8293317560000002,
   "day": "2026-12-19",
   "stake_pct": 0.5,
-  "done": false
+  "done": true
  },
  "streak_posted": 0,
  "value_day": "2026-12-19",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-19",
- "site_stamp": "1930|13015|2026-12-19 20|6|e0ade8661d749160",
+ "site_stamp": "1930|13017|2026-12-19 20|6|e0ade8661d749160",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1753,7 +1755,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-19T20:50:14.568091+03:00",
+ "news_next": "2026-12-19T21:01:58.208872+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -1794,7 +1796,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 13015,
+ "dz_last": 13017,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -2135,7 +2137,7 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 13015,
+ "vk_story_last": 13017,
  "vk_story_err": null,
  "push_weekly": "2026-51",
  "vk_story_at": 1797382300.6189673,
@@ -3763,7 +3765,7 @@
   "external_sources": {
    "providers": {
     "legalbet": {
-     "at": "2026-12-19T17:21:56.453155+00:00",
+     "at": "2026-12-19T17:55:58.208872+00:00",
      "status": "ok",
      "discovered": 0,
      "pages": 0,
@@ -3774,29 +3776,29 @@
      "contexts": 0
     },
     "livesport": {
-     "at": "2026-12-19T17:21:56.453155+00:00",
+     "at": "2026-12-19T17:55:58.208872+00:00",
      "status": "ok",
-     "discovered": 22,
+     "discovered": 23,
      "pages": 6,
-     "opinions": 8,
-     "mapped": 4,
+     "opinions": 12,
+     "mapped": 5,
      "articles_available": 41,
-     "next_offset": 15,
+     "next_offset": 21,
      "contexts": 6
     },
     "metaratings": {
-     "at": "2026-12-19T17:21:56.453155+00:00",
+     "at": "2026-12-19T17:55:58.208872+00:00",
      "status": "ok",
-     "discovered": 11,
+     "discovered": 9,
      "pages": 6,
-     "opinions": 24,
-     "mapped": 3,
-     "articles_available": 32,
-     "next_offset": 15,
-     "contexts": 6
+     "opinions": 20,
+     "mapped": 2,
+     "articles_available": 33,
+     "next_offset": 12,
+     "contexts": 5
     },
     "rb": {
-     "at": "2026-12-19T17:21:56.453155+00:00",
+     "at": "2026-12-19T17:55:58.208872+00:00",
      "status": "ok",
      "discovered": 1,
      "pages": 1,
@@ -3804,19 +3806,19 @@
      "mapped": 0,
      "articles_available": 1,
      "next_offset": 1,
-     "contexts": 1
+     "contexts": 0
     },
     "vseprosport": {
-     "at": "2026-12-19T17:21:56.453155+00:00",
+     "at": "2026-12-19T17:55:58.208872+00:00",
      "status": "ok",
-     "discovered": 6,
+     "discovered": 5,
      "pages": 4,
      "opinions": 0,
      "mapped": 0,
      "articles_available": 10,
      "next_offset": 9,
-     "page_errors": 2,
-     "contexts": 4
+     "page_errors": 1,
+     "contexts": 3
     }
    },
    "opinions": 318,
@@ -3952,7 +3954,7 @@
   "quote_matches": 783
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-19T20:48:14.568091+03:00",
+  "last_poll": "2026-12-19T20:55:58.208872+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -4919,7 +4921,7 @@
    "401882757": "post",
    "401883083": "post",
    "401875511": "post",
-   "401888216": "in",
+   "401888216": "post",
    "401899485": "in",
    "401875044": "in",
    "401878913": "in",
@@ -137666,28 +137668,28 @@
   "usage_day": "2026-12-19",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 147,
-    "tokens": 94783,
-    "rate_limited": 83
+    "requests": 149,
+    "tokens": 96518,
+    "rate_limited": 84
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 135,
-    "tokens": 93390,
-    "rate_limited": 71
+    "requests": 137,
+    "tokens": 94527,
+    "rate_limited": 72
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 255,
+    "requests": 259,
     "tokens": 0,
-    "rate_limited": 255
+    "rate_limited": 259
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 265,
+    "requests": 269,
     "tokens": 109707,
-    "rate_limited": 233
+    "rate_limited": 237
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 387,
-    "tokens": 666453,
+    "requests": 394,
+    "tokens": 680024,
     "rate_limited": 0
    }
   },
@@ -137696,7 +137698,7 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2490
+    "tokens": 2159
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -137711,25 +137713,55 @@
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
-    "status": "unavailable",
-    "error": "ReadTimeout"
+    "status": 200,
+    "tokens": 1484
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2088
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2222
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1302
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2054
    }
   ],
   "checks": [
-   {
-    "id": "andreyimmersion-sygral-boleye-45-tys-matchei-v-dota-2",
-    "at": "2026-12-19T11:27:47.105168+00:00",
-    "status": "embeddings_unavailable",
-    "title": "AndreyIMMERSION сыграл более 45 тыс. матчей в Dota 2",
-    "error": "AttributeError"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/smorodskaya-nazvala-semaka-luchshim-rossiyskim-trenerom-odin-iz-nemnogih-kto-mozhet-nauchit-futbolista-igrat-2487989/",
-    "at": "2026-12-19T11:32:34.177470+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Смородская назвала Семака лучшим российским тренером: «Один из немногих, кто может научить футболиста играть»",
-    "error": "AttributeError"
-   },
    {
     "id": "https://www.sport-express.ru/hockey/nhl/news/sorokin-sdelal-seyv-bez-klyushki-i-blina-v-matche-s-vegasom-2487978/",
     "at": "2026-12-19T11:38:33.281200+00:00",
@@ -138292,6 +138324,21 @@
     "at": "2026-12-19T17:55:37.057601+00:00",
     "status": "copyeditor_unavailable",
     "title": "Канчельскис советует Тюкавину перейти в «Галатасарай»: «Там Лига чемпионов — не думая нужно ехать»"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/bulykin-o-vozmozhnom-perehode-golovina-v-spartak-sashe-ne-stoit-etogo-delat-uchityvaya-ego-armeyskoe-proshloe-2488060/",
+    "at": "2026-12-19T17:58:46.547012+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Булыкин о возможном переходе Головина в «Спартак»: «Саше не стоит этого делать, учитывая его армейское прошлое»",
+    "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/kanchelskis-o-spartake-ih-maksimum-v-etom-sezone-borba-za-trete-mesto-2488044/",
+    "at": "2026-12-19T18:04:20.044330+00:00",
+    "status": "quality_threshold",
+    "title": "Канчельскис — о «Спартаке»: «Их максимум в этом сезоне — борьба за третье место»",
+    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
    }
   ],
   "deferred": {
@@ -138304,11 +138351,9 @@
    "386d93c92b7ec327e64e": "2026-12-19T21:00:14.087553+03:00",
    "74faf9cf7881e98dbd20": "2026-12-19T21:00:14.087553+03:00",
    "51101402615ab27b1964": "2026-12-19T21:00:14.087553+03:00",
-   "224f6ad824e5e8291745": "2026-12-19T20:50:14.087553+03:00",
    "74d3f9002b3c0979f6ab": "2026-12-19T21:02:26.304893+03:00",
    "36a64c1fa06f7c921729": "2026-12-19T21:02:26.304893+03:00",
    "5de5b8c8b7cd386de4d7": "2026-12-19T21:02:26.304893+03:00",
-   "76d17ac8133233e0cf86": "2026-12-19T20:52:26.304893+03:00",
    "e080d411baf805c74c10": "2026-12-19T21:02:26.304893+03:00",
    "9c9b6bd27ece9e5520d3": "2026-12-19T21:02:26.304893+03:00",
    "2400591a839e83c3e65e": "2026-12-19T20:58:14.568091+03:00",
@@ -138316,7 +138361,10 @@
    "c9cd29c7a2be516e4aa7": "2026-12-19T21:08:14.568091+03:00",
    "a8c61f631509170dac6d": "2026-12-19T21:08:14.568091+03:00",
    "544adbc09153471be7de": "2026-12-19T21:08:14.568091+03:00",
-   "20ee535067d8cd4cee82": "2026-12-19T21:08:14.568091+03:00"
+   "20ee535067d8cd4cee82": "2026-12-19T21:08:14.568091+03:00",
+   "281515c6daa905255dae": "2026-12-19T21:15:58.208872+03:00",
+   "76d17ac8133233e0cf86": "2026-12-19T21:05:58.208872+03:00",
+   "224f6ad824e5e8291745": "2026-12-19T21:15:58.208872+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
