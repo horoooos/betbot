@@ -538,7 +538,7 @@
   "https://www.sport-express.ru/hockey/khl/news/solovev-o-perestanovkah-v-shanhay-dregons-chto-to-nuzhno-bylo-menyat-i-poka-eto-rabotaet-2487572/",
   "vladragovsky-sdelal-kosplei-na-vzryvchatku-iz-cs2"
  ],
- "news_i": 3,
+ "news_i": 5,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1743,7 +1743,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-19T10:06:10.453325+03:00",
+ "news_next": "2026-12-19T10:12:10.720028+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3919,10 +3919,10 @@
    }
   },
   "source": {
-   "last_success": "2026-12-19T06:46:10.611242+00:00",
-   "parsed": 349,
-   "added": 48,
-   "discovered_matches": 64,
+   "last_success": "2026-12-19T07:06:10.720028+00:00",
+   "parsed": 350,
+   "added": 50,
+   "discovered_matches": 56,
    "pages": 17,
    "errors": [],
    "parsed_by_sport": {
@@ -3931,17 +3931,17 @@
     "basketball": 50,
     "tennis": 50,
     "csgo": 50,
-    "dota2": 49
+    "dota2": 50
    }
   },
   "error": null,
-  "tips": 55248,
+  "tips": 55281,
   "snapshots": 1228,
-  "unmapped_markets": 80071,
-  "quote_matches": 769
+  "unmapped_markets": 80088,
+  "quote_matches": 770
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-19T10:04:10.453325+03:00",
+  "last_poll": "2026-12-19T10:06:10.720028+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -4838,8 +4838,8 @@
    "401910146": "pre",
    "401910147": "pre",
    "401910148": "pre",
-   "401877494": "pre",
-   "401877500": "pre",
+   "401877494": "in",
+   "401877500": "in",
    "401892119": "pre",
    "401888217": "pre",
    "401885013": "pre",
@@ -136132,13 +136132,13 @@
   "usage_day": "2026-12-19",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 34,
-    "tokens": 23785,
-    "rate_limited": 18
+    "requests": 38,
+    "tokens": 27760,
+    "rate_limited": 19
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 30,
-    "tokens": 24444,
+    "requests": 33,
+    "tokens": 28510,
     "rate_limited": 14
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -136162,29 +136162,45 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1688
+    "tokens": 1524
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1052
+    "tokens": 840
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 2042
+    "tokens": 1610
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1611
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 881
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1575
    }
   ],
   "checks": [
-   {
-    "id": "jerry-cs2-smotryat-milliony-a-professionalizma-tam-kak-besplatnykh-skinov-v",
-    "at": "2026-12-18T18:20:22.842468+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Jerry: «CS2 смотрят миллионы, а профессионализма там как бесплатных скинов в кейсе»",
-    "error": "AttributeError"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/mostovoy-ob-interese-zenita-k-denisovu-zhal-chto-v-spartake-emu-ne-nahoditsya-mesta-2487781/",
     "at": "2026-12-18T18:24:43.701802+00:00",
@@ -136741,6 +136757,14 @@
     "status": "embeddings_unavailable",
     "title": "Источник: «Зениту» предложили нападающего сборной Эквадора Арройо",
     "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/germany/news/piper-srazu-ponimali-chto-vyezdnoy-match-protiv-bavarii-odno-iz-samyh-slozhnyh-ispytaniy-2487870/",
+    "at": "2026-12-19T07:06:59.652907+00:00",
+    "status": "quality_threshold",
+    "title": "Пипер: «Сразу понимали, что выездной матч против «Баварии» — одно из самых сложных испытаний»",
+    "review_reason": "Исправь замечания: complete_sentences. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
    }
   ],
   "deferred": {
@@ -136753,7 +136777,10 @@
    "04fecc276320ad850be0": "2026-12-19T10:24:10.453325+03:00",
    "edecdbe363265e677866": "2026-12-19T10:24:10.453325+03:00",
    "84069ad1b3df3a7edefc": "2026-12-19T10:24:10.453325+03:00",
-   "af15c59edd39793fe202": "2026-12-19T10:24:10.453325+03:00"
+   "af15c59edd39793fe202": "2026-12-19T10:24:10.453325+03:00",
+   "4756346615df6c66f681": "2026-12-19T10:26:10.720028+03:00",
+   "2062ba51ab64f16efda3": "2026-12-19T10:26:10.720028+03:00",
+   "7b6c12126409d9e3bf7b": "2026-12-19T10:26:10.720028+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
