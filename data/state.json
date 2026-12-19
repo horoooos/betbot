@@ -546,7 +546,7 @@
   "smi-wildcard-vremenno-zakryla-sostav-po-cs2-posle-snizheniya-dokhoda-ot-stikerov",
   "https://www.sport-express.ru/tennis/wta/news/kafelnikov-otreagiroval-na-reshenie-itf-ob-otmene-zhenskogo-turnira-v-finlyandii-iz-za-ogranicheniy-na-vezd-rossiyan-2487908/"
  ],
- "news_i": 3,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1751,7 +1751,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-19T14:17:43.995705+03:00",
+ "news_next": "2026-12-19T14:25:58.025236+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3928,9 +3928,9 @@
    }
   },
   "source": {
-   "last_success": "2026-12-19T10:58:48.658842+00:00",
-   "parsed": 350,
-   "added": 32,
+   "last_success": "2026-12-19T11:23:58.025236+00:00",
+   "parsed": 344,
+   "added": 25,
    "discovered_matches": 53,
    "pages": 17,
    "errors": [],
@@ -3944,13 +3944,13 @@
    }
   },
   "error": null,
-  "tips": 55553,
+  "tips": 55567,
   "snapshots": 1230,
-  "unmapped_markets": 80320,
+  "unmapped_markets": 80331,
   "quote_matches": 775
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-19T14:11:43.995705+03:00",
+  "last_poll": "2026-12-19T14:23:58.025236+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -12497,7 +12497,7 @@
   },
   "football|D2|401885013": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-19T11:12:48.128075+00:00",
+   "checked_at": "2026-12-19T11:24:30.248852+00:00",
    "kickoff": "2026-12-19T15:00:00+03:00",
    "sport": "football",
    "id": "401885013",
@@ -12512,7 +12512,7 @@
   },
   "football|D2|401885019": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-19T11:12:49.366476+00:00",
+   "checked_at": "2026-12-19T11:24:31.377454+00:00",
    "kickoff": "2026-12-19T15:00:00+03:00",
    "sport": "football",
    "id": "401885019",
@@ -12527,7 +12527,7 @@
   },
   "football|D2|401885020": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-19T11:12:50.572699+00:00",
+   "checked_at": "2026-12-19T11:24:32.521002+00:00",
    "kickoff": "2026-12-19T15:00:00+03:00",
    "sport": "football",
    "id": "401885020",
@@ -136369,63 +136369,37 @@
   "usage_day": "2026-12-19",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 79,
+    "requests": 80,
     "tokens": 62902,
-    "rate_limited": 35
+    "rate_limited": 36
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 69,
-    "tokens": 68563,
-    "rate_limited": 25
+    "requests": 71,
+    "tokens": 70333,
+    "rate_limited": 26
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 83,
+    "requests": 85,
     "tokens": 0,
-    "rate_limited": 83
+    "rate_limited": 85
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 93,
+    "requests": 95,
     "tokens": 109707,
-    "rate_limited": 61
+    "rate_limited": 63
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 107,
-    "tokens": 190261,
+    "requests": 111,
+    "tokens": 195848,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2402
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1508
+    "tokens": 1750
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -136441,29 +136415,16 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2409
+    "tokens": 961
    },
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
-    "status": "unavailable",
-    "error": "ReadTimeout"
+    "status": 200,
+    "tokens": 1801
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/dmitriy-kuznecov-o-vozmozhnom-perehode-golovina-v-spartak-seychas-nevazhno-kakaya-krov-v-tebe-techet-2487819/",
-    "at": "2026-12-18T20:05:00.996360+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Дмитрий Кузнецов о возможном переходе Головина в «Спартак»: «Сейчас неважно, какая кровь в тебе течет?»",
-    "error": "AttributeError"
-   },
-   {
-    "id": "https://www.sport-express.ru/tennis/wta/news/andreeva-otreagirovala-na-priznanie-martines-trenerom-goda-po-versii-wta-2487825/",
-    "at": "2026-12-18T20:09:06.661606+00:00",
-    "status": "copyeditor_unavailable",
-    "title": "Андреева отреагировала на признание Мартинес тренером года по версии WTA"
-   },
    {
     "id": "jerry-cs2-smotryat-milliony-a-professionalizma-tam-kak-besplatnykh-skinov-v",
     "at": "2026-12-18T20:11:04.708663+00:00",
@@ -137016,33 +136977,37 @@
     "title": "Мур стал четвертым игроком в истории НХЛ, оформившим первый дубль за пределами Северной Америки",
     "review_reason": "",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/kluby-iz-francii-oae-i-saudovskoy-aravii-interesuyutsya-zaschitnikom-spartaka-dzhiku-2487992/",
+    "at": "2026-12-19T11:25:33.424724+00:00",
+    "status": "copyeditor_unavailable",
+    "title": "Клубы из Франции, ОАЭ и Саудовской Аравии интересуются защитником «Спартака» Джику"
+   },
+   {
+    "id": "andreyimmersion-sygral-boleye-45-tys-matchei-v-dota-2",
+    "at": "2026-12-19T11:27:47.105168+00:00",
+    "status": "embeddings_unavailable",
+    "title": "AndreyIMMERSION сыграл более 45 тыс. матчей в Dota 2",
+    "error": "AttributeError"
    }
   ],
   "deferred": {
-   "8afc6821ec72bfee4d1b": "2026-12-19T14:14:24.447423+03:00",
-   "6c63be08a117196dc95c": "2026-12-19T14:14:24.447423+03:00",
-   "db65b4bcbe3e7c8747f7": "2026-12-19T14:14:24.447423+03:00",
-   "8056781bd5b0e73917ad": "2026-12-19T14:14:24.447423+03:00",
-   "03cb0ee87c67e285d4c3": "2026-12-19T14:14:24.447423+03:00",
-   "d40352661d1eb2b43ea0": "2026-12-19T14:18:48.658842+03:00",
-   "02759079e0103b10f56e": "2026-12-19T14:18:48.658842+03:00",
-   "d289f57dc096bda72301": "2026-12-19T14:18:48.658842+03:00",
-   "647efe6c534765031b89": "2026-12-19T14:18:48.658842+03:00",
-   "ba69aaf4c2d243c63872": "2026-12-19T14:18:48.658842+03:00",
-   "04fecc276320ad850be0": "2026-12-19T14:18:48.658842+03:00",
-   "2a233a3bd82f3d54570d": "2026-12-19T14:12:35.365911+03:00",
-   "e01629183f7713c8f753": "2026-12-19T14:22:35.365911+03:00",
    "bbe2d6017d904fc2303c": "2026-12-19T14:27:38.006629+03:00",
    "54107e005cdab6f0eba4": "2026-12-19T14:27:38.006629+03:00",
-   "b38ed55dbe5dea3db19d": "2026-12-19T14:17:38.006629+03:00",
    "3c517b0752b4b8486767": "2026-12-19T14:27:38.006629+03:00",
    "03a7b01a5dcee6680f0e": "2026-12-19T14:27:38.006629+03:00",
    "bf6983047e02722fec5b": "2026-12-19T14:27:38.006629+03:00",
    "0e0d308740b50a99dbf5": "2026-12-19T14:31:43.995705+03:00",
-   "336afd07796f0576203f": "2026-12-19T14:21:43.995705+03:00",
    "fb2102d9a06b879b4883": "2026-12-19T14:31:43.995705+03:00",
    "edecdbe363265e677866": "2026-12-19T14:31:43.995705+03:00",
-   "fb351dafe70a458b6499": "2026-12-19T14:31:43.995705+03:00"
+   "fb351dafe70a458b6499": "2026-12-19T14:31:43.995705+03:00",
+   "d40352661d1eb2b43ea0": "2026-12-19T14:43:58.025236+03:00",
+   "313c88bde455e7dabc00": "2026-12-19T14:43:58.025236+03:00",
+   "2a233a3bd82f3d54570d": "2026-12-19T14:33:58.025236+03:00",
+   "e01629183f7713c8f753": "2026-12-19T14:43:58.025236+03:00",
+   "336afd07796f0576203f": "2026-12-19T14:33:58.025236+03:00",
+   "02759079e0103b10f56e": "2026-12-19T14:43:58.025236+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
