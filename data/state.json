@@ -1753,7 +1753,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-19T20:42:14.087553+03:00",
+ "news_next": "2026-12-19T20:44:26.304893+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3930,11 +3930,11 @@
    }
   },
   "source": {
-   "last_success": "2026-12-19T17:21:56.453155+00:00",
-   "parsed": 340,
-   "added": 69,
-   "discovered_matches": 27,
-   "pages": 16,
+   "last_success": "2026-12-19T17:42:26.304893+00:00",
+   "parsed": 330,
+   "added": 59,
+   "discovered_matches": 26,
+   "pages": 15,
    "errors": [],
    "parsed_by_sport": {
     "soccer": 50,
@@ -3946,13 +3946,13 @@
    }
   },
   "error": null,
-  "tips": 55984,
+  "tips": 56002,
   "snapshots": 1251,
-  "unmapped_markets": 80741,
-  "quote_matches": 782
+  "unmapped_markets": 80782,
+  "quote_matches": 783
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-19T20:40:14.087553+03:00",
+  "last_poll": "2026-12-19T20:42:26.304893+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -4932,7 +4932,7 @@
    "401875508": "pre",
    "401885366": "pre",
    "401896705": "pre",
-   "187616": "pre",
+   "187616": "in",
    "401899489": "pre",
    "401885014": "pre",
    "401874813": "pre",
@@ -137666,28 +137666,28 @@
   "usage_day": "2026-12-19",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 145,
+    "requests": 146,
     "tokens": 94783,
-    "rate_limited": 81
+    "rate_limited": 82
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 133,
+    "requests": 134,
     "tokens": 93390,
-    "rate_limited": 69
+    "rate_limited": 70
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 250,
+    "requests": 252,
     "tokens": 0,
-    "rate_limited": 250
+    "rate_limited": 252
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 260,
+    "requests": 262,
     "tokens": 109707,
-    "rate_limited": 228
+    "rate_limited": 230
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 380,
-    "tokens": 656968,
+    "requests": 382,
+    "tokens": 659388,
     "rate_limited": 0
    }
   },
@@ -137716,17 +137716,26 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2141
+    "tokens": 2420
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": "unavailable",
+    "error": "ReadTimeout"
    }
   ],
   "checks": [
-   {
-    "id": "andreyimmersion-sygral-boleye-45-tys-matchei-v-dota-2",
-    "at": "2026-12-19T11:20:02.520189+00:00",
-    "status": "embeddings_unavailable",
-    "title": "AndreyIMMERSION сыграл более 45 тыс. матчей в Dota 2",
-    "error": "AttributeError"
-   },
    {
     "id": "https://www.sport-express.ru/hockey/nhl/news/napadayuschiy-chikago-oliver-mur-chetvertym-iz-igrokom-v-istorii-nhl-oformil-pervyy-dubl-za-predelami-severnoy-ameriki-2487982/",
     "at": "2026-12-19T11:23:45.560656+00:00",
@@ -138298,14 +138307,15 @@
     "at": "2026-12-19T17:42:10.845865+00:00",
     "status": "no_valid_draft",
     "title": "Канчельскис — о «Спартаке»: «Их максимум в этом сезоне — борьба за третье место»"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/bulykin-o-vozmozhnom-perehode-golovina-v-spartak-sashe-ne-stoit-etogo-delat-uchityvaya-ego-armeyskoe-proshloe-2488060/",
+    "at": "2026-12-19T17:47:54.461663+00:00",
+    "status": "copyeditor_unavailable",
+    "title": "Булыкин о возможном переходе Головина в «Спартак»: «Саше не стоит этого делать, учитывая его армейское прошлое»"
    }
   ],
   "deferred": {
-   "74d3f9002b3c0979f6ab": "2026-12-19T20:41:56.453155+03:00",
-   "9521621fd43d5b54e22a": "2026-12-19T20:41:56.453155+03:00",
-   "5de5b8c8b7cd386de4d7": "2026-12-19T20:41:56.453155+03:00",
-   "76d17ac8133233e0cf86": "2026-12-19T20:41:56.453155+03:00",
-   "e080d411baf805c74c10": "2026-12-19T20:41:56.453155+03:00",
    "544adbc09153471be7de": "2026-12-19T20:47:34.572566+03:00",
    "20ee535067d8cd4cee82": "2026-12-19T20:47:34.572566+03:00",
    "c9cd29c7a2be516e4aa7": "2026-12-19T20:47:34.572566+03:00",
@@ -138321,7 +138331,13 @@
    "386d93c92b7ec327e64e": "2026-12-19T21:00:14.087553+03:00",
    "74faf9cf7881e98dbd20": "2026-12-19T21:00:14.087553+03:00",
    "51101402615ab27b1964": "2026-12-19T21:00:14.087553+03:00",
-   "224f6ad824e5e8291745": "2026-12-19T20:50:14.087553+03:00"
+   "224f6ad824e5e8291745": "2026-12-19T20:50:14.087553+03:00",
+   "74d3f9002b3c0979f6ab": "2026-12-19T21:02:26.304893+03:00",
+   "36a64c1fa06f7c921729": "2026-12-19T21:02:26.304893+03:00",
+   "5de5b8c8b7cd386de4d7": "2026-12-19T21:02:26.304893+03:00",
+   "76d17ac8133233e0cf86": "2026-12-19T20:52:26.304893+03:00",
+   "e080d411baf805c74c10": "2026-12-19T21:02:26.304893+03:00",
+   "9c9b6bd27ece9e5520d3": "2026-12-19T21:02:26.304893+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
