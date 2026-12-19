@@ -1753,7 +1753,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-19T20:44:26.304893+03:00",
+ "news_next": "2026-12-19T20:50:14.568091+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3952,7 +3952,7 @@
   "quote_matches": 783
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-19T20:42:26.304893+03:00",
+  "last_poll": "2026-12-19T20:48:14.568091+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -4929,7 +4929,7 @@
    "401882285": "in",
    "401884699": "in",
    "401896708": "in",
-   "401875508": "pre",
+   "401875508": "in",
    "401885366": "pre",
    "401896705": "pre",
    "187616": "in",
@@ -12506,7 +12506,7 @@
   },
   "football|P1|401885366": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-19T17:38:39.082387+00:00",
+   "checked_at": "2026-12-19T17:48:38.541628+00:00",
    "kickoff": "2026-12-19T21:00:00+03:00",
    "sport": "football",
    "id": "401885366",
@@ -12521,7 +12521,7 @@
   },
   "football|G1|401896705": {
    "reason": "edge_below_minimum",
-   "checked_at": "2026-12-19T17:38:39.840350+00:00",
+   "checked_at": "2026-12-19T17:48:39.302220+00:00",
    "kickoff": "2026-12-19T21:00:00+03:00",
    "sport": "football",
    "id": "401896705",
@@ -12552,7 +12552,7 @@
   },
   "football|I2|401899489": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-19T17:38:40.616436+00:00",
+   "checked_at": "2026-12-19T17:48:40.079592+00:00",
    "kickoff": "2026-12-19T21:30:00+03:00",
    "sport": "football",
    "id": "401899489",
@@ -137666,57 +137666,37 @@
   "usage_day": "2026-12-19",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 146,
+    "requests": 147,
     "tokens": 94783,
-    "rate_limited": 82
+    "rate_limited": 83
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 134,
+    "requests": 135,
     "tokens": 93390,
-    "rate_limited": 70
+    "rate_limited": 71
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 252,
+    "requests": 255,
     "tokens": 0,
-    "rate_limited": 252
+    "rate_limited": 255
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 262,
+    "requests": 265,
     "tokens": 109707,
-    "rate_limited": 230
+    "rate_limited": 233
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 382,
-    "tokens": 659388,
+    "requests": 387,
+    "tokens": 666453,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 429
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 429
-   },
-   {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2420
+    "tokens": 2490
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -137736,20 +137716,6 @@
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/hockey/nhl/news/napadayuschiy-chikago-oliver-mur-chetvertym-iz-igrokom-v-istorii-nhl-oformil-pervyy-dubl-za-predelami-severnoy-ameriki-2487982/",
-    "at": "2026-12-19T11:23:45.560656+00:00",
-    "status": "unsupported_name",
-    "title": "Мур стал четвертым игроком в истории НХЛ, оформившим первый дубль за пределами Северной Америки",
-    "review_reason": "",
-    "scores": null
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/kluby-iz-francii-oae-i-saudovskoy-aravii-interesuyutsya-zaschitnikom-spartaka-dzhiku-2487992/",
-    "at": "2026-12-19T11:25:33.424724+00:00",
-    "status": "copyeditor_unavailable",
-    "title": "Клубы из Франции, ОАЭ и Саудовской Аравии интересуются защитником «Спартака» Джику"
-   },
    {
     "id": "andreyimmersion-sygral-boleye-45-tys-matchei-v-dota-2",
     "at": "2026-12-19T11:27:47.105168+00:00",
@@ -138313,16 +138279,23 @@
     "at": "2026-12-19T17:47:54.461663+00:00",
     "status": "copyeditor_unavailable",
     "title": "Булыкин о возможном переходе Головина в «Спартак»: «Саше не стоит этого делать, учитывая его армейское прошлое»"
+   },
+   {
+    "id": "taz-o-bcgame-na-meidzhore-v-kakom-to-smysle-my-vospolzovalis-chitom-chtoby",
+    "at": "2026-12-19T17:50:55.164252+00:00",
+    "status": "embeddings_unavailable",
+    "title": "TaZ о BCGame на мейджоре: «В каком-то смысле мы воспользовались читом, чтобы ускорить процесс. Но в жизни не всё так просто»",
+    "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/kanchelskis-sovetuet-tyukavinu-pereyti-v-galatasaray-tam-liga-chempionov-ne-dumaya-nuzhno-ehat-2488088/",
+    "at": "2026-12-19T17:55:37.057601+00:00",
+    "status": "copyeditor_unavailable",
+    "title": "Канчельскис советует Тюкавину перейти в «Галатасарай»: «Там Лига чемпионов — не думая нужно ехать»"
    }
   ],
   "deferred": {
-   "544adbc09153471be7de": "2026-12-19T20:47:34.572566+03:00",
-   "20ee535067d8cd4cee82": "2026-12-19T20:47:34.572566+03:00",
-   "c9cd29c7a2be516e4aa7": "2026-12-19T20:47:34.572566+03:00",
-   "0d642939be2d0f55b24e": "2026-12-19T20:47:34.572566+03:00",
-   "0d27f6b7e7bb7f8f034b": "2026-12-19T20:48:13.971749+03:00",
    "924361386ff4dbe814b6": "2026-12-19T20:58:13.971749+03:00",
-   "2400591a839e83c3e65e": "2026-12-19T20:48:13.971749+03:00",
    "e08404f5143184b51533": "2026-12-19T20:58:13.971749+03:00",
    "b361f05e7ba895e61aa7": "2026-12-19T20:58:13.971749+03:00",
    "8223ee16c018e45d8875": "2026-12-19T20:58:13.971749+03:00",
@@ -138337,7 +138310,13 @@
    "5de5b8c8b7cd386de4d7": "2026-12-19T21:02:26.304893+03:00",
    "76d17ac8133233e0cf86": "2026-12-19T20:52:26.304893+03:00",
    "e080d411baf805c74c10": "2026-12-19T21:02:26.304893+03:00",
-   "9c9b6bd27ece9e5520d3": "2026-12-19T21:02:26.304893+03:00"
+   "9c9b6bd27ece9e5520d3": "2026-12-19T21:02:26.304893+03:00",
+   "2400591a839e83c3e65e": "2026-12-19T20:58:14.568091+03:00",
+   "0d27f6b7e7bb7f8f034b": "2026-12-19T20:58:14.568091+03:00",
+   "c9cd29c7a2be516e4aa7": "2026-12-19T21:08:14.568091+03:00",
+   "a8c61f631509170dac6d": "2026-12-19T21:08:14.568091+03:00",
+   "544adbc09153471be7de": "2026-12-19T21:08:14.568091+03:00",
+   "20ee535067d8cd4cee82": "2026-12-19T21:08:14.568091+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
