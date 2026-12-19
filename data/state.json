@@ -1744,7 +1744,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-19T10:56:26.648612+03:00",
+ "news_next": "2026-12-19T11:04:26.196493+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3942,7 +3942,7 @@
   "quote_matches": 770
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-19T10:56:26.422235+03:00",
+  "last_poll": "2026-12-19T10:58:26.196493+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -4824,7 +4824,7 @@
    "401877492": "post",
    "401877497": "post",
    "401877503": "post",
-   "401877493": "in",
+   "401877493": "post",
    "401892120": "post",
    "401892961": "pre",
    "401892962": "pre",
@@ -136201,53 +136201,48 @@
   "usage_day": "2026-12-19",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 60,
-    "tokens": 49380,
-    "rate_limited": 26
+    "requests": 62,
+    "tokens": 51045,
+    "rate_limited": 27
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 55,
+    "requests": 56,
     "tokens": 58779,
-    "rate_limited": 17
+    "rate_limited": 18
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 61,
+    "requests": 64,
     "tokens": 0,
-    "rate_limited": 61
+    "rate_limited": 64
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 62,
-    "tokens": 13752,
+    "requests": 67,
+    "tokens": 31168,
     "rate_limited": 58
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 97,
-    "tokens": 173794,
+    "requests": 98,
+    "tokens": 175857,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1599
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
     "status": 429
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 200,
-    "tokens": 975
+    "tokens": 2656
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 429
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 200,
+    "tokens": 3309
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -136258,24 +136253,16 @@
     "provider": "OPENROUTER_KEY",
     "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 200,
-    "tokens": 3857
+    "tokens": 4361
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2063
    }
   ],
   "checks": [
-   {
-    "id": "vilga-stala-trenerom-muzhskogo-akademicheskogo-sostava-team-nemesis-po-cs2",
-    "at": "2026-12-18T18:59:49.864837+00:00",
-    "status": "no_valid_draft",
-    "title": "Vilga стала тренером мужского академического состава Team Nemesis по CS2"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/mostovoy-ob-interese-zenita-k-denisovu-zhal-chto-v-spartake-emu-ne-nahoditsya-mesta-2487781/",
-    "at": "2026-12-18T19:07:14.210819+00:00",
-    "status": "quality_threshold",
-    "title": "Мостовой об интересе «Зенита» к Денисову: «Жаль, что в «Спартаке» ему не находится места»",
-    "review_reason": "Исправь замечания: not_long_copy, complete_sentences. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
-    "scores": null
-   },
    {
     "id": "jerry-cs2-smotryat-milliony-a-professionalizma-tam-kak-besplatnykh-skinov-v",
     "at": "2026-12-18T19:11:44.951868+00:00",
@@ -136827,14 +136814,24 @@
     "status": "embeddings_unavailable",
     "title": "Губерниев: «Возвращение Головина в РПЛ усилит и «Спартак», и нашу лигу в целом»",
     "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-zenitu-predlozhili-napadayuschego-sbornoy-ekvadora-arroyo-2487902/",
+    "at": "2026-12-19T08:00:58.055109+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Источник: «Зениту» предложили нападающего сборной Эквадора Арройо",
+    "error": "AttributeError"
+   },
+   {
+    "id": "federatsiya-kibersporta-ukrainy-razreshila-igrat-v-odnikh-komandakh-s",
+    "at": "2026-12-19T08:04:14.799986+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Федерация киберспорта Украины разрешила играть в одних командах с россиянами — ранее за это банили s1mple, Yatoro и других",
+    "error": "AttributeError"
    }
   ],
   "deferred": {
-   "e5357d05bfcf59f44484": "2026-12-19T10:58:16.548482+03:00",
-   "8056781bd5b0e73917ad": "2026-12-19T10:58:16.548482+03:00",
-   "b1c6fd0749159611cf78": "2026-12-19T10:55:32.792936+03:00",
    "88777b99914c4fe7eaef": "2026-12-19T11:05:32.792936+03:00",
-   "346ea976610393d248f0": "2026-12-19T10:55:32.792936+03:00",
    "3c517b0752b4b8486767": "2026-12-19T11:05:32.792936+03:00",
    "03cb0ee87c67e285d4c3": "2026-12-19T11:05:32.792936+03:00",
    "ba69aaf4c2d243c63872": "2026-12-19T11:05:32.792936+03:00",
@@ -136843,7 +136840,13 @@
    "647efe6c534765031b89": "2026-12-19T11:14:26.648612+03:00",
    "04fecc276320ad850be0": "2026-12-19T11:14:26.648612+03:00",
    "edecdbe363265e677866": "2026-12-19T11:14:26.648612+03:00",
-   "84069ad1b3df3a7edefc": "2026-12-19T11:14:26.648612+03:00"
+   "84069ad1b3df3a7edefc": "2026-12-19T11:14:26.648612+03:00",
+   "b1c6fd0749159611cf78": "2026-12-19T11:08:26.196493+03:00",
+   "e5357d05bfcf59f44484": "2026-12-19T11:18:26.196493+03:00",
+   "346ea976610393d248f0": "2026-12-19T11:08:26.196493+03:00",
+   "4756346615df6c66f681": "2026-12-19T11:18:26.196493+03:00",
+   "8056781bd5b0e73917ad": "2026-12-19T11:18:26.196493+03:00",
+   "af15c59edd39793fe202": "2026-12-19T11:18:26.196493+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
