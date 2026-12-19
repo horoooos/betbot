@@ -539,7 +539,7 @@
   "vladragovsky-sdelal-kosplei-na-vzryvchatku-iz-cs2",
   "https://www.sport-express.ru/football/rfpl/news/v-koncovkah-matchey-rpl-pokazano-v-pyat-raz-bolshe-kartochek-chem-v-debyute-2487894/"
  ],
- "news_i": 4,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1744,7 +1744,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-19T10:51:32.792936+03:00",
+ "news_next": "2026-12-19T10:56:26.648612+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3942,7 +3942,7 @@
   "quote_matches": 770
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-19T10:52:26.740120+03:00",
+  "last_poll": "2026-12-19T10:54:26.648612+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -136201,23 +136201,23 @@
   "usage_day": "2026-12-19",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 58,
-    "tokens": 47781,
-    "rate_limited": 25
+    "requests": 60,
+    "tokens": 49380,
+    "rate_limited": 26
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 53,
-    "tokens": 57804,
-    "rate_limited": 16
+    "requests": 55,
+    "tokens": 58779,
+    "rate_limited": 17
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 60,
+    "requests": 61,
     "tokens": 0,
-    "rate_limited": 60
+    "rate_limited": 61
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 61,
-    "tokens": 9895,
+    "requests": 62,
+    "tokens": 13752,
     "rate_limited": 58
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
@@ -136231,29 +136231,37 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1506
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 880
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
     "tokens": 1599
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 975
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 200,
+    "tokens": 3857
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/rinat-bilyaletdinov-o-vozmozhnom-naznachenii-berdyeva-v-lokomotiv-komande-nuzhen-chelovek-s-opytom-2487817/",
-    "at": "2026-12-18T18:58:50.134875+00:00",
-    "status": "embeddings_unavailable",
-    "title": "Ринат Билялетдинов о возможном назначении Бердыева в «Локомотив»: «Команде нужен человек с опытом»",
-    "error": "AttributeError"
-   },
    {
     "id": "vilga-stala-trenerom-muzhskogo-akademicheskogo-sostava-team-nemesis-po-cs2",
     "at": "2026-12-18T18:59:49.864837+00:00",
@@ -136812,18 +136820,16 @@
     "status": "embeddings_unavailable",
     "title": "Федерация киберспорта Украины разрешила играть в одних командах с россиянами — ранее за это банили s1mple, Yatoro и других",
     "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/guberniev-vozvraschenie-golovina-v-rpl-usilit-i-spartak-i-nashu-ligu-v-celom-2487914/",
+    "at": "2026-12-19T07:55:45.697085+00:00",
+    "status": "embeddings_unavailable",
+    "title": "Губерниев: «Возвращение Головина в РПЛ усилит и «Спартак», и нашу лигу в целом»",
+    "error": "AttributeError"
    }
   ],
   "deferred": {
-   "e0a98402201f5a4ca4d9": "2026-12-19T10:48:10.775853+03:00",
-   "7b6c12126409d9e3bf7b": "2026-12-19T10:48:10.775853+03:00",
-   "647efe6c534765031b89": "2026-12-19T10:48:10.775853+03:00",
-   "04fecc276320ad850be0": "2026-12-19T10:48:10.775853+03:00",
-   "edecdbe363265e677866": "2026-12-19T10:48:10.775853+03:00",
-   "4756346615df6c66f681": "2026-12-19T10:52:10.335884+03:00",
-   "84069ad1b3df3a7edefc": "2026-12-19T10:52:10.335884+03:00",
-   "af15c59edd39793fe202": "2026-12-19T10:52:10.335884+03:00",
-   "4da7b257a11384bd4522": "2026-12-19T10:48:16.548482+03:00",
    "e5357d05bfcf59f44484": "2026-12-19T10:58:16.548482+03:00",
    "8056781bd5b0e73917ad": "2026-12-19T10:58:16.548482+03:00",
    "b1c6fd0749159611cf78": "2026-12-19T10:55:32.792936+03:00",
@@ -136831,7 +136837,13 @@
    "346ea976610393d248f0": "2026-12-19T10:55:32.792936+03:00",
    "3c517b0752b4b8486767": "2026-12-19T11:05:32.792936+03:00",
    "03cb0ee87c67e285d4c3": "2026-12-19T11:05:32.792936+03:00",
-   "ba69aaf4c2d243c63872": "2026-12-19T11:05:32.792936+03:00"
+   "ba69aaf4c2d243c63872": "2026-12-19T11:05:32.792936+03:00",
+   "7b6c12126409d9e3bf7b": "2026-12-19T11:14:26.648612+03:00",
+   "4da7b257a11384bd4522": "2026-12-19T11:04:26.648612+03:00",
+   "647efe6c534765031b89": "2026-12-19T11:14:26.648612+03:00",
+   "04fecc276320ad850be0": "2026-12-19T11:14:26.648612+03:00",
+   "edecdbe363265e677866": "2026-12-19T11:14:26.648612+03:00",
+   "84069ad1b3df3a7edefc": "2026-12-19T11:14:26.648612+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
