@@ -546,7 +546,7 @@
   "smi-wildcard-vremenno-zakryla-sostav-po-cs2-posle-snizheniya-dokhoda-ot-stikerov",
   "https://www.sport-express.ru/tennis/wta/news/kafelnikov-otreagiroval-na-reshenie-itf-ob-otmene-zhenskogo-turnira-v-finlyandii-iz-za-ogranicheniy-na-vezd-rossiyan-2487908/"
  ],
- "news_i": 0,
+ "news_i": 4,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1753,7 +1753,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-19T15:43:34.076259+03:00",
+ "news_next": "2026-12-19T15:49:53.345637+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3952,7 +3952,7 @@
   "quote_matches": 775
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-19T15:41:53.288735+03:00",
+  "last_poll": "2026-12-19T15:43:53.345637+03:00",
   "cursor": "847",
   "posts": [
    {
@@ -136845,49 +136845,32 @@
   "usage_day": "2026-12-19",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 94,
+    "requests": 95,
     "tokens": 70929,
-    "rate_limited": 45
+    "rate_limited": 46
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 84,
+    "requests": 85,
     "tokens": 75992,
-    "rate_limited": 35
+    "rate_limited": 36
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 114,
+    "requests": 118,
     "tokens": 0,
-    "rate_limited": 114
+    "rate_limited": 118
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 124,
+    "requests": 128,
     "tokens": 109707,
-    "rate_limited": 92
+    "rate_limited": 96
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 163,
-    "tokens": 283454,
+    "requests": 169,
+    "tokens": 294391,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1515
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 429
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1030
-   },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
@@ -136907,16 +136890,70 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1831
+    "tokens": 2179
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1289
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2036
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2132
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2123
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 429
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1178
    }
   ],
   "checks": [
-   {
-    "id": "vilga-stala-trenerom-muzhskogo-akademicheskogo-sostava-team-nemesis-po-cs2",
-    "at": "2026-12-18T20:57:46.535909+00:00",
-    "status": "no_valid_draft",
-    "title": "Vilga стала тренером мужского академического состава Team Nemesis по CS2"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-agalarov-blizok-k-perehodu-iz-mahachkalinskogo-dinamo-v-rubin-2487828/",
     "at": "2026-12-18T21:01:55.104658+00:00",
@@ -137475,14 +137512,17 @@
     "status": "embeddings_unavailable",
     "title": "AndreyIMMERSION сыграл более 45 тыс. матчей в Dota 2",
     "error": "AttributeError"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/kluby-iz-francii-oae-i-saudovskoy-aravii-interesuyutsya-zaschitnikom-spartaka-dzhiku-2487992/",
+    "at": "2026-12-19T12:49:00.430722+00:00",
+    "status": "editor_rejected",
+    "title": "Клубы из Франции, ОАЭ и Саудовской Аравии интересуются защитником «Спартака» Джику",
+    "review_reason": "В абзаце 0 и 1 числа 32 не подтверждены конкретными фрагментами из evidence.",
+    "scores": null
    }
   ],
   "deferred": {
-   "bbe2d6017d904fc2303c": "2026-12-19T15:38:43.855850+03:00",
-   "1651aba1f4678039e393": "2026-12-19T15:38:43.855850+03:00",
-   "2a233a3bd82f3d54570d": "2026-12-19T15:38:43.855850+03:00",
-   "54107e005cdab6f0eba4": "2026-12-19T15:38:43.855850+03:00",
-   "8afc6821ec72bfee4d1b": "2026-12-19T15:38:43.855850+03:00",
    "3c517b0752b4b8486767": "2026-12-19T15:46:04.094179+03:00",
    "8056781bd5b0e73917ad": "2026-12-19T15:46:04.094179+03:00",
    "03cb0ee87c67e285d4c3": "2026-12-19T15:46:04.094179+03:00",
@@ -137501,7 +137541,12 @@
    "56bead68f93d3d3f4a95": "2026-12-19T15:54:37.807229+03:00",
    "313c88bde455e7dabc00": "2026-12-19T15:54:37.807229+03:00",
    "02759079e0103b10f56e": "2026-12-19T15:54:37.807229+03:00",
-   "6c63be08a117196dc95c": "2026-12-19T15:57:34.076259+03:00"
+   "6c63be08a117196dc95c": "2026-12-19T15:57:34.076259+03:00",
+   "bbe2d6017d904fc2303c": "2026-12-19T16:03:53.345637+03:00",
+   "1651aba1f4678039e393": "2026-12-19T16:03:53.345637+03:00",
+   "2a233a3bd82f3d54570d": "2026-12-19T16:03:53.345637+03:00",
+   "54107e005cdab6f0eba4": "2026-12-19T16:03:53.345637+03:00",
+   "8afc6821ec72bfee4d1b": "2026-12-19T16:03:53.345637+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
