@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/bulykin-schitaet-naznachenie-berdyeva-v-lokomotiv-riskovannym-2488077/",
   "https://www.sport-express.ru/hockey/nhl/news/minnesota-monreal-kaprizov-zabil-23-y-gol-v-sezone-nhl-video-shayby-20-dekabrya-2026-2488175/"
  ],
- "news_i": 5,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1712,7 +1712,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-20T10:07:59.684856+03:00",
+ "news_next": "2026-12-20T10:14:00.117411+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3925,7 +3925,7 @@
   "quote_matches": 809
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-20T10:05:59.684856+03:00",
+  "last_poll": "2026-12-20T10:08:00.117411+03:00",
   "cursor": "854",
   "posts": [
    {
@@ -139021,13 +139021,13 @@
   "usage_day": "2026-12-20",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 9,
-    "tokens": 10420,
+    "requests": 12,
+    "tokens": 15309,
     "rate_limited": 2
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 9,
-    "tokens": 14012,
+    "requests": 11,
+    "tokens": 18966,
     "rate_limited": 0
    }
   },
@@ -139036,47 +139036,34 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1879
+    "tokens": 2062
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
-    "status": 429
+    "status": 200,
+    "tokens": 1049
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1178
+    "tokens": 2355
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 2168
+    "tokens": 2599
    },
    {
     "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 2001
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1120
+    "tokens": 1778
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/koloskov-perehod-tyukavina-v-galatasaray-stanet-oshibkoy-2488017/",
-    "at": "2026-12-19T13:02:09.925149+00:00",
-    "status": "quality_threshold",
-    "title": "Колосков: «Переход Тюкавина в «Галатасарай» станет ошибкой»",
-    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/mls/news/myuller-raskritikoval-uroven-futbolistov-mls-posle-zavoevaniya-chempionskogo-titula-s-vankuverom-2487991/",
     "at": "2026-12-19T13:09:48.626765+00:00",
@@ -139642,15 +139629,17 @@
     "title": "«Атланта» переиграла «Орландо», «Даллас» победил «Чикаго», у Флэгга 48 очков",
     "review_reason": "В абзаце 2 утверждается, что Купер Флэгг оформил дабл‑дабл, однако в предоставленных источниках (S1.6, S1.12) указано только количество очков (48) и статистика по очкам соперников, но нет данных о подборах или передачах, подтверждающих дабл‑дабл. Поэтому факт не подтверждён.",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/hockey/nhl/news/luchshie-bombardiry-nhl-20-dekabrya-2026-top-10-lidery-po-ochkam-makdevid-drayzaytl-kaprizov-2488220/",
+    "at": "2026-12-20T07:08:52.924830+00:00",
+    "status": "paragraph_number_mismatch",
+    "title": "Лучшие бомбардиры НХЛ на 20 декабря: Макдэвид лидирует, Капризов — четвертый",
+    "review_reason": "Неверно выбраны подтверждения чисел для абзацев: [{\"index\": 2, \"numbers\": [\"4\"]}]. Проверь candidate_evidence, выбери фрагменты с этими числами и тем же событием. Сам текст и числа не меняй.",
+    "scores": null
    }
   ],
   "deferred": {
-   "48b46761ecbd4fb346fa": "2026-12-20T10:07:35.801639+03:00",
-   "ca658a51f3f481737598": "2026-12-20T10:07:35.801639+03:00",
-   "7d765c1942022f65442b": "2026-12-20T10:07:35.801639+03:00",
-   "20b68a5b088c2c5bd77c": "2026-12-20T10:07:35.801639+03:00",
-   "3de3982a01dc466711c3": "2026-12-20T10:07:35.801639+03:00",
-   "763374505337750a3591": "2026-12-20T10:07:35.801639+03:00",
    "826ce6d5b2700696f3b8": "2026-12-20T10:09:35.940790+03:00",
    "454d186e4863beb5e6d6": "2026-12-20T10:09:35.940790+03:00",
    "4c7dc99fcf9c956770a4": "2026-12-20T10:09:35.940790+03:00",
@@ -139671,7 +139660,9 @@
    "33139e0263d22bc917c1": "2026-12-20T10:25:59.684856+03:00",
    "6cbf717f6455c21d3a75": "2026-12-20T10:25:59.684856+03:00",
    "c4decf03ae1f780fe2d8": "2026-12-20T10:25:59.684856+03:00",
-   "058fa5702e2de06509a7": "2026-12-20T10:25:59.684856+03:00"
+   "058fa5702e2de06509a7": "2026-12-20T10:25:59.684856+03:00",
+   "6c6d24210e51753eafc4": "2026-12-20T10:28:00.117411+03:00",
+   "96f64916dbb13c5cfa86": "2026-12-20T10:28:00.117411+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
