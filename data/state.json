@@ -1571,7 +1571,7 @@
  "value_day": "2026-12-20",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-20",
- "site_stamp": "1940|13094|2026-12-20 12|6|a57758b8473160af",
+ "site_stamp": "1940|13096|2026-12-20 12|6|379fd02f0efb2b1a",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1754,7 +1754,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 13094,
+ "dz_last": 13096,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -3932,7 +3932,7 @@
   "quote_matches": 811
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-20T12:26:53.394775+03:00",
+  "last_poll": "2026-12-20T12:28:54.152302+03:00",
   "cursor": "857",
   "posts": [
    {
@@ -4981,21 +4981,6 @@
   }
  },
  "forecast_decisions": {
-  "football|E0|401878744": {
-   "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-12T14:54:31.774647+00:00",
-   "kickoff": "2026-12-12T18:00:00+03:00",
-   "sport": "football",
-   "id": "401878744",
-   "home": "Ипсвич Таун",
-   "away": "Ньюкасл",
-   "priced_markets": 6,
-   "market": "ТМ 3.5",
-   "probability": 0.6627,
-   "odds": 1.4,
-   "edge": -0.07222,
-   "estimated": true
-  },
   "football|E0|401878743": {
    "reason": "no_qualified_real_market",
    "checked_at": "2026-12-12T14:54:33.754403+00:00",
@@ -12517,6 +12502,22 @@
    "probability": 0.4876,
    "odds": 1.91,
    "edge": -0.06868,
+   "estimated": false
+  },
+  "football|T1|401888362": {
+   "reason": "published",
+   "checked_at": "2026-12-20T09:29:29.398481+00:00",
+   "kickoff": "2026-12-20T13:30:00+03:00",
+   "sport": "football",
+   "id": "401888362",
+   "home": "Генчлербирлиги",
+   "away": "Чорум",
+   "market": "ТБ 2.5",
+   "strategy": "external_trial",
+   "source_count": 12,
+   "probability": 0.5059,
+   "odds": 1.83,
+   "edge": -0.0742,
    "estimated": false
   }
  },
@@ -75151,6 +75152,139 @@
        "published_at": "2026-12-20T05:35:00+00:00",
        "observed_at": "2026-12-20T06:37:35.929391+00:00",
        "odds": 1.89,
+       "price_kind": "author_recorded"
+      }
+     ]
+    }
+   },
+   "football|T1|401888362": {
+    "status": "open",
+    "id": "401888362",
+    "sport": "football",
+    "div": "T1",
+    "kickoff": "2026-12-20T13:30:00+03:00",
+    "published_at": "2026-12-20T09:29:25.863048+00:00",
+    "msg_id": 13095,
+    "tip": {
+     "key": "O25",
+     "label": "ТБ 2.5",
+     "p": 0.5059,
+     "odds": 1.83,
+     "est": false,
+     "stake": 0.5,
+     "strategy": "external_trial",
+     "selection_mode": "external_fallback",
+     "trial_expires_at": null,
+     "probability_origin": "baseline_model",
+     "model_edge": -0.07422,
+     "source_count": 12,
+     "source_refs": [
+      {
+       "author": "/predictors/vyacheslav-eliseev",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/20-12-2026-genclerbirligi-corum",
+       "published_at": "2026-12-19T05:37:00+00:00",
+       "observed_at": "2026-12-19T05:44:25.831708+00:00",
+       "odds": 1.85,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/georgii-romasov-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/20-12-2026-genclerbirligi-corum",
+       "published_at": "2026-12-19T05:38:00+00:00",
+       "observed_at": "2026-12-19T05:44:25.831708+00:00",
+       "odds": 1.85,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/ivan-sia",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/20-12-2026-genclerbirligi-corum",
+       "published_at": "2026-12-19T06:04:00+00:00",
+       "observed_at": "2026-12-19T06:06:09.365983+00:00",
+       "odds": 1.85,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/russian-parovoz-4",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/20-12-2026-genclerbirligi-corum",
+       "published_at": "2026-12-19T06:41:00+00:00",
+       "observed_at": "2026-12-19T06:46:10.611242+00:00",
+       "odds": 1.85,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/cetvertoe-yanvarya",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/20-12-2026-genclerbirligi-corum",
+       "published_at": "2026-12-19T20:24:00+00:00",
+       "observed_at": "2026-12-19T20:32:34.497338+00:00",
+       "odds": 1.84,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/marat-zokoev-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/20-12-2026-genclerbirligi-corum",
+       "published_at": "2026-12-19T20:42:00+00:00",
+       "observed_at": "2026-12-19T20:52:34.866206+00:00",
+       "odds": 1.84,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/pavel-kareliya",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/20-12-2026-genclerbirligi-corum",
+       "published_at": "2026-12-19T22:32:00+00:00",
+       "observed_at": "2026-12-19T22:38:46.069802+00:00",
+       "odds": 1.84,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/lucky-winner",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/20-12-2026-genclerbirligi-corum",
+       "published_at": "2026-12-19T22:55:00+00:00",
+       "observed_at": "2026-12-19T22:59:40.191846+00:00",
+       "odds": 1.84,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/vlad-trovlad-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/20-12-2026-genclerbirligi-corum",
+       "published_at": "2026-12-19T23:45:00+00:00",
+       "observed_at": "2026-12-20T09:02:53.238937+00:00",
+       "odds": 1.84,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/yurii-cibrikov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/20-12-2026-genclerbirligi-corum",
+       "published_at": "2026-12-19T23:58:00+00:00",
+       "observed_at": "2026-12-20T00:00:48.162786+00:00",
+       "odds": 1.84,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksandr-tkacenko-15",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/20-12-2026-genclerbirligi-corum",
+       "published_at": "2026-12-20T01:18:00+00:00",
+       "observed_at": "2026-12-20T01:23:03.770500+00:00",
+       "odds": 1.84,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/kairat-iskandirov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/20-12-2026-genclerbirligi-corum",
+       "published_at": "2026-12-20T02:01:00+00:00",
+       "observed_at": "2026-12-20T02:05:04.160761+00:00",
+       "odds": 1.84,
        "price_kind": "author_recorded"
       }
      ]
