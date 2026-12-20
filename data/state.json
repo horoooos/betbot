@@ -1572,7 +1572,7 @@
  "value_day": "2026-12-20",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-20",
- "site_stamp": "1952|13214|2026-12-21 01|6|d2afd2e6a9a0ec8c",
+ "site_stamp": "1952|13215|2026-12-21 01|6|d2afd2e6a9a0ec8c",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1712,7 +1712,7 @@
  "streak_day": {
   "2026-12-20": 2
  },
- "news_next": "2026-12-21T01:08:57.649226+03:00",
+ "news_next": "2026-12-21T01:14:57.814734+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -1753,7 +1753,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 13214,
+ "dz_last": 13215,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -3958,7 +3958,7 @@
   "quote_matches": 822
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-21T01:06:57.649226+03:00",
+  "last_poll": "2026-12-21T01:08:57.814734+03:00",
   "cursor": "871",
   "posts": [
    {
@@ -4831,7 +4831,7 @@
    "187617": "post",
    "401891811": "post",
    "401892970": "post",
-   "401892971": "pre",
+   "401892971": "in",
    "401892973": "pre",
    "401892972": "pre",
    "401892974": "pre",
@@ -12439,7 +12439,7 @@
   },
   "hockey|NHL|401892972": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-20T21:58:35.174071+00:00",
+   "checked_at": "2026-12-20T22:09:19.097953+00:00",
    "kickoff": "2026-12-21T02:00:00+03:00",
    "sport": "hockey",
    "id": "401892972",
@@ -12454,7 +12454,7 @@
   },
   "basketball|NBA|401910152": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-20T21:58:37.611994+00:00",
+   "checked_at": "2026-12-20T22:09:21.555614+00:00",
    "kickoff": "2026-12-21T02:00:00+03:00",
    "sport": "basketball",
    "id": "401910152",
@@ -12469,7 +12469,7 @@
   },
   "basketball|NBA|401910153": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-20T21:58:40.121335+00:00",
+   "checked_at": "2026-12-20T22:09:23.763637+00:00",
    "kickoff": "2026-12-21T02:00:00+03:00",
    "sport": "basketball",
    "id": "401910153",
@@ -141014,28 +141014,28 @@
   "usage_day": "2026-12-21",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 21,
+    "requests": 22,
     "tokens": 21712,
-    "rate_limited": 4
+    "rate_limited": 5
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 13,
-    "tokens": 15408,
-    "rate_limited": 2
+    "requests": 15,
+    "tokens": 17141,
+    "rate_limited": 3
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 2,
+    "requests": 3,
     "tokens": 0,
-    "rate_limited": 2
+    "rate_limited": 3
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 3,
+    "requests": 4,
     "tokens": 0,
     "rate_limited": 0
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 3,
-    "tokens": 4110,
+    "requests": 4,
+    "tokens": 5078,
     "rate_limited": 0
    }
   },
@@ -141043,13 +141043,13 @@
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1591
+    "status": 429
    },
    {
     "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 429
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1733
    },
    {
     "provider": "GROQ_KEY",
@@ -141070,56 +141070,10 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1144
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1630
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1737
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1692
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 400
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1105
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1646
+    "tokens": 968
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/koloskov-perehod-tyukavina-v-galatasaray-stanet-oshibkoy-2488017/",
-    "at": "2026-12-19T16:16:40.179587+00:00",
-    "status": "copyeditor_unavailable",
-    "title": "Колосков: «Переход Тюкавина в «Галатасарай» станет ошибкой»"
-   },
    {
     "id": "andreyimmersion-sygral-boleye-45-tys-matchei-v-dota-2",
     "at": "2026-12-19T16:21:31.472440+00:00",
@@ -141673,6 +141627,12 @@
     "title": "Ротенберг сообщил, что «Локомотив» завершает 2026 год с прибылью",
     "review_reason": "Неверно выбраны подтверждения чисел для абзацев: [{\"index\": 0, \"numbers\": [\"2026\"]}]. Проверь candidate_evidence, выбери фрагменты с этими числами и тем же событием. Сам текст и числа не меняй.",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/kuznecov-schitaet-chto-cska-dolzhen-naznachit-rossiyskogo-trenera-evropa-nam-sankcii-a-my-ih-zdes-kormim-2488424/",
+    "at": "2026-12-20T22:10:58.215287+00:00",
+    "status": "copyeditor_unavailable",
+    "title": "Кузнецов считает, что ЦСКА должен назначить российского тренера: «Европа нам санкции — а мы их здесь кормим»"
    }
   ],
   "deferred": {
@@ -141717,7 +141677,10 @@
    "1e64f6336ecc3dfb2e64": "2026-12-21T01:26:57.649226+03:00",
    "1c632dd483b42e67402c": "2026-12-21T01:26:57.649226+03:00",
    "5449a04e15e47281d222": "2026-12-21T01:26:57.649226+03:00",
-   "79bb6cc2d15681620f18": "2026-12-21T01:26:57.649226+03:00"
+   "79bb6cc2d15681620f18": "2026-12-21T01:26:57.649226+03:00",
+   "9d37bffc8f484e5ef243": "2026-12-21T01:18:57.814734+03:00",
+   "f980ef62fef2251556db": "2026-12-21T01:28:57.814734+03:00",
+   "6fa248a33f99093f967b": "2026-12-21T01:28:57.814734+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
