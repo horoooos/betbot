@@ -1576,7 +1576,7 @@
  "value_day": "2026-12-19",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-19",
- "site_stamp": "1937|13068|2026-12-20 05|6|69048aa045142672",
+ "site_stamp": "1937|13070|2026-12-20 05|6|659e9db8f2ddd620",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1758,7 +1758,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 13068,
+ "dz_last": 13070,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -2099,7 +2099,7 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 13068,
+ "vk_story_last": 13070,
  "vk_story_err": null,
  "push_weekly": "2026-51",
  "vk_story_at": 1797717590.6463618,
@@ -3925,7 +3925,7 @@
   "quote_matches": 801
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-20T05:40:43.724871+03:00",
+  "last_poll": "2026-12-20T05:42:43.432676+03:00",
   "cursor": "853",
   "posts": [
    {
@@ -12501,15 +12501,16 @@
    "estimated": true
   },
   "hockey|NHL|401892969": {
-   "reason": "edge_below_minimum",
-   "checked_at": "2026-12-20T02:33:02.929668+00:00",
+   "reason": "published",
+   "checked_at": "2026-12-20T02:43:11.603852+00:00",
    "kickoff": "2026-12-20T06:00:00+03:00",
    "sport": "hockey",
    "id": "401892969",
    "home": "Ванкувер",
    "away": "Сан-Хосе",
-   "priced_markets": 4,
    "market": "П2 (с ОТ и буллитами)",
+   "strategy": "external_trial",
+   "source_count": 20,
    "probability": 0.6038,
    "odds": 1.59,
    "edge": -0.03996,
@@ -74872,6 +74873,211 @@
        "published_at": "2026-12-19T21:30:00+00:00",
        "observed_at": "2026-12-19T21:36:10.715146+00:00",
        "odds": 1.9,
+       "price_kind": "author_recorded"
+      }
+     ]
+    }
+   },
+   "hockey|NHL|401892969": {
+    "status": "open",
+    "id": "401892969",
+    "sport": "hockey",
+    "div": "NHL",
+    "kickoff": "2026-12-20T06:00:00+03:00",
+    "published_at": "2026-12-20T02:43:07.875262+00:00",
+    "msg_id": 13069,
+    "tip": {
+     "key": "HK_ML_A",
+     "label": "П2 (с ОТ и буллитами)",
+     "p": 0.6038,
+     "odds": 1.59,
+     "est": false,
+     "stake": 0.5,
+     "strategy": "external_trial",
+     "selection_mode": "external_fallback",
+     "trial_expires_at": null,
+     "probability_origin": "baseline_model",
+     "model_edge": -0.03998,
+     "source_count": 20,
+     "source_refs": [
+      {
+       "author": "/predictors/vyacheslav-nezhdanov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/20-12-2026-vancouver-canucks-san-jose-sharks",
+       "published_at": "2026-12-18T23:53:00+00:00",
+       "observed_at": "2026-12-19T00:06:15.678704+00:00",
+       "odds": 1.6,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/pozhilaya-vanga",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/20-12-2026-vancouver-canucks-san-jose-sharks",
+       "published_at": "2026-12-19T03:22:00+00:00",
+       "observed_at": "2026-12-19T03:39:30.574347+00:00",
+       "odds": 1.61,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/saso-savoshhenko",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/20-12-2026-vancouver-canucks-san-jose-sharks",
+       "published_at": "2026-12-19T05:09:00+00:00",
+       "observed_at": "2026-12-19T05:22:25.704634+00:00",
+       "odds": 1.61,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/black-cernaia-mamba-mamba",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/20-12-2026-vancouver-canucks-san-jose-sharks",
+       "published_at": "2026-12-19T06:40:00+00:00",
+       "observed_at": "2026-12-19T06:46:10.611242+00:00",
+       "odds": 1.61,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/yuriy-antropov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/20-12-2026-vancouver-canucks-san-jose-sharks",
+       "published_at": "2026-12-19T08:29:00+00:00",
+       "observed_at": "2026-12-19T12:34:37.807229+00:00",
+       "odds": 1.6,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/dannil-mazur",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/20-12-2026-vancouver-canucks-san-jose-sharks",
+       "published_at": "2026-12-19T10:47:00+00:00",
+       "observed_at": "2026-12-19T10:58:48.658842+00:00",
+       "odds": 1.6,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/sivan2",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/20-12-2026-vancouver-canucks-san-jose-sharks",
+       "published_at": "2026-12-19T18:31:00+00:00",
+       "observed_at": "2026-12-19T18:47:06.328902+00:00",
+       "odds": 1.6,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/artem-278",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/20-12-2026-vancouver-canucks-san-jose-sharks",
+       "published_at": "2026-12-19T19:02:00+00:00",
+       "observed_at": "2026-12-19T19:07:11.773884+00:00",
+       "odds": 1.6,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/vladisla4w",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/20-12-2026-vancouver-canucks-san-jose-sharks",
+       "published_at": "2026-12-19T19:02:00+00:00",
+       "observed_at": "2026-12-19T19:07:11.773884+00:00",
+       "odds": 1.6,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/germankohno",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/20-12-2026-vancouver-canucks-san-jose-sharks",
+       "published_at": "2026-12-19T20:06:00+00:00",
+       "observed_at": "2026-12-19T20:11:36.844899+00:00",
+       "odds": 1.6,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/kirill-kifir",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/20-12-2026-vancouver-canucks-san-jose-sharks",
+       "published_at": "2026-12-19T20:07:00+00:00",
+       "observed_at": "2026-12-19T20:11:36.844899+00:00",
+       "odds": 1.6,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/qwerty-16",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/20-12-2026-vancouver-canucks-san-jose-sharks",
+       "published_at": "2026-12-19T20:23:00+00:00",
+       "observed_at": "2026-12-19T20:32:34.497338+00:00",
+       "odds": 1.6,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/yfvyfvvfyvfyvfy-fvfyvfyvfy",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/20-12-2026-vancouver-canucks-san-jose-sharks",
+       "published_at": "2026-12-19T21:07:00+00:00",
+       "observed_at": "2026-12-19T21:36:10.715146+00:00",
+       "odds": 1.6,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/denis-elyuskin-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/20-12-2026-vancouver-canucks-san-jose-sharks",
+       "published_at": "2026-12-19T21:45:00+00:00",
+       "observed_at": "2026-12-19T21:56:10.848726+00:00",
+       "odds": 1.6,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/yurii-filippov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/20-12-2026-vancouver-canucks-san-jose-sharks",
+       "published_at": "2026-12-19T22:33:00+00:00",
+       "observed_at": "2026-12-19T22:38:46.069802+00:00",
+       "odds": 1.6,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/sergey-antonov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/20-12-2026-vancouver-canucks-san-jose-sharks",
+       "published_at": "2026-12-19T22:46:00+00:00",
+       "observed_at": "2026-12-19T22:59:40.191846+00:00",
+       "odds": 1.6,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/marina-fedorova-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/20-12-2026-vancouver-canucks-san-jose-sharks",
+       "published_at": "2026-12-19T23:07:00+00:00",
+       "observed_at": "2026-12-19T23:20:17.273032+00:00",
+       "odds": 1.6,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/egor-bakumenko",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/20-12-2026-vancouver-canucks-san-jose-sharks",
+       "published_at": "2026-12-19T23:59:00+00:00",
+       "observed_at": "2026-12-20T00:00:48.162786+00:00",
+       "odds": 1.6,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/artem-sorokin-3",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/20-12-2026-vancouver-canucks-san-jose-sharks",
+       "published_at": "2026-12-20T01:35:00+00:00",
+       "observed_at": "2026-12-20T01:45:03.482744+00:00",
+       "odds": 1.6,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/obelix",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/20-12-2026-vancouver-canucks-san-jose-sharks",
+       "published_at": "2026-12-20T02:26:00+00:00",
+       "observed_at": "2026-12-20T02:26:43.479920+00:00",
+       "odds": 1.6,
        "price_kind": "author_recorded"
       }
      ]
