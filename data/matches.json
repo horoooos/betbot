@@ -24481,15 +24481,1141 @@
   "sport": "football",
   "div": "E3",
   "reason": "no_qualified_real_market",
-  "retry_at": 1797769873.925262
+  "retry_at": 1797770614.764576
  },
  "401882759": {
-  "status": "waiting_data",
-  "kickoff": "2026-12-20T16:00:00+03:00",
-  "sport": "football",
+  "id": "401882759",
   "div": "SP1",
-  "reason": "edge_below_minimum",
-  "retry_at": 1797769873.925262
+  "slug": "esp.1",
+  "kickoff": "2026-12-20T16:00:00+03:00",
+  "state": "pre",
+  "completed": false,
+  "status": "reviewed",
+  "detail": "Scheduled",
+  "home": {
+   "id": "101",
+   "name": "Rayo Vallecano",
+   "short": "Rayo",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
+   "color": "ffffff",
+   "alt": "cd0000",
+   "form": "LLWLW",
+   "score": "0",
+   "ru": "Райо Вальекано"
+  },
+  "away": {
+   "id": "99",
+   "name": "Málaga",
+   "short": "Málaga",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
+   "color": "b9e8f0",
+   "alt": "D19CA4",
+   "form": "LLLWL",
+   "score": "0",
+   "ru": "Малага"
+  },
+  "odds": {
+   "H": 1.5,
+   "D": 4.5,
+   "A": 6.0,
+   "line": 2.5,
+   "over": 1.606,
+   "under": 2.3,
+   "spread_h": [
+    -1.5,
+    2.2
+   ],
+   "spread_a": [
+    1.5,
+    1.588
+   ]
+  },
+  "venue": "Estadio de Vallecas",
+  "clock": "0'",
+  "goals": [],
+  "open": {
+   "H": 0.6305
+  },
+  "top": false,
+  "lam": [
+   1.9863009387604469,
+   0.9941233783752094
+  ],
+  "probs": {
+   "H": 0.5961751200152472,
+   "D": 0.22887003124003213,
+   "A": 0.17495484874472078,
+   "1X": 0.8250451512552792,
+   "12": 0.7711299687599676,
+   "X2": 0.4038248799847531,
+   "BTTS_Y": 0.55154132398418,
+   "BTTS_N": 0.4484586760158198,
+   "O15": 0.8059275755587924,
+   "U15": 0.19407242444120748,
+   "O25": 0.5724065310778054,
+   "U25": 0.42759346892219463,
+   "O35": 0.3483773452290111,
+   "U35": 0.651622654770989,
+   "H_O05": 0.8627969233742571,
+   "H_O15": 0.5902703234717229,
+   "A_O05": 0.629952302284456,
+   "A_O15": 0.26207923487151186,
+   "H-1.5": 0.36504949209894927,
+   "A+1.5": 0.6349505079010508,
+   "A-1.5": 0.0632851066418224,
+   "H+1.5": 0.9367148933581775,
+   "H-2.5": 0.18036738944920477,
+   "A-2.5": 0.017024077630277468,
+   "H+2.5": 0.9829759223697224,
+   "A+2.5": 0.8196326105507951,
+   "O45": 0.18145183691604833,
+   "U45": 0.8185481630839517,
+   "H_O25": 0.31961040285992476,
+   "A_O25": 0.07922362657660774,
+   "H&O15": 0.5033476948556903,
+   "A&O15": 0.13250194778853672,
+   "H&BTTS": 0.2849195206251702,
+   "A&BTTS": 0.09654387044444467,
+   "1X&U35": 0.5259347454820109,
+   "X2&U35": 0.2927556195728317,
+   "BTTS&O25": 0.44326571202579357,
+   "HT_H": 0.43792628191048993,
+   "HT_D": 0.3937744097113909,
+   "HT_A": 0.16829930837811935,
+   "HT_O05": 0.7300997827004522,
+   "HT_U05": 0.2699002172995476,
+   "HT_O15": 0.3960651456862733,
+   "HT_U15": 0.6039348543137268
+  },
+  "scores": [
+   [
+    "1:1",
+    0.10827561195838688
+   ],
+   [
+    "2:0",
+    0.10015708048626783
+   ],
+   [
+    "2:1",
+    0.09956849522120632
+   ]
+  ],
+  "main": {
+   "key": "H",
+   "label": "П1",
+   "p": 0.5962,
+   "odds": 1.57,
+   "est": false,
+   "stake": 0.5,
+   "strategy": "external_trial",
+   "selection_mode": "external_fallback",
+   "trial_expires_at": null,
+   "probability_origin": "baseline_model",
+   "model_edge": -0.06401,
+   "source_count": 29,
+   "source_refs": [
+    {
+     "author": "/predictors/dmitry-fedotov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/20-12-2026-rayo-vallecano-malaga-cf",
+     "published_at": "2026-12-19T16:27:00+00:00",
+     "observed_at": "2026-12-19T16:35:10.348437+00:00",
+     "odds": 1.6,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/misa-steskin",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/20-12-2026-rayo-vallecano-malaga-cf",
+     "published_at": "2026-12-19T18:32:00+00:00",
+     "observed_at": "2026-12-20T02:26:43.479920+00:00",
+     "odds": 1.6,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/nik-leonov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/20-12-2026-rayo-vallecano-malaga-cf",
+     "published_at": "2026-12-19T19:59:00+00:00",
+     "observed_at": "2026-12-19T20:11:36.844899+00:00",
+     "odds": 1.6,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/mark-kotov-2",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/20-12-2026-rayo-vallecano-malaga-cf",
+     "published_at": "2026-12-19T21:34:00+00:00",
+     "observed_at": "2026-12-19T21:36:10.715146+00:00",
+     "odds": 1.6,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/gennadii-sovetskix",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/20-12-2026-rayo-vallecano-malaga-cf",
+     "published_at": "2026-12-19T22:10:00+00:00",
+     "observed_at": "2026-12-19T22:16:46.806356+00:00",
+     "odds": 1.6,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/veronika-10",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/20-12-2026-rayo-vallecano-malaga-cf",
+     "published_at": "2026-12-19T23:31:00+00:00",
+     "observed_at": "2026-12-19T23:40:17.664230+00:00",
+     "odds": 1.56,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/kiryxache",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/20-12-2026-rayo-vallecano-malaga-cf",
+     "published_at": "2026-12-19T23:36:00+00:00",
+     "observed_at": "2026-12-19T23:40:17.664230+00:00",
+     "odds": 1.56,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/vasiliy-shabalin",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/20-12-2026-rayo-vallecano-malaga-cf",
+     "published_at": "2026-12-19T23:50:00+00:00",
+     "observed_at": "2026-12-20T00:00:48.162786+00:00",
+     "odds": 1.56,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/denis-m-6",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/20-12-2026-rayo-vallecano-malaga-cf",
+     "published_at": "2026-12-19T23:52:00+00:00",
+     "observed_at": "2026-12-20T00:00:48.162786+00:00",
+     "odds": 1.56,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/yurii-sycev-17",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/20-12-2026-rayo-vallecano-malaga-cf",
+     "published_at": "2026-12-20T00:13:00+00:00",
+     "observed_at": "2026-12-20T00:20:48.993775+00:00",
+     "odds": 1.56,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/vyaceslav-strunkin-3",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/20-12-2026-rayo-vallecano-malaga-cf",
+     "published_at": "2026-12-20T00:39:00+00:00",
+     "observed_at": "2026-12-20T00:42:48.515549+00:00",
+     "odds": 1.56,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/viktor-kirov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/20-12-2026-rayo-vallecano-malaga-cf",
+     "published_at": "2026-12-20T01:57:00+00:00",
+     "observed_at": "2026-12-20T02:05:04.160761+00:00",
+     "odds": 1.56,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/ramzil-khaybullin-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/20-12-2026-rayo-vallecano-malaga-cf",
+     "published_at": "2026-12-20T02:57:00+00:00",
+     "observed_at": "2026-12-20T03:08:43.549362+00:00",
+     "odds": 1.56,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/crazy-nsk",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/20-12-2026-rayo-vallecano-malaga-cf",
+     "published_at": "2026-12-20T03:51:00+00:00",
+     "observed_at": "2026-12-20T03:52:43.407428+00:00",
+     "odds": 1.56,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/dmitriy-vyshinskiy",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/20-12-2026-rayo-vallecano-malaga-cf",
+     "published_at": "2026-12-20T05:08:00+00:00",
+     "observed_at": "2026-12-20T05:15:01.809800+00:00",
+     "odds": 1.56,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/gevorg-manukian",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/20-12-2026-rayo-vallecano-malaga-cf",
+     "published_at": "2026-12-20T05:21:00+00:00",
+     "observed_at": "2026-12-20T12:09:14.830383+00:00",
+     "odds": 1.56,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/tanya-9",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/20-12-2026-rayo-vallecano-malaga-cf",
+     "published_at": "2026-12-20T05:32:00+00:00",
+     "observed_at": "2026-12-20T05:35:01.813806+00:00",
+     "odds": 1.56,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/geim-set-matcev-4",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/20-12-2026-rayo-vallecano-malaga-cf",
+     "published_at": "2026-12-20T05:47:00+00:00",
+     "observed_at": "2026-12-20T12:09:14.830383+00:00",
+     "odds": 1.56,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/aleksandr-shirshov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/20-12-2026-rayo-vallecano-malaga-cf",
+     "published_at": "2026-12-20T06:08:00+00:00",
+     "observed_at": "2026-12-20T06:15:36.095026+00:00",
+     "odds": 1.56,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/nikolai-kasircev",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/20-12-2026-rayo-vallecano-malaga-cf",
+     "published_at": "2026-12-20T06:53:00+00:00",
+     "observed_at": "2026-12-20T06:57:59.860569+00:00",
+     "odds": 1.52,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "expert:александр москвин",
+     "provider": "metaratings",
+     "source": "https://metaratings.ru/prognozy/futbol/rayo-valekano-malaga-prognoz-na-match-la-ligi-20-dekabrya-2026-goda/",
+     "published_at": "2026-12-20T07:59:00+00:00",
+     "observed_at": "2026-12-20T08:23:21.176352+00:00",
+     "odds": 1.56,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/ania-ivanova",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/20-12-2026-rayo-vallecano-malaga-cf",
+     "published_at": "2026-12-20T08:16:00+00:00",
+     "observed_at": "2026-12-20T08:20:53.972637+00:00",
+     "odds": 1.52,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/vitaliy-belov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/20-12-2026-rayo-vallecano-malaga-cf",
+     "published_at": "2026-12-20T08:59:00+00:00",
+     "observed_at": "2026-12-20T09:02:53.238937+00:00",
+     "odds": 1.52,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/aleks-rozhkov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/20-12-2026-rayo-vallecano-malaga-cf",
+     "published_at": "2026-12-20T09:13:00+00:00",
+     "observed_at": "2026-12-20T12:09:14.830383+00:00",
+     "odds": 1.52,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/aleksey-egorov-22",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/20-12-2026-rayo-vallecano-malaga-cf",
+     "published_at": "2026-12-20T09:19:00+00:00",
+     "observed_at": "2026-12-20T09:22:53.366370+00:00",
+     "odds": 1.52,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/sergey-sumarokov",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/20-12-2026-rayo-vallecano-malaga-cf",
+     "published_at": "2026-12-20T09:21:00+00:00",
+     "observed_at": "2026-12-20T09:22:53.366370+00:00",
+     "odds": 1.52,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/marat-iskandarov-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/20-12-2026-rayo-vallecano-malaga-cf",
+     "published_at": "2026-12-20T11:07:00+00:00",
+     "observed_at": "2026-12-20T12:09:14.830383+00:00",
+     "odds": 1.52,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/denis-elyuskin-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/20-12-2026-rayo-vallecano-malaga-cf",
+     "published_at": "2026-12-20T11:43:00+00:00",
+     "observed_at": "2026-12-20T11:49:04.920249+00:00",
+     "odds": 1.52,
+     "price_kind": "author_recorded"
+    },
+    {
+     "author": "/predictors/anton-filin-1",
+     "provider": null,
+     "source": "https://stavka.tv/matches/soccer/20-12-2026-rayo-vallecano-malaga-cf",
+     "published_at": "2026-12-20T12:27:00+00:00",
+     "observed_at": "2026-12-20T12:30:01.495369+00:00",
+     "odds": 1.52,
+     "price_kind": "author_recorded"
+    }
+   ]
+  },
+  "bold": {},
+  "value": null,
+  "odds_src": "среднее по букмекерам",
+  "model_w": 0.0,
+  "learned_n": 1942,
+  "stavka_signal": {
+   "status": "baseline_better",
+   "weight": 0.0,
+   "authors": 34,
+   "votes": {
+    "H": 28.3323455323005,
+    "A": 1.1171972280533653,
+    "O25": 1.0,
+    "U25": 3.9860689503503473
+   },
+   "source": "https://stavka.tv",
+   "snapshot": "SP1|401882759"
+  },
+  "research": {
+   "articles": [
+    {
+     "id": "29f72c0f8b809e552e7608f3",
+     "kind": "context",
+     "provider": "livesport",
+     "source": "https://www.livesport.ru/tips/football/2026/12/20/rayovallecano-malaga/",
+     "sport": "football",
+     "div": "SP1",
+     "event_id": "401882759",
+     "kickoff": "2026-12-20T13:00:00+00:00",
+     "published_at": "2026-12-19T03:00:00+00:00",
+     "observed_at": "2026-12-19T07:02:36.188409+00:00",
+     "tables": [
+      [
+       [
+        "",
+        "Букмекер",
+        "1",
+        "x",
+        "2",
+        "Новым игрокам",
+        ""
+       ],
+       [
+        "",
+        "",
+        "1.60",
+        "4.30",
+        "5.40",
+        "Фрибет",
+        "15 000 ₽"
+       ],
+       [
+        "",
+        "",
+        "1.61",
+        "4.28",
+        "5.41",
+        "Фрибет",
+        "30 000 ₽"
+       ],
+       [
+        "",
+        "",
+        "1.57",
+        "4.20",
+        "5.20",
+        "Фрибет",
+        "1000 ₽"
+       ],
+       [
+        "",
+        "",
+        "1.57",
+        "4.20",
+        "5.20",
+        "Бонус",
+        "31 000 ₽"
+       ]
+      ]
+     ]
+    },
+    {
+     "id": "6e14a208232215f87b2a5202",
+     "kind": "context",
+     "provider": "metaratings",
+     "source": "https://metaratings.ru/prognozy/futbol/rayo-valekano-malaga-prognoz-na-match-la-ligi-20-dekabrya-2026-goda/",
+     "sport": "football",
+     "div": "SP1",
+     "event_id": "401882759",
+     "kickoff": "2026-12-20T13:00:00+00:00",
+     "published_at": "2026-12-20T07:59:00+00:00",
+     "observed_at": "2026-12-20T08:23:21.176352+00:00",
+     "tables": []
+    }
+   ],
+   "dossier": {
+    "observed_at": "2026-12-20T12:21:32.042124+00:00",
+    "kickoff": "2026-12-20T13:00:00+00:00",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/summary?event=401882759",
+    "status": "available",
+    "facts": {
+     "table": {
+      "83": {
+       "rank": "1",
+       "gp": "18",
+       "w": "17",
+       "d": "0",
+       "l": "1",
+       "gd": "+53",
+       "pts": "51",
+       "of": 20,
+       "raw": {
+        "GP": "18",
+        "L": "1",
+        "GD": "+53",
+        "P": "51",
+        "D": "0",
+        "W": "17",
+        "R": "1",
+        "Total": "17-0-1"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "86": {
+       "rank": "2",
+       "gp": "17",
+       "w": "13",
+       "d": "1",
+       "l": "3",
+       "gd": "+30",
+       "pts": "40",
+       "of": 20,
+       "raw": {
+        "GP": "17",
+        "L": "3",
+        "GD": "+30",
+        "P": "40",
+        "D": "1",
+        "W": "13",
+        "R": "2",
+        "Total": "13-1-3"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "1068": {
+       "rank": "3",
+       "gp": "17",
+       "w": "11",
+       "d": "2",
+       "l": "4",
+       "gd": "+15",
+       "pts": "35",
+       "of": 20,
+       "raw": {
+        "GP": "17",
+        "L": "4",
+        "GD": "+15",
+        "P": "35",
+        "D": "2",
+        "W": "11",
+        "R": "3",
+        "Total": "11-2-4"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "244": {
+       "rank": "4",
+       "gp": "16",
+       "w": "9",
+       "d": "4",
+       "l": "3",
+       "gd": "+5",
+       "pts": "31",
+       "of": 20,
+       "raw": {
+        "GP": "16",
+        "L": "3",
+        "GD": "+5",
+        "P": "31",
+        "D": "4",
+        "W": "9",
+        "R": "4",
+        "Total": "9-4-3"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "243": {
+       "rank": "5",
+       "gp": "17",
+       "w": "8",
+       "d": "5",
+       "l": "4",
+       "gd": "+9",
+       "pts": "29",
+       "of": 20,
+       "raw": {
+        "GP": "17",
+        "L": "4",
+        "GD": "+9",
+        "P": "29",
+        "D": "5",
+        "W": "8",
+        "R": "5",
+        "Total": "8-5-4"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "102": {
+       "rank": "6",
+       "gp": "17",
+       "w": "8",
+       "d": "3",
+       "l": "6",
+       "gd": "+8",
+       "pts": "27",
+       "of": 20,
+       "raw": {
+        "GP": "17",
+        "L": "6",
+        "GD": "+8",
+        "P": "27",
+        "D": "3",
+        "W": "8",
+        "R": "6",
+        "Total": "8-3-6"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "89": {
+       "rank": "7",
+       "gp": "18",
+       "w": "8",
+       "d": "1",
+       "l": "9",
+       "gd": "-9",
+       "pts": "25",
+       "of": 20,
+       "raw": {
+        "GP": "18",
+        "L": "9",
+        "GD": "-9",
+        "P": "25",
+        "D": "1",
+        "W": "8",
+        "R": "7",
+        "Total": "8-1-9"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "93": {
+       "rank": "8",
+       "gp": "16",
+       "w": "6",
+       "d": "6",
+       "l": "4",
+       "gd": "+9",
+       "pts": "24",
+       "of": 20,
+       "raw": {
+        "GP": "16",
+        "L": "4",
+        "GD": "+9",
+        "P": "24",
+        "D": "6",
+        "W": "6",
+        "R": "8",
+        "Total": "6-6-4"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "88": {
+       "rank": "9",
+       "gp": "17",
+       "w": "5",
+       "d": "6",
+       "l": "6",
+       "gd": "+2",
+       "pts": "21",
+       "of": 20,
+       "raw": {
+        "GP": "17",
+        "L": "6",
+        "GD": "+2",
+        "P": "21",
+        "D": "6",
+        "W": "5",
+        "R": "9",
+        "Total": "5-6-6"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "96": {
+       "rank": "10",
+       "gp": "16",
+       "w": "5",
+       "d": "6",
+       "l": "5",
+       "gd": "+1",
+       "pts": "21",
+       "of": 20,
+       "raw": {
+        "GP": "16",
+        "L": "5",
+        "GD": "+1",
+        "P": "21",
+        "D": "6",
+        "W": "5",
+        "R": "10",
+        "Total": "5-6-5"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "87": {
+       "rank": "11",
+       "gp": "17",
+       "w": "6",
+       "d": "3",
+       "l": "8",
+       "gd": "-15",
+       "pts": "21",
+       "of": 20,
+       "raw": {
+        "GP": "17",
+        "L": "8",
+        "GD": "-15",
+        "P": "21",
+        "D": "3",
+        "W": "6",
+        "R": "11",
+        "Total": "6-3-8"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "90": {
+       "rank": "12",
+       "gp": "16",
+       "w": "4",
+       "d": "7",
+       "l": "5",
+       "gd": "-4",
+       "pts": "19",
+       "of": 20,
+       "raw": {
+        "GP": "16",
+        "L": "5",
+        "GD": "-4",
+        "P": "19",
+        "D": "7",
+        "W": "4",
+        "R": "12",
+        "Total": "4-7-5"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "97": {
+       "rank": "13",
+       "gp": "17",
+       "w": "5",
+       "d": "4",
+       "l": "8",
+       "gd": "-15",
+       "pts": "19",
+       "of": 20,
+       "raw": {
+        "GP": "17",
+        "L": "8",
+        "GD": "-15",
+        "P": "19",
+        "D": "4",
+        "W": "5",
+        "R": "13",
+        "Total": "5-4-8"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "101": {
+       "rank": "14",
+       "gp": "16",
+       "w": "5",
+       "d": "3",
+       "l": "8",
+       "gd": "-12",
+       "pts": "18",
+       "of": 20,
+       "raw": {
+        "GP": "16",
+        "L": "8",
+        "GD": "-12",
+        "P": "18",
+        "D": "3",
+        "W": "5",
+        "R": "14",
+        "Total": "5-3-8"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "94": {
+       "rank": "15",
+       "gp": "17",
+       "w": "4",
+       "d": "5",
+       "l": "8",
+       "gd": "-10",
+       "pts": "17",
+       "of": 20,
+       "raw": {
+        "GP": "17",
+        "L": "8",
+        "GD": "-10",
+        "P": "17",
+        "D": "5",
+        "W": "4",
+        "R": "15",
+        "Total": "4-5-8"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "85": {
+       "rank": "16",
+       "gp": "16",
+       "w": "2",
+       "d": "8",
+       "l": "6",
+       "gd": "-5",
+       "pts": "14",
+       "of": 20,
+       "raw": {
+        "GP": "16",
+        "L": "6",
+        "GD": "-5",
+        "P": "14",
+        "D": "8",
+        "W": "2",
+        "R": "16",
+        "Total": "2-8-6"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "1538": {
+       "rank": "17",
+       "gp": "16",
+       "w": "2",
+       "d": "7",
+       "l": "7",
+       "gd": "-8",
+       "pts": "13",
+       "of": 20,
+       "raw": {
+        "GP": "16",
+        "L": "7",
+        "GD": "-8",
+        "P": "13",
+        "D": "7",
+        "W": "2",
+        "R": "17",
+        "Total": "2-7-7"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "2922": {
+       "rank": "18",
+       "gp": "16",
+       "w": "3",
+       "d": "4",
+       "l": "9",
+       "gd": "-18",
+       "pts": "13",
+       "of": 20,
+       "raw": {
+        "GP": "16",
+        "L": "9",
+        "GD": "-18",
+        "P": "13",
+        "D": "4",
+        "W": "3",
+        "R": "18",
+        "Total": "3-4-9"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "3751": {
+       "rank": "19",
+       "gp": "16",
+       "w": "2",
+       "d": "6",
+       "l": "8",
+       "gd": "-9",
+       "pts": "12",
+       "of": 20,
+       "raw": {
+        "GP": "16",
+        "L": "8",
+        "GD": "-9",
+        "P": "12",
+        "D": "6",
+        "W": "2",
+        "R": "19",
+        "Total": "2-6-8"
+       },
+       "group": "Spanish LALIGA Standings"
+      },
+      "99": {
+       "rank": "20",
+       "gp": "16",
+       "w": "0",
+       "d": "5",
+       "l": "11",
+       "gd": "-27",
+       "pts": "5",
+       "of": 20,
+       "raw": {
+        "GP": "16",
+        "L": "11",
+        "GD": "-27",
+        "P": "5",
+        "D": "5",
+        "W": "0",
+        "R": "20",
+        "Total": "0-5-11"
+       },
+       "group": "Spanish LALIGA Standings"
+      }
+     },
+     "last5": {
+      "101": [
+       {
+        "res": "W",
+        "gf": 1,
+        "ga": 0,
+        "opp": "Real Betis",
+        "home": false,
+        "date": "2026-11-28"
+       },
+       {
+        "res": "L",
+        "gf": 4,
+        "ga": 4,
+        "opp": "CE Europa",
+        "home": false,
+        "date": "2026-12-01"
+       },
+       {
+        "res": "W",
+        "gf": 2,
+        "ga": 1,
+        "opp": "Levante",
+        "home": true,
+        "date": "2026-12-05"
+       },
+       {
+        "res": "L",
+        "gf": 0,
+        "ga": 5,
+        "opp": "Athletic Club",
+        "home": true,
+        "date": "2026-12-09"
+       },
+       {
+        "res": "L",
+        "gf": 0,
+        "ga": 2,
+        "opp": "Villarreal",
+        "home": false,
+        "date": "2026-12-12"
+       }
+      ],
+      "99": [
+       {
+        "res": "L",
+        "gf": 3,
+        "ga": 4,
+        "opp": "Athletic Club",
+        "home": true,
+        "date": "2026-11-28"
+       },
+       {
+        "res": "W",
+        "gf": 2,
+        "ga": 0,
+        "opp": "Coria",
+        "home": false,
+        "date": "2026-12-03"
+       },
+       {
+        "res": "L",
+        "gf": 1,
+        "ga": 6,
+        "opp": "Sevilla",
+        "home": false,
+        "date": "2026-12-07"
+       },
+       {
+        "res": "L",
+        "gf": 0,
+        "ga": 6,
+        "opp": "Barcelona",
+        "home": true,
+        "date": "2026-12-12"
+       },
+       {
+        "res": "L",
+        "gf": 0,
+        "ga": 1,
+        "opp": "CE Europa",
+        "home": false,
+        "date": "2026-12-15"
+       }
+      ]
+     },
+     "h2h": [
+      {
+       "date": "2021-02-21",
+       "home_id": "99",
+       "hs": "2",
+       "as": "0"
+      },
+      {
+       "date": "2020-10-03",
+       "home_id": "101",
+       "hs": "4",
+       "as": "0"
+      },
+      {
+       "date": "2020-07-02",
+       "home_id": "101",
+       "hs": "0",
+       "as": "0"
+      },
+      {
+       "date": "2019-09-17",
+       "home_id": "99",
+       "hs": "1",
+       "as": "1"
+      },
+      {
+       "date": "2016-04-20",
+       "home_id": "99",
+       "hs": "1",
+       "as": "1"
+      }
+     ],
+     "lineups": {
+      "101": {
+       "formation": "4-3-3",
+       "starters": [
+        "Emil Audero",
+        "Mujaid Sadick",
+        "Pathé Ciss",
+        "Adrià Pedrosa",
+        "Andrei Ratiu",
+        "Óscar Valentín",
+        "Unai López",
+        "Isi Palazón",
+        "Sergio Camello",
+        "Álvaro García",
+        "Jorge de Frutos"
+       ]
+      },
+      "99": {
+       "formation": "4-4-2",
+       "starters": [
+        "Alfonso Herrero",
+        "Óscar González",
+        "Fernando Calero",
+        "Diego Murillo",
+        "Ángel Recio",
+        "Joaquín Muñoz",
+        "Rafa Rodríguez",
+        "Pablo Martínez",
+        "David Larrubia",
+        "Adrián Niño",
+        "Chupete"
+       ]
+      }
+     },
+     "leaders": {
+      "101": [
+       [
+        "Goals",
+        "Sergio Camello",
+        "Matches: 15, Goals: 7"
+       ],
+       [
+        "Assists",
+        "Unai López",
+        "Matches: 15, Assists: 3"
+       ],
+       [
+        "Total Shots",
+        "Pedro Díaz",
+        "35"
+       ]
+      ],
+      "99": [
+       [
+        "Goals",
+        "Adrián Niño",
+        "Matches: 12, Goals: 7"
+       ],
+       [
+        "Assists",
+        "Pablo Martínez",
+        "Matches: 12, Assists: 2"
+       ],
+       [
+        "Total Shots",
+        "Chupete",
+        "32"
+       ]
+      ]
+     },
+     "venue": "Estadio de Vallecas",
+     "city": "Madrid"
+    }
+   }
+  },
+  "extra": {
+   "corners": {
+    "home": 5.427248979101608,
+    "away": 6.367690067259188,
+    "total": 11.794939046360795,
+    "lines": {
+     "8.5": 0.8310716506662,
+     "9.5": 0.7392338799803979,
+     "10.5": 0.6309117892411291
+    }
+   },
+   "cards": {
+    "total": 4.2875,
+    "lines": {
+     "3.5": 0.6205943392799338,
+     "4.5": 0.4271448001825404,
+     "5.5": 0.26126182040652535
+    }
+   }
+  },
+  "msg_id": 13118,
+  "btn": 2
  },
  "401882287": {
   "status": "waiting_data",
@@ -24497,7 +25623,7 @@
   "sport": "football",
   "div": "SP2",
   "reason": "edge_below_minimum",
-  "retry_at": 1797769873.925262
+  "retry_at": 1797770614.764576
  },
  "401888214": {
   "status": "waiting_data",
@@ -24505,7 +25631,7 @@
   "sport": "football",
   "div": "T1",
   "reason": "no_qualified_real_market",
-  "retry_at": 1797769873.925262
+  "retry_at": 1797770614.764576
  },
  "401875509": {
   "status": "waiting_data",
