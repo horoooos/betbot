@@ -509,7 +509,7 @@
   "https://www.sport-express.ru/football/rfpl/news/gavrilov-ne-schitaet-poterey-dlya-spartaka-vozmozhnyy-perehod-denisova-v-zenit-2488413/",
   "https://www.sport-express.ru/football/rfpl/news/kuznecov-o-vozmozhnom-naznachenii-berdyeva-v-lokomotiv-klubu-nuzhen-opytnyy-avtoritetnyy-specialist-2488428/"
  ],
- "news_i": 1,
+ "news_i": 5,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1713,7 +1713,7 @@
  "streak_day": {
   "2026-12-20": 2
  },
- "news_next": "2026-12-20T23:32:17.265936+03:00",
+ "news_next": "2026-12-20T23:34:17.740283+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3953,7 +3953,7 @@
   "quote_matches": 819
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-20T23:30:17.265936+03:00",
+  "last_poll": "2026-12-20T23:32:17.740283+03:00",
   "cursor": "869",
   "posts": [
    {
@@ -4937,7 +4937,7 @@
    "401874777": "in",
    "401882763": "in",
    "401882286": "in",
-   "401885359": "pre",
+   "401885359": "in",
    "187618": "post",
    "401901981": "post",
    "401892978": "pre",
@@ -140716,13 +140716,13 @@
   "usage_day": "2026-12-20",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 85,
-    "tokens": 93355,
+    "requests": 87,
+    "tokens": 95683,
     "rate_limited": 17
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 78,
-    "tokens": 125122,
+    "requests": 79,
+    "tokens": 126814,
     "rate_limited": 2
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -140744,25 +140744,24 @@
   "last_ai_events": [
    {
     "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1759
+    "tokens": 1447
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 881
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 916
+    "tokens": 1692
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/cybersport/esports/news/dmitriy-inmate-filinov-nazval-dve-problemy-meshayuschie-igrokam-popast-na-tir-2-scenu-dota-2-2487990/",
-    "at": "2026-12-19T15:38:16.986958+00:00",
-    "status": "embeddings_unavailable",
-    "title": "«Лень и социализация». Inmate назвал главные проблемы молодых игроков Dota 2",
-    "error": "AttributeError"
-   },
    {
     "id": "https://www.sport-express.ru/hockey/nhl/news/istochnik-pittsburg-ne-planiruet-obmenivat-malkina-do-fevralya-2488035/",
     "at": "2026-12-19T15:40:53.657532+00:00",
@@ -141310,15 +141309,15 @@
     "at": "2026-12-20T20:31:22.515447+00:00",
     "status": "copyeditor_unavailable",
     "title": "Кузнецов считает, что ЦСКА должен назначить российского тренера: «Европа нам санкции — а мы их здесь кормим»"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/grishin-nazval-pozicii-kotorye-nuzhno-usilit-cska-v-zimnee-transfernoe-okno-2488406/",
+    "at": "2026-12-20T20:33:15.918249+00:00",
+    "status": "photo_unavailable",
+    "title": "Гришин назвал позиции, которые нужно усилить ЦСКА в зимнее трансферное окно"
    }
   ],
   "deferred": {
-   "12a52f1f0efacb96cd5e": "2026-12-20T23:30:27.969816+03:00",
-   "d9b83d06b4babccb0df7": "2026-12-20T23:30:27.969816+03:00",
-   "501a403b43b718d8e59d": "2026-12-20T23:30:27.969816+03:00",
-   "f80792b57dd333702533": "2026-12-20T23:30:27.969816+03:00",
-   "d9d440f74f850445c65c": "2026-12-20T23:30:27.969816+03:00",
-   "a229e7aa9302682992b0": "2026-12-20T23:30:27.969816+03:00",
    "04ebc224f6b0c60b2d72": "2026-12-20T23:34:08.219272+03:00",
    "dbd847c35dd4fe1dddd9": "2026-12-20T23:34:08.219272+03:00",
    "609975ef2cfaf9ba848c": "2026-12-20T23:34:08.219272+03:00",
@@ -141353,7 +141352,13 @@
    "1e64f6336ecc3dfb2e64": "2026-12-20T23:50:17.265936+03:00",
    "1a96833d743d7df98263": "2026-12-20T23:50:17.265936+03:00",
    "e5e8bab6071a90d6082f": "2026-12-20T23:50:17.265936+03:00",
-   "9d37bffc8f484e5ef243": "2026-12-20T23:40:17.265936+03:00"
+   "9d37bffc8f484e5ef243": "2026-12-20T23:40:17.265936+03:00",
+   "3cb82f51d70e4071d489": "2026-12-20T23:52:17.740283+03:00",
+   "5400d6f2406ce1c745a3": "2026-12-20T23:52:17.740283+03:00",
+   "12a52f1f0efacb96cd5e": "2026-12-20T23:52:17.740283+03:00",
+   "d9b83d06b4babccb0df7": "2026-12-20T23:52:17.740283+03:00",
+   "501a403b43b718d8e59d": "2026-12-20T23:52:17.740283+03:00",
+   "f80792b57dd333702533": "2026-12-20T23:52:17.740283+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
