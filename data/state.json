@@ -1570,7 +1570,7 @@
  "value_day": "2026-12-20",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-20",
- "site_stamp": "1941|13101|2026-12-20 13|6|e000f6d115fd07be",
+ "site_stamp": "1941|13103|2026-12-20 13|6|91849a85781d5c9b",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1753,7 +1753,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 13101,
+ "dz_last": 13103,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -3746,7 +3746,7 @@
   "external_sources": {
    "providers": {
     "legalbet": {
-     "at": "2026-12-20T09:58:14.070287+00:00",
+     "at": "2026-12-20T10:29:22.935165+00:00",
      "status": "ok",
      "discovered": 0,
      "pages": 0,
@@ -3757,29 +3757,29 @@
      "contexts": 0
     },
     "livesport": {
-     "at": "2026-12-20T09:58:14.070287+00:00",
+     "at": "2026-12-20T10:29:22.935165+00:00",
      "status": "ok",
      "discovered": 16,
      "pages": 6,
      "opinions": 0,
      "mapped": 0,
-     "articles_available": 31,
-     "next_offset": 19,
+     "articles_available": 32,
+     "next_offset": 9,
      "contexts": 0
     },
     "metaratings": {
-     "at": "2026-12-20T09:58:14.070287+00:00",
+     "at": "2026-12-20T10:29:22.935165+00:00",
      "status": "ok",
      "discovered": 17,
      "pages": 6,
      "opinions": 24,
-     "mapped": 2,
+     "mapped": 9,
      "articles_available": 38,
-     "next_offset": 16,
+     "next_offset": 22,
      "contexts": 6
     },
     "rb": {
-     "at": "2026-12-20T09:58:14.070287+00:00",
+     "at": "2026-12-20T10:29:22.935165+00:00",
      "status": "ok",
      "discovered": 1,
      "pages": 1,
@@ -3790,14 +3790,14 @@
      "contexts": 0
     },
     "vseprosport": {
-     "at": "2026-12-20T09:58:14.070287+00:00",
+     "at": "2026-12-20T10:29:22.935165+00:00",
      "status": "ok",
      "discovered": 7,
      "pages": 5,
      "opinions": 0,
      "mapped": 0,
      "articles_available": 9,
-     "next_offset": 8,
+     "next_offset": 7,
      "page_errors": 1,
      "contexts": 4
     }
@@ -3935,7 +3935,7 @@
   "quote_matches": 811
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-20T13:27:23.072792+03:00",
+  "last_poll": "2026-12-20T13:29:22.935165+03:00",
   "cursor": "858",
   "posts": [
    {
@@ -4984,21 +4984,6 @@
   }
  },
  "forecast_decisions": {
-  "football|E1|401880100": {
-   "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-12T14:54:34.778493+00:00",
-   "kickoff": "2026-12-12T18:00:00+03:00",
-   "sport": "football",
-   "id": "401880100",
-   "home": "Блэкберн Роверс",
-   "away": "Дерби Каунти",
-   "priced_markets": 5,
-   "market": "Обе забьют — да",
-   "probability": 0.5351,
-   "odds": 1.74,
-   "edge": -0.06893,
-   "estimated": true
-  },
   "football|E1|401880098": {
    "reason": "no_qualified_real_market",
    "checked_at": "2026-12-12T14:54:35.808249+00:00",
@@ -12521,6 +12506,22 @@
    "probability": 0.6404,
    "odds": 1.45,
    "edge": -0.07142,
+   "estimated": false
+  },
+  "football|I1|401874836": {
+   "reason": "published",
+   "checked_at": "2026-12-20T10:30:46.102377+00:00",
+   "kickoff": "2026-12-20T14:30:00+03:00",
+   "sport": "football",
+   "id": "401874836",
+   "home": "Фиорентина",
+   "away": "Болонья",
+   "market": "ТБ 2.5",
+   "strategy": "external_trial",
+   "source_count": 22,
+   "probability": 0.4872,
+   "odds": 1.91,
+   "edge": -0.06945,
    "estimated": false
   }
  },
@@ -75291,6 +75292,229 @@
        "published_at": "2026-12-20T02:01:00+00:00",
        "observed_at": "2026-12-20T02:05:04.160761+00:00",
        "odds": 1.84,
+       "price_kind": "author_recorded"
+      }
+     ]
+    }
+   },
+   "football|I1|401874836": {
+    "status": "open",
+    "id": "401874836",
+    "sport": "football",
+    "div": "I1",
+    "kickoff": "2026-12-20T14:30:00+03:00",
+    "published_at": "2026-12-20T10:30:42.510330+00:00",
+    "msg_id": 13102,
+    "tip": {
+     "key": "O25",
+     "label": "ТБ 2.5",
+     "p": 0.4872,
+     "odds": 1.91,
+     "est": false,
+     "stake": 0.5,
+     "strategy": "external_trial",
+     "selection_mode": "external_fallback",
+     "trial_expires_at": null,
+     "probability_origin": "baseline_model",
+     "model_edge": -0.06953,
+     "source_count": 22,
+     "source_refs": [
+      {
+       "author": "/predictors/vlad-trovlad-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/20-12-2026-fiorentina-bologna",
+       "published_at": "2026-12-19T19:39:00+00:00",
+       "observed_at": "2026-12-19T19:48:00.959393+00:00",
+       "odds": 1.93,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/valek-valek",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/20-12-2026-fiorentina-bologna",
+       "published_at": "2026-12-19T23:30:00+00:00",
+       "observed_at": "2026-12-19T23:40:17.664230+00:00",
+       "odds": 1.93,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/yurii-sycev-17",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/20-12-2026-fiorentina-bologna",
+       "published_at": "2026-12-20T00:10:00+00:00",
+       "observed_at": "2026-12-20T00:20:48.993775+00:00",
+       "odds": 1.9,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/sergei-zeleznyak",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/20-12-2026-fiorentina-bologna",
+       "published_at": "2026-12-20T00:10:00+00:00",
+       "observed_at": "2026-12-20T00:20:48.993775+00:00",
+       "odds": 1.9,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/andrei-zv",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/20-12-2026-fiorentina-bologna",
+       "published_at": "2026-12-20T00:24:00+00:00",
+       "observed_at": "2026-12-20T00:42:48.515549+00:00",
+       "odds": 1.9,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/miha-andreev",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/20-12-2026-fiorentina-bologna",
+       "published_at": "2026-12-20T00:35:00+00:00",
+       "observed_at": "2026-12-20T00:42:48.515549+00:00",
+       "odds": 1.9,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/l1pasdzxc",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/20-12-2026-fiorentina-bologna",
+       "published_at": "2026-12-20T00:44:00+00:00",
+       "observed_at": "2026-12-20T01:02:49.072319+00:00",
+       "odds": 1.9,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksandr-tkachenko-14",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/20-12-2026-fiorentina-bologna",
+       "published_at": "2026-12-20T01:12:00+00:00",
+       "observed_at": "2026-12-20T01:23:03.770500+00:00",
+       "odds": 1.9,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/sergey-petrow",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/20-12-2026-fiorentina-bologna",
+       "published_at": "2026-12-20T02:19:00+00:00",
+       "observed_at": "2026-12-20T02:26:43.479920+00:00",
+       "odds": 1.9,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksandr-manaenko",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/20-12-2026-fiorentina-bologna",
+       "published_at": "2026-12-20T02:24:00+00:00",
+       "observed_at": "2026-12-20T02:26:43.479920+00:00",
+       "odds": 1.9,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/dmitrii-bartasuk",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/20-12-2026-fiorentina-bologna",
+       "published_at": "2026-12-20T03:03:00+00:00",
+       "observed_at": "2026-12-20T03:08:43.549362+00:00",
+       "odds": 1.9,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/virtuoz-klassnyi",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/20-12-2026-fiorentina-bologna",
+       "published_at": "2026-12-20T03:59:00+00:00",
+       "observed_at": "2026-12-20T04:12:43.568295+00:00",
+       "odds": 1.9,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/semyon-mixailov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/20-12-2026-fiorentina-bologna",
+       "published_at": "2026-12-20T04:02:00+00:00",
+       "observed_at": "2026-12-20T04:12:43.568295+00:00",
+       "odds": 1.9,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/troll-froll",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/20-12-2026-fiorentina-bologna",
+       "published_at": "2026-12-20T04:45:00+00:00",
+       "observed_at": "2026-12-20T04:54:54.682727+00:00",
+       "odds": 1.9,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/spartakovskii-dux",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/20-12-2026-fiorentina-bologna",
+       "published_at": "2026-12-20T04:47:00+00:00",
+       "observed_at": "2026-12-20T04:54:54.682727+00:00",
+       "odds": 1.9,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/evgeniya-moskvina",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/20-12-2026-fiorentina-bologna",
+       "published_at": "2026-12-20T05:55:00+00:00",
+       "observed_at": "2026-12-20T05:55:35.488802+00:00",
+       "odds": 1.9,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/lexa-macha",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/20-12-2026-fiorentina-bologna",
+       "published_at": "2026-12-20T05:55:00+00:00",
+       "observed_at": "2026-12-20T05:55:35.488802+00:00",
+       "odds": 1.9,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/ivan-strekalovo",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/20-12-2026-fiorentina-bologna",
+       "published_at": "2026-12-20T07:12:00+00:00",
+       "observed_at": "2026-12-20T07:17:59.925885+00:00",
+       "odds": 1.9,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/cebakov-aleksei",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/20-12-2026-fiorentina-bologna",
+       "published_at": "2026-12-20T08:18:00+00:00",
+       "observed_at": "2026-12-20T08:20:53.972637+00:00",
+       "odds": 1.9,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/seryoza-voronin",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/20-12-2026-fiorentina-bologna",
+       "published_at": "2026-12-20T09:18:00+00:00",
+       "observed_at": "2026-12-20T10:04:14.579930+00:00",
+       "odds": 1.9,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/alex-120",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/20-12-2026-fiorentina-bologna",
+       "published_at": "2026-12-20T09:23:00+00:00",
+       "observed_at": "2026-12-20T10:04:14.579930+00:00",
+       "odds": 1.9,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/mikhail-burlakov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/20-12-2026-fiorentina-bologna",
+       "published_at": "2026-12-20T10:22:00+00:00",
+       "observed_at": "2026-12-20T10:25:23.276828+00:00",
+       "odds": 1.9,
        "price_kind": "author_recorded"
       }
      ]
