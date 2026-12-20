@@ -506,9 +506,10 @@
   "https://www.sport-express.ru/football/rfpl/news/istochnik-zenit-interesuetsya-napadayuschim-molodezhnoy-komandy-gremio-ferrazom-2488239/",
   "https://www.sport-express.ru/football/rfpl/news/silkin-posovetoval-tyukavinu-ostatsya-v-dinamo-i-poborotsya-za-chempionstvo-2488257/",
   "gpk-o-vozvrashchenii-na-pro-stsenu-dota-2-poka-v-kompetku-ne-osobo-khochet-sya",
-  "https://www.sport-express.ru/football/rfpl/news/istochnik-berdyev-podpisal-predvaritelnyy-kontrakt-s-lokomotivom-2488265/"
+  "https://www.sport-express.ru/football/rfpl/news/istochnik-berdyev-podpisal-predvaritelnyy-kontrakt-s-lokomotivom-2488265/",
+  "https://www.sport-express.ru/football/rfpl/news/grishin-schitaet-chto-golovin-usilit-spartak-v-sluchae-perehoda-iz-monako-2488272/"
  ],
- "news_i": 4,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1712,7 +1713,7 @@
  "streak_day": {
   "2026-12-17": 1
  },
- "news_next": "2026-12-20T13:45:14.658799+03:00",
+ "news_next": "2026-12-20T13:47:41.947025+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3913,10 +3914,10 @@
    }
   },
   "source": {
-   "last_success": "2026-12-20T10:25:23.276828+00:00",
+   "last_success": "2026-12-20T10:45:41.947025+00:00",
    "parsed": 340,
-   "added": 66,
-   "discovered_matches": 39,
+   "added": 76,
+   "discovered_matches": 42,
    "pages": 16,
    "errors": [],
    "parsed_by_sport": {
@@ -3929,13 +3930,13 @@
    }
   },
   "error": null,
-  "tips": 57352,
+  "tips": 57392,
   "snapshots": 1270,
-  "unmapped_markets": 82578,
+  "unmapped_markets": 82614,
   "quote_matches": 811
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-20T13:43:42.534813+03:00",
+  "last_poll": "2026-12-20T13:45:41.947025+03:00",
   "cursor": "858",
   "posts": [
    {
@@ -139483,13 +139484,13 @@
   "usage_day": "2026-12-20",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 34,
-    "tokens": 39803,
-    "rate_limited": 6
+    "requests": 36,
+    "tokens": 41456,
+    "rate_limited": 7
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 29,
-    "tokens": 46116,
+    "requests": 31,
+    "tokens": 49101,
     "rate_limited": 1
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -139513,13 +139514,7 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1902
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1792
+    "tokens": 1653
    },
    {
     "provider": "GROQ_KEY",
@@ -139530,56 +139525,16 @@
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 981
+    "tokens": 993
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 2039
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 2117
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1088
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 400
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2272
+    "tokens": 1992
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/england/news/as-barselona-ne-smozhet-pozvolit-sebe-transfer-holanna-letom-2027-goda-2488026/",
-    "at": "2026-12-19T13:59:17.332989+00:00",
-    "status": "embeddings_unavailable",
-    "title": "AS: «Барселона» не сможет позволить себе трансфер Холанна летом 2027 года",
-    "error": "AttributeError"
-   },
    {
     "id": "https://www.sport-express.ru/hockey/nhl/news/sorokin-sdelal-seyv-bez-klyushki-i-blina-v-matche-s-vegasom-2487978/",
     "at": "2026-12-19T14:04:10.407028+00:00",
@@ -140140,26 +140095,21 @@
     "status": "published",
     "title": "Источник: Бердыев подписал предварительный контракт с «Локомотивом»",
     "message_id": 13100
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/grishin-schitaet-chto-golovin-usilit-spartak-v-sluchae-perehoda-iz-monako-2488272/",
+    "at": "2026-12-20T10:46:50.194299+00:00",
+    "status": "semantic_duplicate",
+    "title": "Гришин — о возможном переходе Головина в «Спартак»: «Уже не так важно, кто и где играл раньше»",
+    "message_id": 13043
    }
   ],
   "deferred": {
-   "d1e2c49d0a5ce41db757": "2026-12-20T13:16:14.111189+03:00",
-   "6c6d24210e51753eafc4": "2026-12-20T13:26:14.111189+03:00",
-   "7a995175e32a9124c467": "2026-12-20T13:26:14.111189+03:00",
-   "36fd9a377a1547d01d38": "2026-12-20T13:26:14.111189+03:00",
-   "d5cc952a5d06fe619beb": "2026-12-20T13:26:14.111189+03:00",
-   "08cbb3fabb7030d2e150": "2026-12-20T13:26:14.111189+03:00",
-   "944f8877f721c6412535": "2026-12-20T13:28:14.756557+03:00",
-   "1259e91ca94c95e398b7": "2026-12-20T13:28:14.756557+03:00",
-   "ff13a902e015bfa1cdd7": "2026-12-20T13:28:14.756557+03:00",
-   "c4decf03ae1f780fe2d8": "2026-12-20T13:28:14.756557+03:00",
-   "897c91c2ecd8c11b0659": "2026-12-20T13:28:14.756557+03:00",
-   "8bbd5156bef31205497f": "2026-12-20T13:28:14.756557+03:00",
-   "826ce6d5b2700696f3b8": "2026-12-20T13:32:14.453676+03:00",
-   "96f64916dbb13c5cfa86": "2026-12-20T13:32:14.453676+03:00",
-   "0f8660b7ce17c2c72d13": "2026-12-20T13:32:14.453676+03:00",
-   "3d5831b0cd08ee241839": "2026-12-20T13:32:14.453676+03:00",
-   "bfc6efa228f34cd24311": "2026-12-20T13:32:14.453676+03:00"
+   "ff13a902e015bfa1cdd7": "2026-12-20T14:05:41.947025+03:00",
+   "c4decf03ae1f780fe2d8": "2026-12-20T14:05:41.947025+03:00",
+   "897c91c2ecd8c11b0659": "2026-12-20T14:05:41.947025+03:00",
+   "944f8877f721c6412535": "2026-12-20T14:05:41.947025+03:00",
+   "6c6d24210e51753eafc4": "2026-12-20T14:05:41.947025+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
