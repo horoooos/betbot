@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/tashuev-kislyak-gotov-k-perehodu-v-odin-iz-klubov-evropy-2488382/",
   "https://www.sport-express.ru/football/rfpl/news/semin-sozhaleet-ob-uhode-igdisamova-iz-cska-on-mog-by-pereterpet-etu-situaciyu-i-poprobovat-vse-ispravit-2488384/"
  ],
- "news_i": 3,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1712,7 +1712,7 @@
  "streak_day": {
   "2026-12-20": 2
  },
- "news_next": "2026-12-20T21:10:47.838656+03:00",
+ "news_next": "2026-12-20T21:14:46.927501+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3762,7 +3762,7 @@
   "external_sources": {
    "providers": {
     "legalbet": {
-     "at": "2026-12-20T17:42:33.904212+00:00",
+     "at": "2026-12-20T18:12:46.927501+00:00",
      "status": "ok",
      "discovered": 0,
      "pages": 0,
@@ -3773,29 +3773,29 @@
      "contexts": 0
     },
     "livesport": {
-     "at": "2026-12-20T17:42:33.904212+00:00",
+     "at": "2026-12-20T18:12:46.927501+00:00",
      "status": "ok",
-     "discovered": 16,
+     "discovered": 7,
      "pages": 6,
      "opinions": 8,
      "mapped": 5,
-     "articles_available": 17,
-     "next_offset": 18,
-     "contexts": 4
+     "articles_available": 16,
+     "next_offset": 10,
+     "contexts": 6
     },
     "metaratings": {
-     "at": "2026-12-20T17:42:33.904212+00:00",
+     "at": "2026-12-20T18:12:46.927501+00:00",
      "status": "ok",
-     "discovered": 11,
+     "discovered": 10,
      "pages": 6,
      "opinions": 24,
-     "mapped": 2,
-     "articles_available": 34,
-     "next_offset": 7,
+     "mapped": 7,
+     "articles_available": 33,
+     "next_offset": 13,
      "contexts": 6
     },
     "rb": {
-     "at": "2026-12-20T17:42:33.904212+00:00",
+     "at": "2026-12-20T18:12:46.927501+00:00",
      "status": "ok",
      "discovered": 0,
      "pages": 0,
@@ -3806,21 +3806,20 @@
      "contexts": 0
     },
     "vseprosport": {
-     "at": "2026-12-20T17:42:33.904212+00:00",
+     "at": "2026-12-20T18:12:46.927501+00:00",
      "status": "ok",
      "discovered": 4,
-     "pages": 3,
+     "pages": 4,
      "opinions": 0,
      "mapped": 0,
      "articles_available": 8,
      "next_offset": 4,
-     "page_errors": 1,
-     "contexts": 3
+     "contexts": 4
     }
    },
    "opinions": 341,
    "snapshots": 0,
-   "contexts": 1054,
+   "contexts": 1056,
    "model": {
     "weight": 0.0,
     "status": "collecting",
@@ -3951,7 +3950,7 @@
   "quote_matches": 817
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-20T21:10:47.262616+03:00",
+  "last_poll": "2026-12-20T21:12:46.927501+03:00",
   "cursor": "867",
   "posts": [
    {
@@ -140212,18 +140211,18 @@
   "usage_day": "2026-12-20",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 65,
+    "requests": 66,
     "tokens": 76190,
-    "rate_limited": 10
+    "rate_limited": 11
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 51,
-    "tokens": 86320,
-    "rate_limited": 1
+    "requests": 57,
+    "tokens": 93205,
+    "rate_limited": 2
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 1,
-    "tokens": 0,
+    "requests": 2,
+    "tokens": 1669,
     "rate_limited": 1
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
@@ -140241,29 +140240,51 @@
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1522
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 845
+    "status": 429
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1764
+    "tokens": 1652
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 973
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1628
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1751
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 881
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 200,
+    "tokens": 1669
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/mls/news/myuller-raskritikoval-uroven-futbolistov-mls-posle-zavoevaniya-chempionskogo-titula-s-vankuverom-2487991/",
-    "at": "2026-12-19T15:00:50.227586+00:00",
-    "status": "copyeditor_unavailable",
-    "title": "Мюллер раскритиковал уровень футболистов МЛС после завоевания чемпионского титула с «Ванкувером»"
-   },
    {
     "id": "andreyimmersion-sygral-boleye-45-tys-matchei-v-dota-2",
     "at": "2026-12-19T15:05:10.621232+00:00",
@@ -140816,6 +140837,14 @@
     "status": "published",
     "title": "Семин сожалеет об уходе Игдисамова из ЦСКА: «Он мог бы перетерпеть эту ситуацию и попробовать все исправить»",
     "message_id": 13180
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/dyakov-o-berdyeve-v-lokomotive-esche-dolzhen-pofeerit-2488394/",
+    "at": "2026-12-20T18:14:15.397475+00:00",
+    "status": "editor_rejected",
+    "title": "Дьяков о Бердыеве в «Локомотиве»: «Еще должен пофеерить»",
+    "review_reason": "Некоторые утверждения в новости не подтверждены предоставленными фрагментами. Возраст Курбана Бердыева (74 года) и его текущая должность в «Туране» с лета 2024 года не подтверждаются ни одним из указанных фрагментов. Кроме того, отсутствие подтверждения того, что Бердыев действительно будет назначен главным тренером «Локомотива», делает новость неполной.",
+    "scores": null
    }
   ],
   "deferred": {
@@ -140836,7 +140865,13 @@
    "a7156a5f06185eba6a6f": "2026-12-20T21:28:47.838656+03:00",
    "a8176df615e06eacc3ca": "2026-12-20T21:28:47.838656+03:00",
    "6cc448dab5fbeaf7c3ba": "2026-12-20T21:28:47.838656+03:00",
-   "84ac453bc804cdb4cb42": "2026-12-20T21:28:47.838656+03:00"
+   "84ac453bc804cdb4cb42": "2026-12-20T21:28:47.838656+03:00",
+   "d9b83d06b4babccb0df7": "2026-12-20T21:32:46.927501+03:00",
+   "a229e7aa9302682992b0": "2026-12-20T21:32:46.927501+03:00",
+   "3b80831fe2d34d1ca0a6": "2026-12-20T21:32:46.927501+03:00",
+   "a978b8d40037606131ec": "2026-12-20T21:32:46.927501+03:00",
+   "ae80f52ffcd17c3b6543": "2026-12-20T21:32:46.927501+03:00",
+   "a2de8ab75fd8d3756899": "2026-12-20T21:32:46.927501+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
