@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/gavrilov-zayavil-chto-golovin-usilit-spartak-ego-armeyskoe-proshloe-ne-imeet-znacheniya-2488425/",
   "https://www.sport-express.ru/football/rfpl/news/rotenberg-obyasnil-uhod-liderov-lokomotiva-u-12-futbolistov-istekali-kontrakty-2488444/"
  ],
- "news_i": 4,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1712,7 +1712,7 @@
  "streak_day": {
   "2026-12-20": 2
  },
- "news_next": "2026-12-21T01:14:57.814734+03:00",
+ "news_next": "2026-12-21T01:17:20.534392+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3958,7 +3958,7 @@
   "quote_matches": 822
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-21T01:13:20.465906+03:00",
+  "last_poll": "2026-12-21T01:15:20.534392+03:00",
   "cursor": "871",
   "posts": [
    {
@@ -4806,7 +4806,6 @@
    "401910146": "post",
    "401910147": "post",
    "401910148": "post",
-   "401899485": "post",
    "401875044": "post",
    "401878913": "post",
    "401879200": "post",
@@ -141014,47 +141013,69 @@
   "usage_day": "2026-12-21",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 22,
-    "tokens": 21712,
-    "rate_limited": 5
+    "requests": 26,
+    "tokens": 24728,
+    "rate_limited": 7
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 15,
+    "requests": 16,
     "tokens": 17141,
-    "rate_limited": 3
+    "rate_limited": 4
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 3,
+    "requests": 6,
     "tokens": 0,
-    "rate_limited": 3
+    "rate_limited": 6
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 4,
+    "requests": 12,
     "tokens": 0,
     "rate_limited": 0
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 4,
-    "tokens": 5078,
+    "requests": 12,
+    "tokens": 17590,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
     "status": 429
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 400
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1733
+    "tokens": 1785
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 429
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 400
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1014
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 400
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1715
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -141070,23 +141091,32 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 968
+    "tokens": 1944
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 400
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 996
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 400
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1732
    }
   ],
   "checks": [
-   {
-    "id": "andreyimmersion-sygral-boleye-45-tys-matchei-v-dota-2",
-    "at": "2026-12-19T16:21:31.472440+00:00",
-    "status": "embeddings_unavailable",
-    "title": "AndreyIMMERSION сыграл более 45 тыс. матчей в Dota 2",
-    "error": "AttributeError"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/kluby-iz-francii-oae-i-saudovskoy-aravii-interesuyutsya-zaschitnikom-spartaka-dzhiku-2487992/",
-    "at": "2026-12-19T16:26:04.654647+00:00",
-    "status": "copyeditor_unavailable",
-    "title": "Клубы из Франции, ОАЭ и Саудовской Аравии интересуются защитником «Спартака» Джику"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/kanchelskis-o-spartake-ih-maksimum-v-etom-sezone-borba-za-trete-mesto-2488044/",
     "at": "2026-12-19T16:29:06.729683+00:00",
@@ -141633,27 +141663,25 @@
     "at": "2026-12-20T22:10:58.215287+00:00",
     "status": "copyeditor_unavailable",
     "title": "Кузнецов считает, что ЦСКА должен назначить российского тренера: «Европа нам санкции — а мы их здесь кормим»"
+   },
+   {
+    "id": "fissure-zaplanirovala-chetyre-turnira-po-cs2-na-2029-god",
+    "at": "2026-12-20T22:17:33.292437+00:00",
+    "status": "editor_rejected",
+    "title": "FISSURE запланировала четыре турнира по CS2 на 2029 год",
+    "review_reason": "В тексте присутствуют утверждения, не подтверждённые предоставленными фрагментами (hallucinations). В абзаце 0 фраза 'уже поделилась деталями своих долгосрочных стратегий' является интерпретацией, отсутствующей в источниках (источники содержат только факт анонса 4 ивентов и деталей одного конкретного турнира). В абзаце 1 фраза 'Организаторы обещают масштабное событие с участием сильнейших коллекти",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/grishin-nazval-pozicii-kotorye-nuzhno-usilit-cska-v-zimnee-transfernoe-okno-2488406/",
+    "at": "2026-12-20T22:20:54.513040+00:00",
+    "status": "quality_threshold",
+    "title": "Гришин назвал позиции, которые нужно усилить ЦСКА в зимнее трансферное окно",
+    "review_reason": "Исправь замечания: quotes_exact. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
    }
   ],
   "deferred": {
-   "a465a169345db5a2ce0d": "2026-12-21T01:10:13.195415+03:00",
-   "37d4725476d21bf6eca5": "2026-12-21T01:10:13.195415+03:00",
-   "3cb82f51d70e4071d489": "2026-12-21T01:10:13.195415+03:00",
-   "6b4a2b7fc2263fd6530e": "2026-12-21T01:10:13.195415+03:00",
-   "5400d6f2406ce1c745a3": "2026-12-21T01:10:13.195415+03:00",
-   "04ebc224f6b0c60b2d72": "2026-12-21T01:10:13.195415+03:00",
-   "c826ec41c4d51b1a7a62": "2026-12-21T01:12:13.464795+03:00",
-   "4caed28a1f798b74de38": "2026-12-21T01:12:13.464795+03:00",
-   "12a52f1f0efacb96cd5e": "2026-12-21T01:12:13.464795+03:00",
-   "d9b83d06b4babccb0df7": "2026-12-21T01:12:13.464795+03:00",
-   "501a403b43b718d8e59d": "2026-12-21T01:12:13.464795+03:00",
-   "c9a1516f03c00fc20dac": "2026-12-21T01:12:13.464795+03:00",
-   "eee240465f6b4bd09dea": "2026-12-21T01:14:13.960630+03:00",
-   "1ad3167c76cd59c00f32": "2026-12-21T01:14:13.960630+03:00",
-   "5a4b3546767c11e1c484": "2026-12-21T01:14:13.960630+03:00",
-   "ae80f52ffcd17c3b6543": "2026-12-21T01:14:13.960630+03:00",
-   "348b9a14b318b2915a95": "2026-12-21T01:14:13.960630+03:00",
-   "a8176df615e06eacc3ca": "2026-12-21T01:14:13.960630+03:00",
    "715ba1fdfa660255d003": "2026-12-21T01:18:13.265975+03:00",
    "be844eb7c23f82bdd7a2": "2026-12-21T01:18:13.265975+03:00",
    "609975ef2cfaf9ba848c": "2026-12-21T01:18:13.265975+03:00",
@@ -141680,7 +141708,13 @@
    "79bb6cc2d15681620f18": "2026-12-21T01:26:57.649226+03:00",
    "9d37bffc8f484e5ef243": "2026-12-21T01:18:57.814734+03:00",
    "f980ef62fef2251556db": "2026-12-21T01:28:57.814734+03:00",
-   "6fa248a33f99093f967b": "2026-12-21T01:28:57.814734+03:00"
+   "6fa248a33f99093f967b": "2026-12-21T01:28:57.814734+03:00",
+   "a465a169345db5a2ce0d": "2026-12-21T01:35:20.534392+03:00",
+   "eee240465f6b4bd09dea": "2026-12-21T01:35:20.534392+03:00",
+   "c826ec41c4d51b1a7a62": "2026-12-21T01:35:20.534392+03:00",
+   "4caed28a1f798b74de38": "2026-12-21T01:35:20.534392+03:00",
+   "12a52f1f0efacb96cd5e": "2026-12-21T01:35:20.534392+03:00",
+   "501a403b43b718d8e59d": "2026-12-21T01:35:20.534392+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
