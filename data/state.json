@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/gavrilov-zayavil-chto-golovin-usilit-spartak-ego-armeyskoe-proshloe-ne-imeet-znacheniya-2488425/",
   "https://www.sport-express.ru/football/rfpl/news/rotenberg-obyasnil-uhod-liderov-lokomotiva-u-12-futbolistov-istekali-kontrakty-2488444/"
  ],
- "news_i": 1,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1712,7 +1712,7 @@
  "streak_day": {
   "2026-12-20": 2
  },
- "news_next": "2026-12-21T00:48:13.523048+03:00",
+ "news_next": "2026-12-21T00:52:13.195415+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3958,7 +3958,7 @@
   "quote_matches": 821
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-21T00:48:13.092121+03:00",
+  "last_poll": "2026-12-21T00:50:13.195415+03:00",
   "cursor": "871",
   "posts": [
    {
@@ -141015,13 +141015,13 @@
   "usage_day": "2026-12-21",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 4,
-    "tokens": 3848,
+    "requests": 7,
+    "tokens": 7237,
     "rate_limited": 1
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 7,
-    "tokens": 9565,
+    "requests": 9,
+    "tokens": 12458,
     "rate_limited": 0
    }
   },
@@ -141030,30 +141030,34 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1611
+    "tokens": 1372
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 870
+    "tokens": 800
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1689
+    "tokens": 1419
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1474
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1217
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/koloskov-perehod-tyukavina-v-galatasaray-stanet-oshibkoy-2488017/",
-    "at": "2026-12-19T15:54:38.343964+00:00",
-    "status": "quality_threshold",
-    "title": "Колосков: «Переход Тюкавина в «Галатасарай» станет ошибкой»",
-    "review_reason": "Исправь замечания: not_long_copy, complete_sentences. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
-    "scores": null
-   },
    {
     "id": "andreyimmersion-sygral-boleye-45-tys-matchei-v-dota-2",
     "at": "2026-12-19T16:00:16.294689+00:00",
@@ -141602,6 +141606,14 @@
     "status": "published",
     "title": "Ротенберг объяснил уход лидеров «Локомотива»: «У 12 футболистов истекали контракты»",
     "message_id": 13208
+   },
+   {
+    "id": "fissure-zaplanirovala-chetyre-turnira-po-cs2-na-2029-god",
+    "at": "2026-12-20T21:50:53.747024+00:00",
+    "status": "paragraph_number_mismatch",
+    "title": "FISSURE запланировала четыре турнира по CS2 на 2029 год",
+    "review_reason": "Неверно выбраны подтверждения чисел для абзацев: [{\"index\": 2, \"numbers\": [\"2027\"]}, {\"index\": 3, \"numbers\": [\"5\"]}]. Проверь candidate_evidence, выбери фрагменты с этими числами и тем же событием. Сам текст и числа не меняй.",
+    "scores": null
    }
   ],
   "deferred": {
@@ -141616,7 +141628,13 @@
    "1e64f6336ecc3dfb2e64": "2026-12-21T01:06:13.523048+03:00",
    "1c632dd483b42e67402c": "2026-12-21T01:06:13.523048+03:00",
    "5449a04e15e47281d222": "2026-12-21T01:06:13.523048+03:00",
-   "79bb6cc2d15681620f18": "2026-12-21T01:06:13.523048+03:00"
+   "79bb6cc2d15681620f18": "2026-12-21T01:06:13.523048+03:00",
+   "a465a169345db5a2ce0d": "2026-12-21T01:10:13.195415+03:00",
+   "37d4725476d21bf6eca5": "2026-12-21T01:10:13.195415+03:00",
+   "3cb82f51d70e4071d489": "2026-12-21T01:10:13.195415+03:00",
+   "6b4a2b7fc2263fd6530e": "2026-12-21T01:10:13.195415+03:00",
+   "5400d6f2406ce1c745a3": "2026-12-21T01:10:13.195415+03:00",
+   "04ebc224f6b0c60b2d72": "2026-12-21T01:10:13.195415+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
