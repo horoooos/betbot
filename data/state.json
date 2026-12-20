@@ -1576,7 +1576,7 @@
  "value_day": "2026-12-19",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-19",
- "site_stamp": "1940|13087|2026-12-20 09|6|6939114fcd27c482",
+ "site_stamp": "1940|13089|2026-12-20 09|6|a57758b8473160af",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1759,7 +1759,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 13087,
+ "dz_last": 13089,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -2100,7 +2100,7 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 13087,
+ "vk_story_last": 13089,
  "vk_story_err": null,
  "push_weekly": "2026-51",
  "vk_story_at": 1797743778.0804124,
@@ -3931,7 +3931,7 @@
   "quote_matches": 809
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-20T09:57:59.860569+03:00",
+  "last_poll": "2026-12-20T09:59:59.965022+03:00",
   "cursor": "854",
   "posts": [
    {
@@ -4979,21 +4979,6 @@
   }
  },
  "forecast_decisions": {
-  "esports|DOTA|1847946": {
-   "reason": "no_real_odds",
-   "checked_at": "2026-12-12T14:44:06.575862+00:00",
-   "kickoff": "2026-12-12T18:00:00+03:00",
-   "sport": "esports",
-   "id": "1847946",
-   "home": "Team Yandex",
-   "away": "Team Liquid",
-   "priced_markets": 0,
-   "market": "Всухую (2:0 или 0:2)",
-   "probability": 0.6943,
-   "odds": 1.34,
-   "edge": -0.06964,
-   "estimated": true
-  },
   "football|E0|401878744": {
    "reason": "no_qualified_real_market",
    "checked_at": "2026-12-12T14:54:31.774647+00:00",
@@ -12520,6 +12505,22 @@
    "probability": 0.6038,
    "odds": 1.59,
    "edge": -0.03996,
+   "estimated": false
+  },
+  "football|AUS|401892118": {
+   "reason": "published",
+   "checked_at": "2026-12-20T07:00:37.903416+00:00",
+   "kickoff": "2026-12-20T11:00:00+03:00",
+   "sport": "football",
+   "id": "401892118",
+   "home": "Аделаида Юнайтед",
+   "away": "Ньюкасл Юнайтед Джетс",
+   "market": "ТМ 3.5",
+   "strategy": "external_trial",
+   "source_count": 4,
+   "probability": 0.4876,
+   "odds": 1.91,
+   "edge": -0.06868,
    "estimated": false
   }
  },
@@ -75097,6 +75098,67 @@
     "settled_at": "2026-12-20T05:51:35.415798+00:00",
     "hit": true,
     "profit_pct": 0.295
+   },
+   "football|AUS|401892118": {
+    "status": "open",
+    "id": "401892118",
+    "sport": "football",
+    "div": "AUS",
+    "kickoff": "2026-12-20T11:00:00+03:00",
+    "published_at": "2026-12-20T07:00:34.416931+00:00",
+    "msg_id": 13088,
+    "tip": {
+     "key": "U35",
+     "label": "ТМ 3.5",
+     "p": 0.4876,
+     "odds": 1.91,
+     "est": false,
+     "stake": 0.5,
+     "strategy": "external_trial",
+     "selection_mode": "external_fallback",
+     "trial_expires_at": null,
+     "probability_origin": "baseline_model",
+     "model_edge": -0.06866,
+     "source_count": 4,
+     "source_refs": [
+      {
+       "author": "/predictors/vlad-naumov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/20-12-2026-adelaide-united-newcastle-jets",
+       "published_at": "2026-12-19T20:20:00+00:00",
+       "observed_at": "2026-12-20T06:37:35.929391+00:00",
+       "odds": 1.89,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/crazy-nsk",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/20-12-2026-adelaide-united-newcastle-jets",
+       "published_at": "2026-12-20T04:01:00+00:00",
+       "observed_at": "2026-12-20T06:37:35.929391+00:00",
+       "odds": 1.89,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/denis-rotermel",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/20-12-2026-adelaide-united-newcastle-jets",
+       "published_at": "2026-12-20T05:06:00+00:00",
+       "observed_at": "2026-12-20T06:37:35.929391+00:00",
+       "odds": 1.89,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/ivan-korniicuk-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/20-12-2026-adelaide-united-newcastle-jets",
+       "published_at": "2026-12-20T05:35:00+00:00",
+       "observed_at": "2026-12-20T06:37:35.929391+00:00",
+       "odds": 1.89,
+       "price_kind": "author_recorded"
+      }
+     ]
+    }
    }
   }
  },
