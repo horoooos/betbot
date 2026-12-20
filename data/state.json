@@ -506,9 +506,10 @@
   "https://www.sport-express.ru/football/rfpl/news/semin-sozhaleet-ob-uhode-igdisamova-iz-cska-on-mog-by-pereterpet-etu-situaciyu-i-poprobovat-vse-ispravit-2488384/",
   "https://www.sport-express.ru/football/rfpl/news/grishin-nazval-logichnym-uhod-igdisamova-iz-cska-trener-ne-spravilsya-so-svoey-rabotoy-2488383/",
   "https://www.sport-express.ru/football/rfpl/news/dyakov-o-berdyeve-v-lokomotive-esche-dolzhen-pofeerit-2488394/",
-  "https://www.sport-express.ru/football/rfpl/news/gavrilov-ne-schitaet-poterey-dlya-spartaka-vozmozhnyy-perehod-denisova-v-zenit-2488413/"
+  "https://www.sport-express.ru/football/rfpl/news/gavrilov-ne-schitaet-poterey-dlya-spartaka-vozmozhnyy-perehod-denisova-v-zenit-2488413/",
+  "https://www.sport-express.ru/football/rfpl/news/kuznecov-o-vozmozhnom-naznachenii-berdyeva-v-lokomotiv-klubu-nuzhen-opytnyy-avtoritetnyy-specialist-2488428/"
  ],
- "news_i": 3,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1712,7 +1713,7 @@
  "streak_day": {
   "2026-12-20": 2
  },
- "news_next": "2026-12-20T23:28:17.820268+03:00",
+ "news_next": "2026-12-20T23:32:17.265936+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3952,7 +3953,7 @@
   "quote_matches": 819
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-20T23:28:17.533513+03:00",
+  "last_poll": "2026-12-20T23:30:17.265936+03:00",
   "cursor": "869",
   "posts": [
    {
@@ -4800,10 +4801,6 @@
    "401910146": "post",
    "401910147": "post",
    "401910148": "post",
-   "401884698": "post",
-   "401884696": "post",
-   "401884695": "post",
-   "401884692": "post",
    "401878740": "post",
    "401879201": "post",
    "401879199": "post",
@@ -140719,13 +140716,13 @@
   "usage_day": "2026-12-20",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 82,
-    "tokens": 90823,
-    "rate_limited": 16
+    "requests": 85,
+    "tokens": 93355,
+    "rate_limited": 17
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 71,
-    "tokens": 114336,
+    "requests": 78,
+    "tokens": 125122,
     "rate_limited": 2
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -140747,43 +140744,18 @@
   "last_ai_events": [
    {
     "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1660
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 429
+    "tokens": 1759
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1000
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1847
+    "tokens": 916
    }
   ],
   "checks": [
-   {
-    "id": "andreyimmersion-sygral-boleye-45-tys-matchei-v-dota-2",
-    "at": "2026-12-19T15:33:01.864133+00:00",
-    "status": "repeated_paragraphs",
-    "title": "AndreyIMMERSION сыграл более 45 тыс. матчей в Dota 2",
-    "review_reason": "Материал слишком сухой: нужны минимум 3 разных содержательных абзаца и 550 знаков. Используй детали и контекст исходников без выдумок и повторов.",
-    "scores": null
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/kanchelskis-o-spartake-ih-maksimum-v-etom-sezone-borba-za-trete-mesto-2488044/",
-    "at": "2026-12-19T15:34:34.247819+00:00",
-    "status": "no_valid_draft",
-    "title": "Канчельскис — о «Спартаке»: «Их максимум в этом сезоне — борьба за третье место»"
-   },
    {
     "id": "https://www.sport-express.ru/cybersport/esports/news/dmitriy-inmate-filinov-nazval-dve-problemy-meshayuschie-igrokam-popast-na-tir-2-scenu-dota-2-2487990/",
     "at": "2026-12-19T15:38:16.986958+00:00",
@@ -141325,6 +141297,19 @@
     "at": "2026-12-20T20:15:44.209933+00:00",
     "status": "photo_unavailable",
     "title": "Гаврилов заявил, что Головин усилит «Спартак»: «Его армейское прошлое не имеет значения»"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/kuznecov-o-vozmozhnom-naznachenii-berdyeva-v-lokomotiv-klubu-nuzhen-opytnyy-avtoritetnyy-specialist-2488428/",
+    "at": "2026-12-20T20:30:58.823729+00:00",
+    "status": "semantic_duplicate",
+    "title": "Кузнецов о возможном назначении Бердыева в «Локомотив»: «Клубу нужен опытный, авторитетный специалист»",
+    "message_id": 13050
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/kuznecov-schitaet-chto-cska-dolzhen-naznachit-rossiyskogo-trenera-evropa-nam-sankcii-a-my-ih-zdes-kormim-2488424/",
+    "at": "2026-12-20T20:31:22.515447+00:00",
+    "status": "copyeditor_unavailable",
+    "title": "Кузнецов считает, что ЦСКА должен назначить российского тренера: «Европа нам санкции — а мы их здесь кормим»"
    }
   ],
   "deferred": {
@@ -141363,7 +141348,12 @@
    "a8176df615e06eacc3ca": "2026-12-20T23:46:17.820268+03:00",
    "6cc448dab5fbeaf7c3ba": "2026-12-20T23:46:17.820268+03:00",
    "84ac453bc804cdb4cb42": "2026-12-20T23:46:17.820268+03:00",
-   "62a3123e90c9e1e5a9c5": "2026-12-20T23:46:17.820268+03:00"
+   "62a3123e90c9e1e5a9c5": "2026-12-20T23:46:17.820268+03:00",
+   "bc44456ec37fc004f1c5": "2026-12-20T23:50:17.265936+03:00",
+   "1e64f6336ecc3dfb2e64": "2026-12-20T23:50:17.265936+03:00",
+   "1a96833d743d7df98263": "2026-12-20T23:50:17.265936+03:00",
+   "e5e8bab6071a90d6082f": "2026-12-20T23:50:17.265936+03:00",
+   "9d37bffc8f484e5ef243": "2026-12-20T23:40:17.265936+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
