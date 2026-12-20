@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/kuznecov-o-vozmozhnom-naznachenii-berdyeva-v-lokomotiv-klubu-nuzhen-opytnyy-avtoritetnyy-specialist-2488428/",
   "https://www.sport-express.ru/football/rfpl/news/gavrilov-zayavil-chto-golovin-usilit-spartak-ego-armeyskoe-proshloe-ne-imeet-znacheniya-2488425/"
  ],
- "news_i": 1,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1712,7 +1712,7 @@
  "streak_day": {
   "2026-12-20": 2
  },
- "news_next": "2026-12-21T00:05:17.795796+03:00",
+ "news_next": "2026-12-21T00:08:13.752212+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3956,7 +3956,7 @@
   "quote_matches": 820
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-21T00:04:13.110086+03:00",
+  "last_poll": "2026-12-21T00:06:13.752212+03:00",
   "cursor": "869",
   "posts": [
    {
@@ -140869,31 +140869,16 @@
     ]
    }
   ],
-  "usage_day": "2026-12-20",
+  "usage_day": "2026-12-21",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 89,
-    "tokens": 98188,
-    "rate_limited": 17
-   },
-   "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 80,
-    "tokens": 128657,
-    "rate_limited": 2
-   },
-   "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
     "requests": 2,
-    "tokens": 1669,
+    "tokens": 1367,
     "rate_limited": 1
    },
-   "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 1,
-    "tokens": 0,
-    "rate_limited": 0
-   },
-   "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 1,
-    "tokens": 2272,
+   "GROQ_KEY/openai/gpt-oss-120b": {
+    "requests": 6,
+    "tokens": 7876,
     "rate_limited": 0
    }
   },
@@ -140902,28 +140887,51 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1653
+    "tokens": 1367
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 852
+    "status": 429
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1843
+    "tokens": 879
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1488
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1454
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1626
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 884
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1545
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/mls/news/myuller-sravnil-trofey-mls-s-kubkom-bundesligi-gorazdo-luchshe-salatnicy-2488042/",
-    "at": "2026-12-19T15:42:16.074351+00:00",
-    "status": "no_valid_draft",
-    "title": "Мюллер сравнил трофей МЛС с кубком Бундеслиги: «Гораздо лучше салатницы»"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/kanchelskis-o-spartake-ih-maksimum-v-etom-sezone-borba-za-trete-mesto-2488044/",
     "at": "2026-12-19T15:47:38.635323+00:00",
@@ -141472,46 +141480,23 @@
     "status": "published",
     "title": "Гаврилов заявил, что Головин усилит «Спартак»: «Его армейское прошлое не имеет значения»",
     "message_id": 13204
+   },
+   {
+    "id": "fissure-zaplanirovala-chetyre-turnira-po-cs2-na-2029-god",
+    "at": "2026-12-20T21:06:56.250888+00:00",
+    "status": "paragraph_number_mismatch",
+    "title": "FISSURE запланировала четыре турнира по CS2 на 2029 год",
+    "review_reason": "Неверно выбраны подтверждения чисел для абзацев: [{\"index\": 3, \"numbers\": [\"5\"]}]. Проверь candidate_evidence, выбери фрагменты с этими числами и тем же событием. Сам текст и числа не меняй.",
+    "scores": null
    }
   ],
   "deferred": {
-   "7f1aeb810cfda0239314": "2026-12-20T23:36:17.587221+03:00",
-   "72212f78ed8493a49883": "2026-12-20T23:36:17.587221+03:00",
-   "cdbd2beb513262325a3e": "2026-12-20T23:36:17.587221+03:00",
-   "a2de8ab75fd8d3756899": "2026-12-20T23:36:17.587221+03:00",
-   "01930dc774cd09af2ab0": "2026-12-20T23:36:17.587221+03:00",
-   "b7aa256200b1ad3edc1a": "2026-12-20T23:36:17.587221+03:00",
-   "e82db77d34394f8d22dc": "2026-12-20T23:40:17.204387+03:00",
-   "90445730b4ff65b3e0cf": "2026-12-20T23:40:17.204387+03:00",
-   "c9a1516f03c00fc20dac": "2026-12-20T23:40:17.204387+03:00",
-   "ae80f52ffcd17c3b6543": "2026-12-20T23:40:17.204387+03:00",
-   "348b9a14b318b2915a95": "2026-12-20T23:40:17.204387+03:00",
-   "f472fe023e5716334615": "2026-12-20T23:40:17.204387+03:00",
-   "cce06988706cf127d8d6": "2026-12-20T23:44:17.368486+03:00",
-   "1c632dd483b42e67402c": "2026-12-20T23:44:17.368486+03:00",
-   "5449a04e15e47281d222": "2026-12-20T23:44:17.368486+03:00",
-   "79bb6cc2d15681620f18": "2026-12-20T23:44:17.368486+03:00",
-   "c826ec41c4d51b1a7a62": "2026-12-20T23:44:17.368486+03:00",
-   "4caed28a1f798b74de38": "2026-12-20T23:44:17.368486+03:00",
-   "6b4a2b7fc2263fd6530e": "2026-12-20T23:46:17.820268+03:00",
-   "38e530038fcfa71fb25e": "2026-12-20T23:46:17.820268+03:00",
-   "a8176df615e06eacc3ca": "2026-12-20T23:46:17.820268+03:00",
-   "6cc448dab5fbeaf7c3ba": "2026-12-20T23:46:17.820268+03:00",
-   "84ac453bc804cdb4cb42": "2026-12-20T23:46:17.820268+03:00",
-   "62a3123e90c9e1e5a9c5": "2026-12-20T23:46:17.820268+03:00",
-   "bc44456ec37fc004f1c5": "2026-12-20T23:50:17.265936+03:00",
-   "1e64f6336ecc3dfb2e64": "2026-12-20T23:50:17.265936+03:00",
-   "1a96833d743d7df98263": "2026-12-20T23:50:17.265936+03:00",
-   "e5e8bab6071a90d6082f": "2026-12-20T23:50:17.265936+03:00",
-   "9d37bffc8f484e5ef243": "2026-12-20T23:40:17.265936+03:00",
-   "3cb82f51d70e4071d489": "2026-12-20T23:52:17.740283+03:00",
-   "5400d6f2406ce1c745a3": "2026-12-20T23:52:17.740283+03:00",
-   "12a52f1f0efacb96cd5e": "2026-12-20T23:52:17.740283+03:00",
-   "d9b83d06b4babccb0df7": "2026-12-20T23:52:17.740283+03:00",
-   "501a403b43b718d8e59d": "2026-12-20T23:52:17.740283+03:00",
-   "f80792b57dd333702533": "2026-12-20T23:52:17.740283+03:00",
-   "a229e7aa9302682992b0": "2026-12-20T23:54:17.795796+03:00",
-   "609975ef2cfaf9ba848c": "2026-12-20T23:54:17.795796+03:00"
+   "90445730b4ff65b3e0cf": "2026-12-21T00:26:13.752212+03:00",
+   "a465a169345db5a2ce0d": "2026-12-21T00:26:13.752212+03:00",
+   "37d4725476d21bf6eca5": "2026-12-21T00:26:13.752212+03:00",
+   "3cb82f51d70e4071d489": "2026-12-21T00:26:13.752212+03:00",
+   "6b4a2b7fc2263fd6530e": "2026-12-21T00:26:13.752212+03:00",
+   "38e530038fcfa71fb25e": "2026-12-21T00:26:13.752212+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
