@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/gavrilov-zayavil-chto-golovin-usilit-spartak-ego-armeyskoe-proshloe-ne-imeet-znacheniya-2488425/",
   "https://www.sport-express.ru/football/rfpl/news/rotenberg-obyasnil-uhod-liderov-lokomotiva-u-12-futbolistov-istekali-kontrakty-2488444/"
  ],
- "news_i": 0,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1712,7 +1712,7 @@
  "streak_day": {
   "2026-12-20": 2
  },
- "news_next": "2026-12-21T00:54:13.464795+03:00",
+ "news_next": "2026-12-21T00:56:13.960630+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3958,7 +3958,7 @@
   "quote_matches": 821
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-21T00:52:13.464795+03:00",
+  "last_poll": "2026-12-21T00:54:13.960630+03:00",
   "cursor": "871",
   "posts": [
    {
@@ -4900,8 +4900,8 @@
    "401884693": "post",
    "401875505": "post",
    "401874777": "post",
-   "401882763": "in",
-   "401882286": "in",
+   "401882763": "post",
+   "401882286": "post",
    "401885359": "in",
    "187618": "post",
    "401901981": "post",
@@ -141015,13 +141015,28 @@
   "usage_day": "2026-12-21",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 10,
-    "tokens": 10555,
-    "rate_limited": 1
+    "requests": 14,
+    "tokens": 13416,
+    "rate_limited": 2
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 10,
-    "tokens": 13819,
+    "requests": 12,
+    "tokens": 15408,
+    "rate_limited": 1
+   },
+   "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
+    "requests": 1,
+    "tokens": 0,
+    "rate_limited": 1
+   },
+   "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
+    "requests": 1,
+    "tokens": 0,
+    "rate_limited": 0
+   },
+   "local_cpu/Qwen2.5-3B-Q4_K_M": {
+    "requests": 1,
+    "tokens": 1861,
     "rate_limited": 0
    }
   },
@@ -141030,34 +141045,54 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1366
+    "tokens": 1415
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 704
+    "tokens": 833
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1361
+    "tokens": 1589
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 400
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1861
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1248
+    "tokens": 613
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/kanchelskis-o-spartake-ih-maksimum-v-etom-sezone-borba-za-trete-mesto-2488044/",
-    "at": "2026-12-19T16:01:40.214382+00:00",
-    "status": "no_valid_draft",
-    "title": "Канчельскис — о «Спартаке»: «Их максимум в этом сезоне — борьба за третье место»"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/kanchelskis-o-spartake-ih-maksimum-v-etom-sezone-borba-za-trete-mesto-2488044/",
     "at": "2026-12-19T16:10:27.883495+00:00",
@@ -141608,6 +141643,14 @@
     "title": "Гришин назвал позиции, которые нужно усилить ЦСКА в зимнее трансферное окно",
     "review_reason": "В тексте утверждается, что Гришин назвал необходимость центрального нападающего, однако в предоставленных фрагментах evidence (S1.0‑S1.7) нет упоминания о центральном нападающем. Следовательно, данное утверждение не подтверждено источником.",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/spain/news/deportivo-real-kilian-mbappe-zabil-2-gola-v-vorota-hozyaev-v-matche-la-ligi-20-dekabrya-2026-2488448/",
+    "at": "2026-12-20T21:55:53.610284+00:00",
+    "status": "editor_rejected",
+    "title": "Мбаппе забил «Депортиво» дважды в день своего рождения",
+    "review_reason": "В последнем абзаце делается утверждение о статусе Килиана Мбаппе как одного из ключевых бомбардиров «Реала», которое не подтверждается ни одним из предоставленных фрагментов evidence. Все остальные утверждения подтверждены, но наличие непроверенного факта делает новость неполной.",
+    "scores": null
    }
   ],
   "deferred": {
@@ -141634,7 +141677,13 @@
    "12a52f1f0efacb96cd5e": "2026-12-21T01:12:13.464795+03:00",
    "d9b83d06b4babccb0df7": "2026-12-21T01:12:13.464795+03:00",
    "501a403b43b718d8e59d": "2026-12-21T01:12:13.464795+03:00",
-   "c9a1516f03c00fc20dac": "2026-12-21T01:12:13.464795+03:00"
+   "c9a1516f03c00fc20dac": "2026-12-21T01:12:13.464795+03:00",
+   "eee240465f6b4bd09dea": "2026-12-21T01:14:13.960630+03:00",
+   "1ad3167c76cd59c00f32": "2026-12-21T01:14:13.960630+03:00",
+   "5a4b3546767c11e1c484": "2026-12-21T01:14:13.960630+03:00",
+   "ae80f52ffcd17c3b6543": "2026-12-21T01:14:13.960630+03:00",
+   "348b9a14b318b2915a95": "2026-12-21T01:14:13.960630+03:00",
+   "a8176df615e06eacc3ca": "2026-12-21T01:14:13.960630+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
