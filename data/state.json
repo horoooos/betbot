@@ -506,9 +506,10 @@
   "https://www.sport-express.ru/football/rfpl/news/igdisamov-vystupil-s-zayavleniem-posle-uhoda-s-posta-glavnogo-trenera-cska-2488338/",
   "oni-dominirovali-v-yetom-godu-atf-yatoro-no-o-ne-i-drugiye-vybrali-komandu-goda",
   "https://www.sport-express.ru/football/rfpl/news/tashuev-kislyak-gotov-k-perehodu-v-odin-iz-klubov-evropy-2488382/",
-  "https://www.sport-express.ru/football/rfpl/news/semin-sozhaleet-ob-uhode-igdisamova-iz-cska-on-mog-by-pereterpet-etu-situaciyu-i-poprobovat-vse-ispravit-2488384/"
+  "https://www.sport-express.ru/football/rfpl/news/semin-sozhaleet-ob-uhode-igdisamova-iz-cska-on-mog-by-pereterpet-etu-situaciyu-i-poprobovat-vse-ispravit-2488384/",
+  "https://www.sport-express.ru/football/rfpl/news/grishin-nazval-logichnym-uhod-igdisamova-iz-cska-trener-ne-spravilsya-so-svoey-rabotoy-2488383/"
  ],
- "news_i": 5,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1712,7 +1713,7 @@
  "streak_day": {
   "2026-12-20": 2
  },
- "news_next": "2026-12-20T21:30:59.857640+03:00",
+ "news_next": "2026-12-20T21:33:22.229840+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3950,7 +3951,7 @@
   "quote_matches": 817
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-20T21:28:59.857640+03:00",
+  "last_poll": "2026-12-20T21:31:22.229840+03:00",
   "cursor": "867",
   "posts": [
    {
@@ -4798,15 +4799,6 @@
    "401910146": "post",
    "401910147": "post",
    "401910148": "post",
-   "401879203": "post",
-   "401880088": "post",
-   "401880087": "post",
-   "401880083": "post",
-   "401880080": "post",
-   "401880079": "post",
-   "401880060": "post",
-   "401880053": "post",
-   "401881210": "post",
    "401882758": "post",
    "401883082": "post",
    "401888218": "post",
@@ -4953,7 +4945,7 @@
    "401896707": "in",
    "401885365": "in",
    "401878907": "in",
-   "401884693": "pre",
+   "401884693": "in",
    "401875505": "pre",
    "401874777": "pre",
    "401882763": "pre",
@@ -12523,7 +12515,7 @@
   },
   "football|N1|401875505": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-20T18:21:10.729446+00:00",
+   "checked_at": "2026-12-20T18:31:45.284666+00:00",
    "kickoff": "2026-12-20T22:00:00+03:00",
    "sport": "football",
    "id": "401875505",
@@ -140214,13 +140206,13 @@
   "usage_day": "2026-12-20",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 67,
-    "tokens": 76190,
+    "requests": 69,
+    "tokens": 78599,
     "rate_limited": 12
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 59,
-    "tokens": 95796,
+    "requests": 60,
+    "tokens": 97886,
     "rate_limited": 2
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -140243,30 +140235,23 @@
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
-    "status": 429
+    "status": 200,
+    "tokens": 1573
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 836
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1674
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 917
+    "tokens": 2090
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/hockey/world-u20/news/zhurova-o-mchm-2027-bez-uchastiya-sbornoy-rossii-etot-turnir-ne-predstavlyaet-nikakogo-interesa-2488023/",
-    "at": "2026-12-19T15:09:37.579745+00:00",
-    "status": "quality_threshold",
-    "title": "Журова — о МЧМ-2027: «Без участия сборной России этот турнир не представляет никакого интереса»",
-    "review_reason": "Исправь замечания: quotes_exact. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/mls/news/myuller-raskritikoval-uroven-futbolistov-mls-posle-zavoevaniya-chempionskogo-titula-s-vankuverom-2487991/",
     "at": "2026-12-19T15:12:33.433573+00:00",
@@ -140817,6 +140802,13 @@
     "at": "2026-12-20T18:19:50.076655+00:00",
     "status": "copyeditor_unavailable",
     "title": "Гришин назвал логичным уход Игдисамова из ЦСКА: «Тренер не справился со своей работой»"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/grishin-nazval-logichnym-uhod-igdisamova-iz-cska-trener-ne-spravilsya-so-svoey-rabotoy-2488383/",
+    "at": "2026-12-20T18:32:24.220980+00:00",
+    "status": "semantic_duplicate",
+    "title": "Гришин назвал логичным уход Игдисамова из ЦСКА: «Тренер не справился со своей работой»",
+    "message_id": 13180
    }
   ],
   "deferred": {
@@ -140853,7 +140845,12 @@
    "af86fe159625ad254700": "2026-12-20T21:48:59.857640+03:00",
    "e711df1e327d6d2cedc0": "2026-12-20T21:48:59.857640+03:00",
    "7396e7ee8f2aff98a6c0": "2026-12-20T21:48:59.857640+03:00",
-   "b1f28f68d546488a93b1": "2026-12-20T21:48:59.857640+03:00"
+   "b1f28f68d546488a93b1": "2026-12-20T21:48:59.857640+03:00",
+   "e82db77d34394f8d22dc": "2026-12-20T21:51:22.229840+03:00",
+   "5449a04e15e47281d222": "2026-12-20T21:51:22.229840+03:00",
+   "cdbd2beb513262325a3e": "2026-12-20T21:51:22.229840+03:00",
+   "38e530038fcfa71fb25e": "2026-12-20T21:51:22.229840+03:00",
+   "563a54f9427fb36293fe": "2026-12-20T21:51:22.229840+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
