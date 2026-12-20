@@ -3936,12 +3936,12 @@
   },
   "error": null,
   "tips": 57606,
-  "snapshots": 1281,
+  "snapshots": 1283,
   "unmapped_markets": 82896,
   "quote_matches": 812
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-20T16:29:29.994591+03:00",
+  "last_poll": "2026-12-20T16:31:30.438252+03:00",
   "cursor": "860",
   "posts": [
    {
@@ -4916,9 +4916,9 @@
    "401888214": "in",
    "401875509": "pre",
    "401875504": "pre",
-   "401901979": "pre",
+   "401901979": "in",
    "401901984": "pre",
-   "401901978": "pre",
+   "401901978": "in",
    "401937584": "pre",
    "401937599": "pre",
    "401878739": "pre",
@@ -4977,7 +4977,8 @@
    "401900900": "pre",
    "401888220": "pre",
    "401900903": "pre",
-   "401885360": "pre"
+   "401885360": "pre",
+   "401883300": "pre"
   },
   "daily": {
    "day": "2026-12-20"
@@ -12362,23 +12363,23 @@
    "estimated": false
   },
   "football|CDF|401937584": {
-   "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-20T13:19:48.128424+00:00",
+   "reason": "edge_below_minimum",
+   "checked_at": "2026-12-20T13:31:48.572386+00:00",
    "kickoff": "2026-12-20T16:45:00+03:00",
    "sport": "football",
    "id": "401937584",
    "home": "Олимпик",
    "away": "Нанси",
    "priced_markets": 7,
-   "market": "ТМ 3.5",
-   "probability": 0.6455,
+   "market": "П1",
+   "probability": 0.6384,
    "odds": 1.44,
-   "edge": -0.07048,
-   "estimated": true
+   "edge": -0.0807,
+   "estimated": false
   },
   "football|CDF|401937599": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-20T13:19:48.903871+00:00",
+   "checked_at": "2026-12-20T13:31:49.361626+00:00",
    "kickoff": "2026-12-20T16:45:00+03:00",
    "sport": "football",
    "id": "401937599",
@@ -12386,9 +12387,9 @@
    "away": "Сошо",
    "priced_markets": 7,
    "market": "Обе забьют — да",
-   "probability": 0.4966,
-   "odds": 1.87,
-   "edge": -0.07136,
+   "probability": 0.4912,
+   "odds": 1.89,
+   "edge": -0.07163,
    "estimated": true
   },
   "football|E0|401878739": {
@@ -75303,7 +75304,7 @@
     "profit_pct": 0.415
    },
    "football|I1|401874836": {
-    "status": "open",
+    "status": "settled",
     "id": "401874836",
     "sport": "football",
     "div": "I1",
@@ -75523,7 +75524,10 @@
        "price_kind": "author_recorded"
       }
      ]
-    }
+    },
+    "settled_at": "2026-12-20T13:31:30.438252+00:00",
+    "hit": true,
+    "profit_pct": 0.455
    },
    "football|D2|401885017": {
     "status": "open",
