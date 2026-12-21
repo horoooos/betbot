@@ -508,7 +508,7 @@
   "kibersport-smeny-odobryayut-igroki-virtus-pro-otsenili-periferiyu-redragon",
   "https://www.sport-express.ru/football/rfpl/news/orlov-odin-golovin-ne-sdelaet-spartak-glavnym-pretendentom-na-chempionstvo-2488566/"
  ],
- "news_i": 1,
+ "news_i": 4,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1695,7 +1695,7 @@
  "streak_day": {
   "2026-12-20": 2
  },
- "news_next": "2026-12-21T14:15:36.830531+03:00",
+ "news_next": "2026-12-21T14:19:36.219477+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3777,40 +3777,40 @@
   "external_sources": {
    "providers": {
     "legalbet": {
-     "at": "2026-12-21T10:45:36.545735+00:00",
+     "at": "2026-12-21T11:17:36.219477+00:00",
      "status": "ok",
      "discovered": 1,
      "pages": 1,
      "opinions": 0,
      "mapped": 0,
-     "articles_available": 6,
+     "articles_available": 7,
      "next_offset": 1,
      "contexts": 1
     },
     "livesport": {
-     "at": "2026-12-21T10:45:36.545735+00:00",
+     "at": "2026-12-21T11:17:36.219477+00:00",
      "status": "ok",
      "discovered": 10,
      "pages": 6,
-     "opinions": 8,
-     "mapped": 5,
+     "opinions": 4,
+     "mapped": 3,
      "articles_available": 11,
-     "next_offset": 6,
-     "contexts": 6
+     "next_offset": 12,
+     "contexts": 2
     },
     "metaratings": {
-     "at": "2026-12-21T10:45:36.545735+00:00",
+     "at": "2026-12-21T11:17:36.219477+00:00",
      "status": "ok",
      "discovered": 7,
      "pages": 6,
      "opinions": 24,
      "mapped": 5,
      "articles_available": 31,
-     "next_offset": 6,
+     "next_offset": 12,
      "contexts": 6
     },
     "rb": {
-     "at": "2026-12-21T10:45:36.545735+00:00",
+     "at": "2026-12-21T11:17:36.219477+00:00",
      "status": "ok",
      "discovered": 0,
      "pages": 0,
@@ -3821,15 +3821,16 @@
      "contexts": 0
     },
     "vseprosport": {
-     "at": "2026-12-21T10:45:36.545735+00:00",
+     "at": "2026-12-21T11:17:36.219477+00:00",
      "status": "ok",
-     "discovered": 7,
-     "pages": 6,
+     "discovered": 4,
+     "pages": 1,
      "opinions": 0,
      "mapped": 0,
      "articles_available": 10,
      "next_offset": 7,
-     "contexts": 2
+     "page_errors": 3,
+     "contexts": 1
     }
    },
    "opinions": 341,
@@ -3965,7 +3966,7 @@
   "quote_matches": 829
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-21T14:15:36.088854+03:00",
+  "last_poll": "2026-12-21T14:17:36.219477+03:00",
   "cursor": "881",
   "posts": [
    {
@@ -141486,13 +141487,13 @@
   "usage_day": "2026-12-21",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 68,
-    "tokens": 65155,
-    "rate_limited": 20
+    "requests": 71,
+    "tokens": 68191,
+    "rate_limited": 21
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 65,
-    "tokens": 88559,
+    "requests": 68,
+    "tokens": 93959,
     "rate_limited": 10
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -141516,42 +141517,39 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1686
+    "tokens": 1841
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1017
+    "tokens": 1195
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1907
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1780
+    "tokens": 2247
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1448
+    "tokens": 2025
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1128
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/kanchelskis-sovetuet-tyukavinu-pereyti-v-galatasaray-tam-liga-chempionov-ne-dumaya-nuzhno-ehat-2488088/",
-    "at": "2026-12-19T18:12:19.103260+00:00",
-    "status": "quality_threshold",
-    "title": "Канчельскис советует Тюкавину перейти в «Галатасарай»: «Там Лига чемпионов — не думая нужно ехать»",
-    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
-    "scores": null
-   },
    {
     "id": "taz-o-bcgame-na-meidzhore-v-kakom-to-smysle-my-vospolzovalis-chitom-chtoby",
     "at": "2026-12-19T18:18:59.640698+00:00",
@@ -142111,6 +142109,14 @@
     "title": "СМИ: «Зенит» решил продлить контракт с Дугласом Сантосом до 2028 года",
     "review_reason": "В тексте абзаца 1 утверждается, что контракт будет действовать до 2028 года, однако ни один из предоставленных фрагментов (S1.0‑S1.8) не содержит конкретного упоминания года 2028. Фрагмент S1.2 лишь говорит о возможности продления на один год, но не указывает итоговый год. Отсутствие подтверждения делает новость неполной.",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/hockey/khl/news/dorozhko-savikov-i-sprong-priznany-luchshimi-igrokami-nedeli-v-khl-2488540/",
+    "at": "2026-12-21T11:19:47.958492+00:00",
+    "status": "editor_rejected",
+    "title": "Дорожко, Савиков и Спронг признаны лучшими игроками недели в КХЛ",
+    "review_reason": "Некоторые утверждения в тексте не подтверждены предоставленными фрагментами. В первом абзаце говорится, что «приз за лучшую игру недели получили представители … «Трактора», однако в источниках указано только, что Александр Шэн из «Трактора» стал лучшим новичком недели (S1.11), а не лучшим игроком недели. Аналогично, в абзаце о вратаре используются ссылки, не относящиеся к его статистике (S1.6, S1.",
+    "scores": null
    }
   ],
   "deferred": {
@@ -142119,7 +142125,13 @@
    "f1fc0d1a4e579ebdcdd0": "2026-12-21T14:33:36.830531+03:00",
    "38faa325c1676ce2be43": "2026-12-21T14:33:36.830531+03:00",
    "d8b2c675332c22cf5466": "2026-12-21T14:33:36.830531+03:00",
-   "28c236750e9ef776b87c": "2026-12-21T14:33:36.830531+03:00"
+   "28c236750e9ef776b87c": "2026-12-21T14:33:36.830531+03:00",
+   "53bc4d8647da1b279b1b": "2026-12-21T14:37:36.219477+03:00",
+   "c2e3e733f0418f47d16f": "2026-12-21T14:37:36.219477+03:00",
+   "129a8edf84b92461b8c8": "2026-12-21T14:37:36.219477+03:00",
+   "0196823bfbbab2c5a65c": "2026-12-21T14:37:36.219477+03:00",
+   "6fbf638158592b2a0f89": "2026-12-21T14:37:36.219477+03:00",
+   "608677a861a52cd45922": "2026-12-21T14:37:36.219477+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
