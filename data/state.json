@@ -508,7 +508,7 @@
   "kibersport-smeny-odobryayut-igroki-virtus-pro-otsenili-periferiyu-redragon",
   "https://www.sport-express.ru/football/rfpl/news/orlov-odin-golovin-ne-sdelaet-spartak-glavnym-pretendentom-na-chempionstvo-2488566/"
  ],
- "news_i": 4,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1695,7 +1695,7 @@
  "streak_day": {
   "2026-12-20": 2
  },
- "news_next": "2026-12-21T14:19:36.219477+03:00",
+ "news_next": "2026-12-21T14:22:00.817111+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3966,7 +3966,7 @@
   "quote_matches": 829
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-21T14:17:36.219477+03:00",
+  "last_poll": "2026-12-21T14:20:00.817111+03:00",
   "cursor": "881",
   "posts": [
    {
@@ -141487,28 +141487,28 @@
   "usage_day": "2026-12-21",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 71,
-    "tokens": 68191,
-    "rate_limited": 21
+    "requests": 75,
+    "tokens": 72332,
+    "rate_limited": 22
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 68,
-    "tokens": 93959,
-    "rate_limited": 10
+    "requests": 70,
+    "tokens": 95762,
+    "rate_limited": 11
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 13,
+    "requests": 14,
     "tokens": 0,
-    "rate_limited": 13
+    "rate_limited": 14
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 23,
+    "requests": 25,
     "tokens": 0,
     "rate_limited": 0
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 23,
-    "tokens": 38233,
+    "requests": 25,
+    "tokens": 41158,
     "rate_limited": 0
    }
   },
@@ -141517,19 +141517,25 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1841
+    "tokens": 1620
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1195
+    "tokens": 850
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 2247
+    "tokens": 1803
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1671
    },
    {
     "provider": "GROQ_KEY",
@@ -141539,24 +141545,37 @@
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 2025
+    "status": 429
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 400
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1128
+    "tokens": 886
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 400
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2039
    }
   ],
   "checks": [
-   {
-    "id": "taz-o-bcgame-na-meidzhore-v-kakom-to-smysle-my-vospolzovalis-chitom-chtoby",
-    "at": "2026-12-19T18:18:59.640698+00:00",
-    "status": "published",
-    "title": "TaZ о BCGame на мейджоре: «В каком-то смысле мы воспользовались читом, чтобы ускорить процесс. Но в жизни не всё так просто»",
-    "message_id": 13020
-   },
    {
     "id": "https://www.sport-express.ru/football/turkey/news/galatasaray-alanyaspor-schet-i-rezultat-matcha-16-tura-chempionata-turcii-19-dekabrya-2026-2488096/",
     "at": "2026-12-19T18:54:05.161507+00:00",
@@ -142117,6 +142136,14 @@
     "title": "Дорожко, Савиков и Спронг признаны лучшими игроками недели в КХЛ",
     "review_reason": "Некоторые утверждения в тексте не подтверждены предоставленными фрагментами. В первом абзаце говорится, что «приз за лучшую игру недели получили представители … «Трактора», однако в источниках указано только, что Александр Шэн из «Трактора» стал лучшим новичком недели (S1.11), а не лучшим игроком недели. Аналогично, в абзаце о вратаре используются ссылки, не относящиеся к его статистике (S1.6, S1.",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/orlov-glushenkov-yarche-barko-maksim-raznoobraznee-i-effektivnee-2488567/",
+    "at": "2026-12-21T11:21:41.032168+00:00",
+    "status": "editor_rejected",
+    "title": "Орлов: «Глушенков ярче Барко! Максим разнообразнее и эффективнее»",
+    "review_reason": "Некоторые утверждения в тексте не подтверждены предоставленными фрагментами. Например, в абзаце 3 говорится, что Барко забил всего два гола, но в источниках нет информации о количестве голов Марко Барко. Поэтому новость не может быть одобрена.",
+    "scores": null
    }
   ],
   "deferred": {
@@ -142131,7 +142158,13 @@
    "129a8edf84b92461b8c8": "2026-12-21T14:37:36.219477+03:00",
    "0196823bfbbab2c5a65c": "2026-12-21T14:37:36.219477+03:00",
    "6fbf638158592b2a0f89": "2026-12-21T14:37:36.219477+03:00",
-   "608677a861a52cd45922": "2026-12-21T14:37:36.219477+03:00"
+   "608677a861a52cd45922": "2026-12-21T14:37:36.219477+03:00",
+   "e3156e4ddc9be6b42c35": "2026-12-21T14:40:00.817111+03:00",
+   "f6543c5ed0b1f12adcd5": "2026-12-21T14:40:00.817111+03:00",
+   "875cbded2ac218ec917d": "2026-12-21T14:40:00.817111+03:00",
+   "07b6f8fa831737606b80": "2026-12-21T14:40:00.817111+03:00",
+   "0081ca103eaab62ee866": "2026-12-21T14:40:00.817111+03:00",
+   "7d7b7db669955bcf42c3": "2026-12-21T14:40:00.817111+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
