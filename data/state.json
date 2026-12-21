@@ -1691,7 +1691,7 @@
  "streak_day": {
   "2026-12-20": 2
  },
- "news_next": "2026-12-22T01:05:57.235818+03:00",
+ "news_next": "2026-12-22T01:09:56.477677+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3991,7 +3991,7 @@
   "quote_matches": 831
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-22T01:05:57.053157+03:00",
+  "last_poll": "2026-12-22T01:07:56.477677+03:00",
   "cursor": "899",
   "posts": [
    {
@@ -143249,13 +143249,28 @@
   "usage_day": "2026-12-22",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 4,
-    "tokens": 4193,
-    "rate_limited": 1
+    "requests": 6,
+    "tokens": 5737,
+    "rate_limited": 2
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 3,
-    "tokens": 4712,
+    "requests": 6,
+    "tokens": 7346,
+    "rate_limited": 1
+   },
+   "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
+    "requests": 2,
+    "tokens": 0,
+    "rate_limited": 2
+   },
+   "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
+    "requests": 2,
+    "tokens": 0,
+    "rate_limited": 0
+   },
+   "local_cpu/Qwen2.5-3B-Q4_K_M": {
+    "requests": 2,
+    "tokens": 2999,
     "rate_limited": 0
    }
   },
@@ -143264,25 +143279,7 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1555
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 861
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1865
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1777
+    "tokens": 1544
    },
    {
     "provider": "GROQ_KEY",
@@ -143293,22 +143290,53 @@
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 973
+    "tokens": 971
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1874
+    "tokens": 1663
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 503
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2030
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 503
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 969
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-cska-nameren-arendovat-napadayuschego-beshiktasha-kylychsoya-zimoy-2488301/",
-    "at": "2026-12-20T16:05:01.184461+00:00",
-    "status": "photo_unavailable",
-    "title": "Источник: ЦСКА намерен арендовать нападающего «Бешикташа» Кылычсоя зимой"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-cska-nameren-arendovat-napadayuschego-beshiktasha-kylychsoya-zimoy-2488301/",
     "at": "2026-12-20T16:36:37.085314+00:00",
@@ -143870,15 +143898,17 @@
     "title": "Гришин назвал команды, которые разыграют золото РПЛ",
     "review_reason": "В тексте присутствуют неверные или неподтверждённые сведения. Дата возобновления чемпионата указана как 27 февраля 2027 года, что не подтверждается ни одним из предоставленных фрагментов (S1.12 содержит эту дату, но она явно ошибочна, так как статья относится к текущему сезону 2023/2024). Следовательно, информация о дате не может быть принята как факт. Кроме того, в абзаце 0 указаны очки команд (S",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/grishin-nazval-komandy-kotorye-razygrayut-zoloto-rpl-2488667/",
+    "at": "2026-12-21T22:10:47.055135+00:00",
+    "status": "editor_rejected",
+    "title": "Гришин назвал команды, которые разыграют золото РПЛ",
+    "review_reason": "В тексте присутствуют неверные факты, не подтверждённые источниками. В частности, утверждение о возобновлении чемпионата России 27 февраля 2027 года (paragraph 3) опирается на фрагмент S1.12, который противоречит реальной дате начала сезона и не может считаться достоверным. Поскольку один из ключевых пунктов новости не подтверждён, новость не может быть одобрена.",
+    "scores": null
    }
   ],
   "deferred": {
-   "ade1a307e7f68b2f37d8": "2026-12-22T01:05:51.271020+03:00",
-   "97f3ab7c2549432a83fc": "2026-12-22T01:05:51.271020+03:00",
-   "cf6e642f3ad1b997309b": "2026-12-22T01:05:51.271020+03:00",
-   "ba0f6f477d234c68c2ef": "2026-12-22T01:05:51.271020+03:00",
-   "6e89f4c24cb2787d0644": "2026-12-22T01:05:51.271020+03:00",
-   "195a992576b9fe98b0d6": "2026-12-22T01:05:51.271020+03:00",
    "ca1c6842156b6ad10f0b": "2026-12-22T01:09:51.217773+03:00",
    "cfd72824aab770eb87d7": "2026-12-22T01:09:51.217773+03:00",
    "ce5e284b242545cf222d": "2026-12-22T01:09:51.217773+03:00",
@@ -143905,7 +143935,13 @@
    "cb4509576f7dcf8354bf": "2026-12-22T01:23:57.235818+03:00",
    "14dbc72d570e79fe9775": "2026-12-22T01:23:57.235818+03:00",
    "ea623953e773edb1585a": "2026-12-22T01:23:57.235818+03:00",
-   "9be1c1a7f1d6670484d2": "2026-12-22T01:23:57.235818+03:00"
+   "9be1c1a7f1d6670484d2": "2026-12-22T01:23:57.235818+03:00",
+   "ade1a307e7f68b2f37d8": "2026-12-22T01:27:56.477677+03:00",
+   "cf6e642f3ad1b997309b": "2026-12-22T01:27:56.477677+03:00",
+   "eb9fec971069d432e2c8": "2026-12-22T01:27:56.477677+03:00",
+   "14bff5337886b5d82338": "2026-12-22T01:27:56.477677+03:00",
+   "f832762c7d4505d0dedc": "2026-12-22T01:27:56.477677+03:00",
+   "43bc8bfc97aa4dd8add1": "2026-12-22T01:27:56.477677+03:00"
   },
   "image_hashes": [
    "4c3869f21209b9e4",
