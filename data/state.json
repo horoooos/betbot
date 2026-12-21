@@ -506,9 +506,10 @@
   "https://www.sport-express.ru/football/rfpl/news/orlov-mantuan-voobsche-ne-zaschitnik-denisov-vryad-li-usilit-zenit-2488580/",
   "https://www.sport-express.ru/football/rfpl/news/kanchelskis-ne-sovetuyu-golovinu-perehodit-v-spartak-2488604/",
   "https://www.sport-express.ru/football/rfpl/news/orlov-arshavin-byl-pohitree-glushenkova-eto-zhe-leningradskiy-paren-2488578/",
-  "https://www.sport-express.ru/football/rfpl/news/kontrakt-berdyeva-s-lokomotivom-budet-deystvovat-do-leta-2029-goda-2488624/"
+  "https://www.sport-express.ru/football/rfpl/news/kontrakt-berdyeva-s-lokomotivom-budet-deystvovat-do-leta-2029-goda-2488624/",
+  "https://www.sport-express.ru/football/rfpl/news/rotenberg-s-prihodom-berdyeva-lokomotiv-smozhet-vernut-utrachennye-v-etom-godu-vysokie-pozicii-v-rpl-2488626/"
  ],
- "news_i": 5,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1695,7 +1696,7 @@
  "streak_day": {
   "2026-12-20": 2
  },
- "news_next": "2026-12-21T17:52:01.615452+03:00",
+ "news_next": "2026-12-21T17:54:02.043628+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3977,7 +3978,7 @@
   "quote_matches": 829
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-21T17:50:01.615452+03:00",
+  "last_poll": "2026-12-21T17:52:02.043628+03:00",
   "cursor": "888",
   "posts": [
    {
@@ -141636,28 +141637,28 @@
   "usage_day": "2026-12-21",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 101,
+    "requests": 102,
     "tokens": 98882,
-    "rate_limited": 28
+    "rate_limited": 29
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 83,
-    "tokens": 114675,
-    "rate_limited": 13
+    "requests": 85,
+    "tokens": 116492,
+    "rate_limited": 14
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 17,
+    "requests": 18,
     "tokens": 0,
-    "rate_limited": 17
+    "rate_limited": 18
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 29,
+    "requests": 31,
     "tokens": 0,
     "rate_limited": 0
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 29,
-    "tokens": 49322,
+    "requests": 31,
+    "tokens": 52332,
     "rate_limited": 0
    }
   },
@@ -141671,22 +141672,42 @@
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1892
+    "tokens": 1817
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 400
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1002
+    "tokens": 894
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 400
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2116
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/italy/news/trener-luchano-spalletti-posle-pobedy-yuventusa-nad-romoy-nam-ne-hvataet-stabilnosti-na-protyazhenii-vsego-matcha-2488167/",
-    "at": "2026-12-20T05:43:39.546208+00:00",
-    "status": "no_valid_draft",
-    "title": "Спаллетти после победы «Ювентуса» над «Ромой»: «Нам не хватает стабильности на протяжении всего матча»"
-   },
    {
     "id": "https://www.sport-express.ru/basketball/nba/news/atlanta-orlando-dallas-chikago-schet-i-rezultaty-matchey-nba-20-dekabrya-2026-2488195/",
     "at": "2026-12-20T05:43:50.380032+00:00",
@@ -142246,6 +142267,13 @@
     "at": "2026-12-21T14:50:42.262859+00:00",
     "status": "copyeditor_unavailable",
     "title": "Бердыев — о назначении в «Локомотив»: «Для меня — это настоящий спортивный вызов»"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/rotenberg-s-prihodom-berdyeva-lokomotiv-smozhet-vernut-utrachennye-v-etom-godu-vysokie-pozicii-v-rpl-2488626/",
+    "at": "2026-12-21T14:54:59.346168+00:00",
+    "status": "semantic_duplicate",
+    "title": "Ротенберг: «С приходом Бердыева «Локомотив» сможет вернуть утраченные в этом году высокие позиции в РПЛ»",
+    "message_id": 13289
    }
   ],
   "deferred": {
@@ -142260,7 +142288,12 @@
    "62e0884c9702d6c13a9a": "2026-12-21T18:10:01.615452+03:00",
    "b58de5c0a67354432e1a": "2026-12-21T18:00:01.615452+03:00",
    "da3fdcdec2a889b514f7": "2026-12-21T18:10:01.615452+03:00",
-   "56c77c9db2bfacc100c8": "2026-12-21T18:10:01.615452+03:00"
+   "56c77c9db2bfacc100c8": "2026-12-21T18:10:01.615452+03:00",
+   "daea286e754664017e46": "2026-12-21T18:12:02.043628+03:00",
+   "0042462683155f86ecea": "2026-12-21T18:12:02.043628+03:00",
+   "0d06cfae97a4e78ef893": "2026-12-21T18:12:02.043628+03:00",
+   "e0f4268a9bf7489cf7e1": "2026-12-21T18:12:02.043628+03:00",
+   "df0cf205fbfd70823024": "2026-12-21T18:12:02.043628+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
