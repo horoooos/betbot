@@ -1691,7 +1691,7 @@
  "streak_day": {
   "2026-12-20": 2
  },
- "news_next": "2026-12-22T00:45:50.668279+03:00",
+ "news_next": "2026-12-22T00:47:51.271020+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3991,7 +3991,7 @@
   "quote_matches": 831
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-22T00:43:50.668279+03:00",
+  "last_poll": "2026-12-22T00:45:51.271020+03:00",
   "cursor": "899",
   "posts": [
    {
@@ -4847,7 +4847,6 @@
    "401910156": "post",
    "401910157": "post",
    "401910158": "post",
-   "401875507": "post",
    "401888215": "post",
    "401899480": "post",
    "401879204": "post",
@@ -143242,31 +143241,16 @@
     ]
    }
   ],
-  "usage_day": "2026-12-21",
+  "usage_day": "2026-12-22",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 135,
-    "tokens": 130594,
-    "rate_limited": 39
+    "requests": 4,
+    "tokens": 4193,
+    "rate_limited": 1
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 110,
-    "tokens": 146250,
-    "rate_limited": 21
-   },
-   "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 32,
-    "tokens": 0,
-    "rate_limited": 32
-   },
-   "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 54,
-    "tokens": 0,
-    "rate_limited": 0
-   },
-   "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 54,
-    "tokens": 91333,
+    "requests": 3,
+    "tokens": 4712,
     "rate_limited": 0
    }
   },
@@ -143275,30 +143259,45 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1532
+    "tokens": 1555
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 942
+    "tokens": 861
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1568
+    "tokens": 1865
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1777
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 973
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1874
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-cska-nameren-arendovat-napadayuschego-beshiktasha-kylychsoya-zimoy-2488301/",
-    "at": "2026-12-20T15:41:20.270616+00:00",
-    "status": "editor_rejected",
-    "title": "Источник: ЦСКА намерен арендовать нападающего «Бешикташа» Кылычсоя зимой",
-    "review_reason": "В абзаце 0 утверждается, что предложение готовится в зимнее трансферное окно, однако в предоставленных фрагментах нет подтверждения срока (зимнее окно). Аналогично, в абзаце 1 упоминается текущий сезон‑2026/27, но в доказательствах указаны только данные о сезоне‑2026/27 (S1.5) без явного указания года сезона; остальные детали (например, позиция в таблице РПЛ) не подтверждены. В абзаце 2 говорится ",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-cska-nameren-arendovat-napadayuschego-beshiktasha-kylychsoya-zimoy-2488301/",
     "at": "2026-12-20T16:05:01.184461+00:00",
@@ -143858,6 +143857,14 @@
     "status": "published",
     "title": "Жуков считает, что российскому футболу не стоит переходить в Азию",
     "message_id": 13332
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/grishin-nazval-komandy-kotorye-razygrayut-zoloto-rpl-2488667/",
+    "at": "2026-12-21T21:46:26.059726+00:00",
+    "status": "editor_rejected",
+    "title": "Гришин назвал команды, которые разыграют золото РПЛ",
+    "review_reason": "В тексте присутствуют неверные или неподтверждённые сведения. Дата возобновления чемпионата указана как 27 февраля 2027 года, что не подтверждается ни одним из предоставленных фрагментов (S1.12 содержит эту дату, но она явно ошибочна, так как статья относится к текущему сезону 2023/2024). Следовательно, информация о дате не может быть принята как факт. Кроме того, в абзаце 0 указаны очки команд (S",
+    "scores": null
    }
   ],
   "deferred": {
@@ -143890,7 +143897,13 @@
    "14bff5337886b5d82338": "2026-12-22T01:03:50.668279+03:00",
    "f832762c7d4505d0dedc": "2026-12-22T01:03:50.668279+03:00",
    "43bc8bfc97aa4dd8add1": "2026-12-22T01:03:50.668279+03:00",
-   "ccafa97cd1391e93dc6e": "2026-12-22T01:03:50.668279+03:00"
+   "ccafa97cd1391e93dc6e": "2026-12-22T01:03:50.668279+03:00",
+   "ade1a307e7f68b2f37d8": "2026-12-22T01:05:51.271020+03:00",
+   "97f3ab7c2549432a83fc": "2026-12-22T01:05:51.271020+03:00",
+   "cf6e642f3ad1b997309b": "2026-12-22T01:05:51.271020+03:00",
+   "ba0f6f477d234c68c2ef": "2026-12-22T01:05:51.271020+03:00",
+   "6e89f4c24cb2787d0644": "2026-12-22T01:05:51.271020+03:00",
+   "195a992576b9fe98b0d6": "2026-12-22T01:05:51.271020+03:00"
   },
   "image_hashes": [
    "4c3869f21209b9e4",
