@@ -508,7 +508,7 @@
   "jerry-o-luchshikh-igrokakh-2026-goda-v-cs-molodoy-tochno-v-top-3-vryvayet-sya",
   "https://www.sport-express.ru/football/rfpl/news/granat-o-vozmozhnom-uhode-tyukavina-iz-dinamo-pochemu-by-dlya-nachala-ne-zavoevat-trofey-s-rodnym-klubom-2488676/"
  ],
- "news_i": 6,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1687,7 +1687,7 @@
  "streak_day": {
   "2026-12-20": 2
  },
- "news_next": "2026-12-21T21:30:49.618578+03:00",
+ "news_next": "2026-12-21T21:34:48.976484+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3977,7 +3977,7 @@
   "quote_matches": 829
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-21T21:30:48.851385+03:00",
+  "last_poll": "2026-12-21T21:32:48.976484+03:00",
   "cursor": "895",
   "posts": [
    {
@@ -142102,13 +142102,13 @@
   "usage_day": "2026-12-21",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 119,
-    "tokens": 118019,
-    "rate_limited": 32
+    "requests": 122,
+    "tokens": 120824,
+    "rate_limited": 33
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 96,
-    "tokens": 132362,
+    "requests": 98,
+    "tokens": 135720,
     "rate_limited": 16
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -142132,29 +142132,33 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1608
+    "tokens": 1718
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 899
+    "tokens": 1087
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1833
+    "tokens": 1850
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1508
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-berdyev-podpisal-predvaritelnyy-kontrakt-s-lokomotivom-2488265/",
-    "at": "2026-12-20T10:21:12.438927+00:00",
-    "status": "published",
-    "title": "Источник: Бердыев подписал предварительный контракт с «Локомотивом»",
-    "message_id": 13100
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/grishin-schitaet-chto-golovin-usilit-spartak-v-sluchae-perehoda-iz-monako-2488272/",
     "at": "2026-12-20T10:46:50.194299+00:00",
@@ -142712,6 +142716,14 @@
     "status": "published",
     "title": "Гранат о возможном уходе Тюкавина из «Динамо»: «Почему бы для начала не завоевать трофей с родным клубом?»",
     "message_id": 13305
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/guberniev-nadeetsya-chto-berdyev-uluchshit-igru-lokomotiva-2488639/",
+    "at": "2026-12-21T18:33:36.119786+00:00",
+    "status": "editor_rejected",
+    "title": "Губерниев надеется, что Бердыев улучшит игру «Локомотива»",
+    "review_reason": "Не все утверждения в тексте подтверждены предоставленными фрагментами. В частности, нет доказательства того, что Курбан Бердыев был назначен главным тренером «Локомотива», а также некоторые детали (например, конкретные цитаты и сведения о контракте) не имеют соответствующих подтверждающих фрагментов.",
+    "scores": null
    }
   ],
   "deferred": {
@@ -142732,7 +142744,13 @@
    "56c77c9db2bfacc100c8": "2026-12-21T21:48:49.618578+03:00",
    "6b92bafcf62b4e3589e7": "2026-12-21T21:48:49.618578+03:00",
    "97f3ab7c2549432a83fc": "2026-12-21T21:48:49.618578+03:00",
-   "3b89c768d3e0b778d76b": "2026-12-21T21:48:49.618578+03:00"
+   "3b89c768d3e0b778d76b": "2026-12-21T21:48:49.618578+03:00",
+   "2b236604909df52fcf66": "2026-12-21T21:52:48.976484+03:00",
+   "0ed5e7b849029292a8ef": "2026-12-21T21:52:48.976484+03:00",
+   "efaf02896e6130ff3c96": "2026-12-21T21:52:48.976484+03:00",
+   "093ceba3ebbfae66d6eb": "2026-12-21T21:52:48.976484+03:00",
+   "84159377e2f611824f25": "2026-12-21T21:52:48.976484+03:00",
+   "ccafa97cd1391e93dc6e": "2026-12-21T21:52:48.976484+03:00"
   },
   "image_hashes": [
    "c0bc8f4b77ff7f1f",
