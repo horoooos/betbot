@@ -1547,7 +1547,7 @@
  "value_day": "2026-12-21",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-21",
- "site_stamp": "1961|13306|2026-12-21 20|6|5b8254f50ede8052",
+ "site_stamp": "1961|13308|2026-12-21 20|6|379416dae777e64d",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1728,7 +1728,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 13306,
+ "dz_last": 13308,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -3980,7 +3980,7 @@
   "quote_matches": 829
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-21T20:56:49.757305+03:00",
+  "last_poll": "2026-12-21T20:58:49.396474+03:00",
   "cursor": "892",
   "posts": [
    {
@@ -4934,15 +4934,6 @@
   }
  },
  "forecast_decisions": {
-  "football|ECU|401921331": {
-   "reason": "insufficient_history_or_odds",
-   "checked_at": "2026-12-12T21:18:26.731319+00:00",
-   "kickoff": "2026-12-13T00:30:00+03:00",
-   "sport": "football",
-   "id": "401921331",
-   "home": "Orense",
-   "away": "Манта"
-  },
   "football|ARG|401938808": {
    "reason": "no_qualified_real_market",
    "checked_at": "2026-12-12T21:52:25.008190+00:00",
@@ -12481,6 +12472,22 @@
    "odds": 1.4,
    "edge": -0.07082,
    "estimated": true
+  },
+  "hockey|NHL|401892978": {
+   "reason": "published",
+   "checked_at": "2026-12-21T17:59:18.725578+00:00",
+   "kickoff": "2026-12-21T22:00:00+03:00",
+   "sport": "hockey",
+   "id": "401892978",
+   "home": "Торонто",
+   "away": "Вашингтон",
+   "market": "П2 (с ОТ и буллитами)",
+   "strategy": "external_trial",
+   "source_count": 29,
+   "probability": 0.583,
+   "odds": 1.65,
+   "edge": -0.03805,
+   "estimated": false
   }
  },
  "source_trial": {
@@ -77725,6 +77732,292 @@
        "published_at": "2026-12-21T15:32:00+00:00",
        "observed_at": "2026-12-21T15:38:00.623989+00:00",
        "odds": 1.52,
+       "price_kind": "author_recorded"
+      }
+     ]
+    }
+   },
+   "hockey|NHL|401892978": {
+    "status": "open",
+    "id": "401892978",
+    "sport": "hockey",
+    "div": "NHL",
+    "kickoff": "2026-12-21T22:00:00+03:00",
+    "published_at": "2026-12-21T17:59:15.040128+00:00",
+    "msg_id": 13307,
+    "tip": {
+     "key": "HK_ML_A",
+     "label": "П2 (с ОТ и буллитами)",
+     "p": 0.583,
+     "odds": 1.65,
+     "est": false,
+     "stake": 0.5,
+     "strategy": "external_trial",
+     "selection_mode": "external_fallback",
+     "trial_expires_at": null,
+     "probability_origin": "baseline_model",
+     "model_edge": -0.03802,
+     "source_count": 29,
+     "source_refs": [
+      {
+       "author": "/predictors/andrey-terentev-2",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/21-12-2026-toronto-maple-leafs-washington-capitals",
+       "published_at": "2026-12-20T07:26:00+00:00",
+       "observed_at": "2026-12-20T07:38:53.921164+00:00",
+       "odds": 1.7,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/valentin-boldyrev-2",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/21-12-2026-toronto-maple-leafs-washington-capitals",
+       "published_at": "2026-12-20T11:36:00+00:00",
+       "observed_at": "2026-12-20T11:49:04.920249+00:00",
+       "odds": 1.7,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/vitalii-balandin",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/21-12-2026-toronto-maple-leafs-washington-capitals",
+       "published_at": "2026-12-20T11:39:00+00:00",
+       "observed_at": "2026-12-20T11:49:04.920249+00:00",
+       "odds": 1.7,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/sergei-goroxov-2",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/21-12-2026-toronto-maple-leafs-washington-capitals",
+       "published_at": "2026-12-20T19:34:00+00:00",
+       "observed_at": "2026-12-20T19:52:18.523197+00:00",
+       "odds": 1.72,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/vladisla4w",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/21-12-2026-toronto-maple-leafs-washington-capitals",
+       "published_at": "2026-12-20T20:09:00+00:00",
+       "observed_at": "2026-12-20T20:14:08.219272+00:00",
+       "odds": 1.7,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/igor-449",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/21-12-2026-toronto-maple-leafs-washington-capitals",
+       "published_at": "2026-12-20T21:15:00+00:00",
+       "observed_at": "2026-12-20T21:16:13.841164+00:00",
+       "odds": 1.69,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/dannil-mazur",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/21-12-2026-toronto-maple-leafs-washington-capitals",
+       "published_at": "2026-12-20T22:58:00+00:00",
+       "observed_at": "2026-12-20T23:05:21.246195+00:00",
+       "odds": 1.69,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/sergey-kudryavtsev",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/21-12-2026-toronto-maple-leafs-washington-capitals",
+       "published_at": "2026-12-20T23:35:00+00:00",
+       "observed_at": "2026-12-20T23:49:22.004579+00:00",
+       "odds": 1.69,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/kair-akisevv-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/21-12-2026-toronto-maple-leafs-washington-capitals",
+       "published_at": "2026-12-21T00:16:00+00:00",
+       "observed_at": "2026-12-21T00:31:21.525013+00:00",
+       "odds": 1.69,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/denis-oleynik",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/21-12-2026-toronto-maple-leafs-washington-capitals",
+       "published_at": "2026-12-21T01:26:00+00:00",
+       "observed_at": "2026-12-21T01:34:01.182135+00:00",
+       "odds": 1.69,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/vlsh",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/21-12-2026-toronto-maple-leafs-washington-capitals",
+       "published_at": "2026-12-21T03:59:00+00:00",
+       "observed_at": "2026-12-21T04:41:04.383281+00:00",
+       "odds": 1.69,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksandr-manaenko",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/21-12-2026-toronto-maple-leafs-washington-capitals",
+       "published_at": "2026-12-21T04:30:00+00:00",
+       "observed_at": "2026-12-21T04:41:04.383281+00:00",
+       "odds": 1.69,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksandr-potapychev-2",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/21-12-2026-toronto-maple-leafs-washington-capitals",
+       "published_at": "2026-12-21T04:31:00+00:00",
+       "observed_at": "2026-12-21T04:41:04.383281+00:00",
+       "odds": 1.69,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/artem-278",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/21-12-2026-toronto-maple-leafs-washington-capitals",
+       "published_at": "2026-12-21T05:13:00+00:00",
+       "observed_at": "2026-12-21T05:21:23.331692+00:00",
+       "odds": 1.69,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/sergei-exp",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/21-12-2026-toronto-maple-leafs-washington-capitals",
+       "published_at": "2026-12-21T05:30:00+00:00",
+       "observed_at": "2026-12-21T05:43:23.472698+00:00",
+       "odds": 1.69,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/vladislav-demin-2",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/21-12-2026-toronto-maple-leafs-washington-capitals",
+       "published_at": "2026-12-21T06:40:00+00:00",
+       "observed_at": "2026-12-21T06:47:04.324097+00:00",
+       "odds": 1.68,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/olga-osipova",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/21-12-2026-toronto-maple-leafs-washington-capitals",
+       "published_at": "2026-12-21T08:30:00+00:00",
+       "observed_at": "2026-12-21T08:35:05.443017+00:00",
+       "odds": 1.7,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/king-mountain",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/21-12-2026-toronto-maple-leafs-washington-capitals",
+       "published_at": "2026-12-21T09:53:00+00:00",
+       "observed_at": "2026-12-21T09:57:36.395475+00:00",
+       "odds": 1.7,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/sergei-viktorovic-57",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/21-12-2026-toronto-maple-leafs-washington-capitals",
+       "published_at": "2026-12-21T10:34:00+00:00",
+       "observed_at": "2026-12-21T10:41:36.476382+00:00",
+       "odds": 1.7,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/yura-oleinikov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/21-12-2026-toronto-maple-leafs-washington-capitals",
+       "published_at": "2026-12-21T11:30:00+00:00",
+       "observed_at": "2026-12-21T12:26:54.168954+00:00",
+       "odds": 1.7,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksandr-sviridov-3",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/21-12-2026-toronto-maple-leafs-washington-capitals",
+       "published_at": "2026-12-21T12:04:00+00:00",
+       "observed_at": "2026-12-21T12:06:53.472428+00:00",
+       "odds": 1.7,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/lyuba-lyu",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/21-12-2026-toronto-maple-leafs-washington-capitals",
+       "published_at": "2026-12-21T12:19:00+00:00",
+       "observed_at": "2026-12-21T12:26:54.168954+00:00",
+       "odds": 1.7,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksandr-medvedskii",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/21-12-2026-toronto-maple-leafs-washington-capitals",
+       "published_at": "2026-12-21T12:41:00+00:00",
+       "observed_at": "2026-12-21T12:47:18.014816+00:00",
+       "odds": 1.7,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/vladislav-polkanov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/21-12-2026-toronto-maple-leafs-washington-capitals",
+       "published_at": "2026-12-21T15:01:00+00:00",
+       "observed_at": "2026-12-21T16:18:05.683501+00:00",
+       "odds": 1.7,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/nphne-7kjgnene",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/21-12-2026-toronto-maple-leafs-washington-capitals",
+       "published_at": "2026-12-21T15:07:00+00:00",
+       "observed_at": "2026-12-21T15:16:01.021535+00:00",
+       "odds": 1.7,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/maksim-maksim-43",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/21-12-2026-toronto-maple-leafs-washington-capitals",
+       "published_at": "2026-12-21T15:37:00+00:00",
+       "observed_at": "2026-12-21T15:38:00.623989+00:00",
+       "odds": 1.7,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/yuriy-antropov",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/21-12-2026-toronto-maple-leafs-washington-capitals",
+       "published_at": "2026-12-21T15:50:00+00:00",
+       "observed_at": "2026-12-21T15:58:00.749892+00:00",
+       "odds": 1.7,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/artur-bugaev-2",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/21-12-2026-toronto-maple-leafs-washington-capitals",
+       "published_at": "2026-12-21T17:05:00+00:00",
+       "observed_at": "2026-12-21T17:20:56.490528+00:00",
+       "odds": 1.7,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/andrei-chernoshei-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/ice-hockey/21-12-2026-toronto-maple-leafs-washington-capitals",
+       "published_at": "2026-12-21T17:41:00+00:00",
+       "observed_at": "2026-12-21T17:42:49.537997+00:00",
+       "odds": 1.7,
        "price_kind": "author_recorded"
       }
      ]
