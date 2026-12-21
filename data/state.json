@@ -509,7 +509,7 @@
   "https://www.sport-express.ru/football/rfpl/news/bystrov-ne-smog-nazvat-luchshego-futbolista-rpl-v-2026-godu-nikto-ne-vpechatlil-2488709/",
   "https://www.sport-express.ru/football/rfpl/news/guberniev-nadeetsya-chto-berdyev-uluchshit-igru-lokomotiva-2488639/"
  ],
- "news_i": 3,
+ "news_i": 4,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1690,7 +1690,7 @@
  "streak_day": {
   "2026-12-20": 2
  },
- "news_next": "2026-12-21T22:56:18.756261+03:00",
+ "news_next": "2026-12-21T23:00:18.738753+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3986,7 +3986,7 @@
   "quote_matches": 829
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-21T22:56:18.271451+03:00",
+  "last_poll": "2026-12-21T22:58:18.738753+03:00",
   "cursor": "896",
   "posts": [
    {
@@ -143154,28 +143154,28 @@
   "usage_day": "2026-12-21",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 128,
-    "tokens": 124869,
-    "rate_limited": 36
+    "requests": 130,
+    "tokens": 126412,
+    "rate_limited": 37
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 105,
+    "requests": 106,
     "tokens": 143518,
-    "rate_limited": 18
+    "rate_limited": 19
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 23,
+    "requests": 25,
     "tokens": 0,
-    "rate_limited": 23
+    "rate_limited": 25
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 38,
+    "requests": 42,
     "tokens": 0,
     "rate_limited": 0
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 38,
-    "tokens": 64122,
+    "requests": 42,
+    "tokens": 71589,
     "rate_limited": 0
    }
   },
@@ -143184,7 +143184,7 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1613
+    "tokens": 1543
    },
    {
     "provider": "GROQ_KEY",
@@ -143194,24 +143194,64 @@
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 957
+    "status": 429
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 404
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1886
+    "tokens": 1101
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 404
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1956
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 404
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2027
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 404
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2383
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/ovchinnikov-o-tom-kak-vozglavil-lokomotiv-my-srazu-dogovorilis-zaranee-chto-rech-idet-tolko-pro-eti-chetyre-igry-2488317/",
-    "at": "2026-12-20T12:50:34.363099+00:00",
-    "status": "published",
-    "title": "Овчинников — о том, как возглавил «Локомотив»: «Мы сразу договорились заранее, что речь идет только про эти четыре игры»",
-    "message_id": 13121
-   },
    {
     "id": "sashi-esport-prodala-za-rekordnuyu-summu-poslednego-igroka-iz-sostava-po-cs2",
     "at": "2026-12-20T13:27:09.146265+00:00",
@@ -143771,6 +143811,14 @@
     "status": "semantic_duplicate",
     "title": "Губерниев надеется, что Бердыев улучшит игру «Локомотива»",
     "message_id": 13188
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/grishin-nazval-komandy-kotorye-razygrayut-zoloto-rpl-2488667/",
+    "at": "2026-12-21T20:02:48.991295+00:00",
+    "status": "editor_rejected",
+    "title": "Гришин назвал команды, которые разыграют золото РПЛ",
+    "review_reason": "Неверно выбраны подтверждающие числа для абзаца 3: числа 5 и 26 не соответствуют тексту абзаца.",
+    "scores": null
    }
   ],
   "deferred": {
@@ -143802,7 +143850,13 @@
    "ba0f6f477d234c68c2ef": "2026-12-21T23:14:18.756261+03:00",
    "6e89f4c24cb2787d0644": "2026-12-21T23:14:18.756261+03:00",
    "195a992576b9fe98b0d6": "2026-12-21T23:14:18.756261+03:00",
-   "ca1c6842156b6ad10f0b": "2026-12-21T23:14:18.756261+03:00"
+   "ca1c6842156b6ad10f0b": "2026-12-21T23:14:18.756261+03:00",
+   "62e0884c9702d6c13a9a": "2026-12-21T23:18:18.738753+03:00",
+   "e0f4268a9bf7489cf7e1": "2026-12-21T23:18:18.738753+03:00",
+   "c13085ebdf42c7d662a9": "2026-12-21T23:18:18.738753+03:00",
+   "df0cf205fbfd70823024": "2026-12-21T23:18:18.738753+03:00",
+   "d54b127cd215fea1aa43": "2026-12-21T23:18:18.738753+03:00",
+   "ade1a307e7f68b2f37d8": "2026-12-21T23:18:18.738753+03:00"
   },
   "image_hashes": [
    "e2306385b3d9230e",
