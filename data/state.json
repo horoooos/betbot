@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/generalnyy-direktor-lokomotiva-rotenberg-nazval-zadachu-lokomotiva-na-ostatok-sezona-rpl-2488495/",
   "https://www.sport-express.ru/tennis/atp/news/sinner-mozhet-propustit-pochti-ves-sezon-2027-iz-za-operacii-na-kolene-2488480/"
  ],
- "news_i": 6,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1695,7 +1695,7 @@
  "streak_day": {
   "2026-12-20": 2
  },
- "news_next": "2026-12-21T11:06:04.374867+03:00",
+ "news_next": "2026-12-21T11:09:05.171614+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3955,7 +3955,7 @@
   "quote_matches": 829
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-21T11:05:05.205429+03:00",
+  "last_poll": "2026-12-21T11:07:05.171614+03:00",
   "cursor": "876",
   "posts": [
    {
@@ -141470,8 +141470,8 @@
   "usage_day": "2026-12-21",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 46,
-    "tokens": 39524,
+    "requests": 48,
+    "tokens": 42300,
     "rate_limited": 17
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
@@ -141499,36 +141499,17 @@
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
-    "status": 429
+    "status": 200,
+    "tokens": 1675
    },
    {
     "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1556
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 861
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1744
+    "tokens": 1101
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/bulykin-o-vozmozhnom-perehode-golovina-v-spartak-sashe-ne-stoit-etogo-delat-uchityvaya-ego-armeyskoe-proshloe-2488060/",
-    "at": "2026-12-19T17:27:08.592830+00:00",
-    "status": "quality_threshold",
-    "title": "Булыкин о возможном переходе Головина в «Спартак»: «Саше не стоит этого делать, учитывая его армейское прошлое»",
-    "review_reason": "Исправь замечания: not_long_copy, complete_sentences. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/bulykin-schitaet-naznachenie-berdyeva-v-lokomotiv-riskovannym-2488077/",
     "at": "2026-12-19T17:32:39.485593+00:00",
@@ -142083,17 +142064,21 @@
     "status": "published",
     "title": "Синнер может пропустить почти весь сезон-2027 из-за операции на колене",
     "message_id": 13268
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/cska-interesuetsya-napadayuschim-zagrebskogo-dinamo-dionom-belo-2488511/",
+    "at": "2026-12-21T08:07:44.206300+00:00",
+    "status": "copyeditor_unavailable",
+    "title": "ЦСКА интересуется нападающим загребского «Динамо» Дионом Бельо"
    }
   ],
   "deferred": {
-   "c2e3e733f0418f47d16f": "2026-12-21T10:41:04.319087+03:00",
-   "608677a861a52cd45922": "2026-12-21T10:51:04.319087+03:00",
-   "002a284d799169ad0e0a": "2026-12-21T10:51:04.319087+03:00",
-   "56abe0ae8034f440ca4b": "2026-12-21T10:51:04.319087+03:00",
-   "dbffe66f24cff0f698dd": "2026-12-21T10:51:04.319087+03:00",
-   "42318b18bd85e71c5812": "2026-12-21T10:51:04.319087+03:00",
-   "f1fc0d1a4e579ebdcdd0": "2026-12-21T10:53:04.374867+03:00",
-   "ade459b4511bdcc7fdae": "2026-12-21T10:53:04.374867+03:00"
+   "608677a861a52cd45922": "2026-12-21T11:27:05.171614+03:00",
+   "56abe0ae8034f440ca4b": "2026-12-21T11:27:05.171614+03:00",
+   "dbffe66f24cff0f698dd": "2026-12-21T11:17:05.171614+03:00",
+   "53bc4d8647da1b279b1b": "2026-12-21T11:27:05.171614+03:00",
+   "c2e3e733f0418f47d16f": "2026-12-21T11:27:05.171614+03:00",
+   "129a8edf84b92461b8c8": "2026-12-21T11:27:05.171614+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
