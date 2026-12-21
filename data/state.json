@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/agent-tyukavina-zayavil-chto-futbolist-hochet-vyigrat-trofey-s-dinamo-pered-uhodom-iz-kluba-2488524/",
   "https://www.sport-express.ru/football/rfpl/news/cska-interesuetsya-napadayuschim-zagrebskogo-dinamo-dionom-belo-2488511/"
  ],
- "news_i": 0,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1547,7 +1547,7 @@
  "value_day": "2026-12-21",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-21",
- "site_stamp": "1960|13269|2026-12-21 12|6|5836057303a4e2f1",
+ "site_stamp": "1960|13270|2026-12-21 12|6|5836057303a4e2f1",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1695,7 +1695,7 @@
  "streak_day": {
   "2026-12-20": 2
  },
- "news_next": "2026-12-21T12:00:39.692601+03:00",
+ "news_next": "2026-12-21T12:04:39.249025+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -1736,7 +1736,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 13269,
+ "dz_last": 13270,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -2077,7 +2077,7 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 13269,
+ "vk_story_last": 13270,
  "vk_story_err": null,
  "push_weekly": "2026-51",
  "vk_story_at": 1797841683.6229458,
@@ -3957,7 +3957,7 @@
   "quote_matches": 829
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-21T12:00:38.889958+03:00",
+  "last_poll": "2026-12-21T12:02:39.249025+03:00",
   "cursor": "878",
   "posts": [
    {
@@ -141471,52 +141471,61 @@
   "usage_day": "2026-12-21",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 53,
-    "tokens": 48069,
-    "rate_limited": 18
+    "requests": 55,
+    "tokens": 48900,
+    "rate_limited": 19
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 48,
-    "tokens": 60944,
-    "rate_limited": 8
+    "requests": 54,
+    "tokens": 67864,
+    "rate_limited": 9
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 11,
+    "requests": 12,
     "tokens": 0,
-    "rate_limited": 11
+    "rate_limited": 12
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 20,
+    "requests": 21,
     "tokens": 0,
     "rate_limited": 0
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 20,
-    "tokens": 29434,
+    "requests": 21,
+    "tokens": 33572,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
     "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 400
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 4138
+   },
+   {
+    "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1541
+    "tokens": 831
    }
   ],
   "checks": [
-   {
-    "id": "taz-o-bcgame-na-meidzhore-v-kakom-to-smysle-my-vospolzovalis-chitom-chtoby",
-    "at": "2026-12-19T17:39:44.326307+00:00",
-    "status": "no_valid_draft",
-    "title": "TaZ о BCGame на мейджоре: «В каком-то смысле мы воспользовались читом, чтобы ускорить процесс. Но в жизни не всё так просто»"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/kanchelskis-o-spartake-ih-maksimum-v-etom-sezone-borba-za-trete-mesto-2488044/",
-    "at": "2026-12-19T17:42:10.845865+00:00",
-    "status": "no_valid_draft",
-    "title": "Канчельскис — о «Спартаке»: «Их максимум в этом сезоне — борьба за третье место»"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/bulykin-o-vozmozhnom-perehode-golovina-v-spartak-sashe-ne-stoit-etogo-delat-uchityvaya-ego-armeyskoe-proshloe-2488060/",
     "at": "2026-12-19T17:47:54.461663+00:00",
@@ -142067,6 +142076,20 @@
     "at": "2026-12-21T08:59:18.971865+00:00",
     "status": "no_valid_draft",
     "title": "ElectroNic: «Zont1x выполняет много работы в Team Spirit, которую не видят через экран люди»"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/maksimenko-latyshonok-i-lunev-lidiruyut-v-rpl-po-chislu-suhih-matchey-2488528/",
+    "at": "2026-12-21T09:03:38.496638+00:00",
+    "status": "editor_rejected",
+    "title": "Максименко, Латышонок и Лунев лидируют в РПЛ по числу «сухих» матчей",
+    "review_reason": "В абзаце 3 содержится утверждение о мнении тренера «Динамо», которое не подтверждается предоставленными источниками. Все остальные факты подтверждены, но наличие неподтверждённого заявления делает новость неполной.",
+    "scores": null
+   },
+   {
+    "id": "kibersport-smeny-odobryayut-igroki-virtus-pro-otsenili-periferiyu-redragon",
+    "at": "2026-12-21T09:05:22.704166+00:00",
+    "status": "copyeditor_unavailable",
+    "title": "Киберспортсмены одобряют — игроки Virtus.pro оценили периферию Redragon"
    }
   ],
   "deferred": {
@@ -142075,7 +142098,13 @@
    "ad8f1cc72b59bfcdf9d2": "2026-12-21T12:18:39.692601+03:00",
    "f1fc0d1a4e579ebdcdd0": "2026-12-21T12:18:39.692601+03:00",
    "ade459b4511bdcc7fdae": "2026-12-21T12:18:39.692601+03:00",
-   "ed5cd60a88fdd9dcc488": "2026-12-21T12:08:39.692601+03:00"
+   "ed5cd60a88fdd9dcc488": "2026-12-21T12:08:39.692601+03:00",
+   "608677a861a52cd45922": "2026-12-21T12:22:39.249025+03:00",
+   "4a4a230dbec6d14c2bd2": "2026-12-21T12:22:39.249025+03:00",
+   "38faa325c1676ce2be43": "2026-12-21T12:22:39.249025+03:00",
+   "9d71a8d868f0d25091a2": "2026-12-21T12:12:39.249025+03:00",
+   "53bc4d8647da1b279b1b": "2026-12-21T12:22:39.249025+03:00",
+   "c2e3e733f0418f47d16f": "2026-12-21T12:22:39.249025+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
