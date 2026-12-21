@@ -506,7 +506,8 @@
   "https://www.sport-express.ru/football/rfpl/news/rotenberg-zayavil-chto-akademiya-lokomotiva-vtoroy-god-podryad-vhodit-v-top-100-mira-2488498/",
   "https://www.sport-express.ru/football/rfpl/news/generalnyy-direktor-lokomotiva-boris-rotenberg-obyasnil-pochemu-klub-naznachil-sergeya-ovchinnikova-glavnym-trenerom-2488483/",
   "https://www.sport-express.ru/football/rfpl/news/generalnyy-direktor-lokomotiva-rotenberg-nazval-zadachu-lokomotiva-na-ostatok-sezona-rpl-2488495/",
-  "https://www.sport-express.ru/tennis/atp/news/sinner-mozhet-propustit-pochti-ves-sezon-2027-iz-za-operacii-na-kolene-2488480/"
+  "https://www.sport-express.ru/tennis/atp/news/sinner-mozhet-propustit-pochti-ves-sezon-2027-iz-za-operacii-na-kolene-2488480/",
+  "https://www.sport-express.ru/football/rfpl/news/agent-tyukavina-zayavil-chto-futbolist-hochet-vyigrat-trofey-s-dinamo-pered-uhodom-iz-kluba-2488524/"
  ],
  "news_i": 3,
  "oddspapi": {
@@ -1695,7 +1696,7 @@
  "streak_day": {
   "2026-12-20": 2
  },
- "news_next": "2026-12-21T11:15:05.615568+03:00",
+ "news_next": "2026-12-21T11:23:04.961017+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3955,7 +3956,7 @@
   "quote_matches": 829
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-21T11:15:05.343097+03:00",
+  "last_poll": "2026-12-21T11:17:04.961017+03:00",
   "cursor": "878",
   "posts": [
    {
@@ -141470,13 +141471,13 @@
   "usage_day": "2026-12-21",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 48,
-    "tokens": 42300,
-    "rate_limited": 17
+    "requests": 50,
+    "tokens": 43954,
+    "rate_limited": 18
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 45,
-    "tokens": 55906,
+    "requests": 47,
+    "tokens": 58942,
     "rate_limited": 8
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -141500,22 +141501,27 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1675
+    "tokens": 1654
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1101
+    "tokens": 1062
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1974
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/bulykin-schitaet-naznachenie-berdyeva-v-lokomotiv-riskovannym-2488077/",
-    "at": "2026-12-19T17:32:39.485593+00:00",
-    "status": "copyeditor_unavailable",
-    "title": "Булыкин считает назначение Бердыева в «Локомотив» рискованным"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/kanchelskis-sovetuet-tyukavinu-pereyti-v-galatasaray-tam-liga-chempionov-ne-dumaya-nuzhno-ehat-2488088/",
     "at": "2026-12-19T17:37:26.809668+00:00",
@@ -142070,6 +142076,13 @@
     "at": "2026-12-21T08:07:44.206300+00:00",
     "status": "copyeditor_unavailable",
     "title": "ЦСКА интересуется нападающим загребского «Динамо» Дионом Бельо"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/agent-tyukavina-zayavil-chto-futbolist-hochet-vyigrat-trofey-s-dinamo-pered-uhodom-iz-kluba-2488524/",
+    "at": "2026-12-21T08:17:38.206872+00:00",
+    "status": "semantic_duplicate",
+    "title": "Агент Тюкавина — о будущем футболиста: «У Кости есть желание уйти из «Динамо» с трофеем»",
+    "message_id": 13029
    }
   ],
   "deferred": {
@@ -142096,7 +142109,10 @@
    "e910be95baaffc90687a": "2026-12-21T11:33:05.615568+03:00",
    "89985702430d998e8fca": "2026-12-21T11:33:05.615568+03:00",
    "9c218a12a260b13bcd0e": "2026-12-21T11:33:05.615568+03:00",
-   "b2edcde0729b6e826137": "2026-12-21T11:33:05.615568+03:00"
+   "b2edcde0729b6e826137": "2026-12-21T11:33:05.615568+03:00",
+   "00588cd7b5097dd2ba81": "2026-12-21T11:37:04.961017+03:00",
+   "c73b1ecf85c81776d3c7": "2026-12-21T11:37:04.961017+03:00",
+   "db9d4312d973551be53b": "2026-12-21T11:37:04.961017+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
