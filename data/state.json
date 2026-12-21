@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/generalnyy-direktor-lokomotiva-boris-rotenberg-obyasnil-pochemu-klub-naznachil-sergeya-ovchinnikova-glavnym-trenerom-2488483/",
   "https://www.sport-express.ru/football/rfpl/news/generalnyy-direktor-lokomotiva-rotenberg-nazval-zadachu-lokomotiva-na-ostatok-sezona-rpl-2488495/"
  ],
- "news_i": 1,
+ "news_i": 5,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1695,7 +1695,7 @@
  "streak_day": {
   "2026-12-20": 2
  },
- "news_next": "2026-12-21T10:30:04.887241+03:00",
+ "news_next": "2026-12-21T10:33:04.319087+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3931,9 +3931,9 @@
    }
   },
   "source": {
-   "last_success": "2026-12-21T07:09:04.344951+00:00",
+   "last_success": "2026-12-21T07:31:04.319087+00:00",
    "parsed": 330,
-   "added": 35,
+   "added": 43,
    "discovered_matches": 15,
    "pages": 15,
    "errors": [],
@@ -3947,13 +3947,13 @@
    }
   },
   "error": null,
-  "tips": 58683,
+  "tips": 58696,
   "snapshots": 1312,
-  "unmapped_markets": 84913,
+  "unmapped_markets": 84943,
   "quote_matches": 829
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-21T10:29:03.856216+03:00",
+  "last_poll": "2026-12-21T10:31:04.319087+03:00",
   "cursor": "876",
   "posts": [
    {
@@ -141467,72 +141467,79 @@
   "usage_day": "2026-12-21",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 44,
+    "requests": 45,
     "tokens": 39524,
-    "rate_limited": 15
+    "rate_limited": 16
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 35,
-    "tokens": 42866,
-    "rate_limited": 7
+    "requests": 42,
+    "tokens": 51745,
+    "rate_limited": 8
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 10,
+    "requests": 11,
     "tokens": 0,
-    "rate_limited": 10
+    "rate_limited": 11
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 19,
+    "requests": 20,
     "tokens": 0,
     "rate_limited": 0
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 19,
-    "tokens": 28546,
+    "requests": 20,
+    "tokens": 29434,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
     "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1535
+    "tokens": 1683
    },
    {
     "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 968
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1694
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1743
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
     "status": 429
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 925
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 400
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1726
+    "tokens": 888
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/kanchelskis-o-spartake-ih-maksimum-v-etom-sezone-borba-za-trete-mesto-2488044/",
-    "at": "2026-12-19T17:16:49.200790+00:00",
-    "status": "editor_rejected",
-    "title": "Канчельскис — о «Спартаке»: «Их максимум в этом сезоне — борьба за третье место»",
-    "review_reason": "В абзаце 2 числа 31 не подтверждены фрагментами",
-    "scores": null
-   },
-   {
-    "id": "taz-o-bcgame-na-meidzhore-v-kakom-to-smysle-my-vospolzovalis-chitom-chtoby",
-    "at": "2026-12-19T17:18:49.494738+00:00",
-    "status": "embeddings_unavailable",
-    "title": "TaZ о BCGame на мейджоре: «В каком-то смысле мы воспользовались читом, чтобы ускорить процесс. Но в жизни не всё так просто»",
-    "error": "AttributeError"
-   },
    {
     "id": "taz-o-bcgame-na-meidzhore-v-kakom-to-smysle-my-vospolzovalis-chitom-chtoby",
     "at": "2026-12-19T17:23:22.354120+00:00",
@@ -142080,24 +142087,29 @@
     "status": "published",
     "title": "Ротенберг назвал задачу «Локомотива» на остаток сезона РПЛ",
     "message_id": 13267
+   },
+   {
+    "id": "https://www.sport-express.ru/hockey/nhl/news/rossiyskiy-vratar-san-hose-askarov-pomeschen-v-spisok-travmirovannyh-2488508/",
+    "at": "2026-12-21T07:31:49.950988+00:00",
+    "status": "copyeditor_unavailable",
+    "title": "Российский вратарь «Сан-Хосе» Аскаров помещен в список травмированных"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/cska-interesuetsya-napadayuschim-zagrebskogo-dinamo-dionom-belo-2488511/",
+    "at": "2026-12-21T07:32:29.816942+00:00",
+    "status": "editor_rejected",
+    "title": "ЦСКА интересуется нападающим загребского «Динамо» Дионом Бельо",
+    "review_reason": "В тексте присутствуют утверждения, которые не подтверждены предоставленными фрагментами: возраст игрока (24 лет) и некоторые детали в абзацах. Поэтому новость не может быть одобрена.",
+    "scores": null
    }
   ],
   "deferred": {
-   "129a8edf84b92461b8c8": "2026-12-21T10:19:03.864413+03:00",
-   "0196823bfbbab2c5a65c": "2026-12-21T10:19:03.864413+03:00",
-   "436e12655561bd1bc64f": "2026-12-21T10:19:03.864413+03:00",
-   "0538262f40d867b9e134": "2026-12-21T10:19:03.864413+03:00",
-   "7d7b7db669955bcf42c3": "2026-12-21T10:19:03.864413+03:00",
-   "2b1000e49b204c397743": "2026-12-21T10:19:03.864413+03:00",
-   "608677a861a52cd45922": "2026-12-21T10:21:04.711604+03:00",
-   "002a284d799169ad0e0a": "2026-12-21T10:21:04.711604+03:00",
-   "42318b18bd85e71c5812": "2026-12-21T10:21:04.711604+03:00",
-   "67263989257decaae2ba": "2026-12-21T10:21:04.711604+03:00",
-   "c466c04557aa30084235": "2026-12-21T10:21:04.711604+03:00",
-   "ade459b4511bdcc7fdae": "2026-12-21T10:23:04.887241+03:00",
-   "2279c5b647d3e35b10c4": "2026-12-21T10:23:04.887241+03:00",
-   "d0347c7be137352b5edd": "2026-12-21T10:23:04.887241+03:00",
-   "f3d92fcd7029b6e34727": "2026-12-21T10:23:04.887241+03:00"
+   "c2e3e733f0418f47d16f": "2026-12-21T10:41:04.319087+03:00",
+   "608677a861a52cd45922": "2026-12-21T10:51:04.319087+03:00",
+   "002a284d799169ad0e0a": "2026-12-21T10:51:04.319087+03:00",
+   "56abe0ae8034f440ca4b": "2026-12-21T10:51:04.319087+03:00",
+   "dbffe66f24cff0f698dd": "2026-12-21T10:51:04.319087+03:00",
+   "42318b18bd85e71c5812": "2026-12-21T10:51:04.319087+03:00"
   },
   "image_hashes": [
    "4adfd5f6330552b1",
