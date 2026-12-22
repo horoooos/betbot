@@ -1549,7 +1549,7 @@
  "value_day": "2026-12-21",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-21",
- "site_stamp": "1965|13356|2026-12-22 05|6|8d43e29d85057d21",
+ "site_stamp": "1965|13357|2026-12-22 05|6|8d43e29d85057d21",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1611,7 +1611,9 @@
      "860038",
      "1d428a"
     ],
-    "label": "Победа: Кливленд (с ОТ)"
+    "label": "Победа: Кливленд (с ОТ)",
+    "win": true,
+    "score": "107:100"
    },
    {
     "sport": "basketball",
@@ -1732,7 +1734,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 13356,
+ "dz_last": 13357,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -2073,7 +2075,7 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 13356,
+ "vk_story_last": 13357,
  "vk_story_err": null,
  "push_weekly": "2026-51",
  "vk_story_at": 1797902554.8255966,
@@ -3927,22 +3929,22 @@
    "hockey": {
     "status": "baseline_better",
     "weight": 0.0,
-    "settled_matches": 236,
+    "settled_matches": 237,
     "required_matches": 100,
-    "trained_at": "2026-12-21T21:32:00.940585+00:00",
+    "trained_at": "2026-12-22T02:28:09.694312+00:00",
     "candidate_weight": 0.0,
     "train_matches": 188,
-    "validation_matches": 48,
+    "validation_matches": 49,
     "validation_from": "2026-12-15T00:00:00+00:00",
-    "validation_logloss": 0.670632734999927,
-    "validation_baseline_logloss": 0.670632734999927
+    "validation_logloss": 0.6679573981864868,
+    "validation_baseline_logloss": 0.6679573981864868
    },
    "basketball": {
     "status": "baseline_better",
     "weight": 0.0,
     "settled_matches": 221,
     "required_matches": 100,
-    "trained_at": "2026-12-21T21:32:00.940585+00:00",
+    "trained_at": "2026-12-22T02:28:09.694312+00:00",
     "candidate_weight": 0.25,
     "train_matches": 169,
     "validation_matches": 52,
@@ -3955,21 +3957,21 @@
     "weight": 0.0,
     "settled_matches": 27,
     "required_matches": 100,
-    "trained_at": "2026-12-21T21:32:00.940585+00:00"
+    "trained_at": "2026-12-22T02:28:09.694312+00:00"
    },
    "esports:CS2": {
     "status": "collecting",
     "weight": 0.0,
     "settled_matches": 0,
     "required_matches": 100,
-    "trained_at": "2026-12-21T21:32:00.940585+00:00"
+    "trained_at": "2026-12-22T02:28:09.694312+00:00"
    },
    "esports:DOTA": {
     "status": "collecting",
     "weight": 0.0,
     "settled_matches": 0,
     "required_matches": 100,
-    "trained_at": "2026-12-21T21:32:00.940585+00:00"
+    "trained_at": "2026-12-22T02:28:09.694312+00:00"
    }
   },
   "source": {
@@ -3995,7 +3997,7 @@
   "quote_matches": 831
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-22T05:26:09.505203+03:00",
+  "last_poll": "2026-12-22T05:28:09.694312+03:00",
   "cursor": "901",
   "posts": [
    {
@@ -4808,7 +4810,7 @@
    "401892981": "in",
    "401892982": "pre",
    "401910159": "in",
-   "401910160": "in",
+   "401910160": "post",
    "401910161": "in",
    "401910162": "in",
    "401910163": "in",
@@ -4864,21 +4866,6 @@
   }
  },
  "forecast_decisions": {
-  "basketball|NBA|401910096": {
-   "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-13T02:23:11.196430+00:00",
-   "kickoff": "2026-12-13T05:30:00+03:00",
-   "sport": "basketball",
-   "id": "401910096",
-   "home": "Юта Джаз",
-   "away": "Денвер Наггетс",
-   "priced_markets": 6,
-   "market": "ТБ 229.5",
-   "probability": 0.6597,
-   "odds": 1.41,
-   "edge": -0.06982,
-   "estimated": true
-  },
   "hockey|NHL|401892920": {
    "reason": "published",
    "checked_at": "2026-12-13T02:45:20.927914+00:00",
@@ -12425,6 +12412,21 @@
    "away": "Индиана Пэйсерс",
    "priced_markets": 6,
    "market": "ТМ 239.5",
+   "probability": 0.6597,
+   "odds": 1.41,
+   "edge": -0.06982,
+   "estimated": true
+  },
+  "basketball|NBA|401910168": {
+   "reason": "no_qualified_real_market",
+   "checked_at": "2026-12-22T02:28:27.788735+00:00",
+   "kickoff": "2026-12-22T06:30:00+03:00",
+   "sport": "basketball",
+   "id": "401910168",
+   "home": "Клипперс",
+   "away": "Денвер Наггетс",
+   "priced_markets": 6,
+   "market": "ТБ 221.5",
    "probability": 0.6597,
    "odds": 1.41,
    "edge": -0.06982,
