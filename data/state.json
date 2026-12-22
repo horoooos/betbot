@@ -1693,7 +1693,7 @@
  "streak_day": {
   "2026-12-20": 2
  },
- "news_next": "2026-12-22T10:22:59.126161+03:00",
+ "news_next": "2026-12-22T10:28:59.210127+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -4000,7 +4000,7 @@
   "quote_matches": 834
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-22T10:20:59.126161+03:00",
+  "last_poll": "2026-12-22T10:22:59.210127+03:00",
   "cursor": "901",
   "posts": [
    {
@@ -144315,13 +144315,13 @@
   "usage_day": "2026-12-22",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 10,
-    "tokens": 8055,
-    "rate_limited": 4
+    "requests": 14,
+    "tokens": 13896,
+    "rate_limited": 5
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 10,
-    "tokens": 10616,
+    "requests": 13,
+    "tokens": 18543,
     "rate_limited": 3
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -144345,19 +144345,25 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1501
+    "tokens": 2419
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 817
+    "tokens": 943
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1566
+    "tokens": 3696
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 2479
    },
    {
     "provider": "GROQ_KEY",
@@ -144368,49 +144374,16 @@
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1704
+    "tokens": 959
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 404
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 930
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 404
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1913
+    "tokens": 3272
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/semin-sozhaleet-ob-uhode-igdisamova-iz-cska-on-mog-by-pereterpet-etu-situaciyu-i-poprobovat-vse-ispravit-2488384/",
-    "at": "2026-12-20T17:34:30.736461+00:00",
-    "status": "published",
-    "title": "Семин сожалеет об уходе Игдисамова из ЦСКА: «Он мог бы перетерпеть эту ситуацию и попробовать все исправить»",
-    "message_id": 13180
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/dyakov-o-berdyeve-v-lokomotive-esche-dolzhen-pofeerit-2488394/",
     "at": "2026-12-20T18:14:15.397475+00:00",
@@ -144974,6 +144947,14 @@
     "status": "published",
     "title": "Гришин назвал команды, которые разыграют золото РПЛ",
     "message_id": 13345
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/eks-trener-cska-valeriy-gazzaev-o-loko-chem-kandidatura-kurbana-berdyeva-privlekatelnee-kandidatury-yuriya-semina-2488835/",
+    "at": "2026-12-22T07:24:38.398729+00:00",
+    "status": "editor_rejected",
+    "title": "Газзаев о «Локо»: «Чем кандидатура Бердыева привлекательнее кандидатуры Семина»",
+    "review_reason": "Некоторые утверждения в абзацах 4 и 5 не подтверждены предоставленными фрагментами. Нет доказательства, что Юрий Семин привёл «Локомотив» к последнему чемпионству, а также нет подтверждения его текущего возраста (79 лет).",
+    "scores": null
    }
   ],
   "deferred": {
@@ -145002,7 +144983,10 @@
    "d6d2b4000f623e8d193c": "2026-12-22T10:40:59.126161+03:00",
    "b50ea02b427a46b48b7e": "2026-12-22T10:40:59.126161+03:00",
    "67538d91eb3d7786a568": "2026-12-22T10:40:59.126161+03:00",
-   "1dc38cbbfc9327772b60": "2026-12-22T10:40:59.126161+03:00"
+   "1dc38cbbfc9327772b60": "2026-12-22T10:40:59.126161+03:00",
+   "fc6eb084c1c6d4b46d28": "2026-12-22T10:42:59.210127+03:00",
+   "a9624b46cf8413213664": "2026-12-22T10:42:59.210127+03:00",
+   "0928fb4e9af3f23f84ae": "2026-12-22T10:42:59.210127+03:00"
   },
   "image_hashes": [
    "dca0abc57ee33680",
