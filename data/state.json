@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/v-rostove-rasskazali-o-planah-na-zimnee-transfernoe-okno-2488849/",
   "https://www.sport-express.ru/football/rfpl/news/galatasaray-ne-rassmatrivaet-pokupku-forvarda-zenita-augusto-2488861/"
  ],
- "news_i": 3,
+ "news_i": 4,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1693,7 +1693,7 @@
  "streak_day": {
   "2026-12-20": 2
  },
- "news_next": "2026-12-22T13:07:01.925164+03:00",
+ "news_next": "2026-12-22T13:11:01.455873+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -4009,7 +4009,7 @@
   "quote_matches": 834
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-22T13:07:01.578982+03:00",
+  "last_poll": "2026-12-22T13:09:01.455873+03:00",
   "cursor": "904",
   "posts": [
    {
@@ -144313,13 +144313,13 @@
   "usage_day": "2026-12-22",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 31,
-    "tokens": 33162,
-    "rate_limited": 9
+    "requests": 34,
+    "tokens": 36262,
+    "rate_limited": 10
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 30,
-    "tokens": 46724,
+    "requests": 32,
+    "tokens": 51228,
     "rate_limited": 5
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -144343,17 +144343,33 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1861
+    "tokens": 2068
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1032
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 2567
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1937
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/kuznecov-o-vozmozhnom-naznachenii-berdyeva-v-lokomotiv-klubu-nuzhen-opytnyy-avtoritetnyy-specialist-2488428/",
-    "at": "2026-12-20T20:30:58.823729+00:00",
-    "status": "semantic_duplicate",
-    "title": "Кузнецов о возможном назначении Бердыева в «Локомотив»: «Клубу нужен опытный, авторитетный специалист»",
-    "message_id": 13050
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/kuznecov-schitaet-chto-cska-dolzhen-naznachit-rossiyskogo-trenera-evropa-nam-sankcii-a-my-ih-zdes-kormim-2488424/",
     "at": "2026-12-20T20:31:22.515447+00:00",
@@ -144921,6 +144937,14 @@
     "at": "2026-12-22T10:05:40.204942+00:00",
     "status": "no_valid_draft",
     "title": "Дегтярев заявил, что лимит на легионеров в РПЛ работает"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/eks-trener-cska-valeriy-gazzaev-ne-ponyal-pochemu-loko-rasstalsya-s-seminym-seychas-mozhno-bylo-popravit-tu-oshibku-2488837/",
+    "at": "2026-12-22T10:09:37.476163+00:00",
+    "status": "editor_rejected",
+    "title": "Газзаев: «Не понял, почему «Локо» расстался с Семиным. Сейчас можно было поправить ту ошибку»",
+    "review_reason": "В тексте присутствуют утверждения, которые не подтверждены предоставленными фрагментами источника. Например, в абзаце 1 говорится, что в 2018 году Юрий Семин привёл «Локомотив» к чемпионству, однако в доказательствах нет упоминания о победе клуба в чемпионате в 2018 году. Аналогично, другие детали (например, количество кубков) также не находят подтверждения в указанных фрагментах.",
+    "scores": null
    }
   ],
   "deferred": {
@@ -144935,7 +144959,13 @@
    "7a353448eb1b4cf4f793": "2026-12-22T13:25:01.925164+03:00",
    "9226bf1f6f6bd5452373": "2026-12-22T13:25:01.925164+03:00",
    "60e59a5dc9b0da7246e2": "2026-12-22T13:25:01.925164+03:00",
-   "ece2a54a3ae874815906": "2026-12-22T13:25:01.925164+03:00"
+   "ece2a54a3ae874815906": "2026-12-22T13:25:01.925164+03:00",
+   "0acafa697aa3632204b4": "2026-12-22T13:29:01.455873+03:00",
+   "e5cbd222b186226932c6": "2026-12-22T13:29:01.455873+03:00",
+   "e81feb527a353d13b68a": "2026-12-22T13:29:01.455873+03:00",
+   "ba97d86a06ce06a432de": "2026-12-22T13:29:01.455873+03:00",
+   "d0527b2737769e64ec88": "2026-12-22T13:29:01.455873+03:00",
+   "52bb590f714bbc95ee6a": "2026-12-22T13:29:01.455873+03:00"
   },
   "image_hashes": [
    "4fc97316869c2f03",
