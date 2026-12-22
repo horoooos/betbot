@@ -3809,7 +3809,7 @@
   "external_sources": {
    "providers": {
     "legalbet": {
-     "at": "2026-12-22T01:28:09.789398+00:00",
+     "at": "2026-12-22T01:58:09.913581+00:00",
      "status": "ok",
      "discovered": 1,
      "pages": 1,
@@ -3820,40 +3820,38 @@
      "contexts": 1
     },
     "livesport": {
-     "at": "2026-12-22T01:28:09.789398+00:00",
+     "at": "2026-12-22T01:58:09.913581+00:00",
      "status": "ok",
      "discovered": 10,
      "pages": 6,
-     "opinions": 2,
-     "mapped": 1,
+     "opinions": 0,
+     "mapped": 0,
      "articles_available": 10,
-     "next_offset": 8,
-     "contexts": 4
+     "next_offset": 14,
+     "contexts": 2
     },
     "metaratings": {
-     "at": "2026-12-22T01:28:09.789398+00:00",
+     "at": "2026-12-22T01:58:09.913581+00:00",
      "status": "ok",
-     "discovered": 3,
-     "pages": 3,
-     "opinions": 12,
+     "discovered": 2,
+     "pages": 2,
+     "opinions": 8,
      "mapped": 0,
      "articles_available": 29,
      "next_offset": 3,
-     "contexts": 3
+     "contexts": 2
     },
     "rb": {
-     "at": "2026-12-22T01:28:09.789398+00:00",
-     "status": "ok",
+     "at": "2026-12-22T01:58:09.913581+00:00",
+     "status": "unavailable",
      "discovered": 0,
      "pages": 0,
      "opinions": 0,
      "mapped": 0,
-     "articles_available": 1,
-     "next_offset": 0,
-     "contexts": 0
+     "error": "ConnectTimeout"
     },
     "vseprosport": {
-     "at": "2026-12-22T01:28:09.789398+00:00",
+     "at": "2026-12-22T01:58:09.913581+00:00",
      "status": "ok",
      "discovered": 5,
      "pages": 5,
@@ -3997,7 +3995,7 @@
   "quote_matches": 831
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-22T04:56:09.516413+03:00",
+  "last_poll": "2026-12-22T04:58:09.913581+03:00",
   "cursor": "901",
   "posts": [
    {
@@ -4866,21 +4864,6 @@
   }
  },
  "forecast_decisions": {
-  "hockey|NHL|401892919": {
-   "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-13T01:47:19.033181+00:00",
-   "kickoff": "2026-12-13T05:00:00+03:00",
-   "sport": "hockey",
-   "id": "401892919",
-   "home": "Колорадо",
-   "away": "Вашингтон",
-   "priced_markets": 4,
-   "market": "ИТ2 больше 2.5",
-   "probability": 0.6431,
-   "odds": 1.45,
-   "edge": -0.06751,
-   "estimated": true
-  },
   "basketball|NBA|401910096": {
    "reason": "no_qualified_real_market",
    "checked_at": "2026-12-13T02:23:11.196430+00:00",
@@ -4925,20 +4908,6 @@
    "probability": 0.6164,
    "odds": 1.56,
    "edge": -0.03842,
-   "estimated": false
-  },
-  "basketball|NBA|401910097": {
-   "reason": "published",
-   "checked_at": "2026-12-13T01:59:26.420513+00:00",
-   "kickoff": "2026-12-13T06:00:00+03:00",
-   "sport": "basketball",
-   "id": "401910097",
-   "home": "Портленд",
-   "away": "Атланта Хокс",
-   "market": "Ф2 (+1.5)",
-   "probability": 0.5465,
-   "odds": 1.89,
-   "edge": 0.03288,
    "estimated": false
   },
   "football|JPN|401877507": {
@@ -12429,6 +12398,36 @@
    "probability": 0.6484,
    "odds": 1.43,
    "edge": -0.07279,
+   "estimated": true
+  },
+  "hockey|NHL|401892982": {
+   "reason": "edge_below_minimum",
+   "checked_at": "2026-12-22T01:58:43.995842+00:00",
+   "kickoff": "2026-12-22T06:00:00+03:00",
+   "sport": "hockey",
+   "id": "401892982",
+   "home": "Вегас",
+   "away": "Каролина",
+   "priced_markets": 4,
+   "market": "П2 (с ОТ и буллитами)",
+   "probability": 0.5934,
+   "odds": 1.62,
+   "edge": -0.03869,
+   "estimated": false
+  },
+  "basketball|NBA|401910167": {
+   "reason": "no_qualified_real_market",
+   "checked_at": "2026-12-22T01:58:45.072758+00:00",
+   "kickoff": "2026-12-22T06:00:00+03:00",
+   "sport": "basketball",
+   "id": "401910167",
+   "home": "Лейкерс",
+   "away": "Индиана Пэйсерс",
+   "priced_markets": 6,
+   "market": "ТМ 239.5",
+   "probability": 0.6597,
+   "odds": 1.41,
+   "edge": -0.06982,
    "estimated": true
   }
  },
