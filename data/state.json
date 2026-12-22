@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/svischev-ne-soglasen-s-resheniem-gosdumy-po-nevozvrascheniyu-piva-na-stadiony-pust-skazhut-gde-nam-vzyat-dengi-2488975/",
   "https://www.sport-express.ru/football/rfpl/news/sobolev-operedil-holanna-v-reytinge-samyh-rezultativnyh-vysokoroslyh-futbolistov-evropy-2488958/"
  ],
- "news_i": 6,
+ "news_i": 4,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1689,7 +1689,7 @@
  "streak_day": {
   "2026-12-20": 2
  },
- "news_next": "2026-12-23T00:26:03.357608+03:00",
+ "news_next": "2026-12-23T00:30:03.157306+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3842,7 +3842,7 @@
   "external_sources": {
    "providers": {
     "legalbet": {
-     "at": "2026-12-22T20:56:47.745846+00:00",
+     "at": "2026-12-22T21:28:03.157306+00:00",
      "status": "ok",
      "discovered": 4,
      "pages": 4,
@@ -3853,18 +3853,18 @@
      "contexts": 4
     },
     "livesport": {
-     "at": "2026-12-22T20:56:47.745846+00:00",
+     "at": "2026-12-22T21:28:03.157306+00:00",
      "status": "ok",
      "discovered": 4,
      "pages": 4,
      "opinions": 0,
      "mapped": 0,
-     "articles_available": 13,
+     "articles_available": 12,
      "next_offset": 4,
      "contexts": 4
     },
     "metaratings": {
-     "at": "2026-12-22T20:56:47.745846+00:00",
+     "at": "2026-12-22T21:28:03.157306+00:00",
      "status": "ok",
      "discovered": 5,
      "pages": 5,
@@ -3875,16 +3875,18 @@
      "contexts": 5
     },
     "rb": {
-     "at": "2026-12-22T20:56:47.745846+00:00",
-     "status": "markup_changed",
+     "at": "2026-12-22T21:28:03.157306+00:00",
+     "status": "ok",
      "discovered": 0,
      "pages": 0,
      "opinions": 0,
      "mapped": 0,
-     "articles_available": 0
+     "articles_available": 1,
+     "next_offset": 0,
+     "contexts": 0
     },
     "vseprosport": {
-     "at": "2026-12-22T20:56:47.745846+00:00",
+     "at": "2026-12-22T21:28:03.157306+00:00",
      "status": "ok",
      "discovered": 2,
      "pages": 2,
@@ -4028,7 +4030,7 @@
   "quote_matches": 835
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-23T00:26:03.185656+03:00",
+  "last_poll": "2026-12-23T00:28:03.157306+03:00",
   "cursor": "918",
   "posts": [
    {
@@ -144206,51 +144208,51 @@
   "usage_day": "2026-12-23",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
+    "requests": 5,
+    "tokens": 4452,
+    "rate_limited": 2
+   },
+   "GROQ_KEY/openai/gpt-oss-120b": {
+    "requests": 7,
+    "tokens": 9396,
+    "rate_limited": 1
+   },
+   "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
     "requests": 1,
     "tokens": 0,
     "rate_limited": 1
    },
-   "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 2,
-    "tokens": 2486,
+   "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
+    "requests": 1,
+    "tokens": 2265,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
     "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1906
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
     "status": 429
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1587
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 200,
-    "tokens": 899
+    "tokens": 2265
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/cska-interesuetsya-napadayuschim-zagrebskogo-dinamo-dionom-belo-2488511/",
-    "at": "2026-12-21T07:32:29.816942+00:00",
-    "status": "editor_rejected",
-    "title": "ЦСКА интересуется нападающим загребского «Динамо» Дионом Бельо",
-    "review_reason": "В тексте присутствуют утверждения, которые не подтверждены предоставленными фрагментами: возраст игрока (24 лет) и некоторые детали в абзацах. Поэтому новость не может быть одобрена.",
-    "scores": null
-   },
-   {
-    "id": "https://www.sport-express.ru/tennis/atp/news/sinner-mozhet-propustit-pochti-ves-sezon-2027-iz-za-operacii-na-kolene-2488480/",
-    "at": "2026-12-21T07:33:52.531545+00:00",
-    "status": "published",
-    "title": "Синнер может пропустить почти весь сезон-2027 из-за операции на колене",
-    "message_id": 13268
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/cska-interesuetsya-napadayuschim-zagrebskogo-dinamo-dionom-belo-2488511/",
     "at": "2026-12-21T08:07:44.206300+00:00",
@@ -144806,6 +144808,20 @@
     "at": "2026-12-22T21:24:38.190622+00:00",
     "status": "copyeditor_unavailable",
     "title": "Гранат о результатах «Спартака»: «Каждый тренер там начинает ярко, а потом что-то идет не так»"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rusteam/news/semin-protiv-perehoda-rossiyskogo-futbola-v-aziyu-nichego-ne-izmenitsya-ot-etogo-2489022/",
+    "at": "2026-12-22T21:29:01.175682+00:00",
+    "status": "editor_rejected",
+    "title": "Семин против перехода российского футбола в Азию: «Ничего не изменится от этого»",
+    "review_reason": "В тексте присутствуют утверждения, которые не подтверждаются предоставленными фрагментами. Например, в абзаце 1 говорится, что «Азиатская федерация подчиняется ФИФА», однако в источниках только задаётся вопрос «А что Азиатская федерация не подчиняется ФИФА?», без подтверждения факта. Аналогично, в абзаце 3 упоминается совет «довериться Александру Дюкову», но в источниках нет прямого утверждения о ",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/hockey/russia/news/tretyak-nazval-sobytiya-povliyavshie-na-razvitie-hokkeya-v-rossii-2489046/",
+    "at": "2026-12-22T21:29:34.533119+00:00",
+    "status": "copyeditor_unavailable",
+    "title": "Третьяк назвал события, повлиявшие на развитие хоккея в России"
    }
   ],
   "deferred": {
@@ -144820,7 +144836,13 @@
    "c7d1f0c652244df021c9": "2026-12-23T00:44:03.357608+03:00",
    "0be32be4ce7c7185cb68": "2026-12-23T00:44:03.357608+03:00",
    "5fda36da02d269d15bed": "2026-12-23T00:44:03.357608+03:00",
-   "c7c0a46201e5a40cac38": "2026-12-23T00:44:03.357608+03:00"
+   "c7c0a46201e5a40cac38": "2026-12-23T00:44:03.357608+03:00",
+   "dfef91a9661c9207245b": "2026-12-23T00:48:03.157306+03:00",
+   "470473ae6568ed3a6cce": "2026-12-23T00:48:03.157306+03:00",
+   "4865021cc81ef2990aca": "2026-12-23T00:48:03.157306+03:00",
+   "782b6a5a75ecf9bd02aa": "2026-12-23T00:48:03.157306+03:00",
+   "d98da07354e2e6a27738": "2026-12-23T00:38:03.157306+03:00",
+   "f987aced347bae75c2ea": "2026-12-23T00:48:03.157306+03:00"
   },
   "image_hashes": [
    "2512222424a4a9a9",
