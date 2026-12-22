@@ -6093,7 +6093,7 @@
   "sport": "hockey",
   "div": "NHL",
   "reason": "no_qualified_real_market",
-  "retry_at": 1797981589.977685
+  "retry_at": 1797982190.08941
  },
  "NHL|401892987": {
   "status": "waiting_data",
@@ -6101,7 +6101,7 @@
   "sport": "hockey",
   "div": "NHL",
   "reason": "edge_below_minimum",
-  "retry_at": 1797981589.977685
+  "retry_at": 1797982190.08941
  },
  "NHL|401892988": {
   "status": "waiting_data",
@@ -6109,14 +6109,118 @@
   "sport": "hockey",
   "div": "NHL",
   "reason": "no_qualified_real_market",
-  "retry_at": 1797981589.977685
+  "retry_at": 1797982190.08941
  },
  "NBA|401910169": {
-  "status": "waiting_data",
-  "kickoff": "2026-12-23T03:00:00+03:00",
-  "sport": "basketball",
+  "id": "401910169",
   "div": "NBA",
-  "reason": "no_qualified_real_market",
-  "retry_at": 1797981589.977685
+  "sport": "basketball",
+  "kickoff": "2026-12-23T03:00:00+03:00",
+  "state": "pre",
+  "completed": false,
+  "status": "reviewed",
+  "detail": "Tue, December 22nd at 7:00 PM EST",
+  "clock": "0.0",
+  "period": 0,
+  "home": {
+   "id": "27",
+   "name": "Washington Wizards",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
+   "color": "e31837",
+   "score": "0",
+   "record": "10-19",
+   "periods": [],
+   "ru": "Вашингтон Уизардс"
+  },
+  "away": {
+   "id": "28",
+   "name": "Toronto Raptors",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
+   "color": "d91244",
+   "score": "0",
+   "record": "12-16",
+   "periods": [],
+   "ru": "Торонто Рэпторс"
+  },
+  "odds": {
+   "H": 1.98,
+   "A": 1.862,
+   "line": 220.5,
+   "over": 1.893,
+   "under": 1.926,
+   "spread": 1.5,
+   "sp_h": 1.901,
+   "sp_a": 1.917
+  },
+  "probs": {
+   "BB_ML_H": 0.4481078288678475,
+   "BB_ML_A": 0.5518921711321525,
+   "BB_SPR_H": 0.497828421463405,
+   "BB_SPR_A": 0.502171578536595,
+   "BB_O213.5": 0.6597440535491568,
+   "BB_U213.5": 0.3402559464508432,
+   "BB_O220.5": 0.5,
+   "BB_U220.5": 0.5,
+   "BB_O227.5": 0.3402559464508432,
+   "BB_U227.5": 0.6597440535491568
+  },
+  "labels": {
+   "BB_ML_H": "П1 (с ОТ)",
+   "BB_ML_A": "П2 (с ОТ)",
+   "BB_SPR_H": "Ф1 (+1.5)",
+   "BB_SPR_A": "Ф2 (-1.5)",
+   "BB_O213.5": "ТБ 213.5",
+   "BB_U213.5": "ТМ 213.5",
+   "BB_O220.5": "ТБ 220.5",
+   "BB_U220.5": "ТМ 220.5",
+   "BB_O227.5": "ТБ 227.5",
+   "BB_U227.5": "ТМ 227.5"
+  },
+  "real": {
+   "BB_ML_H": 1.98,
+   "BB_ML_A": 1.862,
+   "BB_SPR_H": 1.901,
+   "BB_SPR_A": 1.917,
+   "BB_O220.5": 1.893,
+   "BB_U220.5": 1.926
+  },
+  "center": "Ожидаемый счёт 109 : 111 · комбинированная оценка",
+  "bar": [
+   0.4481078288678475,
+   0,
+   0.5518921711321525
+  ],
+  "model": {
+   "mu": -1.5653204045000924,
+   "T": 220.5,
+   "external_weight": 0.2
+  },
+  "stavka_signal": {
+   "status": "active",
+   "weight": 0.2,
+   "authors": 80,
+   "group": "basketball",
+   "snapshot": "NBA|401910169",
+   "source": "https://stavka.tv"
+  },
+  "research": {
+   "articles": [],
+   "dossier": null
+  },
+  "main": {
+   "key": "BB_ML_A",
+   "label": "П2 (с ОТ)",
+   "p": 0.5519,
+   "odds": 1.86,
+   "est": false,
+   "stake": 1.0
+  },
+  "bold": {},
+  "open": {
+   "BB_ML_A": 0.5497
+  },
+  "top": true,
+  "msg_id": 13428,
+  "btn": 4
  }
 }
