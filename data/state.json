@@ -1693,7 +1693,7 @@
  "streak_day": {
   "2026-12-20": 2
  },
- "news_next": "2026-12-22T13:15:01.924683+03:00",
+ "news_next": "2026-12-22T13:19:01.465007+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3820,7 +3820,7 @@
   "external_sources": {
    "providers": {
     "legalbet": {
-     "at": "2026-12-22T09:45:02.025020+00:00",
+     "at": "2026-12-22T10:17:01.465007+00:00",
      "status": "ok",
      "discovered": 0,
      "pages": 0,
@@ -3831,7 +3831,7 @@
      "contexts": 0
     },
     "livesport": {
-     "at": "2026-12-22T09:45:02.025020+00:00",
+     "at": "2026-12-22T10:17:01.465007+00:00",
      "status": "ok",
      "discovered": 5,
      "pages": 5,
@@ -3842,7 +3842,7 @@
      "contexts": 5
     },
     "metaratings": {
-     "at": "2026-12-22T09:45:02.025020+00:00",
+     "at": "2026-12-22T10:17:01.465007+00:00",
      "status": "ok",
      "discovered": 3,
      "pages": 3,
@@ -3853,7 +3853,7 @@
      "contexts": 3
     },
     "rb": {
-     "at": "2026-12-22T09:45:02.025020+00:00",
+     "at": "2026-12-22T10:17:01.465007+00:00",
      "status": "ok",
      "discovered": 0,
      "pages": 0,
@@ -3864,15 +3864,15 @@
      "contexts": 0
     },
     "vseprosport": {
-     "at": "2026-12-22T09:45:02.025020+00:00",
+     "at": "2026-12-22T10:17:01.465007+00:00",
      "status": "ok",
      "discovered": 8,
-     "pages": 5,
+     "pages": 3,
      "opinions": 0,
      "mapped": 0,
      "articles_available": 10,
-     "next_offset": 11,
-     "page_errors": 1,
+     "next_offset": 9,
+     "page_errors": 3,
      "contexts": 0
     }
    },
@@ -4009,7 +4009,7 @@
   "quote_matches": 834
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-22T13:15:01.637421+03:00",
+  "last_poll": "2026-12-22T13:17:01.465007+03:00",
   "cursor": "904",
   "posts": [
    {
@@ -144313,13 +144313,13 @@
   "usage_day": "2026-12-22",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 34,
-    "tokens": 36262,
+    "requests": 36,
+    "tokens": 39002,
     "rate_limited": 10
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 32,
-    "tokens": 51228,
+    "requests": 33,
+    "tokens": 53302,
     "rate_limited": 5
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -144343,39 +144343,22 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 2068
+    "tokens": 1839
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1032
+    "tokens": 901
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 2567
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 429
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1937
+    "tokens": 2074
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/kuznecov-schitaet-chto-cska-dolzhen-naznachit-rossiyskogo-trenera-evropa-nam-sankcii-a-my-ih-zdes-kormim-2488424/",
-    "at": "2026-12-20T20:31:22.515447+00:00",
-    "status": "copyeditor_unavailable",
-    "title": "Кузнецов считает, что ЦСКА должен назначить российского тренера: «Европа нам санкции — а мы их здесь кормим»"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/grishin-nazval-pozicii-kotorye-nuzhno-usilit-cska-v-zimnee-transfernoe-okno-2488406/",
     "at": "2026-12-20T20:33:15.918249+00:00",
@@ -144945,6 +144928,12 @@
     "title": "Газзаев: «Не понял, почему «Локо» расстался с Семиным. Сейчас можно было поправить ту ошибку»",
     "review_reason": "В тексте присутствуют утверждения, которые не подтверждены предоставленными фрагментами источника. Например, в абзаце 1 говорится, что в 2018 году Юрий Семин привёл «Локомотив» к чемпионству, однако в доказательствах нет упоминания о победе клуба в чемпионате в 2018 году. Аналогично, другие детали (например, количество кубков) также не находят подтверждения в указанных фрагментах.",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/degtyarev-zayavil-chto-limit-na-legionerov-v-rpl-rabotaet-2488858/",
+    "at": "2026-12-22T10:17:59.599793+00:00",
+    "status": "photo_unavailable",
+    "title": "Дегтярев заявил, что лимит на легионеров в РПЛ работает"
    }
   ],
   "deferred": {
@@ -144955,7 +144944,6 @@
    "ac158dc50d16f45f2c05": "2026-12-22T13:23:01.902133+03:00",
    "82ba6b8cf1da85e6d4d5": "2026-12-22T13:23:01.902133+03:00",
    "a1e5259283fba0891a38": "2026-12-22T13:25:01.925164+03:00",
-   "f1ddcd1c3555ed31b015": "2026-12-22T13:15:01.925164+03:00",
    "7a353448eb1b4cf4f793": "2026-12-22T13:25:01.925164+03:00",
    "9226bf1f6f6bd5452373": "2026-12-22T13:25:01.925164+03:00",
    "60e59a5dc9b0da7246e2": "2026-12-22T13:25:01.925164+03:00",
@@ -144977,7 +144965,13 @@
    "c38752e7d0c75d08e002": "2026-12-22T13:33:01.924683+03:00",
    "ba9101424521e9cbeea7": "2026-12-22T13:33:01.924683+03:00",
    "b5b8cae9a9ead068e913": "2026-12-22T13:33:01.924683+03:00",
-   "12ea8c752f6a2c8557db": "2026-12-22T13:33:01.924683+03:00"
+   "12ea8c752f6a2c8557db": "2026-12-22T13:33:01.924683+03:00",
+   "f1ddcd1c3555ed31b015": "2026-12-22T13:37:01.465007+03:00",
+   "947c260da44e2c86567e": "2026-12-22T13:37:01.465007+03:00",
+   "a88e5c64503e7a127735": "2026-12-22T13:37:01.465007+03:00",
+   "a9e23584956ed8580f26": "2026-12-22T13:37:01.465007+03:00",
+   "23db1f210373bb5a4568": "2026-12-22T13:37:01.465007+03:00",
+   "2d12a21ce045694840ef": "2026-12-22T13:37:01.465007+03:00"
   },
   "image_hashes": [
    "4fc97316869c2f03",
