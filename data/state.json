@@ -1689,7 +1689,7 @@
  "streak_day": {
   "2026-12-20": 2
  },
- "news_next": "2026-12-23T00:38:02.934840+03:00",
+ "news_next": "2026-12-23T00:44:03.637683+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -4030,7 +4030,7 @@
   "quote_matches": 835
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-23T00:36:02.934840+03:00",
+  "last_poll": "2026-12-23T00:38:03.637683+03:00",
   "cursor": "918",
   "posts": [
    {
@@ -144208,13 +144208,13 @@
   "usage_day": "2026-12-23",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 5,
-    "tokens": 4452,
-    "rate_limited": 2
+    "requests": 7,
+    "tokens": 5942,
+    "rate_limited": 3
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 7,
-    "tokens": 9396,
+    "requests": 11,
+    "tokens": 14608,
     "rate_limited": 1
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -144231,34 +144231,41 @@
   "last_ai_events": [
    {
     "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1906
+    "tokens": 1490
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 200,
-    "tokens": 2265
+    "tokens": 990
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1763
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1631
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 828
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/cska-interesuetsya-napadayuschim-zagrebskogo-dinamo-dionom-belo-2488511/",
-    "at": "2026-12-21T08:07:44.206300+00:00",
-    "status": "copyeditor_unavailable",
-    "title": "ЦСКА интересуется нападающим загребского «Динамо» Дионом Бельо"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/agent-tyukavina-zayavil-chto-futbolist-hochet-vyigrat-trofey-s-dinamo-pered-uhodom-iz-kluba-2488524/",
     "at": "2026-12-21T08:17:38.206872+00:00",
@@ -144822,6 +144829,14 @@
     "at": "2026-12-22T21:29:34.533119+00:00",
     "status": "copyeditor_unavailable",
     "title": "Третьяк назвал события, повлиявшие на развитие хоккея в России"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/granat-o-rezultatah-spartaka-kazhdyy-trener-tam-nachinaet-yarko-a-potom-chto-to-idet-ne-tak-2489040/",
+    "at": "2026-12-22T21:38:39.416893+00:00",
+    "status": "unsupported_name",
+    "title": "Гранат о результатах «Спартака»: «Каждый тренер там начинает ярко, а потом что-то идет не так»",
+    "review_reason": "",
+    "scores": null
    }
   ],
   "deferred": {
@@ -144840,7 +144855,6 @@
    "470473ae6568ed3a6cce": "2026-12-23T00:48:03.157306+03:00",
    "4865021cc81ef2990aca": "2026-12-23T00:48:03.157306+03:00",
    "782b6a5a75ecf9bd02aa": "2026-12-23T00:48:03.157306+03:00",
-   "d98da07354e2e6a27738": "2026-12-23T00:38:03.157306+03:00",
    "f987aced347bae75c2ea": "2026-12-23T00:48:03.157306+03:00",
    "27df5e59f5526ed4588f": "2026-12-23T00:52:03.467224+03:00",
    "505a4cd2fdc345b050cd": "2026-12-23T00:52:03.467224+03:00",
@@ -144853,7 +144867,10 @@
    "124bec3376086b653099": "2026-12-23T00:56:02.934840+03:00",
    "7375f13a9ed1be27b1a5": "2026-12-23T00:56:02.934840+03:00",
    "8b8912e889757bac80cf": "2026-12-23T00:56:02.934840+03:00",
-   "d181bae69c7245dc687b": "2026-12-23T00:56:02.934840+03:00"
+   "d181bae69c7245dc687b": "2026-12-23T00:56:02.934840+03:00",
+   "cc7f1f494668c0f5b618": "2026-12-23T00:58:03.637683+03:00",
+   "fb99f0a07e5391e80cec": "2026-12-23T00:58:03.637683+03:00",
+   "d98da07354e2e6a27738": "2026-12-23T00:58:03.637683+03:00"
   },
   "image_hashes": [
    "2512222424a4a9a9",
