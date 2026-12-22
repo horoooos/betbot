@@ -1693,7 +1693,7 @@
  "streak_day": {
   "2026-12-20": 2
  },
- "news_next": "2026-12-22T10:28:59.210127+03:00",
+ "news_next": "2026-12-22T10:31:32.881650+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -4000,7 +4000,7 @@
   "quote_matches": 834
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-22T10:27:33.576097+03:00",
+  "last_poll": "2026-12-22T10:29:32.881650+03:00",
   "cursor": "901",
   "posts": [
    {
@@ -144315,28 +144315,28 @@
   "usage_day": "2026-12-22",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 14,
-    "tokens": 13896,
-    "rate_limited": 5
+    "requests": 16,
+    "tokens": 16017,
+    "rate_limited": 6
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 13,
-    "tokens": 18543,
-    "rate_limited": 3
+    "requests": 18,
+    "tokens": 26061,
+    "rate_limited": 4
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 7,
+    "requests": 8,
     "tokens": 0,
-    "rate_limited": 7
+    "rate_limited": 8
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 10,
-    "tokens": 4258,
+    "requests": 11,
+    "tokens": 9359,
     "rate_limited": 0
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 10,
-    "tokens": 17059,
+    "requests": 11,
+    "tokens": 19880,
     "rate_limited": 0
    }
   },
@@ -144345,25 +144345,7 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 2419
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 943
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 3696
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 2479
+    "tokens": 2121
    },
    {
     "provider": "GROQ_KEY",
@@ -144374,24 +144356,50 @@
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 959
+    "tokens": 1208
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 3272
+    "tokens": 2810
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 2508
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 992
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 200,
+    "tokens": 5101
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2821
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/dyakov-o-berdyeve-v-lokomotive-esche-dolzhen-pofeerit-2488394/",
-    "at": "2026-12-20T18:14:15.397475+00:00",
-    "status": "editor_rejected",
-    "title": "Дьяков о Бердыеве в «Локомотиве»: «Еще должен пофеерить»",
-    "review_reason": "Некоторые утверждения в новости не подтверждены предоставленными фрагментами. Возраст Курбана Бердыева (74 года) и его текущая должность в «Туране» с лета 2024 года не подтверждаются ни одним из указанных фрагментов. Кроме того, отсутствие подтверждения того, что Бердыев действительно будет назначен главным тренером «Локомотива», делает новость неполной.",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/grishin-nazval-logichnym-uhod-igdisamova-iz-cska-trener-ne-spravilsya-so-svoey-rabotoy-2488383/",
     "at": "2026-12-20T18:19:50.076655+00:00",
@@ -144955,21 +144963,17 @@
     "title": "Газзаев о «Локо»: «Чем кандидатура Бердыева привлекательнее кандидатуры Семина»",
     "review_reason": "Некоторые утверждения в абзацах 4 и 5 не подтверждены предоставленными фрагментами. Нет доказательства, что Юрий Семин привёл «Локомотив» к последнему чемпионству, а также нет подтверждения его текущего возраста (79 лет).",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/eks-trener-cska-valeriy-gazzaev-ne-ponyal-pochemu-loko-rasstalsya-s-seminym-seychas-mozhno-bylo-popravit-tu-oshibku-2488837/",
+    "at": "2026-12-22T07:32:40.520431+00:00",
+    "status": "editor_rejected",
+    "title": "Газзаев: «Не понял, почему «Локо» расстался с Семиным. Сейчас можно было поправить ту ошибку»",
+    "review_reason": "Не все утверждения в тексте подтверждены предоставленными фрагментами. В первом абзаце говорится о том, что «Локомотив» должен был вернуть Юрия Семина после отставки Михаила Галактионова и не искать замену извне, однако в evidence нет конкретного подтверждения факта отставки Галактионова и отказа от внешнего кандидата. Аналогично, в остальных абзацах некоторые детали (например, точные цифры чемпио",
+    "scores": null
    }
   ],
   "deferred": {
-   "f6bdc870e2dc01e982c0": "2026-12-22T10:24:23.153687+03:00",
-   "e8e0e1f73bb92ad574d0": "2026-12-22T10:24:23.153687+03:00",
-   "a88e5c64503e7a127735": "2026-12-22T10:24:23.153687+03:00",
-   "a9e23584956ed8580f26": "2026-12-22T10:24:23.153687+03:00",
-   "23db1f210373bb5a4568": "2026-12-22T10:24:23.153687+03:00",
-   "19ac4ffc06ad50f9e978": "2026-12-22T10:24:23.153687+03:00",
-   "24cc137e4da31fb40321": "2026-12-22T10:26:23.663545+03:00",
-   "ac158dc50d16f45f2c05": "2026-12-22T10:26:23.663545+03:00",
-   "82ba6b8cf1da85e6d4d5": "2026-12-22T10:26:23.663545+03:00",
-   "14129bf73131194d2068": "2026-12-22T10:26:23.663545+03:00",
-   "dbd16637f887b4e83f0d": "2026-12-22T10:26:23.663545+03:00",
-   "b61942db427cdc1c8819": "2026-12-22T10:26:23.663545+03:00",
    "7a353448eb1b4cf4f793": "2026-12-22T10:30:23.120388+03:00",
    "12ea8c752f6a2c8557db": "2026-12-22T10:30:23.120388+03:00",
    "2d12a21ce045694840ef": "2026-12-22T10:30:23.120388+03:00",
@@ -144986,7 +144990,13 @@
    "1dc38cbbfc9327772b60": "2026-12-22T10:40:59.126161+03:00",
    "fc6eb084c1c6d4b46d28": "2026-12-22T10:42:59.210127+03:00",
    "a9624b46cf8413213664": "2026-12-22T10:42:59.210127+03:00",
-   "0928fb4e9af3f23f84ae": "2026-12-22T10:42:59.210127+03:00"
+   "0928fb4e9af3f23f84ae": "2026-12-22T10:42:59.210127+03:00",
+   "24cc137e4da31fb40321": "2026-12-22T10:49:32.881650+03:00",
+   "ac158dc50d16f45f2c05": "2026-12-22T10:49:32.881650+03:00",
+   "82ba6b8cf1da85e6d4d5": "2026-12-22T10:49:32.881650+03:00",
+   "14129bf73131194d2068": "2026-12-22T10:49:32.881650+03:00",
+   "52bb590f714bbc95ee6a": "2026-12-22T10:49:32.881650+03:00",
+   "dbd16637f887b4e83f0d": "2026-12-22T10:49:32.881650+03:00"
   },
   "image_hashes": [
    "dca0abc57ee33680",
