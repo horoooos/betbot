@@ -506,9 +506,10 @@
   "kane-predstavil-svoyu-versiyu-reitinga-20-luchshikh-igrokov-2026-goda-po-cs2",
   "https://www.sport-express.ru/football/rfpl/news/v-niderlandah-rasskazali-o-reakcii-na-uvelichenie-sroka-zaklyucheniya-promesa-ne-dumayu-chto-kto-to-verit-v-ego-nevinovnost-2489327/",
   "vladragovsky-o-kospleye-na-bombu-iz-cs2-yesli-kto-dumayet-chto-yetu-bombu-prosto",
-  "https://www.sport-express.ru/football/rfpl/news/samedov-o-vozmozhnom-perehode-golovina-v-spartak-eto-budet-ogromnoe-usilenie-dlya-krasno-belyh-2489324/"
+  "https://www.sport-express.ru/football/rfpl/news/samedov-o-vozmozhnom-perehode-golovina-v-spartak-eto-budet-ogromnoe-usilenie-dlya-krasno-belyh-2489324/",
+  "malr1ne-raskritikoval-igrokov-na-smurf-akkauntakh-v-dota-2"
  ],
- "news_i": 1,
+ "news_i": 2,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1692,7 +1693,7 @@
  "streak_day": {
   "2026-12-20": 2
  },
- "news_next": "2026-12-23T20:46:58.791000+03:00",
+ "news_next": "2026-12-23T20:54:58.217535+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -4074,7 +4075,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-23T20:46:58.383122+03:00",
+  "last_poll": "2026-12-23T20:48:58.217535+03:00",
   "cursor": "938",
   "posts": [
    {
@@ -144452,23 +144453,23 @@
   "usage_day": "2026-12-23",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 99,
-    "tokens": 110095,
-    "rate_limited": 18
+    "requests": 103,
+    "tokens": 113953,
+    "rate_limited": 20
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 75,
-    "tokens": 117110,
-    "rate_limited": 5
-   },
-   "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 6,
-    "tokens": 0,
+    "requests": 77,
+    "tokens": 118774,
     "rate_limited": 6
    },
+   "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
+    "requests": 8,
+    "tokens": 0,
+    "rate_limited": 8
+   },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 6,
-    "tokens": 18741,
+    "requests": 8,
+    "tokens": 23967,
     "rate_limited": 0
    }
   },
@@ -144476,38 +144477,57 @@
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1499
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 913
+    "status": 429
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1549
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1536
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 837
+    "tokens": 1664
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 200,
-    "tokens": 1599
+    "tokens": 1885
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 2043
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1815
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 200,
+    "tokens": 3341
    }
   ],
   "checks": [
