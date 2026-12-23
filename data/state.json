@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/foreign/news/romano-kannavaro-prodolzhit-rabotu-v-sbornoy-uzbekistana-2488991/",
   "https://www.sport-express.ru/football/rfpl/news/talalaev-posle-uhoda-andrade-titkova-i-borisko-baltike-ne-hvataet-lidera-2489111/"
  ],
- "news_i": 4,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1696,7 +1696,7 @@
  "streak_day": {
   "2026-12-20": 2
  },
- "news_next": "2026-12-23T09:19:29.907863+03:00",
+ "news_next": "2026-12-23T09:22:29.494866+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -4043,7 +4043,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-23T09:18:29.486340+03:00",
+  "last_poll": "2026-12-23T09:20:29.494866+03:00",
   "cursor": "920",
   "posts": [
    {
@@ -144460,13 +144460,13 @@
   "usage_day": "2026-12-23",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 22,
-    "tokens": 21719,
+    "requests": 25,
+    "tokens": 25789,
     "rate_limited": 6
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 25,
-    "tokens": 37647,
+    "requests": 26,
+    "tokens": 39448,
     "rate_limited": 1
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -144485,53 +144485,28 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1501
+    "tokens": 1644
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
-    "status": 429
+    "status": 200,
+    "tokens": 969
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 920
+    "tokens": 1801
    },
    {
     "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1958
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1742
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 934
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1774
+    "tokens": 1457
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/smi-zenit-reshil-prodlit-kontrakt-s-duglasom-santosom-do-2028-goda-2488543/",
-    "at": "2026-12-21T10:08:12.773297+00:00",
-    "status": "paragraph_number_mismatch",
-    "title": "СМИ: «Зенит» решил продлить контракт с Дугласом Сантосом до 2028 года",
-    "review_reason": "Неверно выбраны подтверждения чисел для абзацев: [{\"index\": 0, \"numbers\": [\"32\"]}]. Проверь candidate_evidence, выбери фрагменты с этими числами и тем же событием. Сам текст и числа не меняй.",
-    "scores": null
-   },
    {
     "id": "kibersport-smeny-odobryayut-igroki-virtus-pro-otsenili-periferiyu-redragon",
     "at": "2026-12-21T10:09:17.029175+00:00",
@@ -145094,29 +145069,23 @@
     "status": "published",
     "title": "Талалаев: «После ухода Андраде, Титкова и Бориско «Балтике» не хватает лидера»",
     "message_id": 13460
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/talalaev-v-professionalnom-plane-pobeda-nad-dinamo-osobenno-doroga-2489120/",
+    "at": "2026-12-23T06:21:13.667936+00:00",
+    "status": "editor_rejected",
+    "title": "Талалаев: «В профессиональном плане победа над «Динамо» особенно дорога»",
+    "review_reason": "Ключевые факты новости не подтверждены источником: дата первого победного матча «Балтики» над «Динамо» указана как 1 августа 2026 г., что относится к будущему и не может быть подтверждено текущей публикацией. Следовательно, утверждения о дате, счёте 2:1, а также о том, что это первая победа в истории чемпионатов России, не имеют подтверждения в предоставленных фрагментах. Без достоверных данных но",
+    "scores": null
    }
   ],
   "deferred": {
-   "5976f35c969fbf6b6be7": "2026-12-23T08:46:29.259675+03:00",
-   "023fcddabf434d82b268": "2026-12-23T08:46:29.259675+03:00",
-   "55f3c6fbf0aa04a534b8": "2026-12-23T08:46:29.259675+03:00",
-   "17e5a9b72a25c9d2a7d6": "2026-12-23T08:46:29.259675+03:00",
-   "68e3849a0eeae54ff946": "2026-12-23T08:46:29.259675+03:00",
-   "d4d6df48013b3132fac6": "2026-12-23T08:46:29.259675+03:00",
-   "e8657915d0b475fef3df": "2026-12-23T08:50:29.304823+03:00",
-   "bea1d86aa3716b128809": "2026-12-23T08:50:29.304823+03:00",
-   "4c4f2779e55d291efda2": "2026-12-23T08:50:29.304823+03:00",
-   "db6962878f07eef0c83c": "2026-12-23T08:50:29.304823+03:00",
-   "b5e956e0c4b0c6d3f607": "2026-12-23T08:50:29.304823+03:00",
-   "a9371eebf265aeeadb40": "2026-12-23T08:50:29.304823+03:00",
-   "cfd2c0beade16c2c7bb9": "2026-12-23T08:54:28.983583+03:00",
-   "61a2a99e0c1632e7c928": "2026-12-23T08:54:28.983583+03:00",
-   "27dae2ef94640065f0ad": "2026-12-23T08:54:28.983583+03:00",
-   "f3d7d9e38647ccd76c38": "2026-12-23T08:54:28.983583+03:00",
-   "590cba0bec1f02a43127": "2026-12-23T08:54:28.983583+03:00",
-   "5c3896c7c250f52dcf97": "2026-12-23T08:54:28.983583+03:00",
-   "68b74c0ff79f9e596996": "2026-12-23T09:00:29.137362+03:00",
-   "88d97790b648b78433e4": "2026-12-23T09:00:29.137362+03:00"
+   "a8650ded38f9dc1583a0": "2026-12-23T09:40:29.494866+03:00",
+   "023fcddabf434d82b268": "2026-12-23T09:40:29.494866+03:00",
+   "55f3c6fbf0aa04a534b8": "2026-12-23T09:40:29.494866+03:00",
+   "17e5a9b72a25c9d2a7d6": "2026-12-23T09:40:29.494866+03:00",
+   "c9aa8efa6b974d476304": "2026-12-23T09:40:29.494866+03:00",
+   "88d97790b648b78433e4": "2026-12-23T09:40:29.494866+03:00"
   },
   "image_hashes": [
    "6c1ce9706866e6e4",
