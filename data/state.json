@@ -3852,7 +3852,7 @@
   "external_sources": {
    "providers": {
     "legalbet": {
-     "at": "2026-12-23T02:34:48.844380+00:00",
+     "at": "2026-12-23T03:06:48.327441+00:00",
      "status": "ok",
      "discovered": 1,
      "pages": 1,
@@ -3863,7 +3863,7 @@
      "contexts": 1
     },
     "livesport": {
-     "at": "2026-12-23T02:34:48.844380+00:00",
+     "at": "2026-12-23T03:06:48.327441+00:00",
      "status": "ok",
      "discovered": 0,
      "pages": 0,
@@ -3874,29 +3874,27 @@
      "contexts": 0
     },
     "metaratings": {
-     "at": "2026-12-23T02:34:48.844380+00:00",
-     "status": "ok",
-     "discovered": 1,
-     "pages": 1,
-     "opinions": 0,
-     "mapped": 0,
-     "articles_available": 27,
-     "next_offset": 1,
-     "contexts": 0
-    },
-    "rb": {
-     "at": "2026-12-23T02:34:48.844380+00:00",
+     "at": "2026-12-23T03:06:48.327441+00:00",
      "status": "ok",
      "discovered": 0,
      "pages": 0,
      "opinions": 0,
      "mapped": 0,
-     "articles_available": 1,
+     "articles_available": 26,
      "next_offset": 0,
      "contexts": 0
     },
+    "rb": {
+     "at": "2026-12-23T03:06:48.327441+00:00",
+     "status": "unavailable",
+     "discovered": 0,
+     "pages": 0,
+     "opinions": 0,
+     "mapped": 0,
+     "error": "ConnectTimeout"
+    },
     "vseprosport": {
-     "at": "2026-12-23T02:34:48.844380+00:00",
+     "at": "2026-12-23T03:06:48.327441+00:00",
      "status": "ok",
      "discovered": 0,
      "pages": 0,
@@ -4040,7 +4038,7 @@
   "quote_matches": 838
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-23T06:04:48.798429+03:00",
+  "last_poll": "2026-12-23T06:06:48.327441+03:00",
   "cursor": "920",
   "posts": [
    {
@@ -80014,7 +80012,7 @@
     "profit_pct": 0.305
    },
    "hockey|NHL|401892983": {
-    "status": "open",
+    "status": "settled",
     "id": "401892983",
     "sport": "hockey",
     "div": "NHL",
@@ -80054,7 +80052,10 @@
        "price_kind": "author_recorded"
       }
      ]
-    }
+    },
+    "settled_at": "2026-12-23T03:06:48.327441+00:00",
+    "hit": false,
+    "profit_pct": -0.5
    },
    "hockey|NHL|401892984": {
     "status": "settled",
