@@ -509,7 +509,7 @@
   "https://www.sport-express.ru/football/rfpl/news/samedov-o-vozmozhnom-perehode-golovina-v-spartak-eto-budet-ogromnoe-usilenie-dlya-krasno-belyh-2489324/",
   "malr1ne-raskritikoval-igrokov-na-smurf-akkauntakh-v-dota-2"
  ],
- "news_i": 4,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1693,7 +1693,7 @@
  "streak_day": {
   "2026-12-20": 2
  },
- "news_next": "2026-12-23T21:07:10.580536+03:00",
+ "news_next": "2026-12-23T21:15:10.641058+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -4077,7 +4077,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-23T21:07:10.228983+03:00",
+  "last_poll": "2026-12-23T21:09:10.641058+03:00",
   "cursor": "938",
   "posts": [
    {
@@ -144455,23 +144455,23 @@
   "usage_day": "2026-12-23",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 103,
-    "tokens": 113953,
-    "rate_limited": 20
+    "requests": 112,
+    "tokens": 123242,
+    "rate_limited": 22
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 77,
-    "tokens": 118774,
-    "rate_limited": 6
+    "requests": 79,
+    "tokens": 120404,
+    "rate_limited": 7
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 8,
+    "requests": 10,
     "tokens": 0,
-    "rate_limited": 8
+    "rate_limited": 10
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 8,
-    "tokens": 23967,
+    "requests": 10,
+    "tokens": 30557,
     "rate_limited": 0
    }
   },
@@ -144479,41 +144479,20 @@
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
-    "status": 429
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1664
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 200,
-    "tokens": 1885
+    "tokens": 1699
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 2043
+    "tokens": 896
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1815
+    "tokens": 2022
    },
    {
     "provider": "GROQ_KEY",
@@ -144529,26 +144508,10 @@
     "provider": "OPENROUTER_KEY",
     "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 200,
-    "tokens": 3341
+    "tokens": 3035
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/grishin-nazval-komandy-kotorye-razygrayut-zoloto-rpl-2488667/",
-    "at": "2026-12-21T21:46:26.059726+00:00",
-    "status": "editor_rejected",
-    "title": "Гришин назвал команды, которые разыграют золото РПЛ",
-    "review_reason": "В тексте присутствуют неверные или неподтверждённые сведения. Дата возобновления чемпионата указана как 27 февраля 2027 года, что не подтверждается ни одним из предоставленных фрагментов (S1.12 содержит эту дату, но она явно ошибочна, так как статья относится к текущему сезону 2023/2024). Следовательно, информация о дате не может быть принята как факт. Кроме того, в абзаце 0 указаны очки команд (S",
-    "scores": null
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/grishin-nazval-komandy-kotorye-razygrayut-zoloto-rpl-2488667/",
-    "at": "2026-12-21T22:10:47.055135+00:00",
-    "status": "editor_rejected",
-    "title": "Гришин назвал команды, которые разыграют золото РПЛ",
-    "review_reason": "В тексте присутствуют неверные факты, не подтверждённые источниками. В частности, утверждение о возобновлении чемпионата России 27 февраля 2027 года (paragraph 3) опирается на фрагмент S1.12, который противоречит реальной дате начала сезона и не может считаться достоверным. Поскольку один из ключевых пунктов новости не подтверждён, новость не может быть одобрена.",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/hockey/russia/news/bure-nazval-bobrova-luchshim-hokkeistom-v-nashey-istorii-i-ne-vklyuchil-tretyaka-i-ovechkina-v-top-5-2488663/",
     "at": "2026-12-21T22:21:34.109439+00:00",
@@ -145097,6 +145060,22 @@
     "title": "Team Spirit и BETBOOM выпустили новый мерч к 2027 году",
     "review_reason": "",
     "scores": null
+   },
+   {
+    "id": "team-spirit-i-betboom-vypustili-novyi-merch-k-2027-godu",
+    "at": "2026-12-23T18:17:31.379871+00:00",
+    "status": "quantity_relation_mismatch",
+    "title": "Team Spirit и BETBOOM выпустили новый мерч к 2027 году",
+    "review_reason": "",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/samedov-o-promese-tragediya-mne-bezumno-zhalko-2489323/",
+    "at": "2026-12-23T18:21:24.822476+00:00",
+    "status": "editor_rejected",
+    "title": "Самедов о Промесе: «Трагедия. Мне безумно жалко»",
+    "review_reason": "В абзаце 3 (index 3) допущена фактическая ошибка: утверждается, что Промес провёл 235 матчей и забил 114 голов в Нидерландах (из-за грамматической связи с предшествующим предложением об экстрадиции в Нидерланды). Согласно источнику S1.11, эти показатели относятся к выступлению за «Спартак» (красно-белые), а не к стране. Также в заголовке и первом абзаце используется формулировка «суд увеличил срок",
+    "scores": null
    }
   ],
   "deferred": {
@@ -145111,7 +145090,13 @@
    "64a28d76d410ac80226a": "2026-12-23T21:25:10.580536+03:00",
    "d7d03aba1aa1d8345861": "2026-12-23T21:25:10.580536+03:00",
    "28cfa50aa54400a62c61": "2026-12-23T21:25:10.580536+03:00",
-   "fb2620c1d9efe259154f": "2026-12-23T21:25:10.580536+03:00"
+   "fb2620c1d9efe259154f": "2026-12-23T21:25:10.580536+03:00",
+   "62f56b62329b286da36d": "2026-12-23T21:29:10.641058+03:00",
+   "c3c4d7b169ceadc2d345": "2026-12-23T21:29:10.641058+03:00",
+   "15feb9901562e873c24a": "2026-12-23T21:29:10.641058+03:00",
+   "996386de06d950d3125f": "2026-12-23T21:29:10.641058+03:00",
+   "086768142281bf09b6f5": "2026-12-23T21:29:10.641058+03:00",
+   "ef49d4d93312d1cdf6ae": "2026-12-23T21:29:10.641058+03:00"
   },
   "image_hashes": [
    "e1ebf7f085fce52f",
