@@ -1551,7 +1551,7 @@
  "value_day": "2026-12-23",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-23",
- "site_stamp": "1976|13494|2026-12-23 21|6|2e78ad670681b697",
+ "site_stamp": "1976|13496|2026-12-23 21|6|9210c35682ee9171",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1735,7 +1735,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 13494,
+ "dz_last": 13496,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -4078,7 +4078,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-23T21:41:44.443943+03:00",
+  "last_poll": "2026-12-23T21:43:44.010302+03:00",
   "cursor": "938",
   "posts": [
    {
@@ -4927,21 +4927,6 @@
   }
  },
  "forecast_decisions": {
-  "football|B1|401878919": {
-   "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-13T12:25:32.528499+00:00",
-   "kickoff": "2026-12-13T15:30:00+03:00",
-   "sport": "football",
-   "id": "401878919",
-   "home": "Андерлехт",
-   "away": "Шарлеруа",
-   "priced_markets": 6,
-   "market": "Обе забьют — да",
-   "probability": 0.5726,
-   "odds": 1.62,
-   "edge": -0.07239,
-   "estimated": true
-  },
   "football|SP1|401882776": {
    "reason": "no_qualified_real_market",
    "checked_at": "2026-12-13T12:53:09.028431+00:00",
@@ -12475,7 +12460,7 @@
   },
   "football|SC1|401878501": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-23T18:32:07.565298+00:00",
+   "checked_at": "2026-12-23T18:44:01.272550+00:00",
    "kickoff": "2026-12-23T22:30:00+03:00",
    "sport": "football",
    "id": "401878501",
@@ -12487,6 +12472,22 @@
    "odds": 1.7,
    "edge": -0.07265,
    "estimated": true
+  },
+  "football|SC1|401878500": {
+   "reason": "published",
+   "checked_at": "2026-12-23T18:44:58.534923+00:00",
+   "kickoff": "2026-12-23T22:45:00+03:00",
+   "sport": "football",
+   "id": "401878500",
+   "home": "Эйр Юнайтед",
+   "away": "Greenock Morton",
+   "market": "ТБ 2.5",
+   "strategy": "external_trial",
+   "source_count": 5,
+   "probability": 0.5266,
+   "odds": 1.76,
+   "edge": -0.07318,
+   "estimated": false
   }
  },
  "source_trial": {
@@ -80323,6 +80324,76 @@
     "settled_at": "2026-12-23T02:46:48.469595+00:00",
     "hit": false,
     "profit_pct": -0.5
+   },
+   "football|SC1|401878500": {
+    "status": "open",
+    "id": "401878500",
+    "sport": "football",
+    "div": "SC1",
+    "kickoff": "2026-12-23T22:45:00+03:00",
+    "published_at": "2026-12-23T18:44:55.012720+00:00",
+    "msg_id": 13495,
+    "tip": {
+     "key": "O25",
+     "label": "ТБ 2.5",
+     "p": 0.5266,
+     "odds": 1.76,
+     "est": false,
+     "stake": 0.5,
+     "strategy": "external_trial",
+     "selection_mode": "external_fallback",
+     "trial_expires_at": null,
+     "probability_origin": "baseline_model",
+     "model_edge": -0.07315,
+     "source_count": 5,
+     "source_refs": [
+      {
+       "author": "/predictors/rustam-rustem",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/23-12-2026-ayr-united-greenock-morton",
+       "published_at": "2026-12-22T17:01:00+00:00",
+       "observed_at": "2026-12-22T21:20:03.828154+00:00",
+       "odds": 1.82,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/alex-120",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/23-12-2026-ayr-united-greenock-morton",
+       "published_at": "2026-12-23T09:07:00+00:00",
+       "observed_at": "2026-12-23T09:15:56.564231+00:00",
+       "odds": 1.82,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksandr-pronikov-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/23-12-2026-ayr-united-greenock-morton",
+       "published_at": "2026-12-23T14:43:00+00:00",
+       "observed_at": "2026-12-23T14:57:47.054154+00:00",
+       "odds": 1.92,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/gevorg-manukian",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/23-12-2026-ayr-united-greenock-morton",
+       "published_at": "2026-12-23T16:42:00+00:00",
+       "observed_at": "2026-12-23T16:58:58.967800+00:00",
+       "odds": 1.92,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/diman-diman-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/23-12-2026-ayr-united-greenock-morton",
+       "published_at": "2026-12-23T18:19:00+00:00",
+       "observed_at": "2026-12-23T18:31:44.543368+00:00",
+       "odds": 1.92,
+       "price_kind": "author_recorded"
+      }
+     ]
+    }
    }
   }
  },
