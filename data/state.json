@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/talalaev-o-mrezige-chelovek-prodlil-v-mahachkale-kontrakt-zhelayu-emu-uspehov-2489137/",
   "https://www.sport-express.ru/football/rfpl/news/talalaev-v-professionalnom-plane-pobeda-nad-dinamo-osobenno-doroga-2489120/"
  ],
- "news_i": 3,
+ "news_i": 6,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1548,10 +1548,10 @@
   "done": true
  },
  "streak_posted": 0,
- "value_day": "2026-12-22",
+ "value_day": "2026-12-23",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-22",
- "site_stamp": "1976|13467|2026-12-23 10|6|39eddd6d30ad3d71",
+ "site_stamp": "1976|13467|2026-12-23 11|6|39eddd6d30ad3d71",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1696,7 +1696,7 @@
  "streak_day": {
   "2026-12-20": 2
  },
- "news_next": "2026-12-23T11:00:48.153167+03:00",
+ "news_next": "2026-12-23T11:02:48.153184+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -4049,7 +4049,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-23T10:58:48.153167+03:00",
+  "last_poll": "2026-12-23T11:00:48.153184+03:00",
   "cursor": "921",
   "posts": [
    {
@@ -144468,13 +144468,13 @@
   "usage_day": "2026-12-23",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 32,
-    "tokens": 35579,
-    "rate_limited": 6
+    "requests": 35,
+    "tokens": 38263,
+    "rate_limited": 7
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 29,
-    "tokens": 46276,
+    "requests": 31,
+    "tokens": 49868,
     "rate_limited": 1
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -144493,18 +144493,33 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1599
+    "tokens": 1775
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 909
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1900
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1692
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/orlov-glushenkov-yarche-barko-maksim-raznoobraznee-i-effektivnee-2488567/",
-    "at": "2026-12-21T11:21:41.032168+00:00",
-    "status": "editor_rejected",
-    "title": "Орлов: «Глушенков ярче Барко! Максим разнообразнее и эффективнее»",
-    "review_reason": "Некоторые утверждения в тексте не подтверждены предоставленными фрагментами. Например, в абзаце 3 говорится, что Барко забил всего два гола, но в источниках нет информации о количестве голов Марко Барко. Поэтому новость не может быть одобрена.",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/v-rostove-soobschili-chto-ne-vedut-peregovory-so-spartakom-po-povodu-melehina-2488564/",
     "at": "2026-12-21T11:25:13.035731+00:00",
@@ -145064,6 +145079,14 @@
     "at": "2026-12-23T07:59:23.268274+00:00",
     "status": "no_valid_draft",
     "title": "Стартовали предзаказы DLC Echoes of Spencer для Resident Evil Requiem"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/talalaev-u-shilcova-est-vse-chtoby-dorasti-do-sbornoy-2489145/",
+    "at": "2026-12-23T08:02:20.650336+00:00",
+    "status": "editor_rejected",
+    "title": "Талалаев: «У Шильцова есть все, чтобы дорасти до сборной»",
+    "review_reason": "Многие утверждения в тексте не подтверждены предоставленными фрагментами. Например, факт о первом голе Ильи Кирша в октябре 2026 года (S1.13) и признание его гола лучшим в Кубке России (S1.14) выходят за пределы имеющихся доказательств. Также нет подтверждения количества забитых голов в Кубке, даты матчей и деталей работы физподготовщика. Поскольку ключевые детали новости не могут быть проверены, ",
+    "scores": null
    }
   ],
   "deferred": {
@@ -145072,7 +145095,13 @@
    "88d97790b648b78433e4": "2026-12-23T11:18:48.153167+03:00",
    "e8657915d0b475fef3df": "2026-12-23T11:18:48.153167+03:00",
    "91bbb4a5086c22d31d0b": "2026-12-23T11:18:48.153167+03:00",
-   "e1a5dfd226f49466b95e": "2026-12-23T11:18:48.153167+03:00"
+   "e1a5dfd226f49466b95e": "2026-12-23T11:18:48.153167+03:00",
+   "fbe3b3a7a0c5033ce23b": "2026-12-23T11:20:48.153184+03:00",
+   "32c5f148610283225229": "2026-12-23T11:20:48.153184+03:00",
+   "c6d188bc2e7095c8b9da": "2026-12-23T11:20:48.153184+03:00",
+   "a8650ded38f9dc1583a0": "2026-12-23T11:20:48.153184+03:00",
+   "55f3c6fbf0aa04a534b8": "2026-12-23T11:20:48.153184+03:00",
+   "f359c5b4bbc23bb03289": "2026-12-23T11:20:48.153184+03:00"
   },
   "image_hashes": [
    "4965674e0f29a155",
