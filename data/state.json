@@ -509,7 +509,7 @@
   "kane-predstavil-svoyu-versiyu-reitinga-20-luchshikh-igrokov-2026-goda-po-cs2",
   "https://www.sport-express.ru/football/rfpl/news/v-niderlandah-rasskazali-o-reakcii-na-uvelichenie-sroka-zaklyucheniya-promesa-ne-dumayu-chto-kto-to-verit-v-ego-nevinovnost-2489327/"
  ],
- "news_i": 4,
+ "news_i": 5,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1697,7 +1697,7 @@
  "streak_day": {
   "2026-12-20": 2
  },
- "news_next": "2026-12-23T18:59:47.795238+03:00",
+ "news_next": "2026-12-23T19:36:05.663796+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3891,29 +3891,29 @@
   "external_sources": {
    "providers": {
     "legalbet": {
-     "at": "2026-12-23T15:31:47.382252+00:00",
+     "at": "2026-12-23T16:14:48.069337+00:00",
      "status": "ok",
      "discovered": 2,
      "pages": 2,
      "opinions": 0,
      "mapped": 0,
-     "articles_available": 17,
+     "articles_available": 18,
      "next_offset": 3,
      "contexts": 2
     },
     "livesport": {
-     "at": "2026-12-23T15:31:47.382252+00:00",
+     "at": "2026-12-23T16:14:48.069337+00:00",
      "status": "ok",
      "discovered": 0,
      "pages": 0,
      "opinions": 0,
      "mapped": 0,
-     "articles_available": 10,
+     "articles_available": 11,
      "next_offset": 0,
      "contexts": 0
     },
     "metaratings": {
-     "at": "2026-12-23T15:31:47.382252+00:00",
+     "at": "2026-12-23T16:14:48.069337+00:00",
      "status": "ok",
      "discovered": 0,
      "pages": 0,
@@ -3924,18 +3924,16 @@
      "contexts": 0
     },
     "rb": {
-     "at": "2026-12-23T15:31:47.382252+00:00",
-     "status": "ok",
+     "at": "2026-12-23T16:14:48.069337+00:00",
+     "status": "markup_changed",
      "discovered": 0,
      "pages": 0,
      "opinions": 0,
      "mapped": 0,
-     "articles_available": 1,
-     "next_offset": 0,
-     "contexts": 0
+     "articles_available": 0
     },
     "vseprosport": {
-     "at": "2026-12-23T15:31:47.382252+00:00",
+     "at": "2026-12-23T16:14:48.069337+00:00",
      "status": "ok",
      "discovered": 0,
      "pages": 0,
@@ -4057,10 +4055,10 @@
    }
   },
   "source": {
-   "last_success": "2026-12-23T15:59:47.442869+00:00",
+   "last_success": "2026-12-23T16:30:05.663796+00:00",
    "parsed": 320,
-   "added": 29,
-   "discovered_matches": 13,
+   "added": 45,
+   "discovered_matches": 15,
    "pages": 14,
    "errors": [],
    "parsed_by_sport": {
@@ -4073,13 +4071,13 @@
    }
   },
   "error": null,
-  "tips": 60948,
+  "tips": 60963,
   "snapshots": 1346,
-  "unmapped_markets": 89627,
+  "unmapped_markets": 89657,
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-23T19:14:48.069337+03:00",
+  "last_poll": "2026-12-23T19:30:05.663796+03:00",
   "cursor": "937",
   "posts": [
    {
@@ -144421,23 +144419,23 @@
   "usage_day": "2026-12-23",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 84,
-    "tokens": 95511,
-    "rate_limited": 14
+    "requests": 87,
+    "tokens": 97332,
+    "rate_limited": 16
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 69,
-    "tokens": 112708,
-    "rate_limited": 2
+    "requests": 71,
+    "tokens": 113962,
+    "rate_limited": 3
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 2,
+    "requests": 4,
     "tokens": 0,
-    "rate_limited": 2
+    "rate_limited": 4
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 2,
-    "tokens": 6326,
+    "requests": 4,
+    "tokens": 13058,
     "rate_limited": 0
    }
   },
@@ -144446,19 +144444,7 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1511
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 856
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1719
+    "tokens": 1821
    },
    {
     "provider": "GROQ_KEY",
@@ -144469,30 +144455,42 @@
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1722
+    "tokens": 1254
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 200,
-    "tokens": 912
+    "tokens": 3902
    },
    {
     "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 200,
-    "tokens": 1540
+    "tokens": 2830
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/bystrov-schitaet-chto-uhod-santosa-ne-stanet-poterey-dlya-zenita-on-uzhe-davno-ne-tot-chto-byl-5-let-nazad-2488644/",
-    "at": "2026-12-21T20:12:13.136467+00:00",
-    "status": "quality_threshold",
-    "title": "Быстров считает, что уход Сантоса не станет потерей для «Зенита»: «Он уже давно не тот, что был 5 лет назад»",
-    "review_reason": "Исправь замечания: not_long_copy, complete_sentences. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/hockey/world/news/roman-rotenberg-predlozhil-perenesti-chempionaty-mira-po-hokkeyu-v-aziyu-2488711/",
     "at": "2026-12-21T20:14:22.217593+00:00",
@@ -145046,20 +145044,18 @@
     "status": "published",
     "title": "Kane представил свою версию рейтинга 20 лучших игроков 2026 года по CS2",
     "message_id": 13490
+   },
+   {
+    "id": "https://www.sport-express.ru/basketball/euroleague/news/virtus-povtoril-klubnyy-rekord-rezultativnosti-v-sovremennoy-evrolige-113-ochkov-v-matche-s-realom-2489261/",
+    "at": "2026-12-23T16:42:49.340339+00:00",
+    "status": "editor_rejected",
+    "title": "«Виртус» повторил клубный рекорд результативности в современной Евролиге",
+    "review_reason": "Paragraph 4 contains a forward-looking statement about future matches and hopes that is not supported by any evidence fragment.",
+    "scores": null
    }
   ],
   "deferred": {
-   "2a6704901638d39c1b57": "2026-12-23T19:17:47.795238+03:00",
-   "c7341d3529fd19bd772f": "2026-12-23T19:17:47.795238+03:00",
-   "e55e9372996e5a951668": "2026-12-23T19:17:47.795238+03:00",
-   "6ef0de775dc8a4bf865a": "2026-12-23T19:17:47.795238+03:00",
-   "0c12ebb8129d4b88c5af": "2026-12-23T19:17:47.795238+03:00",
-   "aeb620ca1398ed34fe8c": "2026-12-23T19:17:47.795238+03:00",
-   "cf507060c0ae2315eb77": "2026-12-23T19:21:47.177981+03:00",
-   "96ac522ab44256ae6207": "2026-12-23T19:21:47.177981+03:00",
-   "64a28d76d410ac80226a": "2026-12-23T19:21:47.177981+03:00",
-   "d7d03aba1aa1d8345861": "2026-12-23T19:21:47.177981+03:00",
-   "77a36f21e8d0f56783cd": "2026-12-23T19:21:47.177981+03:00"
+   "371192a3daee065d574a": "2026-12-23T19:50:05.663796+03:00"
   },
   "image_hashes": [
    "730f25a9ee660e6b",
