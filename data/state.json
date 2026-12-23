@@ -509,7 +509,7 @@
   "kane-predstavil-svoyu-versiyu-reitinga-20-luchshikh-igrokov-2026-goda-po-cs2",
   "https://www.sport-express.ru/football/rfpl/news/v-niderlandah-rasskazali-o-reakcii-na-uvelichenie-sroka-zaklyucheniya-promesa-ne-dumayu-chto-kto-to-verit-v-ego-nevinovnost-2489327/"
  ],
- "news_i": 5,
+ "news_i": 0,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1552,7 +1552,7 @@
  "value_day": "2026-12-23",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-23",
- "site_stamp": "1976|13491|2026-12-23 19|6|7009e57fc61fa812",
+ "site_stamp": "1976|13491|2026-12-23 19|6|4ffb494d59e249de",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1697,7 +1697,7 @@
  "streak_day": {
   "2026-12-20": 2
  },
- "news_next": "2026-12-23T19:36:05.663796+03:00",
+ "news_next": "2026-12-23T19:49:01.073386+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -4077,8 +4077,8 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-23T19:30:05.663796+03:00",
-  "cursor": "937",
+  "last_poll": "2026-12-23T19:43:01.073386+03:00",
+  "cursor": "938",
   "posts": [
    {
     "post_id": 1356,
@@ -144419,23 +144419,23 @@
   "usage_day": "2026-12-23",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 87,
-    "tokens": 97332,
-    "rate_limited": 16
+    "requests": 92,
+    "tokens": 101163,
+    "rate_limited": 18
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 71,
+    "requests": 72,
     "tokens": 113962,
-    "rate_limited": 3
-   },
-   "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 4,
-    "tokens": 0,
     "rate_limited": 4
    },
+   "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
+    "requests": 6,
+    "tokens": 0,
+    "rate_limited": 6
+   },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 4,
-    "tokens": 13058,
+    "requests": 6,
+    "tokens": 18741,
     "rate_limited": 0
    }
   },
@@ -144444,34 +144444,18 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1821
+    "tokens": 1463
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
-    "status": 429
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1254
+    "tokens": 804
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 200,
-    "tokens": 3902
    },
    {
     "provider": "GROQ_KEY",
@@ -144487,16 +144471,32 @@
     "provider": "OPENROUTER_KEY",
     "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 200,
-    "tokens": 2830
+    "tokens": 3146
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1564
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 200,
+    "tokens": 2537
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/hockey/world/news/roman-rotenberg-predlozhil-perenesti-chempionaty-mira-po-hokkeyu-v-aziyu-2488711/",
-    "at": "2026-12-21T20:14:22.217593+00:00",
-    "status": "copyeditor_unavailable",
-    "title": "Ротенберг предложил перенести чемпионаты мира по хоккею в Азию"
-   },
    {
     "id": "https://www.sport-express.ru/hockey/khl/news/shanhay-uvolil-lava-ispolnyayuschim-obyazannosti-glavnogo-trenera-stanet-kozlov-2488738/",
     "at": "2026-12-21T20:22:41.921625+00:00",
@@ -145052,10 +145052,20 @@
     "title": "«Виртус» повторил клубный рекорд результативности в современной Евролиге",
     "review_reason": "Paragraph 4 contains a forward-looking statement about future matches and hopes that is not supported by any evidence fragment.",
     "scores": null
+   },
+   {
+    "id": "team-spirit-i-betboom-vypustili-novyi-merch-k-2027-godu",
+    "at": "2026-12-23T16:57:06.659628+00:00",
+    "status": "quantity_relation_mismatch",
+    "title": "Team Spirit и BETBOOM выпустили новый мерч к 2027 году",
+    "review_reason": "",
+    "scores": null
    }
   ],
   "deferred": {
-   "371192a3daee065d574a": "2026-12-23T19:50:05.663796+03:00"
+   "371192a3daee065d574a": "2026-12-23T19:50:05.663796+03:00",
+   "62f56b62329b286da36d": "2026-12-23T20:03:01.073386+03:00",
+   "c3c4d7b169ceadc2d345": "2026-12-23T20:03:01.073386+03:00"
   },
   "image_hashes": [
    "730f25a9ee660e6b",
