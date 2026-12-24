@@ -509,7 +509,7 @@
   "https://www.sport-express.ru/football/rfpl/news/predsedatel-soveta-direktorov-dinamo-ivlev-o-rasshirenii-rpl-nelzya-prosto-vzyat-i-vklyuchit-tumbler-2489505/",
   "asap-o-vystuplenii-bcgame-na-meidzhore-strategii-byli-idealnymi-my-prosto-ikh"
  ],
- "news_i": 1,
+ "news_i": 5,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1695,7 +1695,7 @@
  "streak_day": {
   "2026-12-20": 2
  },
- "news_next": "2026-12-24T14:21:15.680429+03:00",
+ "news_next": "2026-12-24T14:23:51.013071+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -4088,9 +4088,9 @@
    }
   },
   "source": {
-   "last_success": "2026-12-24T11:00:01.295452+00:00",
-   "parsed": 289,
-   "added": 13,
+   "last_success": "2026-12-24T11:21:51.013071+00:00",
+   "parsed": 291,
+   "added": 2,
    "discovered_matches": 1,
    "pages": 13,
    "errors": [],
@@ -4098,7 +4098,7 @@
     "soccer": 50,
     "ice-hockey": 50,
     "basketball": 50,
-    "tennis": 29,
+    "tennis": 31,
     "csgo": 50,
     "dota2": 50
    }
@@ -4106,11 +4106,11 @@
   "error": null,
   "tips": 61242,
   "snapshots": 1361,
-  "unmapped_markets": 90525,
+  "unmapped_markets": 90527,
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-24T14:15:15.680429+03:00",
+  "last_poll": "2026-12-24T14:21:51.013071+03:00",
   "cursor": "954",
   "posts": [
    {
@@ -146161,85 +146161,53 @@
   "usage_day": "2026-12-24",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 72,
-    "tokens": 68752,
-    "rate_limited": 21
+    "requests": 74,
+    "tokens": 70578,
+    "rate_limited": 22
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 67,
-    "tokens": 80133,
-    "rate_limited": 16
+    "requests": 69,
+    "tokens": 81127,
+    "rate_limited": 17
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 44,
+    "requests": 45,
     "tokens": 0,
-    "rate_limited": 44
+    "rate_limited": 45
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 69,
+    "requests": 70,
     "tokens": 6569,
     "rate_limited": 0
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 67,
-    "tokens": 122191,
+    "requests": 68,
+    "tokens": 124491,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1826
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
     "status": 429
    },
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 404
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1976
+    "tokens": 994
    },
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 404
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1258
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
     "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 404
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1995
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 404
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2236
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -146255,16 +146223,10 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1333
+    "tokens": 2300
    }
   ],
   "checks": [
-   {
-    "id": "startovali-predzakazy-dlc-echoes-of-spencer-dlya-resident-evil-requiem",
-    "at": "2026-12-23T09:08:22.168383+00:00",
-    "status": "no_valid_draft",
-    "title": "Стартовали предзаказы DLC Echoes of Spencer для Resident Evil Requiem"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/talalaev-ob-udalenii-belikova-eto-i-moya-vina-dazhe-shtrafovat-ego-ne-budu-2489168/",
     "at": "2026-12-23T09:10:52.158719+00:00",
@@ -146808,14 +146770,15 @@
     "title": "В «Ростове» подвели итоги первой части сезона: «Мы довольны, но впереди нас ждет тяжелая работа»",
     "review_reason": "Исправь замечания: not_long_copy, complete_sentences, balanced_quotes. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/gendirektor-baltiki-izmaylov-obyasnil-naznachenie-yarovinskogo-sportivnym-direktorom-2489456/",
+    "at": "2026-12-24T11:23:46.251841+00:00",
+    "status": "photo_unavailable",
+    "title": "Гендиректор «Балтики» Измайлов объяснил назначение Яровинского спортивным директором"
    }
   ],
   "deferred": {
-   "44659e0a9592ddd31755": "2026-12-24T14:20:01.295452+03:00",
-   "baa08fb751571b6e4765": "2026-12-24T14:20:01.295452+03:00",
-   "fd0931576e7e6ff07a7e": "2026-12-24T14:20:01.295452+03:00",
-   "fcb89a2fc47abe5967de": "2026-12-24T14:20:01.295452+03:00",
-   "ccab13fe472a4c4fa339": "2026-12-24T14:20:01.295452+03:00",
    "2a62cf590843767e269e": "2026-12-24T14:24:06.768798+03:00",
    "e6d1836251dcbb852779": "2026-12-24T14:24:06.768798+03:00",
    "fba1af684a6f2b7c0aa9": "2026-12-24T14:24:06.768798+03:00",
@@ -146829,7 +146792,13 @@
    "3db207f8e34da16b5216": "2026-12-24T14:25:15.680429+03:00",
    "571c433d8e8e5f34432b": "2026-12-24T14:25:15.680429+03:00",
    "81fcee7e2aa382e51977": "2026-12-24T14:35:15.680429+03:00",
-   "71c8609616afe23fd8c6": "2026-12-24T14:35:15.680429+03:00"
+   "71c8609616afe23fd8c6": "2026-12-24T14:35:15.680429+03:00",
+   "b43c8b90d30767f0d57e": "2026-12-24T14:41:51.013071+03:00",
+   "ccab13fe472a4c4fa339": "2026-12-24T14:41:51.013071+03:00",
+   "318d0e355ab4a9a97069": "2026-12-24T14:41:51.013071+03:00",
+   "44659e0a9592ddd31755": "2026-12-24T14:41:51.013071+03:00",
+   "baa08fb751571b6e4765": "2026-12-24T14:41:51.013071+03:00",
+   "fd0931576e7e6ff07a7e": "2026-12-24T14:41:51.013071+03:00"
   },
   "image_hashes": [
    "0f1f716d0f1f0f1f",
