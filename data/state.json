@@ -509,7 +509,7 @@
   "https://www.sport-express.ru/football/rfpl/news/predsedatel-soveta-direktorov-dinamo-ivlev-o-rasshirenii-rpl-nelzya-prosto-vzyat-i-vklyuchit-tumbler-2489505/",
   "asap-o-vystuplenii-bcgame-na-meidzhore-strategii-byli-idealnymi-my-prosto-ikh"
  ],
- "news_i": 4,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1695,7 +1695,7 @@
  "streak_day": {
   "2026-12-20": 2
  },
- "news_next": "2026-12-24T14:30:03.295666+03:00",
+ "news_next": "2026-12-24T14:32:30.141801+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -3922,7 +3922,7 @@
   "external_sources": {
    "providers": {
     "legalbet": {
-     "at": "2026-12-24T11:00:01.295452+00:00",
+     "at": "2026-12-24T11:30:30.141801+00:00",
      "status": "ok",
      "discovered": 0,
      "pages": 0,
@@ -3933,7 +3933,7 @@
      "contexts": 0
     },
     "livesport": {
-     "at": "2026-12-24T11:00:01.295452+00:00",
+     "at": "2026-12-24T11:30:30.141801+00:00",
      "status": "ok",
      "discovered": 0,
      "pages": 0,
@@ -3944,7 +3944,7 @@
      "contexts": 0
     },
     "metaratings": {
-     "at": "2026-12-24T11:00:01.295452+00:00",
+     "at": "2026-12-24T11:30:30.141801+00:00",
      "status": "ok",
      "discovered": 0,
      "pages": 0,
@@ -3955,7 +3955,7 @@
      "contexts": 0
     },
     "rb": {
-     "at": "2026-12-24T11:00:01.295452+00:00",
+     "at": "2026-12-24T11:30:30.141801+00:00",
      "status": "ok",
      "discovered": 0,
      "pages": 0,
@@ -3966,7 +3966,7 @@
      "contexts": 0
     },
     "vseprosport": {
-     "at": "2026-12-24T11:00:01.295452+00:00",
+     "at": "2026-12-24T11:30:30.141801+00:00",
      "status": "ok",
      "discovered": 0,
      "pages": 0,
@@ -4110,7 +4110,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-24T14:24:03.295666+03:00",
+  "last_poll": "2026-12-24T14:30:30.141801+03:00",
   "cursor": "954",
   "posts": [
    {
@@ -146161,28 +146161,28 @@
   "usage_day": "2026-12-24",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 75,
+    "requests": 76,
     "tokens": 70578,
-    "rate_limited": 23
+    "rate_limited": 24
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 70,
+    "requests": 71,
     "tokens": 81127,
-    "rate_limited": 18
+    "rate_limited": 19
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 49,
+    "requests": 53,
     "tokens": 0,
-    "rate_limited": 49
+    "rate_limited": 53
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 78,
+    "requests": 85,
     "tokens": 6569,
     "rate_limited": 0
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 76,
-    "tokens": 137542,
+    "requests": 83,
+    "tokens": 149658,
     "rate_limited": 0
    }
   },
@@ -146196,7 +146196,7 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1906
+    "tokens": 1963
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -146212,7 +146212,7 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 954
+    "tokens": 1071
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -146223,23 +146223,53 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1983
+    "tokens": 1927
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 404
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2066
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 404
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2115
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 404
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1191
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/talalaev-bolshe-vsego-namuchilis-s-dinamo-no-chempionom-mne-kazhetsya-stanet-zenit-2489169/",
-    "at": "2026-12-23T09:46:48.835884+00:00",
-    "status": "published",
-    "title": "Талалаев: «Больше всего намучились с «Динамо». Но чемпионом, мне кажется, станет «Зенит»",
-    "message_id": 13473
-   },
-   {
-    "id": "startovali-predzakazy-dlc-echoes-of-spencer-dlya-resident-evil-requiem",
-    "at": "2026-12-23T10:18:42.832240+00:00",
-    "status": "no_valid_draft",
-    "title": "Стартовали предзаказы DLC Echoes of Spencer для Resident Evil Requiem"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/glushakov-o-10-let-spartaka-bez-chempionstva-v-rpl-istoriya-bolnaya-dlya-vseh-bolelschikov-2489198/",
     "at": "2026-12-23T10:19:09.914696+00:00",
@@ -146777,21 +146807,23 @@
     "at": "2026-12-24T11:30:17.629569+00:00",
     "status": "photo_unavailable",
     "title": "Гендиректор «Балтики» Измайлов: «Такого большого оттока ведущих футболистов уже не будет»"
+   },
+   {
+    "id": "capcom-udalila-denuvo-iz-resident-evil-requiem",
+    "at": "2026-12-24T11:31:40.145085+00:00",
+    "status": "no_valid_draft",
+    "title": "Capcom удалила Denuvo из Resident Evil Requiem"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/gendirektor-mahachkalinskogo-dinamo-gazizov-k-dzhavadu-est-interes-v-tom-chisle-i-iz-rossii-2489516/",
+    "at": "2026-12-24T11:35:48.672172+00:00",
+    "status": "editor_rejected",
+    "title": "Гендиректор махачкалинского «Динамо» Газизов: «К Джаваду есть интерес, в том числе и из России»",
+    "review_reason": "В абзаце 0 нет подтверждений чисел 2024. В абзаце 1 нет подтверждений чисел 2024. В абзаце 2 нет подтверждений чисел 2024. В абзаце 3 нет подтверждений чисел 2024.",
+    "scores": null
    }
   ],
   "deferred": {
-   "2a62cf590843767e269e": "2026-12-24T14:24:06.768798+03:00",
-   "e6d1836251dcbb852779": "2026-12-24T14:24:06.768798+03:00",
-   "fba1af684a6f2b7c0aa9": "2026-12-24T14:24:06.768798+03:00",
-   "685c99549a678358dec0": "2026-12-24T14:24:06.768798+03:00",
-   "defee0c6aaf12fd53de0": "2026-12-24T14:24:06.768798+03:00",
-   "e1a6e5d4606380026e4b": "2026-12-24T14:24:06.768798+03:00",
-   "3903b23cc6bc8e4be299": "2026-12-24T14:26:21.435994+03:00",
-   "ab876db1548d7dc2db8b": "2026-12-24T14:26:21.435994+03:00",
-   "760b7135ba5b1eac09ce": "2026-12-24T14:26:21.435994+03:00",
-   "ae565676f1964fbc62d9": "2026-12-24T14:26:21.435994+03:00",
-   "3db207f8e34da16b5216": "2026-12-24T14:25:15.680429+03:00",
-   "571c433d8e8e5f34432b": "2026-12-24T14:25:15.680429+03:00",
    "81fcee7e2aa382e51977": "2026-12-24T14:35:15.680429+03:00",
    "71c8609616afe23fd8c6": "2026-12-24T14:35:15.680429+03:00",
    "b43c8b90d30767f0d57e": "2026-12-24T14:41:51.013071+03:00",
@@ -146803,7 +146835,13 @@
    "fcb89a2fc47abe5967de": "2026-12-24T14:44:03.295666+03:00",
    "77905ab3783c0fc6efba": "2026-12-24T14:44:03.295666+03:00",
    "0b887f57213fade1e623": "2026-12-24T14:44:03.295666+03:00",
-   "8c7cf35511c9c0a5afa8": "2026-12-24T14:44:03.295666+03:00"
+   "8c7cf35511c9c0a5afa8": "2026-12-24T14:44:03.295666+03:00",
+   "3db207f8e34da16b5216": "2026-12-24T14:40:30.141801+03:00",
+   "defee0c6aaf12fd53de0": "2026-12-24T14:50:30.141801+03:00",
+   "571c433d8e8e5f34432b": "2026-12-24T14:50:30.141801+03:00",
+   "2a62cf590843767e269e": "2026-12-24T14:50:30.141801+03:00",
+   "e6d1836251dcbb852779": "2026-12-24T14:50:30.141801+03:00",
+   "fba1af684a6f2b7c0aa9": "2026-12-24T14:50:30.141801+03:00"
   },
   "image_hashes": [
    "0f1f716d0f1f0f1f",
