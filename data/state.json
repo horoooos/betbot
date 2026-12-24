@@ -509,7 +509,7 @@
   "https://www.sport-express.ru/football/rfpl/news/zaschita-promesa-obzhaluet-prigovor-futbolistu-v-verhovnom-sude-niderlandov-2489541/",
   "https://www.sport-express.ru/hockey/khl/news/trener-vyacheslav-kozlov-obyasnil-neudachi-shanhay-dregons-2489563/"
  ],
- "news_i": 1,
+ "news_i": 5,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1695,7 +1695,7 @@
  "streak_day": {
   "2026-12-20": 2
  },
- "news_next": "2026-12-24T19:36:31.859159+03:00",
+ "news_next": "2026-12-24T19:40:31.487124+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -4124,7 +4124,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-24T19:36:31.813700+03:00",
+  "last_poll": "2026-12-24T19:38:31.487124+03:00",
   "cursor": "961",
   "posts": [
    {
@@ -146423,32 +146423,54 @@
   "usage_day": "2026-12-24",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 112,
-    "tokens": 93646,
-    "rate_limited": 44
+    "requests": 114,
+    "tokens": 95150,
+    "rate_limited": 45
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 104,
-    "tokens": 108083,
-    "rate_limited": 35
+    "requests": 106,
+    "tokens": 109058,
+    "rate_limited": 36
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 81,
+    "requests": 82,
     "tokens": 1523,
-    "rate_limited": 80
+    "rate_limited": 81
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 122,
+    "requests": 123,
     "tokens": 6569,
     "rate_limited": 0
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 120,
-    "tokens": 215777,
+    "requests": 121,
+    "tokens": 217398,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1504
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 975
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
    {
     "provider": "OPENROUTER_KEY",
     "model": "google/gemma-4-31b-it:free",
@@ -146463,17 +146485,10 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1734
+    "tokens": 1621
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/zenit-mozhet-obratitsya-v-fifa-i-cas-iz-za-situacii-s-yuri-alberto-2489390/",
-    "at": "2026-12-23T20:50:41.850464+00:00",
-    "status": "published",
-    "title": "«Зенит» может обратиться в ФИФА и CAS из-за ситуации с Юри Алберто",
-    "message_id": 13502
-   },
    {
     "id": "team-spirit-i-betboom-vypustili-novyi-merch-k-2027-godu",
     "at": "2026-12-23T21:09:54.529069+00:00",
@@ -147000,20 +147015,15 @@
     "at": "2026-12-24T16:30:13.487495+00:00",
     "status": "no_valid_draft",
     "title": "Экс-тренер сборной Швеции Томассон возглавил «Норвич»"
+   },
+   {
+    "id": "https://www.sport-express.ru/cybersport/videogames/news/v-crystal-of-atlan-startuyut-prazdnichnye-sobytiya-snegodenstviya-2489545/",
+    "at": "2026-12-24T16:39:57.093289+00:00",
+    "status": "photo_unavailable",
+    "title": "В Crystal of Atlan стартуют праздничные события сезона Снегоденствия"
    }
   ],
   "deferred": {
-   "8c7f3b1db8920c9859ce": "2026-12-24T19:33:43.447780+03:00",
-   "6f10adc817307bdf0228": "2026-12-24T19:33:43.447780+03:00",
-   "f0f491356a81de930127": "2026-12-24T19:33:43.447780+03:00",
-   "baa08fb751571b6e4765": "2026-12-24T19:33:43.447780+03:00",
-   "64bf868bb81aaa1e3be1": "2026-12-24T19:33:43.447780+03:00",
-   "c8cc6bf2a9647ea2d562": "2026-12-24T19:33:43.447780+03:00",
-   "374852951cd64cd31362": "2026-12-24T19:37:43.775012+03:00",
-   "256294b4302cd60c63b0": "2026-12-24T19:37:43.775012+03:00",
-   "3cc34a31c2a77e009be6": "2026-12-24T19:37:43.775012+03:00",
-   "55bb0222a30450b44920": "2026-12-24T19:37:43.775012+03:00",
-   "ccab13fe472a4c4fa339": "2026-12-24T19:37:43.775012+03:00",
    "74e1cac1ed3e8f91ff79": "2026-12-24T19:41:43.179995+03:00",
    "e199e6a9acc57383cb7c": "2026-12-24T19:41:43.179995+03:00",
    "dbb6a42dfb86489ec9b8": "2026-12-24T19:41:43.179995+03:00",
@@ -147025,14 +147035,18 @@
    "51c67cc6fda9eff4168e": "2026-12-24T19:43:53.442089+03:00",
    "64269e82f74732d50ffb": "2026-12-24T19:43:53.442089+03:00",
    "00f8957e3e3208901fd1": "2026-12-24T19:43:53.442089+03:00",
-   "3db207f8e34da16b5216": "2026-12-24T19:37:53.858911+03:00",
    "ebb6258102bd212c9399": "2026-12-24T19:47:53.858911+03:00",
-   "286fdc0b82ae89382b1a": "2026-12-24T19:37:53.858911+03:00",
    "b43c8b90d30767f0d57e": "2026-12-24T19:47:53.858911+03:00",
    "4af8dd93dd65f06fc40b": "2026-12-24T19:47:53.858911+03:00",
    "1976e8c5676f4bae04ca": "2026-12-24T19:47:53.858911+03:00",
    "d296f52cc161935454a3": "2026-12-24T19:50:31.859159+03:00",
-   "defee0c6aaf12fd53de0": "2026-12-24T19:50:31.859159+03:00"
+   "defee0c6aaf12fd53de0": "2026-12-24T19:50:31.859159+03:00",
+   "374852951cd64cd31362": "2026-12-24T19:58:31.487124+03:00",
+   "55bb0222a30450b44920": "2026-12-24T19:58:31.487124+03:00",
+   "286fdc0b82ae89382b1a": "2026-12-24T19:58:31.487124+03:00",
+   "8c7f3b1db8920c9859ce": "2026-12-24T19:58:31.487124+03:00",
+   "6f10adc817307bdf0228": "2026-12-24T19:58:31.487124+03:00",
+   "f0f491356a81de930127": "2026-12-24T19:58:31.487124+03:00"
   },
   "image_hashes": [
    "ef2b1734241a39f8",
