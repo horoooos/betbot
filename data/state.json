@@ -509,7 +509,7 @@
   "https://www.sport-express.ru/football/rfpl/news/predsedatel-soveta-direktorov-dinamo-ivlev-o-rasshirenii-rpl-nelzya-prosto-vzyat-i-vklyuchit-tumbler-2489505/",
   "asap-o-vystuplenii-bcgame-na-meidzhore-strategii-byli-idealnymi-my-prosto-ikh"
  ],
- "news_i": 3,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1695,7 +1695,7 @@
  "streak_day": {
   "2026-12-20": 2
  },
- "news_next": "2026-12-24T14:32:30.141801+03:00",
+ "news_next": "2026-12-24T14:38:22.227294+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -4110,7 +4110,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-24T14:30:30.141801+03:00",
+  "last_poll": "2026-12-24T14:36:22.227294+03:00",
   "cursor": "954",
   "posts": [
    {
@@ -146161,34 +146161,39 @@
   "usage_day": "2026-12-24",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 76,
+    "requests": 77,
     "tokens": 70578,
-    "rate_limited": 24
+    "rate_limited": 25
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 71,
+    "requests": 72,
     "tokens": 81127,
-    "rate_limited": 19
+    "rate_limited": 20
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 53,
+    "requests": 58,
     "tokens": 0,
-    "rate_limited": 53
+    "rate_limited": 58
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 85,
+    "requests": 93,
     "tokens": 6569,
     "rate_limited": 0
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 83,
-    "tokens": 149658,
+    "requests": 91,
+    "tokens": 163149,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
     "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
     "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 404
    },
@@ -146196,7 +146201,7 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1963
+    "tokens": 2475
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -146211,78 +146216,11 @@
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1071
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 404
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1927
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 404
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2066
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 404
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2115
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 404
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1191
+    "status": "unavailable",
+    "error": "ValueError"
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/glushakov-o-10-let-spartaka-bez-chempionstva-v-rpl-istoriya-bolnaya-dlya-vseh-bolelschikov-2489198/",
-    "at": "2026-12-23T10:19:09.914696+00:00",
-    "status": "published",
-    "title": "Глушаков — о 10 лет «Спартака» без чемпионства в РПЛ: «История, больная для всех болельщиков»",
-    "message_id": 13477
-   },
-   {
-    "id": "startovali-predzakazy-dlc-echoes-of-spencer-dlya-resident-evil-requiem",
-    "at": "2026-12-23T10:48:30.897142+00:00",
-    "status": "no_valid_draft",
-    "title": "Стартовали предзаказы DLC Echoes of Spencer для Resident Evil Requiem"
-   },
    {
     "id": "https://www.sport-express.ru/hockey/nhl/news/san-hose-oderzhal-pyat-pobed-podryad-v-nhl-vpervye-s-2019-goda-2489184/",
     "at": "2026-12-23T10:48:40.871722+00:00",
@@ -146821,11 +146759,23 @@
     "title": "Гендиректор махачкалинского «Динамо» Газизов: «К Джаваду есть интерес, в том числе и из России»",
     "review_reason": "В абзаце 0 нет подтверждений чисел 2024. В абзаце 1 нет подтверждений чисел 2024. В абзаце 2 нет подтверждений чисел 2024. В абзаце 3 нет подтверждений чисел 2024.",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/guberniev-berdyev-opytnyy-trener-dolzhen-vytaschit-lokomotiv-iz-yamy-2489503/",
+    "at": "2026-12-24T11:40:51.985286+00:00",
+    "status": "editor_rejected",
+    "title": "Губерниев: «Бердыев — опытный тренер, должен вытащить «Локомотив» из ямы»",
+    "review_reason": "Неверно выбраны подтверждающие фрагменты для абзацев с числами 2028 и 29.",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/tennis/atp/news/niderlandskomu-tennisistu-den-audenu-predstoit-operaciya-na-otkrytom-serdce-2489526/",
+    "at": "2026-12-24T11:45:00.320429+00:00",
+    "status": "copyeditor_unavailable",
+    "title": "Нидерландскому теннисисту ден Аудену предстоит операция на открытом сердце"
    }
   ],
   "deferred": {
-   "81fcee7e2aa382e51977": "2026-12-24T14:35:15.680429+03:00",
-   "71c8609616afe23fd8c6": "2026-12-24T14:35:15.680429+03:00",
    "b43c8b90d30767f0d57e": "2026-12-24T14:41:51.013071+03:00",
    "ccab13fe472a4c4fa339": "2026-12-24T14:41:51.013071+03:00",
    "318d0e355ab4a9a97069": "2026-12-24T14:41:51.013071+03:00",
@@ -146841,7 +146791,13 @@
    "571c433d8e8e5f34432b": "2026-12-24T14:50:30.141801+03:00",
    "2a62cf590843767e269e": "2026-12-24T14:50:30.141801+03:00",
    "e6d1836251dcbb852779": "2026-12-24T14:50:30.141801+03:00",
-   "fba1af684a6f2b7c0aa9": "2026-12-24T14:50:30.141801+03:00"
+   "fba1af684a6f2b7c0aa9": "2026-12-24T14:50:30.141801+03:00",
+   "e1a6e5d4606380026e4b": "2026-12-24T14:56:22.227294+03:00",
+   "3903b23cc6bc8e4be299": "2026-12-24T14:56:22.227294+03:00",
+   "ab876db1548d7dc2db8b": "2026-12-24T14:56:22.227294+03:00",
+   "c8cc6bf2a9647ea2d562": "2026-12-24T14:46:22.227294+03:00",
+   "760b7135ba5b1eac09ce": "2026-12-24T14:56:22.227294+03:00",
+   "ae565676f1964fbc62d9": "2026-12-24T14:56:22.227294+03:00"
   },
   "image_hashes": [
    "0f1f716d0f1f0f1f",
