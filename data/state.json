@@ -509,7 +509,7 @@
   "https://www.sport-express.ru/football/rfpl/news/predsedatel-soveta-direktorov-dinamo-ivlev-o-rasshirenii-rpl-nelzya-prosto-vzyat-i-vklyuchit-tumbler-2489505/",
   "asap-o-vystuplenii-bcgame-na-meidzhore-strategii-byli-idealnymi-my-prosto-ikh"
  ],
- "news_i": 5,
+ "news_i": 4,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1695,7 +1695,7 @@
  "streak_day": {
   "2026-12-20": 2
  },
- "news_next": "2026-12-24T14:23:51.013071+03:00",
+ "news_next": "2026-12-24T14:30:03.295666+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -4110,7 +4110,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-24T14:21:51.013071+03:00",
+  "last_poll": "2026-12-24T14:24:03.295666+03:00",
   "cursor": "954",
   "posts": [
    {
@@ -146161,53 +146161,42 @@
   "usage_day": "2026-12-24",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 74,
+    "requests": 75,
     "tokens": 70578,
-    "rate_limited": 22
+    "rate_limited": 23
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 69,
+    "requests": 70,
     "tokens": 81127,
-    "rate_limited": 17
+    "rate_limited": 18
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 45,
+    "requests": 49,
     "tokens": 0,
-    "rate_limited": 45
+    "rate_limited": 49
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 70,
+    "requests": 78,
     "tokens": 6569,
     "rate_limited": 0
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 68,
-    "tokens": 124491,
+    "requests": 76,
+    "tokens": 137542,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 404
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1826
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 429
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 994
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 429
+    "tokens": 1906
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -146223,23 +146212,21 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2300
+    "tokens": 954
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 404
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1983
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/talalaev-ob-udalenii-belikova-eto-i-moya-vina-dazhe-shtrafovat-ego-ne-budu-2489168/",
-    "at": "2026-12-23T09:10:52.158719+00:00",
-    "status": "published",
-    "title": "Талалаев — об удалении Беликова: «Это и моя вина. Даже штрафовать его не буду»",
-    "message_id": 13472
-   },
-   {
-    "id": "startovali-predzakazy-dlc-echoes-of-spencer-dlya-resident-evil-requiem",
-    "at": "2026-12-23T09:44:29.387521+00:00",
-    "status": "no_valid_draft",
-    "title": "Стартовали предзаказы DLC Echoes of Spencer для Resident Evil Requiem"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/talalaev-bolshe-vsego-namuchilis-s-dinamo-no-chempionom-mne-kazhetsya-stanet-zenit-2489169/",
     "at": "2026-12-23T09:46:48.835884+00:00",
@@ -146776,6 +146763,20 @@
     "at": "2026-12-24T11:23:46.251841+00:00",
     "status": "photo_unavailable",
     "title": "Гендиректор «Балтики» Измайлов объяснил назначение Яровинского спортивным директором"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/gendirektor-baltiki-izmaylov-novichki-u-nas-odnoznachno-budut-2489453/",
+    "at": "2026-12-24T11:27:51.971619+00:00",
+    "status": "quality_threshold",
+    "title": "Гендиректор «Балтики» Измайлов: «Новички у нас однозначно будут»",
+    "review_reason": "Исправь замечания: complete_sentences. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/gendirektor-baltiki-izmaylov-takogo-bolshogo-ottoka-veduschih-futbolistov-uzhe-ne-budet-2489451/",
+    "at": "2026-12-24T11:30:17.629569+00:00",
+    "status": "photo_unavailable",
+    "title": "Гендиректор «Балтики» Измайлов: «Такого большого оттока ведущих футболистов уже не будет»"
    }
   ],
   "deferred": {
@@ -146798,7 +146799,11 @@
    "318d0e355ab4a9a97069": "2026-12-24T14:41:51.013071+03:00",
    "44659e0a9592ddd31755": "2026-12-24T14:41:51.013071+03:00",
    "baa08fb751571b6e4765": "2026-12-24T14:41:51.013071+03:00",
-   "fd0931576e7e6ff07a7e": "2026-12-24T14:41:51.013071+03:00"
+   "fd0931576e7e6ff07a7e": "2026-12-24T14:41:51.013071+03:00",
+   "fcb89a2fc47abe5967de": "2026-12-24T14:44:03.295666+03:00",
+   "77905ab3783c0fc6efba": "2026-12-24T14:44:03.295666+03:00",
+   "0b887f57213fade1e623": "2026-12-24T14:44:03.295666+03:00",
+   "8c7cf35511c9c0a5afa8": "2026-12-24T14:44:03.295666+03:00"
   },
   "image_hashes": [
    "0f1f716d0f1f0f1f",
