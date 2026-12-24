@@ -1694,7 +1694,7 @@
  "streak_day": {
   "2026-12-20": 2
  },
- "news_next": "2026-12-24T10:20:48.388229+03:00",
+ "news_next": "2026-12-24T10:26:48.933055+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -4098,7 +4098,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-24T10:18:48.388229+03:00",
+  "last_poll": "2026-12-24T10:20:48.933055+03:00",
   "cursor": "947",
   "posts": [
    {
@@ -145954,28 +145954,28 @@
   "usage_day": "2026-12-24",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 26,
-    "tokens": 27836,
-    "rate_limited": 5
+    "requests": 32,
+    "tokens": 34399,
+    "rate_limited": 6
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 26,
-    "tokens": 39057,
-    "rate_limited": 1
+    "requests": 33,
+    "tokens": 49625,
+    "rate_limited": 2
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 3,
+    "requests": 4,
     "tokens": 0,
-    "rate_limited": 3
+    "rate_limited": 4
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 4,
+    "requests": 5,
     "tokens": 6569,
     "rate_limited": 0
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 2,
-    "tokens": 3338,
+    "requests": 3,
+    "tokens": 4415,
     "rate_limited": 0
    }
   },
@@ -145984,43 +145984,54 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1830
+    "tokens": 1948
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 933
+    "status": 429
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 2019
+    "tokens": 1099
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 2293
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 2037
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 404
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1077
    }
   ],
   "checks": [
-   {
-    "id": "ns-o-luchshei-komande-goda-v-dota-2-ponyatnoye-delo-chto-spirit-ona-int-vyigrala",
-    "at": "2026-12-22T13:31:34.158424+00:00",
-    "status": "published",
-    "title": "NS о лучшей команде года в Dota 2: «Понятное дело, что Spirit. Она \"Инт\" выиграла»",
-    "message_id": 13393
-   },
-   {
-    "id": "https://www.sport-express.ru/hockey/russia/news/vyacheslav-fetisov-vklyuchil-tretyaka-v-simvolicheskuyu-sbornuyu-k-80-letiyu-otechestvennogo-hokkeya-2488879/",
-    "at": "2026-12-22T14:02:09.942374+00:00",
-    "status": "published",
-    "title": "Фетисов включил Третьяка в символическую сборную к 80-летию отечественного хоккея",
-    "message_id": 13394
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/gosduma-otklonila-zakonoproekt-o-vozvraschenii-prodazhi-piva-na-futbolnye-stadiony-2488948/",
-    "at": "2026-12-22T14:35:46.796790+00:00",
-    "status": "published",
-    "title": "Госдума отклонила законопроект о возвращении продажи пива на футбольные стадионы",
-    "message_id": 13396
-   },
    {
     "id": "valve-pereputala-imya-i-familiyu-molodoy-na-chempionskom-kubke-pgl-major",
     "at": "2026-12-22T17:51:43.091463+00:00",
@@ -146558,6 +146569,26 @@
     "at": "2026-12-24T07:19:43.753908+00:00",
     "status": "photo_unavailable",
     "title": "Гендиректор «Балтики» Измайлов объяснил назначение Яровинского спортивным директором"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/gendirektor-baltiki-izmaylov-novichki-u-nas-odnoznachno-budut-2489453/",
+    "at": "2026-12-24T07:21:36.016513+00:00",
+    "status": "photo_unavailable",
+    "title": "Гендиректор «Балтики» Измайлов: «Новички у нас однозначно будут»"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/gendirektor-baltiki-izmaylov-takogo-bolshogo-ottoka-veduschih-futbolistov-uzhe-ne-budet-2489451/",
+    "at": "2026-12-24T07:21:55.663348+00:00",
+    "status": "photo_unavailable",
+    "title": "Гендиректор «Балтики» Измайлов: «Такого большого оттока ведущих футболистов уже не будет»"
+   },
+   {
+    "id": "https://www.sport-express.ru/basketball/nba/news/mayami-chikago-nyu-york-yuta-schet-i-rezultaty-matchey-nba-24-dekabrya-2026-2489443/",
+    "at": "2026-12-24T07:22:56.314896+00:00",
+    "status": "editor_rejected",
+    "title": "«Чикаго» разгромил «Майами», «Нью-Йорк» проиграл «Юте»",
+    "review_reason": "В абзаце 2 содержится цитата «По словам тренера «Буллз», команда продемонстрировала высокий уровень игры и использовала каждую возможность в атаке, что позволило им одержать столь убедительную победу», но в предоставленных источниках нет ни одного фрагмента, подтверждающего наличие такой реплики тренера. Отсутствие подтверждающего evidence делает новость неполной.",
+    "scores": null
    }
   ],
   "deferred": {
@@ -146572,7 +146603,12 @@
    "831549f062dd5172bfb5": "2026-12-24T10:38:48.388229+03:00",
    "71c8609616afe23fd8c6": "2026-12-24T10:38:48.388229+03:00",
    "318d0e355ab4a9a97069": "2026-12-24T10:38:48.388229+03:00",
-   "2eff27f3154a9843e0f0": "2026-12-24T10:38:48.388229+03:00"
+   "2eff27f3154a9843e0f0": "2026-12-24T10:38:48.388229+03:00",
+   "77905ab3783c0fc6efba": "2026-12-24T10:40:48.933055+03:00",
+   "0b887f57213fade1e623": "2026-12-24T10:40:48.933055+03:00",
+   "8c7cf35511c9c0a5afa8": "2026-12-24T10:40:48.933055+03:00",
+   "86e318a41898669b78f2": "2026-12-24T10:40:48.933055+03:00",
+   "56c202aefbde76d93a8e": "2026-12-24T10:40:48.933055+03:00"
   },
   "image_hashes": [
    "874d97230b8f470f",
