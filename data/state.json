@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/tennis/atp/news/olhovskiy-o-vystuplenii-rossiyskih-tennisistov-v-2026-m-vse-ravno-ot-nih-zhdesh-popadaniya-v-pervuyu-desyatku-2489504/",
   "https://www.sport-express.ru/football/rfpl/news/toshich-kak-pochti-russkiy-chelovek-vystupayu-za-to-chtoby-rossiyskie-kluby-uchastvovali-v-evrokubkah-2489549/"
  ],
- "news_i": 0,
+ "news_i": 2,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1694,7 +1694,7 @@
  "streak_day": {
   "2026-12-20": 2
  },
- "news_next": "2026-12-24T16:51:29.452803+03:00",
+ "news_next": "2026-12-24T16:53:29.643292+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -4117,7 +4117,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-24T16:49:29.452803+03:00",
+  "last_poll": "2026-12-24T16:51:29.643292+03:00",
   "cursor": "957",
   "posts": [
    {
@@ -146366,49 +146366,32 @@
   "usage_day": "2026-12-24",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 88,
-    "tokens": 79263,
-    "rate_limited": 30
+    "requests": 90,
+    "tokens": 80852,
+    "rate_limited": 31
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 84,
-    "tokens": 92636,
-    "rate_limited": 25
+    "requests": 87,
+    "tokens": 95173,
+    "rate_limited": 26
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 64,
+    "requests": 65,
     "tokens": 1523,
-    "rate_limited": 63
+    "rate_limited": 64
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 101,
+    "requests": 102,
     "tokens": 6569,
     "rate_limited": 0
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 99,
-    "tokens": 175763,
+    "requests": 100,
+    "tokens": 177672,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 429
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1629
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 959
-   },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
@@ -146428,23 +146411,10 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2043
+    "tokens": 1909
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/cybersport/videogames/news/predzakazy-dopolneniya-eho-spensera-i-yubileynogo-izdaniya-resident-evil-requiem-startovali-soobschili-v-capcom-2489241/",
-    "at": "2026-12-23T13:53:17.240017+00:00",
-    "status": "published",
-    "title": "Capcom открыли предзаказы дополнения «Эхо Спенсера» и юбилейного издания Resident Evil Requiem",
-    "message_id": 13487
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/cska-predlagaet-eks-treneru-valensii-korberanu-kontrakt-na-dva-s-polovinoy-goda-2489291/",
-    "at": "2026-12-23T14:26:23.685335+00:00",
-    "status": "no_valid_draft",
-    "title": "Sport24: ЦСКА предлагает экс-тренеру «Валенсии» Корберану контракт на два с половиной года"
-   },
    {
     "id": "v-dota-2-nashli-novyi-bag-s-leshrac-kotoryi-pozvolyayet-mgnovenno-ubivat",
     "at": "2026-12-23T14:27:09.770784+00:00",
@@ -146979,6 +146949,18 @@
     "status": "published",
     "title": "Тошич: «Как почти русский человек, выступаю за то, чтобы российские клубы участвовали в еврокубках»",
     "message_id": 13550
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/zaschita-promesa-obzhaluet-prigovor-futbolistu-v-verhovnom-sude-niderlandov-2489541/",
+    "at": "2026-12-24T13:52:15.956763+00:00",
+    "status": "photo_unavailable",
+    "title": "Защита Промеса обжалует приговор футболисту в Верховном суде Нидерландов"
+   },
+   {
+    "id": "capcom-udalila-denuvo-iz-resident-evil-requiem",
+    "at": "2026-12-24T13:53:41.801650+00:00",
+    "status": "no_valid_draft",
+    "title": "Capcom удалила Denuvo из Resident Evil Requiem"
    }
   ],
   "deferred": {
@@ -146987,7 +146969,13 @@
    "fd0931576e7e6ff07a7e": "2026-12-24T17:09:29.452803+03:00",
    "64bf868bb81aaa1e3be1": "2026-12-24T17:09:29.452803+03:00",
    "c8cc6bf2a9647ea2d562": "2026-12-24T17:09:29.452803+03:00",
-   "374852951cd64cd31362": "2026-12-24T17:09:29.452803+03:00"
+   "374852951cd64cd31362": "2026-12-24T17:09:29.452803+03:00",
+   "55bb0222a30450b44920": "2026-12-24T17:11:29.643292+03:00",
+   "ccab13fe472a4c4fa339": "2026-12-24T17:11:29.643292+03:00",
+   "d8f3954ef79b479d60d2": "2026-12-24T17:11:29.643292+03:00",
+   "256294b4302cd60c63b0": "2026-12-24T17:11:29.643292+03:00",
+   "3cc34a31c2a77e009be6": "2026-12-24T17:11:29.643292+03:00",
+   "3db207f8e34da16b5216": "2026-12-24T17:01:29.643292+03:00"
   },
   "image_hashes": [
    "0d97930c3f1200c0",
