@@ -1695,7 +1695,7 @@
  "streak_day": {
   "2026-12-20": 2
  },
- "news_next": "2026-12-24T12:06:26.031316+03:00",
+ "news_next": "2026-12-24T12:12:44.347220+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -4105,7 +4105,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-24T12:04:26.031316+03:00",
+  "last_poll": "2026-12-24T12:06:44.347220+03:00",
   "cursor": "951",
   "posts": [
    {
@@ -146000,53 +146000,42 @@
   "usage_day": "2026-12-24",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 50,
-    "tokens": 55239,
-    "rate_limited": 9
+    "requests": 54,
+    "tokens": 59118,
+    "rate_limited": 10
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 48,
+    "requests": 49,
     "tokens": 70317,
-    "rate_limited": 4
+    "rate_limited": 5
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 6,
+    "requests": 12,
     "tokens": 0,
-    "rate_limited": 6
+    "rate_limited": 12
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 7,
+    "requests": 16,
     "tokens": 6569,
     "rate_limited": 0
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 5,
-    "tokens": 8129,
+    "requests": 14,
+    "tokens": 26568,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 404
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1584
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 429
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 991
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 429
+    "tokens": 2403
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -146062,26 +146051,64 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1880
+    "tokens": 1471
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 404
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2735
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 404
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2426
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 404
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1216
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 404
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2408
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/granat-o-rezultatah-spartaka-kazhdyy-trener-tam-nachinaet-yarko-a-potom-chto-to-idet-ne-tak-2489040/",
-    "at": "2026-12-22T20:40:07.883696+00:00",
-    "status": "unsupported_name",
-    "title": "Гранат о результатах «Спартака»: «Каждый тренер там начинает ярко, а потом что-то идет не так»",
-    "review_reason": "",
-    "scores": null
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/bystrov-raskritikoval-sudeystvo-v-rpl-mazhich-i-ego-komanda-hudshie-v-uhodyaschem-godu-2488966/",
-    "at": "2026-12-22T20:49:25.284910+00:00",
-    "status": "editor_rejected",
-    "title": "Быстров раскритиковал судейство в РПЛ: «Мажич и его команда — худшие в уходящем году»",
-    "review_reason": "В тексте утверждается, что Милорад Мажич занимает пост руководителя департамента судейства и инспектирования РФС с января 2023 года (абзац 3). Доступный фрагмент S1.6 подтверждает, что он работает на этой должности с июня 2023 года, что противоречит заявленному факту. Следовательно, новость содержит неверную информацию и не может быть одобрена.",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/sobolev-operedil-holanna-v-reytinge-samyh-rezultativnyh-vysokoroslyh-futbolistov-evropy-2488958/",
     "at": "2026-12-22T20:53:49.488280+00:00",
@@ -146619,6 +146646,22 @@
     "status": "semantic_duplicate",
     "title": "Булыкин: «Нужно оставаться в зоне УЕФА, в Азии найдутся те, кто тоже откажется с нами играть»",
     "message_id": 13332
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/v-rostove-podveli-itogi-pervoy-chasti-sezona-my-dovolny-no-vperedi-nas-zhdet-tyazhelaya-rabota-2489483/",
+    "at": "2026-12-24T09:10:38.688597+00:00",
+    "status": "unsupported_name",
+    "title": "В «Ростове» подвели итоги первой части сезона: «Мы довольны, но впереди нас ждет тяжелая работа»",
+    "review_reason": "",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/gendirektor-baltiki-izmaylov-obyasnil-naznachenie-yarovinskogo-sportivnym-direktorom-2489456/",
+    "at": "2026-12-24T09:16:10.697919+00:00",
+    "status": "quality_threshold",
+    "title": "Гендиректор «Балтики» Измайлов объяснил назначение Яровинского спортивным директором",
+    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
    }
   ],
   "deferred": {
@@ -146632,7 +146675,13 @@
    "831549f062dd5172bfb5": "2026-12-24T12:24:26.031316+03:00",
    "760b7135ba5b1eac09ce": "2026-12-24T12:24:26.031316+03:00",
    "ae565676f1964fbc62d9": "2026-12-24T12:24:26.031316+03:00",
-   "81fcee7e2aa382e51977": "2026-12-24T12:24:26.031316+03:00"
+   "81fcee7e2aa382e51977": "2026-12-24T12:24:26.031316+03:00",
+   "a2a906e498d5c08b5018": "2026-12-24T12:26:44.347220+03:00",
+   "2eff27f3154a9843e0f0": "2026-12-24T12:26:44.347220+03:00",
+   "56c202aefbde76d93a8e": "2026-12-24T12:26:44.347220+03:00",
+   "f623a349b8272d6cdd27": "2026-12-24T12:26:44.347220+03:00",
+   "71c8609616afe23fd8c6": "2026-12-24T12:26:44.347220+03:00",
+   "318d0e355ab4a9a97069": "2026-12-24T12:26:44.347220+03:00"
   },
   "image_hashes": [
    "43c19b27953812e3",
