@@ -1694,7 +1694,7 @@
  "streak_day": {
   "2026-12-20": 2
  },
- "news_next": "2026-12-24T22:42:32.303238+03:00",
+ "news_next": "2026-12-24T22:50:32.345607+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -4131,7 +4131,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-24T22:40:32.303238+03:00",
+  "last_poll": "2026-12-24T22:44:32.345607+03:00",
   "cursor": "963",
   "posts": [
    {
@@ -146522,58 +146522,41 @@
   "usage_day": "2026-12-24",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 134,
+    "requests": 135,
     "tokens": 107309,
-    "rate_limited": 55
+    "rate_limited": 56
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 124,
+    "requests": 125,
     "tokens": 124661,
-    "rate_limited": 44
+    "rate_limited": 45
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 98,
+    "requests": 100,
     "tokens": 1523,
-    "rate_limited": 97
+    "rate_limited": 99
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 149,
+    "requests": 153,
     "tokens": 6569,
     "rate_limited": 0
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 147,
-    "tokens": 260832,
+    "requests": 151,
+    "tokens": 268908,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
     "status": 429
    },
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 404
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2075
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 404
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1253
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -146589,7 +146572,7 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2004
+    "tokens": 2237
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -146600,7 +146583,7 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2060
+    "tokens": 1363
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -146616,7 +146599,7 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1063
+    "tokens": 2158
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -146627,16 +146610,10 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1809
+    "tokens": 2318
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/gendirektor-baltiki-izmaylov-obyasnil-naznachenie-yarovinskogo-sportivnym-direktorom-2489456/",
-    "at": "2026-12-24T07:19:43.753908+00:00",
-    "status": "photo_unavailable",
-    "title": "Гендиректор «Балтики» Измайлов объяснил назначение Яровинского спортивным директором"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/gendirektor-baltiki-izmaylov-novichki-u-nas-odnoznachno-budut-2489453/",
     "at": "2026-12-24T07:21:36.016513+00:00",
@@ -147169,6 +147146,14 @@
     "title": "Романо: Бонуччи может возглавить «Лечче»",
     "review_reason": "Исправь замечания: complete_sentences. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/dzyuba-nazval-perehod-iz-spartaka-v-zenit-samym-mudrym-resheniem-v-karere-2489622/",
+    "at": "2026-12-24T19:47:35.613033+00:00",
+    "status": "quality_threshold",
+    "title": "Дзюба назвал переход из «Спартака» в «Зенит» самым мудрым решением в карьере",
+    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
    }
   ],
   "deferred": {
@@ -147195,7 +147180,13 @@
    "ebb6258102bd212c9399": "2026-12-24T23:00:32.303238+03:00",
    "17297c166f6fdc10ca69": "2026-12-24T23:00:32.303238+03:00",
    "0fcee75c1f848429c3e0": "2026-12-24T23:00:32.303238+03:00",
-   "f7a3632e6232ff11a3ce": "2026-12-24T23:00:32.303238+03:00"
+   "f7a3632e6232ff11a3ce": "2026-12-24T23:00:32.303238+03:00",
+   "b2fae01004d030ca7336": "2026-12-24T23:04:32.345607+03:00",
+   "c59b9c6cfd59e21b250b": "2026-12-24T23:04:32.345607+03:00",
+   "51c67cc6fda9eff4168e": "2026-12-24T23:04:32.345607+03:00",
+   "64269e82f74732d50ffb": "2026-12-24T23:04:32.345607+03:00",
+   "00f8957e3e3208901fd1": "2026-12-24T23:04:32.345607+03:00",
+   "286fdc0b82ae89382b1a": "2026-12-24T23:04:32.345607+03:00"
   },
   "image_hashes": [
    "81c1e331206260dc",
