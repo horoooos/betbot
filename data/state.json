@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/spain/news/rafinya-o-rekorde-messi-v-la-lige-zabit-50-golov-za-sezon-nechto-ekstraordinarnoe-2489637/",
   "https://www.sport-express.ru/football/rfpl/news/istochnik-dinamo-oboshlo-arsenal-barselonu-inter-i-milan-v-borbe-za-kostova-2489656/"
  ],
- "news_i": 3,
+ "news_i": 6,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1694,7 +1694,7 @@
  "streak_day": {
   "2026-12-20": 2
  },
- "news_next": "2026-12-25T00:39:59.937043+03:00",
+ "news_next": "2026-12-25T00:43:59.484945+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -4133,7 +4133,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-25T00:39:59.611878+03:00",
+  "last_poll": "2026-12-25T00:41:59.484945+03:00",
   "cursor": "965",
   "posts": [
    {
@@ -146509,13 +146509,13 @@
   "usage_day": "2026-12-25",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 1,
-    "tokens": 0,
-    "rate_limited": 1
+    "requests": 5,
+    "tokens": 4517,
+    "rate_limited": 2
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 1,
-    "tokens": 0,
+    "requests": 4,
+    "tokens": 4991,
     "rate_limited": 1
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -146538,64 +146538,46 @@
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1668
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1054
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1885
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1795
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
     "status": 429
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 404
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2064
+    "tokens": 1115
    },
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 404
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1190
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 404
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1963
+    "tokens": 1991
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/gendirektor-baltiki-izmaylov-rasskazal-o-peregovorah-s-talalaevym-po-novomu-kontraktu-2489450/",
-    "at": "2026-12-24T09:04:09.038323+00:00",
-    "status": "photo_unavailable",
-    "title": "Гендиректор «Балтики» Измайлов рассказал о переговорах с Талалаевым по новому контракту"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/bulykin-nuzhno-ostavatsya-v-zone-uefa-v-azii-naydutsya-te-kto-tozhe-otkazhetsya-s-nami-igrat-2489496/",
     "at": "2026-12-24T09:06:27.329158+00:00",
@@ -147139,6 +147121,14 @@
     "status": "published",
     "title": "Источник: «Динамо» обошло «Арсенал», «Барселону», «Интер» и «Милан» в борьбе за Костова",
     "message_id": 13565
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/pogrebnyak-ne-schitaet-spartak-pretendentom-na-chempionstvo-glavnye-konkurenty-zenita-dinamo-i-krasnodar-2489624/",
+    "at": "2026-12-24T21:42:36.244495+00:00",
+    "status": "editor_rejected",
+    "title": "Погребняк не считает «Спартак» претендентом на чемпионство: «Главные конкуренты «Зенита» — «Динамо» и «Краснодар»",
+    "review_reason": "Некоторые утверждения в тексте не подтверждены предоставленными фрагментами: нет доказательства, что Погребняк «не считает Спартак претендентом», нет подтверждения его комментария о заявлении Ивана Дивеева и о том, что Дивеев говорил о «Спартаке». Также отсутствуют подтверждения фраз о «строгом, но объяснимом» заявлении и о том, что Погребняк назвал «Динамо» главным конкурентом. Без этих доказател",
+    "scores": null
    }
   ],
   "deferred": {
@@ -147147,7 +147137,13 @@
    "6a2fd57435ac5ee26b42": "2026-12-25T00:57:59.937043+03:00",
    "6470af520b08717c6819": "2026-12-25T00:57:59.937043+03:00",
    "5bd68c8dd92ffb8e6917": "2026-12-25T00:57:59.937043+03:00",
-   "28a2974328a45e367415": "2026-12-25T00:57:59.937043+03:00"
+   "28a2974328a45e367415": "2026-12-25T00:57:59.937043+03:00",
+   "313ffc936c239cb17015": "2026-12-25T01:01:59.484945+03:00",
+   "ba171e845682f392fcd0": "2026-12-25T01:01:59.484945+03:00",
+   "91d86ad3a5d0bbf44a9c": "2026-12-25T01:01:59.484945+03:00",
+   "951c0aabdb6cb86de8a8": "2026-12-25T01:01:59.484945+03:00",
+   "d777ca24d45d257aff32": "2026-12-25T01:01:59.484945+03:00",
+   "f2d1444f4d727ea917c3": "2026-12-25T01:01:59.484945+03:00"
   },
   "image_hashes": [
    "87c7c7cdc76116bb",
