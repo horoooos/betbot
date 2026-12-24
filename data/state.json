@@ -1694,7 +1694,7 @@
  "streak_day": {
   "2026-12-20": 2
  },
- "news_next": "2026-12-24T23:10:55.149750+03:00",
+ "news_next": "2026-12-24T23:17:50.677361+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -4131,7 +4131,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-24T23:08:55.149750+03:00",
+  "last_poll": "2026-12-24T23:11:50.677361+03:00",
   "cursor": "964",
   "posts": [
    {
@@ -146522,53 +146522,48 @@
   "usage_day": "2026-12-24",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 140,
+    "requests": 141,
     "tokens": 110550,
-    "rate_limited": 59
+    "rate_limited": 60
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 130,
+    "requests": 131,
     "tokens": 126553,
-    "rate_limited": 48
+    "rate_limited": 49
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 105,
+    "requests": 110,
     "tokens": 1523,
-    "rate_limited": 104
+    "rate_limited": 109
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 164,
+    "requests": 174,
     "tokens": 6569,
     "rate_limited": 0
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 162,
-    "tokens": 291203,
+    "requests": 172,
+    "tokens": 309780,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1658
+    "tokens": 2031
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 429
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 404
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 908
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 429
+    "tokens": 1265
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -146584,7 +146579,7 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2069
+    "tokens": 1837
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -146595,7 +146590,7 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2272
+    "tokens": 1933
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -146606,7 +146601,7 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1164
+    "tokens": 2045
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -146622,23 +146617,21 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2337
+    "tokens": 1066
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 404
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1634
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/transfers/news/istochnik-everton-ne-nameren-otpuskat-zaschitnika-kina-v-kristal-pelas-2489437/",
-    "at": "2026-12-24T07:28:01.748648+00:00",
-    "status": "published",
-    "title": "Источник: «Эвертон» не намерен отпускать защитника Кина в «Кристал Пэлас»",
-    "message_id": 13536
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/gendirektor-baltiki-izmaylov-rasskazal-o-peregovorah-s-talalaevym-po-novomu-kontraktu-2489450/",
-    "at": "2026-12-24T07:55:53.611300+00:00",
-    "status": "photo_unavailable",
-    "title": "Гендиректор «Балтики» Измайлов рассказал о переговорах с Талалаевым по новому контракту"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/sabah-glavnyy-trener-galatasaraya-odobril-perehod-augusto-iz-zenita-2489489/",
     "at": "2026-12-24T08:00:02.940572+00:00",
@@ -147170,11 +147163,25 @@
     "title": "Дзюба назвал переход из «Спартака» в «Зенит» самым мудрым решением в карьере",
     "review_reason": "",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/dobrovinskiy-o-liderstve-dinamo-udivitelnyy-rezultat-shvarc-vse-perevernul-2489635/",
+    "at": "2026-12-24T20:15:04.764793+00:00",
+    "status": "body_too_thin",
+    "title": "Добровинский о лидерстве «Динамо»: «Удивительный результат, Шварц все перевернул»",
+    "review_reason": "Материал слишком сухой: нужны минимум 3 разных содержательных абзаца и 550 знаков. Используй детали и контекст исходников без выдумок и повторов.",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/v-torino-oprovergli-sluhi-o-vozmozhnom-perehode-vlashicha-v-zenit-2489642/",
+    "at": "2026-12-24T20:18:36.004547+00:00",
+    "status": "editor_rejected",
+    "title": "В «Торино» опровергли слухи о возможном переходе Влашича в «Зенит»",
+    "review_reason": "В абзаце 1 числа 2022 не подтверждены. В абзаце 2 числа 2018 и 2021 не подтверждены.",
+    "scores": null
    }
   ],
   "deferred": {
-   "4ff3befd02378c5ba848": "2026-12-24T23:11:50.245371+03:00",
-   "c0686bcd46a07e5d5e8f": "2026-12-24T23:11:50.245371+03:00",
    "313ffc936c239cb17015": "2026-12-24T23:18:38.302186+03:00",
    "ba171e845682f392fcd0": "2026-12-24T23:18:38.302186+03:00",
    "91d86ad3a5d0bbf44a9c": "2026-12-24T23:18:38.302186+03:00",
@@ -147198,7 +147205,13 @@
    "c59b9c6cfd59e21b250b": "2026-12-24T23:28:55.149750+03:00",
    "51c67cc6fda9eff4168e": "2026-12-24T23:28:55.149750+03:00",
    "64269e82f74732d50ffb": "2026-12-24T23:28:55.149750+03:00",
-   "a41ec9b3684da161ae65": "2026-12-24T23:28:55.149750+03:00"
+   "a41ec9b3684da161ae65": "2026-12-24T23:28:55.149750+03:00",
+   "4ff3befd02378c5ba848": "2026-12-24T23:31:50.677361+03:00",
+   "6f6dc719238fcdbab813": "2026-12-24T23:31:50.677361+03:00",
+   "c0686bcd46a07e5d5e8f": "2026-12-24T23:31:50.677361+03:00",
+   "e199e6a9acc57383cb7c": "2026-12-24T23:31:50.677361+03:00",
+   "dbb6a42dfb86489ec9b8": "2026-12-24T23:31:50.677361+03:00",
+   "1809087b47be01dccfc1": "2026-12-24T23:31:50.677361+03:00"
   },
   "image_hashes": [
    "81c1e331206260dc",
