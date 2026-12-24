@@ -2078,8 +2078,8 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 13506,
- "vk_story_err": null,
+ "vk_story_last": 13507,
+ "vk_story_err": "VK stories: сохранение не вернуло историю",
  "push_weekly": "2026-51",
  "vk_story_at": 1798078237.7110748,
  "vk_story_url": "https://vk.com/story-228963529_456239505",
@@ -4092,7 +4092,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-24T05:23:59.466608+03:00",
+  "last_poll": "2026-12-24T05:25:59.621568+03:00",
   "cursor": "946",
   "posts": [
    {
@@ -80402,7 +80402,7 @@
     "profit_pct": -0.5
    },
    "basketball|NBA|401910172": {
-    "status": "open",
+    "status": "settled",
     "id": "401910172",
     "sport": "basketball",
     "div": "NBA",
@@ -80766,7 +80766,10 @@
        "price_kind": "author_recorded"
       }
      ]
-    }
+    },
+    "settled_at": "2026-12-24T02:25:59.621568+00:00",
+    "hit": true,
+    "profit_pct": 0.375
    },
    "basketball|NBA|401910173": {
     "status": "open",
@@ -146389,5 +146392,10 @@
    "1e3a19d969595b2f"
   ]
  },
- "runtime_recovery": "disk-recovery-20261212"
+ "runtime_recovery": "disk-recovery-20261212",
+ "vk_story_pending": {
+  "pid": 13508,
+  "started_at": 1798079187.0631952
+ },
+ "vk_story_retry_at": 1798082787.0631952
 }
