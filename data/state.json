@@ -506,9 +506,10 @@
   "https://www.sport-express.ru/football/rfpl/news/giner-otvetil-na-vopros-o-vozmozhnom-naznachenii-korberana-glavnym-trenerom-cska-2489820/",
   "https://www.sport-express.ru/football/rfpl/news/kamancev-ocenil-vliyanie-vozmozhnogo-perehoda-rfs-v-aziatskuyu-konfederaciyu-futbola-na-sudeystvo-2489836/",
   "https://www.sport-express.ru/football/rfpl/news/fifa-nalozhila-na-ahmat-novyy-zapret-na-transfery-2489838/",
-  "nix-rasskazal-po-kakoi-prichine-yatoro-vazhneye-dlya-team-spirit-chem-collapse"
+  "nix-rasskazal-po-kakoi-prichine-yatoro-vazhneye-dlya-team-spirit-chem-collapse",
+  "https://www.sport-express.ru/football/rfpl/news/aydamirov-o-vozmozhnom-perehode-rossiyskogo-futbola-v-aziyu-hochetsya-ostatsya-tam-gde-my-seychas-2489849/"
  ],
- "news_i": 2,
+ "news_i": 5,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1688,7 +1689,7 @@
  "streak_day": {
   "2026-12-20": 2
  },
- "news_next": "2026-12-25T18:09:12.861777+03:00",
+ "news_next": "2026-12-25T18:15:11.456535+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -4168,7 +4169,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-25T18:07:12.861777+03:00",
+  "last_poll": "2026-12-25T18:13:11.456535+03:00",
   "cursor": "984",
   "posts": [
    {
@@ -146969,32 +146970,55 @@
   "usage_day": "2026-12-25",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 94,
-    "tokens": 88438,
-    "rate_limited": 34
+    "requests": 100,
+    "tokens": 93383,
+    "rate_limited": 36
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 86,
+    "requests": 87,
     "tokens": 108495,
-    "rate_limited": 21
+    "rate_limited": 22
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 51,
+    "requests": 52,
     "tokens": 906,
-    "rate_limited": 50
+    "rate_limited": 51
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 79,
+    "requests": 81,
     "tokens": 0,
     "rate_limited": 0
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 79,
-    "tokens": 149663,
+    "requests": 81,
+    "tokens": 153598,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1533
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 828
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1718
+   },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
@@ -147014,16 +147038,32 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1762
+    "tokens": 2183
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 866
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 404
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1752
    }
   ],
   "checks": [
-   {
-    "id": "capcom-udalila-denuvo-iz-resident-evil-requiem",
-    "at": "2026-12-24T14:43:18.478489+00:00",
-    "status": "no_valid_draft",
-    "title": "Capcom удалила Denuvo из Resident Evil Requiem"
-   },
    {
     "id": "fl4mus-dumal-chto-sezzhu-na-meidzhor-i-kuplyu-sebe-kvartiru-no-ya-ne-smog-dazhe",
     "at": "2026-12-24T14:50:39.079699+00:00",
@@ -147571,6 +147611,13 @@
     "at": "2026-12-25T15:12:54.702670+00:00",
     "status": "no_valid_draft",
     "title": "Zont1x покинул состав Team Spirit"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/aydamirov-o-vozmozhnom-perehode-rossiyskogo-futbola-v-aziyu-hochetsya-ostatsya-tam-gde-my-seychas-2489849/",
+    "at": "2026-12-25T15:16:05.959806+00:00",
+    "status": "semantic_duplicate",
+    "title": "Айдамиров о возможном переходе российского футбола в Азию: «Хочется остаться там, где мы сейчас»",
+    "message_id": 13560
    }
   ],
   "deferred": {
@@ -147579,7 +147626,12 @@
    "1773b55588df311dd295": "2026-12-25T18:27:12.861777+03:00",
    "9e91392ac589b537c08f": "2026-12-25T18:27:12.861777+03:00",
    "f3259a5cc360ad83649a": "2026-12-25T18:27:12.861777+03:00",
-   "119034ae8ad4b0d4fe02": "2026-12-25T18:17:12.861777+03:00"
+   "119034ae8ad4b0d4fe02": "2026-12-25T18:17:12.861777+03:00",
+   "fb3f58716ccf67dd8fc3": "2026-12-25T18:33:11.456535+03:00",
+   "435a3f4f86312763f9bb": "2026-12-25T18:33:11.456535+03:00",
+   "410fb100d5c6444a3d4a": "2026-12-25T18:33:11.456535+03:00",
+   "d548afbb706d1dcdb313": "2026-12-25T18:33:11.456535+03:00",
+   "f60d8a68325932b31a9d": "2026-12-25T18:33:11.456535+03:00"
   },
   "image_hashes": [
    "6604f477c48c8ae1",
