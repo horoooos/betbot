@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/v-serbii-otreagirovali-na-vozmozhnyy-uhod-babicha-iz-spartaka-2489862/",
   "https://www.sport-express.ru/football/rfpl/news/v-serbii-schitayut-chto-perehod-kostova-iz-crveny-zvezdy-v-dinamo-stanet-shagom-vpered-dlya-igroka-2489855/"
  ],
- "news_i": 0,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1688,7 +1688,7 @@
  "streak_day": {
   "2026-12-20": 2
  },
- "news_next": "2026-12-25T21:02:42.105501+03:00",
+ "news_next": "2026-12-25T21:09:17.872356+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -4176,7 +4176,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-25T21:00:42.105501+03:00",
+  "last_poll": "2026-12-25T21:07:17.872356+03:00",
   "cursor": "989",
   "posts": [
    {
@@ -147298,28 +147298,28 @@
   "usage_day": "2026-12-25",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 123,
+    "requests": 124,
     "tokens": 105668,
-    "rate_limited": 50
+    "rate_limited": 51
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 108,
+    "requests": 109,
     "tokens": 124282,
-    "rate_limited": 32
+    "rate_limited": 33
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 88,
+    "requests": 90,
     "tokens": 4530,
-    "rate_limited": 84
+    "rate_limited": 86
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 135,
+    "requests": 138,
     "tokens": 0,
     "rate_limited": 0
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 135,
-    "tokens": 239451,
+    "requests": 138,
+    "tokens": 244718,
     "rate_limited": 0
    }
   },
@@ -147348,7 +147348,18 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2103
+    "tokens": 2116
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 404
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 960
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -147363,19 +147374,11 @@
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
-    "status": "unavailable",
-    "error": "ReadTimeout"
+    "status": 200,
+    "tokens": 2191
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/pogrebnyak-ne-schitaet-spartak-pretendentom-na-chempionstvo-glavnye-konkurenty-zenita-dinamo-i-krasnodar-2489624/",
-    "at": "2026-12-24T18:54:21.305803+00:00",
-    "status": "editor_rejected",
-    "title": "Погребняк не считает «Спартак» претендентом на чемпионство: «Главные конкуренты «Зенита» — «Динамо» и «Краснодар»",
-    "review_reason": "В тексте сделаны утверждения, которые не подтверждены предоставленными фрагментами. Например, в первом абзаце говорится, что Павел Погребняк заявил, что «Зенит» пока не является безусловным фаворитом чемпионата из‑за минимального отрыва от преследователей, однако в источниках нет прямой цитаты или формулировки, подтверждающей именно такой вывод. Аналогично, в других абзацах присутствуют сведения (",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-trabzonspor-edinstvennyy-klub-svyazavshiysya-s-cska-po-kislyaku-2489613/",
     "at": "2026-12-24T19:00:24.153614+00:00",
@@ -147935,6 +147938,12 @@
     "at": "2026-12-25T18:06:57.412562+00:00",
     "status": "copyeditor_unavailable",
     "title": "Nicoodoz подколол разработчиков CS2 за состояние игры"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/buloychik-poproschalsya-s-baltikoy-posle-naznacheniya-glavnym-trenerom-akrona-2489864/",
+    "at": "2026-12-25T18:10:42.970705+00:00",
+    "status": "photo_unavailable",
+    "title": "Булойчик попрощался с «Балтикой» после назначения главным тренером «Акрона»"
    }
   ],
   "deferred": {
@@ -147949,7 +147958,13 @@
    "c14d73472116b59a3b03": "2026-12-25T21:20:42.105501+03:00",
    "38a37b6337772b2d88a4": "2026-12-25T21:20:42.105501+03:00",
    "6597db4ff4ad5b6f4ec7": "2026-12-25T21:20:42.105501+03:00",
-   "73ddde8448aefc9f8deb": "2026-12-25T21:10:42.105501+03:00"
+   "73ddde8448aefc9f8deb": "2026-12-25T21:10:42.105501+03:00",
+   "0bd080e2a61536744e40": "2026-12-25T21:27:17.872356+03:00",
+   "507c279f535fcc43c6b8": "2026-12-25T21:27:17.872356+03:00",
+   "f60de43ec7dd12b2d22b": "2026-12-25T21:27:17.872356+03:00",
+   "4cc22a0ab733337a4739": "2026-12-25T21:27:17.872356+03:00",
+   "9b4da62c3da4179e1b4f": "2026-12-25T21:27:17.872356+03:00",
+   "c6efbeda4d6c8d89cb20": "2026-12-25T21:27:17.872356+03:00"
   },
   "image_hashes": [
    "64b0b32707cee0f8",
