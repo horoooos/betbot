@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/fifa-nalozhila-na-ahmat-novyy-zapret-na-transfery-2489838/",
   "nix-rasskazal-po-kakoi-prichine-yatoro-vazhneye-dlya-team-spirit-chem-collapse"
  ],
- "news_i": 0,
+ "news_i": 2,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1688,7 +1688,7 @@
  "streak_day": {
   "2026-12-20": 2
  },
- "news_next": "2026-12-25T18:04:42.483941+03:00",
+ "news_next": "2026-12-25T18:09:12.861777+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -4168,7 +4168,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-25T18:04:02.623129+03:00",
+  "last_poll": "2026-12-25T18:07:12.861777+03:00",
   "cursor": "984",
   "posts": [
    {
@@ -146969,28 +146969,28 @@
   "usage_day": "2026-12-25",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 90,
-    "tokens": 87666,
-    "rate_limited": 31
+    "requests": 94,
+    "tokens": 88438,
+    "rate_limited": 34
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 83,
-    "tokens": 105560,
-    "rate_limited": 20
+    "requests": 86,
+    "tokens": 108495,
+    "rate_limited": 21
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 48,
+    "requests": 51,
     "tokens": 906,
-    "rate_limited": 47
+    "rate_limited": 50
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 75,
+    "requests": 79,
     "tokens": 0,
     "rate_limited": 0
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 75,
-    "tokens": 140871,
+    "requests": 79,
+    "tokens": 149663,
     "rate_limited": 0
    }
   },
@@ -147001,44 +147001,23 @@
     "status": 429
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1749
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 988
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 404
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2088
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 2197
+    "tokens": 1762
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/zaschita-promesa-obzhaluet-prigovor-futbolistu-v-verhovnom-sude-niderlandov-2489541/",
-    "at": "2026-12-24T14:34:06.888444+00:00",
-    "status": "photo_unavailable",
-    "title": "Защита Промеса обжалует приговор футболисту в Верховном суде Нидерландов"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/guberniev-berdyev-opytnyy-trener-dolzhen-vytaschit-lokomotiv-iz-yamy-2489503/",
-    "at": "2026-12-24T14:37:11.725666+00:00",
-    "status": "semantic_duplicate",
-    "title": "Губерниев: «Бердыев — опытный тренер, должен вытащить «Локомотив» из ямы»",
-    "message_id": 13299
-   },
    {
     "id": "capcom-udalila-denuvo-iz-resident-evil-requiem",
     "at": "2026-12-24T14:43:18.478489+00:00",
@@ -147578,16 +147557,29 @@
     "status": "published",
     "title": "Nix рассказал, по какой причине Yatoro важнее для Team Spirit, чем Collapse",
     "message_id": 13600
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/v-serbii-schitayut-chto-perehod-kostova-iz-crveny-zvezdy-v-dinamo-stanet-shagom-vpered-dlya-igroka-2489855/",
+    "at": "2026-12-25T15:12:06.163596+00:00",
+    "status": "editor_rejected",
+    "title": "В Сербии считают, что переход Костова из «Црвены Звезды» в «Динамо» станет шагом вперед для игрока",
+    "review_reason": "Неверно выбраны подтверждения чисел для абзацев: [\"18\", \"26\", \"22\"]",
+    "scores": null
+   },
+   {
+    "id": "zont1x-pokinul-sostav-team-spirit",
+    "at": "2026-12-25T15:12:54.702670+00:00",
+    "status": "no_valid_draft",
+    "title": "Zont1x покинул состав Team Spirit"
    }
   ],
   "deferred": {
-   "f60d8a68325932b31a9d": "2026-12-25T17:53:43.288608+03:00",
-   "ff7de98238d95568c8cf": "2026-12-25T17:53:43.288608+03:00",
-   "7cfdb9fa339bd7338608": "2026-12-25T17:53:43.288608+03:00",
-   "2be08a17dbe8485e566d": "2026-12-25T17:53:43.288608+03:00",
-   "c14d73472116b59a3b03": "2026-12-25T17:53:43.288608+03:00",
-   "abb7f2edeabef1aff6ad": "2026-12-25T17:53:43.288608+03:00",
-   "f3259a5cc360ad83649a": "2026-12-25T17:57:42.483941+03:00"
+   "66d9254f73e03daab81b": "2026-12-25T18:27:12.861777+03:00",
+   "0bd080e2a61536744e40": "2026-12-25T18:27:12.861777+03:00",
+   "1773b55588df311dd295": "2026-12-25T18:27:12.861777+03:00",
+   "9e91392ac589b537c08f": "2026-12-25T18:27:12.861777+03:00",
+   "f3259a5cc360ad83649a": "2026-12-25T18:27:12.861777+03:00",
+   "119034ae8ad4b0d4fe02": "2026-12-25T18:17:12.861777+03:00"
   },
   "image_hashes": [
    "6604f477c48c8ae1",
