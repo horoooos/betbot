@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/bezuglov-otvetil-karpinu-na-slova-o-konflikte-vrachey-cska-i-sbornoy-rossii-2489732/",
   "https://www.sport-express.ru/football/rfpl/news/vrach-cska-bezuglov-rasskazal-kogda-akinfeev-vernetsya-na-pole-2489736/"
  ],
- "news_i": 1,
+ "news_i": 5,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1688,7 +1688,7 @@
  "streak_day": {
   "2026-12-20": 2
  },
- "news_next": "2026-12-25T11:20:55.041385+03:00",
+ "news_next": "2026-12-25T11:24:38.421880+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -4145,7 +4145,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-25T11:20:38.343374+03:00",
+  "last_poll": "2026-12-25T11:22:38.421880+03:00",
   "cursor": "973",
   "posts": [
    {
@@ -146687,47 +146687,37 @@
   "usage_day": "2026-12-25",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 55,
-    "tokens": 60611,
-    "rate_limited": 15
+    "requests": 57,
+    "tokens": 62198,
+    "rate_limited": 16
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 47,
-    "tokens": 69308,
-    "rate_limited": 6
+    "requests": 50,
+    "tokens": 72205,
+    "rate_limited": 7
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 11,
+    "requests": 12,
     "tokens": 0,
-    "rate_limited": 11
+    "rate_limited": 12
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 15,
+    "requests": 16,
     "tokens": 0,
     "rate_limited": 0
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 15,
-    "tokens": 30952,
+    "requests": 16,
+    "tokens": 33099,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 404
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1276
+    "tokens": 1587
    },
    {
     "provider": "GROQ_KEY",
@@ -146735,36 +146725,20 @@
     "status": 429
    },
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 404
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 3409
+    "tokens": 1012
    },
    {
     "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 3203
+    "tokens": 1885
    },
    {
     "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 2449
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "model": "openai/gpt-oss-120b",
     "status": 429
    },
    {
@@ -146781,27 +146755,10 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 989
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 404
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 3113
+    "tokens": 2147
    }
   ],
   "checks": [
-   {
-    "id": "capcom-udalila-denuvo-iz-resident-evil-requiem",
-    "at": "2026-12-24T11:02:28.477069+00:00",
-    "status": "no_valid_draft",
-    "title": "Capcom удалила Denuvo из Resident Evil Requiem"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/gendirektor-baltiki-izmaylov-rasskazal-o-peregovorah-s-talalaevym-po-novomu-kontraktu-2489450/",
     "at": "2026-12-24T11:06:00.127491+00:00",
@@ -147345,17 +147302,23 @@
     "status": "published",
     "title": "Безуглов о здоровье Акинфеева: «99,9 процента футболистов закончили бы карьеру еще десять лет назад»",
     "message_id": 13584
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/predsedatel-soveta-direktorov-dinamo-ivlev-zayavil-chto-komanda-vedet-sebya-po-chempionski-2489725/",
+    "at": "2026-12-25T08:24:36.325963+00:00",
+    "status": "quality_threshold",
+    "title": "Председатель совета директоров «Динамо» Ивлев заявил, что команда ведет себя по-чемпионски",
+    "review_reason": "Исправь замечания: complete_sentences. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
    }
   ],
   "deferred": {
-   "a89fea1841b3e927e942": "2026-12-25T11:08:54.878124+03:00",
-   "53cb3815bcb651e15d95": "2026-12-25T11:08:54.878124+03:00",
-   "3554c7fd184723259cf0": "2026-12-25T11:08:54.878124+03:00",
-   "b0843fae74ccb4bdc91f": "2026-12-25T10:58:54.878124+03:00",
-   "75633d94b2b6c42fc862": "2026-12-25T11:08:54.878124+03:00",
-   "77fa3f33d3123ccd9155": "2026-12-25T11:08:54.878124+03:00",
-   "4848267cbc961ab9a59b": "2026-12-25T11:12:55.041385+03:00",
-   "496361c4d7558837af6e": "2026-12-25T11:12:55.041385+03:00"
+   "75633d94b2b6c42fc862": "2026-12-25T11:42:38.421880+03:00",
+   "77fa3f33d3123ccd9155": "2026-12-25T11:42:38.421880+03:00",
+   "60985c1884d0a7794651": "2026-12-25T11:42:38.421880+03:00",
+   "9298e34b2ce1141518a9": "2026-12-25T11:42:38.421880+03:00",
+   "b0843fae74ccb4bdc91f": "2026-12-25T11:42:38.421880+03:00",
+   "a89fea1841b3e927e942": "2026-12-25T11:42:38.421880+03:00"
   },
   "image_hashes": [
    "c7664e1b1b078534",
