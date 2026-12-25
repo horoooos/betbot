@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/v-serbii-otreagirovali-na-vozmozhnyy-uhod-babicha-iz-spartaka-2489862/",
   "https://www.sport-express.ru/football/rfpl/news/v-serbii-schitayut-chto-perehod-kostova-iz-crveny-zvezdy-v-dinamo-stanet-shagom-vpered-dlya-igroka-2489855/"
  ],
- "news_i": 4,
+ "news_i": 0,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1547,7 +1547,7 @@
  "value_day": "2026-12-25",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-25",
- "site_stamp": "1982|13610|2026-12-25 20|6|02898f1f8cd1a3cf",
+ "site_stamp": "1982|13610|2026-12-25 21|6|02898f1f8cd1a3cf",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1558,7 +1558,7 @@
    "NBA|401909099"
   ]
  },
- "value_check": "2026-12-25-6",
+ "value_check": "2026-12-25-7",
  "express_risk": {
   "msg": 13492,
   "legs": [
@@ -1688,7 +1688,7 @@
  "streak_day": {
   "2026-12-20": 2
  },
- "news_next": "2026-12-25T21:00:02.366618+03:00",
+ "news_next": "2026-12-25T21:02:42.105501+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -4176,7 +4176,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-25T20:58:02.366618+03:00",
+  "last_poll": "2026-12-25T21:00:42.105501+03:00",
   "cursor": "989",
   "posts": [
    {
@@ -147298,28 +147298,28 @@
   "usage_day": "2026-12-25",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 122,
+    "requests": 123,
     "tokens": 105668,
-    "rate_limited": 49
+    "rate_limited": 50
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 107,
+    "requests": 108,
     "tokens": 124282,
-    "rate_limited": 31
+    "rate_limited": 32
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 86,
+    "requests": 88,
     "tokens": 4530,
-    "rate_limited": 82
+    "rate_limited": 84
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 133,
+    "requests": 135,
     "tokens": 0,
     "rate_limited": 0
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 133,
-    "tokens": 237348,
+    "requests": 135,
+    "tokens": 239451,
     "rate_limited": 0
    }
   },
@@ -147327,31 +147327,7 @@
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1409
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 777
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1394
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
     "status": 429
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1752
    },
    {
     "provider": "GROQ_KEY",
@@ -147372,7 +147348,12 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 822
+    "tokens": 2103
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -147382,18 +147363,11 @@
    {
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1620
+    "status": "unavailable",
+    "error": "ReadTimeout"
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rusteam/news/pogrebnyak-protiv-perehoda-rossiyskogo-futbola-v-aziyu-ne-vizhu-smysla-dazhe-obsuzhdat-eto-2489623/",
-    "at": "2026-12-24T18:16:09.054319+00:00",
-    "status": "published",
-    "title": "Погребняк против перехода российского футбола в Азию: «Не вижу смысла даже обсуждать это»",
-    "message_id": 13560
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/pogrebnyak-ne-schitaet-spartak-pretendentom-na-chempionstvo-glavnye-konkurenty-zenita-dinamo-i-krasnodar-2489624/",
     "at": "2026-12-24T18:54:21.305803+00:00",
@@ -147955,6 +147929,12 @@
     "title": "Zont1x покинул состав Team Spirit",
     "review_reason": "Некоторые утверждения не подтверждены предоставленными фрагментами: перечисление побед в турнирах IEM Katowice 2024, Perfect World Shanghai Major 2024, IEM Cologne 2025 и Esports World Cup 2026 (фрагмент S1.5) относится к будущим событиям и не может быть подтверждено текущими данными; слухи о переходе Даниела SYPH0 Агеева (фрагмент S1.7) не подтверждены официальным заявлением клуба; отсутствие под",
     "scores": null
+   },
+   {
+    "id": "nicoodoz-podkolol-razrabotchikov-cs2-za-sostoyaniye-igry",
+    "at": "2026-12-25T18:06:57.412562+00:00",
+    "status": "copyeditor_unavailable",
+    "title": "Nicoodoz подколол разработчиков CS2 за состояние игры"
    }
   ],
   "deferred": {
@@ -147963,7 +147943,13 @@
    "5727f800e539e442f6be": "2026-12-25T21:18:02.366618+03:00",
    "fb3f58716ccf67dd8fc3": "2026-12-25T21:18:02.366618+03:00",
    "435a3f4f86312763f9bb": "2026-12-25T21:18:02.366618+03:00",
-   "27896974541e996d8076": "2026-12-25T21:18:02.366618+03:00"
+   "27896974541e996d8076": "2026-12-25T21:18:02.366618+03:00",
+   "b79bc107e207593e5f21": "2026-12-25T21:20:42.105501+03:00",
+   "f60d8a68325932b31a9d": "2026-12-25T21:20:42.105501+03:00",
+   "c14d73472116b59a3b03": "2026-12-25T21:20:42.105501+03:00",
+   "38a37b6337772b2d88a4": "2026-12-25T21:20:42.105501+03:00",
+   "6597db4ff4ad5b6f4ec7": "2026-12-25T21:20:42.105501+03:00",
+   "73ddde8448aefc9f8deb": "2026-12-25T21:10:42.105501+03:00"
   },
   "image_hashes": [
    "64b0b32707cee0f8",
