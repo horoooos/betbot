@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/italy/news/v-intere-zayavili-o-namerenii-prodlit-kontrakt-s-chalhanoglu-2489839/",
   "https://www.sport-express.ru/football/rfpl/news/v-serbii-otreagirovali-na-vozmozhnyy-uhod-babicha-iz-spartaka-2489862/"
  ],
- "news_i": 1,
+ "news_i": 4,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1547,7 +1547,7 @@
  "value_day": "2026-12-25",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-25",
- "site_stamp": "1982|13607|2026-12-25 20|6|02898f1f8cd1a3cf",
+ "site_stamp": "1982|13608|2026-12-25 20|6|02898f1f8cd1a3cf",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1688,7 +1688,7 @@
  "streak_day": {
   "2026-12-20": 2
  },
- "news_next": "2026-12-25T20:11:27.959056+03:00",
+ "news_next": "2026-12-25T20:13:38.746422+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -1733,7 +1733,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 13607,
+ "dz_last": 13608,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -4174,7 +4174,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-25T20:09:38.801377+03:00",
+  "last_poll": "2026-12-25T20:11:38.746422+03:00",
   "cursor": "988",
   "posts": [
    {
@@ -4981,7 +4981,7 @@
   "started_at": "2026-11-22T22:59:10.779082+03:00",
   "sent": {},
   "matches": {
-   "401909097": "pre",
+   "401909097": "in",
    "401909098": "pre",
    "401909099": "pre",
    "401909100": "pre",
@@ -147240,28 +147240,28 @@
   "usage_day": "2026-12-25",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 111,
-    "tokens": 99867,
-    "rate_limited": 42
+    "requests": 113,
+    "tokens": 101346,
+    "rate_limited": 43
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 97,
-    "tokens": 114716,
-    "rate_limited": 27
+    "requests": 101,
+    "tokens": 119247,
+    "rate_limited": 28
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 73,
+    "requests": 74,
     "tokens": 4530,
-    "rate_limited": 69
+    "rate_limited": 70
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 109,
+    "requests": 111,
     "tokens": 0,
     "rate_limited": 0
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 109,
-    "tokens": 200246,
+    "requests": 111,
+    "tokens": 202795,
     "rate_limited": 0
    }
   },
@@ -147276,6 +147276,24 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1018
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1736
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1777
    },
    {
     "provider": "GROQ_KEY",
@@ -147296,7 +147314,7 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 966
+    "tokens": 938
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -147307,16 +147325,10 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1837
+    "tokens": 1611
    }
   ],
   "checks": [
-   {
-    "id": "capcom-udalila-denuvo-iz-resident-evil-requiem",
-    "at": "2026-12-24T16:42:05.707916+00:00",
-    "status": "no_valid_draft",
-    "title": "Capcom удалила Denuvo из Resident Evil Requiem"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/toshich-nazval-dinamo-i-zenit-glavnymi-pretendentami-na-pobedu-v-rpl-2489609/",
     "at": "2026-12-24T16:57:19.929589+00:00",
@@ -147876,26 +147888,23 @@
     "status": "published",
     "title": "В Сербии отреагировали на возможный уход Бабича из «Спартака»",
     "message_id": 13607
+   },
+   {
+    "id": "zont1x-pokinul-sostav-team-spirit",
+    "at": "2026-12-25T17:14:44.921188+00:00",
+    "status": "editor_rejected",
+    "title": "Zont1x покинул состав Team Spirit",
+    "review_reason": "Последний абзац содержит утверждение о том, что решение об уходе игрока «стало неожиданным на фоне недавних успехов команды», а также о необходимости ждать официальных заявлений о новых трансферных перестановках. В предоставленных источниках нет подтверждения этому утверждению (нет фрагмента, где говорится о неожиданности решения или о планах дальнейших трансферов). Поэтому новость не может быть о",
+    "scores": null
    }
   ],
   "deferred": {
-   "119034ae8ad4b0d4fe02": "2026-12-25T19:42:48.460037+03:00",
-   "fb3f58716ccf67dd8fc3": "2026-12-25T19:42:48.460037+03:00",
-   "435a3f4f86312763f9bb": "2026-12-25T19:42:48.460037+03:00",
-   "410fb100d5c6444a3d4a": "2026-12-25T19:42:48.460037+03:00",
-   "27896974541e996d8076": "2026-12-25T19:42:48.460037+03:00",
-   "0bd080e2a61536744e40": "2026-12-25T19:42:48.460037+03:00",
-   "f60d8a68325932b31a9d": "2026-12-25T19:44:48.600001+03:00",
-   "ff7de98238d95568c8cf": "2026-12-25T19:44:48.600001+03:00",
-   "c14d73472116b59a3b03": "2026-12-25T19:44:48.600001+03:00",
-   "6597db4ff4ad5b6f4ec7": "2026-12-25T19:44:48.600001+03:00",
-   "abb7f2edeabef1aff6ad": "2026-12-25T19:44:48.600001+03:00",
-   "73ddde8448aefc9f8deb": "2026-12-25T19:44:48.600001+03:00",
-   "9b4da62c3da4179e1b4f": "2026-12-25T19:47:50.409603+03:00",
-   "c6efbeda4d6c8d89cb20": "2026-12-25T19:47:50.409603+03:00",
-   "2c51296e641d82a7d69a": "2026-12-25T19:47:50.409603+03:00",
-   "b79bc107e207593e5f21": "2026-12-25T19:58:27.959056+03:00",
-   "38a37b6337772b2d88a4": "2026-12-25T19:58:27.959056+03:00"
+   "119034ae8ad4b0d4fe02": "2026-12-25T20:31:38.746422+03:00",
+   "488b6bf276aaf16f183b": "2026-12-25T20:31:38.746422+03:00",
+   "5727f800e539e442f6be": "2026-12-25T20:31:38.746422+03:00",
+   "fb3f58716ccf67dd8fc3": "2026-12-25T20:31:38.746422+03:00",
+   "435a3f4f86312763f9bb": "2026-12-25T20:31:38.746422+03:00",
+   "27896974541e996d8076": "2026-12-25T20:31:38.746422+03:00"
   },
   "image_hashes": [
    "6a6a6f6f6f776767",
