@@ -510,7 +510,7 @@
   "https://www.sport-express.ru/football/rfpl/news/zhurova-o-perehode-v-aziyu-navernoe-dlya-samih-futbolistov-vazhnee-ostatsya-v-evrope-2489743/",
   "https://www.sport-express.ru/football/rfpl/news/vrach-cska-bezuglov-priznalsya-chto-emu-bylo-strashno-zasypat-v-pervye-dni-posle-infarkta-2489730/"
  ],
- "news_i": 3,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1690,7 +1690,7 @@
  "streak_day": {
   "2026-12-20": 2
  },
- "news_next": "2026-12-25T12:24:33.597782+03:00",
+ "news_next": "2026-12-25T12:33:00.178077+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -4149,7 +4149,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-25T12:18:33.597782+03:00",
+  "last_poll": "2026-12-25T12:27:00.178077+03:00",
   "cursor": "975",
   "posts": [
    {
@@ -146798,28 +146798,28 @@
   "usage_day": "2026-12-25",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 66,
+    "requests": 67,
     "tokens": 67653,
-    "rate_limited": 21
+    "rate_limited": 22
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 58,
+    "requests": 59,
     "tokens": 76950,
-    "rate_limited": 12
+    "rate_limited": 13
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 28,
+    "requests": 34,
     "tokens": 0,
-    "rate_limited": 28
+    "rate_limited": 34
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 44,
+    "requests": 55,
     "tokens": 0,
     "rate_limited": 0
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 44,
-    "tokens": 82701,
+    "requests": 55,
+    "tokens": 103160,
     "rate_limited": 0
    }
   },
@@ -146838,7 +146838,7 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2123
+    "tokens": 1962
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -146849,7 +146849,7 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1181
+    "tokens": 1007
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -146865,22 +146865,37 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2245
+    "tokens": 1948
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 404
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2011
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 404
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2188
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/gendirektor-baltiki-izmaylov-takogo-bolshogo-ottoka-veduschih-futbolistov-uzhe-ne-budet-2489451/",
-    "at": "2026-12-24T11:30:17.629569+00:00",
-    "status": "photo_unavailable",
-    "title": "Гендиректор «Балтики» Измайлов: «Такого большого оттока ведущих футболистов уже не будет»"
-   },
-   {
-    "id": "capcom-udalila-denuvo-iz-resident-evil-requiem",
-    "at": "2026-12-24T11:31:40.145085+00:00",
-    "status": "no_valid_draft",
-    "title": "Capcom удалила Denuvo из Resident Evil Requiem"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/gendirektor-mahachkalinskogo-dinamo-gazizov-k-dzhavadu-est-interes-v-tom-chisle-i-iz-rossii-2489516/",
     "at": "2026-12-24T11:35:48.672172+00:00",
@@ -147420,11 +147435,23 @@
     "at": "2026-12-25T09:26:36.435775+00:00",
     "status": "photo_unavailable",
     "title": "Председатель совета директоров «Динамо» Ивлев рассказал, как тренер Шварц изменил атмосферу в команде"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/predsedatel-soveta-direktorov-moskovskogo-dinamo-ivlev-prizval-k-edinym-traktovkam-spornyh-epizodov-v-matchah-rpl-2489754/",
+    "at": "2026-12-25T09:31:20.418727+00:00",
+    "status": "photo_unavailable",
+    "title": "Председатель совета директоров московского «Динамо» Ивлев призвал к единым трактовкам спорных эпизодов в матчах РПЛ"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/leschenko-priznalsya-chto-ne-hotel-by-uhoda-tyukavina-iz-dinamo-2489734/",
+    "at": "2026-12-25T09:35:11.712319+00:00",
+    "status": "editor_rejected",
+    "title": "Лещенко: «Не хочется, чтобы Тюкавин покидал «Динамо», тут он нашел себя»",
+    "review_reason": "Неверно выбраны подтверждающие числа для абзацев: [\"24\"]",
+    "scores": null
    }
   ],
   "deferred": {
-   "d8dda3f5eed2ac7543cb": "2026-12-25T12:25:21.699678+03:00",
-   "b05772436dae6a381cc2": "2026-12-25T12:25:21.699678+03:00",
    "a89fea1841b3e927e942": "2026-12-25T12:35:55.497358+03:00",
    "4ad8b7348c619f874761": "2026-12-25T12:35:55.497358+03:00",
    "b0843fae74ccb4bdc91f": "2026-12-25T12:35:55.497358+03:00",
@@ -147436,7 +147463,10 @@
    "3554c7fd184723259cf0": "2026-12-25T12:38:33.597782+03:00",
    "71b20b43472a7cff6034": "2026-12-25T12:38:33.597782+03:00",
    "f47bd3dbc19d562f733a": "2026-12-25T12:38:33.597782+03:00",
-   "9298e34b2ce1141518a9": "2026-12-25T12:38:33.597782+03:00"
+   "9298e34b2ce1141518a9": "2026-12-25T12:38:33.597782+03:00",
+   "d8dda3f5eed2ac7543cb": "2026-12-25T12:47:00.178077+03:00",
+   "b05772436dae6a381cc2": "2026-12-25T12:47:00.178077+03:00",
+   "dbd7a5144f731e8b1186": "2026-12-25T12:47:00.178077+03:00"
   },
   "image_hashes": [
    "8e6e4ba793e363e3",
