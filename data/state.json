@@ -510,7 +510,7 @@
   "https://www.sport-express.ru/football/rfpl/news/cska-eduard-bezuglov-rasskazal-chto-byl-v-soznanii-vo-vremya-operacii-posle-infarkta-2489727/",
   "https://www.sport-express.ru/football/rfpl/news/vrach-cska-bezuglov-rasskazal-chto-ego-infarkt-byl-vyzvan-vysokim-urovnem-holesterina-2489728/"
  ],
- "news_i": 1,
+ "news_i": 5,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1690,7 +1690,7 @@
  "streak_day": {
   "2026-12-20": 2
  },
- "news_next": "2026-12-25T10:15:07.205653+03:00",
+ "news_next": "2026-12-25T10:17:36.231377+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -4143,7 +4143,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-25T10:13:36.440804+03:00",
+  "last_poll": "2026-12-25T10:15:36.231377+03:00",
   "cursor": "972",
   "posts": [
    {
@@ -146604,13 +146604,13 @@
   "usage_day": "2026-12-25",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 31,
-    "tokens": 30986,
+    "requests": 35,
+    "tokens": 35748,
     "rate_limited": 9
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 37,
-    "tokens": 56851,
+    "requests": 39,
+    "tokens": 60336,
     "rate_limited": 4
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -146633,54 +146633,41 @@
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
-    "status": 429
+    "status": 200,
+    "tokens": 1522
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 721
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1899
+    "tokens": 1728
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1702
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 817
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 890
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 2459
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 2101
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 985
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 2362
+    "tokens": 1757
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/v-rostove-podveli-itogi-pervoy-chasti-sezona-my-dovolny-no-vperedi-nas-zhdet-tyazhelaya-rabota-2489483/",
-    "at": "2026-12-24T10:37:53.113908+00:00",
-    "status": "repeated_paragraphs",
-    "title": "В «Ростове» подвели итоги первой части сезона: «Мы довольны, но впереди нас ждет тяжелая работа»",
-    "review_reason": "Материал слишком сухой: нужны минимум 3 разных содержательных абзаца и 550 знаков. Используй детали и контекст исходников без выдумок и повторов.",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/gendirektor-baltiki-izmaylov-obyasnil-naznachenie-yarovinskogo-sportivnym-direktorom-2489456/",
     "at": "2026-12-24T10:43:36.273591+00:00",
@@ -147222,25 +147209,28 @@
     "title": "Безуглов: «В первые несколько дней после инфаркта было страшно засыпать»",
     "review_reason": "В тексте есть утверждения, которые не подтверждены предоставленными фрагментами. Например, возраст врача (45 лет) не найден в evidence, а также некоторые детали о его работе и сроках госпитализации требуют отдельного подтверждения, которого нет.",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/predsedatel-soveta-direktorov-dinamo-ivlev-zayavil-chto-komanda-vedet-sebya-po-chempionski-2489725/",
+    "at": "2026-12-25T07:16:59.023346+00:00",
+    "status": "photo_unavailable",
+    "title": "Председатель совета директоров «Динамо» Ивлев заявил, что команда ведет себя по-чемпионски"
    }
   ],
   "deferred": {
-   "77fa3f33d3123ccd9155": "2026-12-25T10:12:57.201616+03:00",
-   "60985c1884d0a7794651": "2026-12-25T10:12:57.201616+03:00",
-   "9298e34b2ce1141518a9": "2026-12-25T10:12:57.201616+03:00",
-   "88c06484f583f1c88703": "2026-12-25T10:12:57.201616+03:00",
-   "b0843fae74ccb4bdc91f": "2026-12-25T10:12:57.201616+03:00",
-   "53cb3815bcb651e15d95": "2026-12-25T10:12:57.201616+03:00",
-   "4848267cbc961ab9a59b": "2026-12-25T10:14:57.449904+03:00",
-   "dbd7a5144f731e8b1186": "2026-12-25T10:14:57.449904+03:00",
-   "3554c7fd184723259cf0": "2026-12-25T10:14:57.449904+03:00",
    "fc3f9e8ac087740129c2": "2026-12-25T10:22:27.339895+03:00",
    "850449c893570a85103c": "2026-12-25T10:22:27.339895+03:00",
    "34d85491163993228bc3": "2026-12-25T10:22:27.339895+03:00",
    "f47af1c2c37365036a2a": "2026-12-25T10:22:27.339895+03:00",
    "fbb74dcf419a8e12fe65": "2026-12-25T10:22:27.339895+03:00",
    "ff89832587341c73f2f9": "2026-12-25T10:29:07.205653+03:00",
-   "8796ed3cee12c2d4c075": "2026-12-25T10:29:07.205653+03:00"
+   "8796ed3cee12c2d4c075": "2026-12-25T10:29:07.205653+03:00",
+   "77fa3f33d3123ccd9155": "2026-12-25T10:35:36.231377+03:00",
+   "60985c1884d0a7794651": "2026-12-25T10:35:36.231377+03:00",
+   "9298e34b2ce1141518a9": "2026-12-25T10:35:36.231377+03:00",
+   "88c06484f583f1c88703": "2026-12-25T10:35:36.231377+03:00",
+   "b0843fae74ccb4bdc91f": "2026-12-25T10:35:36.231377+03:00",
+   "a89fea1841b3e927e942": "2026-12-25T10:35:36.231377+03:00"
   },
   "image_hashes": [
    "c1c107163265644c",
