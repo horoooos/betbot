@@ -508,7 +508,7 @@
   "insaider-nazval-igroka-kotoryi-zamenit-zont1x-v-team-spirit",
   "https://www.sport-express.ru/football/rfpl/news/tuttomercatoweb-cska-zainteresovan-v-napadayuschem-venecii-adamse-2489906/"
  ],
- "news_i": 4,
+ "news_i": 2,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1688,7 +1688,7 @@
  "streak_day": {
   "2026-12-20": 2
  },
- "news_next": "2026-12-25T22:47:27.810076+03:00",
+ "news_next": "2026-12-25T22:53:27.850608+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -4181,7 +4181,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-25T22:45:27.810076+03:00",
+  "last_poll": "2026-12-25T22:47:27.850608+03:00",
   "cursor": "992",
   "posts": [
    {
@@ -147298,99 +147298,77 @@
   "usage_day": "2026-12-25",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 133,
+    "requests": 134,
     "tokens": 114307,
-    "rate_limited": 53
+    "rate_limited": 54
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 116,
-    "tokens": 133689,
-    "rate_limited": 34
+    "requests": 118,
+    "tokens": 135182,
+    "rate_limited": 35
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 95,
+    "requests": 101,
     "tokens": 4530,
-    "rate_limited": 91
+    "rate_limited": 97
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 147,
+    "requests": 157,
     "tokens": 0,
     "rate_limited": 0
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 147,
-    "tokens": 258484,
+    "requests": 157,
+    "tokens": 273737,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1458
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 851
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1447
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1571
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
     "status": 429
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 913
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 404
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1397
+    "tokens": 1785
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 404
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1014
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 404
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": "unavailable",
+    "error": "ReadTimeout"
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/dobrovinskiy-o-liderstve-dinamo-udivitelnyy-rezultat-shvarc-vse-perevernul-2489635/",
-    "at": "2026-12-24T19:54:24.266315+00:00",
-    "status": "unsupported_name",
-    "title": "Добровинский о лидерстве «Динамо»: «Удивительный результат, Шварц все перевернул»",
-    "review_reason": "",
-    "scores": null
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/pogrebnyak-ne-schitaet-spartak-pretendentom-na-chempionstvo-glavnye-konkurenty-zenita-dinamo-i-krasnodar-2489624/",
-    "at": "2026-12-24T20:02:34.882197+00:00",
-    "status": "editor_rejected",
-    "title": "Погребняк не считает «Спартак» претендентом на чемпионство: «Главные конкуренты «Зенита» — «Динамо» и «Краснодар»",
-    "review_reason": "В абзаце 1 числа 31 не подтверждены, в абзаце 3 числа 31 не подтверждены. В других абзацах подтверждаются числа.",
-    "scores": null
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/dzyuba-nazval-perehod-iz-spartaka-v-zenit-samym-mudrym-resheniem-v-karere-2489622/",
-    "at": "2026-12-24T20:11:19.949491+00:00",
-    "status": "unsupported_name",
-    "title": "Дзюба назвал переход из «Спартака» в «Зенит» самым мудрым решением в карьере",
-    "review_reason": "",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/dobrovinskiy-o-liderstve-dinamo-udivitelnyy-rezultat-shvarc-vse-perevernul-2489635/",
     "at": "2026-12-24T20:15:04.764793+00:00",
@@ -147932,6 +147910,30 @@
     "title": "Zont1x покинул состав Team Spirit",
     "review_reason": "Некоторые утверждения не подтверждены предоставленными фрагментами: в S1.5 перечислены турниры 2025 и 2026 годов, которые находятся в будущем и не могут быть подтверждены текущими данными; информация о возможном переходе Даниела SYPH0 Агеевого основана только на слухах (S1.7) и не подтверждена официальным заявлением. Поэтому новость содержит непроверенные факты.",
     "scores": null
+   },
+   {
+    "id": "nicoodoz-podkolol-razrabotchikov-cs2-za-sostoyaniye-igry",
+    "at": "2026-12-25T19:51:23.064099+00:00",
+    "status": "editor_rejected",
+    "title": "Nicoodoz подколол разработчиков CS2 за состояние игры",
+    "review_reason": "В тексте нет утверждения о том, что Nicoodoz подколол разработчиков CS2 за состояние игры. Текст описывает его сравнение фанатов игры с верящими в Санта-Клауса детьми, но не содержит конкретного заявления о том, что это было какое-либо подколошение.",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/buloychik-poproschalsya-s-baltikoy-posle-naznacheniya-glavnym-trenerom-akrona-2489864/",
+    "at": "2026-12-25T19:56:11.835079+00:00",
+    "status": "repeated_paragraphs",
+    "title": "Булойчик попрощался с «Балтикой» после назначения главным тренером «Акрона»",
+    "review_reason": "Материал слишком сухой: нужны минимум 3 разных содержательных абзаца и 550 знаков. Используй детали и контекст исходников без выдумок и повторов.",
+    "scores": null
+   },
+   {
+    "id": "arteezy-deadlock-oshchushchayet-sya-v-desyat-raz-boleye-peregruzhennoi-chem-dota",
+    "at": "2026-12-25T19:57:55.680823+00:00",
+    "status": "editor_rejected",
+    "title": "Arteezy: «Deadlock ощущается в десять раз более перегруженной, чем \"Дота\"»",
+    "review_reason": "",
+    "scores": null
    }
   ],
   "deferred": {
@@ -147946,7 +147948,13 @@
    "507c279f535fcc43c6b8": "2026-12-25T23:05:27.810076+03:00",
    "f60de43ec7dd12b2d22b": "2026-12-25T23:05:27.810076+03:00",
    "4cc22a0ab733337a4739": "2026-12-25T23:05:27.810076+03:00",
-   "9b4da62c3da4179e1b4f": "2026-12-25T23:05:27.810076+03:00"
+   "9b4da62c3da4179e1b4f": "2026-12-25T23:05:27.810076+03:00",
+   "b79bc107e207593e5f21": "2026-12-25T23:07:27.850608+03:00",
+   "38a37b6337772b2d88a4": "2026-12-25T23:07:27.850608+03:00",
+   "6597db4ff4ad5b6f4ec7": "2026-12-25T23:07:27.850608+03:00",
+   "73ddde8448aefc9f8deb": "2026-12-25T23:07:27.850608+03:00",
+   "c6efbeda4d6c8d89cb20": "2026-12-25T23:07:27.850608+03:00",
+   "4891d08c0dfd988e7829": "2026-12-25T23:07:27.850608+03:00"
   },
   "image_hashes": [
    "0b8b0fbc2e2e2e2d",
