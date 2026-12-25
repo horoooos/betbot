@@ -508,7 +508,7 @@
   "insaider-nazval-igroka-kotoryi-zamenit-zont1x-v-team-spirit",
   "https://www.sport-express.ru/football/rfpl/news/tuttomercatoweb-cska-zainteresovan-v-napadayuschem-venecii-adamse-2489906/"
  ],
- "news_i": 1,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1688,7 +1688,7 @@
  "streak_day": {
   "2026-12-20": 2
  },
- "news_next": "2026-12-25T22:42:27.749190+03:00",
+ "news_next": "2026-12-25T22:45:27.239017+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -4181,7 +4181,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-25T22:41:28.135941+03:00",
+  "last_poll": "2026-12-25T22:43:27.239017+03:00",
   "cursor": "992",
   "posts": [
    {
@@ -147298,13 +147298,13 @@
   "usage_day": "2026-12-25",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 129,
-    "tokens": 110427,
-    "rate_limited": 52
+    "requests": 133,
+    "tokens": 114307,
+    "rate_limited": 53
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 113,
-    "tokens": 129932,
+    "requests": 116,
+    "tokens": 133689,
     "rate_limited": 34
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -147328,11 +147328,34 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1539
+    "tokens": 1458
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 851
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1447
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1571
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
     "status": 200,
     "tokens": 913
    },
@@ -147340,24 +147363,10 @@
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1931
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1964
+    "tokens": 1397
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/dzyuba-nazval-perehod-iz-spartaka-v-zenit-samym-mudrym-resheniem-v-karere-2489622/",
-    "at": "2026-12-24T19:47:35.613033+00:00",
-    "status": "quality_threshold",
-    "title": "Дзюба назвал переход из «Спартака» в «Зенит» самым мудрым решением в карьере",
-    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/dobrovinskiy-o-liderstve-dinamo-udivitelnyy-rezultat-shvarc-vse-perevernul-2489635/",
     "at": "2026-12-24T19:54:24.266315+00:00",
@@ -147915,11 +147924,23 @@
     "status": "published",
     "title": "Tuttomercatoweb: ЦСКА заинтересован в нападающем «Венеции» Адамсе",
     "message_id": 13617
+   },
+   {
+    "id": "zont1x-pokinul-sostav-team-spirit",
+    "at": "2026-12-25T19:44:07.476142+00:00",
+    "status": "editor_rejected",
+    "title": "Zont1x покинул состав Team Spirit",
+    "review_reason": "Некоторые утверждения не подтверждены предоставленными фрагментами: в S1.5 перечислены турниры 2025 и 2026 годов, которые находятся в будущем и не могут быть подтверждены текущими данными; информация о возможном переходе Даниела SYPH0 Агеевого основана только на слухах (S1.7) и не подтверждена официальным заявлением. Поэтому новость содержит непроверенные факты.",
+    "scores": null
    }
   ],
   "deferred": {
-   "27896974541e996d8076": "2026-12-25T22:33:27.749190+03:00",
-   "1a84b0f00ea5e31008c0": "2026-12-25T22:33:27.749190+03:00"
+   "119034ae8ad4b0d4fe02": "2026-12-25T23:03:27.239017+03:00",
+   "0a0d1360a67de2b0d2ea": "2026-12-25T23:03:27.239017+03:00",
+   "d208d183d3582dd5c3b8": "2026-12-25T23:03:27.239017+03:00",
+   "0ac6113a7a77e5c093cc": "2026-12-25T23:03:27.239017+03:00",
+   "ea22e25ccafaf83caf7d": "2026-12-25T23:03:27.239017+03:00",
+   "eff82fd56d7ab9a5d684": "2026-12-25T23:03:27.239017+03:00"
   },
   "image_hashes": [
    "0b8b0fbc2e2e2e2d",
