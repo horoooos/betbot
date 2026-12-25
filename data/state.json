@@ -506,9 +506,10 @@
   "https://www.sport-express.ru/football/rfpl/news/tuttomercatoweb-cska-zainteresovan-v-napadayuschem-venecii-adamse-2489906/",
   "zont1x-pokinul-sostav-team-spirit",
   "arteezy-deadlock-oshchushchayet-sya-v-desyat-raz-boleye-peregruzhennoi-chem-dota",
-  "https://www.sport-express.ru/football/rfpl/news/oleg-ivanov-o-bitello-osenyu-raskrylsya-vo-vsey-krase-i-uzhe-stal-tem-igrokom-k-kotoromu-my-privykli-2489926/"
+  "https://www.sport-express.ru/football/rfpl/news/oleg-ivanov-o-bitello-osenyu-raskrylsya-vo-vsey-krase-i-uzhe-stal-tem-igrokom-k-kotoromu-my-privykli-2489926/",
+  "https://www.sport-express.ru/football/rfpl/news/oleg-ivanov-dinamo-i-zenit-glavnye-pretendenty-na-chempionstvo-2489927/"
  ],
- "news_i": 4,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1690,7 +1691,7 @@
  "streak_day": {
   "2026-12-20": 2
  },
- "news_next": "2026-12-26T00:40:17.381677+03:00",
+ "news_next": "2026-12-26T00:42:31.174172+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -4189,7 +4190,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-26T00:38:31.871867+03:00",
+  "last_poll": "2026-12-26T00:40:31.174172+03:00",
   "cursor": "995",
   "posts": [
    {
@@ -147492,32 +147493,50 @@
   "usage_day": "2026-12-26",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 1,
-    "tokens": 0,
-    "rate_limited": 1
+    "requests": 5,
+    "tokens": 4371,
+    "rate_limited": 2
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 3,
-    "tokens": 2781,
-    "rate_limited": 1
+    "requests": 6,
+    "tokens": 6767,
+    "rate_limited": 2
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 1,
+    "requests": 2,
     "tokens": 0,
-    "rate_limited": 1
+    "rate_limited": 2
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 1,
+    "requests": 2,
     "tokens": 0,
     "rate_limited": 0
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 1,
-    "tokens": 2185,
+    "requests": 2,
+    "tokens": 3182,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1659
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 990
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 2125
+   },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
@@ -147527,13 +147546,7 @@
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1774
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1007
+    "tokens": 1861
    },
    {
     "provider": "GROQ_KEY",
@@ -147554,17 +147567,16 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2185
+    "tokens": 997
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1722
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/spain/news/rafinya-o-rekorde-messi-v-la-lige-zabit-50-golov-za-sezon-nechto-ekstraordinarnoe-2489637/",
-    "at": "2026-12-24T20:28:02.177666+00:00",
-    "status": "published",
-    "title": "Рафинья о рекорде Месси в Ла лиге: «Забить 50 голов за сезон — нечто экстраординарное»",
-    "message_id": 13564
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/pogrebnyak-ne-schitaet-spartak-pretendentom-na-chempionstvo-glavnye-konkurenty-zenita-dinamo-i-krasnodar-2489624/",
     "at": "2026-12-24T20:59:59.767242+00:00",
@@ -148120,16 +148132,21 @@
     "status": "published",
     "title": "Олег Иванов — о Бителло: «Осенью раскрылся во всей красе и уже стал тем игроком, к которому мы привыкли»",
     "message_id": 13624
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/oleg-ivanov-dinamo-i-zenit-glavnye-pretendenty-na-chempionstvo-2489927/",
+    "at": "2026-12-25T21:42:08.332756+00:00",
+    "status": "semantic_duplicate",
+    "title": "Олег Иванов: «Динамо» и «Зенит» — главные претенденты на чемпионство»",
+    "message_id": 13624
    }
   ],
   "deferred": {
-   "6cc41ef8c5ec1a441783": "2026-12-26T00:26:17.268791+03:00",
-   "0a0d1360a67de2b0d2ea": "2026-12-26T00:26:17.268791+03:00",
-   "d208d183d3582dd5c3b8": "2026-12-26T00:26:17.268791+03:00",
-   "0ac6113a7a77e5c093cc": "2026-12-26T00:26:17.268791+03:00",
-   "ea22e25ccafaf83caf7d": "2026-12-26T00:26:17.268791+03:00",
-   "eff82fd56d7ab9a5d684": "2026-12-26T00:26:17.268791+03:00",
-   "27896974541e996d8076": "2026-12-26T00:28:17.381677+03:00"
+   "951a4dac621fe6d6b0f7": "2026-12-26T01:00:31.174172+03:00",
+   "b79bc107e207593e5f21": "2026-12-26T01:00:31.174172+03:00",
+   "38a37b6337772b2d88a4": "2026-12-26T01:00:31.174172+03:00",
+   "6cc41ef8c5ec1a441783": "2026-12-26T01:00:31.174172+03:00",
+   "0a0d1360a67de2b0d2ea": "2026-12-26T01:00:31.174172+03:00"
   },
   "image_hashes": [
    "df9f3f3b3b3f1f4f",
