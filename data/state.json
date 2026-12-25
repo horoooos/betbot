@@ -508,7 +508,7 @@
   "chopper-posle-ukhoda-zont1x-iz-team-spirit-ne-dumayu-chto-izmeneniye-svyazano-s",
   "https://www.sport-express.ru/football/italy/news/v-intere-zayavili-o-namerenii-prodlit-kontrakt-s-chalhanoglu-2489839/"
  ],
- "news_i": 4,
+ "news_i": 0,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1688,7 +1688,7 @@
  "streak_day": {
   "2026-12-20": 2
  },
- "news_next": "2026-12-25T19:24:48.460037+03:00",
+ "news_next": "2026-12-25T19:26:48.600001+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -4172,7 +4172,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-25T19:22:48.460037+03:00",
+  "last_poll": "2026-12-25T19:24:48.600001+03:00",
   "cursor": "986",
   "posts": [
    {
@@ -147133,28 +147133,28 @@
   "usage_day": "2026-12-25",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 107,
+    "requests": 108,
     "tokens": 98388,
-    "rate_limited": 39
+    "rate_limited": 40
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 92,
-    "tokens": 112228,
-    "rate_limited": 24
+    "requests": 95,
+    "tokens": 114716,
+    "rate_limited": 25
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 60,
-    "tokens": 906,
-    "rate_limited": 59
+    "requests": 63,
+    "tokens": 1665,
+    "rate_limited": 61
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 94,
+    "requests": 97,
     "tokens": 0,
     "rate_limited": 0
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 94,
-    "tokens": 174356,
+    "requests": 97,
+    "tokens": 179436,
     "rate_limited": 0
    }
   },
@@ -147162,35 +147162,76 @@
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1430
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 817
+    "status": 429
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1432
+    "tokens": 1528
    },
    {
     "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1300
+    "tokens": 960
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 404
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1657
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 404
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1852
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 200,
+    "tokens": 759
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 404
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1571
    }
   ],
   "checks": [
-   {
-    "id": "capcom-udalila-denuvo-iz-resident-evil-requiem",
-    "at": "2026-12-24T16:18:24.153101+00:00",
-    "status": "no_valid_draft",
-    "title": "Capcom удалила Denuvo из Resident Evil Requiem"
-   },
    {
     "id": "capcom-udalila-denuvo-iz-resident-evil-requiem",
     "at": "2026-12-24T16:29:29.971747+00:00",
@@ -147743,6 +147784,14 @@
     "title": "Zont1x покинул состав Team Spirit",
     "review_reason": "Некоторые утверждения в новости не подтверждены предоставленными источниками. В частности, факт о том, что zont1x стал чемпионом IEM Cologne 2025 и Esports World Cup 2026 (S1.5), относится к будущим событиям, которые на момент публикации не могли произойти и не могут быть подтверждены текущими данными. Следовательно, новость содержит непроверенные сведения.",
     "scores": null
+   },
+   {
+    "id": "nicoodoz-podkolol-razrabotchikov-cs2-za-sostoyaniye-igry",
+    "at": "2026-12-25T16:27:40.269791+00:00",
+    "status": "editor_rejected",
+    "title": "Nicoodoz подколол разработчиков CS2 за состояние игры",
+    "review_reason": "В тексте нет утверждения о том, что Nicoodoz подколол разработчиков CS2 за состояние игры. Текст содержит лишь комментарий о том, что некоторые игроки считают игру идеальной.",
+    "scores": null
    }
   ],
   "deferred": {
@@ -147751,7 +147800,13 @@
    "435a3f4f86312763f9bb": "2026-12-25T19:42:48.460037+03:00",
    "410fb100d5c6444a3d4a": "2026-12-25T19:42:48.460037+03:00",
    "27896974541e996d8076": "2026-12-25T19:42:48.460037+03:00",
-   "0bd080e2a61536744e40": "2026-12-25T19:42:48.460037+03:00"
+   "0bd080e2a61536744e40": "2026-12-25T19:42:48.460037+03:00",
+   "f60d8a68325932b31a9d": "2026-12-25T19:44:48.600001+03:00",
+   "ff7de98238d95568c8cf": "2026-12-25T19:44:48.600001+03:00",
+   "c14d73472116b59a3b03": "2026-12-25T19:44:48.600001+03:00",
+   "6597db4ff4ad5b6f4ec7": "2026-12-25T19:44:48.600001+03:00",
+   "abb7f2edeabef1aff6ad": "2026-12-25T19:44:48.600001+03:00",
+   "73ddde8448aefc9f8deb": "2026-12-25T19:44:48.600001+03:00"
   },
   "image_hashes": [
    "9923d38226575348",
