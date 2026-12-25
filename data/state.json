@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/italy/news/v-intere-zayavili-o-namerenii-prodlit-kontrakt-s-chalhanoglu-2489839/",
   "https://www.sport-express.ru/football/rfpl/news/v-serbii-otreagirovali-na-vozmozhnyy-uhod-babicha-iz-spartaka-2489862/"
  ],
- "news_i": 6,
+ "news_i": 4,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1688,7 +1688,7 @@
  "streak_day": {
   "2026-12-20": 2
  },
- "news_next": "2026-12-25T20:17:06.387439+03:00",
+ "news_next": "2026-12-25T20:23:06.621298+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -4174,7 +4174,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-25T20:15:06.387439+03:00",
+  "last_poll": "2026-12-25T20:17:06.621298+03:00",
   "cursor": "988",
   "posts": [
    {
@@ -147240,65 +147240,58 @@
   "usage_day": "2026-12-25",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 113,
-    "tokens": 101346,
-    "rate_limited": 43
+    "requests": 118,
+    "tokens": 103482,
+    "rate_limited": 47
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 101,
+    "requests": 102,
     "tokens": 119247,
-    "rate_limited": 28
+    "rate_limited": 29
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 74,
+    "requests": 82,
     "tokens": 4530,
-    "rate_limited": 70
+    "rate_limited": 78
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 111,
+    "requests": 126,
     "tokens": 0,
     "rate_limited": 0
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 111,
-    "tokens": 202795,
+    "requests": 126,
+    "tokens": 225474,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1479
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
     "status": 429
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1018
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 404
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1736
+    "tokens": 1867
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1777
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 404
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 429
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 990
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -147314,7 +147307,7 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 938
+    "tokens": 1780
    },
    {
     "provider": "OPENROUTER_KEY",
@@ -147325,32 +147318,37 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1611
+    "tokens": 2024
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 404
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1034
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 404
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": "unavailable",
+    "error": "ReadTimeout"
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/toshich-nazval-dinamo-i-zenit-glavnymi-pretendentami-na-pobedu-v-rpl-2489609/",
-    "at": "2026-12-24T16:57:19.929589+00:00",
-    "status": "quality_threshold",
-    "title": "Тошич назвал «Динамо» и «Зенит» главными претендентами на победу в РПЛ",
-    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
-    "scores": null
-   },
-   {
-    "id": "dizband-vp-stariy-bog-v-1w-team-i-ban-tailung-igroki-parivision-sostavili-top",
-    "at": "2026-12-24T17:00:28.439961+00:00",
-    "status": "no_valid_draft",
-    "title": "Дизбанд VP, Stariy bog в 1w Team и бан TaiLung — игроки PARIVISION составили топ главных событий 2026 года в Dota 2"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-trabzonspor-edinstvennyy-klub-svyazavshiysya-s-cska-po-kislyaku-2489613/",
-    "at": "2026-12-24T17:13:37.184844+00:00",
-    "status": "editor_rejected",
-    "title": "Источник: «Трабзонспор» — единственный клуб, связавшийся с ЦСКА по Кисляку",
-    "review_reason": "В абзаце 2 утверждение о диапазоне суммы 35 до 40 миллионов евро не подтверждено.",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/toshich-nazval-dinamo-i-zenit-glavnymi-pretendentami-na-pobedu-v-rpl-2489609/",
     "at": "2026-12-24T17:16:57.306686+00:00",
@@ -147896,6 +147894,28 @@
     "title": "Zont1x покинул состав Team Spirit",
     "review_reason": "Последний абзац содержит утверждение о том, что решение об уходе игрока «стало неожиданным на фоне недавних успехов команды», а также о необходимости ждать официальных заявлений о новых трансферных перестановках. В предоставленных источниках нет подтверждения этому утверждению (нет фрагмента, где говорится о неожиданности решения или о планах дальнейших трансферов). Поэтому новость не может быть о",
     "scores": null
+   },
+   {
+    "id": "nicoodoz-podkolol-razrabotchikov-cs2-za-sostoyaniye-igry",
+    "at": "2026-12-25T17:19:45.114650+00:00",
+    "status": "editor_rejected",
+    "title": "Nicoodoz подколол разработчиков CS2 за состояние игры",
+    "review_reason": "Текст содержит утверждения, не подтвержденные конкретными фрагментами из evidence. Например, '25 плюс 5 бонусов не равно 25 включая 5' и 'до 25 не равно точная сумма' не соответствуют факту.",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/buloychik-poproschalsya-s-baltikoy-posle-naznacheniya-glavnym-trenerom-akrona-2489864/",
+    "at": "2026-12-25T17:23:55.155051+00:00",
+    "status": "photo_unavailable",
+    "title": "Булойчик попрощался с «Балтикой» после назначения главным тренером «Акрона»"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/havbek-zenita-maksim-glushenkov-lidiruet-v-rpl-po-kolichestvu-sozdannyh-golevyh-momentov-2489863/",
+    "at": "2026-12-25T17:27:34.996509+00:00",
+    "status": "quality_threshold",
+    "title": "Глушенков лидирует в РПЛ по количеству созданных голевых моментов",
+    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
    }
   ],
   "deferred": {
@@ -147910,7 +147930,13 @@
    "c14d73472116b59a3b03": "2026-12-25T20:35:06.387439+03:00",
    "38a37b6337772b2d88a4": "2026-12-25T20:35:06.387439+03:00",
    "6597db4ff4ad5b6f4ec7": "2026-12-25T20:35:06.387439+03:00",
-   "abb7f2edeabef1aff6ad": "2026-12-25T20:35:06.387439+03:00"
+   "abb7f2edeabef1aff6ad": "2026-12-25T20:35:06.387439+03:00",
+   "73ddde8448aefc9f8deb": "2026-12-25T20:37:06.621298+03:00",
+   "0bd080e2a61536744e40": "2026-12-25T20:37:06.621298+03:00",
+   "4cc22a0ab733337a4739": "2026-12-25T20:37:06.621298+03:00",
+   "9b4da62c3da4179e1b4f": "2026-12-25T20:37:06.621298+03:00",
+   "c6efbeda4d6c8d89cb20": "2026-12-25T20:37:06.621298+03:00",
+   "2c51296e641d82a7d69a": "2026-12-25T20:37:06.621298+03:00"
   },
   "image_hashes": [
    "6a6a6f6f6f776767",
