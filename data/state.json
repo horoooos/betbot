@@ -1712,7 +1712,7 @@
  "streak_day": {
   "2026-12-20": 2
  },
- "news_next": "2026-12-26T15:07:17.638226+03:00",
+ "news_next": "2026-12-26T15:15:17.668535+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -4234,7 +4234,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-26T15:07:17.227782+03:00",
+  "last_poll": "2026-12-26T15:09:17.668535+03:00",
   "cursor": "1006",
   "posts": [
    {
@@ -12673,7 +12673,7 @@
   },
   "football|E0|401878737": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-26T11:59:37.420482+00:00",
+   "checked_at": "2026-12-26T12:09:38.503619+00:00",
    "kickoff": "2026-12-26T15:30:00+03:00",
    "sport": "football",
    "id": "401878737",
@@ -12688,7 +12688,7 @@
   },
   "football|E1|401880075": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-26T11:59:38.246253+00:00",
+   "checked_at": "2026-12-26T12:09:39.337247+00:00",
    "kickoff": "2026-12-26T15:30:00+03:00",
    "sport": "football",
    "id": "401880075",
@@ -12719,7 +12719,7 @@
   },
   "football|B1|401878906": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-26T11:59:39.091014+00:00",
+   "checked_at": "2026-12-26T12:09:40.170830+00:00",
    "kickoff": "2026-12-26T15:30:00+03:00",
    "sport": "football",
    "id": "401878906",
@@ -147664,28 +147664,28 @@
   "usage_day": "2026-12-26",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 60,
-    "tokens": 62708,
-    "rate_limited": 14
+    "requests": 65,
+    "tokens": 68631,
+    "rate_limited": 15
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 64,
+    "requests": 65,
     "tokens": 92837,
-    "rate_limited": 8
+    "rate_limited": 9
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 7,
+    "requests": 8,
     "tokens": 0,
-    "rate_limited": 7
+    "rate_limited": 8
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 8,
+    "requests": 9,
     "tokens": 0,
     "rate_limited": 0
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 8,
-    "tokens": 15244,
+    "requests": 9,
+    "tokens": 16403,
     "rate_limited": 0
    }
   },
@@ -147694,25 +147694,19 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1713
+    "tokens": 1540
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 877
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 2103
+    "tokens": 714
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1812
+    "tokens": 1755
    },
    {
     "provider": "GROQ_KEY",
@@ -147722,23 +147716,32 @@
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 404
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1019
+    "tokens": 1159
    },
    {
     "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 2294
+    "tokens": 1914
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/predsedatel-soveta-direktorov-dinamo-ivlev-zayavil-chto-komanda-vedet-sebya-po-chempionski-2489725/",
-    "at": "2026-12-25T09:18:01.459194+00:00",
-    "status": "photo_unavailable",
-    "title": "Председатель совета директоров «Динамо» Ивлев заявил, что команда ведет себя по-чемпионски"
-   },
    {
     "id": "https://www.sport-express.ru/football/transfers/news/kicker-leypcig-smyagchil-poziciyu-po-transferu-napadayuschego-antonio-nusy-2489706/",
     "at": "2026-12-25T09:23:42.281121+00:00",
@@ -148301,6 +148304,14 @@
     "title": "Ташуев: «Глушенков по стилю игры подходит «Барселоне», картину бы точно не испортил»",
     "review_reason": "",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/zhurnalist-moretto-cska-interesuetsya-napadayuschim-valensii-duro-2490046/",
+    "at": "2026-12-26T12:10:52.691548+00:00",
+    "status": "body_too_thin",
+    "title": "Журналист Моретто: ЦСКА интересуется нападающим «Валенсии» Дуро",
+    "review_reason": "Материал слишком сухой: нужны минимум 3 разных содержательных абзаца и 550 знаков. Используй детали и контекст исходников без выдумок и повторов.",
+    "scores": null
    }
   ],
   "deferred": {
@@ -148326,7 +148337,11 @@
    "728d11b584a2c010d6de": "2026-12-26T15:25:17.638226+03:00",
    "ee5db58edbca02772b7a": "2026-12-26T15:25:17.638226+03:00",
    "0826736fe72f8149a20a": "2026-12-26T15:25:17.638226+03:00",
-   "aae354cecc02e27f5ede": "2026-12-26T15:25:17.638226+03:00"
+   "aae354cecc02e27f5ede": "2026-12-26T15:25:17.638226+03:00",
+   "6726d059a0b55dad8b8d": "2026-12-26T15:29:17.668535+03:00",
+   "26cf320656712cffc941": "2026-12-26T15:29:17.668535+03:00",
+   "293422f4ffb70de32957": "2026-12-26T15:29:17.668535+03:00",
+   "96d6f755354d0f813ddc": "2026-12-26T15:29:17.668535+03:00"
   },
   "image_hashes": [
    "00e0e095b7ffffaf",
