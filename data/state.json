@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/tashuev-glushenkov-po-stilyu-igry-podhodit-barselone-kartinu-by-tochno-ne-isportil-2490066/",
   "kiritych-rasskazal-kak-vybrat-mein-geroya-v-dota-2-ty-dolzhen-chuvstvovat-auru-v"
  ],
- "news_i": 1,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1712,7 +1712,7 @@
  "streak_day": {
   "2026-12-20": 2
  },
- "news_next": "2026-12-26T16:30:41.384580+03:00",
+ "news_next": "2026-12-26T16:34:41.307004+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -4238,7 +4238,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-26T16:30:41.328294+03:00",
+  "last_poll": "2026-12-26T16:32:41.307004+03:00",
   "cursor": "1007",
   "posts": [
    {
@@ -147791,28 +147791,28 @@
   "usage_day": "2026-12-26",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 71,
-    "tokens": 71822,
-    "rate_limited": 19
+    "requests": 76,
+    "tokens": 77757,
+    "rate_limited": 20
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 70,
-    "tokens": 97364,
-    "rate_limited": 11
+    "requests": 73,
+    "tokens": 100978,
+    "rate_limited": 12
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 11,
+    "requests": 12,
     "tokens": 0,
-    "rate_limited": 11
+    "rate_limited": 12
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 14,
+    "requests": 15,
     "tokens": 0,
     "rate_limited": 0
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 14,
-    "tokens": 24964,
+    "requests": 15,
+    "tokens": 26124,
     "rate_limited": 0
    }
   },
@@ -147821,7 +147821,31 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1445
+    "tokens": 1551
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 769
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1671
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1943
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1736
    },
    {
     "provider": "GROQ_KEY",
@@ -147831,25 +147855,32 @@
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 404
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 930
+    "tokens": 1160
    },
    {
     "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1739
+    "tokens": 1879
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/leschenko-priznalsya-chto-ne-hotel-by-uhoda-tyukavina-iz-dinamo-2489734/",
-    "at": "2026-12-25T09:35:11.712319+00:00",
-    "status": "editor_rejected",
-    "title": "Лещенко: «Не хочется, чтобы Тюкавин покидал «Динамо», тут он нашел себя»",
-    "review_reason": "Неверно выбраны подтверждающие числа для абзацев: [\"24\"]",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-galatasaray-nachal-peregovory-o-transfere-poluzaschitnika-cska-kislyaka-2489759/",
     "at": "2026-12-25T09:37:40.923328+00:00",
@@ -148414,6 +148445,14 @@
     "status": "published",
     "title": "Kiritych рассказал, как выбрать мейн героя в Dota 2: «Ты должен чувствовать ауру в персонаже»",
     "message_id": 13666
+   },
+   {
+    "id": "lorenof-o-smerti-dota-2-yesli-ona-v-koronavirus-ostalas-na-plavu-dumayu-let",
+    "at": "2026-12-26T13:34:36.951054+00:00",
+    "status": "paragraph_number_mismatch",
+    "title": "Lorenof о смерти Dota 2: «Если она [в коронавирус] осталась на плаву, думаю, лет еще 10 будет [жить]»",
+    "review_reason": "Неверно выбраны подтверждения чисел для абзацев: [{\"index\": 2, \"numbers\": [\"2\"]}]. Проверь candidate_evidence, выбери фрагменты с этими числами и тем же событием. Сам текст и числа не меняй.",
+    "scores": null
    }
   ],
   "deferred": {
@@ -148422,7 +148461,13 @@
    "ee5db58edbca02772b7a": "2026-12-26T16:48:41.384580+03:00",
    "c09b3f05bcb54e5dd84f": "2026-12-26T16:48:41.384580+03:00",
    "06b00f8b8cccd2739373": "2026-12-26T16:48:41.384580+03:00",
-   "aae354cecc02e27f5ede": "2026-12-26T16:48:41.384580+03:00"
+   "aae354cecc02e27f5ede": "2026-12-26T16:48:41.384580+03:00",
+   "2a60afebbc94f5296c16": "2026-12-26T16:52:41.307004+03:00",
+   "d143c202cc0a4a8a9379": "2026-12-26T16:52:41.307004+03:00",
+   "00ad2c0f57b302f6b6ea": "2026-12-26T16:52:41.307004+03:00",
+   "6e054bf20b78161c4287": "2026-12-26T16:52:41.307004+03:00",
+   "91f735059a267c883340": "2026-12-26T16:52:41.307004+03:00",
+   "d8fe65c759540ad3bd1f": "2026-12-26T16:52:41.307004+03:00"
   },
   "image_hashes": [
    "379f5633b1167272",
