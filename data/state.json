@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/simvolicheskaya-sbornaya-pervoy-chasti-sezona-po-versii-olega-ivanova-2489985/",
   "https://www.sport-express.ru/football/rfpl/news/tureckie-smi-galatasaray-hochet-arendovat-kislyaka-u-cska-s-obyazatelnym-vykupom-za-25-millionov-evro-2490004/"
  ],
- "news_i": 6,
+ "news_i": 4,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1712,7 +1712,7 @@
  "streak_day": {
   "2026-12-20": 2
  },
- "news_next": "2026-12-26T11:43:31.498874+03:00",
+ "news_next": "2026-12-26T11:47:30.961143+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -4227,7 +4227,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-26T11:43:30.908579+03:00",
+  "last_poll": "2026-12-26T11:45:30.961143+03:00",
   "cursor": "1002",
   "posts": [
    {
@@ -147720,28 +147720,28 @@
   "usage_day": "2026-12-26",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 24,
-    "tokens": 22602,
-    "rate_limited": 8
+    "requests": 26,
+    "tokens": 24651,
+    "rate_limited": 9
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 28,
-    "tokens": 38354,
-    "rate_limited": 5
+    "requests": 39,
+    "tokens": 52535,
+    "rate_limited": 7
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 5,
+    "requests": 6,
     "tokens": 0,
-    "rate_limited": 5
+    "rate_limited": 6
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 5,
+    "requests": 7,
     "tokens": 0,
     "rate_limited": 0
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 5,
-    "tokens": 10250,
+    "requests": 7,
+    "tokens": 13213,
     "rate_limited": 0
    }
   },
@@ -147750,22 +147750,29 @@
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1803
+    "tokens": 1870
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1004
+    "tokens": 972
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
-    "status": 429
+    "status": 200,
+    "tokens": 2216
    },
    {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 2071
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
     "status": 429
    },
    {
@@ -147777,23 +147784,16 @@
     "provider": "local_cpu",
     "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 2080
+    "tokens": 885
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 2049
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/predsedatel-soveta-direktorov-dinamo-ivlev-zayavil-chto-komanda-vedet-sebya-po-chempionski-2489725/",
-    "at": "2026-12-25T06:18:11.294690+00:00",
-    "status": "copyeditor_unavailable",
-    "title": "Председатель совета директоров «Динамо» Ивлев заявил, что команда ведет себя по-чемпионски"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/vrach-cska-eduard-bezuglov-rasskazal-o-perenesennom-infarkte-2489726/",
-    "at": "2026-12-25T06:22:40.880476+00:00",
-    "status": "published",
-    "title": "Безуглов об инфаркте: «Если бы я был не в Москве, то, скорее всего, сейчас бы мы с вами не разговаривали»",
-    "message_id": 13579
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/predsedatel-soveta-direktorov-dinamo-ivlev-zayavil-chto-komanda-vedet-sebya-po-chempionski-2489725/",
     "at": "2026-12-25T06:54:18.305796+00:00",
@@ -148344,6 +148344,22 @@
     "status": "published",
     "title": "Турецкие СМИ: «Галатасарай» хочет арендовать Кисляка у ЦСКА с обязательным выкупом за 25 миллионов евро",
     "message_id": 13650
+   },
+   {
+    "id": "dendi-v-dota3-budut-raduga-i-babochki-nikakikh-griferov-vse-veselyat-sya-i",
+    "at": "2026-12-26T08:46:42.967896+00:00",
+    "status": "editor_rejected",
+    "title": "Dendi: «В Dota3 будут радуга и бабочки!!! 🦋 Никаких гриферов. Все веселятся и соревнуются на высшем уровне»",
+    "review_reason": "В статье представлены лишь шутливые высказывания Dendi о гипотетической Dota 3, которые не подтверждают реальных фактов о будущей игре, её графике, новых героях, отсутствии гриферов или решении проблем с VAC‑банами. Все утверждения являются спекулятивными и не подтверждены достоверными источниками.",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/oleg-ivanov-chem-zhe-parada-tak-nravitsya-treneru-spartaka-u-menya-net-otveta-2489980/",
+    "at": "2026-12-26T08:47:12.117738+00:00",
+    "status": "editor_rejected",
+    "title": "Олег Иванов: «Чем же Парада так нравится тренеру «Спартака»? У меня нет ответа»",
+    "review_reason": "Большая часть утверждений в тексте не подтверждается предоставленными фрагментами. Например, нет доказательства того, что Барко действительно заболел бронхитом (S1.9 лишь упоминает «Бронхит, травма, еще что‑то...», но не связывает это с Барко), нет подтверждения конкретных проблем защиты (С1.15 описывает игроков, но не утверждает их «невернувшиеся к прежней форме»), а также нет доказательства, что",
+    "scores": null
    }
   ],
   "deferred": {
@@ -148352,7 +148368,13 @@
    "37c681f9351ce9fb3319": "2026-12-26T12:01:31.498874+03:00",
    "865238fd7a45a37b366d": "2026-12-26T12:01:31.498874+03:00",
    "d71ce3a92f0e058daf5d": "2026-12-26T12:01:31.498874+03:00",
-   "8003fb0bf44adf18f418": "2026-12-26T12:01:31.498874+03:00"
+   "8003fb0bf44adf18f418": "2026-12-26T12:01:31.498874+03:00",
+   "980e40a49f8355a4f4ea": "2026-12-26T12:05:30.961143+03:00",
+   "1dd7e747ba4a9a5606cc": "2026-12-26T12:05:30.961143+03:00",
+   "9fb8e6531523dc158660": "2026-12-26T12:05:30.961143+03:00",
+   "6e054bf20b78161c4287": "2026-12-26T12:05:30.961143+03:00",
+   "410a5c23ba98afa544ee": "2026-12-26T12:05:30.961143+03:00",
+   "16db8c9cdaa3673d368e": "2026-12-26T12:05:30.961143+03:00"
   },
   "image_hashes": [
    "c974bce19e34f2b4",
