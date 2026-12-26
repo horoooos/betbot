@@ -1574,7 +1574,7 @@
  "value_day": "2026-12-26",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-26",
- "site_stamp": "1987|13692|2026-12-26 21|6|982bed517f76c785",
+ "site_stamp": "1987|13694|2026-12-26 21|6|abd5da9f644033dc",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1760,7 +1760,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 13692,
+ "dz_last": 13694,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -4065,7 +4065,7 @@
   "external_sources": {
    "providers": {
     "legalbet": {
-     "at": "2026-12-26T18:29:26.834502+00:00",
+     "at": "2026-12-26T18:59:27.053347+00:00",
      "status": "ok",
      "discovered": 4,
      "pages": 4,
@@ -4076,38 +4076,38 @@
      "contexts": 4
     },
     "livesport": {
-     "at": "2026-12-26T18:29:26.834502+00:00",
+     "at": "2026-12-26T18:59:27.053347+00:00",
      "status": "ok",
-     "discovered": 16,
+     "discovered": 14,
      "pages": 6,
-     "opinions": 2,
-     "mapped": 1,
+     "opinions": 0,
+     "mapped": 0,
      "articles_available": 16,
-     "next_offset": 21,
-     "contexts": 3
+     "next_offset": 13,
+     "contexts": 2
     },
     "metaratings": {
-     "at": "2026-12-26T18:29:26.834502+00:00",
+     "at": "2026-12-26T18:59:27.053347+00:00",
      "status": "ok",
      "discovered": 8,
      "pages": 6,
      "opinions": 24,
      "mapped": 4,
      "articles_available": 29,
-     "next_offset": 13,
+     "next_offset": 11,
      "contexts": 6
     },
     "rb": {
-     "at": "2026-12-26T18:29:26.834502+00:00",
-     "status": "unavailable",
+     "at": "2026-12-26T18:59:27.053347+00:00",
+     "status": "markup_changed",
      "discovered": 0,
      "pages": 0,
      "opinions": 0,
      "mapped": 0,
-     "error": "ConnectTimeout"
+     "articles_available": 0
     },
     "vseprosport": {
-     "at": "2026-12-26T18:29:26.834502+00:00",
+     "at": "2026-12-26T18:59:27.053347+00:00",
      "status": "ok",
      "discovered": 2,
      "pages": 2,
@@ -4251,7 +4251,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-26T21:57:26.120579+03:00",
+  "last_poll": "2026-12-26T21:59:27.053347+03:00",
   "cursor": "1014",
   "posts": [
    {
@@ -5186,21 +5186,6 @@
   }
  },
  "forecast_decisions": {
-  "tennis|WTA|187601": {
-   "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-14T12:03:29.168492+00:00",
-   "kickoff": "2026-12-14T15:15:00+03:00",
-   "sport": "tennis",
-   "id": "187601",
-   "home": "Женни Лим",
-   "away": "Лукреция Стефанини",
-   "priced_markets": 2,
-   "market": "Будет 2 сета",
-   "probability": 0.6105,
-   "odds": 1.52,
-   "edge": -0.07204,
-   "estimated": true
-  },
   "tennis|WTA|187603": {
    "reason": "no_real_odds",
    "checked_at": "2026-12-14T13:54:24.972004+00:00",
@@ -12745,6 +12730,22 @@
    "odds": 1.77,
    "edge": -0.06792,
    "estimated": true
+  },
+  "football|E0|401878732": {
+   "reason": "published",
+   "checked_at": "2026-12-26T19:00:13.011371+00:00",
+   "kickoff": "2026-12-26T23:00:00+03:00",
+   "sport": "football",
+   "id": "401878732",
+   "home": "Ньюкасл",
+   "away": "Манчестер Сити",
+   "market": "П2",
+   "strategy": "external_trial",
+   "source_count": 1,
+   "probability": 0.5095,
+   "odds": 1.84,
+   "edge": -0.06252,
+   "estimated": false
   }
  },
  "source_trial": {
@@ -82166,6 +82167,40 @@
     "settled_at": "2026-12-26T16:55:26.289328+00:00",
     "hit": false,
     "profit_pct": -0.5
+   },
+   "football|E0|401878732": {
+    "status": "open",
+    "id": "401878732",
+    "sport": "football",
+    "div": "E0",
+    "kickoff": "2026-12-26T23:00:00+03:00",
+    "published_at": "2026-12-26T19:00:09.338032+00:00",
+    "msg_id": 13693,
+    "tip": {
+     "key": "A",
+     "label": "П2",
+     "p": 0.5095,
+     "odds": 1.84,
+     "est": false,
+     "stake": 0.5,
+     "strategy": "external_trial",
+     "selection_mode": "external_fallback",
+     "trial_expires_at": null,
+     "probability_origin": "baseline_model",
+     "model_edge": -0.06257,
+     "source_count": 1,
+     "source_refs": [
+      {
+       "author": "expert:артем капустин",
+       "provider": "metaratings",
+       "source": "https://metaratings.ru/prognozy/futbol/nyukasl-manchester-siti-prognoz-na-match-apl-26-dekabrya-2026-goda/",
+       "published_at": "2026-12-24T10:00:00+00:00",
+       "observed_at": "2026-12-25T14:26:06.311720+00:00",
+       "odds": 1.85,
+       "price_kind": "author_recorded"
+      }
+     ]
+    }
    }
   }
  },
