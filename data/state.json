@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/basketball/nba/news/golden-steyt-denver-schet-i-rezultat-matcha-regulyarnogo-chempionata-nba-26-dekabrya-2026-2489978/",
   "dendi-v-dota3-budut-raduga-i-babochki-nikakikh-griferov-vse-veselyat-sya-i"
  ],
- "news_i": 6,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1712,7 +1712,7 @@
  "streak_day": {
   "2026-12-20": 2
  },
- "news_next": "2026-12-26T14:38:55.923908+03:00",
+ "news_next": "2026-12-26T14:44:56.773474+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -4234,7 +4234,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-26T14:36:55.923908+03:00",
+  "last_poll": "2026-12-26T14:38:56.773474+03:00",
   "cursor": "1006",
   "posts": [
    {
@@ -12673,7 +12673,7 @@
   },
   "football|E0|401878737": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-26T11:29:16.936738+00:00",
+   "checked_at": "2026-12-26T11:39:17.370122+00:00",
    "kickoff": "2026-12-26T15:30:00+03:00",
    "sport": "football",
    "id": "401878737",
@@ -12688,7 +12688,7 @@
   },
   "football|E1|401880075": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-26T11:29:17.780773+00:00",
+   "checked_at": "2026-12-26T11:39:18.206905+00:00",
    "kickoff": "2026-12-26T15:30:00+03:00",
    "sport": "football",
    "id": "401880075",
@@ -12719,7 +12719,7 @@
   },
   "football|B1|401878906": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-26T11:29:30.129658+00:00",
+   "checked_at": "2026-12-26T11:39:19.052885+00:00",
    "kickoff": "2026-12-26T15:30:00+03:00",
    "sport": "football",
    "id": "401878906",
@@ -147664,28 +147664,28 @@
   "usage_day": "2026-12-26",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 50,
+    "requests": 51,
     "tokens": 52700,
-    "rate_limited": 11
+    "rate_limited": 12
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 51,
-    "tokens": 73699,
-    "rate_limited": 7
+    "requests": 57,
+    "tokens": 81066,
+    "rate_limited": 8
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 6,
+    "requests": 7,
     "tokens": 0,
-    "rate_limited": 6
+    "rate_limited": 7
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 7,
+    "requests": 8,
     "tokens": 0,
     "rate_limited": 0
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 7,
-    "tokens": 13213,
+    "requests": 8,
+    "tokens": 15244,
     "rate_limited": 0
    }
   },
@@ -147693,35 +147693,61 @@
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1663
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 963
+    "status": 429
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1893
+    "tokens": 1707
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1926
+    "tokens": 1042
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1786
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1890
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 942
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 404
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2031
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/predsedatel-soveta-direktorov-dinamo-ivlev-zayavil-chto-komanda-vedet-sebya-po-chempionski-2489725/",
-    "at": "2026-12-25T08:56:29.911525+00:00",
-    "status": "photo_unavailable",
-    "title": "Председатель совета директоров «Динамо» Ивлев заявил, что команда ведет себя по-чемпионски"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/predsedatel-soveta-direktorov-dinamo-ivlev-rasskazal-kak-trener-shvarc-izmenil-atmosferu-v-komande-2489744/",
     "at": "2026-12-25T08:58:53.841285+00:00",
@@ -148279,6 +148305,14 @@
     "at": "2026-12-26T11:21:12.912769+00:00",
     "status": "photo_unavailable",
     "title": "Журналист Моретто: ЦСКА интересуется нападающим «Валенсии» Дуро"
+   },
+   {
+    "id": "lorenof-o-smerti-dota-2-yesli-ona-v-koronavirus-ostalas-na-plavu-dumayu-let",
+    "at": "2026-12-26T11:40:54.592344+00:00",
+    "status": "editor_rejected",
+    "title": "Lorenof о смерти Dota 2: «Если она [в коронавирус] осталась на плаву, думаю, лет еще 10 будет [жить]»",
+    "review_reason": "Большая часть утверждений в тексте не подтверждается предоставленными фрагментами. В источниках нет информации о том, что Dota 2 пережила кризис 2019‑2020‑х годов, связанный с пандемией, нет данных о «поддержке Valve», о «адаптации к меняющимся предпочтениям игроков», а также нет подтверждения того, что Стас Malr1ne Поторак и Игорь iLTW Филатов высказывались именно так, как указано. Поэтому текст ",
+    "scores": null
    }
   ],
   "deferred": {
@@ -148303,7 +148337,9 @@
    "bf1116984b47cedfd29c": "2026-12-26T14:56:55.923908+03:00",
    "8003fb0bf44adf18f418": "2026-12-26T14:56:55.923908+03:00",
    "8ca66a5c178177cfe7ac": "2026-12-26T14:56:55.923908+03:00",
-   "728d11b584a2c010d6de": "2026-12-26T14:56:55.923908+03:00"
+   "728d11b584a2c010d6de": "2026-12-26T14:56:55.923908+03:00",
+   "2a60afebbc94f5296c16": "2026-12-26T14:58:56.773474+03:00",
+   "12107baa90ac6f726520": "2026-12-26T14:58:56.773474+03:00"
   },
   "image_hashes": [
    "00e0e095b7ffffaf",
