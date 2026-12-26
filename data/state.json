@@ -509,7 +509,7 @@
   "https://www.sport-express.ru/football/rfpl/news/oleg-ivanov-praymovyy-vendel-silnee-karpukasa-2489970/",
   "https://www.sport-express.ru/football/rfpl/news/oleg-ivanov-chem-zhe-parada-tak-nravitsya-treneru-spartaka-u-menya-net-otveta-2489980/"
  ],
- "news_i": 6,
+ "news_i": 0,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1713,7 +1713,7 @@
  "streak_day": {
   "2026-12-20": 2
  },
- "news_next": "2026-12-26T12:30:29.553053+03:00",
+ "news_next": "2026-12-26T12:36:29.652487+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -4230,7 +4230,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-26T12:28:29.007839+03:00",
+  "last_poll": "2026-12-26T12:30:29.652487+03:00",
   "cursor": "1004",
   "posts": [
    {
@@ -5151,7 +5151,8 @@
    "401899474": "pre",
    "401899471": "pre",
    "401899470": "pre",
-   "401878905": "pre"
+   "401878905": "pre",
+   "401885351": "pre"
   },
   "daily": {
    "day": "2026-12-26"
@@ -147651,13 +147652,13 @@
   "usage_day": "2026-12-26",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 33,
-    "tokens": 32363,
+    "requests": 36,
+    "tokens": 35897,
     "rate_limited": 10
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 42,
-    "tokens": 58568,
+    "requests": 43,
+    "tokens": 60172,
     "rate_limited": 7
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -147681,24 +147682,28 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1464
+    "tokens": 1475
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 562
+    "tokens": 790
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1604
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1269
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/leschenko-priznalsya-chto-ne-hotel-by-uhoda-tyukavina-iz-dinamo-2489734/",
-    "at": "2026-12-25T07:20:54.917477+00:00",
-    "status": "editor_rejected",
-    "title": "Лещенко: «Не хочется, чтобы Тюкавин покидал «Динамо», тут он нашел себя»",
-    "review_reason": "В абзаце 2 указано, что Тюкавин 24-летний, но ни один из предоставленных фрагментов (S1.0‑S1.9) не содержит информации о возрасте игрока. Поэтому факт о возрасте не подтверждён источником.",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/bezuglov-otvetil-karpinu-na-slova-o-konflikte-vrachey-cska-i-sbornoy-rossii-2489732/",
     "at": "2026-12-25T07:23:32.716419+00:00",
@@ -148255,10 +148260,17 @@
     "at": "2026-12-26T09:25:23.706240+00:00",
     "status": "copyeditor_unavailable",
     "title": "Инфантино: «Кто решает, какие страны способны играть в хороший футбол?»"
+   },
+   {
+    "id": "dendi-v-dota3-budut-raduga-i-babochki-nikakikh-griferov-vse-veselyat-sya-i",
+    "at": "2026-12-26T09:31:04.163990+00:00",
+    "status": "unsupported_number",
+    "title": "Dendi: «В Dota3 будут радуга и бабочки!!! 🦋 Никаких гриферов. Все веселятся и соревнуются на высшем уровне»",
+    "review_reason": "",
+    "scores": null
    }
   ],
   "deferred": {
-   "980e40a49f8355a4f4ea": "2026-12-26T12:28:29.352627+03:00",
    "6e054bf20b78161c4287": "2026-12-26T12:38:29.352627+03:00",
    "909083961a0fdeec2d38": "2026-12-26T12:38:29.352627+03:00",
    "410a5c23ba98afa544ee": "2026-12-26T12:38:29.352627+03:00",
@@ -148274,7 +148286,8 @@
    "16db8c9cdaa3673d368e": "2026-12-26T12:44:29.553053+03:00",
    "3878f607f60da9403e36": "2026-12-26T12:44:29.553053+03:00",
    "4c7322c26f86e43321b3": "2026-12-26T12:34:29.553053+03:00",
-   "728d11b584a2c010d6de": "2026-12-26T12:44:29.553053+03:00"
+   "728d11b584a2c010d6de": "2026-12-26T12:44:29.553053+03:00",
+   "980e40a49f8355a4f4ea": "2026-12-26T12:50:29.652487+03:00"
   },
   "image_hashes": [
    "8d4d9d1c2f1b1d6c",
