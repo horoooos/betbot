@@ -509,7 +509,7 @@
   "kiritych-rasskazal-kak-vybrat-mein-geroya-v-dota-2-ty-dolzhen-chuvstvovat-auru-v",
   "https://www.sport-express.ru/football/rfpl/news/semin-soversheno-pravilno-chto-rfs-poka-ne-idet-v-aziyu-2490096/"
  ],
- "news_i": 4,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1713,7 +1713,7 @@
  "streak_day": {
   "2026-12-20": 2
  },
- "news_next": "2026-12-26T16:50:56.715547+03:00",
+ "news_next": "2026-12-26T16:54:56.525762+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -4239,7 +4239,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-26T16:50:56.089592+03:00",
+  "last_poll": "2026-12-26T16:52:56.525762+03:00",
   "cursor": "1007",
   "posts": [
    {
@@ -147792,64 +147792,93 @@
   "usage_day": "2026-12-26",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 81,
-    "tokens": 82844,
-    "rate_limited": 21
+    "requests": 85,
+    "tokens": 87328,
+    "rate_limited": 22
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 75,
+    "requests": 76,
     "tokens": 102813,
-    "rate_limited": 13
+    "rate_limited": 14
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 13,
+    "requests": 17,
     "tokens": 0,
-    "rate_limited": 13
+    "rate_limited": 17
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 16,
+    "requests": 21,
     "tokens": 0,
     "rate_limited": 0
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
-    "requests": 16,
-    "tokens": 28174,
+    "requests": 21,
+    "tokens": 38455,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1559
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 824
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 404
    },
    {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
     "status": 200,
-    "tokens": 1835
+    "tokens": 2134
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 404
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1416
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 404
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2139
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 404
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 2190
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/predsedatel-soveta-direktorov-moskovskogo-dinamo-ivlev-prizval-k-edinym-traktovkam-spornyh-epizodov-v-matchah-rpl-2489754/",
-    "at": "2026-12-25T10:09:38.406272+00:00",
-    "status": "photo_unavailable",
-    "title": "Председатель совета директоров московского «Динамо» Ивлев призвал к единым трактовкам спорных эпизодов в матчах РПЛ"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/predsedatel-soveta-direktorov-dinamo-ivlev-rasskazal-kak-trener-shvarc-izmenil-atmosferu-v-komande-2489744/",
-    "at": "2026-12-25T10:15:07.640317+00:00",
-    "status": "photo_unavailable",
-    "title": "Председатель совета директоров «Динамо» Ивлев рассказал, как тренер Шварц изменил атмосферу в команде"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/leschenko-priznalsya-chto-ne-hotel-by-uhoda-tyukavina-iz-dinamo-2489734/",
     "at": "2026-12-25T10:18:30.227539+00:00",
@@ -148410,15 +148439,25 @@
     "status": "semantic_duplicate",
     "title": "Семин: «Совершено правильно, что РФС пока не идет в Азию»",
     "message_id": 13332
+   },
+   {
+    "id": "lorenof-o-smerti-dota-2-yesli-ona-v-koronavirus-ostalas-na-plavu-dumayu-let",
+    "at": "2026-12-26T13:54:44.610377+00:00",
+    "status": "editor_rejected",
+    "title": "Lorenof о смерти Dota 2: «Если она [в коронавирус] осталась на плаву, думаю, лет еще 10 будет [жить]»",
+    "review_reason": "В абзаце 1 утверждается, что «дальнейшее существование гарантировано», что является сильным обещанием, не подтверждённым цитатой (Lorenof говорит «думаю, лет еще десять будет», что является прогнозом, а не гарантией). В абзаце 3 утверждается, что участники сообщества «сходятся во мнении... позиции будут постепенно ослабевать», однако в источниках приведены только мнения двух конкретных игроков (Ma",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/toshich-schitaet-chto-kislyak-gotov-k-perehodu-v-evropeyskiy-klub-ego-vremya-prishlo-2490097/",
+    "at": "2026-12-26T13:58:41.686668+00:00",
+    "status": "quality_threshold",
+    "title": "Тошич считает, что Кисляк готов к переходу в европейский клуб: «Его время пришло»",
+    "review_reason": "Исправь замечания: complete_sentences, balanced_quotes. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
+    "scores": null
    }
   ],
   "deferred": {
-   "2a60afebbc94f5296c16": "2026-12-26T16:52:41.307004+03:00",
-   "d143c202cc0a4a8a9379": "2026-12-26T16:52:41.307004+03:00",
-   "00ad2c0f57b302f6b6ea": "2026-12-26T16:52:41.307004+03:00",
-   "6e054bf20b78161c4287": "2026-12-26T16:52:41.307004+03:00",
-   "91f735059a267c883340": "2026-12-26T16:52:41.307004+03:00",
-   "d8fe65c759540ad3bd1f": "2026-12-26T16:52:41.307004+03:00",
    "ae332a6dedf52e341498": "2026-12-26T16:54:56.590026+03:00",
    "6726d059a0b55dad8b8d": "2026-12-26T16:54:56.590026+03:00",
    "26cf320656712cffc941": "2026-12-26T16:54:56.590026+03:00",
@@ -148440,7 +148479,13 @@
    "57e3fac3712cc9258593": "2026-12-26T17:08:56.715547+03:00",
    "ded4bd655f495498aece": "2026-12-26T17:08:56.715547+03:00",
    "ee5db58edbca02772b7a": "2026-12-26T17:08:56.715547+03:00",
-   "c09b3f05bcb54e5dd84f": "2026-12-26T17:08:56.715547+03:00"
+   "c09b3f05bcb54e5dd84f": "2026-12-26T17:08:56.715547+03:00",
+   "2a60afebbc94f5296c16": "2026-12-26T17:12:56.525762+03:00",
+   "06b00f8b8cccd2739373": "2026-12-26T17:12:56.525762+03:00",
+   "aae354cecc02e27f5ede": "2026-12-26T17:12:56.525762+03:00",
+   "ba33feb5428d903f8dd7": "2026-12-26T17:12:56.525762+03:00",
+   "d143c202cc0a4a8a9379": "2026-12-26T17:12:56.525762+03:00",
+   "00ad2c0f57b302f6b6ea": "2026-12-26T17:12:56.525762+03:00"
   },
   "image_hashes": [
    "379f5633b1167272",
