@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/basketball/nba/news/golden-steyt-denver-schet-i-rezultat-matcha-regulyarnogo-chempionata-nba-26-dekabrya-2026-2489978/",
   "dendi-v-dota3-budut-raduga-i-babochki-nikakikh-griferov-vse-veselyat-sya-i"
  ],
- "news_i": 3,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1712,7 +1712,7 @@
  "streak_day": {
   "2026-12-20": 2
  },
- "news_next": "2026-12-26T14:44:56.773474+03:00",
+ "news_next": "2026-12-26T14:51:16.442752+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -4234,7 +4234,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-26T14:43:16.703705+03:00",
+  "last_poll": "2026-12-26T14:45:16.442752+03:00",
   "cursor": "1006",
   "posts": [
    {
@@ -147664,13 +147664,13 @@
   "usage_day": "2026-12-26",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 51,
-    "tokens": 52700,
-    "rate_limited": 12
+    "requests": 53,
+    "tokens": 54408,
+    "rate_limited": 13
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 57,
-    "tokens": 81066,
+    "requests": 60,
+    "tokens": 85746,
     "rate_limited": 8
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -147693,67 +147693,34 @@
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1708
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
     "status": 429
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1707
+    "tokens": 1149
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1042
+    "tokens": 1923
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1786
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1890
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 942
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 404
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 2031
+    "tokens": 1608
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/predsedatel-soveta-direktorov-dinamo-ivlev-rasskazal-kak-trener-shvarc-izmenil-atmosferu-v-komande-2489744/",
-    "at": "2026-12-25T08:58:53.841285+00:00",
-    "status": "copyeditor_unavailable",
-    "title": "Председатель совета директоров «Динамо» Ивлев рассказал, как тренер Шварц изменил атмосферу в команде"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/zhurova-o-perehode-v-aziyu-navernoe-dlya-samih-futbolistov-vazhnee-ostatsya-v-evrope-2489743/",
     "at": "2026-12-25T09:01:09.428310+00:00",
@@ -148313,15 +148280,17 @@
     "title": "Lorenof о смерти Dota 2: «Если она [в коронавирус] осталась на плаву, думаю, лет еще 10 будет [жить]»",
     "review_reason": "Большая часть утверждений в тексте не подтверждается предоставленными фрагментами. В источниках нет информации о том, что Dota 2 пережила кризис 2019‑2020‑х годов, связанный с пандемией, нет данных о «поддержке Valve», о «адаптации к меняющимся предпочтениям игроков», а также нет подтверждения того, что Стас Malr1ne Поторак и Игорь iLTW Филатов высказывались именно так, как указано. Поэтому текст ",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/zhurnalist-moretto-cska-interesuetsya-napadayuschim-valensii-duro-2490046/",
+    "at": "2026-12-26T11:45:52.870518+00:00",
+    "status": "editor_rejected",
+    "title": "Журналист Моретто: ЦСКА интересуется нападающим «Валенсии» Дуро",
+    "review_reason": "В тексте присутствуют утверждения, которые не подтверждаются предоставленными фрагментами источника. Например, сведения о статистике Уго Дуро в сезоне 2026/27 (17 матчей, 4 гола, 1 результативная передача) и о том, что после дубля в матче 1/16 финала Кубка Испании у него уже 51 гол за «Валенсию», отсутствуют в фрагментах S1.3 и S1.4 – они относятся к другим сезонам и не содержат такой информации. ",
+    "scores": null
    }
   ],
   "deferred": {
-   "ee5db58edbca02772b7a": "2026-12-26T14:40:29.318942+03:00",
-   "aae354cecc02e27f5ede": "2026-12-26T14:40:29.318942+03:00",
-   "6726d059a0b55dad8b8d": "2026-12-26T14:40:29.318942+03:00",
-   "26cf320656712cffc941": "2026-12-26T14:40:29.318942+03:00",
-   "293422f4ffb70de32957": "2026-12-26T14:40:29.318942+03:00",
-   "96d6f755354d0f813ddc": "2026-12-26T14:40:29.318942+03:00",
    "ddc888b5e1fef14f48e8": "2026-12-26T14:46:39.245506+03:00",
    "09eecc0841865521a4eb": "2026-12-26T14:46:39.245506+03:00",
    "1dd7e747ba4a9a5606cc": "2026-12-26T14:46:39.245506+03:00",
@@ -148339,7 +148308,13 @@
    "8ca66a5c178177cfe7ac": "2026-12-26T14:56:55.923908+03:00",
    "728d11b584a2c010d6de": "2026-12-26T14:56:55.923908+03:00",
    "2a60afebbc94f5296c16": "2026-12-26T14:58:56.773474+03:00",
-   "12107baa90ac6f726520": "2026-12-26T14:58:56.773474+03:00"
+   "12107baa90ac6f726520": "2026-12-26T14:58:56.773474+03:00",
+   "ee5db58edbca02772b7a": "2026-12-26T15:05:16.442752+03:00",
+   "aae354cecc02e27f5ede": "2026-12-26T15:05:16.442752+03:00",
+   "6726d059a0b55dad8b8d": "2026-12-26T15:05:16.442752+03:00",
+   "26cf320656712cffc941": "2026-12-26T15:05:16.442752+03:00",
+   "293422f4ffb70de32957": "2026-12-26T15:05:16.442752+03:00",
+   "96d6f755354d0f813ddc": "2026-12-26T15:05:16.442752+03:00"
   },
   "image_hashes": [
    "00e0e095b7ffffaf",
