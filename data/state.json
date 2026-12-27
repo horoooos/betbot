@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/olich-podelilsya-mneniem-o-buduschem-batrakova-i-kislyaka-2490273/",
   "https://www.sport-express.ru/football/rfpl/news/olich-soglasilsya-by-vozglavit-spartak-kak-igrok-ne-pereshel-by-tuda-no-kak-trener-eto-drugoe-2490270/"
  ],
- "news_i": 6,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1715,7 +1715,7 @@
  "streak_day": {
   "2026-12-20": 2
  },
- "news_next": "2026-12-27T12:12:38.716725+03:00",
+ "news_next": "2026-12-27T12:16:38.212960+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -4272,7 +4272,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-27T12:12:37.873438+03:00",
+  "last_poll": "2026-12-27T12:14:38.212960+03:00",
   "cursor": "1024",
   "posts": [
    {
@@ -147552,35 +147552,17 @@
   "usage_day": "2026-12-27",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 21,
+    "requests": 22,
     "tokens": 21780,
-    "rate_limited": 5
+    "rate_limited": 6
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 21,
-    "tokens": 38984,
+    "requests": 27,
+    "tokens": 48494,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1599
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 857
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 2138
-   },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
@@ -147590,30 +147572,40 @@
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1818
+    "tokens": 1731
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 959
+    "tokens": 979
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1956
+    "tokens": 2150
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1822
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 886
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1942
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/havbek-zenita-maksim-glushenkov-lidiruet-v-rpl-po-kolichestvu-sozdannyh-golevyh-momentov-2489863/",
-    "at": "2026-12-25T16:38:19.347129+00:00",
-    "status": "quality_threshold",
-    "title": "Глушенков лидирует в РПЛ по количеству созданных голевых моментов",
-    "review_reason": "Исправь замечания: not_long_copy. not_long_copy: перескажи своими словами, без длинных прямых цитат; complete_sentences: закончи каждое предложение; balanced_quotes: закрой кавычки; quotes_exact: нельзя менять слова внутри цитаты, передай позицию косвенной речью без кавычек, сохрани атрибуцию мнения исходному спикеру. Факты не меняй.",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/v-serbii-otreagirovali-na-vozmozhnyy-uhod-babicha-iz-spartaka-2489862/",
     "at": "2026-12-25T16:41:26.806491+00:00",
@@ -148183,27 +148175,17 @@
     "title": "В Dota 2 нашли более семи новых эксплойтов — Valve еще не пофиксила старые уязвимости",
     "review_reason": "В абзаце 2 утверждается наличие «авто‑вина», однако в предоставленных фрагментах evidence нет упоминания об этом эксплойте. Отсутствие подтверждения делает новость неполной и недостоверной.",
     "scores": null
+   },
+   {
+    "id": "v-dota-2-nashli-boleye-semi-novykh-yeksploitov-valve-yeshche-ne-pofiksila",
+    "at": "2026-12-27T09:15:19.116134+00:00",
+    "status": "editor_rejected",
+    "title": "В Dota 2 нашли более семи новых эксплойтов — Valve еще не пофиксила старые уязвимости",
+    "review_reason": "В тексте есть утверждения, которые не подтверждены предоставленными фрагментами. Например, в первом абзаце говорится, что Valve пока не исправила ранее обнаруженные уязвимости, но ни один из указанных фрагментов (S1.0‑S1.11) не содержит информации о том, что старые уязвимости остаются незапочинёнными. Поэтому новость не может быть одобрена.",
+    "scores": null
    }
   ],
   "deferred": {
-   "320d1074978aec21a811": "2026-12-27T12:08:06.574780+03:00",
-   "3208fb782b7690df7de8": "2026-12-27T12:08:06.574780+03:00",
-   "e860a66b7fc495a561ac": "2026-12-27T12:08:06.574780+03:00",
-   "41f03337e493b5d6e989": "2026-12-27T12:08:06.574780+03:00",
-   "987390448b82c5ad742d": "2026-12-27T12:08:06.574780+03:00",
-   "bc434791d9506da5ddbf": "2026-12-27T12:08:06.574780+03:00",
-   "9746c3177d79940e5529": "2026-12-27T12:12:06.314333+03:00",
-   "3edc4b1473438aa94d89": "2026-12-27T12:12:06.314333+03:00",
-   "86fcaf1d0b29574442ba": "2026-12-27T12:12:06.314333+03:00",
-   "8851cb3b37a7ffb46dd9": "2026-12-27T12:12:06.314333+03:00",
-   "e429424072c6d3ae1dbe": "2026-12-27T12:12:06.314333+03:00",
-   "037a1e65b7eca2499112": "2026-12-27T12:12:06.314333+03:00",
-   "f0bd8b5c4ec822d6601b": "2026-12-27T12:14:06.795098+03:00",
-   "3dbec59c906bd856d937": "2026-12-27T12:14:06.795098+03:00",
-   "f9714d1f28e4cf596333": "2026-12-27T12:14:06.795098+03:00",
-   "8fc889e5d53cbb728538": "2026-12-27T12:14:06.795098+03:00",
-   "0341a4054192ea480c3d": "2026-12-27T12:14:06.795098+03:00",
-   "6c88a8558da98fa2ca7b": "2026-12-27T12:14:06.795098+03:00",
    "8205fb06f60b2a986370": "2026-12-27T12:18:05.926751+03:00",
    "d60a39f7126b0a72fd8d": "2026-12-27T12:18:05.926751+03:00",
    "e90b2b8f28c3895a8f7e": "2026-12-27T12:18:05.926751+03:00",
@@ -148216,7 +148198,13 @@
    "d96785b9a039c2724d5d": "2026-12-27T12:20:06.770275+03:00",
    "5633b3964fde523aa9b1": "2026-12-27T12:20:06.770275+03:00",
    "02a617f940788bed6b76": "2026-12-27T12:26:38.716725+03:00",
-   "19a843fb4f296213642a": "2026-12-27T12:26:38.716725+03:00"
+   "19a843fb4f296213642a": "2026-12-27T12:26:38.716725+03:00",
+   "9746c3177d79940e5529": "2026-12-27T12:34:38.212960+03:00",
+   "3edc4b1473438aa94d89": "2026-12-27T12:34:38.212960+03:00",
+   "86fcaf1d0b29574442ba": "2026-12-27T12:34:38.212960+03:00",
+   "8851cb3b37a7ffb46dd9": "2026-12-27T12:34:38.212960+03:00",
+   "e429424072c6d3ae1dbe": "2026-12-27T12:34:38.212960+03:00",
+   "037a1e65b7eca2499112": "2026-12-27T12:34:38.212960+03:00"
   },
   "image_hashes": [
    "00094848b83b4921",
