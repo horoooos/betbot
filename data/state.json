@@ -1715,7 +1715,7 @@
  "streak_day": {
   "2026-12-27": 1
  },
- "news_next": "2026-12-28T00:12:24.012335+03:00",
+ "news_next": "2026-12-28T00:16:23.182668+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -4106,7 +4106,7 @@
   "external_sources": {
    "providers": {
     "legalbet": {
-     "at": "2026-12-27T20:43:49.101000+00:00",
+     "at": "2026-12-27T21:14:23.182668+00:00",
      "status": "ok",
      "discovered": 1,
      "pages": 1,
@@ -4117,18 +4117,18 @@
      "contexts": 1
     },
     "livesport": {
-     "at": "2026-12-27T20:43:49.101000+00:00",
+     "at": "2026-12-27T21:14:23.182668+00:00",
      "status": "ok",
      "discovered": 10,
      "pages": 6,
      "opinions": 2,
      "mapped": 1,
      "articles_available": 16,
-     "next_offset": 9,
-     "contexts": 4
+     "next_offset": 15,
+     "contexts": 5
     },
     "metaratings": {
-     "at": "2026-12-27T20:43:49.101000+00:00",
+     "at": "2026-12-27T21:14:23.182668+00:00",
      "status": "ok",
      "discovered": 6,
      "pages": 6,
@@ -4139,7 +4139,7 @@
      "contexts": 6
     },
     "rb": {
-     "at": "2026-12-27T20:43:49.101000+00:00",
+     "at": "2026-12-27T21:14:23.182668+00:00",
      "status": "markup_changed",
      "discovered": 0,
      "pages": 0,
@@ -4148,7 +4148,7 @@
      "articles_available": 0
     },
     "vseprosport": {
-     "at": "2026-12-27T20:43:49.101000+00:00",
+     "at": "2026-12-27T21:14:23.182668+00:00",
      "status": "ok",
      "discovered": 2,
      "pages": 2,
@@ -4292,7 +4292,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-28T00:12:23.037005+03:00",
+  "last_poll": "2026-12-28T00:14:23.182668+03:00",
   "cursor": "1035",
   "posts": [
    {
@@ -147686,13 +147686,13 @@
   "usage_day": "2026-12-28",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 2,
-    "tokens": 1596,
-    "rate_limited": 1
+    "requests": 4,
+    "tokens": 3126,
+    "rate_limited": 2
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 2,
-    "tokens": 2992,
+    "requests": 6,
+    "tokens": 8253,
     "rate_limited": 0
    }
   },
@@ -147701,7 +147701,7 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1596
+    "tokens": 1530
    },
    {
     "provider": "GROQ_KEY",
@@ -147712,23 +147712,28 @@
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 993
+    "tokens": 996
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1999
+    "tokens": 1636
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1730
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 899
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/tureckie-smi-galatasaray-hochet-arendovat-kislyaka-u-cska-s-obyazatelnym-vykupom-za-25-millionov-evro-2490004/",
-    "at": "2026-12-26T08:13:11.152969+00:00",
-    "status": "published",
-    "title": "Турецкие СМИ: «Галатасарай» хочет арендовать Кисляка у ЦСКА с обязательным выкупом за 25 миллионов евро",
-    "message_id": 13650
-   },
    {
     "id": "dendi-v-dota3-budut-raduga-i-babochki-nikakikh-griferov-vse-veselyat-sya-i",
     "at": "2026-12-26T08:46:42.967896+00:00",
@@ -148287,14 +148292,17 @@
     "at": "2026-12-27T21:09:07.473940+00:00",
     "status": "photo_unavailable",
     "title": "Булойчик о назначении главным тренером «Акрона»: «Настоящий вызов для меня»"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-cska-predlozhil-fenerbahche-15-millionov-evro-za-napadayuschego-aktyurkoglu-2490502/",
+    "at": "2026-12-27T21:15:10.647187+00:00",
+    "status": "editor_rejected",
+    "title": "Источник: ЦСКА предложил «Фенербахче» 15 миллионов евро за нападающего Актюркоглу",
+    "review_reason": "Некоторые утверждения в тексте не подтверждены источником: игрок выступает за «Фенербахче» с сентября 2025 года (S1.4), что противоречит текущей дате и не может быть подтверждено. Кроме того, в тексте присутствуют несоответствия и избыточные ссылки, не подтверждающие все детали.",
+    "scores": null
    }
   ],
   "deferred": {
-   "5dcf6c0abbc2902854e6": "2026-12-28T00:10:44.410484+03:00",
-   "ba63ff54f926b7a16f27": "2026-12-28T00:10:44.410484+03:00",
-   "f588954c037c9e5d8c55": "2026-12-28T00:10:44.410484+03:00",
-   "6b5a0a776e2d5a70c3e6": "2026-12-28T00:10:44.410484+03:00",
-   "62f665f77c640a1bf088": "2026-12-28T00:10:44.410484+03:00",
    "121dc3cddc79092ad028": "2026-12-28T00:18:44.531184+03:00",
    "a2ccefdc2b2d21d3d7e6": "2026-12-28T00:18:44.531184+03:00",
    "6446a8fa8173dbd83cd4": "2026-12-28T00:18:44.531184+03:00",
@@ -148317,7 +148325,13 @@
    "153d5c2625017654c85e": "2026-12-28T00:30:24.012335+03:00",
    "38a87c781dcc0b5ed18e": "2026-12-28T00:30:24.012335+03:00",
    "d26eb1606b612bf06484": "2026-12-28T00:30:24.012335+03:00",
-   "d4e386e99256ab37620b": "2026-12-28T00:30:24.012335+03:00"
+   "d4e386e99256ab37620b": "2026-12-28T00:30:24.012335+03:00",
+   "d427fcd041fd1870eafb": "2026-12-28T00:34:23.182668+03:00",
+   "5dcf6c0abbc2902854e6": "2026-12-28T00:34:23.182668+03:00",
+   "ba63ff54f926b7a16f27": "2026-12-28T00:34:23.182668+03:00",
+   "8b0a2302a59dabd9672f": "2026-12-28T00:34:23.182668+03:00",
+   "f588954c037c9e5d8c55": "2026-12-28T00:34:23.182668+03:00",
+   "6b5a0a776e2d5a70c3e6": "2026-12-28T00:34:23.182668+03:00"
   },
   "image_hashes": [
    "7d39393353733105",
