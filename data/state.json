@@ -1574,7 +1574,7 @@
  "value_day": "2026-12-27",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-27",
- "site_stamp": "1989|13763|2026-12-27 20|6|230c3fa5ff65465a",
+ "site_stamp": "1990|13765|2026-12-27 21|6|31515e831c2f7883",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1587,7 +1587,7 @@
    "NBA|401910206"
   ]
  },
- "value_check": "2026-12-27-6",
+ "value_check": "2026-12-27-7",
  "express_risk": {
   "msg": 13759,
   "legs": [
@@ -1761,7 +1761,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 13763,
+ "dz_last": 13765,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -4106,7 +4106,7 @@
   "external_sources": {
    "providers": {
     "legalbet": {
-     "at": "2026-12-27T17:33:58.721157+00:00",
+     "at": "2026-12-27T18:10:22.093694+00:00",
      "status": "ok",
      "discovered": 1,
      "pages": 1,
@@ -4117,38 +4117,38 @@
      "contexts": 1
     },
     "livesport": {
-     "at": "2026-12-27T17:33:58.721157+00:00",
+     "at": "2026-12-27T18:10:22.093694+00:00",
      "status": "ok",
-     "discovered": 8,
+     "discovered": 7,
      "pages": 6,
      "opinions": 4,
      "mapped": 2,
      "articles_available": 16,
-     "next_offset": 6,
-     "contexts": 4
+     "next_offset": 12,
+     "contexts": 6
     },
     "metaratings": {
-     "at": "2026-12-27T17:33:58.721157+00:00",
+     "at": "2026-12-27T18:10:22.093694+00:00",
      "status": "ok",
      "discovered": 9,
      "pages": 6,
-     "opinions": 20,
+     "opinions": 24,
      "mapped": 0,
      "articles_available": 28,
-     "next_offset": 12,
-     "contexts": 5
+     "next_offset": 9,
+     "contexts": 6
     },
     "rb": {
-     "at": "2026-12-27T17:33:58.721157+00:00",
-     "status": "unavailable",
+     "at": "2026-12-27T18:10:22.093694+00:00",
+     "status": "markup_changed",
      "discovered": 0,
      "pages": 0,
      "opinions": 0,
      "mapped": 0,
-     "error": "ConnectTimeout"
+     "articles_available": 0
     },
     "vseprosport": {
-     "at": "2026-12-27T17:33:58.721157+00:00",
+     "at": "2026-12-27T18:10:22.093694+00:00",
      "status": "ok",
      "discovered": 5,
      "pages": 5,
@@ -4161,7 +4161,7 @@
    },
    "opinions": 357,
    "snapshots": 0,
-   "contexts": 1143,
+   "contexts": 1144,
    "model": {
     "weight": 0.0,
     "status": "collecting",
@@ -4285,14 +4285,14 @@
     "dota2": 50
    }
   },
-  "error": "No public sport feed could be read: 403 Client Error: Forbidden for url: https://stavka.tv/predictions/soccer; 403 Client Error: Forbidden for url: https://stavka.tv/matches/soccer",
+  "error": "No public sport feed could be read: HTTPSConnectionPool(host='stavka.tv', port=443): Max retries exceeded with url: /predictions/soccer (Caused by ConnectTimeoutError(<HTTPSConnection(host='stavka; HTTPSConnectionPool(host='stavka.tv', port",
   "tips": 61255,
   "snapshots": 1363,
   "unmapped_markets": 90563,
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-27T20:55:58.933540+03:00",
+  "last_poll": "2026-12-27T21:10:22.093694+03:00",
   "cursor": "1034",
   "posts": [
    {
@@ -5209,7 +5209,7 @@
    "401899470": "post",
    "401878905": "post",
    "401885351": "post",
-   "401899476": "in",
+   "401899476": "post",
    "401879195": "in",
    "401878904": "in",
    "401878900": "pre",
@@ -5236,21 +5236,6 @@
   }
  },
  "forecast_decisions": {
-  "football|RSA|401901987": {
-   "reason": "edge_below_minimum",
-   "checked_at": "2026-12-15T17:15:33.611955+00:00",
-   "kickoff": "2026-12-15T20:30:00+03:00",
-   "sport": "football",
-   "id": "401901987",
-   "home": "Кайзер Чифс",
-   "away": "TS Galaxy FC",
-   "priced_markets": 7,
-   "market": "П1",
-   "probability": 0.6187,
-   "odds": 1.5,
-   "edge": -0.07195,
-   "estimated": false
-  },
   "football|RSA|401901991": {
    "reason": "edge_below_minimum",
    "checked_at": "2026-12-15T17:15:34.310694+00:00",
@@ -12795,6 +12780,21 @@
    "odds": 2.02,
    "edge": -0.0807,
    "estimated": false
+  },
+  "football|E0|401878735": {
+   "reason": "no_qualified_real_market",
+   "checked_at": "2026-12-27T18:11:14.683331+00:00",
+   "kickoff": "2026-12-27T22:00:00+03:00",
+   "sport": "football",
+   "id": "401878735",
+   "home": "Кристал Пэлас",
+   "away": "Арсенал",
+   "priced_markets": 5,
+   "market": "П2 и ТБ 1.5",
+   "probability": 0.5719,
+   "odds": 1.63,
+   "edge": -0.0678,
+   "estimated": true
   }
  },
  "source_trial": {
