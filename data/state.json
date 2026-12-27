@@ -1574,7 +1574,7 @@
  "value_day": "2026-12-27",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-27",
- "site_stamp": "1989|13759|2026-12-27 20|6|477e08924f0f4772",
+ "site_stamp": "1989|13761|2026-12-27 20|6|230c3fa5ff65465a",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1761,7 +1761,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 13759,
+ "dz_last": 13761,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -4290,7 +4290,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-27T20:27:58.647845+03:00",
+  "last_poll": "2026-12-27T20:29:58.323895+03:00",
   "cursor": "1033",
   "posts": [
    {
@@ -5234,21 +5234,6 @@
   }
  },
  "forecast_decisions": {
-  "football|RSA|401901988": {
-   "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-15T17:15:32.801567+00:00",
-   "kickoff": "2026-12-15T20:30:00+03:00",
-   "sport": "football",
-   "id": "401901988",
-   "home": "Марицбург Юнайтед",
-   "away": "Marumo Gallants",
-   "priced_markets": 6,
-   "market": "ТМ 2.5",
-   "probability": 0.6554,
-   "odds": 1.42,
-   "edge": -0.06933,
-   "estimated": true
-  },
   "football|RSA|401901987": {
    "reason": "edge_below_minimum",
    "checked_at": "2026-12-15T17:15:33.611955+00:00",
@@ -12792,6 +12777,22 @@
    "odds": 1.59,
    "edge": -0.07176,
    "estimated": true
+  },
+  "football|I2|401899472": {
+   "reason": "published",
+   "checked_at": "2026-12-27T17:30:29.801355+00:00",
+   "kickoff": "2026-12-27T21:30:00+03:00",
+   "sport": "football",
+   "id": "401899472",
+   "home": "Сампдория",
+   "away": "Верона",
+   "market": "ТБ 2.5",
+   "strategy": "external_trial",
+   "source_count": 1,
+   "probability": 0.4551,
+   "odds": 2.02,
+   "edge": -0.0807,
+   "estimated": false
   }
  },
  "source_trial": {
@@ -82323,6 +82324,40 @@
        "published_at": "2026-12-24T21:41:00+00:00",
        "observed_at": "2026-12-27T00:37:41.373474+00:00",
        "odds": 2.1,
+       "price_kind": "author_recorded"
+      }
+     ]
+    }
+   },
+   "football|I2|401899472": {
+    "status": "open",
+    "id": "401899472",
+    "sport": "football",
+    "div": "I2",
+    "kickoff": "2026-12-27T21:30:00+03:00",
+    "published_at": "2026-12-27T17:30:26.274984+00:00",
+    "msg_id": 13760,
+    "tip": {
+     "key": "O25",
+     "label": "ТБ 2.5",
+     "p": 0.4551,
+     "odds": 2.02,
+     "est": false,
+     "stake": 0.5,
+     "strategy": "external_trial",
+     "selection_mode": "external_fallback",
+     "trial_expires_at": null,
+     "probability_origin": "baseline_model",
+     "model_edge": -0.08071,
+     "source_count": 1,
+     "source_refs": [
+      {
+       "author": "expert:василии пинаев",
+       "provider": "livesport",
+       "source": "https://www.livesport.ru/tips/football/2026/12/27/sampdoria-hellas-verona/",
+       "published_at": "2026-12-26T08:30:00+00:00",
+       "observed_at": "2026-12-27T02:09:42.428178+00:00",
+       "odds": 2.08,
        "price_kind": "author_recorded"
       }
      ]
