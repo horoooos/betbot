@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/transfers/news/istochnik-barselona-a-takzhe-kluby-apl-i-serii-a-pretenduyut-na-shelderupa-iz-benfiki-2490414/",
   "dima-o-zont1x-dumayu-on-khorosho-by-smotrelsya-v-navi"
  ],
- "news_i": 3,
+ "news_i": 4,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1715,7 +1715,7 @@
  "streak_day": {
   "2026-12-27": 1
  },
- "news_next": "2026-12-27T23:56:44.410484+03:00",
+ "news_next": "2026-12-28T00:00:44.531184+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -4292,7 +4292,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-27T23:56:44.288138+03:00",
+  "last_poll": "2026-12-27T23:58:44.531184+03:00",
   "cursor": "1035",
   "posts": [
    {
@@ -5232,21 +5232,6 @@
   }
  },
  "forecast_decisions": {
-  "tennis|WTA|187593": {
-   "reason": "no_real_odds",
-   "checked_at": "2026-12-15T18:40:17.333388+00:00",
-   "kickoff": "2026-12-15T21:45:00+03:00",
-   "sport": "tennis",
-   "id": "187593",
-   "home": "Анна-Лена Фридзам",
-   "away": "Тамара Корпач",
-   "priced_markets": 0,
-   "market": "Будет 2 сета",
-   "probability": 0.5678,
-   "odds": 1.64,
-   "edge": -0.06881,
-   "estimated": true
-  },
   "football|E2|401880825": {
    "reason": "no_qualified_real_market",
    "checked_at": "2026-12-15T19:38:24.232974+00:00",
@@ -12790,6 +12775,21 @@
    "probability": 0.6597,
    "odds": 1.41,
    "edge": -0.06982,
+   "estimated": true
+  },
+  "hockey|NHL|401893007": {
+   "reason": "no_qualified_real_market",
+   "checked_at": "2026-12-27T20:59:03.171588+00:00",
+   "kickoff": "2026-12-28T01:00:00+03:00",
+   "sport": "hockey",
+   "id": "401893007",
+   "home": "Сент-Луис",
+   "away": "Рейнджерс",
+   "priced_markets": 4,
+   "market": "ТМ 7.5",
+   "probability": 0.6522,
+   "odds": 1.43,
+   "edge": -0.06735,
    "estimated": true
   }
  },
@@ -147731,13 +147731,13 @@
   "usage_day": "2026-12-27",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 93,
+    "requests": 94,
     "tokens": 101500,
-    "rate_limited": 15
+    "rate_limited": 16
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 73,
-    "tokens": 123665,
+    "requests": 75,
+    "tokens": 126253,
     "rate_limited": 0
    }
   },
@@ -147745,30 +147745,22 @@
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1593
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 868
+    "status": 429
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1930
+    "tokens": 1613
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 975
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/simvolicheskaya-sbornaya-pervoy-chasti-sezona-po-versii-olega-ivanova-2489985/",
-    "at": "2026-12-26T07:38:35.975110+00:00",
-    "status": "published",
-    "title": "Символическая сборная первой части сезона по версии Олега Иванова",
-    "message_id": 13648
-   },
    {
     "id": "dendi-v-dota3-budut-raduga-i-babochki-nikakikh-griferov-vse-veselyat-sya-i",
     "at": "2026-12-26T08:12:10.677416+00:00",
@@ -148330,21 +148322,15 @@
     "at": "2026-12-27T20:44:57.543968+00:00",
     "status": "photo_unavailable",
     "title": "Булойчик о назначении главным тренером «Акрона»: «Настоящий вызов для меня»"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-cska-predlozhil-fenerbahche-15-millionov-evro-za-napadayuschego-aktyurkoglu-2490502/",
+    "at": "2026-12-27T20:59:23.570312+00:00",
+    "status": "copyeditor_unavailable",
+    "title": "Источник: ЦСКА предложил «Фенербахче» 15 миллионов евро за нападающего Актюркоглу"
    }
   ],
   "deferred": {
-   "121dc3cddc79092ad028": "2026-12-27T23:53:06.156617+03:00",
-   "a2ccefdc2b2d21d3d7e6": "2026-12-27T23:53:06.156617+03:00",
-   "6446a8fa8173dbd83cd4": "2026-12-27T23:53:06.156617+03:00",
-   "601181275a8bb471b339": "2026-12-27T23:53:06.156617+03:00",
-   "926ad10eaab4eebd4244": "2026-12-27T23:53:06.156617+03:00",
-   "d427fcd041fd1870eafb": "2026-12-27T23:53:06.156617+03:00",
-   "208cb40c3c2179bdd0d7": "2026-12-27T23:57:05.783625+03:00",
-   "e19edfccfbf863db47cc": "2026-12-27T23:57:05.783625+03:00",
-   "c012c1552c18c0b9d175": "2026-12-27T23:57:05.783625+03:00",
-   "5a58db52d33df5a67a5e": "2026-12-27T23:57:05.783625+03:00",
-   "99a3786c0b1f21bf6d08": "2026-12-27T23:57:05.783625+03:00",
-   "fc8e19937a386b93e75d": "2026-12-27T23:57:05.783625+03:00",
    "f119681da1f74d82e8cd": "2026-12-28T00:03:49.101000+03:00",
    "f3aa8bd4c31696e6b77f": "2026-12-28T00:03:49.101000+03:00",
    "3cb544d34d2dfaa665a1": "2026-12-28T00:03:49.101000+03:00",
@@ -148361,7 +148347,13 @@
    "ba63ff54f926b7a16f27": "2026-12-28T00:10:44.410484+03:00",
    "f588954c037c9e5d8c55": "2026-12-28T00:10:44.410484+03:00",
    "6b5a0a776e2d5a70c3e6": "2026-12-28T00:10:44.410484+03:00",
-   "62f665f77c640a1bf088": "2026-12-28T00:10:44.410484+03:00"
+   "62f665f77c640a1bf088": "2026-12-28T00:10:44.410484+03:00",
+   "121dc3cddc79092ad028": "2026-12-28T00:18:44.531184+03:00",
+   "a2ccefdc2b2d21d3d7e6": "2026-12-28T00:18:44.531184+03:00",
+   "6446a8fa8173dbd83cd4": "2026-12-28T00:18:44.531184+03:00",
+   "23e904d41854a5632f02": "2026-12-28T00:18:44.531184+03:00",
+   "926ad10eaab4eebd4244": "2026-12-28T00:18:44.531184+03:00",
+   "d427fcd041fd1870eafb": "2026-12-28T00:08:44.531184+03:00"
   },
   "image_hashes": [
    "7d39393353733105",
