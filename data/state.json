@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/transfers/news/istochnik-barselona-a-takzhe-kluby-apl-i-serii-a-pretenduyut-na-shelderupa-iz-benfiki-2490414/",
   "dima-o-zont1x-dumayu-on-khorosho-by-smotrelsya-v-navi"
  ],
- "news_i": 0,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1715,7 +1715,7 @@
  "streak_day": {
   "2026-12-27": 1
  },
- "news_next": "2026-12-27T23:39:05.783625+03:00",
+ "news_next": "2026-12-27T23:45:49.101000+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -4106,7 +4106,7 @@
   "external_sources": {
    "providers": {
     "legalbet": {
-     "at": "2026-12-27T20:13:06.174495+00:00",
+     "at": "2026-12-27T20:43:49.101000+00:00",
      "status": "ok",
      "discovered": 1,
      "pages": 1,
@@ -4117,18 +4117,18 @@
      "contexts": 1
     },
     "livesport": {
-     "at": "2026-12-27T20:13:06.174495+00:00",
+     "at": "2026-12-27T20:43:49.101000+00:00",
      "status": "ok",
      "discovered": 10,
      "pages": 6,
-     "opinions": 4,
-     "mapped": 2,
+     "opinions": 2,
+     "mapped": 1,
      "articles_available": 16,
-     "next_offset": 13,
-     "contexts": 5
+     "next_offset": 9,
+     "contexts": 4
     },
     "metaratings": {
-     "at": "2026-12-27T20:13:06.174495+00:00",
+     "at": "2026-12-27T20:43:49.101000+00:00",
      "status": "ok",
      "discovered": 6,
      "pages": 6,
@@ -4139,18 +4139,16 @@
      "contexts": 6
     },
     "rb": {
-     "at": "2026-12-27T20:13:06.174495+00:00",
-     "status": "ok",
-     "discovered": 1,
-     "pages": 1,
+     "at": "2026-12-27T20:43:49.101000+00:00",
+     "status": "markup_changed",
+     "discovered": 0,
+     "pages": 0,
      "opinions": 0,
      "mapped": 0,
-     "articles_available": 1,
-     "next_offset": 1,
-     "contexts": 0
+     "articles_available": 0
     },
     "vseprosport": {
-     "at": "2026-12-27T20:13:06.174495+00:00",
+     "at": "2026-12-27T20:43:49.101000+00:00",
      "status": "ok",
      "discovered": 2,
      "pages": 2,
@@ -4287,14 +4285,14 @@
     "dota2": 50
    }
   },
-  "error": "No public sport feed could be read: HTTPSConnectionPool(host='stavka.tv', port=443): Max retries exceeded with url: /predictions/soccer (Caused by ConnectTimeoutError(<HTTPSConnection(host='stavka; HTTPSConnectionPool(host='stavka.tv', port",
+  "error": "No public sport feed could be read: 403 Client Error: Forbidden for url: https://stavka.tv/predictions/soccer; 403 Client Error: Forbidden for url: https://stavka.tv/matches/soccer",
   "tips": 61255,
   "snapshots": 1363,
   "unmapped_markets": 90563,
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-27T23:39:05.321156+03:00",
+  "last_poll": "2026-12-27T23:43:49.101000+03:00",
   "cursor": "1035",
   "posts": [
    {
@@ -5181,7 +5179,7 @@
    "401893009": "pre",
    "401893010": "pre",
    "401893011": "pre",
-   "401910195": "pre",
+   "401910195": "in",
    "401910196": "pre",
    "401910197": "pre",
    "401910198": "pre",
@@ -147733,13 +147731,13 @@
   "usage_day": "2026-12-27",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 91,
-    "tokens": 99039,
+    "requests": 93,
+    "tokens": 101500,
     "rate_limited": 15
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 72,
-    "tokens": 121735,
+    "requests": 73,
+    "tokens": 123665,
     "rate_limited": 0
    }
   },
@@ -147748,52 +147746,22 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1477
+    "tokens": 1593
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 814
+    "tokens": 868
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1557
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1578
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 429
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 909
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1688
+    "tokens": 1930
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-krasnodaru-interesen-eks-forvard-zenita-kasserra-2489984/",
-    "at": "2026-12-26T07:02:55.044381+00:00",
-    "status": "published",
-    "title": "Источник: «Краснодару» интересен экс-форвард «Зенита» Кассьерра",
-    "message_id": 13647
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/simvolicheskaya-sbornaya-pervoy-chasti-sezona-po-versii-olega-ivanova-2489985/",
     "at": "2026-12-26T07:38:35.975110+00:00",
@@ -148356,18 +148324,15 @@
     "title": "Источник: ЦСКА предложил «Фенербахче» 15 миллионов евро за нападающего Актюркоглу",
     "review_reason": "Некоторые утверждения в тексте не подтверждены источниками: игрок не может выступать за «Фенербахче» с сентября 2025 года (это будущее событие), а информация о текущем месте в таблице РПЛ (S1.8) не относится к трансферу и не подтверждает заявленные факты. Поэтому новость не может быть одобрена.",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/buloychik-o-naznachenii-glavnym-trenerom-akrona-nastoyaschiy-vyzov-dlya-menya-2490434/",
+    "at": "2026-12-27T20:44:57.543968+00:00",
+    "status": "photo_unavailable",
+    "title": "Булойчик о назначении главным тренером «Акрона»: «Настоящий вызов для меня»"
    }
   ],
   "deferred": {
-   "f3aa8bd4c31696e6b77f": "2026-12-27T23:37:05.964658+03:00",
-   "3cb544d34d2dfaa665a1": "2026-12-27T23:37:05.964658+03:00",
-   "6f68d993e6624e4b6efa": "2026-12-27T23:37:05.964658+03:00",
-   "39eacb298a3e50939cea": "2026-12-27T23:37:05.964658+03:00",
-   "3eb5ed506e183ce2931c": "2026-12-27T23:37:05.964658+03:00",
-   "d0058139cd3563f632b0": "2026-12-27T23:37:05.964658+03:00",
-   "f588954c037c9e5d8c55": "2026-12-27T23:39:06.110602+03:00",
-   "6b5a0a776e2d5a70c3e6": "2026-12-27T23:39:06.110602+03:00",
-   "62f665f77c640a1bf088": "2026-12-27T23:39:06.110602+03:00",
    "121dc3cddc79092ad028": "2026-12-27T23:53:06.156617+03:00",
    "a2ccefdc2b2d21d3d7e6": "2026-12-27T23:53:06.156617+03:00",
    "6446a8fa8173dbd83cd4": "2026-12-27T23:53:06.156617+03:00",
@@ -148379,7 +148344,13 @@
    "c012c1552c18c0b9d175": "2026-12-27T23:57:05.783625+03:00",
    "5a58db52d33df5a67a5e": "2026-12-27T23:57:05.783625+03:00",
    "99a3786c0b1f21bf6d08": "2026-12-27T23:57:05.783625+03:00",
-   "fc8e19937a386b93e75d": "2026-12-27T23:57:05.783625+03:00"
+   "fc8e19937a386b93e75d": "2026-12-27T23:57:05.783625+03:00",
+   "f119681da1f74d82e8cd": "2026-12-28T00:03:49.101000+03:00",
+   "f3aa8bd4c31696e6b77f": "2026-12-28T00:03:49.101000+03:00",
+   "3cb544d34d2dfaa665a1": "2026-12-28T00:03:49.101000+03:00",
+   "6f68d993e6624e4b6efa": "2026-12-28T00:03:49.101000+03:00",
+   "39eacb298a3e50939cea": "2026-12-28T00:03:49.101000+03:00",
+   "3eb5ed506e183ce2931c": "2026-12-28T00:03:49.101000+03:00"
   },
   "image_hashes": [
    "7d39393353733105",
