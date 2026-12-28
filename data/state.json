@@ -508,7 +508,7 @@
   "furia-navi-i-team-vitality-poluchili-invaity-na-pgl-lodz-2027",
   "https://www.sport-express.ru/football/rfpl/news/v-fakele-ocenili-progress-bardacheva-igraya-za-nashu-komandu-on-popal-v-desyatku-luchshih-molodyh-zaschitnikov-mira-2490639/"
  ],
- "news_i": 0,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1574,7 +1574,7 @@
  "value_day": "2026-12-28",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-28",
- "site_stamp": "1995|13797|2026-12-28 14|6|c9b2c4544804072a",
+ "site_stamp": "1995|13797|2026-12-28 15|6|c9b2c4544804072a",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1587,7 +1587,7 @@
    "NBA|401910206"
   ]
  },
- "value_check": "2026-12-28-4",
+ "value_check": "2026-12-28-5",
  "express_risk": {
   "msg": 13759,
   "legs": [
@@ -1717,7 +1717,7 @@
  "streak_day": {
   "2026-12-28": 1
  },
- "news_next": "2026-12-28T15:01:38.824662+03:00",
+ "news_next": "2026-12-28T15:04:19.818977+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -2105,7 +2105,7 @@
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
  "vk_story_last": 13796,
- "vk_story_err": "VK stories: сохранение не вернуло историю",
+ "vk_story_err": "Результат сохранения истории неизвестен; повторная публикация остановлена до проверки",
  "push_weekly": "2026-52",
  "vk_story_at": 1798453691.1219807,
  "vk_story_url": "https://vk.com/story-228963529_456239529",
@@ -4308,7 +4308,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-28T14:59:38.824662+03:00",
+  "last_poll": "2026-12-28T15:02:19.818977+03:00",
   "cursor": "1040",
   "posts": [
    {
@@ -5189,7 +5189,8 @@
    "401910217": "pre",
    "401910218": "pre",
    "401910219": "pre",
-   "401892112": "pre"
+   "401892112": "pre",
+   "401879666": "pre"
   },
   "daily": {
    "day": "2026-12-28"
@@ -147926,13 +147927,13 @@
   "usage_day": "2026-12-28",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 32,
-    "tokens": 28799,
-    "rate_limited": 11
+    "requests": 36,
+    "tokens": 33198,
+    "rate_limited": 12
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 40,
-    "tokens": 57619,
+    "requests": 43,
+    "tokens": 62554,
     "rate_limited": 1
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -147956,18 +147957,45 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1421
+    "tokens": 1633
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 899
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1957
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1867
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 988
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1990
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/zhurnalist-moretto-cska-interesuetsya-napadayuschim-valensii-duro-2490046/",
-    "at": "2026-12-26T11:45:52.870518+00:00",
-    "status": "editor_rejected",
-    "title": "Журналист Моретто: ЦСКА интересуется нападающим «Валенсии» Дуро",
-    "review_reason": "В тексте присутствуют утверждения, которые не подтверждаются предоставленными фрагментами источника. Например, сведения о статистике Уго Дуро в сезоне 2026/27 (17 матчей, 4 гола, 1 результативная передача) и о том, что после дубля в матче 1/16 финала Кубка Испании у него уже 51 гол за «Валенсию», отсутствуют в фрагментах S1.3 и S1.4 – они относятся к другим сезонам и не содержат такой информации. ",
-    "scores": null
-   },
    {
     "id": "lorenof-o-smerti-dota-2-yesli-ona-v-koronavirus-ostalas-na-plavu-dumayu-let",
     "at": "2026-12-26T12:02:41.392306+00:00",
@@ -148526,21 +148554,29 @@
     "at": "2026-12-28T12:00:49.006916+00:00",
     "status": "no_valid_draft",
     "title": "Virtus.pro встретится с LUNTIKI в первом матче отборочных на BLAST Bounty Winter 2027"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-galatasaray-hochet-arendovat-kislyaka-u-cska-s-obyazatelstvom-vykupa-posle-pyati-matchey-2490649/",
+    "at": "2026-12-28T12:03:30.549857+00:00",
+    "status": "editor_rejected",
+    "title": "Источник: «Галатасарай» хочет арендовать Кисляка у ЦСКА с обязательством выкупа после пяти матчей",
+    "review_reason": "Большая часть утверждений в тексте не подтверждается предоставленными фрагментами. Например, в абзаце 0 упоминается обязательство выкупа после пяти матчей, но в источниках указано лишь, что выкуп обязателен, если игрок проведёт пять матчей (S1.2) – нет подтверждения формулировки «обязательство выкупа игрока после пяти матчей за новую команду». В абзаце 1 говорится о сезоне‑2026/27, количестве матч",
+    "scores": null
    }
   ],
   "deferred": {
-   "e2ee234c04c9587ead05": "2026-12-28T15:01:00.784284+03:00",
-   "ddeef808b29082086306": "2026-12-28T15:01:00.784284+03:00",
-   "fcea1bd420b0f51f289d": "2026-12-28T15:01:00.784284+03:00",
-   "3407a8ea3fdb96b64c71": "2026-12-28T15:01:00.784284+03:00",
-   "45657da316ea0f143ecf": "2026-12-28T15:01:00.784284+03:00",
-   "45dd1db4aca4b4b5c440": "2026-12-28T15:01:00.784284+03:00",
    "748524e5138adc8e3bb6": "2026-12-28T15:19:38.824662+03:00",
    "4ac8daf719c65a11de84": "2026-12-28T15:19:38.824662+03:00",
    "e2c0ef30f544f0c433ba": "2026-12-28T15:19:38.824662+03:00",
    "c108d2416f81418cbfef": "2026-12-28T15:19:38.824662+03:00",
    "8c0287507ebb6687e496": "2026-12-28T15:19:38.824662+03:00",
-   "f478ce3e5166ffc39d2a": "2026-12-28T15:09:38.824662+03:00"
+   "f478ce3e5166ffc39d2a": "2026-12-28T15:09:38.824662+03:00",
+   "56257380079cf742687a": "2026-12-28T15:22:19.818977+03:00",
+   "70ac3d743ab87e75837d": "2026-12-28T15:22:19.818977+03:00",
+   "22abfd7c6a97cfe5977d": "2026-12-28T15:22:19.818977+03:00",
+   "e7513d96c8322f2281d4": "2026-12-28T15:22:19.818977+03:00",
+   "e2ee234c04c9587ead05": "2026-12-28T15:22:19.818977+03:00",
+   "c212e5ad116fbea9f341": "2026-12-28T15:22:19.818977+03:00"
   },
   "image_hashes": [
    "cececeeeef6d5656",
