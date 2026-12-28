@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/foreign/news/krishtianu-ronaldu-poluchil-nagradu-velichayshiy-na-globe-soccer-awards-2490738/",
   "https://www.sport-express.ru/football/spain/news/lamin-yamal-luchshiy-igrok-chempionata-ispanii-sezona-2025-26-po-versii-globe-soccer-awards-2490704/"
  ],
- "news_i": 1,
+ "news_i": 6,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1574,7 +1574,7 @@
  "value_day": "2026-12-28",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-28",
- "site_stamp": "1995|13823|2026-12-28 22|6|58b02fb6d00afcee",
+ "site_stamp": "1995|13823|2026-12-28 22|6|d5447690f05ca32f",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1715,7 +1715,7 @@
  "streak_day": {
   "2026-12-28": 1
  },
- "news_next": "2026-12-28T22:30:01.873488+03:00",
+ "news_next": "2026-12-28T22:32:33.256009+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -4328,7 +4328,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-28T22:28:33.676023+03:00",
+  "last_poll": "2026-12-28T22:30:33.256009+03:00",
   "cursor": "1051",
   "posts": [
    {
@@ -147918,13 +147918,13 @@
   "usage_day": "2026-12-28",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 102,
-    "tokens": 121165,
-    "rate_limited": 15
+    "requests": 111,
+    "tokens": 132960,
+    "rate_limited": 16
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 75,
-    "tokens": 120502,
+    "requests": 80,
+    "tokens": 131315,
     "rate_limited": 1
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -147948,44 +147948,16 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1596
+    "tokens": 1381
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 939
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1562
+    "tokens": 525
    }
   ],
   "checks": [
-   {
-    "id": "v-dota-2-nashli-boleye-semi-novykh-yeksploitov-valve-yeshche-ne-pofiksila",
-    "at": "2026-12-27T09:15:19.116134+00:00",
-    "status": "editor_rejected",
-    "title": "В Dota 2 нашли более семи новых эксплойтов — Valve еще не пофиксила старые уязвимости",
-    "review_reason": "В тексте есть утверждения, которые не подтверждены предоставленными фрагментами. Например, в первом абзаце говорится, что Valve пока не исправила ранее обнаруженные уязвимости, но ни один из указанных фрагментов (S1.0‑S1.11) не содержит информации о том, что старые уязвимости остаются незапочинёнными. Поэтому новость не может быть одобрена.",
-    "scores": null
-   },
-   {
-    "id": "v-dota-2-nashli-boleye-semi-novykh-yeksploitov-valve-yeshche-ne-pofiksila",
-    "at": "2026-12-27T09:43:47.588454+00:00",
-    "status": "published",
-    "title": "В Dota 2 нашли более семи новых эксплойтов — Valve еще не пофиксила старые уязвимости",
-    "message_id": 13733
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/agent-futbolista-rostova-mironova-k-alekseyu-est-interes-on-provodit-horoshiy-sezon-2490335/",
-    "at": "2026-12-27T10:18:09.306310+00:00",
-    "status": "published",
-    "title": "Агент футболиста «Ростова» Миронова: «К Алексею есть интерес, он проводит хороший сезон»",
-    "message_id": 13736
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-dinamo-predlozhilo-rostovu-250-millionov-rubley-za-melehina-2490351/",
     "at": "2026-12-27T10:51:39.094598+00:00",
@@ -148512,12 +148484,32 @@
     "status": "published",
     "title": "Ламин Ямаль — лучший игрок чемпионата Испании сезона-2025/26 по версии Globe Soccer Awards",
     "message_id": 13822
+   },
+   {
+    "id": "ravshan-nazval-svoi-reiting-v-dota-2-i-lyubimyye-komandy",
+    "at": "2026-12-28T19:32:10.825086+00:00",
+    "status": "paragraph_number_mismatch",
+    "title": "Ravshan назвал свой рейтинг в Dota 2 и любимые команды",
+    "review_reason": "Неверно выбраны подтверждения чисел для абзацев: [{\"index\": 0, \"numbers\": [\"2\"]}, {\"index\": 1, \"numbers\": [\"2\"]}, {\"index\": 2, \"numbers\": [\"2\"]}]. Проверь candidate_evidence, выбери фрагменты с этими числами и тем же событием. Сам текст и числа не меняй.",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/sudejstvo/news/v-chempionate-germanii-chistoe-igrovoe-vremya-uvelichilos-na-minutu-var-vmeshatelstv-stalo-menshe-na-10-procentov-2490709/",
+    "at": "2026-12-28T19:33:16.989363+00:00",
+    "status": "photo_unavailable",
+    "title": "В чемпионате Германии чистое игровое время увеличилось на минуту, ВАР-вмешательств стало меньше на 10 процентов"
+   },
+   {
+    "id": "https://www.sport-express.ru/tennis/atp/news/zverev-my-s-alkarasom-hotim-chtoby-sinner-kak-mozhno-skoree-vernulsya-2490787/",
+    "at": "2026-12-28T19:33:57.975130+00:00",
+    "status": "copyeditor_unavailable",
+    "title": "Зверев: «Мы с Алькарасом хотим, чтобы Синнер как можно скорее вернулся»"
    }
   ],
   "deferred": {
-   "eeda76b257331e66eb5b": "2026-12-28T22:18:01.873488+03:00",
-   "7ce6afb3f66b182a35cd": "2026-12-28T22:08:01.873488+03:00",
-   "d75ef3a506b338440627": "2026-12-28T22:18:01.873488+03:00"
+   "7ce6afb3f66b182a35cd": "2026-12-28T22:50:33.256009+03:00",
+   "d75ef3a506b338440627": "2026-12-28T22:50:33.256009+03:00",
+   "aea0938ab8b59ffe2dae": "2026-12-28T22:40:33.256009+03:00"
   },
   "image_hashes": [
    "694d1c9e1a1a58d8",
