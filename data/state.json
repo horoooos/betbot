@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/v-fakele-ocenili-progress-bardacheva-igraya-za-nashu-komandu-on-popal-v-desyatku-luchshih-molodyh-zaschitnikov-mira-2490639/",
   "https://www.sport-express.ru/football/rfpl/news/istochnik-ipsvich-sostavit-konkurenciyu-cska-v-borbe-za-trenera-korberana-2490664/"
  ],
- "news_i": 4,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1717,7 +1717,7 @@
  "streak_day": {
   "2026-12-28": 1
  },
- "news_next": "2026-12-28T16:04:19.644320+03:00",
+ "news_next": "2026-12-28T16:08:19.427034+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -4310,7 +4310,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-28T16:04:19.204810+03:00",
+  "last_poll": "2026-12-28T16:06:19.427034+03:00",
   "cursor": "1041",
   "posts": [
    {
@@ -147913,13 +147913,13 @@
   "usage_day": "2026-12-28",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 46,
-    "tokens": 45733,
-    "rate_limited": 13
+    "requests": 52,
+    "tokens": 52086,
+    "rate_limited": 14
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 48,
-    "tokens": 71199,
+    "requests": 54,
+    "tokens": 80773,
     "rate_limited": 1
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -147943,37 +147943,39 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1821
+    "tokens": 1421
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1070
+    "status": 429
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 2168
+    "tokens": 935
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1743
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1934
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1619
    }
   ],
   "checks": [
-   {
-    "id": "kiritych-rasskazal-kak-vybrat-mein-geroya-v-dota-2-ty-dolzhen-chuvstvovat-auru-v",
-    "at": "2026-12-26T13:00:25.252998+00:00",
-    "status": "published",
-    "title": "Kiritych рассказал, как выбрать мейн героя в Dota 2: «Ты должен чувствовать ауру в персонаже»",
-    "message_id": 13666
-   },
-   {
-    "id": "lorenof-o-smerti-dota-2-yesli-ona-v-koronavirus-ostalas-na-plavu-dumayu-let",
-    "at": "2026-12-26T13:34:36.951054+00:00",
-    "status": "paragraph_number_mismatch",
-    "title": "Lorenof о смерти Dota 2: «Если она [в коронавирус] осталась на плаву, думаю, лет еще 10 будет [жить]»",
-    "review_reason": "Неверно выбраны подтверждения чисел для абзацев: [{\"index\": 2, \"numbers\": [\"2\"]}]. Проверь candidate_evidence, выбери фрагменты с этими числами и тем же событием. Сам текст и числа не меняй.",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/zhurnalist-moretto-cska-interesuetsya-napadayuschim-valensii-duro-2490046/",
     "at": "2026-12-26T13:36:25.436936+00:00",
@@ -148519,26 +148521,31 @@
     "status": "published",
     "title": "Источник: «Ипсвич» составит конкуренцию ЦСКА в борьбе за тренера Корберана",
     "message_id": 13798
+   },
+   {
+    "id": "https://www.sport-express.ru/tennis/wta/news/olhovskiy-obyasnil-kak-mirra-andreeva-mozhet-stat-pervoy-raketkoy-mira-2490652/",
+    "at": "2026-12-28T13:06:56.302899+00:00",
+    "status": "unsupported_name",
+    "title": "Ольховский объяснил, как Мирра Андреева может стать первой ракеткой мира",
+    "review_reason": "",
+    "scores": null
+   },
+   {
+    "id": "virtus-pro-vstretit-sya-s-luntiki-v-pervom-matche-otborochnykh-na-blast-bounty",
+    "at": "2026-12-28T13:07:09.147776+00:00",
+    "status": "paragraph_number_mismatch",
+    "title": "Virtus.pro встретится с LUNTIKI в первом матче отборочных на BLAST Bounty Winter 2027",
+    "review_reason": "Неверно выбраны подтверждения чисел для абзацев: [{\"index\": 1, \"numbers\": [\"2\"]}]. Проверь candidate_evidence, выбери фрагменты с этими числами и тем же событием. Сам текст и числа не меняй.",
+    "scores": null
    }
   ],
   "deferred": {
-   "654ad800a0ccae550781": "2026-12-28T15:28:19.614446+03:00",
-   "70c9951be07aa88277e1": "2026-12-28T15:28:19.614446+03:00",
-   "05c8e464ee4a4fdd9c94": "2026-12-28T15:28:19.614446+03:00",
-   "18fad7d347610b8500e8": "2026-12-28T15:28:19.614446+03:00",
-   "ddeef808b29082086306": "2026-12-28T15:28:19.614446+03:00",
-   "fcea1bd420b0f51f289d": "2026-12-28T15:28:19.614446+03:00",
-   "3407a8ea3fdb96b64c71": "2026-12-28T15:32:19.718675+03:00",
-   "748524e5138adc8e3bb6": "2026-12-28T15:40:19.722718+03:00",
-   "4ac8daf719c65a11de84": "2026-12-28T15:40:19.722718+03:00",
-   "c108d2416f81418cbfef": "2026-12-28T15:40:19.722718+03:00",
-   "8c0287507ebb6687e496": "2026-12-28T15:40:19.722718+03:00",
-   "f478ce3e5166ffc39d2a": "2026-12-28T15:38:19.112445+03:00",
-   "56257380079cf742687a": "2026-12-28T15:48:19.112445+03:00",
-   "70ac3d743ab87e75837d": "2026-12-28T15:48:19.112445+03:00",
-   "22abfd7c6a97cfe5977d": "2026-12-28T15:48:19.112445+03:00",
-   "e7513d96c8322f2281d4": "2026-12-28T15:48:19.112445+03:00",
-   "e2ee234c04c9587ead05": "2026-12-28T15:48:19.112445+03:00"
+   "4ac8daf719c65a11de84": "2026-12-28T16:26:19.427034+03:00",
+   "c108d2416f81418cbfef": "2026-12-28T16:26:19.427034+03:00",
+   "f478ce3e5166ffc39d2a": "2026-12-28T16:26:19.427034+03:00",
+   "fec868627359b2d8a64e": "2026-12-28T16:26:19.427034+03:00",
+   "c617796ca20c0b5ff41c": "2026-12-28T16:26:19.427034+03:00",
+   "b52a2a19344218955975": "2026-12-28T16:26:19.427034+03:00"
   },
   "image_hashes": [
    "f136c1c4a45242a3",
