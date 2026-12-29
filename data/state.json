@@ -1714,7 +1714,7 @@
  "streak_day": {
   "2026-12-28": 1
  },
- "news_next": "2026-12-29T12:54:52.041544+03:00",
+ "news_next": "2026-12-29T13:02:51.553314+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -4151,7 +4151,7 @@
   "external_sources": {
    "providers": {
     "legalbet": {
-     "at": "2026-12-29T09:26:51.487515+00:00",
+     "at": "2026-12-29T09:56:51.553314+00:00",
      "status": "ok",
      "discovered": 0,
      "pages": 0,
@@ -4162,29 +4162,29 @@
      "contexts": 0
     },
     "livesport": {
-     "at": "2026-12-29T09:26:51.487515+00:00",
+     "at": "2026-12-29T09:56:51.553314+00:00",
      "status": "ok",
-     "discovered": 7,
+     "discovered": 12,
      "pages": 6,
-     "opinions": 10,
-     "mapped": 5,
+     "opinions": 4,
+     "mapped": 2,
      "articles_available": 16,
-     "next_offset": 12,
-     "contexts": 5
+     "next_offset": 6,
+     "contexts": 2
     },
     "metaratings": {
-     "at": "2026-12-29T09:26:51.487515+00:00",
+     "at": "2026-12-29T09:56:51.553314+00:00",
      "status": "ok",
      "discovered": 7,
      "pages": 6,
      "opinions": 24,
-     "mapped": 6,
+     "mapped": 7,
      "articles_available": 35,
-     "next_offset": 8,
+     "next_offset": 7,
      "contexts": 6
     },
     "rb": {
-     "at": "2026-12-29T09:26:51.487515+00:00",
+     "at": "2026-12-29T09:56:51.553314+00:00",
      "status": "ok",
      "discovered": 1,
      "pages": 1,
@@ -4195,7 +4195,7 @@
      "contexts": 1
     },
     "vseprosport": {
-     "at": "2026-12-29T09:26:51.487515+00:00",
+     "at": "2026-12-29T09:56:51.553314+00:00",
      "status": "ok",
      "discovered": 4,
      "pages": 3,
@@ -4340,7 +4340,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-29T12:54:51.728458+03:00",
+  "last_poll": "2026-12-29T12:56:51.553314+03:00",
   "cursor": "1058",
   "posts": [
    {
@@ -148007,13 +148007,13 @@
   "usage_day": "2026-12-29",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 9,
-    "tokens": 10060,
-    "rate_limited": 1
+    "requests": 11,
+    "tokens": 11542,
+    "rate_limited": 2
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 6,
-    "tokens": 9040,
+    "requests": 10,
+    "tokens": 14171,
     "rate_limited": 0
    }
   },
@@ -148022,17 +148022,39 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1206
+    "tokens": 1482
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1035
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1611
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1598
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 887
    }
   ],
   "checks": [
-   {
-    "id": "dima-o-zont1x-dumayu-on-khorosho-by-smotrelsya-v-navi",
-    "at": "2026-12-27T17:56:55.414360+00:00",
-    "status": "published",
-    "title": "Dima о zont1x: «Думаю, он хорошо бы смотрелся в NAVI»",
-    "message_id": 13764
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/buloychik-o-naznachenii-glavnym-trenerom-akrona-nastoyaschiy-vyzov-dlya-menya-2490434/",
     "at": "2026-12-27T18:31:55.085140+00:00",
@@ -148569,10 +148591,17 @@
     "at": "2026-12-29T09:53:33.301718+00:00",
     "status": "no_valid_draft",
     "title": "Вся информация о новом участнике Team Spirit — SYPH0. Играл на FACEIT с 10 лет и думал о завершении карьеры в 14"
+   },
+   {
+    "id": "https://www.sport-express.ru/hockey/nhl/news/napadayuschego-andreya-svechnikova-priznali-tretey-zvezdoy-matcha-karolina-tampa-2490859/",
+    "at": "2026-12-29T09:58:00.777007+00:00",
+    "status": "unsupported_name",
+    "title": "Свечникова признали третьей звездой матча «Каролина» — «Тампа»",
+    "review_reason": "",
+    "scores": null
    }
   ],
   "deferred": {
-   "1f929bb15a2f61180e22": "2026-12-29T12:54:51.830769+03:00",
    "51a753d9f280c6c46e3a": "2026-12-29T13:02:51.836883+03:00",
    "f73ddc2567b37a0e15b3": "2026-12-29T13:02:51.836883+03:00",
    "480c08e80a0b96d8d7b5": "2026-12-29T13:02:51.836883+03:00",
@@ -148584,7 +148613,13 @@
    "9849f7193061744949cc": "2026-12-29T13:12:52.041544+03:00",
    "33cd00567593d7af9989": "2026-12-29T13:12:52.041544+03:00",
    "44e30fedfe72378b95bd": "2026-12-29T13:02:52.041544+03:00",
-   "9066c8cc7ae0d4de5f08": "2026-12-29T13:12:52.041544+03:00"
+   "9066c8cc7ae0d4de5f08": "2026-12-29T13:12:52.041544+03:00",
+   "efe812fdf479c16f4960": "2026-12-29T13:16:51.553314+03:00",
+   "66041b4e56d7c51588ab": "2026-12-29T13:16:51.553314+03:00",
+   "363fffed8f4c36fec52a": "2026-12-29T13:16:51.553314+03:00",
+   "b8eba2da9fbb100133b6": "2026-12-29T13:16:51.553314+03:00",
+   "e9a1b3fd03970f02acdf": "2026-12-29T13:16:51.553314+03:00",
+   "e535f722431cbb8ead9a": "2026-12-29T13:16:51.553314+03:00"
   },
   "image_hashes": [
    "6dedce0f0f4ecf8f",
