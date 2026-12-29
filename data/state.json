@@ -4318,29 +4318,37 @@
    }
   },
   "source": {
-   "last_success": "2026-12-24T14:30:28.550570+00:00",
-   "parsed": 288,
-   "added": 7,
-   "discovered_matches": 2,
+   "last_success": "2026-12-29T21:46:19.192969+00:00",
+   "parsed": 50,
+   "added": 40,
+   "discovered_matches": 9,
    "pages": 13,
-   "errors": [],
+   "errors": [
+    "403 Client Error: Forbidden for url: https://stavka.tv/matches/soccer",
+    "403 Client Error: Forbidden for url: https://stavka.tv/predictions/ice-hockey",
+    "403 Client Error: Forbidden for url: https://stavka.tv/matches/ice-hockey",
+    "403 Client Error: Forbidden for url: https://stavka.tv/predictions/basketball",
+    "403 Client Error: Forbidden for url: https://stavka.tv/matches/basketball",
+    "403 Client Error: Forbidden for url: https://stavka.tv/predictions/tennis",
+    "403 Client Error: Forbidden for url: https://stavka.tv/matches/tennis",
+    "403 Client Error: Forbidden for url: https://stavka.tv/predictions/csgo",
+    "403 Client Error: Forbidden for url: https://stavka.tv/matches/csgo",
+    "403 Client Error: Forbidden for url: https://stavka.tv/predictions/dota2",
+    "403 Client Error: Forbidden for url: https://stavka.tv/matches/dota2",
+    "403 Client Error: Forbidden for url: https://stavka.tv/matches/soccer/30-12-2026-brisbane-roar-perth-glory"
+   ],
    "parsed_by_sport": {
-    "soccer": 50,
-    "ice-hockey": 50,
-    "basketball": 50,
-    "tennis": 28,
-    "csgo": 50,
-    "dota2": 50
+    "soccer": 50
    }
   },
-  "error": "No public sport feed could be read: 403 Client Error: Forbidden for url: https://stavka.tv/predictions/soccer; 403 Client Error: Forbidden for url: https://stavka.tv/matches/soccer",
-  "tips": 61255,
+  "error": null,
+  "tips": 61273,
   "snapshots": 1363,
-  "unmapped_markets": 90563,
+  "unmapped_markets": 90585,
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-30T00:44:06.683133+03:00",
+  "last_poll": "2026-12-30T00:46:19.192969+03:00",
   "cursor": "1074",
   "posts": [
    {
@@ -5192,7 +5200,7 @@
    "401880033": "post",
    "401880032": "post",
    "401880031": "post",
-   "401880030": "in",
+   "401880030": "post",
    "401880029": "post",
    "401880028": "post",
    "401880027": "post",
@@ -82437,7 +82445,7 @@
     "profit_pct": -0.5
    },
    "football|E1|401879676": {
-    "status": "open",
+    "status": "settled",
     "id": "401879676",
     "sport": "football",
     "div": "E1",
@@ -82468,7 +82476,10 @@
        "price_kind": "author_recorded"
       }
      ]
-    }
+    },
+    "settled_at": "2026-12-29T21:46:19.192969+00:00",
+    "hit": true,
+    "profit_pct": 0.515
    },
    "football|E1|401879675": {
     "status": "settled",
