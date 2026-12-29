@@ -1710,7 +1710,7 @@
  "streak_day": {
   "2026-12-28": 1
  },
- "news_next": "2026-12-29T22:14:15.552164+03:00",
+ "news_next": "2026-12-29T22:16:15.657285+03:00",
  "lesson_titles": [
   "Что такое офсайд"
  ],
@@ -4327,7 +4327,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-29T22:12:15.552164+03:00",
+  "last_poll": "2026-12-29T22:14:15.657285+03:00",
   "cursor": "1072",
   "posts": [
    {
@@ -5242,36 +5242,6 @@
   }
  },
  "forecast_decisions": {
-  "football|UECL|401915627": {
-   "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-17T19:41:30.598351+00:00",
-   "kickoff": "2026-12-17T23:00:00+03:00",
-   "sport": "football",
-   "id": "401915627",
-   "home": "Монако",
-   "away": "Линкольн",
-   "priced_markets": 5,
-   "market": "Обе забьют — нет",
-   "probability": 0.5427,
-   "odds": 1.71,
-   "edge": -0.07198,
-   "estimated": true
-  },
-  "football|UECL|401915626": {
-   "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-17T19:41:32.632856+00:00",
-   "kickoff": "2026-12-17T23:00:00+03:00",
-   "sport": "football",
-   "id": "401915626",
-   "home": "Аталанта",
-   "away": "Мьельбю",
-   "priced_markets": 7,
-   "market": "Ф1 (−1.5)",
-   "probability": 0.6554,
-   "odds": 1.42,
-   "edge": -0.06933,
-   "estimated": true
-  },
   "football|UECL|401915623": {
    "reason": "no_qualified_real_market",
    "checked_at": "2026-12-17T19:41:34.611118+00:00",
@@ -12806,6 +12776,36 @@
    "odds": 1.52,
    "edge": -0.07128,
    "estimated": false
+  },
+  "football|E0|401879192": {
+   "reason": "no_qualified_real_market",
+   "checked_at": "2026-12-29T19:14:37.039762+00:00",
+   "kickoff": "2026-12-29T23:15:00+03:00",
+   "sport": "football",
+   "id": "401879192",
+   "home": "Эвертон",
+   "away": "Манчестер Сити",
+   "priced_markets": 5,
+   "market": "П2 и ТБ 1.5",
+   "probability": 0.5085,
+   "odds": 1.83,
+   "edge": -0.06945,
+   "estimated": true
+  },
+  "football|E1|401879670": {
+   "reason": "no_qualified_real_market",
+   "checked_at": "2026-12-29T19:14:38.236930+00:00",
+   "kickoff": "2026-12-29T23:15:00+03:00",
+   "sport": "football",
+   "id": "401879670",
+   "home": "Саутгемптон",
+   "away": "Вест Хэм",
+   "priced_markets": 5,
+   "market": "Обе забьют — да",
+   "probability": 0.6362,
+   "odds": 1.46,
+   "edge": -0.07115,
+   "estimated": true
   }
  },
  "source_trial": {
@@ -148088,13 +148088,13 @@
   "usage_day": "2026-12-29",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 56,
+    "requests": 57,
     "tokens": 52442,
-    "rate_limited": 17
+    "rate_limited": 18
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 72,
-    "tokens": 102347,
+    "requests": 80,
+    "tokens": 113689,
     "rate_limited": 3
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -148116,26 +148116,42 @@
   "last_ai_events": [
    {
     "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1622
+    "tokens": 1557
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 885
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1530
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1708
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 920
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 2023
    }
   ],
   "checks": [
-   {
-    "id": "virtus-pro-vstretit-sya-s-luntiki-v-pervom-matche-otborochnykh-na-blast-bounty",
-    "at": "2026-12-28T12:00:49.006916+00:00",
-    "status": "no_valid_draft",
-    "title": "Virtus.pro встретится с LUNTIKI в первом матче отборочных на BLAST Bounty Winter 2027"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-galatasaray-hochet-arendovat-kislyaka-u-cska-s-obyazatelstvom-vykupa-posle-pyati-matchey-2490649/",
-    "at": "2026-12-28T12:03:30.549857+00:00",
-    "status": "editor_rejected",
-    "title": "Источник: «Галатасарай» хочет арендовать Кисляка у ЦСКА с обязательством выкупа после пяти матчей",
-    "review_reason": "Большая часть утверждений в тексте не подтверждается предоставленными фрагментами. Например, в абзаце 0 упоминается обязательство выкупа после пяти матчей, но в источниках указано лишь, что выкуп обязателен, если игрок проведёт пять матчей (S1.2) – нет подтверждения формулировки «обязательство выкупа игрока после пяти матчей за новую команду». В абзаце 1 говорится о сезоне‑2026/27, количестве матч",
-    "scores": null
-   },
    {
     "id": "virtus-pro-vstretit-sya-s-luntiki-v-pervom-matche-otborochnykh-na-blast-bounty",
     "at": "2026-12-28T12:13:00.169376+00:00",
@@ -148657,15 +148673,21 @@
     "at": "2026-12-29T19:13:00.656801+00:00",
     "status": "no_valid_draft",
     "title": "Давыдов — о раннем завершении игровой карьеры: «Насытился футболом»"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/fenerbahche-gotovitsya-vstupit-v-borbu-za-kislyaka-2491107/",
+    "at": "2026-12-29T19:14:53.495659+00:00",
+    "status": "copyeditor_unavailable",
+    "title": "«Фенербахче» готовится вступить в борьбу за Кисляка"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/prezident-rubina-safiullin-o-salsedo-ochen-udachno-vpisalsya-v-nash-sostav-opravdyvaet-ozhidaniya-2491035/",
+    "at": "2026-12-29T19:15:18.958852+00:00",
+    "status": "photo_unavailable",
+    "title": "Президент «Рубина» Сафиуллин — о Сальседо: «Очень удачно вписался в наш состав, оправдывает ожидания»"
    }
   ],
   "deferred": {
-   "7c5463de80c587c7b9fb": "2026-12-29T22:14:15.383273+03:00",
-   "ff72ddb521b66944280e": "2026-12-29T22:14:15.383273+03:00",
-   "8354f910eed273ed0e27": "2026-12-29T22:14:15.383273+03:00",
-   "80890397b8240a254063": "2026-12-29T22:14:15.383273+03:00",
-   "beb44f76440e4e0ca2a8": "2026-12-29T22:14:15.383273+03:00",
-   "cd8e1c3c5c73baab264d": "2026-12-29T22:14:15.383273+03:00",
    "695c5b6dc8f1ba91b58d": "2026-12-29T22:16:15.507281+03:00",
    "975505a9461f4c527d0c": "2026-12-29T22:16:15.507281+03:00",
    "6b78bcc56b2105057385": "2026-12-29T22:32:15.552164+03:00",
@@ -148673,7 +148695,13 @@
    "fc202deb6d1a9b270534": "2026-12-29T22:32:15.552164+03:00",
    "1c23392e7ea7453854da": "2026-12-29T22:32:15.552164+03:00",
    "6c0ac3d91df67b227d9d": "2026-12-29T22:22:15.552164+03:00",
-   "3d04ffa8bdf9be1a7800": "2026-12-29T22:32:15.552164+03:00"
+   "3d04ffa8bdf9be1a7800": "2026-12-29T22:32:15.552164+03:00",
+   "2bb8596b005296a3d0aa": "2026-12-29T22:24:15.657285+03:00",
+   "936d73e927111b1f87e7": "2026-12-29T22:34:15.657285+03:00",
+   "ba1b385991d1eb945e6a": "2026-12-29T22:34:15.657285+03:00",
+   "678c1db01c3db5e6fcbd": "2026-12-29T22:34:15.657285+03:00",
+   "7c5463de80c587c7b9fb": "2026-12-29T22:34:15.657285+03:00",
+   "684a9486a3db8d8d7eb6": "2026-12-29T22:34:15.657285+03:00"
   },
   "image_hashes": [
    "0004202021a02c3d",
