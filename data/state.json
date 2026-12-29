@@ -1710,7 +1710,7 @@
  "streak_day": {
   "2026-12-28": 1
  },
- "news_next": "2026-12-29T22:24:15.077346+03:00",
+ "news_next": "2026-12-29T22:30:15.190733+03:00",
  "lesson_titles": [
   "Что такое офсайд"
  ],
@@ -4327,7 +4327,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-29T22:22:15.077346+03:00",
+  "last_poll": "2026-12-29T22:24:15.190733+03:00",
   "cursor": "1072",
   "posts": [
    {
@@ -148088,13 +148088,13 @@
   "usage_day": "2026-12-29",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 57,
-    "tokens": 52442,
-    "rate_limited": 18
+    "requests": 61,
+    "tokens": 56803,
+    "rate_limited": 19
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 80,
-    "tokens": 113689,
+    "requests": 82,
+    "tokens": 116682,
     "rate_limited": 3
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -148116,48 +148116,41 @@
   "last_ai_events": [
    {
     "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1557
+    "tokens": 1641
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 913
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 885
+    "tokens": 1992
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1807
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1530
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1708
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 920
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 2023
+    "tokens": 1001
    }
   ],
   "checks": [
-   {
-    "id": "virtus-pro-vstretit-sya-s-luntiki-v-pervom-matche-otborochnykh-na-blast-bounty",
-    "at": "2026-12-28T12:13:00.169376+00:00",
-    "status": "no_valid_draft",
-    "title": "Virtus.pro встретится с LUNTIKI в первом матче отборочных на BLAST Bounty Winter 2027"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/dyukov-o-22-m-pakete-sankciy-es-kontrproduktivnoe-reshenie-2490660/",
     "at": "2026-12-28T12:20:56.129362+00:00",
@@ -148685,6 +148678,14 @@
     "at": "2026-12-29T19:15:18.958852+00:00",
     "status": "photo_unavailable",
     "title": "Президент «Рубина» Сафиуллин — о Сальседо: «Очень удачно вписался в наш состав, оправдывает ожидания»"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/davydov-o-rannem-zavershenii-igrovoy-karery-nasytilsya-futbolom-2491125/",
+    "at": "2026-12-29T19:24:50.624577+00:00",
+    "status": "editor_rejected",
+    "title": "Давыдов — о раннем завершении игровой карьеры: «Насытился футболом»",
+    "review_reason": "Не все утверждения подтверждены источниками. В первом абзаце указано, что уход был вызван выгоранием, однако в доказательствах (S1.5, S1.7) говорится лишь о «насыщении футболом», а прямого упоминания выгорания нет. Кроме того, дата завершения карьеры указана в S1.2 как январь 2026 г., а в тексте говорится «раннее завершение», без уточнения месяца, что не полностью согласуется. Поэтому новость не м",
+    "scores": null
    }
   ],
   "deferred": {
@@ -148692,7 +148693,6 @@
    "6e2845045ffa97f28286": "2026-12-29T22:32:15.552164+03:00",
    "fc202deb6d1a9b270534": "2026-12-29T22:32:15.552164+03:00",
    "1c23392e7ea7453854da": "2026-12-29T22:32:15.552164+03:00",
-   "6c0ac3d91df67b227d9d": "2026-12-29T22:22:15.552164+03:00",
    "3d04ffa8bdf9be1a7800": "2026-12-29T22:32:15.552164+03:00",
    "2bb8596b005296a3d0aa": "2026-12-29T22:24:15.657285+03:00",
    "936d73e927111b1f87e7": "2026-12-29T22:34:15.657285+03:00",
@@ -148711,7 +148711,12 @@
    "0207a0aa398c50f96f9e": "2026-12-29T22:42:15.077346+03:00",
    "30f17b902647b69e2479": "2026-12-29T22:42:15.077346+03:00",
    "4c40137538ec30b13df8": "2026-12-29T22:42:15.077346+03:00",
-   "e1387d228116890c34ee": "2026-12-29T22:42:15.077346+03:00"
+   "e1387d228116890c34ee": "2026-12-29T22:42:15.077346+03:00",
+   "6c0ac3d91df67b227d9d": "2026-12-29T22:44:15.190733+03:00",
+   "01c36d65dbacdb039d55": "2026-12-29T22:44:15.190733+03:00",
+   "64bd813391f53a770f87": "2026-12-29T22:44:15.190733+03:00",
+   "3858fb8bd9ed761535e9": "2026-12-29T22:44:15.190733+03:00",
+   "c11377d267b9db1447e3": "2026-12-29T22:44:15.190733+03:00"
   },
   "image_hashes": [
    "0004202021a02c3d",
