@@ -1687,7 +1687,7 @@
  "streak_day": {
   "2026-12-28": 1
  },
- "news_next": "2026-12-30T20:50:23.620994+03:00",
+ "news_next": "2026-12-30T20:59:38.292355+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира"
@@ -4344,7 +4344,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-30T20:48:23.620994+03:00",
+  "last_poll": "2026-12-30T20:53:38.292355+03:00",
   "cursor": "1085",
   "posts": [
    {
@@ -147522,13 +147522,13 @@
   "usage_day": "2026-12-30",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 61,
-    "tokens": 68891,
-    "rate_limited": 12
+    "requests": 64,
+    "tokens": 71472,
+    "rate_limited": 13
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 56,
-    "tokens": 91418,
+    "requests": 60,
+    "tokens": 98062,
     "rate_limited": 3
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -147552,16 +147552,45 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1661
+    "tokens": 1626
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 955
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1884
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1789
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1029
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1942
    }
   ],
   "checks": [
-   {
-    "id": "ravshan-nazval-svoi-reiting-v-dota-2-i-lyubimyye-komandy",
-    "at": "2026-12-28T18:59:18.766711+00:00",
-    "status": "no_valid_draft",
-    "title": "Ravshan назвал свой рейтинг в Dota 2 и любимые команды"
-   },
    {
     "id": "https://www.sport-express.ru/football/spain/news/lamin-yamal-luchshiy-igrok-chempionata-ispanii-sezona-2025-26-po-versii-globe-soccer-awards-2490704/",
     "at": "2026-12-28T19:00:23.400224+00:00",
@@ -148095,13 +148124,17 @@
     "at": "2026-12-30T17:45:25.839369+00:00",
     "status": "no_valid_draft",
     "title": "Yatoro вернул себе звание самого популярного игрока в Dota 2 на Cybersport.ru"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/spartak-obsuzhdaet-s-golovinym-kontrakt-na-3-5-goda-s-zarplatoy-okolo-5-millionov-evro-2491428/",
+    "at": "2026-12-30T17:54:54.277155+00:00",
+    "status": "unsupported_name",
+    "title": "«Спартак» обсуждает с Головиным контракт на 3,5 года с зарплатой около 5 миллионов евро",
+    "review_reason": "",
+    "scores": null
    }
   ],
   "deferred": {
-   "5cd227bfce2470ce3d1a": "2026-12-30T20:51:53.649360+03:00",
-   "cd78f2c2de2a676ff269": "2026-12-30T20:51:53.649360+03:00",
-   "4002dd71e6b4d70f96af": "2026-12-30T20:51:53.649360+03:00",
-   "33f6342fda0a416e02b2": "2026-12-30T20:51:53.649360+03:00",
    "37e18322231385d6563e": "2026-12-30T21:31:53.649360+03:00",
    "2889818bf6a8d561b959": "2026-12-30T20:53:53.986523+03:00",
    "b7ac529bf4a1492785dd": "2026-12-30T20:53:53.986523+03:00",
@@ -148126,7 +148159,12 @@
    "50c33a42fd47ba7da1de": "2026-12-30T21:08:23.620994+03:00",
    "28d0b188a1c18bf1d2ba": "2026-12-30T21:08:23.620994+03:00",
    "2e6f3e18761fed0942fb": "2026-12-30T21:08:23.620994+03:00",
-   "db3176271f6a960ad625": "2026-12-30T21:08:23.620994+03:00"
+   "db3176271f6a960ad625": "2026-12-30T21:08:23.620994+03:00",
+   "5cd227bfce2470ce3d1a": "2026-12-30T21:13:38.292355+03:00",
+   "cd78f2c2de2a676ff269": "2026-12-30T21:13:38.292355+03:00",
+   "4002dd71e6b4d70f96af": "2026-12-30T21:13:38.292355+03:00",
+   "33f6342fda0a416e02b2": "2026-12-30T21:13:38.292355+03:00",
+   "631f96487d5d622f8ecf": "2026-12-30T21:13:38.292355+03:00"
   },
   "image_hashes": [
    "370ca627eb6a6253",
