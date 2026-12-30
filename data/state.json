@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/sobolev-pozdravil-bolelschikov-s-novym-godom-navernoe-vy-menya-ne-srazu-zametili-sredi-derevev-2491474/",
   "https://www.sport-express.ru/football/rfpl/news/cska-otdal-ponomarchuka-v-arendu-fakelu-2491456/"
  ],
- "news_i": 6,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1687,7 +1687,7 @@
  "streak_day": {
   "2026-12-28": 1
  },
- "news_next": "2026-12-30T23:41:56.672746+03:00",
+ "news_next": "2026-12-30T23:44:01.656909+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира"
@@ -4349,7 +4349,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-30T23:39:56.672746+03:00",
+  "last_poll": "2026-12-30T23:42:01.656909+03:00",
   "cursor": "1089",
   "posts": [
    {
@@ -147518,13 +147518,13 @@
   "usage_day": "2026-12-30",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 97,
+    "requests": 98,
     "tokens": 111128,
-    "rate_limited": 18
+    "rate_limited": 19
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 82,
-    "tokens": 136936,
+    "requests": 84,
+    "tokens": 139669,
     "rate_limited": 3
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -147547,18 +147547,22 @@
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1664
+    "tokens": 1749
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 984
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/foreign/news/krishtianu-ronaldu-prizval-mirovyh-liderov-ostanovit-voyny-lyudyam-nuzhen-mir-2490803/",
-    "at": "2026-12-28T22:13:15.390605+00:00",
-    "status": "published",
-    "title": "Криштиану Роналду призвал мировых лидеров остановить войны: «Людям нужен мир»",
-    "message_id": 13831
-   },
    {
     "id": "https://www.sport-express.ru/hockey/nhl/news/napadayuschiy-minnesoty-mett-boldi-maksim-shabanov-ochen-umnyy-igrok-2490842/",
     "at": "2026-12-29T06:29:09.649031+00:00",
@@ -148098,6 +148102,12 @@
     "at": "2026-12-30T20:41:37.964227+00:00",
     "status": "no_valid_draft",
     "title": "«Спартак» обсуждает с Головиным контракт на 3,5 года с зарплатой около 5 миллионов евро"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-dinamo-dogovorilos-o-perehode-poluzaschitnika-crveny-zvezdy-kostova-2491490/",
+    "at": "2026-12-30T20:42:40.148481+00:00",
+    "status": "copyeditor_unavailable",
+    "title": "Источник: «Динамо» договорилось о переходе полузащитника «Црвены Звезды» Костова"
    }
   ],
   "deferred": {
@@ -148112,7 +148122,13 @@
    "6ca803e08df8c592a285": "2026-12-30T23:59:56.672746+03:00",
    "5cd227bfce2470ce3d1a": "2026-12-30T23:59:56.672746+03:00",
    "cd78f2c2de2a676ff269": "2026-12-30T23:49:56.672746+03:00",
-   "aa113dd5983e5e19e602": "2026-12-30T23:59:56.672746+03:00"
+   "aa113dd5983e5e19e602": "2026-12-30T23:59:56.672746+03:00",
+   "faa7c37a7fef2d6b37e3": "2026-12-31T00:02:01.656909+03:00",
+   "a4953ddd96d06868acdc": "2026-12-30T23:52:01.656909+03:00",
+   "2e6f3e18761fed0942fb": "2026-12-31T00:02:01.656909+03:00",
+   "db3176271f6a960ad625": "2026-12-31T00:02:01.656909+03:00",
+   "631f96487d5d622f8ecf": "2026-12-31T00:02:01.656909+03:00",
+   "b7ac529bf4a1492785dd": "2026-12-31T00:02:01.656909+03:00"
   },
   "image_hashes": [
    "62aa9e6766561a98",
