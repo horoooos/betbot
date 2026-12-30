@@ -1547,7 +1547,7 @@
  "value_day": "2026-12-29",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-29",
- "site_stamp": "2001|13916|2026-12-30 10|6|d13c50e7828ac6a9",
+ "site_stamp": "2001|13916|2026-12-30 10|6|76a8ed195aa167bb",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1691,7 +1691,7 @@
  "streak_day": {
   "2026-12-28": 1
  },
- "news_next": "2026-12-30T10:39:42.335101+03:00",
+ "news_next": "2026-12-30T10:45:42.841852+03:00",
  "lesson_titles": [
   "Что такое офсайд"
  ],
@@ -4126,7 +4126,7 @@
   "external_sources": {
    "providers": {
     "legalbet": {
-     "at": "2026-12-30T07:08:40.596708+00:00",
+     "at": "2026-12-30T07:39:42.841852+00:00",
      "status": "ok",
      "discovered": 2,
      "pages": 2,
@@ -4137,18 +4137,18 @@
      "contexts": 2
     },
     "livesport": {
-     "at": "2026-12-30T07:08:40.596708+00:00",
+     "at": "2026-12-30T07:39:42.841852+00:00",
      "status": "ok",
      "discovered": 7,
      "pages": 6,
      "opinions": 6,
      "mapped": 3,
      "articles_available": 16,
-     "next_offset": 10,
+     "next_offset": 9,
      "contexts": 4
     },
     "metaratings": {
-     "at": "2026-12-30T07:08:40.596708+00:00",
+     "at": "2026-12-30T07:39:42.841852+00:00",
      "status": "ok",
      "discovered": 6,
      "pages": 6,
@@ -4159,7 +4159,7 @@
      "contexts": 6
     },
     "rb": {
-     "at": "2026-12-30T07:08:40.596708+00:00",
+     "at": "2026-12-30T07:39:42.841852+00:00",
      "status": "ok",
      "discovered": 1,
      "pages": 1,
@@ -4170,15 +4170,15 @@
      "contexts": 0
     },
     "vseprosport": {
-     "at": "2026-12-30T07:08:40.596708+00:00",
+     "at": "2026-12-30T07:39:42.841852+00:00",
      "status": "ok",
      "discovered": 7,
-     "pages": 5,
+     "pages": 4,
      "opinions": 0,
      "mapped": 0,
      "articles_available": 10,
-     "next_offset": 9,
-     "page_errors": 1,
+     "next_offset": 8,
+     "page_errors": 2,
      "contexts": 0
     }
    },
@@ -4323,7 +4323,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-30T10:37:42.594079+03:00",
+  "last_poll": "2026-12-30T10:39:42.841852+03:00",
   "cursor": "1074",
   "posts": [
    {
@@ -5244,21 +5244,6 @@
   }
  },
  "forecast_decisions": {
-  "hockey|NHL|401892951": {
-   "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-17T23:50:54.440445+00:00",
-   "kickoff": "2026-12-18T03:00:00+03:00",
-   "sport": "hockey",
-   "id": "401892951",
-   "home": "Коламбус",
-   "away": "Сиэтл",
-   "priced_markets": 4,
-   "market": "ТБ 5.5",
-   "probability": 0.6396,
-   "odds": 1.45,
-   "edge": -0.07258,
-   "estimated": true
-  },
   "basketball|NBA|401910130": {
    "reason": "no_qualified_real_market",
    "checked_at": "2026-12-17T23:50:56.520448+00:00",
@@ -12801,6 +12786,22 @@
    "probability": 0.5825,
    "odds": 1.77,
    "edge": 0.03103,
+   "estimated": false
+  },
+  "football|AUS|401892111": {
+   "reason": "published",
+   "checked_at": "2026-12-30T07:40:32.834430+00:00",
+   "kickoff": "2026-12-30T11:40:00+03:00",
+   "sport": "football",
+   "id": "401892111",
+   "home": "Брисбен Роар",
+   "away": "Перт Глори",
+   "market": "П1",
+   "strategy": "external_trial",
+   "source_count": 5,
+   "probability": 0.5118,
+   "odds": 1.83,
+   "edge": -0.06341,
    "estimated": false
   }
  },
@@ -82491,6 +82492,76 @@
     "settled_at": "2026-12-29T21:42:06.193406+00:00",
     "hit": true,
     "profit_pct": 0.43
+   },
+   "football|AUS|401892111": {
+    "status": "open",
+    "id": "401892111",
+    "sport": "football",
+    "div": "AUS",
+    "kickoff": "2026-12-30T11:40:00+03:00",
+    "published_at": "2026-12-30T07:40:29.294454+00:00",
+    "msg_id": 13917,
+    "tip": {
+     "key": "H",
+     "label": "П1",
+     "p": 0.5118,
+     "odds": 1.83,
+     "est": false,
+     "stake": 0.5,
+     "strategy": "external_trial",
+     "selection_mode": "external_fallback",
+     "trial_expires_at": null,
+     "probability_origin": "baseline_model",
+     "model_edge": -0.06349,
+     "source_count": 5,
+     "source_refs": [
+      {
+       "author": "/predictors/tatyana-miftaxova",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-12-2026-brisbane-roar-perth-glory",
+       "published_at": "2026-12-29T21:29:00+00:00",
+       "observed_at": "2026-12-29T21:46:19.192969+00:00",
+       "odds": 1.97,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/denis-vnukovskii-1",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-12-2026-brisbane-roar-perth-glory",
+       "published_at": "2026-12-29T21:36:00+00:00",
+       "observed_at": "2026-12-29T21:46:19.192969+00:00",
+       "odds": 1.97,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/prognoz-plius",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-12-2026-brisbane-roar-perth-glory",
+       "published_at": "2026-12-29T21:39:00+00:00",
+       "observed_at": "2026-12-29T21:46:19.192969+00:00",
+       "odds": 1.97,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/aleksandr-novikov-63",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-12-2026-brisbane-roar-perth-glory",
+       "published_at": "2026-12-29T21:39:00+00:00",
+       "observed_at": "2026-12-29T21:46:19.192969+00:00",
+       "odds": 1.97,
+       "price_kind": "author_recorded"
+      },
+      {
+       "author": "/predictors/ruslan-afandiyev",
+       "provider": null,
+       "source": "https://stavka.tv/matches/soccer/30-12-2026-brisbane-roar-perth-glory",
+       "published_at": "2026-12-29T21:40:00+00:00",
+       "observed_at": "2026-12-29T21:46:19.192969+00:00",
+       "odds": 1.97,
+       "price_kind": "author_recorded"
+      }
+     ]
+    }
    }
   }
  },
@@ -148393,11 +148464,6 @@
    }
   ],
   "deferred": {
-   "4dcbc7a13bb98ba1d2be": "2026-12-30T10:34:40.466588+03:00",
-   "11be3b589fbef0b94b79": "2026-12-30T10:34:40.466588+03:00",
-   "21cdb21e70f0f4337b44": "2026-12-30T10:34:40.466588+03:00",
-   "0125c699d22bc04fcaea": "2026-12-30T10:34:40.466588+03:00",
-   "5baee488587d0eb1d4b6": "2026-12-30T10:34:40.466588+03:00",
    "a98e7a175ff852d7fd1d": "2026-12-30T10:40:40.491610+03:00",
    "e033bd3d9486d81e721c": "2026-12-30T10:40:40.491610+03:00",
    "6a4208aebef40003e141": "2026-12-30T10:40:40.491610+03:00",
@@ -148408,7 +148474,9 @@
    "274934658a85764d1049": "2026-12-30T10:51:04.155706+03:00",
    "92b45645d812d2fbf56a": "2026-12-30T10:51:04.155706+03:00",
    "d6108a7d0e5f95b2b9af": "2026-12-30T10:51:04.155706+03:00",
-   "a29241e07cadf4ff5340": "2026-12-30T10:53:42.335101+03:00"
+   "a29241e07cadf4ff5340": "2026-12-30T10:53:42.335101+03:00",
+   "4dcbc7a13bb98ba1d2be": "2026-12-30T10:59:42.841852+03:00",
+   "11be3b589fbef0b94b79": "2026-12-30T10:59:42.841852+03:00"
   },
   "image_hashes": [
    "dad8c9e1200b070f",
