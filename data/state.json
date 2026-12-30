@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/gde-vy-videli-skromnyh-carey-mostovoy-zachital-rep-v-kotorom-podvel-itogi-2026-goda-2491315/",
   "https://www.sport-express.ru/cybersport/esports/news/maksim-riskyb0b-churikov-o-zamenah-v-young27-turnire-cyberclash-season-3-i-planah-na-buduschee-sostava-2491307/"
  ],
- "news_i": 3,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1691,7 +1691,7 @@
  "streak_day": {
   "2026-12-28": 1
  },
- "news_next": "2026-12-30T19:53:53.871230+03:00",
+ "news_next": "2026-12-30T19:57:54.003771+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира"
@@ -4346,7 +4346,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-30T19:53:53.589194+03:00",
+  "last_poll": "2026-12-30T19:55:54.003771+03:00",
   "cursor": "1084",
   "posts": [
    {
@@ -147576,23 +147576,23 @@
   "usage_day": "2026-12-30",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 50,
-    "tokens": 55564,
-    "rate_limited": 10
+    "requests": 55,
+    "tokens": 61980,
+    "rate_limited": 11
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 44,
-    "tokens": 72614,
-    "rate_limited": 2
+    "requests": 51,
+    "tokens": 82678,
+    "rate_limited": 3
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
-    "requests": 2,
+    "requests": 3,
     "tokens": 0,
-    "rate_limited": 2
+    "rate_limited": 3
    },
    "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
-    "requests": 3,
-    "tokens": 12866,
+    "requests": 5,
+    "tokens": 18584,
     "rate_limited": 0
    },
    "local_cpu/Qwen2.5-3B-Q4_K_M": {
@@ -147604,38 +147604,21 @@
   "last_ai_events": [
    {
     "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 2801
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 429
+    "tokens": 1735
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1085
+    "tokens": 1060
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 3401
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 2991
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 857
+    "tokens": 2168
    },
    {
     "provider": "GROQ_KEY",
@@ -147651,29 +147634,22 @@
     "provider": "OPENROUTER_KEY",
     "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 200,
-    "tokens": 5920
+    "tokens": 2322
    },
    {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 200,
-    "tokens": 3656
+    "tokens": 3396
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 2094
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-lokomotiv-zainteresovalsya-argentinskim-poluzaschitnikom-amato-2490716/",
-    "at": "2026-12-28T17:17:32.527929+00:00",
-    "status": "photo_unavailable",
-    "title": "Источник: «Локомотив» заинтересовался аргентинским полузащитником Амато"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/espn-kruzeyro-zainteresovalsya-zaschitnikom-krasnodara-tormenoy-posle-otkaza-ot-peregovorov-po-nino-2490701/",
-    "at": "2026-12-28T17:18:07.687500+00:00",
-    "status": "published",
-    "title": "ESPN: «Крузейро» заинтересовался защитником «Краснодара» Торменой после отказа от переговоров по Нино",
-    "message_id": 13816
-   },
    {
     "id": "ravshan-nazval-svoi-reiting-v-dota-2-i-lyubimyye-komandy",
     "at": "2026-12-28T17:51:11.066167+00:00",
@@ -148197,6 +148173,22 @@
     "status": "published",
     "title": "«В Казахстане — люди болеют Counter-Strike» — riskyb0b о Young27, планах на будущее и CyberClash Season 3",
     "message_id": 13941
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/spartak-obsuzhdaet-s-golovinym-kontrakt-na-3-5-goda-s-zarplatoy-okolo-5-millionov-evro-2491428/",
+    "at": "2026-12-30T16:56:27.489853+00:00",
+    "status": "unsupported_name",
+    "title": "«Спартак» обсуждает с Головиным контракт на 3,5 года с зарплатой около 5 миллионов евро",
+    "review_reason": "",
+    "scores": null
+   },
+   {
+    "id": "yatoro-vernul-sebe-zvaniye-samogo-populyarnogo-igroka-v-dota-2-na-cybersport-ru",
+    "at": "2026-12-30T16:57:01.818746+00:00",
+    "status": "editor_rejected",
+    "title": "Yatoro вернул себе звание самого популярного игрока в Dota 2 на Cybersport.ru",
+    "review_reason": "Последний абзац содержит оценочное суждение редакции о причинах роста популярности Yatoro, которое не подтверждается ни одним из предоставленных фрагментов. Все остальные утверждения подтверждены, но наличие непроверенного факта делает новость неполной.",
+    "scores": null
    }
   ],
   "deferred": {
@@ -148205,7 +148197,13 @@
    "2e6f3e18761fed0942fb": "2026-12-30T20:11:53.871230+03:00",
    "db3176271f6a960ad625": "2026-12-30T20:11:53.871230+03:00",
    "631f96487d5d622f8ecf": "2026-12-30T20:11:53.871230+03:00",
-   "b7ac529bf4a1492785dd": "2026-12-30T20:11:53.871230+03:00"
+   "b7ac529bf4a1492785dd": "2026-12-30T20:11:53.871230+03:00",
+   "cd78f2c2de2a676ff269": "2026-12-30T20:15:54.003771+03:00",
+   "33f6342fda0a416e02b2": "2026-12-30T20:15:54.003771+03:00",
+   "ca8052c53d9a2e070666": "2026-12-30T20:15:54.003771+03:00",
+   "4af38b5176c5dcda85de": "2026-12-30T20:15:54.003771+03:00",
+   "7719af4583c89214f875": "2026-12-30T20:15:54.003771+03:00",
+   "dfddb89938491c8cc48e": "2026-12-30T20:15:54.003771+03:00"
   },
   "image_hashes": [
    "c7cbcbcd5d4d6d35",
