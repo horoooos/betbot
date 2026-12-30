@@ -1691,7 +1691,7 @@
  "streak_day": {
   "2026-12-28": 1
  },
- "news_next": "2026-12-30T10:52:12.313776+03:00",
+ "news_next": "2026-12-30T10:54:12.575204+03:00",
  "lesson_titles": [
   "Что такое офсайд"
  ],
@@ -4323,7 +4323,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-30T10:50:12.280892+03:00",
+  "last_poll": "2026-12-30T10:52:12.575204+03:00",
   "cursor": "1074",
   "posts": [
    {
@@ -147897,13 +147897,13 @@
   "usage_day": "2026-12-30",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 4,
-    "tokens": 4745,
-    "rate_limited": 0
+    "requests": 6,
+    "tokens": 6216,
+    "rate_limited": 1
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 2,
-    "tokens": 3134,
+    "requests": 7,
+    "tokens": 9588,
     "rate_limited": 0
    }
   },
@@ -147912,30 +147912,45 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1493
+    "tokens": 1471
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 862
+    "status": 429
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1518
+    "tokens": 990
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1479
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1617
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 883
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1485
    }
   ],
   "checks": [
-   {
-    "id": "virtus-pro-vstretit-sya-s-luntiki-v-pervom-matche-otborochnykh-na-blast-bounty",
-    "at": "2026-12-28T13:07:09.147776+00:00",
-    "status": "paragraph_number_mismatch",
-    "title": "Virtus.pro встретится с LUNTIKI в первом матче отборочных на BLAST Bounty Winter 2027",
-    "review_reason": "Неверно выбраны подтверждения чисел для абзацев: [{\"index\": 1, \"numbers\": [\"2\"]}]. Проверь candidate_evidence, выбери фрагменты с этими числами и тем же событием. Сам текст и числа не меняй.",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/dyukov-o-22-m-pakete-sankciy-es-kontrproduktivnoe-reshenie-2490660/",
     "at": "2026-12-28T13:10:55.615715+00:00",
@@ -148461,22 +148476,30 @@
     "status": "published",
     "title": "«Эвертон» и «Манчестер Сити» не забили голов и сыграли вничью",
     "message_id": 13898
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/lokomotiv-obyavil-ob-uhode-very-i-ramiresa-2491267/",
+    "at": "2026-12-30T07:52:49.336239+00:00",
+    "status": "editor_rejected",
+    "title": "«Локомотив» объявил об уходе Веры и Рамиреса",
+    "review_reason": "В абзаце 2 содержится утверждение «Клуб не раскрыл подробностей расставания, ограничившись типичной формулировкой о взаимном решении», которое не подтверждается ни одним из предоставленных фрагментов evidence.",
+    "scores": null
    }
   ],
   "deferred": {
-   "863d16f72ac7a8f1d18f": "2026-12-30T10:51:04.155706+03:00",
-   "cb71100ae016bd2e203c": "2026-12-30T10:51:04.155706+03:00",
-   "7c0467d09ca4984c755c": "2026-12-30T10:51:04.155706+03:00",
-   "274934658a85764d1049": "2026-12-30T10:51:04.155706+03:00",
-   "92b45645d812d2fbf56a": "2026-12-30T10:51:04.155706+03:00",
-   "d6108a7d0e5f95b2b9af": "2026-12-30T10:51:04.155706+03:00",
    "a29241e07cadf4ff5340": "2026-12-30T10:53:42.335101+03:00",
    "4dcbc7a13bb98ba1d2be": "2026-12-30T10:59:42.841852+03:00",
    "11be3b589fbef0b94b79": "2026-12-30T10:59:42.841852+03:00",
    "a98e7a175ff852d7fd1d": "2026-12-30T11:06:12.313776+03:00",
    "e033bd3d9486d81e721c": "2026-12-30T11:06:12.313776+03:00",
    "6a4208aebef40003e141": "2026-12-30T11:06:12.313776+03:00",
-   "9d1f8a8c776ba8aa3655": "2026-12-30T11:06:12.313776+03:00"
+   "9d1f8a8c776ba8aa3655": "2026-12-30T11:06:12.313776+03:00",
+   "ef1e71aae0016d472619": "2026-12-30T11:12:12.575204+03:00",
+   "863d16f72ac7a8f1d18f": "2026-12-30T11:12:12.575204+03:00",
+   "cb71100ae016bd2e203c": "2026-12-30T11:12:12.575204+03:00",
+   "7c0467d09ca4984c755c": "2026-12-30T11:12:12.575204+03:00",
+   "274934658a85764d1049": "2026-12-30T11:12:12.575204+03:00",
+   "92b45645d812d2fbf56a": "2026-12-30T11:12:12.575204+03:00"
   },
   "image_hashes": [
    "dad8c9e1200b070f",
