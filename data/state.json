@@ -1548,7 +1548,7 @@
  "value_day": "2026-12-30",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2026-12-30",
- "site_stamp": "2002|13966|2026-12-30 23|6|8fffe578fd56d742",
+ "site_stamp": "2002|13967|2026-12-30 23|6|8fffe578fd56d742",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1688,7 +1688,7 @@
  "streak_day": {
   "2026-12-28": 1
  },
- "news_next": "2026-12-30T23:50:02.042158+03:00",
+ "news_next": "2026-12-30T23:58:01.358543+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира"
@@ -1699,7 +1699,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 13966,
+ "dz_last": 13967,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -4350,7 +4350,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-30T23:50:01.738773+03:00",
+  "last_poll": "2026-12-30T23:52:01.358543+03:00",
   "cursor": "1089",
   "posts": [
    {
@@ -147519,13 +147519,13 @@
   "usage_day": "2026-12-30",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 98,
-    "tokens": 111128,
-    "rate_limited": 19
+    "requests": 100,
+    "tokens": 112763,
+    "rate_limited": 20
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 84,
-    "tokens": 139669,
+    "requests": 89,
+    "tokens": 147115,
     "rate_limited": 3
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -147548,30 +147548,46 @@
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1635
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
     "status": 429
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1749
+    "tokens": 1042
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 984
+    "tokens": 1961
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1767
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 906
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1770
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/hockey/nhl/news/napadayuschiy-minnesoty-mett-boldi-maksim-shabanov-ochen-umnyy-igrok-2490842/",
-    "at": "2026-12-29T06:29:09.649031+00:00",
-    "status": "editor_rejected",
-    "title": "Нападающий «Миннесоты» Болди: «Шабанов — очень умный игрок»",
-    "review_reason": "В тексте указана дата матча – 26 июня, однако в предоставленных источниках нет подтверждения этой даты. Без подтверждения даты факт считается непроверенным, поэтому новость не может быть одобрена.",
-    "scores": null
-   },
    {
     "id": "vsya-informatsiya-o-novom-uchastnike-team-spirit-syph0-igral-na-faceit-s-10-let",
     "at": "2026-12-29T09:33:31.162757+00:00",
@@ -148109,6 +148125,14 @@
     "at": "2026-12-30T20:42:40.148481+00:00",
     "status": "copyeditor_unavailable",
     "title": "Источник: «Динамо» договорилось о переходе полузащитника «Црвены Звезды» Костова"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/spartak-obsuzhdaet-s-golovinym-kontrakt-na-3-5-goda-s-zarplatoy-okolo-5-millionov-evro-2491428/",
+    "at": "2026-12-30T20:53:34.238293+00:00",
+    "status": "unsupported_name",
+    "title": "«Спартак» обсуждает с Головиным контракт на 3,5 года с зарплатой около 5 миллионов евро",
+    "review_reason": "",
+    "scores": null
    }
   ],
   "deferred": {
@@ -148122,7 +148146,6 @@
    "81f168d75e270a54da0a": "2026-12-30T23:59:56.672746+03:00",
    "6ca803e08df8c592a285": "2026-12-30T23:59:56.672746+03:00",
    "5cd227bfce2470ce3d1a": "2026-12-30T23:59:56.672746+03:00",
-   "cd78f2c2de2a676ff269": "2026-12-30T23:49:56.672746+03:00",
    "aa113dd5983e5e19e602": "2026-12-30T23:59:56.672746+03:00",
    "faa7c37a7fef2d6b37e3": "2026-12-31T00:02:01.656909+03:00",
    "a4953ddd96d06868acdc": "2026-12-30T23:52:01.656909+03:00",
@@ -148142,7 +148165,9 @@
    "13e4405d9bfe2c961179": "2026-12-31T00:08:02.042158+03:00",
    "0b30cb2aee245a9c53f8": "2026-12-31T00:08:02.042158+03:00",
    "6324fdaeff3d74f697c2": "2026-12-31T00:08:02.042158+03:00",
-   "20b3a055fb737a7d1b3d": "2026-12-31T00:08:02.042158+03:00"
+   "20b3a055fb737a7d1b3d": "2026-12-31T00:08:02.042158+03:00",
+   "cd78f2c2de2a676ff269": "2026-12-31T00:12:01.358543+03:00",
+   "64054f45f1cc9a8f7589": "2026-12-31T00:12:01.358543+03:00"
   },
   "image_hashes": [
    "62aa9e6766561a98",
