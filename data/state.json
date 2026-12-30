@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/hockey/khl/news/kvartalnov-o-porazhenii-ot-ak-barsa-ochen-mnogo-veschey-kotorye-nesvoystvenny-lokomotivu-2491497/",
   "https://www.sport-express.ru/tennis/wta/news/mirra-andreeva-chem-menshe-ya-fokusiruyus-na-reytinge-tem-luchshe-2491455/"
  ],
- "news_i": 3,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1693,7 +1693,7 @@
  "streak_day": {
   "2026-12-28": 1
  },
- "news_next": "2026-12-31T01:14:09.595587+03:00",
+ "news_next": "2026-12-31T01:16:09.743573+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира"
@@ -4165,7 +4165,7 @@
   "external_sources": {
    "providers": {
     "legalbet": {
-     "at": "2026-12-30T21:42:09.692658+00:00",
+     "at": "2026-12-30T22:14:09.743573+00:00",
      "status": "ok",
      "discovered": 1,
      "pages": 1,
@@ -4176,29 +4176,29 @@
      "contexts": 1
     },
     "livesport": {
-     "at": "2026-12-30T21:42:09.692658+00:00",
+     "at": "2026-12-30T22:14:09.743573+00:00",
      "status": "ok",
-     "discovered": 5,
-     "pages": 5,
+     "discovered": 7,
+     "pages": 6,
      "opinions": 0,
      "mapped": 0,
      "articles_available": 10,
-     "next_offset": 7,
-     "contexts": 5
+     "next_offset": 6,
+     "contexts": 4
     },
     "metaratings": {
-     "at": "2026-12-30T21:42:09.692658+00:00",
+     "at": "2026-12-30T22:14:09.743573+00:00",
      "status": "ok",
      "discovered": 7,
      "pages": 6,
      "opinions": 24,
      "mapped": 0,
      "articles_available": 28,
-     "next_offset": 11,
+     "next_offset": 10,
      "contexts": 6
     },
     "rb": {
-     "at": "2026-12-30T21:42:09.692658+00:00",
+     "at": "2026-12-30T22:14:09.743573+00:00",
      "status": "markup_changed",
      "discovered": 0,
      "pages": 0,
@@ -4207,15 +4207,13 @@
      "articles_available": 0
     },
     "vseprosport": {
-     "at": "2026-12-30T21:42:09.692658+00:00",
-     "status": "ok",
-     "discovered": 3,
-     "pages": 3,
+     "at": "2026-12-30T22:14:09.743573+00:00",
+     "status": "markup_changed",
+     "discovered": 0,
+     "pages": 0,
      "opinions": 0,
      "mapped": 0,
-     "articles_available": 10,
-     "next_offset": 3,
-     "contexts": 0
+     "articles_available": 0
     }
    },
    "opinions": 379,
@@ -4359,7 +4357,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-31T01:12:09.595587+03:00",
+  "last_poll": "2026-12-31T01:14:09.743573+03:00",
   "cursor": "1091",
   "posts": [
    {
@@ -147377,51 +147375,91 @@
   "usage_day": "2026-12-31",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 8,
-    "tokens": 9135,
-    "rate_limited": 1
+    "requests": 14,
+    "tokens": 13773,
+    "rate_limited": 4
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
+    "requests": 9,
+    "tokens": 13352,
+    "rate_limited": 1
+   },
+   "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
+    "requests": 4,
+    "tokens": 1732,
+    "rate_limited": 3
+   },
+   "OPENROUTER_KEY/nvidia/nemotron-3-ultra-550b-a55b:free": {
     "requests": 5,
-    "tokens": 8812,
+    "tokens": 17927,
+    "rate_limited": 0
+   },
+   "local_cpu/Qwen2.5-3B-Q4_K_M": {
+    "requests": 2,
+    "tokens": 2172,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 200,
-    "tokens": 1555
+    "tokens": 3198
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 200,
+    "tokens": 3505
+   },
+   {
+    "provider": "local_cpu",
+    "model": "Qwen2.5-3B-Q4_K_M",
+    "status": 200,
+    "tokens": 1112
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 863
+    "tokens": 1919
    },
    {
     "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1913
+    "tokens": 1828
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 891
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "google/gemma-4-31b-it:free",
+    "status": 429
+   },
+   {
+    "provider": "OPENROUTER_KEY",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "status": 200,
+    "tokens": 3964
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/hockey/nhl/news/napadayuschego-andreya-svechnikova-priznali-tretey-zvezdoy-matcha-karolina-tampa-2490859/",
-    "at": "2026-12-29T09:58:00.777007+00:00",
-    "status": "unsupported_name",
-    "title": "Свечникова признали третьей звездой матча «Каролина» — «Тампа»",
-    "review_reason": "",
-    "scores": null
-   },
-   {
-    "id": "vsya-informatsiya-o-novom-uchastnike-team-spirit-syph0-igral-na-faceit-s-10-let",
-    "at": "2026-12-29T10:05:28.931349+00:00",
-    "status": "no_valid_draft",
-    "title": "Вся информация о новом участнике Team Spirit — SYPH0. Играл на FACEIT с 10 лет и думал о завершении карьеры в 14"
-   },
    {
     "id": "vsya-informatsiya-o-novom-uchastnike-team-spirit-syph0-igral-na-faceit-s-10-let",
     "at": "2026-12-29T10:25:28.006918+00:00",
@@ -147957,6 +147995,22 @@
     "status": "published",
     "title": "Мирра Андреева: «Чем меньше я фокусируюсь на рейтинге, тем лучше»",
     "message_id": 13981
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/spartak-obsuzhdaet-s-golovinym-kontrakt-na-3-5-goda-s-zarplatoy-okolo-5-millionov-evro-2491428/",
+    "at": "2026-12-30T22:16:33.392381+00:00",
+    "status": "unsupported_name",
+    "title": "«Спартак» обсуждает с Головиным контракт на 3,5 года с зарплатой около 5 миллионов евро",
+    "review_reason": "",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-dinamo-dogovorilos-o-perehode-poluzaschitnika-crveny-zvezdy-kostova-2491490/",
+    "at": "2026-12-30T22:18:32.590528+00:00",
+    "status": "editor_rejected",
+    "title": "Источник: «Динамо» договорилось о переходе полузащитника «Црвены Звезды» Костова",
+    "review_reason": "В абзаце 1 утверждается, что зарплата «составит» 1,2 млн евро, тогда как в источнике (S1.4) указано «может составить». Это изменение степени уверенности (факт vs вероятность). Также в абзаце 2 утверждается, что «Црвена Звезда оценивала игрока в 25 млн», тогда как в источнике (S1.8) сказано, что клуб «запрашивала» за игрока 25 млн. Оценка рыночной стоимости и запрашиваемая сумма — разные понятия.",
+    "scores": null
    }
   ],
   "deferred": {
@@ -147971,7 +148025,13 @@
    "c701134c15f0680812c7": "2026-12-31T01:32:09.595587+03:00",
    "cc5cf213a62c73181f01": "2026-12-31T01:32:09.595587+03:00",
    "c631ad2b5eb7e2bb4843": "2026-12-31T01:32:09.595587+03:00",
-   "262646cef7d2cda2a8fc": "2026-12-31T01:32:09.595587+03:00"
+   "262646cef7d2cda2a8fc": "2026-12-31T01:32:09.595587+03:00",
+   "cd78f2c2de2a676ff269": "2026-12-31T01:34:09.743573+03:00",
+   "a2d242fdd1ecc3c12cc8": "2026-12-31T01:34:09.743573+03:00",
+   "aa113dd5983e5e19e602": "2026-12-31T01:34:09.743573+03:00",
+   "846dfeff58fb1918a409": "2026-12-31T01:34:09.743573+03:00",
+   "faa7c37a7fef2d6b37e3": "2026-12-31T01:34:09.743573+03:00",
+   "a4953ddd96d06868acdc": "2026-12-31T01:34:09.743573+03:00"
   },
   "image_hashes": [
    "d3c35adadeccca98",
