@@ -4208,7 +4208,7 @@
   "external_sources": {
    "providers": {
     "legalbet": {
-     "at": "2026-12-31T15:26:26.235769+00:00",
+     "at": "2026-12-31T15:58:12.601847+00:00",
      "status": "ok",
      "discovered": 2,
      "pages": 2,
@@ -4219,18 +4219,18 @@
      "contexts": 0
     },
     "livesport": {
-     "at": "2026-12-31T15:26:26.235769+00:00",
+     "at": "2026-12-31T15:58:12.601847+00:00",
      "status": "ok",
      "discovered": 12,
      "pages": 6,
-     "opinions": 2,
-     "mapped": 1,
+     "opinions": 0,
+     "mapped": 0,
      "articles_available": 16,
-     "next_offset": 17,
-     "contexts": 2
+     "next_offset": 11,
+     "contexts": 3
     },
     "metaratings": {
-     "at": "2026-12-31T15:26:26.235769+00:00",
+     "at": "2026-12-31T15:58:12.601847+00:00",
      "status": "unavailable",
      "discovered": 0,
      "pages": 0,
@@ -4239,7 +4239,7 @@
      "error": "ConnectTimeout"
     },
     "rb": {
-     "at": "2026-12-31T15:26:26.235769+00:00",
+     "at": "2026-12-31T15:58:12.601847+00:00",
      "status": "unavailable",
      "discovered": 0,
      "pages": 0,
@@ -4248,7 +4248,7 @@
      "error": "ConnectTimeout"
     },
     "vseprosport": {
-     "at": "2026-12-31T15:26:26.235769+00:00",
+     "at": "2026-12-31T15:58:12.601847+00:00",
      "status": "ok",
      "discovered": 3,
      "pages": 3,
@@ -4400,7 +4400,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-31T18:56:11.937471+03:00",
+  "last_poll": "2026-12-31T18:58:12.601847+03:00",
   "cursor": "1102",
   "posts": [
    {
@@ -5476,20 +5476,6 @@
    "odds": 1.41,
    "edge": -0.06982,
    "estimated": true
-  },
-  "basketball|NBA|401910137": {
-   "reason": "published",
-   "checked_at": "2026-12-18T23:40:50.969897+00:00",
-   "kickoff": "2026-12-19T03:30:00+03:00",
-   "sport": "basketball",
-   "id": "401910137",
-   "home": "Бруклин Нетс",
-   "away": "Орландо Мэджик",
-   "market": "П2 (с ОТ)",
-   "probability": 0.6147,
-   "odds": 1.65,
-   "edge": 0.01425,
-   "estimated": false
   },
   "basketball|NBA|401910138": {
    "reason": "no_qualified_real_market",
@@ -12946,6 +12932,21 @@
    "odds": 1.54,
    "edge": -0.07015,
    "estimated": true
+  },
+  "football|KSA|401900843": {
+   "reason": "edge_below_minimum",
+   "checked_at": "2026-12-31T15:58:43.250409+00:00",
+   "kickoff": "2026-12-31T20:00:00+03:00",
+   "sport": "football",
+   "id": "401900843",
+   "home": "Аль-Иттихад",
+   "away": "Аль-Таавун",
+   "priced_markets": 7,
+   "market": "П1",
+   "probability": 0.6449,
+   "odds": 1.46,
+   "edge": -0.05845,
+   "estimated": false
   }
  },
  "source_trial": {
