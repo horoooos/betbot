@@ -1711,7 +1711,7 @@
  "streak_day": {
   "2026-12-28": 1
  },
- "news_next": "2026-12-31T23:22:35.383174+03:00",
+ "news_next": "2026-12-31T23:28:35.930521+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -4402,7 +4402,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-31T23:20:35.561240+03:00",
+  "last_poll": "2026-12-31T23:22:35.930521+03:00",
   "cursor": "1103",
   "posts": [
    {
@@ -146994,13 +146994,13 @@
   "usage_day": "2026-12-31",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 50,
-    "tokens": 45740,
-    "rate_limited": 18
+    "requests": 53,
+    "tokens": 48195,
+    "rate_limited": 19
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 65,
-    "tokens": 97833,
+    "requests": 69,
+    "tokens": 104040,
     "rate_limited": 3
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -147024,40 +147024,45 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1535
+    "tokens": 1530
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 867
+    "tokens": 925
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1703
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1798
+    "tokens": 1558
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1332
+    "tokens": 1655
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1091
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1903
    }
   ],
   "checks": [
-   {
-    "id": "chopper-o-zamene-v-team-spirit-mne-ne-osobo-ponravilos-izmeneniye",
-    "at": "2026-12-29T17:25:38.665099+00:00",
-    "status": "no_valid_draft",
-    "title": "Chopper о замене в Team Spirit: «Мне не особо понравилось изменение»"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/sobolev-nazval-perehod-iz-spartaka-v-zenit-odnoy-iz-prichin-po-kotorym-ego-ne-lyubyat-2490957/",
     "at": "2026-12-29T17:33:01.287082+00:00",
@@ -147612,14 +147617,17 @@
     "title": "Вратарь «Реала» Куртуа выбыл на три недели из-за травмы голеностопа",
     "review_reason": "Неверно выбраны подтверждения чисел для абзацев: [{\"index\": 3, \"numbers\": [\"34\"]}]. Проверь candidate_evidence, выбери фрагменты с этими числами и тем же событием. Сам текст и числа не меняй.",
     "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/transfers/news/real-obyavil-o-perehode-16-letnego-gabriela-iz-manchester-yunayted-2491679/",
+    "at": "2026-12-31T20:23:12.062067+00:00",
+    "status": "unsupported_name",
+    "title": "«Реал» объявил о переходе 16-летнего Габриэла из «Манчестер Юнайтед»",
+    "review_reason": "",
+    "scores": null
    }
   ],
   "deferred": {
-   "705101f34593c38b92b2": "2026-12-31T23:18:36.100305+03:00",
-   "0e6a88ce8dbf5f4b5c5c": "2026-12-31T23:18:36.100305+03:00",
-   "91120736858ddee134b4": "2026-12-31T23:18:36.100305+03:00",
-   "2508c420c2200e699b74": "2026-12-31T23:18:36.100305+03:00",
-   "af35f3b3341206507000": "2026-12-31T23:18:36.100305+03:00",
    "17542bf6ec914993e348": "2026-12-31T23:26:35.536400+03:00",
    "c72cea59ced1ee07b663": "2026-12-31T23:34:35.111528+03:00",
    "02774cc6e9e9e23b6190": "2026-12-31T23:34:35.111528+03:00",
@@ -147630,7 +147638,12 @@
    "c917b6c5138820a2a5ff": "2026-12-31T23:36:35.383174+03:00",
    "5578a78b040c85aa8870": "2026-12-31T23:36:35.383174+03:00",
    "81aa7996353dbd908d3d": "2026-12-31T23:36:35.383174+03:00",
-   "2b6ee2cbb3297c6ed7e0": "2026-12-31T23:36:35.383174+03:00"
+   "2b6ee2cbb3297c6ed7e0": "2026-12-31T23:36:35.383174+03:00",
+   "705101f34593c38b92b2": "2026-12-31T23:42:35.930521+03:00",
+   "0e6a88ce8dbf5f4b5c5c": "2026-12-31T23:42:35.930521+03:00",
+   "91120736858ddee134b4": "2026-12-31T23:42:35.930521+03:00",
+   "2508c420c2200e699b74": "2026-12-31T23:42:35.930521+03:00",
+   "af35f3b3341206507000": "2026-12-31T23:42:35.930521+03:00"
   },
   "image_hashes": [
    "230b0f4323656e2f",
