@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/boris-rotenberg-my-sdelaem-vse-chtoby-kazhdyy-match-lokomotiva-prevraschalsya-v-prazdnik-2491581/",
   "overdrive-navi-vedet-peregovory-o-transfere-twistzz-i-tochno-podpishet-insani"
  ],
- "news_i": 3,
+ "news_i": 0,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1713,7 +1713,7 @@
  "streak_day": {
   "2026-12-28": 1
  },
- "news_next": "2026-12-31T12:17:43.096833+03:00",
+ "news_next": "2026-12-31T12:19:43.115698+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира"
@@ -4389,7 +4389,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-31T12:15:43.096833+03:00",
+  "last_poll": "2026-12-31T12:17:43.115698+03:00",
   "cursor": "1094",
   "posts": [
    {
@@ -147214,13 +147214,13 @@
   "usage_day": "2026-12-31",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 31,
-    "tokens": 29895,
-    "rate_limited": 11
+    "requests": 33,
+    "tokens": 31546,
+    "rate_limited": 12
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 34,
-    "tokens": 51557,
+    "requests": 39,
+    "tokens": 59303,
     "rate_limited": 3
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -147244,47 +147244,45 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1421
+    "tokens": 1651
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 777
+    "status": 429
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1710
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1529
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 793
+    "tokens": 1078
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1534
+    "tokens": 2018
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 2015
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1751
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 884
    }
   ],
   "checks": [
-   {
-    "id": "lenagol0vach-pro-dota-2-yesli-by-valve-vypuskala-patchi-raza-v-dva-bystreye-bylo",
-    "at": "2026-12-29T13:14:40.714436+00:00",
-    "status": "published",
-    "title": "LenaGol0vach про Dota 2: «Если бы Valve выпускала патчи раза в два быстрее, было бы [круто]»",
-    "message_id": 13851
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/agent-lukina-matvey-ne-rassmatrivaet-seychas-varianty-s-vozmozhnym-perehodom-v-drugoy-klub-2490977/",
     "at": "2026-12-29T13:50:12.346697+00:00",
@@ -147835,6 +147833,14 @@
     "status": "published",
     "title": "OverDrive: NAVI ведет переговоры о трансфере Twistzz и «точно» подпишет insani",
     "message_id": 13994
+   },
+   {
+    "id": "s1mple-vyshe-m0nesy-a-karrigan-obognal-zywoo-reiting-mediinosti-igrokov-v-cs2-v",
+    "at": "2026-12-31T09:18:42.589203+00:00",
+    "status": "paragraph_number_mismatch",
+    "title": "S1mple выше m0NESY, а karrigan обогнал ZywOo — рейтинг медийности игроков в CS2 в 2026-м на Cybersport.ru",
+    "review_reason": "Неверно выбраны подтверждения чисел для абзацев: [{\"index\": 0, \"numbers\": [\"2\"]}]. Проверь candidate_evidence, выбери фрагменты с этими числами и тем же событием. Сам текст и числа не меняй.",
+    "scores": null
    }
   ],
   "deferred": {
@@ -147849,7 +147855,13 @@
    "ce08a28303b8ff1eb5d8": "2026-12-31T12:35:43.096833+03:00",
    "d33116173bbc3bc4eb3f": "2026-12-31T12:35:43.096833+03:00",
    "589cbcb18f0da8894f43": "2026-12-31T12:35:43.096833+03:00",
-   "d3cc0f164cc01fe3961a": "2026-12-31T12:35:43.096833+03:00"
+   "d3cc0f164cc01fe3961a": "2026-12-31T12:35:43.096833+03:00",
+   "9f29c1f676a2657ffb6a": "2026-12-31T12:37:43.115698+03:00",
+   "9fd387571e98e3f9f1fc": "2026-12-31T12:37:43.115698+03:00",
+   "3179d81dc07d94f3a95d": "2026-12-31T12:37:43.115698+03:00",
+   "33ac90d8d8ffd5987a61": "2026-12-31T12:37:43.115698+03:00",
+   "7df3502d7e6e1026d953": "2026-12-31T12:37:43.115698+03:00",
+   "1b1cca9e831356104b32": "2026-12-31T12:37:43.115698+03:00"
   },
   "image_hashes": [
    "97a7371a3e343d3d",
