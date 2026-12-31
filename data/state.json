@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/istochnik-vasko-da-gama-rasschityvaet-kupit-nino-u-zenita-za-12-millionov-evro-2491658/",
   "insani-pokinul-mibr-po-slukham-on-pereidet-v-navi"
  ],
- "news_i": 3,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1713,7 +1713,7 @@
  "streak_day": {
   "2026-12-28": 1
  },
- "news_next": "2026-12-31T19:06:12.334699+03:00",
+ "news_next": "2026-12-31T19:08:13.710357+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -4400,7 +4400,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-31T19:04:12.334699+03:00",
+  "last_poll": "2026-12-31T19:06:13.710357+03:00",
   "cursor": "1102",
   "posts": [
    {
@@ -146992,13 +146992,13 @@
   "usage_day": "2026-12-31",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 47,
-    "tokens": 42006,
+    "requests": 50,
+    "tokens": 45740,
     "rate_limited": 18
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 63,
-    "tokens": 94332,
+    "requests": 65,
+    "tokens": 97833,
     "rate_limited": 3
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -147022,30 +147022,34 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1351
+    "tokens": 1535
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 731
+    "tokens": 867
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1543
+    "tokens": 1703
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1798
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1332
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/prezident-rubina-safiullin-o-salsedo-ochen-udachno-vpisalsya-v-nash-sostav-opravdyvaet-ozhidaniya-2491035/",
-    "at": "2026-12-29T17:24:26.695153+00:00",
-    "status": "editor_rejected",
-    "title": "Президент «Рубина» Сафиуллин — о Сальседо: «Очень удачно вписался в наш состав, оправдывает ожидания»",
-    "review_reason": "Некоторые утверждения в тексте не имеют подтверждения в предоставленных фрагментах. Например, в абзаце 0 говорится, что новобранец уже проявил себя как «полезный игрок», однако в источниках нет прямого подтверждения этой формулировки. Аналогично, в абзаце 4 делается вывод о дальнейшем вкладе игрока в текущем сезоне, чего нет в доказательствах. Поэтому новость не может быть одобрена без дополнитель",
-    "scores": null
-   },
    {
     "id": "chopper-o-zamene-v-team-spirit-mne-ne-osobo-ponravilos-izmeneniye",
     "at": "2026-12-29T17:25:38.665099+00:00",
@@ -147598,6 +147602,14 @@
     "status": "published",
     "title": "Insani покинул MIBR — по слухам, он перейдет в NAVI",
     "message_id": 14008
+   },
+   {
+    "id": "https://www.sport-express.ru/football/spain/news/vratar-reala-kurtua-vybyl-na-tri-nedeli-iz-za-travmy-golenostopa-2491641/",
+    "at": "2026-12-31T16:07:27.688903+00:00",
+    "status": "paragraph_number_mismatch",
+    "title": "Вратарь «Реала» Куртуа выбыл на три недели из-за травмы голеностопа",
+    "review_reason": "Неверно выбраны подтверждения чисел для абзацев: [{\"index\": 3, \"numbers\": [\"34\"]}]. Проверь candidate_evidence, выбери фрагменты с этими числами и тем же событием. Сам текст и числа не меняй.",
+    "scores": null
    }
   ],
   "deferred": {
@@ -147606,7 +147618,13 @@
    "1e910ab2f7873b47cba3": "2026-12-31T19:24:12.334699+03:00",
    "48d1cd884958d3f55323": "2026-12-31T19:24:12.334699+03:00",
    "9401a55afbe2d63d0c9f": "2026-12-31T19:24:12.334699+03:00",
-   "42fa9e3acabb3f75065e": "2026-12-31T19:24:12.334699+03:00"
+   "42fa9e3acabb3f75065e": "2026-12-31T19:24:12.334699+03:00",
+   "9101262a3839e1b1082d": "2026-12-31T19:26:13.710357+03:00",
+   "e85304e03e3de566f9ca": "2026-12-31T19:26:13.710357+03:00",
+   "6ff62849a753adcde431": "2026-12-31T19:26:13.710357+03:00",
+   "02774cc6e9e9e23b6190": "2026-12-31T19:26:13.710357+03:00",
+   "051f4f2f0654725bab22": "2026-12-31T19:26:13.710357+03:00",
+   "9a9e20fbef78b2d6bb92": "2026-12-31T19:26:13.710357+03:00"
   },
   "image_hashes": [
    "230b0f4323656e2f",
