@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/tennis/wta/news/mirra-andreeva-chem-menshe-ya-fokusiruyus-na-reytinge-tem-luchshe-2491455/",
   "https://www.sport-express.ru/football/rfpl/news/istochnik-dinamo-dogovorilos-o-perehode-poluzaschitnika-crveny-zvezdy-kostova-2491490/"
  ],
- "news_i": 1,
+ "news_i": 5,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1694,7 +1694,7 @@
  "streak_day": {
   "2026-12-28": 1
  },
- "news_next": "2026-12-31T08:50:48.915490+03:00",
+ "news_next": "2026-12-31T08:54:48.779615+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира"
@@ -4364,7 +4364,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2026-12-31T08:50:48.891000+03:00",
+  "last_poll": "2026-12-31T08:52:48.779615+03:00",
   "cursor": "1093",
   "posts": [
    {
@@ -147313,13 +147313,13 @@
   "usage_day": "2026-12-31",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 18,
-    "tokens": 17710,
-    "rate_limited": 6
+    "requests": 20,
+    "tokens": 19666,
+    "rate_limited": 7
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 11,
-    "tokens": 15150,
+    "requests": 16,
+    "tokens": 23644,
     "rate_limited": 2
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -147342,78 +147342,46 @@
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1956
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
     "status": 429
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1798
+    "tokens": 1335
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": 200,
-    "tokens": 3494
-   },
-   {
-    "provider": "local_cpu",
-    "model": "Qwen2.5-3B-Q4_K_M",
-    "status": 200,
-    "tokens": 1104
+    "tokens": 2349
    },
    {
     "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1996
+    "tokens": 1934
    },
    {
     "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
+    "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1941
+    "tokens": 1002
    },
    {
     "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "google/gemma-4-31b-it:free",
-    "status": 429
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 3115
-   },
-   {
-    "provider": "OPENROUTER_KEY",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-    "status": 200,
-    "tokens": 4220
+    "tokens": 1874
    }
   ],
   "checks": [
-   {
-    "id": "vsya-informatsiya-o-novom-uchastnike-team-spirit-syph0-igral-na-faceit-s-10-let",
-    "at": "2026-12-29T10:37:34.090197+00:00",
-    "status": "no_valid_draft",
-    "title": "Вся информация о новом участнике Team Spirit — SYPH0. Играл на FACEIT с 10 лет и думал о завершении карьеры в 14"
-   },
    {
     "id": "vsya-informatsiya-o-novom-uchastnike-team-spirit-syph0-igral-na-faceit-s-10-let",
     "at": "2026-12-29T10:51:27.616185+00:00",
@@ -147960,21 +147928,17 @@
     "status": "published",
     "title": "Источник: «Динамо» договорилось о переходе полузащитника «Црвены Звезды» Костова",
     "message_id": 13982
+   },
+   {
+    "id": "https://www.sport-express.ru/hockey/nhl/news/rossiyskiy-napadayuschiy-los-andzhelesa-artemiy-panarin-nabral-1000-e-ochko-v-karere-v-nhl-2491561/",
+    "at": "2026-12-31T05:53:40.479719+00:00",
+    "status": "editor_rejected",
+    "title": "Панарин набрал 1000-е очко в карьере в НХЛ",
+    "review_reason": "В абзаце 1 утверждается, что Артёмий Панарин 35‑летний, однако ни один из предоставленных фрагментов (S1.2, S1.3, S1.4 и др.) не содержит информации о его возрасте. Отсутствие подтверждения делает новость неполной.",
+    "scores": null
    }
   ],
   "deferred": {
-   "9fd387571e98e3f9f1fc": "2026-12-31T08:50:48.378574+03:00",
-   "2bbf119126a13584954b": "2026-12-31T08:50:48.378574+03:00",
-   "7df3502d7e6e1026d953": "2026-12-31T08:50:48.378574+03:00",
-   "03c2d81cb2ec9f14ef24": "2026-12-31T08:50:48.378574+03:00",
-   "cbaf36c38bab11e7f892": "2026-12-31T08:50:48.378574+03:00",
-   "8dbe6df1d35b57a9945a": "2026-12-31T08:50:48.378574+03:00",
-   "2efd932d150536199c7e": "2026-12-31T08:52:48.717524+03:00",
-   "de5fe1d7c051765c1ed5": "2026-12-31T08:52:48.717524+03:00",
-   "c26dea0cc2af86ce4c18": "2026-12-31T08:52:48.717524+03:00",
-   "b35fa1623db532cc155b": "2026-12-31T08:52:48.717524+03:00",
-   "dbcf8428362b9d828e14": "2026-12-31T08:52:48.717524+03:00",
-   "7ad676aa5026a399a131": "2026-12-31T08:52:48.717524+03:00",
    "f2e5d587c85a3d0e9238": "2026-12-31T08:56:47.824056+03:00",
    "fcf7c37233cd2f07477e": "2026-12-31T08:56:47.824056+03:00",
    "b36e57178b8c9f3f290a": "2026-12-31T08:56:47.824056+03:00",
@@ -147984,7 +147948,13 @@
    "b40140cb31512300713b": "2026-12-31T09:08:48.915490+03:00",
    "f31f0ec87084d089462f": "2026-12-31T09:08:48.915490+03:00",
    "c377a6244c3c56e4bb9d": "2026-12-31T09:08:48.915490+03:00",
-   "f11a1224fc790d07f098": "2026-12-31T09:08:48.915490+03:00"
+   "f11a1224fc790d07f098": "2026-12-31T09:08:48.915490+03:00",
+   "8dbe6df1d35b57a9945a": "2026-12-31T09:12:48.779615+03:00",
+   "d3cc0f164cc01fe3961a": "2026-12-31T09:12:48.779615+03:00",
+   "2efd932d150536199c7e": "2026-12-31T09:12:48.779615+03:00",
+   "de5fe1d7c051765c1ed5": "2026-12-31T09:12:48.779615+03:00",
+   "cbaf36c38bab11e7f892": "2026-12-31T09:12:48.779615+03:00",
+   "9fd387571e98e3f9f1fc": "2026-12-31T09:12:48.779615+03:00"
   },
   "image_hashes": [
    "7163d5c4c6929e97",
