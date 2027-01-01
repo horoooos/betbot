@@ -506,7 +506,8 @@
   "zywoo-stal-luchshim-igrokom-v-cs2-v-2026-godu-po-versii-polzovatelei-cybersport",
   "https://www.sport-express.ru/football/rfpl/news/spartak-pozdravil-daku-s-dnem-rozhdeniya-2491759/",
   "https://www.sport-express.ru/football/rfpl/news/zenit-pozdravil-romana-vegu-s-23-letiem-2491772/",
-  "https://www.sport-express.ru/hockey/khl/news/khl-nazvala-luchshih-igrokov-dekabrya-2026-2491743/"
+  "https://www.sport-express.ru/hockey/khl/news/khl-nazvala-luchshih-igrokov-dekabrya-2026-2491743/",
+  "https://www.sport-express.ru/football/rfpl/news/ponomarev-rasskazal-kak-voronin-organizoval-futbolistam-sbornoy-sssr-vodku-v-tarelkah-2491791/"
  ],
  "news_i": 4,
  "oddspapi": {
@@ -984,7 +985,7 @@
    "2026-10": 41,
    "2026-11": 230,
    "2026-12": 230,
-   "2027-01": 17
+   "2027-01": 18
   },
   "tournaments": {
    "CS2": {
@@ -1006,16 +1007,16 @@
    }
   },
   "last": {
-   "tennis": "2027-01-01T08:09:14.161946+03:00",
+   "tennis": "2027-01-01T16:10:09.316464+03:00",
    "CS2": "2027-01-01T00:03:00.493399+03:00",
    "DOTA": "2026-12-30T19:09:30.483598+03:00"
   },
   "ver": 3,
   "budget_status": {
    "month": "2027-01",
-   "used": 17,
+   "used": 18,
    "budget": 230,
-   "remaining": 213,
+   "remaining": 212,
    "status": "available"
   }
  },
@@ -4421,7 +4422,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2027-01-01T16:05:15.658512+03:00",
+  "last_poll": "2027-01-01T16:09:46.407079+03:00",
   "cursor": "1111",
   "posts": [
    {
@@ -13038,7 +13039,7 @@
   },
   "football|KSA|401900838": {
    "reason": "no_qualified_real_market",
-   "checked_at": "2027-01-01T12:59:33.198169+00:00",
+   "checked_at": "2027-01-01T13:10:09.307622+00:00",
    "kickoff": "2027-01-01T17:00:00+03:00",
    "sport": "football",
    "id": "401900838",
@@ -146892,13 +146893,13 @@
   "usage_day": "2027-01-01",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 44,
-    "tokens": 38981,
-    "rate_limited": 15
+    "requests": 47,
+    "tokens": 41383,
+    "rate_limited": 16
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 54,
-    "tokens": 79158,
+    "requests": 57,
+    "tokens": 83753,
     "rate_limited": 0
    }
   },
@@ -146907,29 +146908,39 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1524
+    "tokens": 1539
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 831
+    "tokens": 863
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1538
+    "tokens": 1901
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1869
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 825
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/galaktionov-o-rabote-rotenberga-v-lokomotive-psihologicheski-komanda-byla-podavlena-i-razobschena-2491386/",
-    "at": "2026-12-30T14:16:49.335216+00:00",
-    "status": "published",
-    "title": "Галактионов о работе Ротенберга в «Локомотиве»: «Психологически команда была подавлена и разобщена»",
-    "message_id": 13936
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/v-fakele-obsuzhdali-priglashenie-trenera-vratarey-lokomotiva-hapova-2491389/",
     "at": "2026-12-30T14:54:38.431329+00:00",
@@ -147486,14 +147497,17 @@
     "at": "2027-01-01T13:04:10.625110+00:00",
     "status": "photo_unavailable",
     "title": "Спортивный директор «Факела» Пименов: «Сделаем все, чтобы 2027 год стал успешным для клуба»"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/silkin-po-rpl-ne-skuchayu-est-chem-zanyatsya-2491796/",
+    "at": "2027-01-01T13:10:47.846311+00:00",
+    "status": "editor_rejected",
+    "title": "Силкин: «По РПЛ не скучаю, есть чем заняться»",
+    "review_reason": "В абзаце 0 утверждается, что Силкин «не ждет возобновления сезона», однако в предоставленных источниках нет подтверждения этой фразы. Аналогично, в абзаце 2 и 3 делаются выводы о будущих планах клуба в 2027 году и о том, что «все болельщики ждут именно такого исхода», которые не подтверждены ни одним из указанных фрагментов. Отсутствие подтверждения ключевых фактов делает новость неполной и недост",
+    "scores": null
    }
   ],
   "deferred": {
-   "12fac509fe2582108a9e": "2027-01-01T16:07:15.022723+03:00",
-   "987ff4e807f93e31149e": "2027-01-01T16:07:15.022723+03:00",
-   "0a873ab07dc8b2cb048c": "2027-01-01T16:07:15.022723+03:00",
-   "867dce54a76c3396555e": "2027-01-01T16:07:15.022723+03:00",
-   "633475ef6939dde2a209": "2027-01-01T16:07:15.022723+03:00",
    "188e4a5ff8dd3aae1440": "2027-01-01T16:13:15.314211+03:00",
    "473b985313145cd9521a": "2027-01-01T16:13:15.314211+03:00",
    "ca45acefa9de3fc422d6": "2027-01-01T16:13:15.314211+03:00",
@@ -147506,7 +147520,9 @@
    "162871cf21fe745f4212": "2027-01-01T16:15:15.721483+03:00",
    "825b11220e0c5feafcd9": "2027-01-01T16:15:15.721483+03:00",
    "02a2cca51b51c7e3a312": "2027-01-01T16:23:15.352528+03:00",
-   "a3002d0460bcc7794b6a": "2027-01-01T16:23:15.352528+03:00"
+   "a3002d0460bcc7794b6a": "2027-01-01T16:23:15.352528+03:00",
+   "12fac509fe2582108a9e": "2027-01-01T16:29:46.407079+03:00",
+   "3b41e19d157b7ae6e5a9": "2027-01-01T16:29:46.407079+03:00"
   },
   "image_hashes": [
    "5436664d2caf4d29",
