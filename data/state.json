@@ -1714,7 +1714,7 @@
  "streak_day": {
   "2026-12-28": 1
  },
- "news_next": "2027-01-01T15:45:15.785576+03:00",
+ "news_next": "2027-01-01T15:53:15.022723+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -4421,7 +4421,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2027-01-01T15:45:15.536963+03:00",
+  "last_poll": "2027-01-01T15:47:15.022723+03:00",
   "cursor": "1109",
   "posts": [
    {
@@ -146892,13 +146892,13 @@
   "usage_day": "2027-01-01",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 37,
-    "tokens": 31223,
-    "rate_limited": 14
+    "requests": 42,
+    "tokens": 36626,
+    "rate_limited": 15
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 49,
-    "tokens": 71184,
+    "requests": 53,
+    "tokens": 77620,
     "rate_limited": 0
    }
   },
@@ -146906,37 +146906,22 @@
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 1509
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 795
+    "status": 429
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1608
+    "tokens": 1530
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 868
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/rb-sport-spartak-vedet-peregovory-s-golovinym-ob-usloviyah-kontrakta-2491375/",
-    "at": "2026-12-30T13:18:26.095956+00:00",
-    "status": "published",
-    "title": "«РБ Спорт»: «Спартак» ведет переговоры с Головиным об условиях контракта",
-    "message_id": 13933
-   },
-   {
-    "id": "https://www.sport-express.ru/tennis/atp/news/dreyper-zayavilsya-na-chellendzher-v-lione-v-yanvare-2491353/",
-    "at": "2026-12-30T13:48:40.019319+00:00",
-    "status": "published",
-    "title": "Дрейпер заявился на «челленджер» в Лионе в январе",
-    "message_id": 13935
-   },
    {
     "id": "https://www.sport-express.ru/cybersport/videogames/news/srednevekovaya-rpg-pesochnica-the-end-of-history-pokinet-ranniy-dostup-11-yanvarya-2027-goda-i-vyydet-na-konsolyah-2491330/",
     "at": "2026-12-30T14:16:26.218604+00:00",
@@ -147486,15 +147471,23 @@
     "at": "2027-01-01T12:27:55.598266+00:00",
     "status": "photo_unavailable",
     "title": "Спортивный директор «Факела» Пименов: «Сделаем все, чтобы 2027 год стал успешным для клуба»"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/ponomarev-rasskazal-kak-voronin-organizoval-futbolistam-sbornoy-sssr-vodku-v-tarelkah-2491791/",
+    "at": "2027-01-01T12:48:04.579897+00:00",
+    "status": "editor_rejected",
+    "title": "Пономарев рассказал, как Воронин организовал футболистам сборной СССР водку в тарелках",
+    "review_reason": "Заголовок и первый абзац содержат утверждения, не подтверждённые предоставленными источниками: в доказательствах говорится о подаче водки в тарелках, а не о подмешивании её в суп. Поэтому материал не может быть одобрен.",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/sportivnyy-direktor-fakela-pimenov-sdelaem-vse-chtoby-2027-god-stal-uspeshnym-dlya-kluba-2491762/",
+    "at": "2027-01-01T12:48:19.988749+00:00",
+    "status": "copyeditor_unavailable",
+    "title": "Спортивный директор «Факела» Пименов: «Сделаем все, чтобы 2027 год стал успешным для клуба»"
    }
   ],
   "deferred": {
-   "12fac509fe2582108a9e": "2027-01-01T15:47:15.013599+03:00",
-   "0a873ab07dc8b2cb048c": "2027-01-01T15:47:15.013599+03:00",
-   "867dce54a76c3396555e": "2027-01-01T15:47:15.013599+03:00",
-   "633475ef6939dde2a209": "2027-01-01T15:47:15.013599+03:00",
-   "a3002d0460bcc7794b6a": "2027-01-01T15:47:15.013599+03:00",
-   "188e4a5ff8dd3aae1440": "2027-01-01T15:47:15.013599+03:00",
    "473b985313145cd9521a": "2027-01-01T15:49:15.814647+03:00",
    "ca45acefa9de3fc422d6": "2027-01-01T15:49:15.814647+03:00",
    "7b3d57b3ab32d972605e": "2027-01-01T15:49:15.814647+03:00",
@@ -147504,7 +147497,13 @@
    "ba1b8ce4505ceb42b824": "2027-01-01T15:53:15.240569+03:00",
    "162871cf21fe745f4212": "2027-01-01T15:53:15.240569+03:00",
    "825b11220e0c5feafcd9": "2027-01-01T15:53:15.240569+03:00",
-   "02a2cca51b51c7e3a312": "2027-01-01T15:59:15.785576+03:00"
+   "02a2cca51b51c7e3a312": "2027-01-01T15:59:15.785576+03:00",
+   "12fac509fe2582108a9e": "2027-01-01T16:07:15.022723+03:00",
+   "987ff4e807f93e31149e": "2027-01-01T16:07:15.022723+03:00",
+   "0a873ab07dc8b2cb048c": "2027-01-01T16:07:15.022723+03:00",
+   "867dce54a76c3396555e": "2027-01-01T16:07:15.022723+03:00",
+   "633475ef6939dde2a209": "2027-01-01T16:07:15.022723+03:00",
+   "a3002d0460bcc7794b6a": "2027-01-01T15:57:15.022723+03:00"
   },
   "image_hashes": [
    "5436664d2caf4d29",
