@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/tennis/wta/news/viktoriya-azarenko-vo-vtoroy-raz-stala-mamoy-2491734/",
   "https://www.sport-express.ru/football/rfpl/news/leschenko-pozhelal-dinamo-chempionstva-v-2027-godu-komanda-k-etomu-gotova-2491737/"
  ],
- "news_i": 4,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1714,7 +1714,7 @@
  "streak_day": {
   "2026-12-28": 1
  },
- "news_next": "2027-01-01T12:22:21.477239+03:00",
+ "news_next": "2027-01-01T12:24:21.654813+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -4413,7 +4413,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2027-01-01T12:20:21.437494+03:00",
+  "last_poll": "2027-01-01T12:22:21.654813+03:00",
   "cursor": "1105",
   "posts": [
    {
@@ -147065,13 +147065,13 @@
   "usage_day": "2027-01-01",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 15,
-    "tokens": 11904,
-    "rate_limited": 7
+    "requests": 19,
+    "tokens": 15885,
+    "rate_limited": 8
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 23,
-    "tokens": 32519,
+    "requests": 25,
+    "tokens": 35517,
     "rate_limited": 0
    }
   },
@@ -147080,7 +147080,19 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1503
+    "tokens": 1486
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 892
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1580
    },
    {
     "provider": "GROQ_KEY",
@@ -147091,30 +147103,10 @@
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 984
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1902
+    "tokens": 1418
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/fenerbahche-gotovitsya-vstupit-v-borbu-za-kislyaka-2491107/",
-    "at": "2026-12-29T19:31:47.909220+00:00",
-    "status": "published",
-    "title": "«Фенербахче» готовится вступить в борьбу за Кисляка",
-    "message_id": 13873
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/davydov-o-rannem-zavershenii-igrovoy-karery-nasytilsya-futbolom-2491125/",
-    "at": "2026-12-29T20:05:42.445582+00:00",
-    "status": "published",
-    "title": "Давыдов — о раннем завершении игровой карьеры: «Насытился футболом»",
-    "message_id": 13881
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/prezident-rubina-safiullin-o-salsedo-ochen-udachno-vpisalsya-v-nash-sostav-opravdyvaet-ozhidaniya-2491035/",
     "at": "2026-12-29T20:42:55.987608+00:00",
@@ -147664,19 +147656,29 @@
     "status": "published",
     "title": "Лещенко пожелал «Динамо» чемпионства в 2027 году: «Команда к этому готова»",
     "message_id": 14042
+   },
+   {
+    "id": "zywoo-stal-luchshim-igrokom-v-cs2-v-2026-godu-po-versii-polzovatelei-cybersport",
+    "at": "2027-01-01T09:23:12.299608+00:00",
+    "status": "no_valid_draft",
+    "title": "ZywOo стал лучшим игроком в CS2 в 2026 году по версии пользователей Cybersport.ru"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/spartak-pozdravil-daku-s-dnem-rozhdeniya-2491759/",
+    "at": "2027-01-01T09:23:19.805240+00:00",
+    "status": "editor_rejected",
+    "title": "«Спартак» поздравил Даку с днем рождения",
+    "review_reason": "В тексте содержатся факты, не подтверждённые предоставленными источниками: перевод Мирлинда Даку в «Спартак» указан как лето 2026 года, что выходит за пределы текущего периода и не подтверждается ни одним из фрагментов evidence. Кроме того, утверждение о «двойном празднике» (совпадение дня рождения с Новым годом) не имеет подтверждения в источниках. Поскольку ключевые сведения не подтверждены, нов",
+    "scores": null
    }
   ],
   "deferred": {
-   "37ebda1f40d675a9a548": "2027-01-01T11:54:21.887186+03:00",
-   "de6abeed64c05d3669cd": "2027-01-01T11:44:21.887186+03:00",
-   "162871cf21fe745f4212": "2027-01-01T11:54:21.887186+03:00",
-   "825b11220e0c5feafcd9": "2027-01-01T11:44:21.887186+03:00",
-   "7b19be7e74ee8ce87e59": "2027-01-01T11:56:22.028142+03:00",
-   "689f23a43a32ce3ab64a": "2027-01-01T11:56:22.028142+03:00",
-   "00b11323614a5a395fb6": "2027-01-01T11:56:22.028142+03:00",
-   "c97c916ab67e063ec245": "2027-01-01T11:56:22.028142+03:00",
-   "210aff31b4445fcf64c0": "2027-01-01T11:56:22.028142+03:00",
-   "5c7d4f57b96e60a06d02": "2027-01-01T11:56:22.028142+03:00"
+   "689f23a43a32ce3ab64a": "2027-01-01T12:42:21.654813+03:00",
+   "00b11323614a5a395fb6": "2027-01-01T12:42:21.654813+03:00",
+   "37ebda1f40d675a9a548": "2027-01-01T12:32:21.654813+03:00",
+   "602464423a95a71e4a6d": "2027-01-01T12:42:21.654813+03:00",
+   "473b985313145cd9521a": "2027-01-01T12:42:21.654813+03:00",
+   "ca45acefa9de3fc422d6": "2027-01-01T12:42:21.654813+03:00"
   },
   "image_hashes": [
    "27c3199b71692295",
