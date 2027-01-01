@@ -1714,7 +1714,7 @@
  "streak_day": {
   "2026-12-28": 1
  },
- "news_next": "2027-01-01T10:36:42.385565+03:00",
+ "news_next": "2027-01-01T10:44:42.303461+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -4409,7 +4409,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2027-01-01T10:36:42.320020+03:00",
+  "last_poll": "2027-01-01T10:38:42.303461+03:00",
   "cursor": "1105",
   "posts": [
    {
@@ -147092,17 +147092,35 @@
   "usage_day": "2027-01-01",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 5,
-    "tokens": 4502,
-    "rate_limited": 2
+    "requests": 8,
+    "tokens": 6801,
+    "rate_limited": 3
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 5,
-    "tokens": 7653,
+    "requests": 8,
+    "tokens": 12140,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1478
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 821
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1868
+   },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
@@ -147112,23 +147130,16 @@
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1540
+    "tokens": 1687
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 925
+    "tokens": 932
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/istochnik-lokomotiv-rastorg-kontrakty-s-veroy-i-ramiresom-2491106/",
-    "at": "2026-12-29T18:12:41.965391+00:00",
-    "status": "published",
-    "title": "Источник: «Локомотив» расторг контракты с Верой и Рамиресом",
-    "message_id": 13865
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/fenerbahche-gotovitsya-vstupit-v-borbu-za-kislyaka-2491107/",
     "at": "2026-12-29T18:48:51.527691+00:00",
@@ -147684,19 +147695,27 @@
     "at": "2027-01-01T07:23:30.178678+00:00",
     "status": "copyeditor_unavailable",
     "title": "Лещенко пожелал «Динамо» чемпионства в 2027 году: «Команда к этому готова»"
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/leschenko-pozhelal-dinamo-chempionstva-v-2027-godu-komanda-k-etomu-gotova-2491737/",
+    "at": "2027-01-01T07:39:17.021724+00:00",
+    "status": "editor_rejected",
+    "title": "Лещенко пожелал «Динамо» чемпионства в 2027 году: «Команда к этому готова»",
+    "review_reason": "Параграф 3 содержит утверждение о «подопечных Шавира Мусаева», которое не подтверждается ни одним из предоставленных фрагментов (S1.9 лишь говорит о выходе команды в плей‑офф Кубка России, без упоминания Шавира Мусаева). Все остальные утверждения подтверждаются соответствующими фрагментами, но наличие непроверенного факта делает новость неполной.",
+    "scores": null
    }
   ],
   "deferred": {
-   "e44377ed7f1c4fef66eb": "2027-01-01T10:34:42.645934+03:00",
-   "00b11323614a5a395fb6": "2027-01-01T10:34:42.645934+03:00",
-   "c97c916ab67e063ec245": "2027-01-01T10:34:42.645934+03:00",
-   "de6abeed64c05d3669cd": "2027-01-01T10:32:42.502371+03:00",
    "689f23a43a32ce3ab64a": "2027-01-01T10:42:42.502371+03:00",
    "7b19be7e74ee8ce87e59": "2027-01-01T10:42:42.502371+03:00",
    "5c7d4f57b96e60a06d02": "2027-01-01T10:42:42.502371+03:00",
    "19ec50888c15b5af93e6": "2027-01-01T10:42:42.502371+03:00",
    "162871cf21fe745f4212": "2027-01-01T10:50:42.385565+03:00",
-   "825b11220e0c5feafcd9": "2027-01-01T10:50:42.385565+03:00"
+   "825b11220e0c5feafcd9": "2027-01-01T10:50:42.385565+03:00",
+   "de6abeed64c05d3669cd": "2027-01-01T10:58:42.303461+03:00",
+   "e44377ed7f1c4fef66eb": "2027-01-01T10:58:42.303461+03:00",
+   "00b11323614a5a395fb6": "2027-01-01T10:58:42.303461+03:00",
+   "c97c916ab67e063ec245": "2027-01-01T10:58:42.303461+03:00"
   },
   "image_hashes": [
    "8c8c921bbb0b682b",
