@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/england/news/trener-hall-siti-zayavil-chto-ne-znaet-gde-nahoditsya-arendovannyy-u-romy-forvard-vaz-2491790/",
   "https://www.sport-express.ru/football/france/news/safonov-mnogoe-v-etot-novyy-god-bylo-neprivychno-vremya-idet-menyayutsya-i-tradicii-2491838/"
  ],
- "news_i": 0,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1718,7 +1718,7 @@
  "streak_day": {
   "2026-12-28": 1
  },
- "news_next": "2027-01-01T21:56:37.599773+03:00",
+ "news_next": "2027-01-01T22:00:37.888762+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -4436,7 +4436,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2027-01-01T21:56:37.358638+03:00",
+  "last_poll": "2027-01-01T21:58:37.888762+03:00",
   "cursor": "1116",
   "posts": [
    {
@@ -5531,36 +5531,6 @@
   }
  },
  "forecast_decisions": {
-  "football|D1|401884696": {
-   "reason": "edge_below_minimum",
-   "checked_at": "2026-12-19T14:17:46.845186+00:00",
-   "kickoff": "2026-12-19T17:30:00+03:00",
-   "sport": "football",
-   "id": "401884696",
-   "home": "Аугсбург",
-   "away": "Падерборн 07",
-   "priced_markets": 5,
-   "market": "П1",
-   "probability": 0.5799,
-   "odds": 1.62,
-   "edge": -0.06056,
-   "estimated": false
-  },
-  "football|D1|401884695": {
-   "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-19T14:17:48.314476+00:00",
-   "kickoff": "2026-12-19T17:30:00+03:00",
-   "sport": "football",
-   "id": "401884695",
-   "home": "Майнц 05",
-   "away": "Кёльн",
-   "priced_markets": 6,
-   "market": "Обе забьют — да",
-   "probability": 0.6231,
-   "odds": 1.49,
-   "edge": -0.07158,
-   "estimated": true
-  },
   "football|D1|401884692": {
    "reason": "no_qualified_real_market",
    "checked_at": "2026-12-19T14:17:49.064426+00:00",
@@ -13064,6 +13034,36 @@
    "probability": 0.6314,
    "odds": 1.47,
    "edge": -0.07184,
+   "estimated": true
+  },
+  "football|E0|401879182": {
+   "reason": "edge_below_minimum",
+   "checked_at": "2027-01-01T18:58:56.551665+00:00",
+   "kickoff": "2027-01-01T23:00:00+03:00",
+   "sport": "football",
+   "id": "401879182",
+   "home": "Лидс Юнайтед",
+   "away": "Эвертон",
+   "priced_markets": 6,
+   "market": "П1",
+   "probability": 0.5236,
+   "odds": 1.79,
+   "edge": -0.06276,
+   "estimated": false
+  },
+  "hockey|NHL|401893043": {
+   "reason": "no_qualified_real_market",
+   "checked_at": "2027-01-01T18:58:57.423054+00:00",
+   "kickoff": "2027-01-01T23:00:00+03:00",
+   "sport": "hockey",
+   "id": "401893043",
+   "home": "Чикаго",
+   "away": "Бостон",
+   "priced_markets": 4,
+   "market": "ИТ2 больше 2.5",
+   "probability": 0.6622,
+   "odds": 1.4,
+   "edge": -0.07292,
    "estimated": true
   }
  },
@@ -146674,13 +146674,13 @@
   "usage_day": "2027-01-01",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 73,
-    "tokens": 67278,
-    "rate_limited": 22
+    "requests": 77,
+    "tokens": 71947,
+    "rate_limited": 23
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 92,
-    "tokens": 135942,
+    "requests": 94,
+    "tokens": 138921,
     "rate_limited": 2
    },
    "OPENROUTER_KEY/google/gemma-4-31b-it:free": {
@@ -146699,46 +146699,39 @@
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1895
+    "tokens": 1868
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 900
+    "tokens": 839
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 2352
+    "tokens": 2058
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1984
+    "tokens": 1962
    },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
-    "status": 200,
-    "tokens": 907
+    "status": 429
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 2487
+    "tokens": 921
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/cska-otdal-ponomarchuka-v-arendu-fakelu-2491456/",
-    "at": "2026-12-30T17:32:45.553300+00:00",
-    "status": "topic_cooldown",
-    "title": "ЦСКА отдал Пономарчука в аренду «Факелу»"
-   },
    {
     "id": "yatoro-vernul-sebe-zvaniye-samogo-populyarnogo-igroka-v-dota-2-na-cybersport-ru",
     "at": "2026-12-30T17:45:25.839369+00:00",
@@ -147296,6 +147289,14 @@
     "title": "Сооснователь Paragon о турнирах PGL: «Обладатели красных загранпаспортов выдохнули с облегчением»",
     "review_reason": "",
     "scores": null
+   },
+   {
+    "id": "soosnovatel-paragon-o-turnirakh-pgl-obladateli-krasnykh-zagranpasportov",
+    "at": "2027-01-01T18:59:46.046767+00:00",
+    "status": "editor_rejected",
+    "title": "Сооснователь Paragon о турнирах PGL: «Обладатели красных загранпаспортов выдохнули с облегчением»",
+    "review_reason": "В первом абзаце присутствуют утверждения, не подтверждённые предоставленными фрагментами: «это решение стало ответом на текущие тенденции рынка, где другие операторы сокращают бюджеты». В источниках нет информации о сокращении бюджетов другими операторами, поэтому факт не подтверждён.",
+    "scores": null
    }
   ],
   "deferred": {
@@ -147311,7 +147312,13 @@
    "063811ba417ca41a53e6": "2027-01-01T22:14:37.599773+03:00",
    "9d5e2c7d43c268dc94b3": "2027-01-01T22:14:37.599773+03:00",
    "b37e1e6431b0422e8eca": "2027-01-01T22:14:37.599773+03:00",
-   "ad81073634b63616a61a": "2027-01-01T22:14:37.599773+03:00"
+   "ad81073634b63616a61a": "2027-01-01T22:14:37.599773+03:00",
+   "d1b44786fa9453fb31da": "2027-01-01T22:18:37.888762+03:00",
+   "6471623ab852c59d65e1": "2027-01-01T22:18:37.888762+03:00",
+   "9ba8079c64fd1c222b4f": "2027-01-01T22:18:37.888762+03:00",
+   "51f78a45e5f84c5f4019": "2027-01-01T22:18:37.888762+03:00",
+   "a8749378d2aceb3aa370": "2027-01-01T22:18:37.888762+03:00",
+   "531c13fe5d4e77d30841": "2027-01-01T22:18:37.888762+03:00"
   },
   "image_hashes": [
    "060c3c0f1e7d3916",
