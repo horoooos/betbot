@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/football/rfpl/news/zenit-pozdravil-romana-vegu-s-23-letiem-2491772/",
   "https://www.sport-express.ru/hockey/khl/news/khl-nazvala-luchshih-igrokov-dekabrya-2026-2491743/"
  ],
- "news_i": 3,
+ "news_i": 1,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1714,7 +1714,7 @@
  "streak_day": {
   "2026-12-28": 1
  },
- "news_next": "2027-01-01T15:27:14.886056+03:00",
+ "news_next": "2027-01-01T15:29:15.013599+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -4421,7 +4421,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2027-01-01T15:25:15.228180+03:00",
+  "last_poll": "2027-01-01T15:27:15.013599+03:00",
   "cursor": "1109",
   "posts": [
    {
@@ -146892,13 +146892,13 @@
   "usage_day": "2027-01-01",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 35,
-    "tokens": 28919,
+    "requests": 37,
+    "tokens": 31223,
     "rate_limited": 14
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 48,
-    "tokens": 69576,
+    "requests": 49,
+    "tokens": 71184,
     "rate_limited": 0
    }
   },
@@ -146906,35 +146906,23 @@
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
-    "status": 429
+    "status": 200,
+    "tokens": 1509
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 795
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 2009
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1301
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 2441
+    "tokens": 1608
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/hockey/nhl/news/luchshie-bombardiry-nhl-30-dekabrya-2026-top-10-lidery-po-ochkam-makdevid-drayzaytl-bushar-kaprizov-2491239/",
-    "at": "2026-12-30T12:44:41.504453+00:00",
-    "status": "published",
-    "title": "Лучшие бомбардиры НХЛ на 30 декабря: Макдэвид продолжает лидировать, Капризов — четвертый",
-    "message_id": 13930
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/rb-sport-spartak-vedet-peregovory-s-golovinym-ob-usloviyah-kontrakta-2491375/",
     "at": "2026-12-30T13:18:26.095956+00:00",
@@ -147492,25 +147480,21 @@
     "status": "published",
     "title": "КХЛ назвала лучших игроков декабря",
     "message_id": 14053
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/sportivnyy-direktor-fakela-pimenov-sdelaem-vse-chtoby-2027-god-stal-uspeshnym-dlya-kluba-2491762/",
+    "at": "2027-01-01T12:27:55.598266+00:00",
+    "status": "photo_unavailable",
+    "title": "Спортивный директор «Факела» Пименов: «Сделаем все, чтобы 2027 год стал успешным для клуба»"
    }
   ],
   "deferred": {
-   "00b11323614a5a395fb6": "2027-01-01T15:07:14.917422+03:00",
-   "12fac509fe2582108a9e": "2027-01-01T15:07:14.917422+03:00",
-   "867dce54a76c3396555e": "2027-01-01T15:07:14.917422+03:00",
-   "633475ef6939dde2a209": "2027-01-01T15:07:14.917422+03:00",
-   "a3002d0460bcc7794b6a": "2027-01-01T15:07:14.917422+03:00",
-   "473b985313145cd9521a": "2027-01-01T15:07:14.917422+03:00",
-   "188e4a5ff8dd3aae1440": "2027-01-01T15:11:15.711642+03:00",
-   "ca45acefa9de3fc422d6": "2027-01-01T15:11:15.711642+03:00",
-   "7b3d57b3ab32d972605e": "2027-01-01T15:11:15.711642+03:00",
-   "e88c38fb98432ca028e9": "2027-01-01T15:11:15.711642+03:00",
-   "86431f40df4ea0c29b5c": "2027-01-01T15:11:15.711642+03:00",
-   "df40fe7844a56e6a24ea": "2027-01-01T15:11:15.711642+03:00",
-   "ba1b8ce4505ceb42b824": "2027-01-01T15:15:14.886056+03:00",
-   "162871cf21fe745f4212": "2027-01-01T15:15:14.886056+03:00",
-   "825b11220e0c5feafcd9": "2027-01-01T15:15:14.886056+03:00",
-   "c97c916ab67e063ec245": "2027-01-01T15:15:14.886056+03:00"
+   "12fac509fe2582108a9e": "2027-01-01T15:47:15.013599+03:00",
+   "0a873ab07dc8b2cb048c": "2027-01-01T15:47:15.013599+03:00",
+   "867dce54a76c3396555e": "2027-01-01T15:47:15.013599+03:00",
+   "633475ef6939dde2a209": "2027-01-01T15:47:15.013599+03:00",
+   "a3002d0460bcc7794b6a": "2027-01-01T15:47:15.013599+03:00",
+   "188e4a5ff8dd3aae1440": "2027-01-01T15:47:15.013599+03:00"
   },
   "image_hashes": [
    "5436664d2caf4d29",
