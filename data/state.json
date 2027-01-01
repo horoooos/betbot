@@ -508,7 +508,7 @@
   "https://www.sport-express.ru/hockey/nhl/news/trener-tampy-kuper-vpervye-prokommentiroval-otstranenie-kucherova-2491686/",
   "https://www.sport-express.ru/tennis/wta/news/viktoriya-azarenko-vo-vtoroy-raz-stala-mamoy-2491734/"
  ],
- "news_i": 6,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1714,7 +1714,7 @@
  "streak_day": {
   "2026-12-28": 1
  },
- "news_next": "2027-01-01T11:32:59.059284+03:00",
+ "news_next": "2027-01-01T11:36:21.887186+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -4411,7 +4411,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2027-01-01T11:32:21.526502+03:00",
+  "last_poll": "2027-01-01T11:34:21.887186+03:00",
   "cursor": "1105",
   "posts": [
    {
@@ -147016,55 +147016,36 @@
   "usage_day": "2027-01-01",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 9,
-    "tokens": 6801,
-    "rate_limited": 4
+    "requests": 13,
+    "tokens": 10401,
+    "rate_limited": 6
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 13,
-    "tokens": 18747,
+    "requests": 21,
+    "tokens": 29633,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
    {
     "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
+    "model": "qwen/qwen3.8-27b",
     "status": 200,
-    "tokens": 1559
+    "tokens": 2012
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 429
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 848
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1855
+    "tokens": 1068
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/davydov-o-rannem-zavershenii-igrovoy-karery-nasytilsya-futbolom-2491125/",
-    "at": "2026-12-29T19:13:00.656801+00:00",
-    "status": "no_valid_draft",
-    "title": "Давыдов — о раннем завершении игровой карьеры: «Насытился футболом»"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/fenerbahche-gotovitsya-vstupit-v-borbu-za-kislyaka-2491107/",
-    "at": "2026-12-29T19:14:53.495659+00:00",
-    "status": "copyeditor_unavailable",
-    "title": "«Фенербахче» готовится вступить в борьбу за Кисляка"
-   },
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/prezident-rubina-safiullin-o-salsedo-ochen-udachno-vpisalsya-v-nash-sostav-opravdyvaet-ozhidaniya-2491035/",
-    "at": "2026-12-29T19:15:18.958852+00:00",
-    "status": "photo_unavailable",
-    "title": "Президент «Рубина» Сафиуллин — о Сальседо: «Очень удачно вписался в наш состав, оправдывает ожидания»"
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/davydov-o-rannem-zavershenii-igrovoy-karery-nasytilsya-futbolom-2491125/",
     "at": "2026-12-29T19:24:50.624577+00:00",
@@ -147609,16 +147590,33 @@
     "status": "published",
     "title": "Виктория Азаренко во второй раз стала мамой",
     "message_id": 14041
+   },
+   {
+    "id": "zywoo-stal-luchshim-igrokom-v-cs2-v-2026-godu-po-versii-polzovatelei-cybersport",
+    "at": "2027-01-01T08:35:03.940454+00:00",
+    "status": "paragraph_number_mismatch",
+    "title": "ZywOo стал лучшим игроком в CS2 в 2026 году по версии пользователей Cybersport.ru",
+    "review_reason": "Неверно выбраны подтверждения чисел для абзацев: [{\"index\": 0, \"numbers\": [\"2\"]}]. Проверь candidate_evidence, выбери фрагменты с этими числами и тем же событием. Сам текст и числа не меняй.",
+    "scores": null
+   },
+   {
+    "id": "https://www.sport-express.ru/football/rfpl/news/leschenko-pozhelal-dinamo-chempionstva-v-2027-godu-komanda-k-etomu-gotova-2491737/",
+    "at": "2027-01-01T08:35:27.305973+00:00",
+    "status": "copyeditor_unavailable",
+    "title": "Лещенко пожелал «Динамо» чемпионства в 2027 году: «Команда к этому готова»"
+   },
+   {
+    "id": "https://www.sport-express.ru/hockey/nhl/news/luchshie-bombardiry-nhl-1-yanvarya-2027-top-10-lidery-po-ochkam-makdevid-drayzaytl-bushar-kaprizov-2491736/",
+    "at": "2027-01-01T08:35:45.295263+00:00",
+    "status": "copyeditor_unavailable",
+    "title": "Лучшие бомбардиры НХЛ на 1 января: Макдэвид лидирует, Капризов идет четвертым"
    }
   ],
   "deferred": {
-   "7b19be7e74ee8ce87e59": "2027-01-01T11:06:41.954823+03:00",
-   "689f23a43a32ce3ab64a": "2027-01-01T11:06:41.954823+03:00",
-   "5c7d4f57b96e60a06d02": "2027-01-01T11:06:41.954823+03:00",
-   "19ec50888c15b5af93e6": "2027-01-01T11:06:41.954823+03:00",
-   "162871cf21fe745f4212": "2027-01-01T11:12:42.604777+03:00",
-   "825b11220e0c5feafcd9": "2027-01-01T11:12:42.604777+03:00",
-   "de6abeed64c05d3669cd": "2027-01-01T11:12:59.059284+03:00"
+   "37ebda1f40d675a9a548": "2027-01-01T11:54:21.887186+03:00",
+   "de6abeed64c05d3669cd": "2027-01-01T11:44:21.887186+03:00",
+   "162871cf21fe745f4212": "2027-01-01T11:54:21.887186+03:00",
+   "825b11220e0c5feafcd9": "2027-01-01T11:44:21.887186+03:00"
   },
   "image_hashes": [
    "c262159e8c2c1433",
