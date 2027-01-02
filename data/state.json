@@ -509,7 +509,7 @@
   "quinn-dal-sovety-kak-pravilno-faitit-sya-v-dota-2",
   "amerikanskii-igrok-v-cs2-zavershil-kareru-v-23-goda"
  ],
- "news_i": 2,
+ "news_i": 3,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1568,7 +1568,7 @@
  "value_day": "2027-01-02",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2027-01-02",
- "site_stamp": "2010|14111|2027-01-02 14|6|eed8f81bb0ee8e01",
+ "site_stamp": "2010|14113|2027-01-02 14|6|051d328f257c2347",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1711,7 +1711,7 @@
  "streak_day": {
   "2026-12-28": 1
  },
- "news_next": "2027-01-02T14:57:19.463147+03:00",
+ "news_next": "2027-01-02T15:01:19.800957+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -1724,7 +1724,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 14111,
+ "dz_last": 14113,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -2065,7 +2065,7 @@
  "vk_photos": [],
  "vk_photo_until": 1794644243.1147308,
  "vk_photo_cursor": {},
- "vk_story_last": 14111,
+ "vk_story_last": 14113,
  "vk_story_err": null,
  "push_weekly": "2026-53",
  "vk_story_at": 1798887127.3768764,
@@ -4454,7 +4454,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2027-01-02T14:57:19.202771+03:00",
+  "last_poll": "2027-01-02T14:59:19.800957+03:00",
   "cursor": "1128",
   "posts": [
    {
@@ -5617,36 +5617,6 @@
   }
  },
  "forecast_decisions": {
-  "football|E2|401880055": {
-   "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-19T14:41:34.726184+00:00",
-   "kickoff": "2026-12-19T18:00:00+03:00",
-   "sport": "football",
-   "id": "401880055",
-   "home": "Плимут Аргайл",
-   "away": "Мансфилд Таун",
-   "priced_markets": 5,
-   "market": "Обе забьют — да",
-   "probability": 0.6076,
-   "odds": 1.53,
-   "edge": -0.07037,
-   "estimated": true
-  },
-  "football|E2|401880054": {
-   "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-19T14:41:35.483076+00:00",
-   "kickoff": "2026-12-19T18:00:00+03:00",
-   "sport": "football",
-   "id": "401880054",
-   "home": "Рединг",
-   "away": "Лестер Сити",
-   "priced_markets": 5,
-   "market": "Обе забьют — да",
-   "probability": 0.646,
-   "odds": 1.44,
-   "edge": -0.06976,
-   "estimated": true
-  },
   "football|E2|401880052": {
    "reason": "no_qualified_real_market",
    "checked_at": "2026-12-19T14:41:36.234739+00:00",
@@ -13150,6 +13120,37 @@
    "odds": 1.53,
    "edge": -0.07144,
    "estimated": true
+  },
+  "football|SP1|401882750": {
+   "reason": "published",
+   "checked_at": "2027-01-02T11:59:52.594134+00:00",
+   "kickoff": "2027-01-02T16:00:00+03:00",
+   "sport": "football",
+   "id": "401882750",
+   "home": "Райо Вальекано",
+   "away": "Атлетико",
+   "market": "П2",
+   "strategy": "external_trial",
+   "source_count": 1,
+   "probability": 0.561,
+   "odds": 1.67,
+   "edge": -0.06313,
+   "estimated": false
+  },
+  "football|SP2|401883077": {
+   "reason": "edge_below_minimum",
+   "checked_at": "2027-01-02T11:59:53.722676+00:00",
+   "kickoff": "2027-01-02T16:00:00+03:00",
+   "sport": "football",
+   "id": "401883077",
+   "home": "Эйбар",
+   "away": "Real Sociedad II",
+   "priced_markets": 5,
+   "market": "П1",
+   "probability": 0.5381,
+   "odds": 1.7,
+   "edge": -0.08523,
+   "estimated": false
   }
  },
  "source_trial": {
@@ -83121,6 +83122,40 @@
       }
      ]
     }
+   },
+   "football|SP1|401882750": {
+    "status": "open",
+    "id": "401882750",
+    "sport": "football",
+    "div": "SP1",
+    "kickoff": "2027-01-02T16:00:00+03:00",
+    "published_at": "2027-01-02T11:59:48.982172+00:00",
+    "msg_id": 14112,
+    "tip": {
+     "key": "A",
+     "label": "П2",
+     "p": 0.561,
+     "odds": 1.67,
+     "est": false,
+     "stake": 0.5,
+     "strategy": "external_trial",
+     "selection_mode": "external_fallback",
+     "trial_expires_at": null,
+     "probability_origin": "baseline_model",
+     "model_edge": -0.06308,
+     "source_count": 1,
+     "source_refs": [
+      {
+       "author": "expert:артем капустин",
+       "provider": "metaratings",
+       "source": "https://metaratings.ru/prognozy/futbol/rajo-valekano-atletiko-prognoz-na-match-la-ligi-2-yanvarya-2027-goda/",
+       "published_at": "2026-12-31T22:20:00+00:00",
+       "observed_at": "2027-01-01T07:21:05.973167+00:00",
+       "odds": 1.75,
+       "price_kind": "author_recorded"
+      }
+     ]
+    }
    }
   }
  },
@@ -146953,12 +146988,6 @@
    }
   ],
   "deferred": {
-   "228a671a79a063705775": "2027-01-02T14:57:19.384375+03:00",
-   "86e5be48d300b4ad3f59": "2027-01-02T14:57:19.384375+03:00",
-   "3cb579e73ea5b80edafa": "2027-01-02T14:57:19.384375+03:00",
-   "f93132dcb393b8b47dcc": "2027-01-02T14:57:19.384375+03:00",
-   "8e931556be6b2a810301": "2027-01-02T14:57:19.384375+03:00",
-   "a2e0e2610d40bc157b69": "2027-01-02T14:57:19.384375+03:00",
    "d0dd3665b034e1731959": "2027-01-02T15:03:19.391048+03:00",
    "b8a2d466eb7a2aaf8a89": "2027-01-02T15:03:19.391048+03:00",
    "46e34d5d264ef352e48e": "2027-01-02T15:11:19.654180+03:00",
@@ -146972,7 +147001,13 @@
    "3cd2f8167a1b26af2ac0": "2027-01-02T15:15:19.463147+03:00",
    "b24e54b1984b18b15cd3": "2027-01-02T15:15:19.463147+03:00",
    "a7a14e951569143c2a87": "2027-01-02T15:15:19.463147+03:00",
-   "e5200e69571e8bd2a2b6": "2027-01-02T15:15:19.463147+03:00"
+   "e5200e69571e8bd2a2b6": "2027-01-02T15:15:19.463147+03:00",
+   "75e9aa6fc8f69b972213": "2027-01-02T15:19:19.800957+03:00",
+   "228a671a79a063705775": "2027-01-02T15:19:19.800957+03:00",
+   "86e5be48d300b4ad3f59": "2027-01-02T15:19:19.800957+03:00",
+   "3cb579e73ea5b80edafa": "2027-01-02T15:19:19.800957+03:00",
+   "f93132dcb393b8b47dcc": "2027-01-02T15:19:19.800957+03:00",
+   "a2e0e2610d40bc157b69": "2027-01-02T15:19:19.800957+03:00"
   },
   "image_hashes": [
    "2f0f2b0bc3d5d979",
