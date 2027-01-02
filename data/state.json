@@ -1567,7 +1567,7 @@
  "value_day": "2027-01-02",
  "repost_done": "2026-11-02-news-strong",
  "table_day": "2027-01-02",
- "site_stamp": "2010|14106|2027-01-02 13|6|498fe4f5177e9386",
+ "site_stamp": "2010|14108|2027-01-02 13|6|eed8f81bb0ee8e01",
  "battle": {
   "bot": 1,
   "crowd": 1
@@ -1723,7 +1723,7 @@
  "push_watch": {},
  "news_video": false,
  "vk_last": 5728,
- "dz_last": 14106,
+ "dz_last": 14108,
  "vk_err": "Загрузка актуального фото ограничена VK; архивная подмена отключена",
  "news_forced": "2026-12-01-editorial-desk-v1",
  "vk_mode": "photo",
@@ -4453,7 +4453,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2027-01-02T13:27:18.168608+03:00",
+  "last_poll": "2027-01-02T13:29:18.762179+03:00",
   "cursor": "1125",
   "posts": [
    {
@@ -5604,21 +5604,6 @@
   }
  },
  "forecast_decisions": {
-  "football|E2|401880059": {
-   "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-19T14:41:32.456679+00:00",
-   "kickoff": "2026-12-19T18:00:00+03:00",
-   "sport": "football",
-   "id": "401880059",
-   "home": "Блэкпул",
-   "away": "Бертон Альбион",
-   "priced_markets": 6,
-   "market": "Обе забьют — да",
-   "probability": 0.598,
-   "odds": 1.56,
-   "edge": -0.06712,
-   "estimated": true
-  },
   "football|E2|401880058": {
    "reason": "no_qualified_real_market",
    "checked_at": "2026-12-19T14:41:33.217703+00:00",
@@ -13135,6 +13120,22 @@
    "probability": 0.6095,
    "odds": 1.56,
    "edge": -0.04918,
+   "estimated": false
+  },
+  "football|I1|401875057": {
+   "reason": "published",
+   "checked_at": "2027-01-02T10:29:51.525368+00:00",
+   "kickoff": "2027-01-02T14:30:00+03:00",
+   "sport": "football",
+   "id": "401875057",
+   "home": "Кальяри",
+   "away": "Дженоа",
+   "market": "ТМ 2.5",
+   "strategy": "external_trial",
+   "source_count": 1,
+   "probability": 0.6239,
+   "odds": 1.51,
+   "edge": -0.05791,
    "estimated": false
   }
  },
@@ -83073,6 +83074,40 @@
     "settled_at": "2027-01-01T16:59:29.606670+00:00",
     "hit": false,
     "profit_pct": -0.5
+   },
+   "football|I1|401875057": {
+    "status": "open",
+    "id": "401875057",
+    "sport": "football",
+    "div": "I1",
+    "kickoff": "2027-01-02T14:30:00+03:00",
+    "published_at": "2027-01-02T10:29:47.960936+00:00",
+    "msg_id": 14107,
+    "tip": {
+     "key": "U25",
+     "label": "ТМ 2.5",
+     "p": 0.6239,
+     "odds": 1.51,
+     "est": false,
+     "stake": 0.5,
+     "strategy": "external_trial",
+     "selection_mode": "external_fallback",
+     "trial_expires_at": null,
+     "probability_origin": "baseline_model",
+     "model_edge": -0.05796,
+     "source_count": 1,
+     "source_refs": [
+      {
+       "author": "expert:александр москвин",
+       "provider": "metaratings",
+       "source": "https://metaratings.ru/prognozy/futbol/kalyari-dzhenoa-prognoz-na-match-serii-a-2-yanvarya-2027-goda/",
+       "published_at": "2027-01-01T17:30:19+00:00",
+       "observed_at": "2027-01-01T18:50:56.730802+00:00",
+       "odds": 1.52,
+       "price_kind": "author_recorded"
+      }
+     ]
+    }
    }
   }
  },
