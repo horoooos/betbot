@@ -509,7 +509,7 @@
   "quinn-dal-sovety-kak-pravilno-faitit-sya-v-dota-2",
   "amerikanskii-igrok-v-cs2-zavershil-kareru-v-23-goda"
  ],
- "news_i": 4,
+ "news_i": 2,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1711,7 +1711,7 @@
  "streak_day": {
   "2026-12-28": 1
  },
- "news_next": "2027-01-02T14:53:19.654180+03:00",
+ "news_next": "2027-01-02T14:57:19.463147+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -4454,7 +4454,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2027-01-02T14:53:18.873114+03:00",
+  "last_poll": "2027-01-02T14:55:19.463147+03:00",
   "cursor": "1128",
   "posts": [
    {
@@ -146328,17 +146328,35 @@
   "usage_day": "2027-01-02",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 24,
-    "tokens": 22195,
-    "rate_limited": 7
+    "requests": 27,
+    "tokens": 24530,
+    "rate_limited": 8
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 31,
-    "tokens": 48831,
+    "requests": 35,
+    "tokens": 54856,
     "rate_limited": 0
    }
   },
   "last_ai_events": [
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 1502
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "qwen/qwen3.8-27b",
+    "status": 200,
+    "tokens": 833
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1558
+   },
    {
     "provider": "GROQ_KEY",
     "model": "qwen/qwen3.8-27b",
@@ -146348,42 +146366,22 @@
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1561
+    "tokens": 1752
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 924
+    "tokens": 908
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1928
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 1790
-   },
-   {
-    "provider": "GROQ_KEY",
-    "model": "openai/gpt-oss-120b",
-    "status": 200,
-    "tokens": 884
+    "tokens": 1807
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/football/rfpl/news/spartak-obsuzhdaet-s-golovinym-kontrakt-na-3-5-goda-s-zarplatoy-okolo-5-millionov-evro-2491428/",
-    "at": "2026-12-30T21:38:53.651134+00:00",
-    "status": "unsupported_name",
-    "title": "«Спартак» обсуждает с Головиным контракт на 3,5 года с зарплатой около 5 миллионов евро",
-    "review_reason": "",
-    "scores": null
-   },
    {
     "id": "https://www.sport-express.ru/tennis/wta/news/mirra-andreeva-chem-menshe-ya-fokusiruyus-na-reytinge-tem-luchshe-2491455/",
     "at": "2026-12-30T21:41:18.681963+00:00",
@@ -146944,6 +146942,14 @@
     "title": "RAMZES666: «Весной будет [офигенный] LAN по Dota 2 в Казахстане»",
     "review_reason": "Некоторые ключевые утверждения новости не подтверждены предоставленными фрагментами. В первом абзаце указано, что LAN‑турнир в Казахстане состоится «весной 2027 года», однако в источниках нет указания на сезон (spring). Во втором абзаце делается вывод о важности события для казахстанского киберспорта – такой оценки в доказательствах нет. В пятом абзаце говорится о том, что оба мероприятия привлеку",
     "scores": null
+   },
+   {
+    "id": "ramzes666-vesnoi-budet-ofigennyi-lan-po-dota-2-v-kazakhstane",
+    "at": "2027-01-02T11:56:10.873317+00:00",
+    "status": "editor_rejected",
+    "title": "RAMZES666: «Весной будет [офигенный] LAN по Dota 2 в Казахстане»",
+    "review_reason": "Утверждения о том, что LAN‑турнир по Dota 2 в Казахстане состоится весной 2027 года, а также о том, что организатором может быть команда FUSSIRE, не подтверждены предоставленными фрагментами. Фрагмент S1.1 лишь сообщает о слухе о турнире в 2027 году, но не указывает сезон проведения. Фрагменты S1.7 и S1.8 лишь намекают на возможный инициатор и отсутствие официальных планов, но не подтверждают, что",
+    "scores": null
    }
   ],
   "deferred": {
@@ -146960,7 +146966,13 @@
    "48315941ecbe769738ea": "2027-01-02T15:11:19.654180+03:00",
    "7ce51c04ccaf943e1248": "2027-01-02T15:11:19.654180+03:00",
    "f21d4a0f4315a05c3b44": "2027-01-02T15:11:19.654180+03:00",
-   "29871bd1eca33dacaa2d": "2027-01-02T15:11:19.654180+03:00"
+   "29871bd1eca33dacaa2d": "2027-01-02T15:11:19.654180+03:00",
+   "ad0828eac83b242c17c9": "2027-01-02T15:15:19.463147+03:00",
+   "aaa2e1ef09e88cc43fa6": "2027-01-02T15:15:19.463147+03:00",
+   "3cd2f8167a1b26af2ac0": "2027-01-02T15:15:19.463147+03:00",
+   "b24e54b1984b18b15cd3": "2027-01-02T15:15:19.463147+03:00",
+   "a7a14e951569143c2a87": "2027-01-02T15:15:19.463147+03:00",
+   "e5200e69571e8bd2a2b6": "2027-01-02T15:15:19.463147+03:00"
   },
   "image_hashes": [
    "2f0f2b0bc3d5d979",
