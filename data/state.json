@@ -4245,7 +4245,7 @@
   "external_sources": {
    "providers": {
     "legalbet": {
-     "at": "2027-01-02T00:59:31.378957+00:00",
+     "at": "2027-01-02T01:29:31.816353+00:00",
      "status": "ok",
      "discovered": 0,
      "pages": 0,
@@ -4256,29 +4256,29 @@
      "contexts": 0
     },
     "livesport": {
-     "at": "2027-01-02T00:59:31.378957+00:00",
+     "at": "2027-01-02T01:29:31.816353+00:00",
      "status": "ok",
      "discovered": 15,
      "pages": 6,
-     "opinions": 4,
-     "mapped": 1,
+     "opinions": 6,
+     "mapped": 4,
      "articles_available": 17,
-     "next_offset": 13,
+     "next_offset": 19,
      "contexts": 5
     },
     "metaratings": {
-     "at": "2027-01-02T00:59:31.378957+00:00",
+     "at": "2027-01-02T01:29:31.816353+00:00",
      "status": "ok",
      "discovered": 15,
      "pages": 6,
      "opinions": 24,
-     "mapped": 8,
+     "mapped": 6,
      "articles_available": 41,
-     "next_offset": 7,
+     "next_offset": 13,
      "contexts": 6
     },
     "rb": {
-     "at": "2027-01-02T00:59:31.378957+00:00",
+     "at": "2027-01-02T01:29:31.816353+00:00",
      "status": "ok",
      "discovered": 2,
      "pages": 2,
@@ -4289,21 +4289,21 @@
      "contexts": 2
     },
     "vseprosport": {
-     "at": "2027-01-02T00:59:31.378957+00:00",
+     "at": "2027-01-02T01:29:31.816353+00:00",
      "status": "ok",
      "discovered": 7,
      "pages": 4,
      "opinions": 0,
      "mapped": 0,
      "articles_available": 10,
-     "next_offset": 11,
+     "next_offset": 10,
      "page_errors": 2,
      "contexts": 0
     }
    },
-   "opinions": 396,
+   "opinions": 398,
    "snapshots": 0,
-   "contexts": 1263,
+   "contexts": 1264,
    "model": {
     "weight": 0.0,
     "status": "collecting",
@@ -4442,7 +4442,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2027-01-02T04:27:31.899594+03:00",
+  "last_poll": "2027-01-02T04:29:31.816353+03:00",
   "cursor": "1119",
   "posts": [
    {
@@ -5530,21 +5530,6 @@
   }
  },
  "forecast_decisions": {
-  "football|E1|401880081": {
-   "reason": "edge_below_minimum",
-   "checked_at": "2026-12-19T14:41:30.201098+00:00",
-   "kickoff": "2026-12-19T18:00:00+03:00",
-   "sport": "football",
-   "id": "401880081",
-   "home": "Саутгемптон",
-   "away": "Блэкберн Роверс",
-   "priced_markets": 5,
-   "market": "П1",
-   "probability": 0.5747,
-   "odds": 1.63,
-   "edge": -0.06324,
-   "estimated": false
-  },
   "football|E1|401880077": {
    "reason": "edge_below_minimum",
    "checked_at": "2026-12-19T14:41:30.952010+00:00",
@@ -13058,6 +13043,21 @@
    "away": "Даллас Маверикс",
    "priced_markets": 6,
    "market": "ТБ 212.5",
+   "probability": 0.6597,
+   "odds": 1.41,
+   "edge": -0.06982,
+   "estimated": true
+  },
+  "basketball|NBA|401910240": {
+   "reason": "no_qualified_real_market",
+   "checked_at": "2027-01-02T01:30:07.753869+00:00",
+   "kickoff": "2027-01-02T05:30:00+03:00",
+   "sport": "basketball",
+   "id": "401910240",
+   "home": "Юта Джаз",
+   "away": "Бостон Селтикс",
+   "priced_markets": 6,
+   "market": "ТМ 230.5",
    "probability": 0.6597,
    "odds": 1.41,
    "edge": -0.06982,
