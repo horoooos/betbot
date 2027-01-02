@@ -509,7 +509,7 @@
   "quinn-dal-sovety-kak-pravilno-faitit-sya-v-dota-2",
   "amerikanskii-igrok-v-cs2-zavershil-kareru-v-23-goda"
  ],
- "news_i": 4,
+ "news_i": 2,
  "oddspapi": {
   "meta": {
    "sports": {
@@ -1711,7 +1711,7 @@
  "streak_day": {
   "2026-12-28": 1
  },
- "news_next": "2027-01-02T14:29:19.107003+03:00",
+ "news_next": "2027-01-02T14:31:19.307090+03:00",
  "lesson_titles": [
   "Что такое офсайд",
   "Первый чемпионат мира",
@@ -4454,7 +4454,7 @@
   "quote_matches": 841
  },
  "vk_rss_audit": {
-  "last_poll": "2027-01-02T14:27:19.107003+03:00",
+  "last_poll": "2027-01-02T14:29:19.307090+03:00",
   "cursor": "1128",
   "posts": [
    {
@@ -5613,36 +5613,6 @@
   }
  },
  "forecast_decisions": {
-  "football|E2|401880058": {
-   "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-19T14:41:33.217703+00:00",
-   "kickoff": "2026-12-19T18:00:00+03:00",
-   "sport": "football",
-   "id": "401880058",
-   "home": "Бромли",
-   "away": "Брэдфорд Сити",
-   "priced_markets": 5,
-   "market": "П2 и ТБ 1.5",
-   "probability": 0.4551,
-   "odds": 2.04,
-   "edge": -0.0716,
-   "estimated": true
-  },
-  "football|E2|401880056": {
-   "reason": "no_qualified_real_market",
-   "checked_at": "2026-12-19T14:41:33.974360+00:00",
-   "kickoff": "2026-12-19T18:00:00+03:00",
-   "sport": "football",
-   "id": "401880056",
-   "home": "Leyton Orient",
-   "away": "Ноттс Каунти",
-   "priced_markets": 5,
-   "market": "1X",
-   "probability": 0.6497,
-   "odds": 1.43,
-   "edge": -0.07093,
-   "estimated": true
-  },
   "football|E2|401880055": {
    "reason": "no_qualified_real_market",
    "checked_at": "2026-12-19T14:41:34.726184+00:00",
@@ -13146,6 +13116,36 @@
    "odds": 1.51,
    "edge": -0.05791,
    "estimated": false
+  },
+  "football|E0|401878728": {
+   "reason": "no_qualified_real_market",
+   "checked_at": "2027-01-02T11:29:42.370728+00:00",
+   "kickoff": "2027-01-02T15:30:00+03:00",
+   "sport": "football",
+   "id": "401878728",
+   "home": "Брайтон",
+   "away": "Манчестер Юнайтед",
+   "priced_markets": 5,
+   "market": "Обе забьют — да",
+   "probability": 0.6257,
+   "odds": 1.49,
+   "edge": -0.06771,
+   "estimated": true
+  },
+  "football|SC0|401878290": {
+   "reason": "no_qualified_real_market",
+   "checked_at": "2027-01-02T11:29:43.499668+00:00",
+   "kickoff": "2027-01-02T15:30:00+03:00",
+   "sport": "football",
+   "id": "401878290",
+   "home": "Данди",
+   "away": "Данди Юнайтед",
+   "priced_markets": 5,
+   "market": "Обе забьют — да",
+   "probability": 0.6069,
+   "odds": 1.53,
+   "edge": -0.07144,
+   "estimated": true
   }
  },
  "source_trial": {
@@ -146324,13 +146324,13 @@
   "usage_day": "2027-01-02",
   "usage": {
    "GROQ_KEY/qwen/qwen3.8-27b": {
-    "requests": 23,
+    "requests": 24,
     "tokens": 22195,
-    "rate_limited": 6
+    "rate_limited": 7
    },
    "GROQ_KEY/openai/gpt-oss-120b": {
-    "requests": 26,
-    "tokens": 41744,
+    "requests": 31,
+    "tokens": 48831,
     "rate_limited": 0
    }
   },
@@ -146344,29 +146344,34 @@
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1721
+    "tokens": 1561
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 910
+    "tokens": 924
    },
    {
     "provider": "GROQ_KEY",
     "model": "openai/gpt-oss-120b",
     "status": 200,
-    "tokens": 1721
+    "tokens": 1928
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 1790
+   },
+   {
+    "provider": "GROQ_KEY",
+    "model": "openai/gpt-oss-120b",
+    "status": 200,
+    "tokens": 884
    }
   ],
   "checks": [
-   {
-    "id": "https://www.sport-express.ru/hockey/khl/news/kvartalnov-o-porazhenii-ot-ak-barsa-ochen-mnogo-veschey-kotorye-nesvoystvenny-lokomotivu-2491497/",
-    "at": "2026-12-30T21:05:14.962081+00:00",
-    "status": "published",
-    "title": "Квартальнов — о поражении от «Ак Барса»: «Очень много вещей, которые несвойственны «Локомотиву»",
-    "message_id": 13969
-   },
    {
     "id": "https://www.sport-express.ru/football/rfpl/news/spartak-obsuzhdaet-s-golovinym-kontrakt-na-3-5-goda-s-zarplatoy-okolo-5-millionov-evro-2491428/",
     "at": "2026-12-30T21:38:53.651134+00:00",
@@ -146927,15 +146932,17 @@
     "status": "published",
     "title": "Quinn дал советы, как правильно файтиться в Dota 2",
     "message_id": 14106
+   },
+   {
+    "id": "ramzes666-vesnoi-budet-ofigennyi-lan-po-dota-2-v-kazakhstane",
+    "at": "2027-01-02T11:30:14.466910+00:00",
+    "status": "editor_rejected",
+    "title": "RAMZES666: «Весной будет [офигенный] LAN по Dota 2 в Казахстане»",
+    "review_reason": "Некоторые ключевые утверждения новости не подтверждены предоставленными фрагментами. В первом абзаце указано, что LAN‑турнир в Казахстане состоится «весной 2027 года», однако в источниках нет указания на сезон (spring). Во втором абзаце делается вывод о важности события для казахстанского киберспорта – такой оценки в доказательствах нет. В пятом абзаце говорится о том, что оба мероприятия привлеку",
+    "scores": null
    }
   ],
   "deferred": {
-   "aaa2e1ef09e88cc43fa6": "2027-01-02T14:27:19.238106+03:00",
-   "3cd2f8167a1b26af2ac0": "2027-01-02T14:27:19.238106+03:00",
-   "a7a14e951569143c2a87": "2027-01-02T14:27:19.238106+03:00",
-   "e5200e69571e8bd2a2b6": "2027-01-02T14:27:19.238106+03:00",
-   "691d8107d5a0b007ce89": "2027-01-02T14:27:19.238106+03:00",
-   "c393c0b01350a4e6d6bf": "2027-01-02T14:27:19.238106+03:00",
    "2df37432c7118b2d34c9": "2027-01-02T14:29:19.467549+03:00",
    "b12abb4def7c4105c056": "2027-01-02T14:29:19.467549+03:00",
    "4266d1fd17ffb0c75db1": "2027-01-02T14:29:19.467549+03:00",
@@ -146955,7 +146962,13 @@
    "48315941ecbe769738ea": "2027-01-02T14:47:19.107003+03:00",
    "7ce51c04ccaf943e1248": "2027-01-02T14:47:19.107003+03:00",
    "f21d4a0f4315a05c3b44": "2027-01-02T14:47:19.107003+03:00",
-   "29871bd1eca33dacaa2d": "2027-01-02T14:47:19.107003+03:00"
+   "29871bd1eca33dacaa2d": "2027-01-02T14:47:19.107003+03:00",
+   "aaa2e1ef09e88cc43fa6": "2027-01-02T14:49:19.307090+03:00",
+   "3cd2f8167a1b26af2ac0": "2027-01-02T14:49:19.307090+03:00",
+   "b24e54b1984b18b15cd3": "2027-01-02T14:49:19.307090+03:00",
+   "a7a14e951569143c2a87": "2027-01-02T14:49:19.307090+03:00",
+   "e5200e69571e8bd2a2b6": "2027-01-02T14:49:19.307090+03:00",
+   "691d8107d5a0b007ce89": "2027-01-02T14:49:19.307090+03:00"
   },
   "image_hashes": [
    "2f0f2b0bc3d5d979",
